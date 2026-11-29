@@ -1,0 +1,93 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http
+# jclass AcceptableResponseFactory extends Object
+# jfield AcceptableResponseFactory HTML WML VXML
+typeset -gi AcceptableResponseFactory__sinit=0
+typeset -gi AcceptableResponseFactory__sv_instance=0
+AcceptableResponseFactory__sget_instance() {
+    (( AcceptableResponseFactory__clinit() ))
+    (( AcceptableResponseFactory__sv_instance )); return
+}
+functions -M AcceptableResponseFactory__sget_instance 0 0
+AcceptableResponseFactory__sset_instance() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( AcceptableResponseFactory__clinit() ))
+    (( AcceptableResponseFactory__sv_instance = v ))
+    (( v )); return
+}
+functions -M AcceptableResponseFactory__sset_instance 1 1
+AcceptableResponseFactory__clinit() {
+    if (( (AcceptableResponseFactory__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( AcceptableResponseFactory__sinit = 1 ))
+    (( Object__clinit() ))
+    (( AcceptableResponseFactory__sv_instance = AcceptableResponseFactory__new_0() ))
+    (( 0 )); return
+}
+functions -M AcceptableResponseFactory__clinit 0 0
+AcceptableResponseFactory__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( AcceptableResponseFactory__uset_HTML(this, AcceptableResponse__new_3(jr_str(jr_lit(jls_de3c08f84290d64c)), jr_str(jr_lit(jls_0aaca3618a60a69f)), 0)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( AcceptableResponseFactory__uset_WML(this, AcceptableResponse__new_3(jr_str(jr_lit(jls_960139e372c73545)), jr_str(jr_lit(jls_13339fe06f1a81a0)), 1)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( AcceptableResponseFactory__uset_VXML(this, AcceptableResponse__new_3(jr_str(jr_lit(jls_de168c270b8f9a0a)), jr_str(jr_lit(jls_50ff488ef91c81c7)), 2)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M AcceptableResponseFactory__initFields 1 1
+AcceptableResponseFactory__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( AcceptableResponseFactory__initFields(this) )); return
+}
+functions -M AcceptableResponseFactory__init_0 1 1
+AcceptableResponseFactory__new_0() {
+    local -i this=0
+    (( AcceptableResponseFactory__clinit() ))
+    (( this = jnew(jcid_AcceptableResponseFactory, jsize_AcceptableResponseFactory) ))
+    (( AcceptableResponseFactory__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M AcceptableResponseFactory__new_0 0 0
+AcceptableResponseFactory__s_getInstance_0() {
+    (( AcceptableResponseFactory__clinit() ))
+    (( AcceptableResponseFactory__sget_instance() )); return
+    (( 0 )); return
+}
+functions -M AcceptableResponseFactory__s_getInstance_0 0 0
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_de3c08f84290d64c=(116 101 120 116 47 104 116 109 108)
+typeset -ga jls_0aaca3618a60a69f=(104 116 109 108)
+typeset -ga jls_960139e372c73545=(116 101 120 116 47 119 109 108)
+typeset -ga jls_13339fe06f1a81a0=(119 109 108)
+typeset -ga jls_de168c270b8f9a0a=(116 101 120 116 47 118 120 109 108)
+typeset -ga jls_50ff488ef91c81c7=(118 120 109 108)
+

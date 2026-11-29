@@ -1,0 +1,116 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.generic.address
+# jclass StatesView extends Object implements DomNodeInterface
+# jfield StatesView logUtil commonStrings
+typeset -gi StatesView__sinit=0
+StatesView__clinit() {
+    if (( (StatesView__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( StatesView__sinit = 1 ))
+    (( Object__clinit() ))
+    (( 0 )); return
+}
+functions -M StatesView__clinit 0 0
+StatesView__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( StatesView__uset_logUtil(this, LogUtil__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( StatesView__uset_commonStrings(this, CommonStrings__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M StatesView__initFields 1 1
+StatesView__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( StatesView__initFields(this) ))
+    (( 0 )); return
+}
+functions -M StatesView__init_0 1 1
+StatesView__new_0() {
+    local -i this=0
+    (( StatesView__clinit() ))
+    (( this = jnew(jcid_StatesView, jsize_StatesView) ))
+    (( StatesView__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M StatesView__new_0 0 0
+StatesView__m_toXmlNode_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
+    local -i l_document=0 l_node=0 l_statesFile=0 l_lineReader=0 l_option=0 l_e=0
+    (( l_document = p_document ))
+    while true; do
+        (( l_node = jm_createElement_1__hS(l_document, StreetAddressData__sget_STATES()) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_statesFile = jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_LINEDATAPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jr_str(jr_lit(jls_bf296107bbb32ab0))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_lineReader = LineReader__new_1(l_statesFile) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        while (( jt(jm_hasNext_0(l_lineReader)) )); do
+            (( l_option = jm_next_0(l_lineReader) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, StreetAddressData__sget_STATE(), l_option)) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        done
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_node )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( jm_put_4__hSOSU(StatesView__uget_logUtil(this), jgetf_FAILURE(StatesView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        (( 0 )); return
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M StatesView__m_toXmlNode_1__pO 2 2
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_bf296107bbb32ab0=(115 116 97 116 101 115 46 116 120 116)
+typeset -ga jls_54c2c814e0bd60a8=(116 111 88 109 108 78 111 100 101)
+

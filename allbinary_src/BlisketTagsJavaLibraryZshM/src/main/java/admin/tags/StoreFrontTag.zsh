@@ -1,0 +1,221 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.tags
+# jclass StoreFrontTag extends CustomTagSupport
+# jfield StoreFrontTag logUtil command storeName propertiesHashMap
+typeset -gi StoreFrontTag__sinit=0
+StoreFrontTag__clinit() {
+    if (( (StoreFrontTag__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( StoreFrontTag__sinit = 1 ))
+    (( CustomTagSupport__clinit() ))
+    (( 0 )); return
+}
+functions -M StoreFrontTag__clinit 0 0
+StoreFrontTag__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( StoreFrontTag__uset_logUtil(this, LogUtil__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M StoreFrontTag__initFields 1 1
+StoreFrontTag__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( CustomTagSupport__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( StoreFrontTag__initFields(this) ))
+    (( 0 )); return
+}
+functions -M StoreFrontTag__init_0 1 1
+StoreFrontTag__new_0() {
+    local -i this=0
+    (( StoreFrontTag__clinit() ))
+    (( this = jnew(jcid_StoreFrontTag, jsize_StoreFrontTag) ))
+    (( StoreFrontTag__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M StoreFrontTag__new_0 0 0
+StoreFrontTag__m_setCommand_1__pS() {
+    local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
+    local -i l_command=0
+    (( l_command = p_command ))
+    (( StoreFrontTag__uset_command(this, l_command) ))
+    (( 0 )); return
+}
+functions -M StoreFrontTag__m_setCommand_1__pS 2 2
+StoreFrontTag__m_setStoreName_1__pS() {
+    local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
+    local -i l_value=0
+    (( l_value = p_value ))
+    (( StoreFrontTag__uset_storeName(this, l_value) ))
+    (( 0 )); return
+}
+functions -M StoreFrontTag__m_setStoreName_1__pS 2 2
+StoreFrontTag__m_getCurrentLocation_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_anyType=0 l_method=0 l_result=0 l_e=0 l_error=0
+    while true; do
+        (( l_anyType = jm_getInstance_2__hOU(StoreFrontHelperFactory__new_0(), StoreFrontTag__uget_propertiesHashMap(this), StoreFrontTag__uget_pageContext(this)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_method = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jr_lit(jls_2c3fb71d930980a0)), 0) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_result )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        (( jthrow(l_e) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        (( l_error = jr_str(jr_lit(jls_ade8d34243729137)) ))
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( jm_put_4__hSOSU(StoreFrontTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_382af20dedfc84d7)), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        (( l_error )); return
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M StoreFrontTag__m_getCurrentLocation_0 1 1
+StoreFrontTag__m_getCurrentHomeLocation_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_anyType=0 l_method=0 l_result=0 l_e=0 l_error=0
+    while true; do
+        (( l_anyType = jm_getInstance_2__hOU(StoreFrontHelperFactory__new_0(), StoreFrontTag__uget_propertiesHashMap(this), StoreFrontTag__uget_pageContext(this)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_method = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jr_lit(jls_d73063afd9a7ec0a)), 0) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_result )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        (( jthrow(l_e) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        (( l_error = jr_str(jr_lit(jls_d567d4d7a00d17e2)) ))
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( jm_put_4__hSOSU(StoreFrontTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_96221c6f79a43fda)), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        (( l_error )); return
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M StoreFrontTag__m_getCurrentHomeLocation_0 1 1
+StoreFrontTag__m_doStartTag_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_e=0
+    while true; do
+        if (( jt(jb((StoreFrontTag__uget_command(this) != 0))) )); then
+            (( StoreFrontTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0())) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jm_put_2__hSS(StoreFrontTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), StoreFrontTag__uget_storeName(this)) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            if (( jt(jb((jm_compareTo_1__hS(StoreFrontTag__uget_command(this), GLOBALS2__sget_GETCURRENTLOCATION()) == 0))) )); then
+                (( jm_print_1(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jr_strOf(jm_getCurrentLocation_0(this))) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+            elif (( jt(jb((jm_compareTo_1__hS(StoreFrontTag__uget_command(this), GLOBALS2__sget_GETCURRENTHOMELOCATION()) == 0))) )); then
+                (( jm_print_1(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jr_strOf(jm_getCurrentHomeLocation_0(this))) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+            fi
+        fi
+        (( StoreFrontTag__uget_SKIP_BODY(this) )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        (( AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(StoreFrontTag__uget_pageContext(this), l_e) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( StoreFrontTag__uget_SKIP_BODY(this) )); return
+    elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        (( AbResponseHandler__s_sendJspTagRedirect_2__hUU(StoreFrontTag__uget_pageContext(this), l_e) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( StoreFrontTag__uget_SKIP_BODY(this) )); return
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M StoreFrontTag__m_doStartTag_0 1 1
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_2c3fb71d930980a0=(103 101 116 67 117 114 114 101 110 116 76 111 99 97 116 105 111 110)
+typeset -ga jls_ade8d34243729137=(70 97 105 108 101 100 32 116 111 32 114 101 116 114 105 101 118 101 32 99 117 114 114 101 110 116 32 108 111 99 97 116 105 111 110)
+typeset -ga jls_382af20dedfc84d7=(103 101 116 67 117 114 114 101 110 116 76 111 99 97 116 105 111 110 40 41)
+typeset -ga jls_d73063afd9a7ec0a=(103 101 116 67 117 114 114 101 110 116 72 111 109 101 76 111 99 97 116 105 111 110)
+typeset -ga jls_d567d4d7a00d17e2=(70 97 105 108 101 100 32 116 111 32 114 101 116 114 105 101 118 101 32 99 117 114 114 101 110 116 32 104 111 109 101 32 108 111 99 97 116 105 111 110)
+typeset -ga jls_96221c6f79a43fda=(103 101 116 67 117 114 114 101 110 116 72 111 109 101 76 111 99 97 116 105 111 110 40 41)
+

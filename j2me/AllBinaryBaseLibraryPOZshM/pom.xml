@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMZsh</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMZsh</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryZshM</module>
+        <module>../TempBaseJavaLibraryZshM</module>
+        
+        <module>../../allbinary_src/LogZshM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcZshM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryZshM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryZshM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryZshM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryZshM</module>
+
+        <module>../ExceptionHTMLJavaLibraryZshM</module>
+        <module>../J2MEExceptionLibraryZshM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryZshM</module>
+        <module>../J2MEUtilJavaLibraryZshM</module>
+        <module>../J2MEColorJavaLibraryZshM</module>
+        <module>../EventJ2MELibraryZshM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryZshM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryZshM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryZshM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryZshM</module>-->
+        <module>../logging/LoggingNoneZshM</module>
+        <module>../logging/LoggingJ2MEAllZshM</module>
+        <module>../logging/LoggingJ2MEExceptionZshM</module>
+        <!--<module>../logging/LoggingAndroidAllZshM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionZshM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryZshM</module>
+        
+        <module>../lib/BaseMathLibraryZshM</module>
+        <module>../lib/BasicMathLibraryZshM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryZshM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryZshM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryZshM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryZshM</module>
+        <module>../time/TimeJavaLibraryZshM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryZshM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryZshM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryZshM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryZshM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryZshM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOZshM</module>
+
+        <module>../lib/TrigBaseLibraryZshM</module>
+
+    </modules>
+
+</project>
+

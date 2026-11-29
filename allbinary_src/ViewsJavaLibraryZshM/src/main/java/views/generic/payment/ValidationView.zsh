@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.generic.payment
+# jclass ValidationView extends PaymentView implements ValidationComponentInterface
+typeset -gi ValidationView__sinit=0
+ValidationView__clinit() {
+    if (( (ValidationView__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( ValidationView__sinit = 1 ))
+    (( PaymentView__clinit() ))
+    (( 0 )); return
+}
+functions -M ValidationView__clinit 0 0
+ValidationView__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M ValidationView__initFields 1 1
+ValidationView__init_1() {
+    local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX}
+    local -i l_transformInfoInterface=0
+    (( l_transformInfoInterface = p_transformInfoInterface ))
+    (( PaymentView__init_1(this, l_transformInfoInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( ValidationView__initFields(this) ))
+    (( 0 )); return
+}
+functions -M ValidationView__init_1 2 2
+ValidationView__new_1() {
+    local -i p_transformInfoInterface=${1/#$jMIN/$jMINX}
+    local -i this=0
+    (( ValidationView__clinit() ))
+    (( this = jnew(jcid_ValidationView, jsize_ValidationView) ))
+    (( ValidationView__init_1(this, p_transformInfoInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M ValidationView__new_1 1 1
+ValidationView__m_isValid_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 1 )); return
+    (( 0 )); return
+}
+functions -M ValidationView__m_isValid_0 1 1
+ValidationView__m_toValidationInfoDoc_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+    (( 0 )); return
+}
+functions -M ValidationView__m_toValidationInfoDoc_0 1 1
+ValidationView__m_toValidationInfoNode_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
+    local -i l_document=0
+    (( l_document = p_document ))
+    (( 0 )); return
+    (( 0 )); return
+}
+functions -M ValidationView__m_toValidationInfoNode_1__pO 2 2
+ValidationView__m_validationInfo_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( MESSAGES__sget_CONTACTADMIN() )); return
+    (( 0 )); return
+}
+functions -M ValidationView__m_validationInfo_0 1 1
+ValidationView__m_getTransformInfoInterface_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PaymentView__m_getTransformInfoInterface_0(this) )); return
+    (( 0 )); return
+}
+functions -M ValidationView__m_getTransformInfoInterface_0 1 1
+

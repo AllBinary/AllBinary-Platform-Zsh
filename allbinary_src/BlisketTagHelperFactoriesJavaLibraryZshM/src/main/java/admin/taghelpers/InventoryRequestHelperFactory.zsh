@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass InventoryRequestHelperFactory extends TagHelperFactory
+# jfield InventoryRequestHelperFactory logUtil
+typeset -gi InventoryRequestHelperFactory__sinit=0
+InventoryRequestHelperFactory__clinit() {
+    if (( (InventoryRequestHelperFactory__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( InventoryRequestHelperFactory__sinit = 1 ))
+    (( TagHelperFactory__clinit() ))
+    (( 0 )); return
+}
+functions -M InventoryRequestHelperFactory__clinit 0 0
+InventoryRequestHelperFactory__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( InventoryRequestHelperFactory__uset_logUtil(this, LogUtil__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M InventoryRequestHelperFactory__initFields 1 1
+InventoryRequestHelperFactory__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( TagHelperFactory__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( InventoryRequestHelperFactory__initFields(this) ))
+    (( 0 )); return
+}
+functions -M InventoryRequestHelperFactory__init_0 1 1
+InventoryRequestHelperFactory__new_0() {
+    local -i this=0
+    (( InventoryRequestHelperFactory__clinit() ))
+    (( this = jnew(jcid_InventoryRequestHelperFactory, jsize_InventoryRequestHelperFactory) ))
+    (( InventoryRequestHelperFactory__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M InventoryRequestHelperFactory__new_0 0 0
+InventoryRequestHelperFactory__m_getInstance_2__pOO() {
+    local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
+    local -i l_hashMap=0 l_pageContext=0 l_e=0
+    (( l_hashMap = p_hashMap ))
+    (( l_pageContext = p_pageContext ))
+    while true; do
+        (( InventoryRequestHelper__new_2(l_hashMap, l_pageContext) )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( jm_put_4__hSOSU(InventoryRequestHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(InventoryRequestHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(InventoryRequestHelperFactory__uget_commonStrings(this)), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        (( 0 )); return
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M InventoryRequestHelperFactory__m_getInstance_2__pOO 3 3
+

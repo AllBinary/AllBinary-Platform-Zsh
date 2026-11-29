@@ -1,0 +1,285 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.layer
+# jclass AllBinaryLayerManager extends LayerManager
+# jfield AllBinaryLayerManager layerManagerEventHandler createLayerManagerEvent deleteLayerManagerEvent basicLayerProcessorArray
+typeset -gi AllBinaryLayerManager__sinit=0
+AllBinaryLayerManager__clinit() {
+    if (( (AllBinaryLayerManager__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( AllBinaryLayerManager__sinit = 1 ))
+    (( LayerManager__clinit() ))
+    (( 0 )); return
+}
+functions -M AllBinaryLayerManager__clinit 0 0
+AllBinaryLayerManager__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( AllBinaryLayerManager__uset_layerManagerEventHandler(this, LayerManagerEventHandler__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( AllBinaryLayerManager__uset_createLayerManagerEvent(this, LayerManagerEvent__new_2(this, jgetf_CREATE(AllBinaryLayerManager__uget_layerManagerEventHandler(this)))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( AllBinaryLayerManager__uset_deleteLayerManagerEvent(this, LayerManagerEvent__new_2(this, jgetf_DELETE(AllBinaryLayerManager__uget_layerManagerEventHandler(this)))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( AllBinaryLayerManager__uset_basicLayerProcessorArray(this, jr_newArray(0)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M AllBinaryLayerManager__initFields 1 1
+AllBinaryLayerManager__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( AllBinaryLayerManager__initFields(this) ))
+    (( 0 )); return
+}
+functions -M AllBinaryLayerManager__init_0 1 1
+AllBinaryLayerManager__new_0() {
+    local -i this=0
+    (( AllBinaryLayerManager__clinit() ))
+    (( this = jnew(jcid_AllBinaryLayerManager, jsize_AllBinaryLayerManager) ))
+    (( AllBinaryLayerManager__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M AllBinaryLayerManager__new_0 0 0
+AllBinaryLayerManager__m_getLayerProcessorArray_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( AllBinaryLayerManager__uget_basicLayerProcessorArray(this) )); return
+    (( 0 )); return
+}
+functions -M AllBinaryLayerManager__m_getLayerProcessorArray_0 1 1
+AllBinaryLayerManager__m_setLayerProcessorArray_1__pA() {
+    local -i this=${1/#$jMIN/$jMINX} p_layerProcessorArray=${2/#$jMIN/$jMINX}
+    local -i l_layerProcessorArray=0
+    (( l_layerProcessorArray = p_layerProcessorArray ))
+    (( AllBinaryLayerManager__uset_basicLayerProcessorArray(this, l_layerProcessorArray) ))
+    (( 0 )); return
+}
+functions -M AllBinaryLayerManager__m_setLayerProcessorArray_1__pA 2 2
+AllBinaryLayerManager__m_log_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_size=0 l_index=0 jfirst_N70008=0 l_layerProcessorInterface=0
+    (( l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this)) ))
+    (( l_index = 0 ))
+    (( jfirst_N70008 = 1 ))
+    while true; do
+        if (( (!jfirst_N70008) )); then
+            (( l_index = ji((l_index + 1)) ))
+        fi
+        (( jfirst_N70008 = 0 ))
+        if (( (!jt(jb((l_index < l_size)))) )); then
+            break
+        fi
+        (( l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M AllBinaryLayerManager__m_log_0 1 1
+AllBinaryLayerManager__m_append_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
+    local -i l_layerInterface=0
+    (( l_layerInterface = p_layerInterface ))
+    if (( jt(jnot(jm_contains_1__hO(this, l_layerInterface))) )); then
+        (( jm_appendProcessors_1__hO(this, l_layerInterface) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( LayerManager__m_append_1__hO(this, l_layerInterface) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    fi
+    (( 0 )); return
+}
+functions -M AllBinaryLayerManager__m_append_1__pO 2 2
+AllBinaryLayerManager__m_appendAt_2__pOI() {
+    local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX}
+    local -i l_layerInterface=0 l_index=0
+    (( l_layerInterface = p_layerInterface ))
+    (( l_index = p_index ))
+    if (( jt(jnot(jm_contains_1__hO(this, l_layerInterface))) )); then
+        (( jm_appendProcessors_1__hO(this, l_layerInterface) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( LayerManager__m_appendAt_2__hOI(this, l_layerInterface, l_index) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    fi
+    (( 0 )); return
+}
+functions -M AllBinaryLayerManager__m_appendAt_2__pOI 3 3
+AllBinaryLayerManager__m_appendProcessors_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
+    local -i l_layerInterface=0 l_layerProcessorInterface=0 l_index=0 jfirst_N70619=0
+    (( l_layerInterface = p_layerInterface ))
+    (( jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_createLayerManagerEvent(this), l_layerInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_fireEvent_1__hO(AllBinaryLayerManager__uget_layerManagerEventHandler(this), AllBinaryLayerManager__uget_createLayerManagerEvent(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( l_layerProcessorInterface = 0 ))
+    (( l_index = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this)) ))
+    (( jfirst_N70619 = 1 ))
+    while true; do
+        (( jfirst_N70619 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        if (( jt(jm_isProcessorLayer_1__hO(l_layerProcessorInterface, l_layerInterface)) )); then
+            (( jm_append_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M AllBinaryLayerManager__m_appendProcessors_1__pO 2 2
+AllBinaryLayerManager__m_remove_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
+    local -i l_layerInterface=0 l_layerProcessorInterface=0 l_index=0 jfirst_N70987=0
+    (( l_layerInterface = p_layerInterface ))
+    (( jm_setLayerInterface_1__hO(AllBinaryLayerManager__uget_deleteLayerManagerEvent(this), l_layerInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_fireDeleteEvent_1__hO(AllBinaryLayerManager__uget_layerManagerEventHandler(this), AllBinaryLayerManager__uget_deleteLayerManagerEvent(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( l_layerProcessorInterface = 0 ))
+    (( l_index = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this)) ))
+    (( jfirst_N70987 = 1 ))
+    while true; do
+        (( jfirst_N70987 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jm_remove_1__hO(jm_getLayerManager_0(l_layerProcessorInterface), l_layerInterface) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( LayerManager__m_remove_1__hO(this, l_layerInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M AllBinaryLayerManager__m_remove_1__pO 2 2
+AllBinaryLayerManager__m_process_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_layerProcessorInterface=0 l_size=0 l_index=0 jfirst_N71317=0
+    (( l_layerProcessorInterface = 0 ))
+    (( l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this)) ))
+    (( l_index = 0 ))
+    (( jfirst_N71317 = 1 ))
+    while true; do
+        if (( (!jfirst_N71317) )); then
+            (( l_index = ji((l_index + 1)) ))
+        fi
+        (( jfirst_N71317 = 0 ))
+        if (( (!jt(jb((l_index < l_size)))) )); then
+            break
+        fi
+        (( l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jm_process_1__hO(l_layerProcessorInterface, this) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M AllBinaryLayerManager__m_process_0 1 1
+AllBinaryLayerManager__m_cleanup_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_layerProcessorInterface=0 l_size=0 l_index=0 jfirst_N71574=0
+    (( l_layerProcessorInterface = 0 ))
+    (( l_size = jr_alen(AllBinaryLayerManager__uget_basicLayerProcessorArray(this)) ))
+    (( l_index = 0 ))
+    (( jfirst_N71574 = 1 ))
+    while true; do
+        if (( (!jfirst_N71574) )); then
+            (( l_index = ji((l_index + 1)) ))
+        fi
+        (( jfirst_N71574 = 0 ))
+        if (( (!jt(jb((l_index < l_size)))) )); then
+            break
+        fi
+        (( l_layerProcessorInterface = jr_aget(AllBinaryLayerManager__uget_basicLayerProcessorArray(this), l_index) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jm_cleanup_0(jm_getLayerManager_0(l_layerProcessorInterface)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( LayerManager__m_cleanup_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M AllBinaryLayerManager__m_cleanup_0 1 1
+

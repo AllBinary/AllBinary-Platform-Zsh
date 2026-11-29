@@ -1,0 +1,169 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.inventory
+# jclass DeleteFileValidationView extends InventoryItemView implements ValidationComponentInterface
+# jfield DeleteFileValidationView id
+typeset -gi DeleteFileValidationView__sinit=0
+DeleteFileValidationView__clinit() {
+    if (( (DeleteFileValidationView__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( DeleteFileValidationView__sinit = 1 ))
+    (( InventoryItemView__clinit() ))
+    (( 0 )); return
+}
+functions -M DeleteFileValidationView__clinit 0 0
+DeleteFileValidationView__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M DeleteFileValidationView__initFields 1 1
+DeleteFileValidationView__init_1() {
+    local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX}
+    local -i l_transformInfoInterface=0
+    (( l_transformInfoInterface = p_transformInfoInterface ))
+    (( InventoryItemView__init_2(this, l_transformInfoInterface, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( DeleteFileValidationView__initFields(this) ))
+    (( jm_getFormData_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M DeleteFileValidationView__init_1 2 2
+DeleteFileValidationView__new_1() {
+    local -i p_transformInfoInterface=${1/#$jMIN/$jMINX}
+    local -i this=0
+    (( DeleteFileValidationView__clinit() ))
+    (( this = jnew(jcid_DeleteFileValidationView, jsize_DeleteFileValidationView) ))
+    (( DeleteFileValidationView__init_1(this, p_transformInfoInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M DeleteFileValidationView__new_1 1 1
+DeleteFileValidationView__m_getFormData_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_hashMap=0
+    (( l_hashMap = jm_toHashMap_0(RequestParams__new_1(DeleteFileValidationView__uget_request(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( jt(jb((l_hashMap == 0))) )); then
+        (( jthrow(Exception__new_1(jr_str(jr_lit(jls_704423c7acbbc636)))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    fi
+    (( DeleteFileValidationView__uset_id(this, jm_get_1__hS(l_hashMap, jgetf_ID(DeleteFileValidationView__uget_basicItemData(this)))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M DeleteFileValidationView__m_getFormData_0 1 1
+DeleteFileValidationView__m_isValid_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_e=0
+    while true; do
+        if (( jt(jb((jt(jb((DeleteFileValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this))))))) )); then
+            (( 0 )); return
+        fi
+        (( DeleteFileValidationView__uset_itemInterface(this, jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        if (( jt(jb((DeleteFileValidationView__uget_itemInterface(this) == 0))) )); then
+            (( 0 )); return
+        fi
+        (( 1 )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        (( 0 )); return
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M DeleteFileValidationView__m_isValid_0 1 1
+DeleteFileValidationView__m_toValidationInfoDoc_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+    (( 0 )); return
+}
+functions -M DeleteFileValidationView__m_toValidationInfoDoc_0 1 1
+DeleteFileValidationView__m_toValidationInfoNode_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
+    local -i l_document=0
+    (( l_document = p_document ))
+    (( 0 )); return
+    (( 0 )); return
+}
+functions -M DeleteFileValidationView__m_toValidationInfoNode_1__pO 2 2
+DeleteFileValidationView__m_validationInfo_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_stringBuffer=0 l_e=0
+    while true; do
+        (( l_stringBuffer = StringMaker__new_0() ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        if (( jt(jb((jt(jb((DeleteFileValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this))))))) )); then
+            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5a4fe8e98c6cc97f))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        fi
+        if (( jt(jb((jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this)) == 0))) )); then
+            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_cec479ff5852a886))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        fi
+        (( jm_toString_0(l_stringBuffer) )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        (( jr_str(jr_lit(jls_4fb6c2d7d7089d7d)) )); return
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M DeleteFileValidationView__m_validationInfo_0 1 1
+DeleteFileValidationView__m_getTransformInfoInterface_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( InventoryItemView__m_getTransformInfoInterface_0(this) )); return
+    (( 0 )); return
+}
+functions -M DeleteFileValidationView__m_getTransformInfoInterface_0 1 1
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_704423c7acbbc636=(78 111 32 82 101 113 117 101 115 116 32 80 97 114 97 109 115 32 70 111 117 110 100)
+typeset -ga jls_5a4fe8e98c6cc97f=(73 100 32 105 115 32 110 111 116 32 118 97 108 105 100 46 60 98 114 32 47 62)
+typeset -ga jls_cec479ff5852a886=(73 116 101 109 32 100 111 101 115 32 110 111 116 32 101 120 105 115 116 46 60 98 114 32 47 62)
+typeset -ga jls_4fb6c2d7d7089d7d=(85 110 107 111 119 110 32 86 97 108 105 100 97 116 105 111 110 32 69 114 114 111 114 46 60 98 114 32 47 62)
+

@@ -1,0 +1,117 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2022 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# * 
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.displayable.screen
+# jclass WebCommandProcessor extends Object
+# jfield WebCommandProcessor logUtil aboutCommandProcessor list
+typeset -gi WebCommandProcessor__sinit=0
+typeset -gi WebCommandProcessor__sv_instance=0
+WebCommandProcessor__sget_instance() {
+    (( WebCommandProcessor__clinit() ))
+    (( WebCommandProcessor__sv_instance )); return
+}
+functions -M WebCommandProcessor__sget_instance 0 0
+WebCommandProcessor__sset_instance() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( WebCommandProcessor__clinit() ))
+    (( WebCommandProcessor__sv_instance = v ))
+    (( v )); return
+}
+functions -M WebCommandProcessor__sset_instance 1 1
+WebCommandProcessor__clinit() {
+    if (( (WebCommandProcessor__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( WebCommandProcessor__sinit = 1 ))
+    (( Object__clinit() ))
+    (( WebCommandProcessor__sv_instance = WebCommandProcessor__new_0() ))
+    (( 0 )); return
+}
+functions -M WebCommandProcessor__clinit 0 0
+WebCommandProcessor__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( WebCommandProcessor__uset_logUtil(this, LogUtil__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( WebCommandProcessor__uset_aboutCommandProcessor(this, AboutCommandProcessor__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( WebCommandProcessor__uset_list(this, BasicArrayListD__new_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M WebCommandProcessor__initFields 1 1
+WebCommandProcessor__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( WebCommandProcessor__initFields(this) )); return
+}
+functions -M WebCommandProcessor__init_0 1 1
+WebCommandProcessor__new_0() {
+    local -i this=0
+    (( WebCommandProcessor__clinit() ))
+    (( this = jnew(jcid_WebCommandProcessor, jsize_WebCommandProcessor) ))
+    (( WebCommandProcessor__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M WebCommandProcessor__new_0 0 0
+WebCommandProcessor__s_getInstance_0() {
+    (( WebCommandProcessor__clinit() ))
+    (( WebCommandProcessor__sget_instance() )); return
+    (( 0 )); return
+}
+functions -M WebCommandProcessor__s_getInstance_0 0 0
+WebCommandProcessor__m_process_3__pOOO() {
+    local -i this=${1/#$jMIN/$jMINX} p_midletCommandListener=${2/#$jMIN/$jMINX} p_command=${3/#$jMIN/$jMINX} p_canvas=${4/#$jMIN/$jMINX}
+    local -i l_midletCommandListener=0 l_command=0 l_canvas=0 l_e=0 l_commonStrings=0
+    (( l_midletCommandListener = p_midletCommandListener ))
+    (( l_command = p_command ))
+    (( l_canvas = p_canvas ))
+    while true; do
+        (( PlayN__s_openURL_1__hO(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        (( l_commonStrings = CommonStrings__s_getInstance_0() ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_put_4__hSOSU(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M WebCommandProcessor__m_process_3__pOOO 4 4
+

@@ -1,0 +1,240 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.compound
+# jclass SimultaneousCompoundIndexAnimation extends IndexedAnimation
+# jfield SimultaneousCompoundIndexAnimation animationInterfaceArray
+typeset -gi SimultaneousCompoundIndexAnimation__sinit=0
+SimultaneousCompoundIndexAnimation__clinit() {
+    if (( (SimultaneousCompoundIndexAnimation__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( SimultaneousCompoundIndexAnimation__sinit = 1 ))
+    (( IndexedAnimation__clinit() ))
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__clinit 0 0
+SimultaneousCompoundIndexAnimation__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__initFields 1 1
+SimultaneousCompoundIndexAnimation__init_2() {
+    local -i this=${1/#$jMIN/$jMINX} p_animationInterfaceArray=${2/#$jMIN/$jMINX} p_animationBehavior=${3/#$jMIN/$jMINX}
+    local -i l_animationInterfaceArray=0 l_animationBehavior=0
+    (( l_animationInterfaceArray = p_animationInterfaceArray ))
+    (( l_animationBehavior = p_animationBehavior ))
+    (( IndexedAnimation__init_1(this, l_animationBehavior) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( SimultaneousCompoundIndexAnimation__initFields(this) ))
+    (( SimultaneousCompoundIndexAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__init_2 3 3
+SimultaneousCompoundIndexAnimation__new_2() {
+    local -i p_animationInterfaceArray=${1/#$jMIN/$jMINX} p_animationBehavior=${2/#$jMIN/$jMINX}
+    local -i this=0
+    (( SimultaneousCompoundIndexAnimation__clinit() ))
+    (( this = jnew(jcid_SimultaneousCompoundIndexAnimation, jsize_SimultaneousCompoundIndexAnimation) ))
+    (( SimultaneousCompoundIndexAnimation__init_2(this, p_animationInterfaceArray, p_animationBehavior) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__new_2 2 2
+SimultaneousCompoundIndexAnimation__m_setFrame_1__pI() {
+    local -i this=${1/#$jMIN/$jMINX} p_frameIndex=${2/#$jMIN/$jMINX}
+    local -i l_frameIndex=0 l_index=0 jfirst_N68148=0
+    (( l_frameIndex = p_frameIndex ))
+    (( l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N68148 = 1 ))
+    while true; do
+        (( jfirst_N68148 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_setFrame_1__hI(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_frameIndex) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_setFrame_1__pI 2 2
+SimultaneousCompoundIndexAnimation__m_getFrame_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( jm_getFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), 0)) )); return
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_getFrame_0 1 1
+SimultaneousCompoundIndexAnimation__m_getAnimationSize_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( jm_getAnimationSize_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), 0)) )); return
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_getAnimationSize_0 1 1
+SimultaneousCompoundIndexAnimation__m_getSize_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( jm_getSize_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), 0)) )); return
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_getSize_0 1 1
+SimultaneousCompoundIndexAnimation__m_previousFrame_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_index=0 jfirst_N68542=0
+    (( l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N68542 = 1 ))
+    while true; do
+        (( jfirst_N68542 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_previousFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_previousFrame_0 1 1
+SimultaneousCompoundIndexAnimation__m_nextFrame_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_index=0 jfirst_N68687=0
+    (( l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N68687 = 1 ))
+    while true; do
+        (( jfirst_N68687 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_nextFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_nextFrame_0 1 1
+SimultaneousCompoundIndexAnimation__m_setSequence_1__pA() {
+    local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
+    local -i l_sequence=0
+    (( l_sequence = p_sequence ))
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_setSequence_1__pA 2 2
+SimultaneousCompoundIndexAnimation__m_getSequence_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PrimitiveIntUtil__s_getArrayInstance_0() )); return
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_getSequence_0 1 1
+SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII() {
+    local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
+    local -i l_graphics=0 l_x=0 l_y=0 l_index=0 jfirst_N68965=0
+    (( l_graphics = p_graphics ))
+    (( l_x = p_x ))
+    (( l_y = p_y ))
+    (( l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N68965 = 1 ))
+    while true; do
+        (( jfirst_N68965 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII 4 4
+SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII() {
+    local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
+    local -i l_graphics=0 l_x=0 l_y=0 l_z=0 l_index=0 jfirst_N69204=0
+    (( l_graphics = p_graphics ))
+    (( l_x = p_x ))
+    (( l_y = p_y ))
+    (( l_z = p_z ))
+    (( l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N69204 = 1 ))
+    while true; do
+        (( jfirst_N69204 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII 5 5
+SimultaneousCompoundIndexAnimation__m_set_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
+    local -i l_gl=0 l_index=0 jfirst_N69471=0
+    (( l_gl = p_gl ))
+    (( l_index = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N69471 = 1 ))
+    while true; do
+        (( jfirst_N69471 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_set_1__hO(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_gl) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_set_1__pO 2 2
+SimultaneousCompoundIndexAnimation__m_getAnimationInterfaceArray_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this) )); return
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_getAnimationInterfaceArray_0 1 1
+SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA() {
+    local -i this=${1/#$jMIN/$jMINX} p_animationInterfaceArray=${2/#$jMIN/$jMINX}
+    local -i l_animationInterfaceArray=0
+    (( l_animationInterfaceArray = p_animationInterfaceArray ))
+    (( SimultaneousCompoundIndexAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA 2 2
+

@@ -1,0 +1,106 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.java.exception
+# jclass ExceptionUtil extends Object
+# jfield ExceptionUtil PRETEND_EXCEPTION NONE
+typeset -gi ExceptionUtil__sinit=0
+typeset -gi ExceptionUtil__sv_instance=0
+ExceptionUtil__sget_instance() {
+    (( ExceptionUtil__clinit() ))
+    (( ExceptionUtil__sv_instance )); return
+}
+functions -M ExceptionUtil__sget_instance 0 0
+ExceptionUtil__sset_instance() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( ExceptionUtil__clinit() ))
+    (( ExceptionUtil__sv_instance = v ))
+    (( v )); return
+}
+functions -M ExceptionUtil__sset_instance 1 1
+ExceptionUtil__clinit() {
+    if (( (ExceptionUtil__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( ExceptionUtil__sinit = 1 ))
+    (( Object__clinit() ))
+    (( ExceptionUtil__sv_instance = ExceptionUtil__new_0() ))
+    (( 0 )); return
+}
+functions -M ExceptionUtil__clinit 0 0
+ExceptionUtil__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ExceptionUtil__uset_PRETEND_EXCEPTION(this, Exception__new_1(jr_str(jr_lit(jls_53e6509602514db1)))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( ExceptionUtil__uset_NONE(this, jr_str(jr_lit(jls_9ef989fb7646336d))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M ExceptionUtil__initFields 1 1
+ExceptionUtil__s_getInstance_0() {
+    (( ExceptionUtil__clinit() ))
+    (( ExceptionUtil__sget_instance() )); return
+    (( 0 )); return
+}
+functions -M ExceptionUtil__s_getInstance_0 0 0
+ExceptionUtil__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( ExceptionUtil__initFields(this) ))
+    (( 0 )); return
+}
+functions -M ExceptionUtil__init_0 1 1
+ExceptionUtil__new_0() {
+    local -i this=0
+    (( ExceptionUtil__clinit() ))
+    (( this = jnew(jcid_ExceptionUtil, jsize_ExceptionUtil) ))
+    (( ExceptionUtil__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M ExceptionUtil__new_0 0 0
+ExceptionUtil__m_getStackTrace_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_e=${2/#$jMIN/$jMINX}
+    local -i l_e=0
+    (( l_e = p_e ))
+    if (( jt(1) )); then
+        :
+    fi
+    if (( jt(1) )); then
+        :
+    fi
+    if (( jt(1) )); then
+        :
+    fi
+    if (( jt(1) )); then
+        :
+    fi
+    (( ExceptionUtil__uget_NONE(this) )); return
+    (( 0 )); return
+}
+functions -M ExceptionUtil__m_getStackTrace_1__pO 2 2
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_53e6509602514db1=(78 111 116 32 82 101 97 108 108 121 32 65 110 32 69 120 99 101 112 116 105 111 110)
+typeset -ga jls_9ef989fb7646336d=(78 111 32 83 116 97 99 107 32 84 114 97 99 101)
+

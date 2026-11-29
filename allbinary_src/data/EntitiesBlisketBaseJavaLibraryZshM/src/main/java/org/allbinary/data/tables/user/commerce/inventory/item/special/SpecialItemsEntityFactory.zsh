@@ -1,0 +1,107 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tables.user.commerce.inventory.item.special
+# jclass SpecialItemsEntityFactory extends Object
+# jfield SpecialItemsEntityFactory logUtil
+typeset -gi SpecialItemsEntityFactory__sinit=0
+typeset -gi SpecialItemsEntityFactory__sv_instance=0
+SpecialItemsEntityFactory__sget_instance() {
+    (( SpecialItemsEntityFactory__clinit() ))
+    (( SpecialItemsEntityFactory__sv_instance )); return
+}
+functions -M SpecialItemsEntityFactory__sget_instance 0 0
+SpecialItemsEntityFactory__sset_instance() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( SpecialItemsEntityFactory__clinit() ))
+    (( SpecialItemsEntityFactory__sv_instance = v ))
+    (( v )); return
+}
+functions -M SpecialItemsEntityFactory__sset_instance 1 1
+SpecialItemsEntityFactory__clinit() {
+    if (( (SpecialItemsEntityFactory__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( SpecialItemsEntityFactory__sinit = 1 ))
+    (( Object__clinit() ))
+    (( SpecialItemsEntityFactory__sv_instance = SpecialItemsEntityFactory__new_0() ))
+    (( 0 )); return
+}
+functions -M SpecialItemsEntityFactory__clinit 0 0
+SpecialItemsEntityFactory__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( SpecialItemsEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SpecialItemsEntityFactory__initFields 1 1
+SpecialItemsEntityFactory__s_getInstance_0() {
+    (( SpecialItemsEntityFactory__clinit() ))
+    (( SpecialItemsEntityFactory__sget_instance() )); return
+    (( 0 )); return
+}
+functions -M SpecialItemsEntityFactory__s_getInstance_0 0 0
+SpecialItemsEntityFactory__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( SpecialItemsEntityFactory__initFields(this) ))
+    (( 0 )); return
+}
+functions -M SpecialItemsEntityFactory__init_0 1 1
+SpecialItemsEntityFactory__new_0() {
+    local -i this=0
+    (( SpecialItemsEntityFactory__clinit() ))
+    (( this = jnew(jcid_SpecialItemsEntityFactory, jsize_SpecialItemsEntityFactory) ))
+    (( SpecialItemsEntityFactory__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M SpecialItemsEntityFactory__new_0 0 0
+SpecialItemsEntityFactory__m_getSpecialItemsEntityInstance_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_e=0 l_commonStrings=0
+    while true; do
+        (( SpecialItemsEntity__new_0() )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        (( l_commonStrings = CommonStrings__s_getInstance_0() ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( jm_put_4__hSOSU(SpecialItemsEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        (( 0 )); return
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SpecialItemsEntityFactory__m_getSpecialItemsEntityInstance_0 1 1
+

@@ -1,0 +1,59 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass MotionJ2MEGameInputMapping extends J2MEGameInputMapping
+typeset -gi MotionJ2MEGameInputMapping__sinit=0
+MotionJ2MEGameInputMapping__clinit() {
+    if (( (MotionJ2MEGameInputMapping__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( MotionJ2MEGameInputMapping__sinit = 1 ))
+    (( J2MEGameInputMapping__clinit() ))
+    (( 0 )); return
+}
+functions -M MotionJ2MEGameInputMapping__clinit 0 0
+MotionJ2MEGameInputMapping__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M MotionJ2MEGameInputMapping__initFields 1 1
+MotionJ2MEGameInputMapping__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( J2MEGameInputMapping__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( MotionJ2MEGameInputMapping__initFields(this) )); return
+}
+functions -M MotionJ2MEGameInputMapping__init_0 1 1
+MotionJ2MEGameInputMapping__new_0() {
+    local -i this=0
+    (( MotionJ2MEGameInputMapping__clinit() ))
+    (( this = jnew(jcid_MotionJ2MEGameInputMapping, jsize_MotionJ2MEGameInputMapping) ))
+    (( MotionJ2MEGameInputMapping__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M MotionJ2MEGameInputMapping__new_0 0 0
+MotionJ2MEGameInputMapping__m_getDefault_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( jm_getInputMapping_0(MotionJ2MEDefaultGameInputMapping__new_0()) )); return
+    (( 0 )); return
+}
+functions -M MotionJ2MEGameInputMapping__m_getDefault_0 1 1
+

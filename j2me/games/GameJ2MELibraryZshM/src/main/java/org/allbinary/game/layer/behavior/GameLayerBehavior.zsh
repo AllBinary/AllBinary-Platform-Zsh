@@ -1,0 +1,53 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.behavior
+# jclass GameLayerBehavior extends Object
+typeset -gi GameLayerBehavior__sinit=0
+GameLayerBehavior__clinit() {
+    if (( (GameLayerBehavior__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( GameLayerBehavior__sinit = 1 ))
+    (( Object__clinit() ))
+    (( 0 )); return
+}
+functions -M GameLayerBehavior__clinit 0 0
+GameLayerBehavior__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M GameLayerBehavior__initFields 1 1
+GameLayerBehavior__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( GameLayerBehavior__initFields(this) )); return
+}
+functions -M GameLayerBehavior__init_0 1 1
+GameLayerBehavior__new_0() {
+    local -i this=0
+    (( GameLayerBehavior__clinit() ))
+    (( this = jnew(jcid_GameLayerBehavior, jsize_GameLayerBehavior) ))
+    (( GameLayerBehavior__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M GameLayerBehavior__new_0 0 0
+

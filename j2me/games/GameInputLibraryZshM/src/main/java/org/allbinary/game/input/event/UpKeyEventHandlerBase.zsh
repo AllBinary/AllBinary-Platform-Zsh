@@ -1,0 +1,292 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.event
+# jclass UpKeyEventHandlerBase extends BasicEventHandler
+# jfield UpKeyEventHandlerBase list
+typeset -gi UpKeyEventHandlerBase__sinit=0
+typeset -gi UpKeyEventHandlerBase__sv_TOTAL_LISTENERS=0
+UpKeyEventHandlerBase__sget_TOTAL_LISTENERS() {
+    (( UpKeyEventHandlerBase__clinit() ))
+    (( UpKeyEventHandlerBase__sv_TOTAL_LISTENERS )); return
+}
+functions -M UpKeyEventHandlerBase__sget_TOTAL_LISTENERS 0 0
+UpKeyEventHandlerBase__sset_TOTAL_LISTENERS() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( UpKeyEventHandlerBase__clinit() ))
+    (( UpKeyEventHandlerBase__sv_TOTAL_LISTENERS = v ))
+    (( v )); return
+}
+functions -M UpKeyEventHandlerBase__sset_TOTAL_LISTENERS 1 1
+typeset -gi UpKeyEventHandlerBase__sv_LISTENER_LABEL=0
+UpKeyEventHandlerBase__sget_LISTENER_LABEL() {
+    (( UpKeyEventHandlerBase__clinit() ))
+    (( UpKeyEventHandlerBase__sv_LISTENER_LABEL )); return
+}
+functions -M UpKeyEventHandlerBase__sget_LISTENER_LABEL 0 0
+UpKeyEventHandlerBase__sset_LISTENER_LABEL() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( UpKeyEventHandlerBase__clinit() ))
+    (( UpKeyEventHandlerBase__sv_LISTENER_LABEL = v ))
+    (( v )); return
+}
+functions -M UpKeyEventHandlerBase__sset_LISTENER_LABEL 1 1
+UpKeyEventHandlerBase__clinit() {
+    if (( (UpKeyEventHandlerBase__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( UpKeyEventHandlerBase__sinit = 1 ))
+    (( BasicEventHandler__clinit() ))
+    (( UpKeyEventHandlerBase__sv_TOTAL_LISTENERS = jr_str(jr_lit(jls_bbc14ee959cf3f2b)) ))
+    (( UpKeyEventHandlerBase__sv_LISTENER_LABEL = jr_str(jr_lit(jls_971e0d5c676f9107)) ))
+    (( 0 )); return
+}
+functions -M UpKeyEventHandlerBase__clinit 0 0
+UpKeyEventHandlerBase__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( UpKeyEventHandlerBase__uset_list(this, BasicArrayListD__new_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M UpKeyEventHandlerBase__initFields 1 1
+UpKeyEventHandlerBase__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( BasicEventHandler__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( UpKeyEventHandlerBase__initFields(this) ))
+    (( 0 )); return
+}
+functions -M UpKeyEventHandlerBase__init_0 1 1
+UpKeyEventHandlerBase__new_0() {
+    local -i this=0
+    (( UpKeyEventHandlerBase__clinit() ))
+    (( this = jnew(jcid_UpKeyEventHandlerBase, jsize_UpKeyEventHandlerBase) ))
+    (( UpKeyEventHandlerBase__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M UpKeyEventHandlerBase__new_0 0 0
+UpKeyEventHandlerBase__m_addListener_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_playerGameInput=${2/#$jMIN/$jMINX}
+    local -i l_playerGameInput=0
+    (( l_playerGameInput = p_playerGameInput ))
+    if (( jt(jnot(jm_contains_1__hO(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput))) )); then
+        (( jm_add_1__hO(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    fi
+    (( 0 )); return
+}
+functions -M UpKeyEventHandlerBase__m_addListener_1__pO 2 2
+UpKeyEventHandlerBase__m_removeAllListeners_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( jm_clear_0(UpKeyEventHandlerBase__uget_list(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( BasicEventHandler__m_removeAllListeners_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M UpKeyEventHandlerBase__m_removeAllListeners_0 1 1
+UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
+    local -i l_eventListenerInterface=0
+    (( l_eventListenerInterface = p_eventListenerInterface ))
+    (( jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO 2 2
+UpKeyEventHandlerBase__m_removeListener_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
+    local -i l_eventListenerInterface=0
+    (( l_eventListenerInterface = p_eventListenerInterface ))
+    (( jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M UpKeyEventHandlerBase__m_removeListener_1__pO 2 2
+UpKeyEventHandlerBase__m_fireEventForInteger_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
+    local -i l_eventObject=0 l_index=0 jfirst_N68218=0 l_playerGameInput=0 l_e=0 l_eventListenerInterface=0
+    (( l_eventObject = p_eventObject ))
+    (( l_index = jm_size_0(UpKeyEventHandlerBase__uget_list(this)) ))
+    (( jfirst_N68218 = 1 ))
+    while true; do
+        (( jfirst_N68218 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        while true; do
+            (( l_playerGameInput = jr_aget(jgetf_objectArray(UpKeyEventHandlerBase__uget_list(this)), l_index) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jm_onUpKeyEvent_1__hO(l_playerGameInput, l_eventObject) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            break
+        done
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jm_put_4__hSOSU(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        fi
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( l_index = 0 ))
+    (( l_eventListenerInterface = 0 ))
+    while (( jt(jb((l_index < jm_size_0(UpKeyEventHandlerBase__uget_eventListenerInterfaceList(this))))) )); do
+        while true; do
+            (( l_eventListenerInterface = jm_get_1__hI(UpKeyEventHandlerBase__uget_eventListenerInterfaceList(this), l_index) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jm_processForInteger_2__hOO(this, l_eventObject, l_eventListenerInterface) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            break
+        done
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jm_put_4__hSOSU(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        fi
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_index = ji((l_index + 1)) ))
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M UpKeyEventHandlerBase__m_fireEventForInteger_1__pO 2 2
+UpKeyEventHandlerBase__m_processForInteger_2__pOO() {
+    local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX} p_eventListenerInterface=${3/#$jMIN/$jMINX}
+    local -i l_eventObject=0 l_eventListenerInterface=0 l_upKeyEventListenerInterface=0
+    (( l_eventObject = p_eventObject ))
+    (( l_eventListenerInterface = p_eventListenerInterface ))
+    (( l_upKeyEventListenerInterface = l_eventListenerInterface ))
+    (( jm_onUpKeyEvent_1__hO(l_upKeyEventListenerInterface, l_eventObject) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M UpKeyEventHandlerBase__m_processForInteger_2__pOO 3 3
+UpKeyEventHandlerBase__m_toString_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_stringBuffer=0 l_index=0 jfirst_N69328=0 l_eventListenerInterface=0 l_e=0
+    (( l_stringBuffer = StringMaker__new_0() ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_append_1__hS(l_stringBuffer, BasicEventHandler__m_toString_0(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_append_1__hS(l_stringBuffer, UpKeyEventHandlerBase__sget_TOTAL_LISTENERS()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(UpKeyEventHandlerBase__uget_list(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( l_index = 0 ))
+    (( jfirst_N69328 = 1 ))
+    while true; do
+        if (( (!jfirst_N69328) )); then
+            (( l_index = ji((l_index + 1)) ))
+        fi
+        (( jfirst_N69328 = 0 ))
+        if (( (!jt(jb((l_index < jm_size_0(UpKeyEventHandlerBase__uget_list(this)))))) )); then
+            break
+        fi
+        while true; do
+            (( l_eventListenerInterface = jm_get_1__hI(UpKeyEventHandlerBase__uget_list(this), l_index) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jm_append_1__hS(l_stringBuffer, UpKeyEventHandlerBase__sget_LISTENER_LABEL()) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_eventListenerInterface)) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            break
+        done
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jm_put_4__hSOSU(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_TOSTRING(UpKeyEventHandlerBase__uget_commonStrings(this)), l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        fi
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_toString_0(l_stringBuffer) )); return
+    (( 0 )); return
+}
+functions -M UpKeyEventHandlerBase__m_toString_0 1 1
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_bbc14ee959cf3f2b=(32 84 111 116 97 108 32 80 108 97 121 101 114 71 97 109 101 73 110 112 117 116 32 76 105 115 116 101 110 101 114 115 58 32)
+typeset -ga jls_971e0d5c676f9107=(32 80 108 97 121 101 114 71 97 109 101 73 110 112 117 116 32 76 105 115 116 101 110 101 114 58 32)
+

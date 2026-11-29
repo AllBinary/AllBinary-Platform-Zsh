@@ -1,0 +1,142 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.business.context.modules.storefront.customizer.bodies.generic.title
+# jclass TitleBodyCustomizerView extends HttpStoreComponentView implements DomNodeInterface
+# jfield TitleBodyCustomizerView logUtil titleBody
+typeset -gi TitleBodyCustomizerView__sinit=0
+typeset -gi TitleBodyCustomizerView__sv_NAME=0
+TitleBodyCustomizerView__sget_NAME() {
+    (( TitleBodyCustomizerView__clinit() ))
+    (( TitleBodyCustomizerView__sv_NAME )); return
+}
+functions -M TitleBodyCustomizerView__sget_NAME 0 0
+TitleBodyCustomizerView__sset_NAME() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( TitleBodyCustomizerView__clinit() ))
+    (( TitleBodyCustomizerView__sv_NAME = v ))
+    (( v )); return
+}
+functions -M TitleBodyCustomizerView__sset_NAME 1 1
+TitleBodyCustomizerView__clinit() {
+    if (( (TitleBodyCustomizerView__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( TitleBodyCustomizerView__sinit = 1 ))
+    (( HttpStoreComponentView__clinit() ))
+    (( TitleBodyCustomizerView__sv_NAME = jr_str(jr_lit(jls_94b29531397ac579)) ))
+    (( 0 )); return
+}
+functions -M TitleBodyCustomizerView__clinit 0 0
+TitleBodyCustomizerView__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( TitleBodyCustomizerView__uset_logUtil(this, LogUtil__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M TitleBodyCustomizerView__initFields 1 1
+TitleBodyCustomizerView__init_1() {
+    local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX}
+    local -i l_transformInfoInterface=0
+    (( l_transformInfoInterface = p_transformInfoInterface ))
+    (( HttpStoreComponentView__init_1(this, l_transformInfoInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( TitleBodyCustomizerView__initFields(this) ))
+    (( 0 )); return
+}
+functions -M TitleBodyCustomizerView__init_1 2 2
+TitleBodyCustomizerView__new_1() {
+    local -i p_transformInfoInterface=${1/#$jMIN/$jMINX}
+    local -i this=0
+    (( TitleBodyCustomizerView__clinit() ))
+    (( this = jnew(jcid_TitleBodyCustomizerView, jsize_TitleBodyCustomizerView) ))
+    (( TitleBodyCustomizerView__init_1(this, p_transformInfoInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M TitleBodyCustomizerView__new_1 1 1
+TitleBodyCustomizerView__m_addDomNodeInterfaces_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( jm_addDomNodeInterface_1__hO(this, TitleBodyCustomizerView__uget_titleBody(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_addDomNodeInterface_1__hO(this, this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M TitleBodyCustomizerView__m_addDomNodeInterfaces_0 1 1
+TitleBodyCustomizerView__m_toXmlNode_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
+    local -i l_document=0 l_pageName=0
+    (( l_document = p_document ))
+    (( l_pageName = jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), jm_getName_0(jm_getTransformInfoInterface_0(this)), jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_pageName)) )); then
+        (( l_pageName = TitleBodyCustomizerView__sget_NAME() ))
+    fi
+    (( ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName) )); return
+    (( 0 )); return
+}
+functions -M TitleBodyCustomizerView__m_toXmlNode_1__pO 2 2
+TitleBodyCustomizerView__m_view_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_success=0 l_result=0 l_e=0
+    while true; do
+        (( l_success = XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(this)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_result = jm_translate_1__hS(StoreTransformer__new_2(TitleBodyCustomizerView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this)), l_success) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( StringEscapeUtils__s_unescapeHtml3_1__hS(l_result) )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( jm_put_4__hSOSU(TitleBodyCustomizerView__uget_logUtil(this), jgetf_EXCEPTION(TitleBodyCustomizerView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        (( jthrow(l_e) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M TitleBodyCustomizerView__m_view_0 1 1
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_94b29531397ac579=(78 111 110 101)
+typeset -ga jls_6080306ba09febb0=(118 105 101 119 40 41)
+

@@ -1,0 +1,202 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log
+# jclass LogUtil extends Object
+# jfield LogUtil logger logFormatUtil
+typeset -gi LogUtil__sinit=0
+typeset -gi LogUtil__sv_instance=0
+LogUtil__sget_instance() {
+    (( LogUtil__clinit() ))
+    (( LogUtil__sv_instance )); return
+}
+functions -M LogUtil__sget_instance 0 0
+LogUtil__sset_instance() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( LogUtil__clinit() ))
+    (( LogUtil__sv_instance = v ))
+    (( v )); return
+}
+functions -M LogUtil__sset_instance 1 1
+LogUtil__clinit() {
+    if (( (LogUtil__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( LogUtil__sinit = 1 ))
+    (( Object__clinit() ))
+    (( LogUtil__sv_instance = LogUtil__new_0() ))
+    (( 0 )); return
+}
+functions -M LogUtil__clinit 0 0
+LogUtil__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( LogUtil__uset_logger(this, Logger__s_getLogger_1__hS(jm_getName_0(jr_str(jr_lit(jls_ac92a2f7dce787e0))))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( LogUtil__uset_logFormatUtil(this, LogFormatUtil__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M LogUtil__initFields 1 1
+LogUtil__s_getInstance_0() {
+    (( LogUtil__clinit() ))
+    (( LogUtil__sget_instance() )); return
+    (( 0 )); return
+}
+functions -M LogUtil__s_getInstance_0 0 0
+LogUtil__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( LogUtil__initFields(this) ))
+    (( 0 )); return
+}
+functions -M LogUtil__init_0 1 1
+LogUtil__new_0() {
+    local -i this=0
+    (( LogUtil__clinit() ))
+    (( this = jnew(jcid_LogUtil, jsize_LogUtil) ))
+    (( LogUtil__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M LogUtil__new_0 0 0
+LogUtil__m_init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PreLogUtil__s_put_3__hSOS(jr_str(jr_lit(jls_36b8e535286dd6bc)), this, jr_str(jr_lit(jls_a089df1990628c84))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M LogUtil__m_init_0 1 1
+LogUtil__m_putL_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_log=${2/#$jMIN/$jMINX}
+    local -i l_log=0 l_exception=0 l_specialMessage=0 l_anyType=0 l_functionName=0 l_className=0 l_clazz=0 l_message=0 l_e=0
+    (( l_log = p_log ))
+    (( l_exception = jm_getThrowable_0(l_log) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    while true; do
+        if (( jt(jb((l_exception != 0))) )); then
+            (( l_specialMessage = jm_getSpecialMessage_0(l_log) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( l_anyType = jm_getObject_0(l_log) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( l_functionName = jm_getFunctionName_0(l_log) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0()) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( l_clazz = jr_classNameOf(l_anyType) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            if (( jt(jb((jm_getName_0(l_clazz) != 0))) )); then
+                (( l_className = jm_getName_0(l_clazz) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+            fi
+            (( l_message = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jm_log_2__hUS(LogUtil__uget_logger(this), Level__sget_INFO(), l_message) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        fi
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M LogUtil__m_putL_1__pO 2 2
+LogUtil__m_put_4__pSOSO() {
+    local -i this=${1/#$jMIN/$jMINX} p_specialMessage=${2/#$jMIN/$jMINX} p_anyType=${3/#$jMIN/$jMINX} p_functionName=${4/#$jMIN/$jMINX} p_exception=${5/#$jMIN/$jMINX}
+    local -i l_specialMessage=0 l_anyType=0 l_functionName=0 l_exception=0 l_className=0 l_clazz=0 l_message=0 l_e=0
+    (( l_specialMessage = p_specialMessage ))
+    (( l_anyType = p_anyType ))
+    (( l_functionName = p_functionName ))
+    (( l_exception = p_exception ))
+    while true; do
+        (( l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0()) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_clazz = jr_classNameOf(l_anyType) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        if (( jt(jb((jm_getName_0(l_clazz) != 0))) )); then
+            (( l_className = jm_getName_0(l_clazz) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        fi
+        (( l_message = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        if (( jt(jb((l_exception != 0))) )); then
+            (( jm_log_3__hUSO(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        else
+            (( jm_log_2__hUS(LogUtil__uget_logger(this), Level__sget_INFO(), l_message) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        fi
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M LogUtil__m_put_4__pSOSO 5 5
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_ac92a2f7dce787e0=(76 111 103 85 116 105 108)
+typeset -ga jls_36b8e535286dd6bc=(76 111 103 103 105 110 32 73 110 105 116 105 97 108 105 122 101 100)
+typeset -ga jls_a089df1990628c84=(105 110 105 116 40 41)
+

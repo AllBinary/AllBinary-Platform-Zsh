@@ -1,0 +1,365 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.compound
+# jclass SimultaneousCompoundRotationAnimation extends RotationAnimation
+# jfield SimultaneousCompoundRotationAnimation animationInterfaceArray
+typeset -gi SimultaneousCompoundRotationAnimation__sinit=0
+SimultaneousCompoundRotationAnimation__clinit() {
+    if (( (SimultaneousCompoundRotationAnimation__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( SimultaneousCompoundRotationAnimation__sinit = 1 ))
+    (( RotationAnimation__clinit() ))
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__clinit 0 0
+SimultaneousCompoundRotationAnimation__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__initFields 1 1
+SimultaneousCompoundRotationAnimation__init_2() {
+    local -i this=${1/#$jMIN/$jMINX} p_animationInterfaceArray=${2/#$jMIN/$jMINX} p_animationBehavior=${3/#$jMIN/$jMINX}
+    local -i l_animationInterfaceArray=0 l_animationBehavior=0
+    (( l_animationInterfaceArray = p_animationInterfaceArray ))
+    (( l_animationBehavior = p_animationBehavior ))
+    (( RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), l_animationBehavior) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( SimultaneousCompoundRotationAnimation__initFields(this) ))
+    (( SimultaneousCompoundRotationAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__init_2 3 3
+SimultaneousCompoundRotationAnimation__new_2() {
+    local -i p_animationInterfaceArray=${1/#$jMIN/$jMINX} p_animationBehavior=${2/#$jMIN/$jMINX}
+    local -i this=0
+    (( SimultaneousCompoundRotationAnimation__clinit() ))
+    (( this = jnew(jcid_SimultaneousCompoundRotationAnimation, jsize_SimultaneousCompoundRotationAnimation) ))
+    (( SimultaneousCompoundRotationAnimation__init_2(this, p_animationInterfaceArray, p_animationBehavior) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__new_2 2 2
+SimultaneousCompoundRotationAnimation__m_setFrame_1__pI() {
+    local -i this=${1/#$jMIN/$jMINX} p_frameIndex=${2/#$jMIN/$jMINX}
+    local -i l_frameIndex=0 l_index=0 jfirst_N69077=0
+    (( l_frameIndex = p_frameIndex ))
+    (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N69077 = 1 ))
+    while true; do
+        (( jfirst_N69077 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_setFrame_1__hI(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_frameIndex) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_setFrame_1__pI 2 2
+SimultaneousCompoundRotationAnimation__m_getFrame_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( jm_getFrame_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), 0)) )); return
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_getFrame_0 1 1
+SimultaneousCompoundRotationAnimation__m_getAnimationSize_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( jm_getAnimationSize_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), 0)) )); return
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_getAnimationSize_0 1 1
+SimultaneousCompoundRotationAnimation__m_getSize_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( jm_getSize_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), 0)) )); return
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_getSize_0 1 1
+SimultaneousCompoundRotationAnimation__m_previousFrame_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_index=0 jfirst_N69471=0
+    (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N69471 = 1 ))
+    while true; do
+        (( jfirst_N69471 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_previousFrame_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_previousFrame_0 1 1
+SimultaneousCompoundRotationAnimation__m_nextFrame_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_index=0 jfirst_N69616=0
+    (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N69616 = 1 ))
+    while true; do
+        (( jfirst_N69616 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_nextFrame_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_nextFrame_0 1 1
+SimultaneousCompoundRotationAnimation__m_previousRotation_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_index=0 jfirst_N69772=0
+    (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N69772 = 1 ))
+    while true; do
+        (( jfirst_N69772 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_previousRotation_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_previousRotation_0 1 1
+SimultaneousCompoundRotationAnimation__m_nextRotation_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_index=0 jfirst_N69917=0
+    (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N69917 = 1 ))
+    while true; do
+        (( jfirst_N69917 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_nextRotation_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_nextRotation_0 1 1
+SimultaneousCompoundRotationAnimation__m_setSequence_1__pA() {
+    local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
+    local -i l_sequence=0
+    (( l_sequence = p_sequence ))
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_setSequence_1__pA 2 2
+SimultaneousCompoundRotationAnimation__m_getSequence_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( PrimitiveIntUtil__s_getArrayInstance_0() )); return
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_getSequence_0 1 1
+SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII() {
+    local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
+    local -i l_graphics=0 l_x=0 l_y=0 l_index=0 jfirst_N70184=0
+    (( l_graphics = p_graphics ))
+    (( l_x = p_x ))
+    (( l_y = p_y ))
+    (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N70184 = 1 ))
+    while true; do
+        (( jfirst_N70184 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII 4 4
+SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII() {
+    local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
+    local -i l_graphics=0 l_x=0 l_y=0 l_z=0 l_index=0 jfirst_N70423=0
+    (( l_graphics = p_graphics ))
+    (( l_x = p_x ))
+    (( l_y = p_y ))
+    (( l_z = p_z ))
+    (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N70423 = 1 ))
+    while true; do
+        (( jfirst_N70423 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII 5 5
+SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX}
+    local -i l_direction=0 l_index=0 jfirst_N70690=0
+    (( l_direction = p_direction ))
+    (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N70690 = 1 ))
+    while true; do
+        (( jfirst_N70690 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_setFrameByDirection_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO 2 2
+SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
+    local -i l_angle=0 l_index=0 jfirst_N70873=0
+    (( l_angle = p_angle ))
+    (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N70873 = 1 ))
+    while true; do
+        (( jfirst_N70873 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_setFrameToAngle_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO 2 2
+SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_newAngle=${2/#$jMIN/$jMINX}
+    local -i l_newAngle=0
+    (( l_newAngle = p_newAngle ))
+    (( jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO 2 2
+SimultaneousCompoundRotationAnimation__m_adjustFrame_1__pI() {
+    local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
+    local -i l_angle=0 l_index=0 jfirst_N71153=0
+    (( l_angle = p_angle ))
+    (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N71153 = 1 ))
+    while true; do
+        (( jfirst_N71153 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_adjustFrame_1__hI(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_adjustFrame_1__pI 2 2
+SimultaneousCompoundRotationAnimation__m_getAngleInfoP_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( jm_getAngleInfoP_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), 0)) )); return
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_getAngleInfoP_0 1 1
+SimultaneousCompoundRotationAnimation__m_getAnimationInterfaceArray_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this) )); return
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_getAnimationInterfaceArray_0 1 1
+SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA() {
+    local -i this=${1/#$jMIN/$jMINX} p_animationInterfaceArray=${2/#$jMIN/$jMINX}
+    local -i l_animationInterfaceArray=0
+    (( l_animationInterfaceArray = p_animationInterfaceArray ))
+    (( SimultaneousCompoundRotationAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA 2 2
+SimultaneousCompoundRotationAnimation__m_set_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
+    local -i l_gl=0 l_index=0 jfirst_N71547=0
+    (( l_gl = p_gl ))
+    (( l_index = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
+    (( jfirst_N71547 = 1 ))
+    while true; do
+        (( jfirst_N71547 = 0 ))
+        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            break
+        fi
+        (( jm_set_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M SimultaneousCompoundRotationAnimation__m_set_1__pO 2 2
+

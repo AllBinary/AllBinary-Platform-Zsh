@@ -1,0 +1,129 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass FileStreamFactory extends Object
+# jfield FileStreamFactory context
+typeset -gi FileStreamFactory__sinit=0
+typeset -gi FileStreamFactory__sv_SINGLETON=0
+FileStreamFactory__sget_SINGLETON() {
+    (( FileStreamFactory__clinit() ))
+    (( FileStreamFactory__sv_SINGLETON )); return
+}
+functions -M FileStreamFactory__sget_SINGLETON 0 0
+FileStreamFactory__sset_SINGLETON() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( FileStreamFactory__clinit() ))
+    (( FileStreamFactory__sv_SINGLETON = v ))
+    (( v )); return
+}
+functions -M FileStreamFactory__sset_SINGLETON 1 1
+FileStreamFactory__clinit() {
+    if (( (FileStreamFactory__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( FileStreamFactory__sinit = 1 ))
+    (( Object__clinit() ))
+    (( FileStreamFactory__sv_SINGLETON = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
+    (( 0 )); return
+}
+functions -M FileStreamFactory__clinit 0 0
+FileStreamFactory__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M FileStreamFactory__initFields 1 1
+FileStreamFactory__s_getInstance_0() {
+    (( FileStreamFactory__clinit() ))
+    if (( jt(jb((FileStreamFactory__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+        (( FileStreamFactory__sset_SINGLETON(FileStreamFactory__new_1(jm_getContext_0(ResourceUtil__s_getInstance_0()))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    fi
+    (( FileStreamFactory__sget_SINGLETON() )); return
+    (( 0 )); return
+}
+functions -M FileStreamFactory__s_getInstance_0 0 0
+FileStreamFactory__init_1() {
+    local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
+    local -i l_context=0
+    (( l_context = p_context ))
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( FileStreamFactory__initFields(this) ))
+    (( FileStreamFactory__uset_context(this, l_context) ))
+    (( 0 )); return
+}
+functions -M FileStreamFactory__init_1 2 2
+FileStreamFactory__new_1() {
+    local -i p_context=${1/#$jMIN/$jMINX}
+    local -i this=0
+    (( FileStreamFactory__clinit() ))
+    (( this = jnew(jcid_FileStreamFactory, jsize_FileStreamFactory) ))
+    (( FileStreamFactory__init_1(this, p_context) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M FileStreamFactory__new_1 1 1
+FileStreamFactory__m_getFileInputStreamInstance_2__pSS() {
+    local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX} p_fileName=${3/#$jMIN/$jMINX}
+    local -i l_path=0 l_fileName=0
+    (( l_path = p_path ))
+    (( l_fileName = p_fileName ))
+    (( AbFileInputStream__new_1(jm_openFileInput_1__hS(jm_getContext_0(this), l_fileName)) )); return
+    (( 0 )); return
+}
+functions -M FileStreamFactory__m_getFileInputStreamInstance_2__pSS 3 3
+FileStreamFactory__m_getFileOutputStreamInstance_2__pSS() {
+    local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX} p_fileName=${3/#$jMIN/$jMINX}
+    local -i l_path=0 l_fileName=0 l_context=0
+    (( l_path = p_path ))
+    (( l_fileName = p_fileName ))
+    (( l_context = jm_getContext_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_deleteFile_1__hS(l_context, l_fileName) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( AbFileOutputStream__new_1(jm_openFileOutput_2__hSI(l_context, l_fileName, 0)) )); return
+    (( 0 )); return
+}
+functions -M FileStreamFactory__m_getFileOutputStreamInstance_2__pSS 3 3
+FileStreamFactory__m_delete_2__pSS() {
+    local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX} p_fileName=${3/#$jMIN/$jMINX}
+    local -i l_path=0 l_fileName=0
+    (( l_path = p_path ))
+    (( l_fileName = p_fileName ))
+    (( jm_deleteFile_1__hS(jm_getContext_0(this), l_fileName) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M FileStreamFactory__m_delete_2__pSS 3 3
+FileStreamFactory__m_getContext_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( FileStreamFactory__uget_context(this) )); return
+    (( 0 )); return
+}
+functions -M FileStreamFactory__m_getContext_0 1 1
+

@@ -1,0 +1,199 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.event
+# jclass DownKeyEventHandler extends DownKeyEventHandlerBase
+# jfield DownKeyEventHandler playerInputIdFactory
+typeset -gi DownKeyEventHandler__sinit=0
+typeset -gi DownKeyEventHandler__sv_instance=0
+DownKeyEventHandler__sget_instance() {
+    (( DownKeyEventHandler__clinit() ))
+    (( DownKeyEventHandler__sv_instance )); return
+}
+functions -M DownKeyEventHandler__sget_instance 0 0
+DownKeyEventHandler__sset_instance() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( DownKeyEventHandler__clinit() ))
+    (( DownKeyEventHandler__sv_instance = v ))
+    (( v )); return
+}
+functions -M DownKeyEventHandler__sset_instance 1 1
+typeset -gi DownKeyEventHandler__sv_instanceArray=0
+DownKeyEventHandler__sget_instanceArray() {
+    (( DownKeyEventHandler__clinit() ))
+    (( DownKeyEventHandler__sv_instanceArray )); return
+}
+functions -M DownKeyEventHandler__sget_instanceArray 0 0
+DownKeyEventHandler__sset_instanceArray() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( DownKeyEventHandler__clinit() ))
+    (( DownKeyEventHandler__sv_instanceArray = v ))
+    (( v )); return
+}
+functions -M DownKeyEventHandler__sset_instanceArray 1 1
+DownKeyEventHandler__clinit() {
+    if (( (DownKeyEventHandler__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( DownKeyEventHandler__sinit = 1 ))
+    (( DownKeyEventHandlerBase__clinit() ))
+    (( DownKeyEventHandler__sv_instance = DownKeyEventHandler__new_0() ))
+    (( DownKeyEventHandler__sv_instanceArray = jr_arrayOfN(6, DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0()) ))
+    (( 0 )); return
+}
+functions -M DownKeyEventHandler__clinit 0 0
+DownKeyEventHandler__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( DownKeyEventHandler__uset_playerInputIdFactory(this, LocalPlayerInputIdFactory__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M DownKeyEventHandler__initFields 1 1
+DownKeyEventHandler__s_getInstance_0() {
+    (( DownKeyEventHandler__clinit() ))
+    (( DownKeyEventHandler__sget_instance() )); return
+    (( 0 )); return
+}
+functions -M DownKeyEventHandler__s_getInstance_0 0 0
+DownKeyEventHandler__m_getInstanceForDevice_1__pI() {
+    local -i this=${1/#$jMIN/$jMINX} p_deviceId=${2/#$jMIN/$jMINX}
+    local -i l_deviceId=0 l_playerInputId=0
+    (( l_deviceId = p_deviceId ))
+    (( l_playerInputId = jm_getPlayerForDevice_1__hI(DownKeyEventHandler__uget_playerInputIdFactory(this), l_deviceId) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jr_aget(DownKeyEventHandler__sget_instanceArray(), l_playerInputId) )); return
+    (( 0 )); return
+}
+functions -M DownKeyEventHandler__m_getInstanceForDevice_1__pI 2 2
+DownKeyEventHandler__m_getInstanceForPlayer_1__pI() {
+    local -i this=${1/#$jMIN/$jMINX} p_playerInputId=${2/#$jMIN/$jMINX}
+    local -i l_playerInputId=0
+    (( l_playerInputId = p_playerInputId ))
+    (( jr_aget(DownKeyEventHandler__sget_instanceArray(), l_playerInputId) )); return
+    (( 0 )); return
+}
+functions -M DownKeyEventHandler__m_getInstanceForPlayer_1__pI 2 2
+DownKeyEventHandler__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( DownKeyEventHandlerBase__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( DownKeyEventHandler__initFields(this) ))
+    (( 0 )); return
+}
+functions -M DownKeyEventHandler__init_0 1 1
+DownKeyEventHandler__new_0() {
+    local -i this=0
+    (( DownKeyEventHandler__clinit() ))
+    (( this = jnew(jcid_DownKeyEventHandler, jsize_DownKeyEventHandler) ))
+    (( DownKeyEventHandler__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M DownKeyEventHandler__new_0 0 0
+DownKeyEventHandler__m_removeAllListeners_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_index=0 jfirst_N67451=0
+    (( DownKeyEventHandlerBase__m_removeAllListeners_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1)) ))
+    (( jfirst_N67451 = 1 ))
+    while true; do
+        if (( (!jfirst_N67451) )); then
+            (( l_index = ji((l_index - 1)) ))
+        fi
+        (( jfirst_N67451 = 0 ))
+        if (( (!jt(jb((l_index >= 0)))) )); then
+            break
+        fi
+        (( jm_removeAllListeners_0(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M DownKeyEventHandler__m_removeAllListeners_0 1 1
+DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
+    local -i l_eventListenerInterface=0 l_index=0 jfirst_N67652=0
+    (( l_eventListenerInterface = p_eventListenerInterface ))
+    (( DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1)) ))
+    (( jfirst_N67652 = 1 ))
+    while true; do
+        if (( (!jfirst_N67652) )); then
+            (( l_index = ji((l_index - 1)) ))
+        fi
+        (( jfirst_N67652 = 0 ))
+        if (( (!jt(jb((l_index >= 0)))) )); then
+            break
+        fi
+        (( jm_removeListenerSingleThreaded_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO 2 2
+DownKeyEventHandler__m_removeListener_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
+    local -i l_eventListenerInterface=0 l_index=0 jfirst_N67884=0
+    (( l_eventListenerInterface = p_eventListenerInterface ))
+    (( DownKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1)) ))
+    (( jfirst_N67884 = 1 ))
+    while true; do
+        if (( (!jfirst_N67884) )); then
+            (( l_index = ji((l_index - 1)) ))
+        fi
+        (( jfirst_N67884 = 0 ))
+        if (( (!jt(jb((l_index >= 0)))) )); then
+            break
+        fi
+        (( jm_removeListener_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M DownKeyEventHandler__m_removeListener_1__pO 2 2
+

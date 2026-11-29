@@ -1,0 +1,45 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>TouchInputLibraryPZsh</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>TouchInputLibraryPZsh</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <module>../TouchButtonBaseJavaLibraryZshM</module>
+        <module>../TouchButtonMappingJavaLibraryZshM</module>
+        <module>../NoTouchButtonJavaLibraryZshM</module>
+        <module>../TouchScreenJavaLibraryZshM</module>
+        <module>../TouchButtonJavaLibraryZshM</module>
+        
+        <!-- Not really required here -->
+        <module>../platform/me/TouchScreenJ2MENoneJavaLibraryZshM</module>
+        <module>../platform/me/TouchScreenJ2MEJavaLibraryZshM</module>
+        
+        <module>../platform/me/TouchJ2MEJavaLibraryZshM</module>
+        
+    </modules>
+
+</project>
+

@@ -1,0 +1,76 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics
+# jclass OpenGLBitmap extends PlatformBitmapBase
+# jfield OpenGLBitmap bitmap
+typeset -gi OpenGLBitmap__sinit=0
+OpenGLBitmap__clinit() {
+    if (( (OpenGLBitmap__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( OpenGLBitmap__sinit = 1 ))
+    (( PlatformBitmapBase__clinit() ))
+    (( 0 )); return
+}
+functions -M OpenGLBitmap__clinit 0 0
+OpenGLBitmap__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M OpenGLBitmap__initFields 1 1
+OpenGLBitmap__init_1() {
+    local -i this=${1/#$jMIN/$jMINX} p_bitmap=${2/#$jMIN/$jMINX}
+    local -i l_bitmap=0
+    (( l_bitmap = p_bitmap ))
+    (( PlatformBitmapBase__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( OpenGLBitmap__initFields(this) ))
+    (( OpenGLBitmap__uset_bitmap(this, l_bitmap) ))
+    (( 0 )); return
+}
+functions -M OpenGLBitmap__init_1 2 2
+OpenGLBitmap__new_1() {
+    local -i p_bitmap=${1/#$jMIN/$jMINX}
+    local -i this=0
+    (( OpenGLBitmap__clinit() ))
+    (( this = jnew(jcid_OpenGLBitmap, jsize_OpenGLBitmap) ))
+    (( OpenGLBitmap__init_1(this, p_bitmap) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M OpenGLBitmap__new_1 1 1
+OpenGLBitmap__m_getPixels_7__pAIIIIII() {
+    local -i this=${1/#$jMIN/$jMINX} p_pixels=${2/#$jMIN/$jMINX} p_offset=${3/#$jMIN/$jMINX} p_stride=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX} p_width=${7/#$jMIN/$jMINX} p_height=${8/#$jMIN/$jMINX}
+    local -i l_pixels=0 l_offset=0 l_stride=0 l_x=0 l_y=0 l_width=0 l_height=0
+    (( l_pixels = p_pixels ))
+    (( l_offset = p_offset ))
+    (( l_stride = p_stride ))
+    (( l_x = p_x ))
+    (( l_y = p_y ))
+    (( l_width = p_width ))
+    (( l_height = p_height ))
+    (( 0 )); return
+}
+functions -M OpenGLBitmap__m_getPixels_7__pAIIIIII 8 8
+OpenGLBitmap__m_setPixels_7__pAIIIIII() {
+    local -i this=${1/#$jMIN/$jMINX} p_pixels=${2/#$jMIN/$jMINX} p_offset=${3/#$jMIN/$jMINX} p_stride=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX} p_width=${7/#$jMIN/$jMINX} p_height=${8/#$jMIN/$jMINX}
+    local -i l_pixels=0 l_offset=0 l_stride=0 l_x=0 l_y=0 l_width=0 l_height=0
+    (( l_pixels = p_pixels ))
+    (( l_offset = p_offset ))
+    (( l_stride = p_stride ))
+    (( l_x = p_x ))
+    (( l_y = p_y ))
+    (( l_width = p_width ))
+    (( l_height = p_height ))
+    (( 0 )); return
+}
+functions -M OpenGLBitmap__m_setPixels_7__pAIIIIII 8 8
+OpenGLBitmap__m_recycle_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M OpenGLBitmap__m_recycle_0 1 1
+

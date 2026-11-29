@@ -1,0 +1,94 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront
+# jclass StoreFrontFactory extends Object
+typeset -gi StoreFrontFactory__sinit=0
+StoreFrontFactory__clinit() {
+    if (( (StoreFrontFactory__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( StoreFrontFactory__sinit = 1 ))
+    (( Object__clinit() ))
+    (( 0 )); return
+}
+functions -M StoreFrontFactory__clinit 0 0
+StoreFrontFactory__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M StoreFrontFactory__initFields 1 1
+StoreFrontFactory__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( StoreFrontFactory__initFields(this) ))
+    (( 0 )); return
+}
+functions -M StoreFrontFactory__init_0 1 1
+StoreFrontFactory__new_0() {
+    local -i this=0
+    (( StoreFrontFactory__clinit() ))
+    (( this = jnew(jcid_StoreFrontFactory, jsize_StoreFrontFactory) ))
+    (( StoreFrontFactory__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M StoreFrontFactory__new_0 0 0
+StoreFrontFactory__s_getInstance_1__pS() {
+    local -i p_storeName=${1/#$jMIN/$jMINX}
+    local -i l_storeName=0 l_logUtil=0 l_storeFronts=0 l_e=0 l_commonStrings=0
+    (( StoreFrontFactory__clinit() ))
+    (( l_storeName = p_storeName ))
+    (( l_logUtil = LogUtil__s_getInstance_0() ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    while true; do
+        (( l_storeFronts = jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jm_getStoreFrontInterface_1__hS(l_storeFronts, l_storeName) )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        (( l_commonStrings = CommonStrings__s_getInstance_0() ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_61ae78c1d503d139)), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        (( 0 )); return
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M StoreFrontFactory__s_getInstance_1__pS 1 1
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_61ae78c1d503d139=(83 116 111 114 101 70 114 111 110 116 70 97 99 116 111 114 121)
+

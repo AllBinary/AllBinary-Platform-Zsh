@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPZsh</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPZsh</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibraryZshM</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibraryZshM</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibraryZshM</module>
+
+        <module>../../graphics/VectorJavaLibraryZshM</module>
+
+        <module>../../graphics/BoundsJavaLibraryZshM</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibraryZshM</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibraryZshM</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibraryZshM</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryZshM</module>
+
+        <!--
+        ../../
+        <module>../../../../../workzsh/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibraryZshM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../workzsh/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibraryZshM</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibraryZshM</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibraryZshM</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibraryZshM</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibraryZshM</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibraryZshM</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../workzsh/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryZshM</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibraryZshM</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibraryZshM</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibraryZshM</module>
+
+    </modules>
+
+</project>
+

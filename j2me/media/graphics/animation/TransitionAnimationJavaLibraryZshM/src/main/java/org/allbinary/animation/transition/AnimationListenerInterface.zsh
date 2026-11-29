@@ -1,0 +1,30 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.transition
+# jinterface AnimationListenerInterface
+# jabstract AnimationListenerInterface onPlatformAnimationStart_0
+# jabstract AnimationListenerInterface onPlatformAnimationEnd_0
+# jabstract AnimationListenerInterface onPlatformAnimationRepeat_0
+typeset -gi AnimationListenerInterface__sinit=0
+AnimationListenerInterface__clinit() {
+    if (( (AnimationListenerInterface__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( AnimationListenerInterface__sinit = 1 ))
+    (( 0 )); return
+}
+functions -M AnimationListenerInterface__clinit 0 0
+

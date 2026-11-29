@@ -1,0 +1,80 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass GameInputLayerProcessor extends LayerProcessor
+typeset -gi GameInputLayerProcessor__sinit=0
+GameInputLayerProcessor__clinit() {
+    if (( (GameInputLayerProcessor__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( GameInputLayerProcessor__sinit = 1 ))
+    (( LayerProcessor__clinit() ))
+    (( 0 )); return
+}
+functions -M GameInputLayerProcessor__clinit 0 0
+GameInputLayerProcessor__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M GameInputLayerProcessor__initFields 1 1
+GameInputLayerProcessor__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( LayerProcessor__init_1(this, GameInputLayerManager__new_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( GameInputLayerProcessor__initFields(this) ))
+    (( 0 )); return
+}
+functions -M GameInputLayerProcessor__init_0 1 1
+GameInputLayerProcessor__new_0() {
+    local -i this=0
+    (( GameInputLayerProcessor__clinit() ))
+    (( this = jnew(jcid_GameInputLayerProcessor, jsize_GameInputLayerProcessor) ))
+    (( GameInputLayerProcessor__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M GameInputLayerProcessor__new_0 0 0
+GameInputLayerProcessor__m_processAt_3__pOOI() {
+    local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX} p_layerInterface=${3/#$jMIN/$jMINX} p_index=${4/#$jMIN/$jMINX}
+    local -i l_allBinaryLayerManager=0 l_layerInterface=0 l_index=0 l_gameInputInterface=0
+    (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
+    (( l_layerInterface = p_layerInterface ))
+    (( l_index = p_index ))
+    (( l_gameInputInterface = l_layerInterface ))
+    (( jm_processInput_1__hO(l_gameInputInterface, l_allBinaryLayerManager) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M GameInputLayerProcessor__m_processAt_3__pOOI 4 4
+GameInputLayerProcessor__m_isProcessorLayer_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
+    local -i l_layerInterface=0
+    (( l_layerInterface = p_layerInterface ))
+    if (( jt(jm_implmentsGameInputInterface_0(l_layerInterface)) )); then
+        (( 1 )); return
+    else
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M GameInputLayerProcessor__m_isProcessorLayer_1__pO 2 2
+

@@ -1,0 +1,119 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary
+# jclass TsUtil extends Object
+typeset -gi TsUtil__sinit=0
+typeset -gi TsUtil__sv_instance=0
+TsUtil__sget_instance() {
+    (( TsUtil__clinit() ))
+    (( TsUtil__sv_instance )); return
+}
+functions -M TsUtil__sget_instance 0 0
+TsUtil__sset_instance() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( TsUtil__clinit() ))
+    (( TsUtil__sv_instance = v ))
+    (( v )); return
+}
+functions -M TsUtil__sset_instance 1 1
+TsUtil__clinit() {
+    if (( (TsUtil__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( TsUtil__sinit = 1 ))
+    (( Object__clinit() ))
+    (( TsUtil__sv_instance = TsUtil__new_0() ))
+    (( 0 )); return
+}
+functions -M TsUtil__clinit 0 0
+TsUtil__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M TsUtil__initFields 1 1
+TsUtil__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( TsUtil__initFields(this) )); return
+}
+functions -M TsUtil__init_0 1 1
+TsUtil__new_0() {
+    local -i this=0
+    (( TsUtil__clinit() ))
+    (( this = jnew(jcid_TsUtil, jsize_TsUtil) ))
+    (( TsUtil__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M TsUtil__new_0 0 0
+TsUtil__s_getInstance_0() {
+    (( TsUtil__clinit() ))
+    (( TsUtil__sget_instance() )); return
+    (( 0 )); return
+}
+functions -M TsUtil__s_getInstance_0 0 0
+TsUtil__m_longBitsToDouble_1__pL() {
+    local -i this=${1/#$jMIN/$jMINX} p_bits=${2/#$jMIN/$jMINX}
+    local -i l_bits=0
+    (( l_bits = p_bits ))
+    (( Double__s_longBitsToDouble_1__hL(l_bits) )); return
+    (( 0 )); return
+}
+functions -M TsUtil__m_longBitsToDouble_1__pL 2 2
+TsUtil__m_intBitsToFloat_1__pI() {
+    local -i this=${1/#$jMIN/$jMINX} p_bits=${2/#$jMIN/$jMINX}
+    local -i l_bits=0
+    (( l_bits = p_bits ))
+    (( Float__s_intBitsToFloat_1__hI(l_bits) )); return
+    (( 0 )); return
+}
+functions -M TsUtil__m_intBitsToFloat_1__pI 2 2
+TsUtil__m_hashCode_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
+    local -i l_anyType=0
+    (( l_anyType = p_anyType ))
+    (( jm_hashCode_0(l_anyType) )); return
+    (( 0 )); return
+}
+functions -M TsUtil__m_hashCode_1__pO 2 2
+TsUtil__m_waitFor_2__pOL() {
+    local -i this=${1/#$jMIN/$jMINX} p_any=${2/#$jMIN/$jMINX} p_timeoutMillis=${3/#$jMIN/$jMINX}
+    local -i l_any=0 l_timeoutMillis=0 l_anyType=0
+    (( l_any = p_any ))
+    (( l_timeoutMillis = p_timeoutMillis ))
+    (( l_anyType = l_any ))
+    (( jm_wait_1__hL(l_anyType, l_timeoutMillis) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M TsUtil__m_waitFor_2__pOL 3 3
+TsUtil__m_compareTo_2__pSS() {
+    local -i this=${1/#$jMIN/$jMINX} p_a=${2/#$jMIN/$jMINX} p_b=${3/#$jMIN/$jMINX}
+    local -i l_a=0 l_b=0
+    (( l_a = p_a ))
+    (( l_b = p_b ))
+    (( jm_compareTo_1__hS(l_a, l_b) )); return
+    (( 0 )); return
+}
+functions -M TsUtil__m_compareTo_2__pSS 3 3
+

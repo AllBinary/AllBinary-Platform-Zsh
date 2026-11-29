@@ -1,0 +1,159 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.storefront
+# jclass UpdateValidationStoreFrontView extends StoreFrontComponent implements ValidationComponentInterface
+# jfield UpdateValidationStoreFrontView logUtil
+typeset -gi UpdateValidationStoreFrontView__sinit=0
+UpdateValidationStoreFrontView__clinit() {
+    if (( (UpdateValidationStoreFrontView__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( UpdateValidationStoreFrontView__sinit = 1 ))
+    (( StoreFrontComponent__clinit() ))
+    (( 0 )); return
+}
+functions -M UpdateValidationStoreFrontView__clinit 0 0
+UpdateValidationStoreFrontView__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( UpdateValidationStoreFrontView__uset_logUtil(this, LogUtil__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M UpdateValidationStoreFrontView__initFields 1 1
+UpdateValidationStoreFrontView__init_1() {
+    local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX}
+    local -i l_transformInfoInterface=0
+    (( l_transformInfoInterface = p_transformInfoInterface ))
+    (( StoreFrontComponent__init_1(this, l_transformInfoInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( UpdateValidationStoreFrontView__initFields(this) ))
+    (( 0 )); return
+}
+functions -M UpdateValidationStoreFrontView__init_1 2 2
+UpdateValidationStoreFrontView__new_1() {
+    local -i p_transformInfoInterface=${1/#$jMIN/$jMINX}
+    local -i this=0
+    (( UpdateValidationStoreFrontView__clinit() ))
+    (( this = jnew(jcid_UpdateValidationStoreFrontView, jsize_UpdateValidationStoreFrontView) ))
+    (( UpdateValidationStoreFrontView__init_1(this, p_transformInfoInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M UpdateValidationStoreFrontView__new_1 1 1
+UpdateValidationStoreFrontView__m_isValid_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_valid=0 l_e=0
+    while true; do
+        (( l_valid = 1 ))
+        if (( jt(jb((jm_isValid_0(UpdateValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0))) )); then
+            (( l_valid = 0 ))
+        fi
+        if (( jt(jb((StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(UpdateValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0))) )); then
+            (( l_valid = 0 ))
+        fi
+        (( l_valid )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( jm_put_4__hSOSU(UpdateValidationStoreFrontView__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(UpdateValidationStoreFrontView__uget_commonStrings(this)), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        (( 0 )); return
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M UpdateValidationStoreFrontView__m_isValid_0 1 1
+UpdateValidationStoreFrontView__m_validationInfo_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_stringBuffer=0 l_e=0
+    while true; do
+        (( l_stringBuffer = StringMaker__new_0() ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        if (( jt(jb((jm_isValid_0(UpdateValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0))) )); then
+            (( jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(UpdateValidationStoreFrontView__uget_newStoreFrontInterface(this))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        fi
+        if (( jt(jb((StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(UpdateValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0))) )); then
+            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_d158028773a39924))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        fi
+        (( jm_toString_0(l_stringBuffer) )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( jm_put_4__hSOSU(UpdateValidationStoreFrontView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        (( jr_str(jr_lit(jls_131cb1af1cee80be)) )); return
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M UpdateValidationStoreFrontView__m_validationInfo_0 1 1
+UpdateValidationStoreFrontView__m_toValidationInfoDoc_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+    (( 0 )); return
+}
+functions -M UpdateValidationStoreFrontView__m_toValidationInfoDoc_0 1 1
+UpdateValidationStoreFrontView__m_toValidationInfoNode_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
+    local -i l_document=0
+    (( l_document = p_document ))
+    (( 0 )); return
+    (( 0 )); return
+}
+functions -M UpdateValidationStoreFrontView__m_toValidationInfoNode_1__pO 2 2
+UpdateValidationStoreFrontView__m_getTransformInfoInterface_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( StoreFrontComponent__m_getTransformInfoInterface_0(this) )); return
+    (( 0 )); return
+}
+functions -M UpdateValidationStoreFrontView__m_getTransformInfoInterface_0 1 1
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_c123a8d84bcd477d=(70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101 32 102 111 114 109)
+typeset -ga jls_d158028773a39924=(83 116 111 114 101 32 100 111 101 115 32 110 111 116 32 101 120 105 115 116 60 98 114 62)
+typeset -ga jls_58b2ebb80fbccc5a=(70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 101 114 114 111 114 32 105 110 102 111)
+typeset -ga jls_1b8ca7cb41b8f223=(118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41)
+typeset -ga jls_131cb1af1cee80be=(69 114 114 111 114 32 86 97 108 105 100 97 116 105 110 103 32 70 111 114 109)
+

@@ -1,0 +1,67 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.physics.velocity
+# jclass NoDragVelocityBehavior extends VelocityBehaviorBase
+typeset -gi NoDragVelocityBehavior__sinit=0
+typeset -gi NoDragVelocityBehavior__sv_instance=0
+NoDragVelocityBehavior__sget_instance() {
+    (( NoDragVelocityBehavior__clinit() ))
+    (( NoDragVelocityBehavior__sv_instance )); return
+}
+functions -M NoDragVelocityBehavior__sget_instance 0 0
+NoDragVelocityBehavior__sset_instance() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( NoDragVelocityBehavior__clinit() ))
+    (( NoDragVelocityBehavior__sv_instance = v ))
+    (( v )); return
+}
+functions -M NoDragVelocityBehavior__sset_instance 1 1
+NoDragVelocityBehavior__clinit() {
+    if (( (NoDragVelocityBehavior__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( NoDragVelocityBehavior__sinit = 1 ))
+    (( VelocityBehaviorBase__clinit() ))
+    (( NoDragVelocityBehavior__sv_instance = NoDragVelocityBehavior__new_0() ))
+    (( 0 )); return
+}
+functions -M NoDragVelocityBehavior__clinit 0 0
+NoDragVelocityBehavior__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M NoDragVelocityBehavior__initFields 1 1
+NoDragVelocityBehavior__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( VelocityBehaviorBase__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( NoDragVelocityBehavior__initFields(this) )); return
+}
+functions -M NoDragVelocityBehavior__init_0 1 1
+NoDragVelocityBehavior__new_0() {
+    local -i this=0
+    (( NoDragVelocityBehavior__clinit() ))
+    (( this = jnew(jcid_NoDragVelocityBehavior, jsize_NoDragVelocityBehavior) ))
+    (( NoDragVelocityBehavior__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M NoDragVelocityBehavior__new_0 0 0
+

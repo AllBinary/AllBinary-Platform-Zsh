@@ -1,0 +1,269 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image
+# jclass ImageCache extends ImageCacheBase
+# jfield ImageCache commonStrings systemWrapper tsUtil
+typeset -gi ImageCache__sinit=0
+typeset -gi ImageCache__sv_NULL_IMAGE_CACHE=0
+ImageCache__sget_NULL_IMAGE_CACHE() {
+    (( ImageCache__clinit() ))
+    (( ImageCache__sv_NULL_IMAGE_CACHE )); return
+}
+functions -M ImageCache__sget_NULL_IMAGE_CACHE 0 0
+ImageCache__sset_NULL_IMAGE_CACHE() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( ImageCache__clinit() ))
+    (( ImageCache__sv_NULL_IMAGE_CACHE = v ))
+    (( v )); return
+}
+functions -M ImageCache__sset_NULL_IMAGE_CACHE 1 1
+ImageCache__clinit() {
+    if (( (ImageCache__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( ImageCache__sinit = 1 ))
+    (( ImageCacheBase__clinit() ))
+    (( ImageCache__sv_NULL_IMAGE_CACHE = ImageCache__new_0() ))
+    (( 0 )); return
+}
+functions -M ImageCache__clinit 0 0
+ImageCache__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ImageCache__uset_commonStrings(this, CommonStrings__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( ImageCache__uset_systemWrapper(this, ABSystemWrapper__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( ImageCache__uset_tsUtil(this, TsUtil__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M ImageCache__initFields 1 1
+ImageCache__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( ImageCacheBase__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( ImageCache__initFields(this) ))
+    (( 0 )); return
+}
+functions -M ImageCache__init_0 1 1
+ImageCache__new_0() {
+    local -i this=0
+    (( ImageCache__clinit() ))
+    (( this = jnew(jcid_ImageCache, jsize_ImageCache) ))
+    (( ImageCache__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M ImageCache__new_0 0 0
+ImageCache__m_addListener_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_renderer=${2/#$jMIN/$jMINX}
+    local -i l_renderer=0
+    (( l_renderer = p_renderer ))
+    (( 0 )); return
+}
+functions -M ImageCache__m_addListener_1__pO 2 2
+ImageCache__m_getIndex_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
+    local -i l_key=0 l_gdResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N75324=0
+    (( l_key = p_key ))
+    (( l_gdResources = GDResources__s_getInstance_0() ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( l_resourceStringArray = jgetf_resourceStringArray(l_gdResources) ))
+    (( l_size = jr_alen(l_resourceStringArray) ))
+    (( l_index = 0 ))
+    (( jfirst_N75324 = 1 ))
+    while true; do
+        if (( (!jfirst_N75324) )); then
+            (( l_index = ji((l_index + 1)) ))
+        fi
+        (( jfirst_N75324 = 0 ))
+        if (( (!jt(jb((l_index < l_size)))) )); then
+            break
+        fi
+        if (( jt(jb((jr_aget(l_resourceStringArray, l_index) == l_key))) )); then
+            (( l_index )); return
+        fi
+    done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_1d069fa4ad133694))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jthrow(RuntimeException__new_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M ImageCache__m_getIndex_1__pO 2 2
+ImageCache__m_get_3__pSII() {
+    local -i this=${1/#$jMIN/$jMINX} p_caller=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
+    local -i l_caller=0 l_width=0 l_height=0 l_foundIndex=0 l_image=0
+    (( l_caller = p_caller ))
+    (( l_width = p_width ))
+    (( l_height = p_height ))
+    (( l_foundIndex = jm_getIndexWH_2__hII(this, l_width, l_height) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( l_image = jm_getFromAvailable_3__hIII(this, l_foundIndex, l_width, l_height) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( jt(jb((l_image == NullImage__sget_NULL_IMAGE()))) )); then
+        (( ImageCache__uset_volume(this, jladd(ImageCache__uget_volume(this), ji((l_width * l_height)))) ))
+        if (( jt(jb((ImageCache__uget_volume(this) > 32000))) )); then
+            (( jm_gc_0(ImageCache__uget_tsUtil(this)) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+            (( ImageCache__uset_volume(this, 0) ))
+        fi
+        (( l_image = jm_createImage_3__hSII(this, l_caller, l_width, l_height) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        if (( jt(jb((l_foundIndex == ((-1))))) )); then
+            (( l_foundIndex = ImageCache__uget_nextIndex(this) ))
+            (( jr_aset(ImageCache__uget_widths(this), ImageCache__uget_nextIndex(this), l_width) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+            (( jr_aset(ImageCache__uget_heights(this), ImageCache__uget_nextIndex(this), l_height) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+            (( ImageCache__uset_nextIndex(this, ji((ImageCache__uget_nextIndex(this) + 1))) ))
+        fi
+        (( jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    fi
+    (( l_image )); return
+    (( 0 )); return
+}
+functions -M ImageCache__m_get_3__pSII 4 4
+ImageCache__m_getWithKey_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
+    local -i l_key=0 l_resourceUtil=0 l_resourceId=0 l_image=0 l_inputStream=0 l_e=0
+    (( l_key = p_key ))
+    (( l_resourceUtil = ResourceUtil__s_getInstance_0() ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( l_resourceId = jm_getResourceId_1__hO(l_resourceUtil, l_key) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( l_image = jm_getImage_1__hO(this, l_resourceId) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( jt(jb((l_image == NullImage__sget_NULL_IMAGE()))) )); then
+        (( l_inputStream = jm_getResourceAsStream_1__hO(l_resourceUtil, l_key) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        while true; do
+            (( jm_putF_3__hSOS(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            break
+        done
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jm_put_4__hSOSU(ImageCache__uget_logUtil(this), jr_str(jr_lit(jls_76750ffbe532dd46)), this, jgetf_GET(ImageCache__uget_commonStrings(this)), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+            (( jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_4ee0cde53ce6d175))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_inputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this))) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+            (( jm_gc_0(ImageCache__uget_tsUtil(this)) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+            (( jm_gc_0(ImageCache__uget_tsUtil(this)) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+            (( jm_putF_3__hSOS(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this))) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+            (( Thread__s_sleep_1__hI(100) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+            (( l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_close_0(l_inputStream) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_put_2__hOO(ImageCache__uget_hashtable(this), l_resourceId, l_image) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    fi
+    (( l_image )); return
+    (( 0 )); return
+}
+functions -M ImageCache__m_getWithKey_1__pO 2 2
+ImageCache__m_runTask_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M ImageCache__m_runTask_0 1 1
+ImageCache__m_isLazy_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+    (( 0 )); return
+}
+functions -M ImageCache__m_isLazy_0 1 1
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_1d069fa4ad133694=(117 110 97 98 108 101 32 116 111 32 102 105 110 100 32 107 101 121 58 32)
+typeset -ga jls_76750ffbe532dd46=(69 120 99 101 112 116 105 111 110 58 32 84 114 121 105 110 103 32 65 103 97 105 110 32 65 102 116 101 114 32 71 67)
+typeset -ga jls_4ee0cde53ce6d175=(73 110 112 117 116 83 116 114 101 97 109 58 32)
+

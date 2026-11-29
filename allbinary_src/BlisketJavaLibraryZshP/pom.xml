@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPZsh</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPZsh</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryZshP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryZshM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryZshM</module>        
+
+        <module>../data/DataTableInterfacesZshM</module>
+        
+        <module>../QueueJavaLibraryZshM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryZshM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryZshM</module>
+
+        <module>../JavaUtilLibraryZshM</module>
+        <module>../NullInitInfoJavaLibraryZshM</module>        
+        <module>../InitInfoJavaLibraryZshM</module>
+        <module>../PreLoaderHttpJavaLibraryZshM</module>
+        
+        <module>../TagsBaseJavaLibraryZshM</module>
+        <module>../CustomLoaderJavaLibraryZshM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryZshM</module>
+        <module>../logic/data/file/FileJavaLibraryZshM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryZshM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryZshM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryZshM</module>
+
+        <module>../VisualStyleJavaLibraryZshM</module>
+
+        <module>../ConfigurationJavaLibraryZshM</module>
+
+        <module>../VisualTransformBaseJavaLibraryZshM</module>
+
+        <module>../CategoryBaseJavaLibraryZshM</module>
+        <module>../CategoryJavaLibraryZshM</module>
+
+        <module>../UserJavaLibraryZshM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryZshM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryZshM</module>
+        <module>../PaymentGatewayJavaLibraryZshM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryZshM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryZshM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryZshM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryZshM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryZshM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryZshM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryZshM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryZshM</module>
+        <module>../data/EntityVisualTransformJavaLibraryZshM</module>
+        <module>../data/EntityUserJavaLibraryZshM</module>
+        <module>../data/EntityWorkflowJavaLibraryZshM</module>
+
+        <module>../SMTPConfigurationJavaLibraryZshM</module>
+        <module>../SMTPBaseJavaLibraryZshM</module>
+
+        <module>../VisualTransformJavaLibraryZshM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryZshM</module>
+        <module>../GatewayJavaLibraryZshM</module>
+        
+        <module>../WorkflowBaseJavaLibraryZshM</module>
+        <module>../WorkflowJavaLibraryZshM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryZshM</module>
+        <module>../BlisketPreVOJavaLibraryZshM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryZshM</module>
+
+        <module>../UserCommerceJavaLibraryZshM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryZshM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryZshM</module>
+        <module>../BlisketBaseJavaLibraryZshM</module>
+
+        <module>../logging/LoggingGAEAllZshM</module>
+        <module>../BlisketJavaLibraryZshM</module>
+        
+    </modules>
+
+</project>
+

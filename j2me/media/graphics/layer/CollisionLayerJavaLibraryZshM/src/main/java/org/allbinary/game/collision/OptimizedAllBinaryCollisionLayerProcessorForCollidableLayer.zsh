@@ -1,0 +1,124 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.collision
+# jclass OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer extends LayerProcessor
+typeset -gi OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit=0
+OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__clinit() {
+    if (( (OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__sinit = 1 ))
+    (( LayerProcessor__clinit() ))
+    (( 0 )); return
+}
+functions -M OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__clinit 0 0
+OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__initFields 1 1
+OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( LayerProcessor__init_1(this, OptimizedAllBinaryCollisionLayerManager__new_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__initFields(this) ))
+    (( 0 )); return
+}
+functions -M OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__init_0 1 1
+OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0() {
+    local -i this=0
+    (( OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__clinit() ))
+    (( this = jnew(jcid_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer, jsize_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer) ))
+    (( OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0 0 0
+OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI() {
+    local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX} p_layerInterface=${3/#$jMIN/$jMINX} p_startIndex=${4/#$jMIN/$jMINX}
+    local -i l_allBinaryLayerManager=0 l_layerInterface=0 l_startIndex=0 l_collidableInterfaceCompositeInterface=0 l_collidableBase=0 l_layerManager=0 l_size=0 l_collidableInterfaceCompositeInterface2=0 l_collidableBase2=0 l_index=0 jfirst_N70569=0
+    (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
+    (( l_layerInterface = p_layerInterface ))
+    (( l_startIndex = p_startIndex ))
+    (( l_collidableInterfaceCompositeInterface = l_layerInterface ))
+    (( l_collidableBase = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( jt(jm_isCollidable_1__hO(l_collidableBase, l_collidableInterfaceCompositeInterface)) )); then
+        (( l_layerManager = jm_getLayerManager_0(this) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( l_size = jm_getSize_0(l_layerManager) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( l_collidableInterfaceCompositeInterface2 = 0 ))
+        (( l_collidableBase2 = 0 ))
+        (( l_index = ji((l_startIndex + 1)) ))
+        (( jfirst_N70569 = 1 ))
+        while true; do
+            if (( (!jfirst_N70569) )); then
+                (( l_index = ji((l_index + 1)) ))
+            fi
+            (( jfirst_N70569 = 0 ))
+            if (( (!jt(jb((l_index < l_size)))) )); then
+                break
+            fi
+            (( l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( l_collidableBase2 = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface2) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            if (( jt(jb((jt(jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface)) && jt(jm_isCollision_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2))))) )); then
+                (( jm_collide_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jm_collide_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+            fi
+        done
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    fi
+    (( 0 )); return
+}
+functions -M OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI 4 4
+OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
+    local -i l_layerInterface=0
+    (( l_layerInterface = p_layerInterface ))
+    if (( jt(jm_implmentsCollidableInterface_0(l_layerInterface)) )); then
+        (( 1 )); return
+    else
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO 2 2
+

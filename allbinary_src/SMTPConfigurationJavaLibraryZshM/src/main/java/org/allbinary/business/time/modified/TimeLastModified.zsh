@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.time.modified
+# jclass TimeLastModified extends Time
+typeset -gi TimeLastModified__sinit=0
+TimeLastModified__clinit() {
+    if (( (TimeLastModified__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( TimeLastModified__sinit = 1 ))
+    (( Time__clinit() ))
+    (( 0 )); return
+}
+functions -M TimeLastModified__clinit 0 0
+TimeLastModified__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M TimeLastModified__initFields 1 1
+TimeLastModified__init_1() {
+    local -i this=${1/#$jMIN/$jMINX} p_time=${2/#$jMIN/$jMINX}
+    local -i l_time=0
+    (( l_time = p_time ))
+    (( Time__init_1(this, Long__s_parseLong_1__hS(l_time)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( TimeLastModified__initFields(this) ))
+    (( 0 )); return
+}
+functions -M TimeLastModified__init_1 2 2
+TimeLastModified__new_1() {
+    local -i p_time=${1/#$jMIN/$jMINX}
+    local -i this=0
+    (( TimeLastModified__clinit() ))
+    (( this = jnew(jcid_TimeLastModified, jsize_TimeLastModified) ))
+    (( TimeLastModified__init_1(this, p_time) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M TimeLastModified__new_1 1 1
+TimeLastModified__init_b_1() {
+    local -i this=${1/#$jMIN/$jMINX} p_time=${2/#$jMIN/$jMINX}
+    local -i l_time=0
+    (( l_time = p_time ))
+    (( Time__init_1(this, l_time) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( TimeLastModified__initFields(this) ))
+    (( 0 )); return
+}
+functions -M TimeLastModified__init_b_1 2 2
+TimeLastModified__new_b_1() {
+    local -i p_time=${1/#$jMIN/$jMINX}
+    local -i this=0
+    (( TimeLastModified__clinit() ))
+    (( this = jnew(jcid_TimeLastModified, jsize_TimeLastModified) ))
+    (( TimeLastModified__init_b_1(this, p_time) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M TimeLastModified__new_b_1 1 1
+

@@ -1,0 +1,94 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass OrderHistoryHelperFactory extends Object implements TagHelperFactoryInterface
+typeset -gi OrderHistoryHelperFactory__sinit=0
+typeset -gi OrderHistoryHelperFactory__sv_CLASSNAME=0
+OrderHistoryHelperFactory__sget_CLASSNAME() {
+    (( OrderHistoryHelperFactory__clinit() ))
+    (( OrderHistoryHelperFactory__sv_CLASSNAME )); return
+}
+functions -M OrderHistoryHelperFactory__sget_CLASSNAME 0 0
+OrderHistoryHelperFactory__sset_CLASSNAME() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( OrderHistoryHelperFactory__clinit() ))
+    (( OrderHistoryHelperFactory__sv_CLASSNAME = v ))
+    (( v )); return
+}
+functions -M OrderHistoryHelperFactory__sset_CLASSNAME 1 1
+typeset -gi OrderHistoryHelperFactory__sv_FACTORYNAME=0
+OrderHistoryHelperFactory__sget_FACTORYNAME() {
+    (( OrderHistoryHelperFactory__clinit() ))
+    (( OrderHistoryHelperFactory__sv_FACTORYNAME )); return
+}
+functions -M OrderHistoryHelperFactory__sget_FACTORYNAME 0 0
+OrderHistoryHelperFactory__sset_FACTORYNAME() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( OrderHistoryHelperFactory__clinit() ))
+    (( OrderHistoryHelperFactory__sv_FACTORYNAME = v ))
+    (( v )); return
+}
+functions -M OrderHistoryHelperFactory__sset_FACTORYNAME 1 1
+OrderHistoryHelperFactory__clinit() {
+    if (( (OrderHistoryHelperFactory__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( OrderHistoryHelperFactory__sinit = 1 ))
+    (( Object__clinit() ))
+    (( OrderHistoryHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_a98446b4fe41d99e)) ))
+    (( OrderHistoryHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_09b5a2dd09b60c78)) ))
+    (( 0 )); return
+}
+functions -M OrderHistoryHelperFactory__clinit 0 0
+OrderHistoryHelperFactory__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M OrderHistoryHelperFactory__initFields 1 1
+OrderHistoryHelperFactory__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( OrderHistoryHelperFactory__initFields(this) ))
+    (( 0 )); return
+}
+functions -M OrderHistoryHelperFactory__init_0 1 1
+OrderHistoryHelperFactory__new_0() {
+    local -i this=0
+    (( OrderHistoryHelperFactory__clinit() ))
+    (( this = jnew(jcid_OrderHistoryHelperFactory, jsize_OrderHistoryHelperFactory) ))
+    (( OrderHistoryHelperFactory__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M OrderHistoryHelperFactory__new_0 0 0
+OrderHistoryHelperFactory__m_getInstance_2__pOO() {
+    local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
+    local -i l_hashMap=0 l_pageContext=0
+    (( l_hashMap = p_hashMap ))
+    (( l_pageContext = p_pageContext ))
+    (( HelperFactory__s_getInstance_4__hSSOO(OrderHistoryHelperFactory__uget_FACTORYNAME(this), OrderHistoryHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext) )); return
+    (( 0 )); return
+}
+functions -M OrderHistoryHelperFactory__m_getInstance_2__pOO 3 3
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_a98446b4fe41d99e=(97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 79 114 100 101 114 72 105 115 116 111 114 121 72 101 108 112 101 114)
+typeset -ga jls_09b5a2dd09b60c78=(79 114 100 101 114 72 105 115 116 111 114 121 72 101 108 112 101 114 70 97 99 116 111 114 121)
+

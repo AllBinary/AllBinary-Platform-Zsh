@@ -1,0 +1,155 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info.dom
+# jclass TransformInfoPropertiesDocument extends Object
+# jfield TransformInfoPropertiesDocument logUtil document
+typeset -gi TransformInfoPropertiesDocument__sinit=0
+TransformInfoPropertiesDocument__clinit() {
+    if (( (TransformInfoPropertiesDocument__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( TransformInfoPropertiesDocument__sinit = 1 ))
+    (( Object__clinit() ))
+    (( 0 )); return
+}
+functions -M TransformInfoPropertiesDocument__clinit 0 0
+TransformInfoPropertiesDocument__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( TransformInfoPropertiesDocument__uset_logUtil(this, LogUtil__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M TransformInfoPropertiesDocument__initFields 1 1
+TransformInfoPropertiesDocument__init_1() {
+    local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX}
+    local -i l_filePath=0 l_xmlFile=0
+    (( l_filePath = p_filePath ))
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( TransformInfoPropertiesDocument__initFields(this) ))
+    (( l_xmlFile = AbFile__s_createAbFile_1__hS(l_filePath) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( TransformInfoPropertiesDocument__uset_document(this, DomDocumentFileHelper__s_createDocument_1__hO(l_xmlFile)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M TransformInfoPropertiesDocument__init_1 2 2
+TransformInfoPropertiesDocument__new_1() {
+    local -i p_filePath=${1/#$jMIN/$jMINX}
+    local -i this=0
+    (( TransformInfoPropertiesDocument__clinit() ))
+    (( this = jnew(jcid_TransformInfoPropertiesDocument, jsize_TransformInfoPropertiesDocument) ))
+    (( TransformInfoPropertiesDocument__init_1(this, p_filePath) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M TransformInfoPropertiesDocument__new_1 1 1
+TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    local -i l_transformInfoPropertiesHashMap=0 l_transformInfosNode=0 l_transformInfosChildNodeList=0 l_transformInfoNodeVector=0 l_size=0 l_node=0 l_transformInfoProperties=0 l_index=0 jfirst_N71845=0 l_e=0 l_commonStrings=0
+    while true; do
+        (( l_transformInfoPropertiesHashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_transformInfosNode = jm_item_1__hI(jm_getElementsByTagName_1__hS(TransformInfoPropertiesDocument__uget_document(this), jgetf_NAME(TransformInfosData__s_getInstance_0())), 0) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_transformInfosChildNodeList = jm_getChildNodes_0(l_transformInfosNode) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_transformInfoNodeVector = DomSearchHelper__s_getAllNodes_2__hSO(jgetf_NAME(TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( jm_putF_3__hSOS(TransformInfoPropertiesDocument__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_02928ebd43d97c04)), jr_strOfLong(jm_size_0(l_transformInfoNodeVector))), this, jr_str(jr_lit(jls_9a5b38768899aafe))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        fi
+        (( l_size = jm_size_0(l_transformInfoNodeVector) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_node = 0 ))
+        (( l_transformInfoProperties = 0 ))
+        (( l_index = 0 ))
+        (( jfirst_N71845 = 1 ))
+        while true; do
+            if (( (!jfirst_N71845) )); then
+                (( l_index = ji((l_index + 1)) ))
+            fi
+            (( jfirst_N71845 = 0 ))
+            if (( (!jt(jb((l_index < l_size)))) )); then
+                break
+            fi
+            (( l_node = jm_get_1__hI(l_transformInfoNodeVector, l_index) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( l_transformInfoProperties = jm_getInstance_1__hO(TransformInfoPropertiesFactory__s_getInstance_0(), l_node) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jm_put_2__hSO(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        done
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_transformInfoPropertiesHashMap )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( l_commonStrings = CommonStrings__s_getInstance_0() ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+            (( jm_put_4__hSOSU(TransformInfoPropertiesDocument__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9a5b38768899aafe)), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        (( 0 )); return
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0 1 1
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_02928ebd43d97c04=(83 105 122 101 58 32)
+typeset -ga jls_9a5b38768899aafe=(116 111 84 114 97 110 115 102 111 114 109 73 110 102 111 80 114 111 112 101 114 116 105 101 115 72 97 115 104 77 97 112 40 41)
+

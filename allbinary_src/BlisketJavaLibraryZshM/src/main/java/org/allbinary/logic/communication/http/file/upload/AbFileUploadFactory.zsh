@@ -1,0 +1,182 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http.file.upload
+# jclass AbFileUploadFactory extends Object
+# jfield AbFileUploadFactory logUtil
+typeset -gi AbFileUploadFactory__sinit=0
+typeset -gi AbFileUploadFactory__sv_instance=0
+AbFileUploadFactory__sget_instance() {
+    (( AbFileUploadFactory__clinit() ))
+    (( AbFileUploadFactory__sv_instance )); return
+}
+functions -M AbFileUploadFactory__sget_instance 0 0
+AbFileUploadFactory__sset_instance() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( AbFileUploadFactory__clinit() ))
+    (( AbFileUploadFactory__sv_instance = v ))
+    (( v )); return
+}
+functions -M AbFileUploadFactory__sset_instance 1 1
+AbFileUploadFactory__clinit() {
+    if (( (AbFileUploadFactory__sinit != 0) )); then
+        (( 0 )); return
+    fi
+    (( AbFileUploadFactory__sinit = 1 ))
+    (( Object__clinit() ))
+    (( AbFileUploadFactory__sv_instance = AbFileUploadFactory__new_0() ))
+    (( 0 )); return
+}
+functions -M AbFileUploadFactory__clinit 0 0
+AbFileUploadFactory__initFields() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( AbFileUploadFactory__uset_logUtil(this, LogUtil__s_getInstance_0()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M AbFileUploadFactory__initFields 1 1
+AbFileUploadFactory__s_getInstance_0() {
+    (( AbFileUploadFactory__clinit() ))
+    (( AbFileUploadFactory__sget_instance() )); return
+    (( 0 )); return
+}
+functions -M AbFileUploadFactory__s_getInstance_0 0 0
+AbFileUploadFactory__init_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( Object__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( AbFileUploadFactory__initFields(this) ))
+    (( 0 )); return
+}
+functions -M AbFileUploadFactory__init_0 1 1
+AbFileUploadFactory__new_0() {
+    local -i this=0
+    (( AbFileUploadFactory__clinit() ))
+    (( this = jnew(jcid_AbFileUploadFactory, jsize_AbFileUploadFactory) ))
+    (( AbFileUploadFactory__init_0(this) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( this )); return
+}
+functions -M AbFileUploadFactory__new_0 0 0
+AbFileUploadFactory__m_getFileItemStreamList_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_httpServletRequest=${2/#$jMIN/$jMINX}
+    local -i l_httpServletRequest=0 l_fileUpload=0 l_iterator=0 l_items=0 l_fileItemStream=0 l_fileItem=0 l_e=0 l_commonStrings=0
+    (( l_httpServletRequest = p_httpServletRequest ))
+    while true; do
+        (( l_fileUpload = AbFileUpload__new_1(AbFileItemFactory__new_0()) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_iterator = jm_getItemIterator_1__hO(l_fileUpload, l_httpServletRequest) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_items = ArrayList__new_0() ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        while (( jt(jm_hasNext_0(l_iterator)) )); do
+            (( l_fileItemStream = jm_next_0(l_iterator) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( HttpFileUploadUtil__s_log_1__hO(l_fileItemStream) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( l_fileItem = AbFileItem__new_3(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), jm_getBytes_1__hO(FileItemUtil__s_getInstance_0(), l_fileItemStream)) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jm_add_1__hO(l_items, l_fileItem) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        done
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( l_items )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( l_commonStrings = CommonStrings__s_getInstance_0() ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+            (( jm_put_4__hSOSU(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2ed604f302e577dd)), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        (( jthrow(l_e) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M AbFileUploadFactory__m_getFileItemStreamList_1__pO 2 2
+AbFileUploadFactory__m_getFileItemList_1__pO() {
+    local -i this=${1/#$jMIN/$jMINX} p_httpServletRequest=${2/#$jMIN/$jMINX}
+    local -i l_httpServletRequest=0 l_abFileUpload=0 l_e=0 l_commonStrings=0
+    (( l_httpServletRequest = p_httpServletRequest ))
+    while true; do
+        (( l_abFileUpload = AbFileUpload__new_1(AbFileItemFactory__new_0()) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jm_parseRequest_1__hO(l_abFileUpload, l_httpServletRequest) )); return
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+        (( l_commonStrings = CommonStrings__s_getInstance_0() ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            (( jm_put_4__hSOSU(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2ed604f302e577dd)), l_e) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
+        (( jthrow(l_e) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    fi
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M AbFileUploadFactory__m_getFileItemList_1__pO 2 2
+# String literals (UTF-16 code units) of this file
+typeset -ga jls_2ed604f302e577dd=(103 101 116 40 41)
+
