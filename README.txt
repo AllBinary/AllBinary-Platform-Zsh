@@ -1,4 +1,4 @@
-AllBinary Platform for Zsh
+AllBinary Platform for Z Shell (Zsh)
 
 This is the AllBinary Platform working tree for the Zsh target.
 The main AllBinary Platform repository contains the Java sources and
