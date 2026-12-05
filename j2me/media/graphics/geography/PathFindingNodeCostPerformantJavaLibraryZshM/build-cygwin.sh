@@ -4,9 +4,12 @@
 # a project is one program like Goose: the hand written runtime, the zsh sources of the dependencies (META-INF/zsh/src of
 # their jars) and this project are copied to one tree and ZshProgramGenerator writes jprogram.zsh (class ids, every file,
 # method dispatchers, field accessors, and stubs for classes of dependencies Maven does not add, which are reported).
-# Nothing runs: zsh -n checks the syntax of the program, then zsh -f sources it in jcheck.zsh (planned_language_build/zsh),
-# which only defines (functions, math function registrations, globals) and checks every arithmetic expression, that every
-# called function is defined with its argument count, that every name is a local or a global, and every command word.
+# zsh -n checks the syntax of the program, then zsh -f sources it in jcheck.zsh (planned_language_build/zsh), which only
+# defines (functions, math function registrations, globals) and checks every arithmetic expression, that every called
+# function is defined with its argument count, that every name is a local or a global, and every command word.
+# Tier 3: the generator runs with -clinits and a program that passed is run by run_clinits.zsh, which runs every static
+# initializer (a Java exception one leaves is reported and reset); any zsh error on stderr (zsh goes on after an
+# arithmetic error with status 0), a nonzero exit or a missing "Zsh static initializers run:" line fails the module.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -26,6 +29,7 @@ artifact="$8"
 fail_on_error="${9:-true}"
 generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/zsh/ZshProgramGenerator.java"
 jcheck="$(cygpath -u "G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/zsh/jcheck.zsh")"
+runner="$(cygpath -u "G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/zsh/run_clinits.zsh")"
 
 if [ ! -d "$source_dir" ]; then
     echo "No zsh sources: $source_dir"
@@ -102,7 +106,7 @@ short_tree="$(mktemp -d /tmp/zshXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.zsh)" || { echo "$generated"; exit 1; }
+generated="$(java -Xmx2g "$generator" . jprogram.zsh -clinits)" || { echo "$generated"; exit 1; }
 echo "$generated"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^# j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.zsh' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -128,13 +132,36 @@ else
 fi
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
 # does not have) or a member the program does not have was stubbed: the module fails so the dependency is added
-stubbed="$(echo "$generated" | grep -c -E '^Zsh (missing class|unresolved):')"
+# A second definition of a function that is not the same function (GNU Awk precedent) fails the module too
+stubbed="$(echo "$generated" | grep -c -E '^Zsh (missing class|unresolved|duplicate function):')"
 errors=$((errors + stubbed))
+# Tier 3: run every static initializer of the checked program (zsh, capped at 600 s). System.err of the program goes to
+# stdout (run_clinits.zsh), so stderr only has zsh errors. Shown: the first 100 other output lines, every reset line and
+# the count line
+run_status="not run"
+if [ "$errors" = "0" ]; then
+    timeout 600 "$compiler" "${compiler_flags[@]}" "$runner" jprogram.zsh > run_clinits.out 2> run_clinits.err
+    run_status=$?
+    grep -v -E '^Zsh static initializer' run_clinits.out | head -100
+    grep -E '^Zsh static initializer' run_clinits.out
+    if [ -s run_clinits.err ]; then
+        echo "Zsh static initializer run failed: zsh errors ($(wc -l < run_clinits.err) lines):"
+        head -40 run_clinits.err
+        errors=$((errors + 1))
+    fi
+    if [ "$run_status" != "0" ]; then
+        echo "Zsh static initializer run failed: exit $run_status"
+        errors=$((errors + 1))
+    elif ! grep -q -E '^Zsh static initializers run: [0-9]+ \([0-9]+ left an exception\)' run_clinits.out; then
+        echo "Zsh static initializer run failed: no count line"
+        errors=$((errors + 1))
+    fi
+fi
 if [ "$errors" = "0" ]; then
     echo "Zsh checked: $artifact"
     exit 0
 fi
-echo "Zsh errors: $errors (zsh -n exit $syntax_status, jcheck exit $check_status)"
+echo "Zsh errors: $errors (zsh -n exit $syntax_status, jcheck exit $check_status, run exit $run_status)"
 echo "Zsh build failed: $artifact" >&2
 if [ "$fail_on_error" = "true" ]; then
     exit 1
