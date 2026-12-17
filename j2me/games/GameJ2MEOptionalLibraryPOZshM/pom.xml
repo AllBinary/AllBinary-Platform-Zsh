@@ -63,7 +63,7 @@
         <module>../../../../workzsh/j2me/media/graphics/FormJSEJavaLibraryZshM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryZshM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryZshM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryZshM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryZshM</module>-->
 
