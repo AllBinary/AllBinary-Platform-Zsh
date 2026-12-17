@@ -50,22 +50,22 @@ MotionInputMappingEventListener__new_0() {
     (( this )); return
 }
 functions -M MotionInputMappingEventListener__new_0 0 0
-MotionInputMappingEventListener__m_onEvent_1__pO() {
+MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M MotionInputMappingEventListener__m_onEvent_1__pO 2 2
-MotionInputMappingEventListener__m_onInputMappingEvent_1__pO() {
+functions -M MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_inputMappingEvent=${2/#$jMIN/$jMINX}
     local -i l_inputMappingEvent=0
     (( l_inputMappingEvent = p_inputMappingEvent ))
     (( 0 )); return
 }
-functions -M MotionInputMappingEventListener__m_onInputMappingEvent_1__pO 2 2
+functions -M MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent 2 2
 

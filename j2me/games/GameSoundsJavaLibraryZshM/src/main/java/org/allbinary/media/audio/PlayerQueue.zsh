@@ -78,13 +78,13 @@ PlayerQueue__new_1() {
     (( this )); return
 }
 functions -M PlayerQueue__new_1 1 1
-PlayerQueue__m_add_1__pO() {
+PlayerQueue__m_add_1__pO__xSound() {
     local -i this=${1/#$jMIN/$jMINX} p_sound=${2/#$jMIN/$jMINX}
     local -i l_sound=0 l_e=0
     (( l_sound = p_sound ))
     while true; do
-        if (( jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound))) )); then
-            (( jm_add_1__hO(PlayerQueue__uget_list(this), l_sound) ))
+        if (( jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound))) )); then
+            (( jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -94,7 +94,7 @@ PlayerQueue__m_add_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(PlayerQueue__uget_commonStrings(this)), this, jgetf_ADD(PlayerQueue__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jgetf_EXCEPTION(PlayerQueue__uget_commonStrings(this)), this, jgetf_ADD(PlayerQueue__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -104,7 +104,7 @@ PlayerQueue__m_add_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PlayerQueue__m_add_1__pO 2 2
+functions -M PlayerQueue__m_add_1__pO__xSound 2 2
 PlayerQueue__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_sound=0 l_played=0 l_e=0 l_resource=0
@@ -152,7 +152,7 @@ PlayerQueue__m_process_0() {
                 (( 0 )); return
             fi
         fi
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PlayerQueue__uget_commonStrings(this))), l_resource)), this, jgetf_PROCESS(PlayerQueue__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PlayerQueue__uget_commonStrings(this))), l_resource)), this, jgetf_PROCESS(PlayerQueue__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

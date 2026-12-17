@@ -156,7 +156,7 @@ XmlRpcAbeClient__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(XmlRpcAbeClient__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_CONSTRUCTOR(XmlRpcAbeClient__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(XmlRpcAbeClient__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_CONSTRUCTOR(XmlRpcAbeClient__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -175,19 +175,19 @@ XmlRpcAbeClient__new_2() {
     (( this )); return
 }
 functions -M XmlRpcAbeClient__new_2 2 2
-XmlRpcAbeClient__m_get_1__pO() {
+XmlRpcAbeClient__m_get_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(XmlRpcAbeClient__uget_commonStrings(this)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(XmlRpcAbeClient__uget_commonStrings(this)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M XmlRpcAbeClient__m_get_1__pO 2 2
-XmlRpcAbeClient__m_tryAnother_1__pO() {
+functions -M XmlRpcAbeClient__m_get_1__pO__xAny 2 2
+XmlRpcAbeClient__m_tryAnother_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
@@ -203,7 +203,7 @@ XmlRpcAbeClient__m_tryAnother_1__pO() {
         fi
     fi
     if (( jt(jb((jt(jb((XmlRpcAbeClient__u_getServer_0(this) != XmlRpcAbeClient__u_getStart_0(this)))) && jt(jnot(XmlRpcAbeClient__u_isIsDone_0(this)))))) )); then
-        (( jm_get_1__hO(this, l_anyType) )); return
+        (( jm_get_1__hO__xAny(this, l_anyType) )); return
     else
         (( jm_setIsDone_1__hZ(this, 1) ))
         if (( (jexc != 0) )); then
@@ -216,7 +216,7 @@ XmlRpcAbeClient__m_tryAnother_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M XmlRpcAbeClient__m_tryAnother_1__pO 2 2
+functions -M XmlRpcAbeClient__m_tryAnother_1__pO__xAny 2 2
 XmlRpcAbeClient__m_getClientInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( XmlRpcAbeClient__uget_clientInfo(this) )); return
@@ -229,14 +229,14 @@ XmlRpcAbeClient__m_getClient_0() {
     (( 0 )); return
 }
 functions -M XmlRpcAbeClient__m_getClient_0 1 1
-XmlRpcAbeClient__m_setClient_1__pO() {
+XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient() {
     local -i this=${1/#$jMIN/$jMINX} p_client=${2/#$jMIN/$jMINX}
     local -i l_client=0
     (( l_client = p_client ))
     (( XmlRpcAbeClient__uset_client(this, l_client) ))
     (( 0 )); return
 }
-functions -M XmlRpcAbeClient__m_setClient_1__pO 2 2
+functions -M XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient 2 2
 XmlRpcAbeClient__m_getServer_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( XmlRpcAbeClient__uget_server(this) )); return

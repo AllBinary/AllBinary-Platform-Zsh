@@ -79,7 +79,7 @@ XmlValidationTransformTag__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(XmlValidationTransformTag__uget_logUtil(this), jgetf_EXCEPTION(XmlValidationTransformTag__uget_commonStrings(this)), this, jgetf_IS_VALID(XmlValidationTransformTag__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(XmlValidationTransformTag__uget_logUtil(this), jgetf_EXCEPTION(XmlValidationTransformTag__uget_commonStrings(this)), this, jgetf_IS_VALID(XmlValidationTransformTag__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

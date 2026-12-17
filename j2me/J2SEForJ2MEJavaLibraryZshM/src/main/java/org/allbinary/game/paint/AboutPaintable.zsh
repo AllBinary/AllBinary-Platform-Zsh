@@ -96,7 +96,7 @@ AboutPaintable__new_2() {
     (( this )); return
 }
 functions -M AboutPaintable__new_2 2 2
-AboutPaintable__m_updateMeasurement_1__pO() {
+AboutPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0 l_infoSize=0 l_index=0 jfirst_N70383=0 l_size=0 jfirst_N70593=0
     (( l_graphics = p_graphics ))
@@ -156,18 +156,18 @@ AboutPaintable__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AboutPaintable__m_updateMeasurement_1__pO 2 2
+functions -M AboutPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 AboutPaintable__m_getPaintableArrayInstance_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AboutPaintable__uget_paintableArray(this) )); return
     (( 0 )); return
 }
 functions -M AboutPaintable__m_getPaintableArrayInstance_0 1 1
-AboutPaintable__m_paint_1__pO() {
+AboutPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_halfWidth=0 l_infoSize=0 l_index=0 jfirst_N71124=0 l_size=0 jfirst_N71377=0
     (( l_graphics = p_graphics ))
-    (( jm_process_1__hO(AboutPaintable__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -219,5 +219,5 @@ AboutPaintable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AboutPaintable__m_paint_1__pO 2 2
+functions -M AboutPaintable__m_paint_1__pO__xGraphics 2 2
 

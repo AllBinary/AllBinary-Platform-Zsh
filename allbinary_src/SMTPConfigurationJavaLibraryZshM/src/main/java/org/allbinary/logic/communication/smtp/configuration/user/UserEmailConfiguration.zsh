@@ -47,12 +47,12 @@ UserEmailConfiguration__init_0() {
     fi
     (( UserEmailConfiguration__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(UserEmailConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(UserEmailConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_setUserEmailEventsConfigurationInterface_1__hO(this, UserEmailEventsConfiguration__new_0()) ))
+    (( jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration(this, UserEmailEventsConfiguration__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,12 +80,12 @@ UserEmailConfiguration__init_1() {
     fi
     (( UserEmailConfiguration__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(UserEmailConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(UserEmailConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_setUserEmailEventsConfigurationInterface_1__hO(this, UserEmailEventsConfiguration__new_1(l_hashMap)) ))
+    (( jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration(this, UserEmailEventsConfiguration__new_1(l_hashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -110,12 +110,12 @@ UserEmailConfiguration__m_getUserEmailEventsConfigurationInterface_0() {
     (( 0 )); return
 }
 functions -M UserEmailConfiguration__m_getUserEmailEventsConfigurationInterface_0 1 1
-UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO() {
+UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO__xUserEmailEventsConfigurationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_userEmailEventsConfigurationInterface=${2/#$jMIN/$jMINX}
     local -i l_userEmailEventsConfigurationInterface=0
     (( l_userEmailEventsConfigurationInterface = p_userEmailEventsConfigurationInterface ))
     (( UserEmailConfiguration__uset_userEmailEventsConfigurationInterface(this, l_userEmailEventsConfigurationInterface) ))
     (( 0 )); return
 }
-functions -M UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO 2 2
+functions -M UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO__xUserEmailEventsConfigurationInterface 2 2
 

@@ -56,12 +56,12 @@ PreGameLockableFormPaintableFactory__new_1() {
     (( this )); return
 }
 functions -M PreGameLockableFormPaintableFactory__new_1 1 1
-PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO() {
+PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm() {
     local -i this=${1/#$jMIN/$jMINX} p_paintableForm=${2/#$jMIN/$jMINX}
     local -i l_paintableForm=0
     (( l_paintableForm = p_paintableForm ))
     (( PreGameLockablePaintable__new_2(l_paintableForm, PreGameLockableFormPaintableFactory__uget_lockedIndex(this)) )); return
     (( 0 )); return
 }
-functions -M PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO 2 2
+functions -M PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm 2 2
 

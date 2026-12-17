@@ -66,7 +66,7 @@ KeyValueDrawString__new_2() {
     (( this )); return
 }
 functions -M KeyValueDrawString__new_2 2 2
-KeyValueDrawString__m_updateMeasurement_1__pO() {
+KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_labelWidth=0
     (( l_graphics = p_graphics ))
@@ -81,13 +81,13 @@ KeyValueDrawString__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M KeyValueDrawString__m_updateMeasurement_1__pO 2 2
-KeyValueDrawString__m_paint_2__pOI() {
+functions -M KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics 2 2
+KeyValueDrawString__m_paint_2__pOI__xGraphics_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
     local -i l_graphics=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_y = p_y ))
-    (( jm_process_1__hO(KeyValueDrawString__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(KeyValueDrawString__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,7 +101,7 @@ KeyValueDrawString__m_paint_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M KeyValueDrawString__m_paint_2__pOI 3 3
+functions -M KeyValueDrawString__m_paint_2__pOI__xGraphics_int 3 3
 KeyValueDrawString__m_update_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0

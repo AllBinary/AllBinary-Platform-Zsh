@@ -50,7 +50,7 @@ TiledLayerFactory__new_0() {
     (( this )); return
 }
 functions -M TiledLayerFactory__new_0 0 0
-TiledLayerFactory__m_getInstance_1__pO() {
+TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData() {
     local -i this=${1/#$jMIN/$jMINX} p_raceTrackData=${2/#$jMIN/$jMINX}
     local -i l_raceTrackData=0 l_mapArray=0
     (( l_raceTrackData = p_raceTrackData ))
@@ -61,8 +61,8 @@ TiledLayerFactory__m_getInstance_1__pO() {
     (( TiledLayer__new_5(jr_alen(jr_aget(l_mapArray, 0)), jr_alen(l_mapArray), jm_getTileSetImage_0(l_raceTrackData), jm_getCellWidth_0(l_raceTrackData), jm_getCellHeight_0(l_raceTrackData)) )); return
     (( 0 )); return
 }
-functions -M TiledLayerFactory__m_getInstance_1__pO 2 2
-TiledLayerFactory__m_getMiniInstance_1__pO() {
+functions -M TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData 2 2
+TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData() {
     local -i this=${1/#$jMIN/$jMINX} p_raceTrackData=${2/#$jMIN/$jMINX}
     local -i l_raceTrackData=0 l_mapArray=0
     (( l_raceTrackData = p_raceTrackData ))
@@ -73,5 +73,5 @@ TiledLayerFactory__m_getMiniInstance_1__pO() {
     (( TiledLayer__new_5(jr_alen(jr_aget(l_mapArray, 0)), jr_alen(l_mapArray), jm_getMiniTileSetImage_0(l_raceTrackData), jm_getMiniCellWidth_0(l_raceTrackData), jm_getMiniCellHeight_0(l_raceTrackData)) )); return
     (( 0 )); return
 }
-functions -M TiledLayerFactory__m_getMiniInstance_1__pO 2 2
+functions -M TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData 2 2
 

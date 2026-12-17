@@ -69,7 +69,7 @@ PageValidation__init_1() {
         (( 0 )); return
     fi
     (( PageValidation__initFields(this) ))
-    (( l_node = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(TitleData__s_getInstance_0()), jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(PageData__s_getInstance_0()))) ))
+    (( l_node = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(TitleData__s_getInstance_0()), jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(PageData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,7 +101,7 @@ PageValidation__init_b_1() {
         (( 0 )); return
     fi
     (( PageValidation__initFields(this) ))
-    (( jm_getFormData_1__hO(this, l_hashMap) ))
+    (( jm_getFormData_1__hO__xHashMap(this, l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -120,7 +120,7 @@ PageValidation__new_b_1() {
     (( this )); return
 }
 functions -M PageValidation__new_b_1 1 1
-PageValidation__m_getFormData_1__pO() {
+PageValidation__m_getFormData_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0
     (( l_hashMap = p_hashMap ))
@@ -130,14 +130,14 @@ PageValidation__m_getFormData_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PageValidation__m_getFormData_1__pO 2 2
+functions -M PageValidation__m_getFormData_1__pO__xHashMap 2 2
 PageValidation__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_valid=0 l_e=0
     while true; do
         (( l_valid = 1 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(PageValidation__uget_logUtil(this), jr_str(jr_lit(jls_b17837235ce4ef1d)), this, jgetf_IS_VALID(PageValidation__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(PageValidation__uget_logUtil(this), jr_str(jr_lit(jls_b17837235ce4ef1d)), this, jgetf_IS_VALID(PageValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -146,7 +146,7 @@ PageValidation__m_isValid_0() {
             (( l_valid = 0 ))
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(PageValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9ed1d82da7251975)), jr_strOf(l_valid)), this, jgetf_IS_VALID(PageValidation__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(PageValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9ed1d82da7251975)), jr_strOf(l_valid)), this, jgetf_IS_VALID(PageValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -158,7 +158,7 @@ PageValidation__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(PageValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(PageValidation__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(PageValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(PageValidation__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -192,7 +192,7 @@ PageValidation__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(PageValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(PageValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -211,15 +211,15 @@ PageValidation__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M PageValidation__m_toValidationInfoDoc_0 1 1
-PageValidation__m_toValidationInfoNode_1__pO() {
+PageValidation__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M PageValidation__m_toValidationInfoNode_1__pO 2 2
-PageValidation__m_toXmlNode_1__pO() {
+functions -M PageValidation__m_toValidationInfoNode_1__pO__xDocument 2 2
+PageValidation__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
     (( l_document = p_document ))
@@ -227,14 +227,14 @@ PageValidation__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(PageValidation__uget_title(this), l_document)) ))
+    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(PageValidation__uget_title(this), l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M PageValidation__m_toXmlNode_1__pO 2 2
+functions -M PageValidation__m_toXmlNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_b17837235ce4ef1d=(80 97 103 101 86 97 108 105 100 97 116 105 111 110)
 typeset -ga jls_9ed1d82da7251975=(80 97 103 101 86 97 108 105 100 97 116 105 111 110 58 32)

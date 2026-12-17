@@ -50,7 +50,7 @@ BasicEmailInfo__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(BasicEmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(BasicEmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -90,14 +90,14 @@ BasicEmailInfo__m_getEmailServerConfigurationInterface_0() {
     (( 0 )); return
 }
 functions -M BasicEmailInfo__m_getEmailServerConfigurationInterface_0 1 1
-BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO() {
+BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_emailServerConfigurationInterface=${2/#$jMIN/$jMINX}
     local -i l_emailServerConfigurationInterface=0
     (( l_emailServerConfigurationInterface = p_emailServerConfigurationInterface ))
     (( BasicEmailInfo__uset_emailServerConfigurationInterface(this, l_emailServerConfigurationInterface) ))
     (( 0 )); return
 }
-functions -M BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO 2 2
+functions -M BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface 2 2
 BasicEmailInfo__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0

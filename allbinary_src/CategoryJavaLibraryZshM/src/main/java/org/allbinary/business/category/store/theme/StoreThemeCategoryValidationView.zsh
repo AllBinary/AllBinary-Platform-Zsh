@@ -66,14 +66,14 @@ StoreThemeCategoryValidationView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M StoreThemeCategoryValidationView__m_toValidationInfoDoc_0 1 1
-StoreThemeCategoryValidationView__m_toValidationInfoNode_1__pO() {
+StoreThemeCategoryValidationView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M StoreThemeCategoryValidationView__m_toValidationInfoNode_1__pO 2 2
+functions -M StoreThemeCategoryValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 StoreThemeCategoryValidationView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jr_str(jr_lit(jls_af57223e36cdc7bf)) )); return

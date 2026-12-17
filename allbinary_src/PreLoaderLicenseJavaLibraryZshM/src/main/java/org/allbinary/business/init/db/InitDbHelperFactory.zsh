@@ -87,7 +87,7 @@ InitDbHelperFactory__s_getInstance_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_anyType = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), l_classes, l_params) ))
+    (( l_anyType = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), l_classes, l_params) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -100,7 +100,7 @@ InitDbHelperFactory__s_getInstance_1__pO() {
     local -i l_abeClientInformation=0 l_anyType=0
     (( InitDbHelperFactory__clinit() ))
     (( l_abeClientInformation = p_abeClientInformation ))
-    (( l_anyType = jm_getInstance_4__hOSNN(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), 0, 0) ))
+    (( l_anyType = jm_getInstance_4__hOSNN__xAbeClientInformationInterface_String_0_0(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -182,7 +182,7 @@ LoggingInitInfo__s_get_0() {
 }
 functions -M LoggingInitInfo__s_get_0 0 0
 LoggingInitInfo__s_getTypeList_0() {
-    local -i l_allLogTypeVector=0 l_size=0 l_index=0 jfirst_N67701=0 l_logConfigInfo=0 l_logTypeVector=0
+    local -i l_allLogTypeVector=0 l_size=0 l_index=0 jfirst_N67803=0 l_logConfigInfo=0 l_logTypeVector=0
     (( LoggingInitInfo__clinit() ))
     (( LoggingInitInfo__s_updateIfNeeded_0() ))
     if (( (jexc != 0) )); then
@@ -197,12 +197,12 @@ LoggingInitInfo__s_getTypeList_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67701 = 1 ))
+    (( jfirst_N67803 = 1 ))
     while true; do
-        if (( (!jfirst_N67701) )); then
+        if (( (!jfirst_N67803) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67701 = 0 ))
+        (( jfirst_N67803 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -215,7 +215,7 @@ LoggingInitInfo__s_getTypeList_0() {
             break
         fi
         if (( jt(jm_isEnabled_0(l_logConfigInfo)) )); then
-            (( jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector) ))
+            (( jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector) ))
             if (( (jexc != 0) )); then
                 break
             fi

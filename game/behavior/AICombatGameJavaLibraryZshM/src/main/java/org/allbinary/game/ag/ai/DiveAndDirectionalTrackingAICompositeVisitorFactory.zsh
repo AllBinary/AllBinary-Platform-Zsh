@@ -50,12 +50,12 @@ DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0() {
     (( this )); return
 }
 functions -M DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0 0 0
-DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO() {
+DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI() {
     local -i this=${1/#$jMIN/$jMINX} p_diveBombAI=${2/#$jMIN/$jMINX}
     local -i l_diveBombAI=0
     (( l_diveBombAI = p_diveBombAI ))
     (( Visitor__s_getInstance_0() )); return
     (( 0 )); return
 }
-functions -M DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO 2 2
+functions -M DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI 2 2
 

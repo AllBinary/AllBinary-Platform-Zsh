@@ -55,7 +55,7 @@ StopAtEdgeAI__new_2() {
     (( this )); return
 }
 functions -M StopAtEdgeAI__new_2 2 2
-StopAtEdgeAI__m_processAI_1__pO() {
+StopAtEdgeAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_ownerLayerInterface=0 l_velocityInterfaceCompositeInterface=0 l_velocityProperties=0 l_x=0 l_y=0 l_x2=0 l_y2=0 l_width=0 l_height=0 l_displayInfo=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -138,5 +138,5 @@ StopAtEdgeAI__m_processAI_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M StopAtEdgeAI__m_processAI_1__pO 2 2
+functions -M StopAtEdgeAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 

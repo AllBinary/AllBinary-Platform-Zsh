@@ -87,7 +87,7 @@ HealthBarThreedAnimation__new_2() {
 functions -M HealthBarThreedAnimation__new_2 2 2
 HealthBarThreedAnimation__m_updateColor_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_colorBufferList=0 l_size=0 l_index=0 jfirst_N73483=0
+    local -i l_colorBufferList=0 l_size=0 l_index=0 jfirst_N73510=0
     (( l_colorBufferList = jm_getColor4BufferList_0(jm_getVertices_0(HealthBarThreedAnimation__uget_rectangle(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -97,13 +97,13 @@ HealthBarThreedAnimation__m_updateColor_0() {
         (( 0 )); return
     fi
     (( l_index = l_size ))
-    (( jfirst_N73483 = 1 ))
+    (( jfirst_N73510 = 1 ))
     while true; do
-        (( jfirst_N73483 = 0 ))
+        (( jfirst_N73510 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( jm_set_2__hIU(l_colorBufferList, l_index, HealthBarThreedAnimation__uget_basicColor(this)) ))
+        (( jm_set_2__hIU__xint_0(l_colorBufferList, l_index, HealthBarThreedAnimation__uget_basicColor(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -116,7 +116,7 @@ HealthBarThreedAnimation__m_updateColor_0() {
 functions -M HealthBarThreedAnimation__m_updateColor_0 1 1
 HealthBarThreedAnimation__m_updateSize_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_number3dBufferList=0 l_width=0 l_height=0 l_segsH=0 l_segsW=0 l_row=0 l_col=0 l_w=0 l_h=0 l_width5=0 l_height5=0 l_index=0 jfirst_N74046=0 jfirst_N74054=0
+    local -i l_number3dBufferList=0 l_width=0 l_height=0 l_segsH=0 l_segsW=0 l_row=0 l_col=0 l_w=0 l_h=0 l_width5=0 l_height5=0 l_index=0 jfirst_N74073=0 jfirst_N74081=0
     (( l_number3dBufferList = jm_getPointsOnFacesNumber3dBufferList_0(jm_getVertices_0(HealthBarThreedAnimation__uget_rectangle(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -133,22 +133,22 @@ HealthBarThreedAnimation__m_updateSize_0() {
     (( l_height5 = jd2f(jd((jf(jd2f(jl2d(l_height))) / jf(jd(2.0))))) ))
     (( l_index = 0 ))
     (( l_row = 0 ))
-    (( jfirst_N74046 = 1 ))
+    (( jfirst_N74073 = 1 ))
     while true; do
-        if (( (!jfirst_N74046) )); then
+        if (( (!jfirst_N74073) )); then
             (( l_row = ji((l_row + 1)) ))
         fi
-        (( jfirst_N74046 = 0 ))
+        (( jfirst_N74073 = 0 ))
         if (( (!jt(jb((l_row <= l_segsH)))) )); then
             break
         fi
         (( l_col = 0 ))
-        (( jfirst_N74054 = 1 ))
+        (( jfirst_N74081 = 1 ))
         while true; do
-            if (( (!jfirst_N74054) )); then
+            if (( (!jfirst_N74081) )); then
                 (( l_col = ji((l_col + 1)) ))
             fi
-            (( jfirst_N74054 = 0 ))
+            (( jfirst_N74081 = 0 ))
             if (( (!jt(jb((l_col <= l_segsW)))) )); then
                 break
             fi
@@ -186,7 +186,7 @@ HealthBarThreedAnimation__m_onHealthChange_1__pI() {
     (( 0 )); return
 }
 functions -M HealthBarThreedAnimation__m_onHealthChange_1__pI 2 2
-HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII() {
+HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_z=0 l_openGLESGraphics=0 l_gl=0 l_viewPosition=0 l_positionNumber3d=0
     (( l_graphics = p_graphics ))
@@ -218,11 +218,11 @@ HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawObject_2__hOO(HealthBarThreedAnimation__uget_object3dProcessor(this), l_gl, HealthBarThreedAnimation__uget_rectangle(this)) ))
+    (( jm_drawObject_2__hOO__xGL10_0(HealthBarThreedAnimation__uget_object3dProcessor(this), l_gl, HealthBarThreedAnimation__uget_rectangle(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII 5 5
+functions -M HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5 5
 

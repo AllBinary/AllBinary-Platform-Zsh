@@ -70,7 +70,7 @@ AnimationFrameToImageUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AnimationFrameToImageUtil__s_getInstance_0 0 0
-AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO() {
+AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX} p_height=${3/#$jMIN/$jMINX} p_animationInterface=${4/#$jMIN/$jMINX}
     local -i l_width=0 l_height=0 l_animationInterface=0 l_image=0 l_graphics=0 l_tranlateX=0 l_tranlateY=0
     (( l_width = p_width ))
@@ -90,7 +90,7 @@ AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,8 +101,8 @@ AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO() {
     (( l_image )); return
     (( 0 )); return
 }
-functions -M AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO 4 4
-AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO() {
+functions -M AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation 4 4
+AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX} p_height=${3/#$jMIN/$jMINX} p_animationInterface=${4/#$jMIN/$jMINX}
     local -i l_width=0 l_height=0 l_animationInterface=0 l_image=0 l_graphics=0
     (( l_width = p_width ))
@@ -116,12 +116,12 @@ AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_image )); return
     (( 0 )); return
 }
-functions -M AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO 4 4
+functions -M AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation 4 4
 

@@ -67,11 +67,11 @@ ABStringComponent__m_getForegroundBasicColor_0() {
     (( 0 )); return
 }
 functions -M ABStringComponent__m_getForegroundBasicColor_0 1 1
-ABStringComponent__m_setForegroundBasicColor_1__pO() {
+ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_foregroundBasicColor=${2/#$jMIN/$jMINX}
     local -i l_foregroundBasicColor=0
     (( l_foregroundBasicColor = p_foregroundBasicColor ))
     (( 0 )); return
 }
-functions -M ABStringComponent__m_setForegroundBasicColor_1__pO 2 2
+functions -M ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor 2 2
 

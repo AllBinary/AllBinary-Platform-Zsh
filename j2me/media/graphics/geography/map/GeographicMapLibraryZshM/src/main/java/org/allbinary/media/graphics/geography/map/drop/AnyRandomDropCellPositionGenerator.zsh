@@ -59,7 +59,7 @@ AnyRandomDropCellPositionGenerator__new_0() {
     (( this )); return
 }
 functions -M AnyRandomDropCellPositionGenerator__new_0 0 0
-AnyRandomDropCellPositionGenerator__m_update_2__pOO() {
+AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX} p_geographicMapInterface=${3/#$jMIN/$jMINX}
     local -i l_allBinaryGameLayerManager=0 l_geographicMapInterface=0 l_basicGeographicMapCellPositionFactory=0 l_randomFactory=0 l_tiledLayer=0 l_total=0 l_randomColumn=0 l_randomRow=0 l_geographicMapCellPosition=0 l_index=0 jfirst_N71238=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
@@ -103,8 +103,8 @@ AnyRandomDropCellPositionGenerator__m_update_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition)) )); then
-            (( jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition) ))
+        if (( jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)) )); then
+            (( jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -115,12 +115,12 @@ AnyRandomDropCellPositionGenerator__m_update_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M AnyRandomDropCellPositionGenerator__m_update_2__pOO 3 3
-AnyRandomDropCellPositionGenerator__m_processTick_1__pO() {
+functions -M AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3 3
+AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( 0 )); return
 }
-functions -M AnyRandomDropCellPositionGenerator__m_processTick_1__pO 2 2
+functions -M AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager 2 2
 

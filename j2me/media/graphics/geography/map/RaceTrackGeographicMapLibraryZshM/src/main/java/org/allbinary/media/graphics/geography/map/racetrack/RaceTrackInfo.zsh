@@ -76,14 +76,14 @@ RaceTrackInfo__m_getId_0() {
     (( 0 )); return
 }
 functions -M RaceTrackInfo__m_getId_0 1 1
-RaceTrackInfo__m_setId_1__pO() {
+RaceTrackInfo__m_setId_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
     local -i l_id=0
     (( l_id = p_id ))
     (( RaceTrackInfo__uset_id(this, l_id) ))
     (( 0 )); return
 }
-functions -M RaceTrackInfo__m_setId_1__pO 2 2
+functions -M RaceTrackInfo__m_setId_1__pO__xInteger 2 2
 RaceTrackInfo__m_getName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RaceTrackInfo__uget_name(this) )); return
@@ -146,40 +146,40 @@ RaceTrackInfo__m_getForegroundBasicColor_0() {
     (( 0 )); return
 }
 functions -M RaceTrackInfo__m_getForegroundBasicColor_0 1 1
-RaceTrackInfo__m_setForegroundBasicColor_1__pO() {
+RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_foregroundBasicColor=${2/#$jMIN/$jMINX}
     local -i l_foregroundBasicColor=0
     (( l_foregroundBasicColor = p_foregroundBasicColor ))
     (( RaceTrackInfo__uset_foregroundBasicColor(this, l_foregroundBasicColor) ))
     (( 0 )); return
 }
-functions -M RaceTrackInfo__m_setForegroundBasicColor_1__pO 2 2
+functions -M RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor 2 2
 RaceTrackInfo__m_getBackgroundBasicColor_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RaceTrackInfo__uget_backgroundBasicColor(this) )); return
     (( 0 )); return
 }
 functions -M RaceTrackInfo__m_getBackgroundBasicColor_0 1 1
-RaceTrackInfo__m_setBackgroundBasicColor_1__pO() {
+RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_backgroundBasicColor=${2/#$jMIN/$jMINX}
     local -i l_backgroundBasicColor=0
     (( l_backgroundBasicColor = p_backgroundBasicColor ))
     (( RaceTrackInfo__uset_backgroundBasicColor(this, l_backgroundBasicColor) ))
     (( 0 )); return
 }
-functions -M RaceTrackInfo__m_setBackgroundBasicColor_1__pO 2 2
+functions -M RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor 2 2
 RaceTrackInfo__m_getRaceTrackFrictionProperties_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RaceTrackInfo__uget_raceTrackFrictionProperties(this) )); return
     (( 0 )); return
 }
 functions -M RaceTrackInfo__m_getRaceTrackFrictionProperties_0 1 1
-RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO() {
+RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_raceTrackFrictionProperties=${2/#$jMIN/$jMINX}
     local -i l_raceTrackFrictionProperties=0
     (( l_raceTrackFrictionProperties = p_raceTrackFrictionProperties ))
     (( RaceTrackInfo__uset_raceTrackFrictionProperties(this, l_raceTrackFrictionProperties) ))
     (( 0 )); return
 }
-functions -M RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO 2 2
+functions -M RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties 2 2
 

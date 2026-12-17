@@ -76,14 +76,14 @@ AbCryptUtil__new_0() {
     (( this )); return
 }
 functions -M AbCryptUtil__new_0 0 0
-AbCryptUtil__m_decrypt_2__pOS() {
+AbCryptUtil__m_decrypt_2__pOS__xInputStream_String() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_key=${3/#$jMIN/$jMINX}
     local -i l_inputStream=0 l_key=0 l_outputStream=0 l_abCrypt=0 jsave_N68465=0
     (( l_inputStream = p_inputStream ))
     (( l_key = p_key ))
     (( l_outputStream = 0 ))
     while true; do
-        (( l_outputStream = jm_get_3__hOOA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384)) ))
+        (( l_outputStream = jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -100,11 +100,11 @@ AbCryptUtil__m_decrypt_2__pOS() {
     done
     (( jsave_N68465 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(AbCryptUtil__uget_streamUtil(this), l_outputStream) ))
+    (( jm_close_1__hO__xByteArrayOutputStream(AbCryptUtil__uget_streamUtil(this), l_outputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_close_1__hO(AbCryptUtil__uget_streamUtil(this), l_inputStream) ))
+    (( jm_close_1__hO__xInputStream(AbCryptUtil__uget_streamUtil(this), l_inputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,5 +116,5 @@ AbCryptUtil__m_decrypt_2__pOS() {
     fi
     (( 0 )); return
 }
-functions -M AbCryptUtil__m_decrypt_2__pOS 3 3
+functions -M AbCryptUtil__m_decrypt_2__pOS__xInputStream_String 3 3
 

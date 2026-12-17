@@ -54,7 +54,7 @@ SpecialStrafeLeftGameInputInterfaceProcessor__new_1() {
     (( this )); return
 }
 functions -M SpecialStrafeLeftGameInputInterfaceProcessor__new_1 1 1
-SpecialStrafeLeftGameInputInterfaceProcessor__m_processEvent_2__pOO() {
+SpecialStrafeLeftGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_gameKeyEvent=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -65,5 +65,5 @@ SpecialStrafeLeftGameInputInterfaceProcessor__m_processEvent_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M SpecialStrafeLeftGameInputInterfaceProcessor__m_processEvent_2__pOO 3 3
+functions -M SpecialStrafeLeftGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
 

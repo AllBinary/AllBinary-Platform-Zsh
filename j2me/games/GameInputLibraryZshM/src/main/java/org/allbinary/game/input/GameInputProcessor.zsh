@@ -71,23 +71,23 @@ GameInputProcessor__new_0() {
     (( this )); return
 }
 functions -M GameInputProcessor__new_0 0 0
-GameInputProcessor__m_processEvent_2__pOO() {
+GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_gameKeyEvent=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M GameInputProcessor__m_processEvent_2__pOO 3 3
-GameInputProcessor__m_processReleasedEvent_2__pOO() {
+functions -M GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_gameKeyEvent=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M GameInputProcessor__m_processReleasedEvent_2__pOO 3 3
-GameInputProcessor__m_processAnalog_3__pOOI() {
+functions -M GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX} p_analogValue=${4/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_gameKeyEvent=0 l_analogValue=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -95,21 +95,21 @@ GameInputProcessor__m_processAnalog_3__pOOI() {
     (( l_analogValue = p_analogValue ))
     (( 0 )); return
 }
-functions -M GameInputProcessor__m_processAnalog_3__pOOI 4 4
-GameInputProcessor__m_process_2__pOO() {
+functions -M GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4 4
+GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_keyAsInteger=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_keyAsInteger=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_keyAsInteger = p_keyAsInteger ))
     (( 0 )); return
 }
-functions -M GameInputProcessor__m_process_2__pOO 3 3
-GameInputProcessor__m_processReleased_2__pOO() {
+functions -M GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer 3 3
+GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_keyAsInteger=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_keyAsInteger=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_keyAsInteger = p_keyAsInteger ))
     (( 0 )); return
 }
-functions -M GameInputProcessor__m_processReleased_2__pOO 3 3
+functions -M GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer 3 3
 

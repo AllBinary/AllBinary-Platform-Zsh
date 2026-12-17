@@ -71,7 +71,7 @@ LogUtil__new_0() {
     (( this )); return
 }
 functions -M LogUtil__new_0 0 0
-LogUtil__m_putL_1__pO() {
+LogUtil__m_putL_1__pO__xLog() {
     local -i this=${1/#$jMIN/$jMINX} p_log=${2/#$jMIN/$jMINX}
     local -i l_log=0 l_specialMessage=0 l_anyType=0 l_functionName=0 l_exception=0
     (( l_log = p_log ))
@@ -91,26 +91,26 @@ LogUtil__m_putL_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception) ))
+    (( jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LogUtil__m_putL_1__pO 2 2
-LogUtil__m_putF_3__pSOS() {
+functions -M LogUtil__m_putL_1__pO__xLog 2 2
+LogUtil__m_putF_3__pSOS__xString_Any_String() {
     local -i this=${1/#$jMIN/$jMINX} p_specialMessage=${2/#$jMIN/$jMINX} p_anyType=${3/#$jMIN/$jMINX} p_functionName=${4/#$jMIN/$jMINX}
     local -i l_specialMessage=0 l_anyType=0 l_functionName=0
     (( l_specialMessage = p_specialMessage ))
     (( l_anyType = p_anyType ))
     (( l_functionName = p_functionName ))
-    (( FileLog__s_put_3__hSOS(l_specialMessage, l_anyType, l_functionName) ))
+    (( FileLog__s_put_3__hSOS__xString_Any_String(l_specialMessage, l_anyType, l_functionName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LogUtil__m_putF_3__pSOS 4 4
+functions -M LogUtil__m_putF_3__pSOS__xString_Any_String 4 4
 LogUtil__m_putFS_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_specialMessage=${2/#$jMIN/$jMINX} p_className=${3/#$jMIN/$jMINX} p_functionName=${4/#$jMIN/$jMINX}
     local -i l_specialMessage=0 l_className=0 l_functionName=0
@@ -124,18 +124,18 @@ LogUtil__m_putFS_3__pSSS() {
     (( 0 )); return
 }
 functions -M LogUtil__m_putFS_3__pSSS 4 4
-LogUtil__m_put_4__pSOSO() {
+LogUtil__m_put_4__pSOSO__xString_Any_String_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_specialMessage=${2/#$jMIN/$jMINX} p_anyType=${3/#$jMIN/$jMINX} p_functionName=${4/#$jMIN/$jMINX} p_exception=${5/#$jMIN/$jMINX}
     local -i l_specialMessage=0 l_anyType=0 l_functionName=0 l_exception=0
     (( l_specialMessage = p_specialMessage ))
     (( l_anyType = p_anyType ))
     (( l_functionName = p_functionName ))
     (( l_exception = p_exception ))
-    (( FileLog__s_put_4__hSOSO(l_specialMessage, l_anyType, l_functionName, l_exception) ))
+    (( FileLog__s_put_4__hSOSO__xString_Any_String_Throwable(l_specialMessage, l_anyType, l_functionName, l_exception) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LogUtil__m_put_4__pSOSO 5 5
+functions -M LogUtil__m_put_4__pSOSO__xString_Any_String_Any 5 5
 

@@ -85,7 +85,7 @@ BasicTextEmailHelper__m_send_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_INSTALLER(), l_adminEmailInfo) ))
+    (( jm_receiveEmailInfo_2__hUO__x0_EmailInfo(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_INSTALLER(), l_adminEmailInfo) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

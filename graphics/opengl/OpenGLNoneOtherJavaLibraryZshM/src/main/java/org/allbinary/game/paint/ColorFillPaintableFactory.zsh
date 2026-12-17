@@ -70,7 +70,7 @@ ColorFillPaintableFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ColorFillPaintableFactory__s_getInstance_0 0 0
-ColorFillPaintableFactory__m_getInstance_2__pOZ() {
+ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX} p_forThreedCanvas=${3/#$jMIN/$jMINX}
     local -i l_basicColor=0 l_forThreedCanvas=0 l_operatingSystem=0
     (( l_basicColor = p_basicColor ))
@@ -86,5 +86,5 @@ ColorFillPaintableFactory__m_getInstance_2__pOZ() {
     fi
     (( 0 )); return
 }
-functions -M ColorFillPaintableFactory__m_getInstance_2__pOZ 3 3
+functions -M ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean 3 3
 

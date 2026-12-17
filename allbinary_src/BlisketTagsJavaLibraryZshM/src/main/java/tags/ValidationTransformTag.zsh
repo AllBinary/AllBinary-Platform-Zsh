@@ -100,7 +100,7 @@ ValidationTransformTag__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ValidationTransformTag__uget_logUtil(this), jgetf_EXCEPTION(ValidationTransformTag__uget_commonStrings(this)), this, jgetf_IS_VALID(ValidationTransformTag__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ValidationTransformTag__uget_logUtil(this), jgetf_EXCEPTION(ValidationTransformTag__uget_commonStrings(this)), this, jgetf_IS_VALID(ValidationTransformTag__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -139,7 +139,7 @@ ValidationTransformTag__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ValidationTransformTag__uget_logUtil(this), jgetf_EXCEPTION(ValidationTransformTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ValidationTransformTag__uget_logUtil(this), jgetf_EXCEPTION(ValidationTransformTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -192,7 +192,7 @@ ValidationTransformTag__m_doStartTag_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(ValidationTransformTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ValidationTransformTag__uget_tagStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(ValidationTransformTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ValidationTransformTag__uget_tagStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -227,7 +227,7 @@ ValidationTransformTag__m_doStartTag_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS(ValidationTransformTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ValidationTransformTag__uget_tagStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(ValidationTransformTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ValidationTransformTag__uget_tagStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -267,7 +267,7 @@ ValidationTransformTag__m_doStartTag_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS(ValidationTransformTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ValidationTransformTag__uget_tagStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(ValidationTransformTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ValidationTransformTag__uget_tagStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -306,7 +306,7 @@ functions -M ValidationTransformTag__m_doStartTag_0 1 1
 ValidationTransformTag__m_doEndTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(ValidationTransformTag__uget_logUtil(this), jr_str(jr_lit(jls_61e541a89152665c)), this, jr_str(jr_lit(jls_e1cd7938c942b134))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ValidationTransformTag__uget_logUtil(this), jr_str(jr_lit(jls_61e541a89152665c)), this, jr_str(jr_lit(jls_e1cd7938c942b134))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

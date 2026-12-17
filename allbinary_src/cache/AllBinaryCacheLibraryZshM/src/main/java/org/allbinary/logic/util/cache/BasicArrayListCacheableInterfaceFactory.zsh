@@ -50,12 +50,12 @@ BasicArrayListCacheableInterfaceFactory__new_0() {
     (( this )); return
 }
 functions -M BasicArrayListCacheableInterfaceFactory__new_0 0 0
-BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO() {
+BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
     (( BasicArrayListCacheable__new_0() )); return
     (( 0 )); return
 }
-functions -M BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO 2 2
+functions -M BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO__xAny 2 2
 

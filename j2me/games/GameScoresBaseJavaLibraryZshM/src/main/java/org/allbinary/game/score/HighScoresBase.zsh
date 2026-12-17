@@ -56,7 +56,7 @@ HighScoresBase__new_0() {
     (( this )); return
 }
 functions -M HighScoresBase__new_0 0 0
-HighScoresBase__m_fetchHighScores_2__pOO() {
+HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener() {
     local -i this=${1/#$jMIN/$jMINX} p_gameInfo=${2/#$jMIN/$jMINX} p_highScoresResultsListener=${3/#$jMIN/$jMINX}
     local -i l_gameInfo=0 l_highScoresResultsListener=0
     (( l_gameInfo = p_gameInfo ))
@@ -67,8 +67,8 @@ HighScoresBase__m_fetchHighScores_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M HighScoresBase__m_fetchHighScores_2__pOO 3 3
-HighScoresBase__m_fetchHighScoresPreload_3__pOOZ() {
+functions -M HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener 3 3
+HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_gameInfo=${2/#$jMIN/$jMINX} p_highScoresResultsListener=${3/#$jMIN/$jMINX} p_preload=${4/#$jMIN/$jMINX}
     local -i l_gameInfo=0 l_highScoresResultsListener=0 l_preload=0
     (( l_gameInfo = p_gameInfo ))
@@ -80,7 +80,7 @@ HighScoresBase__m_fetchHighScoresPreload_3__pOOZ() {
     fi
     (( 0 )); return
 }
-functions -M HighScoresBase__m_fetchHighScoresPreload_3__pOOZ 4 4
+functions -M HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean 4 4
 HighScoresBase__m_createHighScoresHelper_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))

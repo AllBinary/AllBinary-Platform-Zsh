@@ -37,39 +37,39 @@ ShaderOpenGLProcessor__new_0() {
     (( this )); return
 }
 functions -M ShaderOpenGLProcessor__new_0 0 0
-ShaderOpenGLProcessor__m_process0_1__pO() {
+ShaderOpenGLProcessor__m_process0_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
     (( 0 )); return
 }
-functions -M ShaderOpenGLProcessor__m_process0_1__pO 2 2
-ShaderOpenGLProcessor__m_process1_1__pO() {
+functions -M ShaderOpenGLProcessor__m_process0_1__pO__xGL10 2 2
+ShaderOpenGLProcessor__m_process1_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
     (( 0 )); return
 }
-functions -M ShaderOpenGLProcessor__m_process1_1__pO 2 2
-ShaderOpenGLProcessor__m_process_1__pO() {
+functions -M ShaderOpenGLProcessor__m_process1_1__pO__xGL10 2 2
+ShaderOpenGLProcessor__m_process_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
     (( 0 )); return
 }
-functions -M ShaderOpenGLProcessor__m_process_1__pO 2 2
-ShaderOpenGLProcessor__m_process2_1__pO() {
+functions -M ShaderOpenGLProcessor__m_process_1__pO__xGL10 2 2
+ShaderOpenGLProcessor__m_process2_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
     (( 0 )); return
 }
-functions -M ShaderOpenGLProcessor__m_process2_1__pO 2 2
-ShaderOpenGLProcessor__m_process3_1__pO() {
+functions -M ShaderOpenGLProcessor__m_process2_1__pO__xGL10 2 2
+ShaderOpenGLProcessor__m_process3_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
     (( 0 )); return
 }
-functions -M ShaderOpenGLProcessor__m_process3_1__pO 2 2
+functions -M ShaderOpenGLProcessor__m_process3_1__pO__xGL10 2 2
 

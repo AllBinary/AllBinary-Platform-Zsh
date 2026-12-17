@@ -134,7 +134,7 @@ SqlConnectionPool__m_get_1__pS() {
             (( 0 )); return
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGPOOL(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(SqlConnectionPool__uget_logUtil(this), jr_concat(SqlConnectionPool__uget_FIRST_NEW_CONNECTION_CREATED(this), l_url), this, SqlConnectionPool__uget_METHOD_GET(this)) ))
+            (( jm_putF_3__hSOS__xString_0_String(SqlConnectionPool__uget_logUtil(this), jr_concat(SqlConnectionPool__uget_FIRST_NEW_CONNECTION_CREATED(this), l_url), this, SqlConnectionPool__uget_METHOD_GET(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -171,7 +171,7 @@ SqlConnectionPool__m_get_1__pS() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS(SqlConnectionPool__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, SqlConnectionPool__uget_METHOD_GET(this)) ))
+                (( jm_putF_3__hSOS__xString_0_String(SqlConnectionPool__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, SqlConnectionPool__uget_METHOD_GET(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -179,7 +179,7 @@ SqlConnectionPool__m_get_1__pS() {
             (( DriverManager__s_getConnection_1__hS(l_url) )); return
         elif (( jt(jb((jm_size_0(l_connectionVector) == 0))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGPOOL(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(SqlConnectionPool__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), SqlConnectionPool__uget_NEW_CONNECTION_FOR(this)), l_url), SqlConnectionPool__uget_CREATED(this))), this, SqlConnectionPool__uget_METHOD_GET(this)) ))
+                (( jm_putF_3__hSOS__xString_0_String(SqlConnectionPool__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), SqlConnectionPool__uget_NEW_CONNECTION_FOR(this)), l_url), SqlConnectionPool__uget_CREATED(this))), this, SqlConnectionPool__uget_METHOD_GET(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -209,11 +209,11 @@ SqlConnectionPool__m_get_1__pS() {
                     break
                 fi
                 if (( jt(jnot(jm_isClosed_0(l_sqlConnection))) )); then
-                    (( jm_remove_1__hO(l_connectionVector, l_sqlConnection) ))
+                    (( jm_remove_1__hO__xConnection(l_connectionVector, l_sqlConnection) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_put_2__hSO(SqlConnectionPool__uget_connectionHashMap(this), l_url, l_connectionVector) ))
+                    (( jm_put_2__hSO__xString_BasicArrayList(SqlConnectionPool__uget_connectionHashMap(this), l_url, l_connectionVector) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -238,11 +238,11 @@ SqlConnectionPool__m_get_1__pS() {
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        (( jm_putF_3__hSOS(SqlConnectionPool__uget_logUtil(this), jr_concat(SqlConnectionPool__uget_NUMBER_OF_SQL_CONNECTION_VECTORS(this), jr_strOfLong(jm_size_0(SqlConnectionPool__uget_connectionHashMap(this)))), this, SqlConnectionPool__uget_METHOD_GET(this)) ))
+                        (( jm_putF_3__hSOS__xString_0_String(SqlConnectionPool__uget_logUtil(this), jr_concat(SqlConnectionPool__uget_NUMBER_OF_SQL_CONNECTION_VECTORS(this), jr_strOfLong(jm_size_0(SqlConnectionPool__uget_connectionHashMap(this)))), this, SqlConnectionPool__uget_METHOD_GET(this)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        (( jm_putF_3__hSOS(SqlConnectionPool__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, SqlConnectionPool__uget_METHOD_GET(this)) ))
+                        (( jm_putF_3__hSOS__xString_0_String(SqlConnectionPool__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, SqlConnectionPool__uget_METHOD_GET(this)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
@@ -272,7 +272,7 @@ SqlConnectionPool__m_get_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(SqlConnectionPool__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, SqlConnectionPool__uget_METHOD_GET(this)) ))
+        (( jm_putF_3__hSOS__xString_0_String(SqlConnectionPool__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, SqlConnectionPool__uget_METHOD_GET(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -281,7 +281,7 @@ SqlConnectionPool__m_get_1__pS() {
     (( 0 )); return
 }
 functions -M SqlConnectionPool__m_get_1__pS 2 2
-SqlConnectionPool__m_add_2__pSO() {
+SqlConnectionPool__m_add_2__pSO__xString_Connection() {
     local -i this=${1/#$jMIN/$jMINX} p_url=${2/#$jMIN/$jMINX} p_sqlConnection=${3/#$jMIN/$jMINX}
     local -i l_url=0 l_sqlConnection=0 l_connectionVector=0 l_stringBuffer=0
     (( l_url = p_url ))
@@ -297,7 +297,7 @@ SqlConnectionPool__m_add_2__pSO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hO(l_connectionVector, l_sqlConnection) ))
+            (( jm_add_1__hO__xConnection(l_connectionVector, l_sqlConnection) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -312,11 +312,11 @@ SqlConnectionPool__m_add_2__pSO() {
                     (( 0 )); return
                 fi
             fi
-            (( jm_add_1__hO(l_connectionVector, l_sqlConnection) ))
+            (( jm_add_1__hO__xConnection(l_connectionVector, l_sqlConnection) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_2__hSO(SqlConnectionPool__uget_connectionHashMap(this), l_url, l_connectionVector) ))
+            (( jm_put_2__hSO__xString_BasicArrayList(SqlConnectionPool__uget_connectionHashMap(this), l_url, l_connectionVector) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -342,25 +342,25 @@ SqlConnectionPool__m_add_2__pSO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS(SqlConnectionPool__uget_logUtil(this), jr_concat(SqlConnectionPool__uget_NUMBER_OF_SQL_CONNECTION_VECTORS(this), jr_strOfLong(jm_size_0(SqlConnectionPool__uget_connectionHashMap(this)))), this, SqlConnectionPool__uget_METHOD_ADD(this)) ))
+            (( jm_putF_3__hSOS__xString_0_String(SqlConnectionPool__uget_logUtil(this), jr_concat(SqlConnectionPool__uget_NUMBER_OF_SQL_CONNECTION_VECTORS(this), jr_strOfLong(jm_size_0(SqlConnectionPool__uget_connectionHashMap(this)))), this, SqlConnectionPool__uget_METHOD_ADD(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS(SqlConnectionPool__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, SqlConnectionPool__uget_METHOD_ADD(this)) ))
+            (( jm_putF_3__hSOS__xString_0_String(SqlConnectionPool__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, SqlConnectionPool__uget_METHOD_ADD(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGPOOL(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(SqlConnectionPool__uget_logUtil(this), SqlConnectionPool__uget_CONNECTION_ALLREADY_CLOSED(this), this, SqlConnectionPool__uget_METHOD_ADD(this)) ))
+        (( jm_putF_3__hSOS__xString_0_String(SqlConnectionPool__uget_logUtil(this), SqlConnectionPool__uget_CONNECTION_ALLREADY_CLOSED(this), this, SqlConnectionPool__uget_METHOD_ADD(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M SqlConnectionPool__m_add_2__pSO 3 3
+functions -M SqlConnectionPool__m_add_2__pSO__xString_Connection 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_8131829febeea5f0=(70 105 114 115 116 32 78 101 119 32 67 111 110 110 101 99 116 105 111 110 32 67 114 101 97 116 101 100 58 32)
 typeset -ga jls_53a4cbae5a88b3c1=(70 105 114 115 116 32)

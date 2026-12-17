@@ -117,7 +117,7 @@ InputImageType__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(InputImageType__sget_hashMap(), jm_getName_0(this), this) ))
+    (( jm_put_2__hSO__xString_0(InputImageType__sget_hashMap(), jm_getName_0(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

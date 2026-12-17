@@ -512,14 +512,14 @@ AndroidKeyFactory__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(AndroidKeyFactory__uget_logUtil(this), jr_str(jr_lit(jls_e2cbb97c818ce4b3)), this, jgetf_INIT(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(AndroidKeyFactory__uget_logUtil(this), jr_str(jr_lit(jls_e2cbb97c818ce4b3)), this, jgetf_INIT(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M AndroidKeyFactory__m_init_0 1 1
-AndroidKeyFactory__m_isSubmission_1__pO() {
+AndroidKeyFactory__m_isSubmission_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -531,16 +531,16 @@ AndroidKeyFactory__m_isSubmission_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AndroidKeyFactory__m_isSubmission_1__pO 2 2
-AndroidKeyFactory__m_isDelete_1__pO() {
+functions -M AndroidKeyFactory__m_isSubmission_1__pO__xInput 2 2
+AndroidKeyFactory__m_isDelete_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AndroidKeyFactory__m_isDelete_1__pO 2 2
-AndroidKeyFactory__m_isBackSpace_1__pO() {
+functions -M AndroidKeyFactory__m_isDelete_1__pO__xInput 2 2
+AndroidKeyFactory__m_isBackSpace_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -550,8 +550,8 @@ AndroidKeyFactory__m_isBackSpace_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AndroidKeyFactory__m_isBackSpace_1__pO 2 2
-AndroidKeyFactory__m_isLeft_1__pO() {
+functions -M AndroidKeyFactory__m_isBackSpace_1__pO__xInput 2 2
+AndroidKeyFactory__m_isLeft_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -561,8 +561,8 @@ AndroidKeyFactory__m_isLeft_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AndroidKeyFactory__m_isLeft_1__pO 2 2
-AndroidKeyFactory__m_isRight_1__pO() {
+functions -M AndroidKeyFactory__m_isLeft_1__pO__xInput 2 2
+AndroidKeyFactory__m_isRight_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -572,8 +572,8 @@ AndroidKeyFactory__m_isRight_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AndroidKeyFactory__m_isRight_1__pO 2 2
-AndroidKeyFactory__m_isUp_1__pO() {
+functions -M AndroidKeyFactory__m_isRight_1__pO__xInput 2 2
+AndroidKeyFactory__m_isUp_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -583,8 +583,8 @@ AndroidKeyFactory__m_isUp_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AndroidKeyFactory__m_isUp_1__pO 2 2
-AndroidKeyFactory__m_isDown_1__pO() {
+functions -M AndroidKeyFactory__m_isUp_1__pO__xInput 2 2
+AndroidKeyFactory__m_isDown_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -594,8 +594,8 @@ AndroidKeyFactory__m_isDown_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AndroidKeyFactory__m_isDown_1__pO 2 2
-AndroidKeyFactory__m_isEnter_1__pO() {
+functions -M AndroidKeyFactory__m_isDown_1__pO__xInput 2 2
+AndroidKeyFactory__m_isEnter_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -609,7 +609,7 @@ AndroidKeyFactory__m_isEnter_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AndroidKeyFactory__m_isEnter_1__pO 2 2
+functions -M AndroidKeyFactory__m_isEnter_1__pO__xInput 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_455d58c06efb25a1=(85 78 75 78 79 87 78)
 typeset -ga jls_68c3073d9b20c639=(83 79 70 84 95 76 69 70 84)

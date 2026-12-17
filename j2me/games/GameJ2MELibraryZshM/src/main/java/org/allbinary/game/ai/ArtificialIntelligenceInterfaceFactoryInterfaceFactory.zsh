@@ -84,11 +84,11 @@ ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0 0 0
-ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO() {
+ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_typeInteger=0 l_type=0 l_artificialIntelligenceInterfaceFactoryInterface=0
     (( l_hashtable = p_hashtable ))
-    (( l_typeInteger = jm_get_1__hO(l_hashtable, BasicAI__sget_ID()) ))
+    (( l_typeInteger = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_ID()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -103,16 +103,16 @@ ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollect
     (( l_artificialIntelligenceInterfaceFactoryInterface )); return
     (( 0 )); return
 }
-functions -M ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO 2 2
-ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO() {
+functions -M ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable 2 2
+ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_artificialIntelligenceInterfaceFactoryInterface=${2/#$jMIN/$jMINX}
     local -i l_artificialIntelligenceInterfaceFactoryInterface=0
     (( l_artificialIntelligenceInterfaceFactoryInterface = p_artificialIntelligenceInterfaceFactoryInterface ))
-    (( jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface) ))
+    (( jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO 2 2
+functions -M ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface 2 2
 

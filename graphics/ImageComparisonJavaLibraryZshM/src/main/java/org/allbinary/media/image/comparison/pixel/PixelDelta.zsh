@@ -41,11 +41,11 @@ PixelDelta__init_2() {
         (( 0 )); return
     fi
     (( PixelDelta__initFields(this) ))
-    (( jm_setPoint_1__hO(this, l_point) ))
+    (( jm_setPoint_1__hO__xGPoint(this, l_point) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColorDelta_1__hO(this, l_colorDelta) ))
+    (( jm_setColorDelta_1__hO__xColorDelta(this, l_colorDelta) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,7 +80,7 @@ PixelDelta__s_getKey_2__pOO() {
     (( PixelDelta__clinit() ))
     (( l_point = p_point ))
     (( l_colorDelta = p_colorDelta ))
-    (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_point)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_toString_0(jm_getKey_0(l_colorDelta)))) )); return
+    (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), jm_hashCode_1__hO__xGPoint(TsUtil__s_getInstance_0(), l_point)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_toString_0(jm_getKey_0(l_colorDelta)))) )); return
     (( 0 )); return
 }
 functions -M PixelDelta__s_getKey_2__pOO 2 2
@@ -90,28 +90,28 @@ PixelDelta__m_getPoint_0() {
     (( 0 )); return
 }
 functions -M PixelDelta__m_getPoint_0 1 1
-PixelDelta__m_setPoint_1__pO() {
+PixelDelta__m_setPoint_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_point=0
     (( l_point = p_point ))
     (( PixelDelta__uset_point(this, l_point) ))
     (( 0 )); return
 }
-functions -M PixelDelta__m_setPoint_1__pO 2 2
+functions -M PixelDelta__m_setPoint_1__pO__xGPoint 2 2
 PixelDelta__m_getColorDelta_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PixelDelta__uget_colorDelta(this) )); return
     (( 0 )); return
 }
 functions -M PixelDelta__m_getColorDelta_0 1 1
-PixelDelta__m_setColorDelta_1__pO() {
+PixelDelta__m_setColorDelta_1__pO__xColorDelta() {
     local -i this=${1/#$jMIN/$jMINX} p_colorDelta=${2/#$jMIN/$jMINX}
     local -i l_colorDelta=0
     (( l_colorDelta = p_colorDelta ))
     (( PixelDelta__uset_colorDelta(this, l_colorDelta) ))
     (( 0 )); return
 }
-functions -M PixelDelta__m_setColorDelta_1__pO 2 2
+functions -M PixelDelta__m_setColorDelta_1__pO__xColorDelta 2 2
 PixelDelta__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_0fe620637159d3c9))), jm_toString_0(PixelDelta__uget_point(this))), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_0(PixelDelta__uget_colorDelta(this)))) )); return

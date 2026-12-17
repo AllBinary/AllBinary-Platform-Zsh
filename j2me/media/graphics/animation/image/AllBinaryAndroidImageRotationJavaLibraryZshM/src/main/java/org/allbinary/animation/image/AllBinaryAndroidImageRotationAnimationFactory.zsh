@@ -169,7 +169,7 @@ AllBinaryAndroidImageRotationAnimationFactory__m_getCanvasImage_0() {
         (( 0 )); return
     fi
     if (( jt(jb((jt(AllBinaryAndroidImageRotationAnimationFactory__uget_resizeCanvasForRotation(this)) && jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))))))) )); then
-        (( jm_createImageScale_3__hUDZ(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this), jd(1.44), 0) )); return
+        (( jm_createImageScale_3__hUDZ__x0_float_boolean(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this), jd(1.44), 0) )); return
     else
         (( jm_getImage_0(this) )); return
     fi
@@ -184,11 +184,11 @@ AllBinaryAndroidImageRotationAnimationFactory__m_getInstance_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_scaledImage = jm_createImage_5__hOIIII(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_canvasImage, jgetf_width(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties(this))) ))
+    (( l_scaledImage = jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_canvasImage, jgetf_width(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_copyOfScaledImage = jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), l_scaledImage) ))
+    (( l_copyOfScaledImage = jm_createImage_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), l_scaledImage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

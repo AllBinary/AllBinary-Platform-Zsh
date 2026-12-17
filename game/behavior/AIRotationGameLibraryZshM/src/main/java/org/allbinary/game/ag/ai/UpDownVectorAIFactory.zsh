@@ -50,7 +50,7 @@ UpDownVectorAIFactory__new_0() {
     (( this )); return
 }
 functions -M UpDownVectorAIFactory__new_0 0 0
-UpDownVectorAIFactory__m_getInstance_3__pOOO() {
+UpDownVectorAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_ownerLayerInterface=${3/#$jMIN/$jMINX} p_gameInput=${4/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_ownerLayerInterface=0 l_gameInput=0
     (( l_hashtable = p_hashtable ))
@@ -59,5 +59,5 @@ UpDownVectorAIFactory__m_getInstance_3__pOOO() {
     (( UpDownVectorAI__new_2(l_ownerLayerInterface, l_gameInput) )); return
     (( 0 )); return
 }
-functions -M UpDownVectorAIFactory__m_getInstance_3__pOOO 4 4
+functions -M UpDownVectorAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput 4 4
 

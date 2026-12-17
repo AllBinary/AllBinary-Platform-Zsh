@@ -115,7 +115,7 @@ BasicDecimal__m_setlong_1__pL() {
     (( 0 )); return
 }
 functions -M BasicDecimal__m_setlong_1__pL 2 2
-BasicDecimal__m_set_1__pO() {
+BasicDecimal__m_set_1__pO__xBasicDecimal() {
     local -i this=${1/#$jMIN/$jMINX} p_bigDecimal=${2/#$jMIN/$jMINX}
     local -i l_bigDecimal=0
     (( l_bigDecimal = p_bigDecimal ))
@@ -129,7 +129,7 @@ BasicDecimal__m_set_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicDecimal__m_set_1__pO 2 2
+functions -M BasicDecimal__m_set_1__pO__xBasicDecimal 2 2
 BasicDecimal__m_addint_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
@@ -154,7 +154,7 @@ BasicDecimal__m_addlong_1__pL() {
     (( 0 )); return
 }
 functions -M BasicDecimal__m_addlong_1__pL 2 2
-BasicDecimal__m_add_1__pO() {
+BasicDecimal__m_add_1__pO__xBasicDecimal() {
     local -i this=${1/#$jMIN/$jMINX} p_bigDecimal=${2/#$jMIN/$jMINX}
     local -i l_bigDecimal=0
     (( l_bigDecimal = p_bigDecimal ))
@@ -168,7 +168,7 @@ BasicDecimal__m_add_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicDecimal__m_add_1__pO 2 2
+functions -M BasicDecimal__m_add_1__pO__xBasicDecimal 2 2
 BasicDecimal__m_subtractint_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
@@ -193,7 +193,7 @@ BasicDecimal__m_subtractlong_1__pL() {
     (( 0 )); return
 }
 functions -M BasicDecimal__m_subtractlong_1__pL 2 2
-BasicDecimal__m_subtract_1__pO() {
+BasicDecimal__m_subtract_1__pO__xBasicDecimal() {
     local -i this=${1/#$jMIN/$jMINX} p_bigDecimal=${2/#$jMIN/$jMINX}
     local -i l_bigDecimal=0
     (( l_bigDecimal = p_bigDecimal ))
@@ -207,7 +207,7 @@ BasicDecimal__m_subtract_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicDecimal__m_subtract_1__pO 2 2
+functions -M BasicDecimal__m_subtract_1__pO__xBasicDecimal 2 2
 BasicDecimal__m_multiplyint_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
@@ -232,7 +232,7 @@ BasicDecimal__m_multiplylong_1__pL() {
     (( 0 )); return
 }
 functions -M BasicDecimal__m_multiplylong_1__pL 2 2
-BasicDecimal__m_multiply_1__pO() {
+BasicDecimal__m_multiply_1__pO__xBasicDecimal() {
     local -i this=${1/#$jMIN/$jMINX} p_bigDecimal=${2/#$jMIN/$jMINX}
     local -i l_bigDecimal=0
     (( l_bigDecimal = p_bigDecimal ))
@@ -246,7 +246,7 @@ BasicDecimal__m_multiply_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicDecimal__m_multiply_1__pO 2 2
+functions -M BasicDecimal__m_multiply_1__pO__xBasicDecimal 2 2
 BasicDecimal__m_divideint_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
@@ -271,7 +271,7 @@ BasicDecimal__m_dividelong_1__pL() {
     (( 0 )); return
 }
 functions -M BasicDecimal__m_dividelong_1__pL 2 2
-BasicDecimal__m_divide_1__pO() {
+BasicDecimal__m_divide_1__pO__xBasicDecimal() {
     local -i this=${1/#$jMIN/$jMINX} p_bigDecimal=${2/#$jMIN/$jMINX}
     local -i l_bigDecimal=0
     (( l_bigDecimal = p_bigDecimal ))
@@ -285,7 +285,7 @@ BasicDecimal__m_divide_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicDecimal__m_divide_1__pO 2 2
+functions -M BasicDecimal__m_divide_1__pO__xBasicDecimal 2 2
 BasicDecimal__m_getUnscaled_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicDecimal__uget_units(this) )); return

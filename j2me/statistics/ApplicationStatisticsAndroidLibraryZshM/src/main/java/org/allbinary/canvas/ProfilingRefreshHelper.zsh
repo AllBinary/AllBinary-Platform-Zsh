@@ -76,11 +76,11 @@ ProfilingRefreshHelper__new_0() {
     (( this )); return
 }
 functions -M ProfilingRefreshHelper__new_0 0 0
-ProfilingRefreshHelper__m_initView_1__pO() {
+ProfilingRefreshHelper__m_initView_1__pO__xView() {
     local -i this=${1/#$jMIN/$jMINX} p_view=${2/#$jMIN/$jMINX}
     local -i l_view=0
     (( l_view = p_view ))
-    (( AndroidGameStatistics__m_initView_1__hO(this, l_view) ))
+    (( AndroidGameStatistics__m_initView_1__hO__xView(this, l_view) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,7 +92,7 @@ ProfilingRefreshHelper__m_initView_1__pO() {
     (( ProfilingRefreshHelper__uset_worstFrameProcessingTime(this, 0) ))
     (( 0 )); return
 }
-functions -M ProfilingRefreshHelper__m_initView_1__pO 2 2
+functions -M ProfilingRefreshHelper__m_initView_1__pO__xView 2 2
 ProfilingRefreshHelper__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ProfilingRefreshHelper__uset_frameProcessingTimeElapsed(this, jlsub(System__s_currentTimeMillis_0(), ProfilingRefreshHelper__uget_frameProcessingTimeElapsed(this))) ))

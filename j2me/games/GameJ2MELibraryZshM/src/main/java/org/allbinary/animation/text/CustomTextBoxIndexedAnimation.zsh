@@ -68,29 +68,29 @@ CustomTextBoxIndexedAnimation__new_1() {
     (( this )); return
 }
 functions -M CustomTextBoxIndexedAnimation__new_1 1 1
-CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO() {
+CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
-    (( jm_setForegroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor) ))
+    (( jm_setForegroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO 2 2
-CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO() {
+functions -M CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor 2 2
+CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
-    (( jm_setBackgroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor) ))
+    (( jm_setBackgroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO 2 2
-CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO() {
+functions -M CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor 2 2
+CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener() {
     local -i this=${1/#$jMIN/$jMINX} p_text=${2/#$jMIN/$jMINX} p_textChangeListener=${3/#$jMIN/$jMINX}
     local -i l_text=0 l_textChangeListener=0
     (( l_text = p_text ))
@@ -102,8 +102,8 @@ CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO() {
     (( CustomTextBoxIndexedAnimation__uset_textChangeListener(this, l_textChangeListener) ))
     (( 0 )); return
 }
-functions -M CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO 3 3
-CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO() {
+functions -M CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener 3 3
+CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -121,7 +121,7 @@ CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO 2 2
+functions -M CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics 2 2
 CustomTextBoxIndexedAnimation__m_setText_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_text=${2/#$jMIN/$jMINX}
     local -i l_text=0
@@ -162,20 +162,20 @@ CustomTextBoxIndexedAnimation__m_getFontHeight_0() {
     (( 0 )); return
 }
 functions -M CustomTextBoxIndexedAnimation__m_getFontHeight_0 1 1
-CustomTextBoxIndexedAnimation__m_paintXY_3__pOII() {
+CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_paintXY_3__hOII(CustomTextBoxIndexedAnimation__uget_customTextBox(this), l_graphics, l_x, l_y) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBoxIndexedAnimation__uget_customTextBox(this), l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CustomTextBoxIndexedAnimation__m_paintXY_3__pOII 4 4
-CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII() {
+functions -M CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
+CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_z=0
     (( l_graphics = p_graphics ))
@@ -184,7 +184,7 @@ CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII() {
     (( l_z = p_z ))
     (( 0 )); return
 }
-functions -M CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII 5 5
+functions -M CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5 5
 CustomTextBoxIndexedAnimation__m_getWidth_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( IndexedAnimation__m_getWidth_0(this) )); return

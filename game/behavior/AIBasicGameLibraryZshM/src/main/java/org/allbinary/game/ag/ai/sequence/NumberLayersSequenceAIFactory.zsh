@@ -50,7 +50,7 @@ NumberLayersSequenceAIFactory__new_0() {
     (( this )); return
 }
 functions -M NumberLayersSequenceAIFactory__new_0 0 0
-NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO() {
+NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_numberOfEnemiesLeft=${2/#$jMIN/$jMINX} p_artificialIntelligenceInterface=${3/#$jMIN/$jMINX} p_ownerLayerInterface=${4/#$jMIN/$jMINX} p_gameInput=${5/#$jMIN/$jMINX}
     local -i l_numberOfEnemiesLeft=0 l_artificialIntelligenceInterface=0 l_ownerLayerInterface=0 l_gameInput=0
     (( l_numberOfEnemiesLeft = p_numberOfEnemiesLeft ))
@@ -60,5 +60,5 @@ NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO() {
     (( NumberLayersSequenceAI__new_4(l_numberOfEnemiesLeft, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput) )); return
     (( 0 )); return
 }
-functions -M NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO 5 5
+functions -M NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput 5 5
 

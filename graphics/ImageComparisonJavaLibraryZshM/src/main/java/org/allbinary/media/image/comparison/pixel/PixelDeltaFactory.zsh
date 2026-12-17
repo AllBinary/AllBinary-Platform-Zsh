@@ -66,7 +66,7 @@ PixelDeltaFactory__clinit() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e) ))
+        (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -123,7 +123,7 @@ PixelDeltaFactory__s_getInstance_4__pIIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_pixelDelta = jm_get_1__hU(PixelDeltaFactory__sget_cacheInterface(), PixelDelta__s_getKey_2__hOO(l_point, l_colorDelta)) ))
+    (( l_pixelDelta = jm_get_1__hU(PixelDeltaFactory__sget_cacheInterface(), PixelDelta__s_getKey_2__hOO__xGPoint_ColorDelta(l_point, l_colorDelta)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

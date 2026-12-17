@@ -56,11 +56,11 @@ StoreThemeCategoriesView__new_1() {
     (( this )); return
 }
 functions -M StoreThemeCategoriesView__new_1 1 1
-StoreThemeCategoriesView__m_toXmlNode_1__pO() {
+StoreThemeCategoriesView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_childArray=0 l_size=0 l_i=0 jfirst_N68108=0 l_childCategoryInterface=0 l_childCategoryNode=0
+    local -i l_document=0 l_node=0 l_childArray=0 l_size=0 l_i=0 jfirst_N69236=0 l_childCategoryInterface=0 l_childCategoryNode=0
     (( l_document = p_document ))
-    (( l_node = jm_toXmlNode_1__hO(StoreThemeCategoryView__new_1(StoreThemeCategoriesView__uget_categoryInterface(this)), l_document) ))
+    (( l_node = jm_toXmlNode_1__hO__xDocument(StoreThemeCategoryView__new_1(StoreThemeCategoriesView__uget_categoryInterface(this)), l_document) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -70,12 +70,12 @@ StoreThemeCategoriesView__m_toXmlNode_1__pO() {
     fi
     (( l_size = jr_alen(l_childArray) ))
     (( l_i = 0 ))
-    (( jfirst_N68108 = 1 ))
+    (( jfirst_N69236 = 1 ))
     while true; do
-        if (( (!jfirst_N68108) )); then
+        if (( (!jfirst_N69236) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N68108 = 0 ))
+        (( jfirst_N69236 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -83,11 +83,11 @@ StoreThemeCategoriesView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_childCategoryNode = jm_toXmlNode_1__hO(StoreThemeCategoriesView__new_1(l_childCategoryInterface), l_document) ))
+        (( l_childCategoryNode = jm_toXmlNode_1__hO__xDocument(StoreThemeCategoriesView__new_1(l_childCategoryInterface), l_document) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_node, l_childCategoryNode) ))
+        (( jm_appendChild_1__hO__xNode(l_node, l_childCategoryNode) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -98,5 +98,5 @@ StoreThemeCategoriesView__m_toXmlNode_1__pO() {
     (( l_node )); return
     (( 0 )); return
 }
-functions -M StoreThemeCategoriesView__m_toXmlNode_1__pO 2 2
+functions -M StoreThemeCategoriesView__m_toXmlNode_1__pO__xDocument 2 2
 

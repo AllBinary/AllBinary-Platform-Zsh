@@ -76,7 +76,7 @@ PaymentGatewayComponent__m_addDomNodeInterfaces_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addDomNodeInterface_1__hO(this, l_domNodeInterface) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, l_domNodeInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -99,7 +99,7 @@ PaymentGatewayComponent__m_view_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_2cd389f23c7b5aab)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(PaymentGatewayComponent__uget_logUtil(this), jgetf_EXCEPTION(PaymentGatewayComponent__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(PaymentGatewayComponent__uget_logUtil(this), jgetf_EXCEPTION(PaymentGatewayComponent__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

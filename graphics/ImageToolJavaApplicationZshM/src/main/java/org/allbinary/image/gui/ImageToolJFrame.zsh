@@ -241,7 +241,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMinimumSize_1__hO(ImageToolJFrame__uget_analysisActionJDialog(this), Dimension__new_2(350, 250)) ))
+    (( jm_setMinimumSize_1__hO__xDimension(ImageToolJFrame__uget_analysisActionJDialog(this), Dimension__new_2(350, 250)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -277,7 +277,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_okJButton(this), ImageToolJFrame_1__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_okJButton(this), ImageToolJFrame_1__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -285,15 +285,15 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(jm_getContentPane_0(ImageToolJFrame__uget_analysisActionJDialog(this)), l_analysisActionJDialogLayout) ))
+    (( jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(ImageToolJFrame__uget_analysisActionJDialog(this)), l_analysisActionJDialogLayout) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHorizontalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_analysisActionJDialogLayout)), jm_add_2__hUU(jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_add_3__hIII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_blueJLabel(this)), ImageToolJFrame__uget_greenJLabel(this)), ImageToolJFrame__uget_redJLabel(this)), ImageToolJFrame__uget_colorRangeJLabel(this))), 29, 29, 29), jm_add_1__hU(jm_add_5__hUOUII(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minJLabel(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 58, Short__sget_MAX_VALUE()), jm_add_2__hUO(jm_add_5__hUOUII(jm_add_2__hUO(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minBlueJTextField(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minGreenJTextField(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minRedJTextField(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 42, Short__sget_MAX_VALUE()), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_okJButton(this)))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_5__hUOUII(jm_add_2__hUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addPreferredGap_3__hUII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_2__hUU(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_maxRedJTextField(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_1__hU(jm_add_3__hIII(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), 1, 1, 1), jm_add_4__hOUIU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxBlueJTextField(this)), ImageToolJFrame__uget_maxGreenJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 43, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop()))), 17, Short__sget_MAX_VALUE())), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_maxJLabel(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 61, Short__sget_MAX_VALUE())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_3__hIII(jm_add_1__hO(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this)), 25, 25, 25))))) ))
+    (( jm_setHorizontalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_analysisActionJDialogLayout)), jm_add_2__hUU(jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_add_3__hIII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_blueJLabel(this)), ImageToolJFrame__uget_greenJLabel(this)), ImageToolJFrame__uget_redJLabel(this)), ImageToolJFrame__uget_colorRangeJLabel(this))), 29, 29, 29), jm_add_1__hU(jm_add_5__hUOUII__x0_JLabel_0_int_short(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minJLabel(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 58, Short__sget_MAX_VALUE()), jm_add_2__hUO__x0_JButton(jm_add_5__hUOUII__x0_JTextField_0_int_short(jm_add_2__hUO__x0_JTextField(jm_add_2__hUO__x0_JTextField(jm_createParallelGroup_2__hUZ__x0_boolean(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minBlueJTextField(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minGreenJTextField(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minRedJTextField(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 42, Short__sget_MAX_VALUE()), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_okJButton(this)))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_5__hUOUII__x0_JLabel_0_int_short(jm_add_2__hUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addPreferredGap_3__hUII__x0_int_short(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_2__hUU(jm_add_2__hUO__x0_JTextField(jm_createParallelGroup_2__hUZ__x0_boolean(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_maxRedJTextField(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_1__hU(jm_add_3__hIII(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), 1, 1, 1), jm_add_4__hOUIU__xJTextField_0_int_0(jm_add_1__hO__xJTextField(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxBlueJTextField(this)), ImageToolJFrame__uget_maxGreenJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 43, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop()))), 17, Short__sget_MAX_VALUE())), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_maxJLabel(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 61, Short__sget_MAX_VALUE())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_3__hIII(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this)), 25, 25, 25))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVerticalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_1__hO(jm_add_3__hIII(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minJLabel(this)), ImageToolJFrame__uget_colorRangeJLabel(this)), ImageToolJFrame__uget_maxJLabel(this))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_redJLabel(this)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minRedJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxRedJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_greenJLabel(this)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minGreenJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxGreenJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_blueJLabel(this)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minBlueJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxBlueJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), 16, 16, 16), ImageToolJFrame__uget_okJButton(this)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()))) ))
+    (( jm_setVerticalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI__x0_short(jm_add_1__hO__xJButton(jm_add_3__hIII(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minJLabel(this)), ImageToolJFrame__uget_colorRangeJLabel(this)), ImageToolJFrame__uget_maxJLabel(this))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_redJLabel(this)), jm_add_4__hOUUU__xJTextField_0_0_0(jm_add_4__hOUUU__xJTextField_0_0_0(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minRedJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxRedJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_greenJLabel(this)), jm_add_4__hOUUU__xJTextField_0_0_0(jm_add_4__hOUUU__xJTextField_0_0_0(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minGreenJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxGreenJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_blueJLabel(this)), jm_add_4__hOUUU__xJTextField_0_0_0(jm_add_4__hOUUU__xJTextField_0_0_0(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minBlueJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxBlueJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), 16, 16, 16), ImageToolJFrame__uget_okJButton(this)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -301,11 +301,11 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(ImageToolJFrame__u_getContentPane_0(this), GridLayout__new_2(1, 0)) ))
+    (( jm_setLayout_1__hO__xGridLayout(ImageToolJFrame__u_getContentPane_0(this), GridLayout__new_2(1, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(ImageToolJFrame__uget_jPanel1(this), GridLayout__new_2(1, 0)) ))
+    (( jm_setLayout_1__hO__xGridLayout(ImageToolJFrame__uget_jPanel1(this), GridLayout__new_2(1, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -317,7 +317,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_fileJMenu(this), ImageToolJFrame_2__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_fileJMenu(this), ImageToolJFrame_2__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -325,7 +325,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_openImageJMenuItem(this), ImageToolJFrame_3__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_openImageJMenuItem(this), ImageToolJFrame_3__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -341,7 +341,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame_4__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame_4__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -349,7 +349,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_analyzeJMenuItem(this), ImageToolJFrame_5__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_analyzeJMenuItem(this), ImageToolJFrame_5__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -361,7 +361,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_generateMirrorSpriteMenuItem(this), ImageToolJFrame_6__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_generateMirrorSpriteMenuItem(this), ImageToolJFrame_6__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -373,7 +373,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_generateRotationSpriteJMenuItem(this), ImageToolJFrame_7__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_generateRotationSpriteJMenuItem(this), ImageToolJFrame_7__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -385,7 +385,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_generateSpriteSplitterMenuItem(this), ImageToolJFrame_8__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_generateSpriteSplitterMenuItem(this), ImageToolJFrame_8__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -397,7 +397,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_generateRotationMenuItem(this), ImageToolJFrame_9__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_generateRotationMenuItem(this), ImageToolJFrame_9__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -409,7 +409,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_createStripImageJMenuItem(this), ImageToolJFrame_10__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_createStripImageJMenuItem(this), ImageToolJFrame_10__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -421,7 +421,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_mirrorJMenuItem(this), ImageToolJFrame_11__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_mirrorJMenuItem(this), ImageToolJFrame_11__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -433,7 +433,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_scaleImagesJMenuItem(this), ImageToolJFrame_12__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_scaleImagesJMenuItem(this), ImageToolJFrame_12__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -445,7 +445,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_canvasImagesJMenuItem(this), ImageToolJFrame_13__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_canvasImagesJMenuItem(this), ImageToolJFrame_13__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -457,7 +457,7 @@ ImageToolJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ImageToolJFrame__uget_createIconImagesJMenuItem(this), ImageToolJFrame_14__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_createIconImagesJMenuItem(this), ImageToolJFrame_14__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -480,7 +480,7 @@ ImageToolJFrame__m_initComponents_0() {
     (( 0 )); return
 }
 functions -M ImageToolJFrame__m_initComponents_0 1 1
-ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO() {
+ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_imageUnifierJPanel=0 l_e=0
     (( l_evt = p_evt ))
@@ -493,7 +493,7 @@ ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_imageUnifierJPanel) ))
+        (( jm_add_1__hO__xImageUnifierJPanel(ImageToolJFrame__uget_jPanel1(this), l_imageUnifierJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -507,7 +507,7 @@ ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_aac9f114f126097b)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_aac9f114f126097b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -517,13 +517,13 @@ ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO 2 2
-ImageToolJFrame__m_okJButtonActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_okJButtonActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_imageAnalysisResultsArray=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        (( jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_7614efd67b2f3e05))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_7614efd67b2f3e05))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -535,7 +535,7 @@ ImageToolJFrame__m_okJButtonActionPerformed_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), ImageAnalysisResultsJPanel__new_1(l_imageAnalysisResultsArray)) ))
+        (( jm_add_1__hO__xImageAnalysisResultsJPanel(ImageToolJFrame__uget_jPanel1(this), ImageAnalysisResultsJPanel__new_1(l_imageAnalysisResultsArray)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -553,7 +553,7 @@ ImageToolJFrame__m_okJButtonActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7614efd67b2f3e05)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7614efd67b2f3e05)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -563,20 +563,20 @@ ImageToolJFrame__m_okJButtonActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_okJButtonActionPerformed_1__pO 2 2
-ImageToolJFrame__m_processingJMenuActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_okJButtonActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_processingJMenuActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_processingJMenuActionPerformed_1__pO 2 2
-ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_processingJMenuActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        (( jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_8132cb0d24692136))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_8132cb0d24692136))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -589,7 +589,7 @@ ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8132cb0d24692136)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8132cb0d24692136)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -599,17 +599,17 @@ ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO 2 2
-ImageToolJFrame__m_onFiles_1__pA() {
+functions -M ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_onFiles_1__pA__xFileA() {
     local -i this=${1/#$jMIN/$jMINX} p_files=${2/#$jMIN/$jMINX}
     local -i l_files=0 l_bufferedImageArray=0 l_index=0 jfirst_N82111=0 l_e=0
     (( l_files = p_files ))
     while true; do
-        (( jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_670eceefeaac07f9)), jr_strOfLong(jr_alen(l_files))), jr_str(jr_lit(jls_141ff13a7e027b3b))), this, jr_str(jr_lit(jls_ffa9ee3828a1071e))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageToolJFrame__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_670eceefeaac07f9)), jr_strOfLong(jr_alen(l_files))), jr_str(jr_lit(jls_141ff13a7e027b3b))), this, jr_str(jr_lit(jls_ffa9ee3828a1071e))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( Arrays__s_sort_2__hAO(l_files, ImageToolJFrame_15__new_1(this)) ))
+        (( Arrays__s_sort_2__hAO__xFileA_Comparator(l_files, ImageToolJFrame_15__new_1(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -660,7 +660,7 @@ ImageToolJFrame__m_onFiles_1__pA() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ffa9ee3828a1071e)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ffa9ee3828a1071e)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -670,20 +670,20 @@ ImageToolJFrame__m_onFiles_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_onFiles_1__pA 2 2
-ImageToolJFrame__m_fileJMenuActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_onFiles_1__pA__xFileA 2 2
+ImageToolJFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_fileJMenuActionPerformed_1__pO 2 2
-ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        (( jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_48472f76a9f1618d))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_48472f76a9f1618d))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -696,7 +696,7 @@ ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_48472f76a9f1618d)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_48472f76a9f1618d)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -706,13 +706,13 @@ ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO 2 2
-ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_spriteImageJPanel=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        (( jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_80278e32346d38ad))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_80278e32346d38ad))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -724,7 +724,7 @@ ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_spriteImageJPanel) ))
+        (( jm_add_1__hO__xRotationSpriteImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_spriteImageJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -738,7 +738,7 @@ ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_80278e32346d38ad)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_80278e32346d38ad)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -748,13 +748,13 @@ ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO 2 2
-ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_imageJPanel=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        (( jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_80278e32346d38ad))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_80278e32346d38ad))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -766,7 +766,7 @@ ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_imageJPanel) ))
+        (( jm_add_1__hO__xSpriteSplitterImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_imageJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -780,7 +780,7 @@ ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_196d14136de8c4d3)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_196d14136de8c4d3)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -790,13 +790,13 @@ ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO 2 2
-ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_rotationImageJPanel=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        (( jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_80278e32346d38ad))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_80278e32346d38ad))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -808,7 +808,7 @@ ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_rotationImageJPanel) ))
+        (( jm_add_1__hO__xRotationImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_rotationImageJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -822,7 +822,7 @@ ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_196d14136de8c4d3)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_196d14136de8c4d3)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -832,13 +832,13 @@ ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO 2 2
-ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_resizeImageJPanel=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        (( jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jgetf_START(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_25e85fedc777e470))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageToolJFrame__uget_logUtil(this), jgetf_START(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_25e85fedc777e470))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -850,7 +850,7 @@ ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_resizeImageJPanel) ))
+        (( jm_add_1__hO__xResizeImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_resizeImageJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -864,7 +864,7 @@ ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_25e85fedc777e470)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_25e85fedc777e470)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -874,13 +874,13 @@ ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO 2 2
-ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_createIconImagesJPanel=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        (( jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jgetf_START(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ec9b25e4a369cf9d))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageToolJFrame__uget_logUtil(this), jgetf_START(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ec9b25e4a369cf9d))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -892,7 +892,7 @@ ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_createIconImagesJPanel) ))
+        (( jm_add_1__hO__xCreateIconImagesJPanel(ImageToolJFrame__uget_jPanel1(this), l_createIconImagesJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -906,7 +906,7 @@ ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_25e85fedc777e470)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_25e85fedc777e470)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -916,13 +916,13 @@ ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO 2 2
-ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_resizeImageJPanel=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        (( jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jgetf_START(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_a00025acfcd7fc6e))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageToolJFrame__uget_logUtil(this), jgetf_START(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_a00025acfcd7fc6e))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -934,7 +934,7 @@ ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_resizeImageJPanel) ))
+        (( jm_add_1__hO__xCanvasImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_resizeImageJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -948,7 +948,7 @@ ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_25e85fedc777e470)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_25e85fedc777e470)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -958,13 +958,13 @@ ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO 2 2
-ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_spriteImageJPanel=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        (( jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_586df65f6932c26a))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_586df65f6932c26a))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -976,7 +976,7 @@ ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_spriteImageJPanel) ))
+        (( jm_add_1__hO__xMirrorSpriteImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_spriteImageJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -990,7 +990,7 @@ ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_586df65f6932c26a)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_586df65f6932c26a)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1000,13 +1000,13 @@ ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO 2 2
-ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO() {
+functions -M ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO__xActionEvent 2 2
+ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_mirrorImageJPanel=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        (( jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_96fe63a211d45467))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageToolJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_96fe63a211d45467))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1018,7 +1018,7 @@ ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_mirrorImageJPanel) ))
+        (( jm_add_1__hO__xMirrorImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_mirrorImageJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1032,7 +1032,7 @@ ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_96fe63a211d45467)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_96fe63a211d45467)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1042,7 +1042,7 @@ ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO 2 2
+functions -M ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO__xActionEvent 2 2
 ImageToolJFrame__m_getColorRangeInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_colorRangeInterface=0
@@ -1084,84 +1084,84 @@ ImageToolJFrame__m_getMaxBlueJTextField_0() {
     (( 0 )); return
 }
 functions -M ImageToolJFrame__m_getMaxBlueJTextField_0 1 1
-ImageToolJFrame__m_setMaxBlueJTextField_1__pO() {
+ImageToolJFrame__m_setMaxBlueJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_maxBlueJTextField=${2/#$jMIN/$jMINX}
     local -i l_maxBlueJTextField=0
     (( l_maxBlueJTextField = p_maxBlueJTextField ))
     (( ImageToolJFrame__uset_maxBlueJTextField(this, ImageToolJFrame__uget_maxBlueJTextField(this)) ))
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_setMaxBlueJTextField_1__pO 2 2
+functions -M ImageToolJFrame__m_setMaxBlueJTextField_1__pO__xJTextField 2 2
 ImageToolJFrame__m_getMaxGreenJTextField_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageToolJFrame__uget_maxGreenJTextField(this) )); return
     (( 0 )); return
 }
 functions -M ImageToolJFrame__m_getMaxGreenJTextField_0 1 1
-ImageToolJFrame__m_setMaxGreenJTextField_1__pO() {
+ImageToolJFrame__m_setMaxGreenJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_maxGreenJTextField=${2/#$jMIN/$jMINX}
     local -i l_maxGreenJTextField=0
     (( l_maxGreenJTextField = p_maxGreenJTextField ))
     (( ImageToolJFrame__uset_maxGreenJTextField(this, ImageToolJFrame__uget_maxGreenJTextField(this)) ))
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_setMaxGreenJTextField_1__pO 2 2
+functions -M ImageToolJFrame__m_setMaxGreenJTextField_1__pO__xJTextField 2 2
 ImageToolJFrame__m_getMaxRedJTextField_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageToolJFrame__uget_maxRedJTextField(this) )); return
     (( 0 )); return
 }
 functions -M ImageToolJFrame__m_getMaxRedJTextField_0 1 1
-ImageToolJFrame__m_setMaxRedJTextField_1__pO() {
+ImageToolJFrame__m_setMaxRedJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_maxRedJTextField=${2/#$jMIN/$jMINX}
     local -i l_maxRedJTextField=0
     (( l_maxRedJTextField = p_maxRedJTextField ))
     (( ImageToolJFrame__uset_maxRedJTextField(this, ImageToolJFrame__uget_maxRedJTextField(this)) ))
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_setMaxRedJTextField_1__pO 2 2
+functions -M ImageToolJFrame__m_setMaxRedJTextField_1__pO__xJTextField 2 2
 ImageToolJFrame__m_getMinBlueJTextField_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageToolJFrame__uget_minBlueJTextField(this) )); return
     (( 0 )); return
 }
 functions -M ImageToolJFrame__m_getMinBlueJTextField_0 1 1
-ImageToolJFrame__m_setMinBlueJTextField_1__pO() {
+ImageToolJFrame__m_setMinBlueJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_minBlueJTextField=${2/#$jMIN/$jMINX}
     local -i l_minBlueJTextField=0
     (( l_minBlueJTextField = p_minBlueJTextField ))
     (( ImageToolJFrame__uset_minBlueJTextField(this, ImageToolJFrame__uget_minBlueJTextField(this)) ))
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_setMinBlueJTextField_1__pO 2 2
+functions -M ImageToolJFrame__m_setMinBlueJTextField_1__pO__xJTextField 2 2
 ImageToolJFrame__m_getMinGreenJTextField_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageToolJFrame__uget_minGreenJTextField(this) )); return
     (( 0 )); return
 }
 functions -M ImageToolJFrame__m_getMinGreenJTextField_0 1 1
-ImageToolJFrame__m_setMinGreenJTextField_1__pO() {
+ImageToolJFrame__m_setMinGreenJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_minGreenJTextField=${2/#$jMIN/$jMINX}
     local -i l_minGreenJTextField=0
     (( l_minGreenJTextField = p_minGreenJTextField ))
     (( ImageToolJFrame__uset_minGreenJTextField(this, ImageToolJFrame__uget_minGreenJTextField(this)) ))
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_setMinGreenJTextField_1__pO 2 2
+functions -M ImageToolJFrame__m_setMinGreenJTextField_1__pO__xJTextField 2 2
 ImageToolJFrame__m_getMinRedJTextField_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageToolJFrame__uget_minRedJTextField(this) )); return
     (( 0 )); return
 }
 functions -M ImageToolJFrame__m_getMinRedJTextField_0 1 1
-ImageToolJFrame__m_setMinRedJTextField_1__pO() {
+ImageToolJFrame__m_setMinRedJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_minRedJTextField=${2/#$jMIN/$jMINX}
     local -i l_minRedJTextField=0
     (( l_minRedJTextField = p_minRedJTextField ))
     (( ImageToolJFrame__uset_minRedJTextField(this, ImageToolJFrame__uget_minRedJTextField(this)) ))
     (( 0 )); return
 }
-functions -M ImageToolJFrame__m_setMinRedJTextField_1__pO 2 2
+functions -M ImageToolJFrame__m_setMinRedJTextField_1__pO__xJTextField 2 2
 # jclass ImageToolJFrame_1 extends ActionListener
 # jfield ImageToolJFrame_1 jouter
 # jouter ImageToolJFrame_1 ImageToolJFrame
@@ -1190,17 +1190,17 @@ ImageToolJFrame_1__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_1__new_1 1 1
-ImageToolJFrame_1__m_actionPerformed_1__pO() {
+ImageToolJFrame_1__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_1__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_1__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_2 extends ActionListener
 # jfield ImageToolJFrame_2 jouter
 # jouter ImageToolJFrame_2 ImageToolJFrame
@@ -1229,17 +1229,17 @@ ImageToolJFrame_2__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_2__new_1 1 1
-ImageToolJFrame_2__m_actionPerformed_1__pO() {
+ImageToolJFrame_2__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_2__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_2__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_3 extends ActionListener
 # jfield ImageToolJFrame_3 jouter
 # jouter ImageToolJFrame_3 ImageToolJFrame
@@ -1268,17 +1268,17 @@ ImageToolJFrame_3__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_3__new_1 1 1
-ImageToolJFrame_3__m_actionPerformed_1__pO() {
+ImageToolJFrame_3__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_3__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_3__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_4 extends ActionListener
 # jfield ImageToolJFrame_4 jouter
 # jouter ImageToolJFrame_4 ImageToolJFrame
@@ -1307,17 +1307,17 @@ ImageToolJFrame_4__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_4__new_1 1 1
-ImageToolJFrame_4__m_actionPerformed_1__pO() {
+ImageToolJFrame_4__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_4__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_4__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_5 extends ActionListener
 # jfield ImageToolJFrame_5 jouter
 # jouter ImageToolJFrame_5 ImageToolJFrame
@@ -1346,17 +1346,17 @@ ImageToolJFrame_5__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_5__new_1 1 1
-ImageToolJFrame_5__m_actionPerformed_1__pO() {
+ImageToolJFrame_5__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_5__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_5__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_6 extends ActionListener
 # jfield ImageToolJFrame_6 jouter
 # jouter ImageToolJFrame_6 ImageToolJFrame
@@ -1385,17 +1385,17 @@ ImageToolJFrame_6__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_6__new_1 1 1
-ImageToolJFrame_6__m_actionPerformed_1__pO() {
+ImageToolJFrame_6__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_6__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_6__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_7 extends ActionListener
 # jfield ImageToolJFrame_7 jouter
 # jouter ImageToolJFrame_7 ImageToolJFrame
@@ -1424,17 +1424,17 @@ ImageToolJFrame_7__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_7__new_1 1 1
-ImageToolJFrame_7__m_actionPerformed_1__pO() {
+ImageToolJFrame_7__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_7__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_7__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_8 extends ActionListener
 # jfield ImageToolJFrame_8 jouter
 # jouter ImageToolJFrame_8 ImageToolJFrame
@@ -1463,17 +1463,17 @@ ImageToolJFrame_8__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_8__new_1 1 1
-ImageToolJFrame_8__m_actionPerformed_1__pO() {
+ImageToolJFrame_8__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_8__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_8__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_9 extends ActionListener
 # jfield ImageToolJFrame_9 jouter
 # jouter ImageToolJFrame_9 ImageToolJFrame
@@ -1502,17 +1502,17 @@ ImageToolJFrame_9__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_9__new_1 1 1
-ImageToolJFrame_9__m_actionPerformed_1__pO() {
+ImageToolJFrame_9__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_9__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_9__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_10 extends ActionListener
 # jfield ImageToolJFrame_10 jouter
 # jouter ImageToolJFrame_10 ImageToolJFrame
@@ -1541,17 +1541,17 @@ ImageToolJFrame_10__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_10__new_1 1 1
-ImageToolJFrame_10__m_actionPerformed_1__pO() {
+ImageToolJFrame_10__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_10__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_10__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_11 extends ActionListener
 # jfield ImageToolJFrame_11 jouter
 # jouter ImageToolJFrame_11 ImageToolJFrame
@@ -1580,17 +1580,17 @@ ImageToolJFrame_11__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_11__new_1 1 1
-ImageToolJFrame_11__m_actionPerformed_1__pO() {
+ImageToolJFrame_11__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_11__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_11__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_12 extends ActionListener
 # jfield ImageToolJFrame_12 jouter
 # jouter ImageToolJFrame_12 ImageToolJFrame
@@ -1619,17 +1619,17 @@ ImageToolJFrame_12__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_12__new_1 1 1
-ImageToolJFrame_12__m_actionPerformed_1__pO() {
+ImageToolJFrame_12__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_12__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_12__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_13 extends ActionListener
 # jfield ImageToolJFrame_13 jouter
 # jouter ImageToolJFrame_13 ImageToolJFrame
@@ -1658,17 +1658,17 @@ ImageToolJFrame_13__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_13__new_1 1 1
-ImageToolJFrame_13__m_actionPerformed_1__pO() {
+ImageToolJFrame_13__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_13__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_13__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_14 extends ActionListener
 # jfield ImageToolJFrame_14 jouter
 # jouter ImageToolJFrame_14 ImageToolJFrame
@@ -1697,17 +1697,17 @@ ImageToolJFrame_14__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_14__new_1 1 1
-ImageToolJFrame_14__m_actionPerformed_1__pO() {
+ImageToolJFrame_14__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageToolJFrame_14__m_actionPerformed_1__pO 2 2
+functions -M ImageToolJFrame_14__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ImageToolJFrame_15 extends Comparator
 # jfield ImageToolJFrame_15 jouter
 # jouter ImageToolJFrame_15 ImageToolJFrame
@@ -1736,7 +1736,7 @@ ImageToolJFrame_15__new_1() {
     (( this )); return
 }
 functions -M ImageToolJFrame_15__new_1 1 1
-ImageToolJFrame_15__m_compare_2__pOO() {
+ImageToolJFrame_15__m_compare_2__pOO__xFile_File() {
     local -i this=${1/#$jMIN/$jMINX} p_file1=${2/#$jMIN/$jMINX} p_file2=${3/#$jMIN/$jMINX}
     local -i l_file1=0 l_file2=0 l_fileNameIndexValue1=0 l_fileNameIndexValue2=0
     (( l_file1 = p_file1 ))
@@ -1752,7 +1752,7 @@ ImageToolJFrame_15__m_compare_2__pOO() {
     (( ji((l_fileNameIndexValue1 - l_fileNameIndexValue2)) )); return
     (( 0 )); return
 }
-functions -M ImageToolJFrame_15__m_compare_2__pOO 3 3
+functions -M ImageToolJFrame_15__m_compare_2__pOO__xFile_File 3 3
 ImageToolJFrame_15__m_extractIndexNumberIfAnyFromFileName_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
     local -i l_name=0 l_i=0 l_start=0 l_end=0 l_number=0 l_e=0

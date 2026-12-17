@@ -63,11 +63,11 @@ TestInputAutomationCaptureWorker__init_4() {
         (( 0 )); return
     fi
     (( TestInputAutomationCaptureWorker__initFields(this) ))
-    (( jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_MESSAGE(this), this, jgetf_CONSTRUCTOR(TestInputAutomationCaptureWorker__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_MESSAGE(this), this, jgetf_CONSTRUCTOR(TestInputAutomationCaptureWorker__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGenericProfileActions_1__hO(this, l_genericProfileActions) ))
+    (( jm_setGenericProfileActions_1__hO__xGenericProfileActions(this, l_genericProfileActions) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,13 +88,13 @@ TestInputAutomationCaptureWorker__new_4() {
 functions -M TestInputAutomationCaptureWorker__new_4 4 4
 TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_cacheInterface=0 l_anyType=0 l_hashMap=0 l_set=0 l_actionNameArray=0 l_size=0 l_index=0 jfirst_N71987=0 l_actionNameString=0 l_genericProfileAction=0 l_genericProfileActionScript=0 l_vector=0
+    local -i l_cacheInterface=0 l_anyType=0 l_hashMap=0 l_set=0 l_actionNameArray=0 l_size=0 l_index=0 jfirst_N72089=0 l_actionNameString=0 l_genericProfileAction=0 l_genericProfileActionScript=0 l_vector=0
     (( l_cacheInterface = CapturedBufferedImagesCacheSingleton__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((jm_size_0(jm_keySet_0(l_cacheInterface)) > 0))) )); then
-        (( jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_AVAILABLE_SO_PROCESSING(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
+        (( jm_putF_3__hSOS__xString_0_String(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_AVAILABLE_SO_PROCESSING(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -116,12 +116,12 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
         fi
         (( l_size = jr_alen(l_actionNameArray) ))
         (( l_index = 0 ))
-        (( jfirst_N71987 = 1 ))
+        (( jfirst_N72089 = 1 ))
         while true; do
-            if (( (!jfirst_N71987) )); then
+            if (( (!jfirst_N72089) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71987 = 0 ))
+            (( jfirst_N72089 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -145,12 +145,12 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_get_1__hO(l_cacheInterface, l_anyType) ))
+        (( jm_get_1__hO__xAny(l_cacheInterface, l_anyType) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_NOT_AVAILABLE(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
+        (( jm_putF_3__hSOS__xString_0_String(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_NOT_AVAILABLE(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -160,7 +160,7 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
 functions -M TestInputAutomationCaptureWorker__m_processDataWorkerResults_0 1 1
 TestInputAutomationCaptureWorker__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), jgetf_START(TestInputAutomationCaptureWorker__uget_commonStrings(this)), this, jgetf_PROCESS(TestInputAutomationCaptureWorker__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(TestInputAutomationCaptureWorker__uget_logUtil(this), jgetf_START(TestInputAutomationCaptureWorker__uget_commonStrings(this)), this, jgetf_PROCESS(TestInputAutomationCaptureWorker__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -181,14 +181,14 @@ TestInputAutomationCaptureWorker__m_getGenericProfileActions_0() {
     (( 0 )); return
 }
 functions -M TestInputAutomationCaptureWorker__m_getGenericProfileActions_0 1 1
-TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO() {
+TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions() {
     local -i this=${1/#$jMIN/$jMINX} p_genericProfileActions=${2/#$jMIN/$jMINX}
     local -i l_genericProfileActions=0
     (( l_genericProfileActions = p_genericProfileActions ))
     (( TestInputAutomationCaptureWorker__uset_genericProfileActions(this, l_genericProfileActions) ))
     (( 0 )); return
 }
-functions -M TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO 2 2
+functions -M TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_a287b099eaa8ccac=(71 101 110 101 114 105 99 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 67 97 112 116 117 114 101 87 111 114 107 101 114)
 typeset -ga jls_83ce7b29d55d16f0=(112 114 111 99 101 115 115 68 97 116 97 87 111 114 107 101 114 82 101 115 117 108 116 115)

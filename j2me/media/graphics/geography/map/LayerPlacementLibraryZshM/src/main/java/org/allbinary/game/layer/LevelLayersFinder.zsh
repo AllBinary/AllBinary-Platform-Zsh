@@ -75,7 +75,7 @@ LevelLayersFinder__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M LevelLayersFinder__s_getInstance_0 0 0
-LevelLayersFinder__m_get_1__pO() {
+LevelLayersFinder__m_get_1__pO__xABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_smallIntegerSingletonFactory=0 l_list=0 l_enumeration=0 l_layerHashtableCanBeNull=0 l_integerCanBeNull=0 l_cachedIntegerCanBeNull=0
     (( l_hashtable = p_hashtable ))
@@ -94,12 +94,12 @@ LevelLayersFinder__m_get_1__pO() {
     (( l_layerHashtableCanBeNull = 0 ))
     (( l_integerCanBeNull = 0 ))
     (( l_cachedIntegerCanBeNull = 0 ))
-    while (( jt(jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) )); do
-        (( l_layerHashtableCanBeNull = jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) ))
+    while (( jt(jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) )); do
+        (( l_layerHashtableCanBeNull = jm_get_1__hO__xAny(l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID()) ))
+        (( l_integerCanBeNull = jm_get_1__hO__xAny(l_layerHashtableCanBeNull, Layer__sget_ID()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -107,8 +107,8 @@ LevelLayersFinder__m_get_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull))) )); then
-            (( jm_add_1__hO(l_list, l_cachedIntegerCanBeNull) ))
+        if (( jt(jnot(jm_contains_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull))) )); then
+            (( jm_add_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -120,5 +120,5 @@ LevelLayersFinder__m_get_1__pO() {
     (( l_list )); return
     (( 0 )); return
 }
-functions -M LevelLayersFinder__m_get_1__pO 2 2
+functions -M LevelLayersFinder__m_get_1__pO__xABHashtable 2 2
 

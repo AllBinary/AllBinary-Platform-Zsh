@@ -34,7 +34,7 @@ AbFileLocalInputStream__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0
     (( l_file = p_file ))
-    (( AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file))) ))
+    (( AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

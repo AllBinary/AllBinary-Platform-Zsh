@@ -71,7 +71,7 @@ ImageScaleUtil__new_0() {
     (( this )); return
 }
 functions -M ImageScaleUtil__new_0 0 0
-ImageScaleUtil__m_createImage2_7__pOODDDDZ() {
+ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_imageCache=${2/#$jMIN/$jMINX} p_originalImage=${3/#$jMIN/$jMINX} p_scaleNominatorX=${4/#$jMIN/$jMINX} p_scaleDenominatorX=${5/#$jMIN/$jMINX} p_scaleNominatorY=${6/#$jMIN/$jMINX} p_scaleDenominatorY=${7/#$jMIN/$jMINX} p_cached=${8/#$jMIN/$jMINX}
     local -i l_imageCache=0 l_originalImage=0 l_scaleNominatorX=0 l_scaleDenominatorX=0 l_scaleNominatorY=0 l_scaleDenominatorY=0 l_cached=0
     (( l_imageCache = p_imageCache ))
@@ -81,11 +81,11 @@ ImageScaleUtil__m_createImage2_7__pOODDDDZ() {
     (( l_scaleNominatorY = p_scaleNominatorY ))
     (( l_scaleDenominatorY = p_scaleDenominatorY ))
     (( l_cached = p_cached ))
-    (( jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1) )); return
+    (( jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1) )); return
     (( 0 )); return
 }
-functions -M ImageScaleUtil__m_createImage2_7__pOODDDDZ 8 8
-ImageScaleUtil__m_createImage3_8__pOODDDDZZ() {
+functions -M ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean 8 8
+ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_imageCache=${2/#$jMIN/$jMINX} p_originalImage=${3/#$jMIN/$jMINX} p_scaleNominatorX=${4/#$jMIN/$jMINX} p_scaleDenominatorX=${5/#$jMIN/$jMINX} p_scaleNominatorY=${6/#$jMIN/$jMINX} p_scaleDenominatorY=${7/#$jMIN/$jMINX} p_cached=${8/#$jMIN/$jMINX} p_mutable=${9/#$jMIN/$jMINX}
     local -i l_imageCache=0 l_originalImage=0 l_scaleNominatorX=0 l_scaleDenominatorX=0 l_scaleNominatorY=0 l_scaleDenominatorY=0 l_cached=0 l_mutable=0 l_scaleX=0 l_scaleY=0
     (( l_imageCache = p_imageCache ))
@@ -98,11 +98,11 @@ ImageScaleUtil__m_createImage3_8__pOODDDDZZ() {
     (( l_mutable = p_mutable ))
     (( l_scaleX = jd2f(jd((jf(l_scaleNominatorX) / jf(l_scaleDenominatorX)))) ))
     (( l_scaleY = jd2f(jd((jf(l_scaleNominatorY) / jf(l_scaleDenominatorY)))) ))
-    (( jm_createImage_5__hOODDZ(this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached) )); return
+    (( jm_createImage_5__hOODDZ__xImageCache_Image_float_float_boolean(this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached) )); return
     (( 0 )); return
 }
-functions -M ImageScaleUtil__m_createImage3_8__pOODDDDZZ 9 9
-ImageScaleUtil__m_createImage_5__pOODDZ() {
+functions -M ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean 9 9
+ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_imageCache=${2/#$jMIN/$jMINX} p_originalImage=${3/#$jMIN/$jMINX} p_scaleX=${4/#$jMIN/$jMINX} p_scaleY=${5/#$jMIN/$jMINX} p_cached=${6/#$jMIN/$jMINX}
     local -i l_imageCache=0 l_originalImage=0 l_scaleX=0 l_scaleY=0 l_cached=0
     (( l_imageCache = p_imageCache ))
@@ -110,11 +110,11 @@ ImageScaleUtil__m_createImage_5__pOODDZ() {
     (( l_scaleX = p_scaleX ))
     (( l_scaleY = p_scaleY ))
     (( l_cached = p_cached ))
-    (( jm_createImageInternal_3__hODD(this, l_originalImage, l_scaleX, l_scaleY) )); return
+    (( jm_createImageInternal_3__hODD__xImage_float_float(this, l_originalImage, l_scaleX, l_scaleY) )); return
     (( 0 )); return
 }
-functions -M ImageScaleUtil__m_createImage_5__pOODDZ 6 6
-ImageScaleUtil__m_createImageInternal_3__pODD() {
+functions -M ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean 6 6
+ImageScaleUtil__m_createImageInternal_3__pODD__xImage_float_float() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_scaleX=${3/#$jMIN/$jMINX} p_scaleY=${4/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_scaleX=0 l_scaleY=0 l_image=0 l_originalPlayNImage=0 l_originalHTMLImage=0 l_htmlImage=0 l_canvasImage=0 l_canvasSurface=0
     (( l_originalImage = p_originalImage ))
@@ -144,11 +144,11 @@ ImageScaleUtil__m_createImageInternal_3__pODD() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_canvasSurface = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage) ))
+        (( l_canvasSurface = jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_drawImage_9__hOIIIIIIII(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
+        (( jm_drawImage_9__hOIIIIIIII__xImage_int_int_int_int_int_int_int_int(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -161,7 +161,7 @@ ImageScaleUtil__m_createImageInternal_3__pODD() {
     fi
     (( 0 )); return
 }
-functions -M ImageScaleUtil__m_createImageInternal_3__pODD 4 4
+functions -M ImageScaleUtil__m_createImageInternal_3__pODD__xImage_float_float 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_dea9fd9f3fc99b3a=(78 111 116 32 77 117 116 97 98 108 101)
 

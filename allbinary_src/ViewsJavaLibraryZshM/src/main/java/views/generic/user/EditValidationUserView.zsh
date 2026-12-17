@@ -85,7 +85,7 @@ EditValidationUserView__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(EditValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(EditValidationUserView__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(EditValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(EditValidationUserView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -108,7 +108,7 @@ EditValidationUserView__m_validationInfo_0() {
         fi
         if (( jt(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), EditValidationUserView__uget_userName(this)))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(EditValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_6a12e27a7054f25c)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
+                (( jm_putF_3__hSOS__xString_0_String(EditValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_6a12e27a7054f25c)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -133,7 +133,7 @@ EditValidationUserView__m_validationInfo_0() {
         fi
         if (( jt(jb((jm_isValid_0(EditValidationUserView__uget_user(this)) == 0))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(EditValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_3c0c079b2330f9b6)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
+                (( jm_putF_3__hSOS__xString_0_String(EditValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_3c0c079b2330f9b6)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -154,7 +154,7 @@ EditValidationUserView__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(EditValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(EditValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -173,14 +173,14 @@ EditValidationUserView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M EditValidationUserView__m_toValidationInfoDoc_0 1 1
-EditValidationUserView__m_toValidationInfoNode_1__pO() {
+EditValidationUserView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M EditValidationUserView__m_toValidationInfoNode_1__pO 2 2
+functions -M EditValidationUserView__m_toValidationInfoNode_1__pO__xDocument 2 2
 EditValidationUserView__m_getTransformInfoInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( UserView__m_getTransformInfoInterface_0(this) )); return

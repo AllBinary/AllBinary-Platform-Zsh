@@ -84,19 +84,19 @@ DownGameKeyEventHandlerBase__new_0() {
     (( this )); return
 }
 functions -M DownGameKeyEventHandlerBase__new_0 0 0
-DownGameKeyEventHandlerBase__m_addListener_1__pO() {
+DownGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_playerGameInput=${2/#$jMIN/$jMINX}
     local -i l_playerGameInput=0
     (( l_playerGameInput = p_playerGameInput ))
-    if (( jt(jnot(jm_contains_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) )); then
-        (( jm_add_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput) ))
+    if (( jt(jnot(jm_contains_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) )); then
+        (( jm_add_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M DownGameKeyEventHandlerBase__m_addListener_1__pO 2 2
+functions -M DownGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput 2 2
 DownGameKeyEventHandlerBase__m_removeAllListeners_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_clear_0(DownGameKeyEventHandlerBase__uget_list(this)) ))
@@ -110,37 +110,37 @@ DownGameKeyEventHandlerBase__m_removeAllListeners_0() {
     (( 0 )); return
 }
 functions -M DownGameKeyEventHandlerBase__m_removeAllListeners_0 1 1
-DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO() {
+DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
+    (( jm_remove_1__hO__xEventListenerInterface(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface) ))
+    (( BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO 2 2
-DownGameKeyEventHandlerBase__m_removeListener_1__pO() {
+functions -M DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface 2 2
+DownGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
+    (( jm_remove_1__hO__xEventListenerInterface(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface) ))
+    (( BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DownGameKeyEventHandlerBase__m_removeListener_1__pO 2 2
-DownGameKeyEventHandlerBase__m_fireEvent_1__pO() {
+functions -M DownGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface 2 2
+DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_index=0 jfirst_N68254=0 l_playerGameInput=0 l_e=0
     (( l_eventObject = p_eventObject ))
@@ -156,7 +156,7 @@ DownGameKeyEventHandlerBase__m_fireEvent_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_onDownGameKeyEvent_1__hO(l_playerGameInput, l_eventObject) ))
+            (( jm_onDownGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -165,7 +165,7 @@ DownGameKeyEventHandlerBase__m_fireEvent_1__pO() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU(DownGameKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(DownGameKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DownGameKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(DownGameKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -177,26 +177,26 @@ DownGameKeyEventHandlerBase__m_fireEvent_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject) ))
+    (( BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DownGameKeyEventHandlerBase__m_fireEvent_1__pO 2 2
-DownGameKeyEventHandlerBase__m_process_2__pOO() {
+functions -M DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject 2 2
+DownGameKeyEventHandlerBase__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX} p_eventListenerInterface=${3/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_eventListenerInterface=0 l_downGameKeyEventListenerInterface=0
     (( l_eventObject = p_eventObject ))
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( l_downGameKeyEventListenerInterface = l_eventListenerInterface ))
-    (( jm_onDownGameKeyEvent_1__hO(l_downGameKeyEventListenerInterface, l_eventObject) ))
+    (( jm_onDownGameKeyEvent_1__hO__xGameKeyEvent(l_downGameKeyEventListenerInterface, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DownGameKeyEventHandlerBase__m_process_2__pOO 3 3
+functions -M DownGameKeyEventHandlerBase__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3 3
 DownGameKeyEventHandlerBase__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0 l_eventListenerInterface=0 l_size=0 l_index=0 l_e=0
@@ -241,7 +241,7 @@ DownGameKeyEventHandlerBase__m_toString_0() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU(DownGameKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(DownGameKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_TOSTRING(DownGameKeyEventHandlerBase__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DownGameKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(DownGameKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_TOSTRING(DownGameKeyEventHandlerBase__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi

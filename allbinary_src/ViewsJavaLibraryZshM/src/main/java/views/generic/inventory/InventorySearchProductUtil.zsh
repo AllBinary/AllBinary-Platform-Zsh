@@ -83,7 +83,7 @@ InventorySearchProductUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M InventorySearchProductUtil__s_getInstance_0 0 0
-InventorySearchProductUtil__m_getProduct_3__pOOS() {
+InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface_SearchRequest_String() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_searchRequest=${3/#$jMIN/$jMINX} p_product=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_searchRequest=0 l_product=0 l_inventoryEntityInterface=0 l_itemInterface=0 l_viewDocumentInterface=0 l_success=0 l_outputStr=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -99,7 +99,7 @@ InventorySearchProductUtil__m_getProduct_3__pOOS() {
             break
         fi
         if (( jt(jb((l_itemInterface != 0))) )); then
-            (( l_viewDocumentInterface = TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest) ))
+            (( l_viewDocumentInterface = TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -125,7 +125,7 @@ InventorySearchProductUtil__m_getProduct_3__pOOS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(InventorySearchProductUtil__uget_logUtil(this), jgetf_FAILURE(InventorySearchProductUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9e6ed33f3a67eb81)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(InventorySearchProductUtil__uget_logUtil(this), jgetf_FAILURE(InventorySearchProductUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9e6ed33f3a67eb81)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -140,7 +140,7 @@ InventorySearchProductUtil__m_getProduct_3__pOOS() {
     fi
     (( 0 )); return
 }
-functions -M InventorySearchProductUtil__m_getProduct_3__pOOS 4 4
+functions -M InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface_SearchRequest_String 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_bda43f06cd28ec01=(73 116 101 109 32 78 111 116 32 70 111 117 110 100 46)
 typeset -ga jls_9e6ed33f3a67eb81=(103 101 116 80 114 111 100 117 99 116)

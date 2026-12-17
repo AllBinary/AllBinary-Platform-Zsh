@@ -83,7 +83,7 @@ LazyImageRotationAnimation__init_5() {
         (( 0 )); return
     fi
     # local class ActualRotationAnimation
-    (( LazyImageRotationAnimation__uset_animation(this, ActualRotationAnimation__new_1(this)) ))
+    (( LazyImageRotationAnimation__uset_animation(this, ActualRotationAnimation__initCaptured(ActualRotationAnimation__new_1(this), l_animationBehavior)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,7 +115,7 @@ LazyImageRotationAnimation__m_setRealAnimation_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setState_1__hO(LazyImageRotationAnimation__uget_animation(this), l_animation) ))
+        (( jm_setState_1__hO__xIndexedAnimation(LazyImageRotationAnimation__uget_animation(this), l_animation) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -124,7 +124,7 @@ LazyImageRotationAnimation__m_setRealAnimation_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(LazyImageRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, LazyImageRotationAnimation__sget_SET_REAL_ANIMATION(), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(LazyImageRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, LazyImageRotationAnimation__sget_SET_REAL_ANIMATION(), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -153,17 +153,17 @@ LazyImageRotationAnimation__m_getAnimationBehavior_0() {
     (( 0 )); return
 }
 functions -M LazyImageRotationAnimation__m_getAnimationBehavior_0 1 1
-LazyImageRotationAnimation__m_set_1__pO() {
+LazyImageRotationAnimation__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
-    (( jm_set_1__hO(LazyImageRotationAnimation__uget_animation(this), l_gl) ))
+    (( jm_set_1__hO__xGL(LazyImageRotationAnimation__uget_animation(this), l_gl) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LazyImageRotationAnimation__m_set_1__pO 2 2
+functions -M LazyImageRotationAnimation__m_set_1__pO__xGL 2 2
 LazyImageRotationAnimation__m_setAlpha_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_alpha=${2/#$jMIN/$jMINX}
     local -i l_alpha=0
@@ -275,17 +275,17 @@ LazyImageRotationAnimation__m_previousRotationZ_0() {
     (( 0 )); return
 }
 functions -M LazyImageRotationAnimation__m_previousRotationZ_0 1 1
-LazyImageRotationAnimation__m_changeBasicColor_1__pO() {
+LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
-    (( jm_changeBasicColor_1__hO(LazyImageRotationAnimation__uget_animation(this), l_basicColor) ))
+    (( jm_changeBasicColor_1__hO__xBasicColor(LazyImageRotationAnimation__uget_animation(this), l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LazyImageRotationAnimation__m_changeBasicColor_1__pO 2 2
+functions -M LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor 2 2
 LazyImageRotationAnimation__m_getBasicColorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_getBasicColorP_0(LazyImageRotationAnimation__uget_animation(this)) )); return
@@ -390,17 +390,17 @@ LazyImageRotationAnimation__m_isLastFrame_0() {
     (( 0 )); return
 }
 functions -M LazyImageRotationAnimation__m_isLastFrame_0 1 1
-LazyImageRotationAnimation__m_setSequence_1__pA() {
+LazyImageRotationAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
     local -i l_sequence=0
     (( l_sequence = p_sequence ))
-    (( jm_setSequence_1__hA(LazyImageRotationAnimation__uget_animation(this), l_sequence) ))
+    (( jm_setSequence_1__hA__xintA(LazyImageRotationAnimation__uget_animation(this), l_sequence) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LazyImageRotationAnimation__m_setSequence_1__pA 2 2
+functions -M LazyImageRotationAnimation__m_setSequence_1__pA__xintA 2 2
 LazyImageRotationAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_getSequence_0(LazyImageRotationAnimation__uget_animation(this)) )); return
@@ -413,14 +413,14 @@ LazyImageRotationAnimation__m_getWidth_0() {
     (( 0 )); return
 }
 functions -M LazyImageRotationAnimation__m_getWidth_0 1 1
-LazyImageRotationAnimation__m_paintXY_3__pOII() {
+LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_e=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
     while true; do
-        (( jm_paintXY_3__hOII(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y) ))
+        (( jm_paintXY_3__hOII__xGraphics_int_int(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -429,7 +429,7 @@ LazyImageRotationAnimation__m_paintXY_3__pOII() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(LazyImageRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(LazyImageRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -439,8 +439,8 @@ LazyImageRotationAnimation__m_paintXY_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M LazyImageRotationAnimation__m_paintXY_3__pOII 4 4
-LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII() {
+functions -M LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
+LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_z=0 l_e=0
     (( l_graphics = p_graphics ))
@@ -448,7 +448,7 @@ LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII() {
     (( l_y = p_y ))
     (( l_z = p_z ))
     while true; do
-        (( jm_paintThreedXYZ_4__hOIII(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y, l_z) ))
+        (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y, l_z) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -457,7 +457,7 @@ LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(LazyImageRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(LazyImageRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -467,7 +467,7 @@ LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII() {
     fi
     (( 0 )); return
 }
-functions -M LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII 5 5
+functions -M LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5 5
 LazyImageRotationAnimation__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_commonSeps=0 l_image=0
@@ -484,7 +484,16 @@ LazyImageRotationAnimation__m_toString_0() {
 }
 functions -M LazyImageRotationAnimation__m_toString_0 1 1
 # jclass ActualRotationAnimation extends RotationAnimation
-# jfield ActualRotationAnimation lazyImageRotationAnimation index
+# jfield ActualRotationAnimation lazyImageRotationAnimation index c_animationBehavior
+ActualRotationAnimation__initCaptured() {
+    local -i this=${1/#$jMIN/$jMINX} p_c_animationBehavior=${2/#$jMIN/$jMINX}
+    if (( (this == 0) )); then
+        (( 0 )); return
+    fi
+    (( ActualRotationAnimation__uset_c_animationBehavior(this, p_c_animationBehavior) ))
+    (( this )); return
+}
+functions -M ActualRotationAnimation__initCaptured 2 2
 # jouter ActualRotationAnimation LazyImageRotationAnimation
 typeset -gi ActualRotationAnimation__sinit=0
 ActualRotationAnimation__clinit() {
@@ -501,57 +510,57 @@ ActualRotationAnimation__initFields() {
     (( 0 )); return
 }
 functions -M ActualRotationAnimation__initFields 1 1
-LazyImageRotationAnimation__init_1() {
+ActualRotationAnimation__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_lazyImageRotationAnimation=${2/#$jMIN/$jMINX}
     local -i l_lazyImageRotationAnimation=0
     (( l_lazyImageRotationAnimation = p_lazyImageRotationAnimation ))
-    (( RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), LazyImageRotationAnimation__uget_animationBehavior(this)) ))
+    (( RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), ActualRotationAnimation__uget_c_animationBehavior(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( LazyImageRotationAnimation__initFields(this) ))
-    (( LazyImageRotationAnimation__uset_lazyImageRotationAnimation(this, l_lazyImageRotationAnimation) ))
+    (( ActualRotationAnimation__initFields(this) ))
+    (( ActualRotationAnimation__uset_lazyImageRotationAnimation(this, l_lazyImageRotationAnimation) ))
     (( 0 )); return
 }
-functions -M LazyImageRotationAnimation__init_1 2 2
-LazyImageRotationAnimation__new_1() {
+functions -M ActualRotationAnimation__init_1 2 2
+ActualRotationAnimation__new_1() {
     local -i p_lazyImageRotationAnimation=${1/#$jMIN/$jMINX}
     local -i this=0
-    (( LazyImageRotationAnimation__clinit() ))
-    (( this = jnew(jcid_LazyImageRotationAnimation, jsize_LazyImageRotationAnimation) ))
-    (( LazyImageRotationAnimation__init_1(this, p_lazyImageRotationAnimation) ))
+    (( ActualRotationAnimation__clinit() ))
+    (( this = jnew(jcid_ActualRotationAnimation, jsize_ActualRotationAnimation) ))
+    (( ActualRotationAnimation__init_1(this, p_lazyImageRotationAnimation) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( this )); return
 }
-functions -M LazyImageRotationAnimation__new_1 1 1
-LazyImageRotationAnimation__m_setFrame_1__pI() {
+functions -M ActualRotationAnimation__new_1 1 1
+ActualRotationAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( LazyImageRotationAnimation__uset_index(this, l_index) ))
+    (( ActualRotationAnimation__uset_index(this, l_index) ))
     (( 0 )); return
 }
-functions -M LazyImageRotationAnimation__m_setFrame_1__pI 2 2
-LazyImageRotationAnimation__m_getFrame_0() {
+functions -M ActualRotationAnimation__m_setFrame_1__pI 2 2
+ActualRotationAnimation__m_getFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( LazyImageRotationAnimation__uget_index(this) )); return
+    (( ActualRotationAnimation__uget_index(this) )); return
     (( 0 )); return
 }
-functions -M LazyImageRotationAnimation__m_getFrame_0 1 1
-LazyImageRotationAnimation__m_paintXY_3__pOII() {
+functions -M ActualRotationAnimation__m_getFrame_0 1 1
+ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_e=0 l_logUtil=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
     while true; do
-        (( jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), this) ))
+        (( jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), ActualRotationAnimation__uget_jouter(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jsetf_animation(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this))) ))
+        (( jsetf_animation(ActualRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(ActualRotationAnimation__uget_lazyImageRotationAnimation(this))) ))
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -561,7 +570,7 @@ LazyImageRotationAnimation__m_paintXY_3__pOII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(ActualRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(ActualRotationAnimation__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -571,8 +580,8 @@ LazyImageRotationAnimation__m_paintXY_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M LazyImageRotationAnimation__m_paintXY_3__pOII 4 4
-LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII() {
+functions -M ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
+ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_z=0 l_e=0 l_logUtil=0
     (( l_graphics = p_graphics ))
@@ -580,11 +589,11 @@ LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII() {
     (( l_y = p_y ))
     (( l_z = p_z ))
     while true; do
-        (( jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), this) ))
+        (( jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), ActualRotationAnimation__uget_jouter(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jsetf_animation(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this))) ))
+        (( jsetf_animation(ActualRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(ActualRotationAnimation__uget_lazyImageRotationAnimation(this))) ))
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -594,7 +603,7 @@ LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(ActualRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(ActualRotationAnimation__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -604,7 +613,7 @@ LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII() {
     fi
     (( 0 )); return
 }
-functions -M LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII 5 5
+functions -M ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5 5
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_34e8e23b50443b41=(115 101 116 82 101 97 108 65 110 105 109 97 116 105 111 110)
 

@@ -109,7 +109,7 @@ HorizontalScreenPatrolAI__new_3() {
     (( this )); return
 }
 functions -M HorizontalScreenPatrolAI__new_3 3 3
-HorizontalScreenPatrolAI__m_processAI_1__pO() {
+HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_layerInterface=0 l_currentOwnerLayerX=0 l_y=0 l_gameLayerManager=0 l_FIRE=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -167,7 +167,7 @@ HorizontalScreenPatrolAI__m_processAI_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HorizontalScreenPatrolAI__m_processAI_1__pO 2 2
+functions -M HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 HorizontalScreenPatrolAI__m_nextDirection_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

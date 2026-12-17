@@ -65,11 +65,11 @@ SimpleGeographicMap__init_6() {
     (( SimpleGeographicMap__uset_name(this, l_name) ))
     (( SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType(this, l_cellTypeIdToGeographicMapCellType) ))
     (( SimpleGeographicMap__uset_tiledLayer(this, l_tiledLayer) ))
-    (( jm_setBackgroundBasicColor_1__hO(this, l_backgroundBasicColor) ))
+    (( jm_setBackgroundBasicColor_1__hO__xBasicColor(this, l_backgroundBasicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setForegroundBasicColor_1__hO(this, l_foregroundBasicColor) ))
+    (( jm_setForegroundBasicColor_1__hO__xBasicColor(this, l_foregroundBasicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -111,7 +111,7 @@ SimpleGeographicMap__m_getAllBinaryTiledLayer_0() {
     (( 0 )); return
 }
 functions -M SimpleGeographicMap__m_getAllBinaryTiledLayer_0 1 1
-SimpleGeographicMap__m_getCellTypeAt_1__pO() {
+SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_cellPosition=${2/#$jMIN/$jMINX}
     local -i l_cellPosition=0 l_i_column=0 l_i_row=0 l_cellTypeId=0
     (( l_cellPosition = p_cellPosition ))
@@ -136,7 +136,7 @@ SimpleGeographicMap__m_getCellTypeAt_1__pO() {
     (( jm_get_1__hI(SimpleGeographicMap__uget_geographicMapCellTypeFactory(this), jr_aget(SimpleGeographicMap__uget_cellTypeIdToGeographicMapCellType(this), l_cellTypeId)) )); return
     (( 0 )); return
 }
-functions -M SimpleGeographicMap__m_getCellTypeAt_1__pO 2 2
+functions -M SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2 2
 SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_cellTypeId=${2/#$jMIN/$jMINX}
     local -i l_cellTypeId=0
@@ -151,26 +151,26 @@ SimpleGeographicMap__m_getForegroundBasicColor_0() {
     (( 0 )); return
 }
 functions -M SimpleGeographicMap__m_getForegroundBasicColor_0 1 1
-SimpleGeographicMap__m_setForegroundBasicColor_1__pO() {
+SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_foregroundBasicColor=${2/#$jMIN/$jMINX}
     local -i l_foregroundBasicColor=0
     (( l_foregroundBasicColor = p_foregroundBasicColor ))
     (( SimpleGeographicMap__uset_foregroundBasicColor(this, l_foregroundBasicColor) ))
     (( 0 )); return
 }
-functions -M SimpleGeographicMap__m_setForegroundBasicColor_1__pO 2 2
+functions -M SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor 2 2
 SimpleGeographicMap__m_getBackgroundBasicColor_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( SimpleGeographicMap__uget_backgroundBasicColor(this) )); return
     (( 0 )); return
 }
 functions -M SimpleGeographicMap__m_getBackgroundBasicColor_0 1 1
-SimpleGeographicMap__m_setBackgroundBasicColor_1__pO() {
+SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_backgroundBasicColor=${2/#$jMIN/$jMINX}
     local -i l_backgroundBasicColor=0
     (( l_backgroundBasicColor = p_backgroundBasicColor ))
     (( SimpleGeographicMap__uset_backgroundBasicColor(this, l_backgroundBasicColor) ))
     (( 0 )); return
 }
-functions -M SimpleGeographicMap__m_setBackgroundBasicColor_1__pO 2 2
+functions -M SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor 2 2
 

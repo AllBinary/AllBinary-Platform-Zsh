@@ -66,14 +66,14 @@ ImageAnalysisResults__m_getImageColorRangeResults_0() {
     (( 0 )); return
 }
 functions -M ImageAnalysisResults__m_getImageColorRangeResults_0 1 1
-ImageAnalysisResults__m_setImageColorRangeResults_1__pO() {
+ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults() {
     local -i this=${1/#$jMIN/$jMINX} p_imageColorRangeResults=${2/#$jMIN/$jMINX}
     local -i l_imageColorRangeResults=0
     (( l_imageColorRangeResults = p_imageColorRangeResults ))
     (( ImageAnalysisResults__uset_imageColorRangeResults(this, l_imageColorRangeResults) ))
     (( 0 )); return
 }
-functions -M ImageAnalysisResults__m_setImageColorRangeResults_1__pO 2 2
+functions -M ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults 2 2
 ImageAnalysisResults__m_getAverageAmbientLevel_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageAnalysisResults__uget_averageAmbientLevel(this) )); return
@@ -94,12 +94,12 @@ ImageAnalysisResults__m_getImageColorResults_0() {
     (( 0 )); return
 }
 functions -M ImageAnalysisResults__m_getImageColorResults_0 1 1
-ImageAnalysisResults__m_setImageColorResults_1__pO() {
+ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults() {
     local -i this=${1/#$jMIN/$jMINX} p_imageColorResults=${2/#$jMIN/$jMINX}
     local -i l_imageColorResults=0
     (( l_imageColorResults = p_imageColorResults ))
     (( ImageAnalysisResults__uset_imageColorResults(this, l_imageColorResults) ))
     (( 0 )); return
 }
-functions -M ImageAnalysisResults__m_setImageColorResults_1__pO 2 2
+functions -M ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults 2 2
 

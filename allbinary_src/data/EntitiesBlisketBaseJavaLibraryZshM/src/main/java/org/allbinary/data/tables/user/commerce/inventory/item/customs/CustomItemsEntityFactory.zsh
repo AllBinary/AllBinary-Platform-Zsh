@@ -91,7 +91,7 @@ CustomItemsEntityFactory__m_getCustomItemsEntityInstance_0() {
             (( 0 )); return
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CustomItemsEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CustomItemsEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

@@ -90,7 +90,7 @@ ExceptionUtil__new_0() {
     (( this )); return
 }
 functions -M ExceptionUtil__new_0 0 0
-ExceptionUtil__m_getStackTrace_1__pO() {
+ExceptionUtil__m_getStackTrace_1__pO__xThrowable() {
     local -i this=${1/#$jMIN/$jMINX} p_e=${2/#$jMIN/$jMINX}
     local -i l_e=0 l_byteArrayOutputStream=0 l_printStream=0 l_output=0
     (( l_e = p_e ))
@@ -103,7 +103,7 @@ ExceptionUtil__m_getStackTrace_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_printStackTrace_1__hO(l_e, l_printStream) ))
+        (( jm_printStackTrace_1__hO__xPrintStream(l_e, l_printStream) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -116,7 +116,7 @@ ExceptionUtil__m_getStackTrace_1__pO() {
     (( ExceptionUtil__uget_NONE(this) )); return
     (( 0 )); return
 }
-functions -M ExceptionUtil__m_getStackTrace_1__pO 2 2
+functions -M ExceptionUtil__m_getStackTrace_1__pO__xThrowable 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_53e6509602514db1=(78 111 116 32 82 101 97 108 108 121 32 65 110 32 69 120 99 101 112 116 105 111 110)
 typeset -ga jls_9ef989fb7646336d=(78 111 32 83 116 97 99 107 32 84 114 97 99 101)

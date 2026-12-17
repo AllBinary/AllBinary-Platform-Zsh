@@ -92,22 +92,22 @@ TerrainEvent__m_getBasicTerrainInfo_0() {
     (( 0 )); return
 }
 functions -M TerrainEvent__m_getBasicTerrainInfo_0 1 1
-TerrainEvent__m_setBasicTerrainInfo_1__pO() {
+TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_basicTerrainInfo=${2/#$jMIN/$jMINX}
     local -i l_basicTerrainInfo=0
     (( l_basicTerrainInfo = p_basicTerrainInfo ))
     (( TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo) ))
     (( 0 )); return
 }
-functions -M TerrainEvent__m_setBasicTerrainInfo_1__pO 2 2
-TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO() {
+functions -M TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo 2 2
+TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_basicTerrainInfo=${2/#$jMIN/$jMINX}
     local -i l_basicTerrainInfo=0
     (( l_basicTerrainInfo = p_basicTerrainInfo ))
     (( TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo) ))
     (( 0 )); return
 }
-functions -M TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO 2 2
+functions -M TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_6262a9557176bbeb=(84 101 114 114 97 105 110 69 118 101 110 116 58 32 10)
 typeset -ga jls_5b15767b3f1437dd=(76 97 121 101 114 73 110 116 101 114 102 97 99 101 58 32)

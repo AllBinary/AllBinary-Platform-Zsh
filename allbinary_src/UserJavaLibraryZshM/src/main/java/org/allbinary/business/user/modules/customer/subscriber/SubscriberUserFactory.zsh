@@ -57,12 +57,12 @@ SubscriberUserFactory__m_getInstance_0() {
     (( 0 )); return
 }
 functions -M SubscriberUserFactory__m_getInstance_0 1 1
-SubscriberUserFactory__m_getInstance_1__pO() {
+SubscriberUserFactory__m_getInstance_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0
     (( l_hashMap = p_hashMap ))
     (( SubscriberUser__new_1(l_hashMap) )); return
     (( 0 )); return
 }
-functions -M SubscriberUserFactory__m_getInstance_1__pO 2 2
+functions -M SubscriberUserFactory__m_getInstance_1__pO__xHashMap 2 2
 

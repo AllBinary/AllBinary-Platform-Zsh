@@ -79,15 +79,15 @@ StoreFrontsHelperFactory__new_0() {
     (( this )); return
 }
 functions -M StoreFrontsHelperFactory__new_0 0 0
-StoreFrontsHelperFactory__m_getInstance_2__pOO() {
+StoreFrontsHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0
     (( l_hashMap = p_hashMap ))
     (( l_pageContext = p_pageContext ))
-    (( HelperFactory__s_getInstance_4__hSSOO(StoreFrontsHelperFactory__uget_FACTORYNAME(this), StoreFrontsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext) )); return
+    (( HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(StoreFrontsHelperFactory__uget_FACTORYNAME(this), StoreFrontsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext) )); return
     (( 0 )); return
 }
-functions -M StoreFrontsHelperFactory__m_getInstance_2__pOO 3 3
+functions -M StoreFrontsHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_c9da8a7d82f23798=(97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 83 116 111 114 101 70 114 111 110 116 115 72 101 108 112 101 114)
 typeset -ga jls_c2defce86cfd8843=(83 116 111 114 101 70 114 111 110 116 115 72 101 108 112 101 114 70 97 99 116 111 114 121)

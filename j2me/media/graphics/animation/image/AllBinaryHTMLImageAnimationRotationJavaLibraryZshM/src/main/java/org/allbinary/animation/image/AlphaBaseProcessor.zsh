@@ -70,7 +70,7 @@ AlphaBaseProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AlphaBaseProcessor__s_getInstance_0 0 0
-AlphaBaseProcessor__m_setAlpha_4__pOOOI() {
+AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int() {
     local -i this=${1/#$jMIN/$jMINX} p_imageModifierUtil=${2/#$jMIN/$jMINX} p_originalImage=${3/#$jMIN/$jMINX} p_imageToShow=${4/#$jMIN/$jMINX} p_alpha=${5/#$jMIN/$jMINX}
     local -i l_imageModifierUtil=0 l_originalImage=0 l_imageToShow=0 l_alpha=0
     (( l_imageModifierUtil = p_imageModifierUtil ))
@@ -79,5 +79,5 @@ AlphaBaseProcessor__m_setAlpha_4__pOOOI() {
     (( l_alpha = p_alpha ))
     (( 0 )); return
 }
-functions -M AlphaBaseProcessor__m_setAlpha_4__pOOOI 5 5
+functions -M AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int 5 5
 

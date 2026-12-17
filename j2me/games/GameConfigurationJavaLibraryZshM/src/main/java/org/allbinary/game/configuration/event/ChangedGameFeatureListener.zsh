@@ -70,12 +70,12 @@ ChangedGameFeatureListener__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ChangedGameFeatureListener__s_getInstance_0 0 0
-ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO() {
+ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration() {
     local -i this=${1/#$jMIN/$jMINX} p_gameConfiguration=${2/#$jMIN/$jMINX}
     local -i l_gameConfiguration=0
     (( l_gameConfiguration = p_gameConfiguration ))
-    (( jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration) )); return
+    (( jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration) )); return
     (( 0 )); return
 }
-functions -M ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO 2 2
+functions -M ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration 2 2
 

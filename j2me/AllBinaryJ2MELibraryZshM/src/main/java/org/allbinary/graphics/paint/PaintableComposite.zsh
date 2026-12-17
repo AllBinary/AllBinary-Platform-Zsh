@@ -56,7 +56,7 @@ PaintableComposite__new_1() {
     (( this )); return
 }
 functions -M PaintableComposite__new_1 1 1
-PaintableComposite__m_paint_1__pO() {
+PaintableComposite__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_index=0 jfirst_N66519=0
     (( l_graphics = p_graphics ))
@@ -70,7 +70,7 @@ PaintableComposite__m_paint_1__pO() {
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        (( jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics) ))
+        (( jm_paint_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -80,8 +80,8 @@ PaintableComposite__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PaintableComposite__m_paint_1__pO 2 2
-PaintableComposite__m_paintThreed_1__pO() {
+functions -M PaintableComposite__m_paint_1__pO__xGraphics 2 2
+PaintableComposite__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_index=0 jfirst_N66722=0
     (( l_graphics = p_graphics ))
@@ -95,7 +95,7 @@ PaintableComposite__m_paintThreed_1__pO() {
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        (( jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics) ))
+        (( jm_paintThreed_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -105,5 +105,5 @@ PaintableComposite__m_paintThreed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PaintableComposite__m_paintThreed_1__pO 2 2
+functions -M PaintableComposite__m_paintThreed_1__pO__xGraphics 2 2
 

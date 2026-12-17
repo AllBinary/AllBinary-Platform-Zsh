@@ -85,13 +85,13 @@ ArtificialIntelligence__new_0() {
     (( this )); return
 }
 functions -M ArtificialIntelligence__new_0 0 0
-ArtificialIntelligence__m_processAI_1__pO() {
+ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
     local -i l_layerManager=0
     (( l_layerManager = p_layerManager ))
     (( 0 )); return
 }
-functions -M ArtificialIntelligence__m_processAI_1__pO 2 2
+functions -M ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 ArtificialIntelligence__m_getId_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 1 )); return

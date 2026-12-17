@@ -71,28 +71,28 @@ InApplicationPurchaseFactory__new_0() {
     (( this )); return
 }
 functions -M InApplicationPurchaseFactory__new_0 0 0
-InApplicationPurchaseFactory__m_init_2__pOO() {
+InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX} p_stateObject=${3/#$jMIN/$jMINX}
     local -i l_anyType=0 l_stateObject=0
     (( l_anyType = p_anyType ))
     (( l_stateObject = p_stateObject ))
     (( 0 )); return
 }
-functions -M InApplicationPurchaseFactory__m_init_2__pOO 3 3
-InApplicationPurchaseFactory__m_onCreate_2__pOO() {
+functions -M InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any 3 3
+InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX} p_stateObject=${3/#$jMIN/$jMINX}
     local -i l_anyType=0 l_stateObject=0
     (( l_anyType = p_anyType ))
     (( l_stateObject = p_stateObject ))
     (( 0 )); return
 }
-functions -M InApplicationPurchaseFactory__m_onCreate_2__pOO 3 3
+functions -M InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any 3 3
 InApplicationPurchaseFactory__m_onStart_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
 }
 functions -M InApplicationPurchaseFactory__m_onStart_0 1 1
-InApplicationPurchaseFactory__m_onResult_3__pIIO() {
+InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_requestCode=${2/#$jMIN/$jMINX} p_resultCode=${3/#$jMIN/$jMINX} p_data=${4/#$jMIN/$jMINX}
     local -i l_requestCode=0 l_resultCode=0 l_data=0
     (( l_requestCode = p_requestCode ))
@@ -100,14 +100,14 @@ InApplicationPurchaseFactory__m_onResult_3__pIIO() {
     (( l_data = p_data ))
     (( 0 )); return
 }
-functions -M InApplicationPurchaseFactory__m_onResult_3__pIIO 4 4
-InApplicationPurchaseFactory__m_onSaveState_1__pO() {
+functions -M InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any 4 4
+InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
     (( 0 )); return
 }
-functions -M InApplicationPurchaseFactory__m_onSaveState_1__pO 2 2
+functions -M InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny 2 2
 InApplicationPurchaseFactory__m_onStop_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -118,28 +118,28 @@ InApplicationPurchaseFactory__m_onDestroy_0() {
     (( 0 )); return
 }
 functions -M InApplicationPurchaseFactory__m_onDestroy_0 1 1
-InApplicationPurchaseFactory__m_purchase_1__pO() {
+InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_lockableFeature=${2/#$jMIN/$jMINX}
     local -i l_lockableFeature=0
     (( l_lockableFeature = p_lockableFeature ))
     (( 0 )); return
 }
-functions -M InApplicationPurchaseFactory__m_purchase_1__pO 2 2
-InApplicationPurchaseFactory__m_isPurchased_1__pO() {
+functions -M InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature 2 2
+InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_lockableFeature=${2/#$jMIN/$jMINX}
     local -i l_lockableFeature=0
     (( l_lockableFeature = p_lockableFeature ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M InApplicationPurchaseFactory__m_isPurchased_1__pO 2 2
-InApplicationPurchaseFactory__m_add_1__pO() {
+functions -M InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature 2 2
+InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_lockableFeature=${2/#$jMIN/$jMINX}
     local -i l_lockableFeature=0
     (( l_lockableFeature = p_lockableFeature ))
     (( 0 )); return
 }
-functions -M InApplicationPurchaseFactory__m_add_1__pO 2 2
+functions -M InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature 2 2
 InApplicationPurchaseFactory__m_getUserName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return

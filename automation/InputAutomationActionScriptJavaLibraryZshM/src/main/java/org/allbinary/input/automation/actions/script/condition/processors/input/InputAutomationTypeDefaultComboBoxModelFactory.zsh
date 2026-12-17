@@ -77,7 +77,7 @@ InputAutomationTypeDefaultComboBoxModelFactory__s_getInstance_0() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_addElement_1__hO(l_defaultComboBoxModel, jr_aget(l_nameArray, l_index)) ))
+        (( jm_addElement_1__hO__xString(l_defaultComboBoxModel, jr_aget(l_nameArray, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi

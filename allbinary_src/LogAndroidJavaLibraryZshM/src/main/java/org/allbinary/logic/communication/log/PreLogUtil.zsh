@@ -72,7 +72,7 @@ PreLogUtil__s_put_3__pSOS() {
     (( l_specialMessage = p_specialMessage ))
     (( l_anyType = p_anyType ))
     (( l_functionName = p_functionName ))
-    (( PreLogUtil__s_putOE_4__hSOSU(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( PreLogUtil__s_putOE_4__hSOSU__xString_Any_String_0(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -95,7 +95,7 @@ PreLogUtil__s_putOE_4__pSOSO() {
     if (( jt(jb((l_actualClassName != 0))) )); then
         (( l_className = l_actualClassName ))
     fi
-    (( l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception) ))
+    (( l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -113,7 +113,7 @@ PreLogUtil__s_putS_3__pSSS() {
     (( l_specialMessage = p_specialMessage ))
     (( l_className = p_className ))
     (( l_functionName = p_functionName ))
-    (( PreLogUtil__s_putSE_4__hSSSU(l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( PreLogUtil__s_putSE_4__hSSSU__xString_String_String_0(l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -128,7 +128,7 @@ PreLogUtil__s_putSE_4__pSSSO() {
     (( l_className = p_className ))
     (( l_functionName = p_functionName ))
     (( l_exception = p_exception ))
-    (( l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception) ))
+    (( l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

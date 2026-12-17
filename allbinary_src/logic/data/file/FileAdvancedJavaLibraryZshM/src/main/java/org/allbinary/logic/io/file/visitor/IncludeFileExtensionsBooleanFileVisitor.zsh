@@ -54,18 +54,18 @@ IncludeFileExtensionsBooleanFileVisitor__new_1() {
     (( this )); return
 }
 functions -M IncludeFileExtensionsBooleanFileVisitor__new_1 1 1
-IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO() {
+IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0
     (( l_file = p_file ))
     if (( jt(jb((jm_size_0(jm_getFilterStringBasicArrayList_0(this)) == 0))) )); then
         (( 0 )); return
     fi
-    (( BooleanFileVisitor__m_visit_1__hO(this, l_file) )); return
+    (( BooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file) )); return
     (( 0 )); return
 }
-functions -M IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO 2 2
-IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS() {
+functions -M IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile 2 2
+IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_fileNameString=${3/#$jMIN/$jMINX}
     local -i l_file=0 l_fileNameString=0 l_fileNameAndExtension=0 l_startIndex=0 l_fileName=0
     (( l_file = p_file ))
@@ -90,5 +90,5 @@ IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS 3 3
+functions -M IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String 3 3
 

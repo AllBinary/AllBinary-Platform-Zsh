@@ -191,7 +191,7 @@ GameKeyMappingFactory__m_getGameKey_1__pI() {
     (( 0 )); return
 }
 functions -M GameKeyMappingFactory__m_getGameKey_1__pI 2 2
-GameKeyMappingFactory__m_setGameKey_1__pO() {
+GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKey=${2/#$jMIN/$jMINX}
     local -i l_gameKey=0
     (( l_gameKey = p_gameKey ))
@@ -201,5 +201,5 @@ GameKeyMappingFactory__m_setGameKey_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GameKeyMappingFactory__m_setGameKey_1__pO 2 2
+functions -M GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey 2 2
 

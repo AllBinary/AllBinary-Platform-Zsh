@@ -54,14 +54,14 @@ BasicWorkFlow__init_2() {
     fi
     (( BasicWorkFlow__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(BasicWorkFlow__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_92fc3bd93cfe52f7)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_3c183235393cdff9))) ))
+        (( jm_putF_3__hSOS__xString_0_String(BasicWorkFlow__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_92fc3bd93cfe52f7)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_3c183235393cdff9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( BasicWorkFlow__uset_propertiesHashMap(this, l_propertiesHashMap) ))
     (( BasicWorkFlow__uset_pageContext(this, l_pageContext) ))
-    (( BasicWorkFlow__uset_validationDomNodeInterface(this, jm_getInstance_3__hOOO(TransformFactory__s_getInstance_0(), BasicWorkFlow__uget_abeClientInformation(this), l_propertiesHashMap, l_pageContext)) ))
+    (( BasicWorkFlow__uset_validationDomNodeInterface(this, jm_getInstance_3__hOOO__x0_HashMap_PageContext(TransformFactory__s_getInstance_0(), BasicWorkFlow__uget_abeClientInformation(this), l_propertiesHashMap, l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,7 +101,7 @@ functions -M BasicWorkFlow__m_getPageContext_0 1 1
 BasicWorkFlow__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(BasicWorkFlow__uget_logUtil(this), jgetf_START(BasicWorkFlow__uget_commonStrings(this)), this, jgetf_PROCESS(BasicWorkFlow__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(BasicWorkFlow__uget_logUtil(this), jgetf_START(BasicWorkFlow__uget_commonStrings(this)), this, jgetf_PROCESS(BasicWorkFlow__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

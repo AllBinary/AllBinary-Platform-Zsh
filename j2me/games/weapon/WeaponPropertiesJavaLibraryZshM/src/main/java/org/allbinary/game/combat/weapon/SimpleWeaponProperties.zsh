@@ -51,7 +51,7 @@ SimpleWeaponProperties__new_0() {
     (( this )); return
 }
 functions -M SimpleWeaponProperties__new_0 0 0
-SimpleWeaponProperties__m_set_1__pO() {
+SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_simpleWeaponProperties=${2/#$jMIN/$jMINX}
     local -i l_simpleWeaponProperties=0
     (( l_simpleWeaponProperties = p_simpleWeaponProperties ))
@@ -69,7 +69,7 @@ SimpleWeaponProperties__m_set_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M SimpleWeaponProperties__m_set_1__pO 2 2
+functions -M SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties 2 2
 SimpleWeaponProperties__m_setDamage_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_damage=${2/#$jMIN/$jMINX}
     local -i l_damage=0

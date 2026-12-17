@@ -346,7 +346,7 @@ UpdateOrderHelper__m_update_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_2__hUS(l_orderHashMap, OrderHistoryData__sget_TAX(), UpdateOrderHelper__uget_tax(this)) ))
+        (( jm_put_2__hUS__x0_String(l_orderHashMap, OrderHistoryData__sget_TAX(), UpdateOrderHelper__uget_tax(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -378,12 +378,12 @@ UpdateOrderHelper__m_update_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_update_2__hOO(OrderHistoryEntityFactory__s_getInstance_0(), l_whereHashMap, l_orderHashMap) ))
+        (( jm_update_2__hOO__xHashMap_HashMap(OrderHistoryEntityFactory__s_getInstance_0(), l_whereHashMap, l_orderHashMap) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(UpdateOrderHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_8d46c0eba03b9e90))) ))
+            (( jm_putF_3__hSOS__xString_0_String(UpdateOrderHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_8d46c0eba03b9e90))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -396,7 +396,7 @@ UpdateOrderHelper__m_update_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_1fdb63eee63ab9d1)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(UpdateOrderHelper__uget_logUtil(this), jgetf_EXCEPTION(UpdateOrderHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(UpdateOrderHelper__uget_logUtil(this), jgetf_EXCEPTION(UpdateOrderHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

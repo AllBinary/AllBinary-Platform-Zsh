@@ -54,7 +54,7 @@ TransactionResult__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_tokens = jm_getTokensFromString_2__hSO(l_tokenizer, l_result, BasicArrayListD__new_0()) ))
+        (( l_tokens = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_result, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -62,11 +62,11 @@ TransactionResult__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_hashtable = jm_getTokens_1__hO(l_tokenizer2, l_tokens) ))
+        (( l_hashtable = jm_getTokens_1__hO__xBasicArrayList(l_tokenizer2, l_tokens) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putAll_1__hO(TransactionResult__uget_keyValuePairs(this), l_hashtable) ))
+        (( jm_putAll_1__hO__xABHashtable(TransactionResult__uget_keyValuePairs(this), l_hashtable) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -76,7 +76,7 @@ TransactionResult__init_1() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_exceptionMessage = jr_str(jr_lit(jls_9b11c3b4d5c86d89)) ))
-        (( jm_putF_3__hSOS(TransactionResult__uget_logUtil(this), l_exceptionMessage, this, jgetf_CONSTRUCTOR(TransactionResult__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransactionResult__uget_logUtil(this), l_exceptionMessage, this, jgetf_CONSTRUCTOR(TransactionResult__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -242,7 +242,7 @@ TransactionResult__m_getAllPossibleKeys_0() {
 functions -M TransactionResult__m_getAllPossibleKeys_0 1 1
 TransactionResult__m_getValues_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_keyVector=0 l_valueVector=0 l_size=0 l_i=0 jfirst_N71551=0 l_key=0 l_stringUtil=0
+    local -i l_keyVector=0 l_valueVector=0 l_size=0 l_i=0 jfirst_N72777=0 l_key=0 l_stringUtil=0
     (( l_keyVector = jm_getAllPossibleKeys_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -256,12 +256,12 @@ TransactionResult__m_getValues_0() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N71551 = 1 ))
+    (( jfirst_N72777 = 1 ))
     while true; do
-        if (( (!jfirst_N71551) )); then
+        if (( (!jfirst_N72777) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N71551 = 0 ))
+        (( jfirst_N72777 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi

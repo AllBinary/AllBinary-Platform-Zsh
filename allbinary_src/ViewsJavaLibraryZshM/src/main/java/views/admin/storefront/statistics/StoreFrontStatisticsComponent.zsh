@@ -69,7 +69,7 @@ StoreFrontStatisticsComponent__new_1() {
 functions -M StoreFrontStatisticsComponent__new_1 1 1
 StoreFrontStatisticsComponent__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addDomNodeInterface_1__hO(this, StoreFrontStatisticsComponent__uget_domNodeInterface(this)) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, StoreFrontStatisticsComponent__uget_domNodeInterface(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,7 +91,7 @@ StoreFrontStatisticsComponent__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreFrontStatisticsComponent__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontStatisticsComponent__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreFrontStatisticsComponent__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontStatisticsComponent__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

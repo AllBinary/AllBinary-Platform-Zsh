@@ -70,7 +70,7 @@ AndroidImageUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AndroidImageUtil__s_getInstance_0 0 0
-AndroidImageUtil__m_paintBitmap_3__pOOO() {
+AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint() {
     local -i this=${1/#$jMIN/$jMINX} p_bitmap=${2/#$jMIN/$jMINX} p_originalBitmap=${3/#$jMIN/$jMINX} p_paint=${4/#$jMIN/$jMINX}
     local -i l_bitmap=0 l_originalBitmap=0 l_paint=0 l_canvas=0
     (( l_bitmap = p_bitmap ))
@@ -84,18 +84,18 @@ AndroidImageUtil__m_paintBitmap_3__pOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBitmap_1__hO(l_canvas, l_bitmap) ))
+    (( jm_setBitmap_1__hO__xBitmap(l_canvas, l_bitmap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawBitmap_4__hODDO(l_canvas, l_originalBitmap, jd(0.0), jd(0.0), l_paint) ))
+    (( jm_drawBitmap_4__hODDO__xBitmap_float_float_Paint(l_canvas, l_originalBitmap, jd(0.0), jd(0.0), l_paint) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AndroidImageUtil__m_paintBitmap_3__pOOO 4 4
-AndroidImageUtil__m_paint_3__pOOO() {
+functions -M AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint 4 4
+AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_originalImage=${3/#$jMIN/$jMINX} p_paint=${4/#$jMIN/$jMINX}
     local -i l_image=0 l_originalImage=0 l_paint=0 l_androidImage=0 l_canvas=0 l_originalAndroidImage=0
     (( l_image = p_image ))
@@ -111,14 +111,14 @@ AndroidImageUtil__m_paint_3__pOOO() {
         (( 0 )); return
     fi
     (( l_originalAndroidImage = l_originalImage ))
-    (( jm_drawBitmap_4__hUDDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint) ))
+    (( jm_drawBitmap_4__hUDDO__x0_float_float_Paint(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AndroidImageUtil__m_paint_3__pOOO 4 4
-AndroidImageUtil__m_rotate_4__pOOOO() {
+functions -M AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint 4 4
+AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_originalImage=${3/#$jMIN/$jMINX} p_matrix=${4/#$jMIN/$jMINX} p_paint=${5/#$jMIN/$jMINX}
     local -i l_image=0 l_originalImage=0 l_matrix=0 l_paint=0 l_androidImage=0 l_canvas=0 l_originalAndroidImage=0
     (( l_image = p_image ))
@@ -134,16 +134,16 @@ AndroidImageUtil__m_rotate_4__pOOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_concat_1__hO(l_canvas, l_matrix) ))
+    (( jm_concat_1__hO__xMatrix(l_canvas, l_matrix) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_originalAndroidImage = l_originalImage ))
-    (( jm_drawBitmap_4__hUDDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint) ))
+    (( jm_drawBitmap_4__hUDDO__x0_float_float_Paint(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AndroidImageUtil__m_rotate_4__pOOOO 5 5
+functions -M AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint 5 5
 

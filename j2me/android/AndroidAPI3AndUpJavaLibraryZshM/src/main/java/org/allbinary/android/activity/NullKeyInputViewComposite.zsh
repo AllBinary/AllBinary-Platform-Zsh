@@ -64,13 +64,13 @@ NullKeyInputViewComposite__new_0() {
     (( this )); return
 }
 functions -M NullKeyInputViewComposite__new_0 0 0
-NullKeyInputViewComposite__m_setKeyInputView_1__pO() {
+NullKeyInputViewComposite__m_setKeyInputView_1__pO__xView() {
     local -i this=${1/#$jMIN/$jMINX} p_keyInputView=${2/#$jMIN/$jMINX}
     local -i l_keyInputView=0
     (( l_keyInputView = p_keyInputView ))
     (( 0 )); return
 }
-functions -M NullKeyInputViewComposite__m_setKeyInputView_1__pO 2 2
+functions -M NullKeyInputViewComposite__m_setKeyInputView_1__pO__xView 2 2
 NullKeyInputViewComposite__m_getRootView_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))
@@ -89,11 +89,11 @@ NullKeyInputViewComposite__m_getView_0() {
     (( 0 )); return
 }
 functions -M NullKeyInputViewComposite__m_getView_0 1 1
-NullKeyInputViewComposite__m_runOnUiThread_1__pO() {
+NullKeyInputViewComposite__m_runOnUiThread_1__pO__xRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_action=${2/#$jMIN/$jMINX}
     local -i l_action=0
     (( l_action = p_action ))
     (( 0 )); return
 }
-functions -M NullKeyInputViewComposite__m_runOnUiThread_1__pO 2 2
+functions -M NullKeyInputViewComposite__m_runOnUiThread_1__pO__xRunnable 2 2
 

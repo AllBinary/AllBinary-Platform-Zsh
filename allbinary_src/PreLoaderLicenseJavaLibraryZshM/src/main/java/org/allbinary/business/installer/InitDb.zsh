@@ -100,14 +100,14 @@ InitDb__new_1() {
     (( this )); return
 }
 functions -M InitDb__new_1 1 1
-InitDb__m_setHelper_1__pO() {
+InitDb__m_setHelper_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
     (( InitDb__uset_anyType(this, l_anyType) ))
     (( 0 )); return
 }
-functions -M InitDb__m_setHelper_1__pO 2 2
+functions -M InitDb__m_setHelper_1__pO__xAny 2 2
 InitDb__m_getHelper_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( InitDb__uget_anyType(this) )); return

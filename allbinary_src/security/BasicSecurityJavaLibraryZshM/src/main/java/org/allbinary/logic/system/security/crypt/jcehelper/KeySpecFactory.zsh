@@ -84,7 +84,7 @@ KeySpecFactory__new_0() {
     (( this )); return
 }
 functions -M KeySpecFactory__new_0 0 0
-KeySpecFactory__m_getInstance_2__pSA() {
+KeySpecFactory__m_getInstance_2__pSA__xString_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_algorithm=${2/#$jMIN/$jMINX} p_keyData=${3/#$jMIN/$jMINX}
     local -i l_algorithm=0 l_keyData=0 l_tsUtil=0 l_e=0 l_commonStrings=0
     (( l_algorithm = p_algorithm ))
@@ -113,7 +113,7 @@ KeySpecFactory__m_getInstance_2__pSA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -127,7 +127,7 @@ KeySpecFactory__m_getInstance_2__pSA() {
     fi
     (( 0 )); return
 }
-functions -M KeySpecFactory__m_getInstance_2__pSA 3 3
+functions -M KeySpecFactory__m_getInstance_2__pSA__xString_byteA 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_2f9e13de0f0a3d20=(68 69 83)
 typeset -ga jls_01d092d8f8398f60=(68 69 83 101 100 101)

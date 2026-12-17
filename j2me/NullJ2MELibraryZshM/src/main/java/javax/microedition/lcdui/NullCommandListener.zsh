@@ -50,12 +50,12 @@ NullCommandListener__new_0() {
     (( this )); return
 }
 functions -M NullCommandListener__new_0 0 0
-NullCommandListener__m_commandAction_2__pOO() {
+NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable() {
     local -i this=${1/#$jMIN/$jMINX} p_c=${2/#$jMIN/$jMINX} p_d=${3/#$jMIN/$jMINX}
     local -i l_c=0 l_d=0
     (( l_c = p_c ))
     (( l_d = p_d ))
     (( 0 )); return
 }
-functions -M NullCommandListener__m_commandAction_2__pOO 3 3
+functions -M NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable 3 3
 

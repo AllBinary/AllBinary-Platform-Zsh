@@ -78,15 +78,15 @@ FileFactory__m_getInstance_1__pS() {
     (( 0 )); return
 }
 functions -M FileFactory__m_getInstance_1__pS 2 2
-FileFactory__m_getInstance_2__pOS() {
+FileFactory__m_getInstance_2__pOS__xAbFile_String() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_childFilePath=${3/#$jMIN/$jMINX}
     local -i l_file=0 l_childFilePath=0
     (( l_file = p_file ))
     (( l_childFilePath = p_childFilePath ))
-    (( AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath) )); return
+    (( AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath) )); return
     (( 0 )); return
 }
-functions -M FileFactory__m_getInstance_2__pOS 3 3
+functions -M FileFactory__m_getInstance_2__pOS__xAbFile_String 3 3
 FileFactory__m_isFile_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX}
     local -i l_path=0 l_file=0

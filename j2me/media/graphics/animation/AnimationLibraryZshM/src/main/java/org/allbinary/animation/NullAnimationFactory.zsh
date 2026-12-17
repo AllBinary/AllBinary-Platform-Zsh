@@ -102,21 +102,21 @@ NullAnimationFactory__m_getInstance_1__pI() {
     (( 0 )); return
 }
 functions -M NullAnimationFactory__m_getInstance_1__pI 2 2
-NullAnimationFactory__m_getInstanceAnimation_1__pO() {
+NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX}
     local -i l_animationInterface=0
     (( l_animationInterface = p_animationInterface ))
     (( NullAnimationFactory__uget_NULL_ANIMATION(this) )); return
     (( 0 )); return
 }
-functions -M NullAnimationFactory__m_getInstanceAnimation_1__pO 2 2
-NullAnimationFactory__m_setInitialScale_1__pO() {
+functions -M NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2 2
+NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
     (( 0 )); return
 }
-functions -M NullAnimationFactory__m_setInitialScale_1__pO 2 2
+functions -M NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2 2
 # jclass NullAnimationFactory_1 extends Animation
 # jfield NullAnimationFactory_1 jouter
 # jouter NullAnimationFactory_1 NullAnimationFactory
@@ -145,7 +145,7 @@ NullAnimationFactory_1__new_1() {
     (( this )); return
 }
 functions -M NullAnimationFactory_1__new_1 1 1
-NullAnimationFactory_1__m_paintXY_3__pOII() {
+NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -153,5 +153,5 @@ NullAnimationFactory_1__m_paintXY_3__pOII() {
     (( l_y = p_y ))
     (( 0 )); return
 }
-functions -M NullAnimationFactory_1__m_paintXY_3__pOII 4 4
+functions -M NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

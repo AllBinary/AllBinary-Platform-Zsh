@@ -54,16 +54,16 @@ RTSPlayerFireGameInputProcessor__new_1() {
     (( this )); return
 }
 functions -M RTSPlayerFireGameInputProcessor__new_1 1 1
-RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO() {
+RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_gameKeyEvent=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
-    (( jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent) ))
+    (( jm_addForRemoval_1__hO__xGameKeyEvent(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO 3 3
+functions -M RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
 

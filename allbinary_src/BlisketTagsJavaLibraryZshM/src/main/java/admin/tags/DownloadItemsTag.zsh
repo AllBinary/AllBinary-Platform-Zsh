@@ -37,11 +37,11 @@ DownloadItemsTag__init_0() {
         (( 0 )); return
     fi
     (( DownloadItemsTag__initFields(this) ))
-    (( jm_setTagHelperFactory_1__hO(this, DownloadItemsHelperFactory__new_0()) ))
+    (( jm_setTagHelperFactory_1__hO__xDownloadItemsHelperFactory(this, DownloadItemsHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTagRequestHelperFactory_1__hO(this, DownloadItemsRequestHelperFactory__new_0()) ))
+    (( jm_setTagRequestHelperFactory_1__hO__xDownloadItemsRequestHelperFactory(this, DownloadItemsRequestHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -70,11 +70,11 @@ DownloadItemsTag__m_doStartTag_0() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_isValid_2__hOO(ParentInventoryTagHelper__s_getInstance_0(), this, l_parentTag) ))
+                    (( jm_isValid_2__hOO__x0_Tag(ParentInventoryTagHelper__s_getInstance_0(), this, l_parentTag) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_put_2__hSO(jm_getPropertiesHashMap_0(this), AbTagData__sget_PARENT(), l_parentTag) ))
+                    (( jm_put_2__hSO__xString_Tag(jm_getPropertiesHashMap_0(this), AbTagData__sget_PARENT(), l_parentTag) ))
                     if (( (jexc != 0) )); then
                         break
                     fi

@@ -75,22 +75,22 @@ OrderStoreAdminUser__new_1() {
     (( this )); return
 }
 functions -M OrderStoreAdminUser__new_1 1 1
-OrderStoreAdminUser__m_validateSession_1__pO() {
+OrderStoreAdminUser__m_validateSession_1__pO__xWeblisketSessionInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_weblisketSession=${2/#$jMIN/$jMINX}
     local -i l_weblisketSession=0
     (( l_weblisketSession = p_weblisketSession ))
-    (( User__m_validateSession_1__hO(this, l_weblisketSession) ))
+    (( User__m_validateSession_1__hO__xWeblisketSessionInterface(this, l_weblisketSession) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_updateSession_1__hO(this, l_weblisketSession) ))
+    (( jm_updateSession_1__hO__xWeblisketSessionInterface(this, l_weblisketSession) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M OrderStoreAdminUser__m_validateSession_1__pO 2 2
-OrderStoreAdminUser__m_updateSession_1__pO() {
+functions -M OrderStoreAdminUser__m_validateSession_1__pO__xWeblisketSessionInterface 2 2
+OrderStoreAdminUser__m_updateSession_1__pO__xWeblisketSessionInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_weblisketSession=${2/#$jMIN/$jMINX}
     local -i l_weblisketSession=0
     (( l_weblisketSession = p_weblisketSession ))
@@ -100,5 +100,5 @@ OrderStoreAdminUser__m_updateSession_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OrderStoreAdminUser__m_updateSession_1__pO 2 2
+functions -M OrderStoreAdminUser__m_updateSession_1__pO__xWeblisketSessionInterface 2 2
 

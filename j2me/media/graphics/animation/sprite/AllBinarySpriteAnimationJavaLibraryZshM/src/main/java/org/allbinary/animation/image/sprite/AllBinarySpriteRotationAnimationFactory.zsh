@@ -61,7 +61,7 @@ AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO() {
     (( AllBinarySpriteRotationAnimationFactory__clinit() ))
     (( l_image = p_image ))
     (( l_animationBehaviorFactory = p_animationBehaviorFactory ))
-    (( AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory) )); return
+    (( AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(l_image, 0, 0, l_animationBehaviorFactory) )); return
     (( 0 )); return
 }
 functions -M AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO 2 2
@@ -141,7 +141,7 @@ AllBinarySpriteRotationAnimationFactory__init_7() {
     fi
     (( AllBinarySpriteRotationAnimationFactory__initFields(this) ))
     if (( jt(jb((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0()))) )); then
-        (( ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
+        (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -189,7 +189,7 @@ AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
     local -i l_instanceId=0 l_sprite=0
     (( l_instanceId = p_instanceId ))
-    (( l_sprite = jm_createImage_5__hUIIII(AllBinarySpriteRotationAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this))) ))
+    (( l_sprite = jm_createImage_5__hUIIII__x0_int_int_int_int(AllBinarySpriteRotationAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -201,14 +201,14 @@ AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI() {
     (( 0 )); return
 }
 functions -M AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI 2 2
-AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO() {
+AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX}
     local -i l_animationInterface=0
     (( l_animationInterface = p_animationInterface ))
     (( jm_getInstance_1__hI(this, 0) )); return
     (( 0 )); return
 }
-functions -M AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO 2 2
+functions -M AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_1fe83860bc76887c=(85 115 105 110 103 32 100 101 102 97 117 108 116 32 65 110 105 109 97 116 105 111 110 66 101 104 97 118 105 111 114 70 97 99 116 111 114 121 32 119 105 116 104 32 73 110 100 101 120 101 100 65 110 105 109 97 116 105 111 110 70 97 99 116 111 114 121)
 

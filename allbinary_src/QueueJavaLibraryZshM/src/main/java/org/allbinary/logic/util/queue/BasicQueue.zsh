@@ -56,29 +56,29 @@ BasicQueue__new_0() {
     (( this )); return
 }
 functions -M BasicQueue__new_0 0 0
-BasicQueue__m_offer_1__pO() {
+BasicQueue__m_offer_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( jm_add_1__hO(BasicQueue__uget_queueVector(this), l_anyType) ))
+    (( jm_add_1__hO__xAny(BasicQueue__uget_queueVector(this), l_anyType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return
     (( 0 )); return
 }
-functions -M BasicQueue__m_offer_1__pO 2 2
-BasicQueue__m_remove_1__pO() {
+functions -M BasicQueue__m_offer_1__pO__xAny 2 2
+BasicQueue__m_remove_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( jm_remove_1__hO(BasicQueue__uget_queueVector(this), l_anyType) ))
+    (( jm_remove_1__hO__xAny(BasicQueue__uget_queueVector(this), l_anyType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicQueue__m_remove_1__pO 2 2
+functions -M BasicQueue__m_remove_1__pO__xAny 2 2
 BasicQueue__m_removeLast_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_anyType=0
@@ -86,7 +86,7 @@ BasicQueue__m_removeLast_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_remove_1__hO(BasicQueue__uget_queueVector(this), l_anyType) ))
+    (( jm_remove_1__hO__xAny(BasicQueue__uget_queueVector(this), l_anyType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

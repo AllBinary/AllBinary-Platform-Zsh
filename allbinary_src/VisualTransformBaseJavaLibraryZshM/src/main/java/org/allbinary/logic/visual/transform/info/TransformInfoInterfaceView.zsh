@@ -56,12 +56,12 @@ TransformInfoInterfaceView__new_1() {
     (( this )); return
 }
 functions -M TransformInfoInterfaceView__new_1 1 1
-TransformInfoInterfaceView__m_toXmlNode_1__pO() {
+TransformInfoInterfaceView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
-    (( ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_toHashMap_0(TransformInfoInterfaceView__uget_transformInfoInterface(this))) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSU__xDocument_String_0(l_document, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_toHashMap_0(TransformInfoInterfaceView__uget_transformInfoInterface(this))) )); return
     (( 0 )); return
 }
-functions -M TransformInfoInterfaceView__m_toXmlNode_1__pO 2 2
+functions -M TransformInfoInterfaceView__m_toXmlNode_1__pO__xDocument 2 2
 

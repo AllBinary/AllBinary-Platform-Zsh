@@ -63,7 +63,7 @@ HudGraphicsPosition__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPoint_1__hO(this, l_point) ))
+    (( jm_setPoint_1__hO__xGPoint(this, l_point) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,12 +102,12 @@ HudGraphicsPosition__m_getPoint_0() {
     (( 0 )); return
 }
 functions -M HudGraphicsPosition__m_getPoint_0 1 1
-HudGraphicsPosition__m_setPoint_1__pO() {
+HudGraphicsPosition__m_setPoint_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_point=0
     (( l_point = p_point ))
     (( HudGraphicsPosition__uset_point(this, l_point) ))
     (( 0 )); return
 }
-functions -M HudGraphicsPosition__m_setPoint_1__pO 2 2
+functions -M HudGraphicsPosition__m_setPoint_1__pO__xGPoint 2 2
 

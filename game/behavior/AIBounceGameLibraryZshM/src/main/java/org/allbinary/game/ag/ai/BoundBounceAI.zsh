@@ -64,7 +64,7 @@ BoundBounceAI__new_4() {
     (( this )); return
 }
 functions -M BoundBounceAI__new_4 4 4
-BoundBounceAI__m_paint_1__pO() {
+BoundBounceAI__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_rectange=0
     (( l_graphics = p_graphics ))
@@ -78,8 +78,8 @@ BoundBounceAI__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BoundBounceAI__m_paint_1__pO 2 2
-BoundBounceAI__m_processAI_1__pO() {
+functions -M BoundBounceAI__m_paint_1__pO__xGraphics 2 2
+BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -89,5 +89,5 @@ BoundBounceAI__m_processAI_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BoundBounceAI__m_processAI_1__pO 2 2
+functions -M BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 

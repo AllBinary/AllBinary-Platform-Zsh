@@ -40,7 +40,7 @@ InputAutomationConfigurationModuleChangeEvent__init_1() {
         (( 0 )); return
     fi
     (( InputAutomationConfigurationModuleChangeEvent__initFields(this) ))
-    (( jm_setInputAutomationModuleConfiguration_1__hO(this, l_inputAutomationModuleConfiguration) ))
+    (( jm_setInputAutomationModuleConfiguration_1__hO__xInputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -65,12 +65,12 @@ InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleConfigu
     (( 0 )); return
 }
 functions -M InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleConfiguration_0 1 1
-InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO() {
+InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO__xInputAutomationModuleConfiguration() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationModuleConfiguration=${2/#$jMIN/$jMINX}
     local -i l_inputAutomationModuleConfiguration=0
     (( l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration ))
     (( InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration) ))
     (( 0 )); return
 }
-functions -M InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO 2 2
+functions -M InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO__xInputAutomationModuleConfiguration 2 2
 

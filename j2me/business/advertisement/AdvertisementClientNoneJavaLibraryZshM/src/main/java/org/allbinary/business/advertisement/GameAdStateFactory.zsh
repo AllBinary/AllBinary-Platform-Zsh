@@ -71,7 +71,7 @@ GameAdStateFactory__m_getCurrentInstance_0() {
     (( 0 )); return
 }
 functions -M GameAdStateFactory__m_getCurrentInstance_0 1 1
-GameAdStateFactory__m_getInstanceForApp_1__pO() {
+GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation() {
     local -i this=${1/#$jMIN/$jMINX} p_softwareInformation=${2/#$jMIN/$jMINX}
     local -i l_softwareInformation=0
     (( l_softwareInformation = p_softwareInformation ))
@@ -82,7 +82,7 @@ GameAdStateFactory__m_getInstanceForApp_1__pO() {
     (( jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0) )); return
     (( 0 )); return
 }
-functions -M GameAdStateFactory__m_getInstanceForApp_1__pO 2 2
+functions -M GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation 2 2
 GameAdStateFactory__m_isEnabled_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

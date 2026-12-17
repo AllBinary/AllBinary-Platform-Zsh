@@ -62,7 +62,7 @@ LineReader__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_read_1__hA(LineReader__uget_idFile(this), l_bytes) ))
+        (( jm_read_1__hA__xbyteA(LineReader__uget_idFile(this), l_bytes) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -75,7 +75,7 @@ LineReader__init_1() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(LineReader__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f7140518dbd0003e)), l_fileName), this, jr_str(jr_lit(jls_ae570da925ea3c4e)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(LineReader__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f7140518dbd0003e)), l_fileName), this, jr_str(jr_lit(jls_ae570da925ea3c4e)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -115,7 +115,7 @@ LineReader__m_hasNext_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(LineReader__uget_logUtil(this), jgetf_EXCEPTION(LineReader__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b877575267489d35)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(LineReader__uget_logUtil(this), jgetf_EXCEPTION(LineReader__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b877575267489d35)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -152,7 +152,7 @@ LineReader__m_next_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(LineReader__uget_logUtil(this), jgetf_EXCEPTION(LineReader__uget_commonStrings(this)), this, jr_str(jr_lit(jls_fd7bc6b7c1856a14)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(LineReader__uget_logUtil(this), jgetf_EXCEPTION(LineReader__uget_commonStrings(this)), this, jr_str(jr_lit(jls_fd7bc6b7c1856a14)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

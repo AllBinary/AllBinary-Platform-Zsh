@@ -73,7 +73,7 @@ BasicOptionItemsHelper__m_create_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(BasicOptionItemsHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_6e00c92b5a2a8939))) ))
+            (( jm_putF_3__hSOS__xString_0_String(BasicOptionItemsHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_6e00c92b5a2a8939))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -86,7 +86,7 @@ BasicOptionItemsHelper__m_create_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_40a21ec3470b68c3)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicOptionItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6e00c92b5a2a8939)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicOptionItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6e00c92b5a2a8939)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -108,7 +108,7 @@ BasicOptionItemsHelper__m_drop_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(BasicOptionItemsHelper__uget_logUtil(this), l_success, this, jgetf_DROP(BasicOptionItemsHelper__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(BasicOptionItemsHelper__uget_logUtil(this), l_success, this, jgetf_DROP(BasicOptionItemsHelper__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -121,7 +121,7 @@ BasicOptionItemsHelper__m_drop_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_f3444a344b0c90ff)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicOptionItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsHelper__uget_commonStrings(this)), this, jgetf_DROP(BasicOptionItemsHelper__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicOptionItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsHelper__uget_commonStrings(this)), this, jgetf_DROP(BasicOptionItemsHelper__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -143,12 +143,12 @@ BasicOptionItemsHelper__m_restore_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_restoreTable_2__hOO(AbSqlTableUtil__s_getInstance_0(), l_basicOptionItemsEntity, BasicOptionItemsHelper__uget_portion(this)) ))
+        (( l_result = jm_restoreTable_2__hOO__xBasicOptionItemsEntity_0(AbSqlTableUtil__s_getInstance_0(), l_basicOptionItemsEntity, BasicOptionItemsHelper__uget_portion(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(BasicOptionItemsHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_aa32c859dda1de03))) ))
+            (( jm_putF_3__hSOS__xString_0_String(BasicOptionItemsHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_aa32c859dda1de03))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -161,7 +161,7 @@ BasicOptionItemsHelper__m_restore_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_03e4ac36192734cd)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicOptionItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_aa32c859dda1de03)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicOptionItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_aa32c859dda1de03)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -184,7 +184,7 @@ BasicOptionItemsHelper__m_backup_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(BasicOptionItemsHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_7c746476ba822f24))) ))
+            (( jm_putF_3__hSOS__xString_0_String(BasicOptionItemsHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_7c746476ba822f24))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -197,7 +197,7 @@ BasicOptionItemsHelper__m_backup_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_fa89dadc7017dadf)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicOptionItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7c746476ba822f24)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicOptionItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(BasicOptionItemsHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7c746476ba822f24)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

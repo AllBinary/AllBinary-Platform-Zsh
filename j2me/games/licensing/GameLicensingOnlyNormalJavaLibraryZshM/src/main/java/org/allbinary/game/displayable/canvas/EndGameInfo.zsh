@@ -68,7 +68,7 @@ EndGameInfo__new_0() {
     (( this )); return
 }
 functions -M EndGameInfo__new_0 0 0
-EndGameInfo__m_update_2__pOO() {
+EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_gameInfo=${2/#$jMIN/$jMINX} p_myCanvas=${3/#$jMIN/$jMINX}
     local -i l_gameInfo=0 l_myCanvas=0
     (( l_gameInfo = p_gameInfo ))
@@ -83,7 +83,7 @@ EndGameInfo__m_update_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M EndGameInfo__m_update_2__pOO 3 3
+functions -M EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas 3 3
 EndGameInfo__m_getGameOverStr_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( EndGameInfo__uget_gameOverStr(this) )); return

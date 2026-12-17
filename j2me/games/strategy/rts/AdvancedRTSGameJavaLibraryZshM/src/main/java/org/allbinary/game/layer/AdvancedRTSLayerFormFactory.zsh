@@ -54,7 +54,7 @@ AdvancedRTSLayerFormFactory__init_2() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items) ))
+        (( l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA(l_label, l_items) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -67,7 +67,7 @@ AdvancedRTSLayerFormFactory__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(AdvancedRTSLayerFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AdvancedRTSLayerFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -91,12 +91,12 @@ AdvancedRTSLayerFormFactory__new_2() {
     (( this )); return
 }
 functions -M AdvancedRTSLayerFormFactory__new_2 2 2
-AdvancedRTSLayerFormFactory__m_getInstance_1__pO() {
+AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
     (( AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this) )); return
     (( 0 )); return
 }
-functions -M AdvancedRTSLayerFormFactory__m_getInstance_1__pO 2 2
+functions -M AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer 2 2
 

@@ -46,7 +46,7 @@ TransformInfoHttpStore__init_2() {
     fi
     (( TransformInfoHttpStore__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransformInfoHttpStore__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -98,12 +98,12 @@ TransformInfoHttpStore__init_3() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_5f721585b518d4a7))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransformInfoHttpStore__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_5f721585b518d4a7))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_setStoreName_1__hO(this, jm_get_1__hS(l_databaseHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))) ))
+    (( jm_setStoreName_1__hO__xString(this, jm_get_1__hS(l_databaseHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -134,7 +134,7 @@ TransformInfoHttpStore__init_b_3() {
     fi
     (( TransformInfoHttpStore__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransformInfoHttpStore__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

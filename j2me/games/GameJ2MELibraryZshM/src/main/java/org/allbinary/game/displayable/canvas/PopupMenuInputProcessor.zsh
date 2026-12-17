@@ -71,14 +71,14 @@ PopupMenuInputProcessor__new_4() {
     (( this )); return
 }
 functions -M PopupMenuInputProcessor__new_4 4 4
-PopupMenuInputProcessor__m_init_1__pO() {
+PopupMenuInputProcessor__m_init_1__pO__xRectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_rectangle=${2/#$jMIN/$jMINX}
     local -i l_rectangle=0
     (( l_rectangle = p_rectangle ))
     (( PopupMenuInputProcessor__uset_rectangle(this, l_rectangle) ))
     (( 0 )); return
 }
-functions -M PopupMenuInputProcessor__m_init_1__pO 2 2
+functions -M PopupMenuInputProcessor__m_init_1__pO__xRectangle 2 2
 PopupMenuInputProcessor__m_processInput_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0 l_gameCanvas=0
@@ -100,7 +100,7 @@ PopupMenuInputProcessor__m_processInput_1__pI() {
 functions -M PopupMenuInputProcessor__m_processInput_1__pI 2 2
 PopupMenuInputProcessor__m_processInputList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_motionInputsIndex=0 l_list=0 l_size=0 l_key=0 l_gameKeyEvent=0 l_index=0 jfirst_N82819=0 l_e=0
+    local -i l_motionInputsIndex=0 l_list=0 l_size=0 l_key=0 l_gameKeyEvent=0 l_index=0 jfirst_N82909=0 l_e=0
     while true; do
         (( l_motionInputsIndex = jm_processMotionInputs_0(this) ))
         if (( (jexc != 0) )); then
@@ -117,12 +117,12 @@ PopupMenuInputProcessor__m_processInputList_0() {
         (( l_key = 0 ))
         (( l_gameKeyEvent = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N82819 = 1 ))
+        (( jfirst_N82909 = 1 ))
         while true; do
-            if (( (!jfirst_N82819) )); then
+            if (( (!jfirst_N82909) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N82819 = 0 ))
+            (( jfirst_N82909 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -157,7 +157,7 @@ PopupMenuInputProcessor__m_processInputList_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(PopupMenuInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(PopupMenuInputProcessor__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(PopupMenuInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(PopupMenuInputProcessor__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -181,7 +181,7 @@ PopupMenuInputProcessor__m_processMotionInputs_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_processMotionInput_1__hO(this, l_motionGestureEvent) ))
+        (( jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -194,12 +194,12 @@ PopupMenuInputProcessor__m_processMotionInputs_0() {
     (( 0 )); return
 }
 functions -M PopupMenuInputProcessor__m_processMotionInputs_0 1 1
-PopupMenuInputProcessor__m_processMotionInput_1__pO() {
+PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGestureEvent=${2/#$jMIN/$jMINX}
     local -i l_motionGestureEvent=0 l_touchMotionGestureFactory=0 l_motionGestureInput=0 l_point=0 l_rectPoint=0 l_gameCanvas=0
     (( l_motionGestureEvent = p_motionGestureEvent ))
     if (( jt(jb((l_motionGestureEvent == 0))) )); then
-        (( jm_putF_3__hSOS(PopupMenuInputProcessor__uget_logUtil(this), jr_str(jr_lit(jls_a55b4b391ed5edec)), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(PopupMenuInputProcessor__uget_logUtil(this), jr_str(jr_lit(jls_a55b4b391ed5edec)), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -237,7 +237,7 @@ PopupMenuInputProcessor__m_processMotionInput_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PopupMenuInputProcessor__m_processMotionInput_1__pO 2 2
+functions -M PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_a55b4b391ed5edec=(69 120 99 101 112 116 105 111 110 58 32 66 117 103)
 

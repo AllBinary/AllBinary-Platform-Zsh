@@ -56,7 +56,7 @@ OpenGLGLUUtils__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M OpenGLGLUUtils__s_getInstance_0 0 0
-OpenGLGLUUtils__m_makeByteBuffer_2__pOZ() {
+OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_bmp=${2/#$jMIN/$jMINX} p_flip=${3/#$jMIN/$jMINX}
     local -i l_bmp=0 l_flip=0
     (( l_bmp = p_bmp ))
@@ -67,8 +67,8 @@ OpenGLGLUUtils__m_makeByteBuffer_2__pOZ() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLGLUUtils__m_makeByteBuffer_2__pOZ 3 3
-OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ() {
+functions -M OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean 3 3
+OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_glVersion=${3/#$jMIN/$jMINX} p_target=${4/#$jMIN/$jMINX} p_level=${5/#$jMIN/$jMINX} p_generateMipMap=${6/#$jMIN/$jMINX} p_openGLESImage=${7/#$jMIN/$jMINX} p_border=${8/#$jMIN/$jMINX} p_flip=${9/#$jMIN/$jMINX}
     local -i l_gl=0 l_glVersion=0 l_target=0 l_level=0 l_generateMipMap=0 l_openGLESImage=0 l_border=0 l_flip=0
     (( l_gl = p_gl ))
@@ -85,8 +85,8 @@ OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ 9 9
-OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ() {
+functions -M OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean 9 9
+OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_glVersion=${3/#$jMIN/$jMINX} p_target=${4/#$jMIN/$jMINX} p_level=${5/#$jMIN/$jMINX} p_generateMipMap=${6/#$jMIN/$jMINX} p_bitmap=${7/#$jMIN/$jMINX} p_border=${8/#$jMIN/$jMINX} p_flip=${9/#$jMIN/$jMINX}
     local -i l_gl=0 l_glVersion=0 l_target=0 l_level=0 l_generateMipMap=0 l_bitmap=0 l_border=0 l_flip=0
     (( l_gl = p_gl ))
@@ -103,5 +103,5 @@ OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ 9 9
+functions -M OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean 9 9
 

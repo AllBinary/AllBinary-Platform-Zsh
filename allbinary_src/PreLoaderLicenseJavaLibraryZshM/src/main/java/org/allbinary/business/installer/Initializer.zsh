@@ -135,7 +135,7 @@ Initializer__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))) ))
+        (( jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -159,7 +159,7 @@ Initializer__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(Initializer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_631308d52060724b))) ))
+        (( jm_putF_3__hSOS__xString_0_String(Initializer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_631308d52060724b))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -167,7 +167,7 @@ Initializer__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getFormData_1__hO(this, l_hashMap) ))
+    (( jm_getFormData_1__hO__xHashMap(this, l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -195,7 +195,7 @@ Initializer__init_b_1() {
         (( 0 )); return
     fi
     (( Initializer__initFields(this) ))
-    (( jm_getFormData_1__hO(this, l_initHashMap) ))
+    (( jm_getFormData_1__hO__xHashMap(this, l_initHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -214,7 +214,7 @@ Initializer__new_b_1() {
     (( this )); return
 }
 functions -M Initializer__new_b_1 1 1
-Initializer__m_getFormData_1__pO() {
+Initializer__m_getFormData_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_initializerData=0 l_e=0
     (( l_hashMap = p_hashMap ))
@@ -368,7 +368,7 @@ Initializer__m_getFormData_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(Initializer__uget_logUtil(this), jr_str(jr_lit(jls_fef0113f41cd4c96)), this, jr_str(jr_lit(jls_631308d52060724b)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(Initializer__uget_logUtil(this), jr_str(jr_lit(jls_fef0113f41cd4c96)), this, jr_str(jr_lit(jls_631308d52060724b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -378,7 +378,7 @@ Initializer__m_getFormData_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M Initializer__m_getFormData_1__pO 2 2
+functions -M Initializer__m_getFormData_1__pO__xHashMap 2 2
 Initializer__m_isJdbcDriverValid_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_jdbcDriverClassPathString=${2/#$jMIN/$jMINX}
     local -i l_jdbcDriverClassPathString=0 l_e=0 l_commonStrings=0
@@ -399,7 +399,7 @@ Initializer__m_isJdbcDriverValid_1__pS() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(Initializer__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_IS_VALID(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(Initializer__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_IS_VALID(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -705,7 +705,7 @@ functions -M Initializer__m_getInvalidInfo_0 1 1
 Initializer__m_set_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_userDbInitInfo=0 l_historyDbInitInfo=0 l_logDbInitInfo=0 l_staticPagesDbInitInfo=0 l_inventoryDbInitInfo=0
-    (( jm_putF_3__hSOS(Initializer__uget_logUtil(this), jr_str(jr_lit(jls_731fda886a123369)), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
+    (( jm_putF_3__hSOS__xString_0_String(Initializer__uget_logUtil(this), jr_str(jr_lit(jls_731fda886a123369)), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -909,7 +909,7 @@ Initializer__m_set_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(Initializer__uget_logUtil(this), jr_str(jr_lit(jls_6d07261bd4edc33c)), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
+    (( jm_putF_3__hSOS__xString_0_String(Initializer__uget_logUtil(this), jr_str(jr_lit(jls_6d07261bd4edc33c)), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

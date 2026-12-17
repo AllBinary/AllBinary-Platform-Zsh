@@ -91,7 +91,7 @@ AndroidGameStatistics__new_0() {
     (( this )); return
 }
 functions -M AndroidGameStatistics__new_0 0 0
-AndroidGameStatistics__m_initView_1__pO() {
+AndroidGameStatistics__m_initView_1__pO__xView() {
     local -i this=${1/#$jMIN/$jMINX} p_view=${2/#$jMIN/$jMINX}
     local -i l_view=0
     (( l_view = p_view ))
@@ -106,7 +106,7 @@ AndroidGameStatistics__m_initView_1__pO() {
     (( AndroidGameStatistics__uset_totalOnDraws(this, 0) ))
     (( 0 )); return
 }
-functions -M AndroidGameStatistics__m_initView_1__pO 2 2
+functions -M AndroidGameStatistics__m_initView_1__pO__xView 2 2
 AndroidGameStatistics__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_postInvalidate_0(AndroidGameStatistics__uget_view(this)) ))

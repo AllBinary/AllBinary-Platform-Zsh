@@ -37,7 +37,7 @@ NoGyroSensor__init_0() {
         (( 0 )); return
     fi
     (( NoGyroSensor__initFields(this) ))
-    (( jm_putF_3__hSOS(NoGyroSensor__uget_logUtil(this), jgetf_START(NoGyroSensor__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoGyroSensor__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(NoGyroSensor__uget_logUtil(this), jgetf_START(NoGyroSensor__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoGyroSensor__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

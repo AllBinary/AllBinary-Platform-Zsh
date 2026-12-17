@@ -71,7 +71,7 @@ ByteUtil__new_0() {
     (( this )); return
 }
 functions -M ByteUtil__new_0 0 0
-ByteUtil__m_xor_2__pAI() {
+ByteUtil__m_xor_2__pAI__xbyteA_byte() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX} p_mask=${3/#$jMIN/$jMINX}
     local -i l_array=0 l_mask=0 l_bytes=0 l_size=0 l_index=0 l_currentByte=0
     (( l_array = p_array ))
@@ -100,8 +100,8 @@ ByteUtil__m_xor_2__pAI() {
     (( l_bytes )); return
     (( 0 )); return
 }
-functions -M ByteUtil__m_xor_2__pAI 3 3
-ByteUtil__m_not_1__pA() {
+functions -M ByteUtil__m_xor_2__pAI__xbyteA_byte 3 3
+ByteUtil__m_not_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
     local -i l_array=0 l_bytes=0 l_size=0 l_index=0
     (( l_array = p_array ))
@@ -124,8 +124,8 @@ ByteUtil__m_not_1__pA() {
     (( l_bytes )); return
     (( 0 )); return
 }
-functions -M ByteUtil__m_not_1__pA 2 2
-ByteUtil__m_xorByte_2__pAI() {
+functions -M ByteUtil__m_not_1__pA__xbyteA 2 2
+ByteUtil__m_xorByte_2__pAI__xbyteA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX}
     local -i l_array=0 l_index=0 l_mask=0
     (( l_array = p_array ))
@@ -155,11 +155,11 @@ ByteUtil__m_xorByte_2__pAI() {
     if (( jt(jb((l_index == 7))) )); then
         (( l_mask = jr_i8(((-127))) ))
     fi
-    (( jm_xor_2__hAI(this, l_array, l_mask) )); return
+    (( jm_xor_2__hAI__xbyteA_byte(this, l_array, l_mask) )); return
     (( 0 )); return
 }
-functions -M ByteUtil__m_xorByte_2__pAI 3 3
-ByteUtil__m_compare_2__pAA() {
+functions -M ByteUtil__m_xorByte_2__pAI__xbyteA_int 3 3
+ByteUtil__m_compare_2__pAA__xbyteA_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_newByteArray=${2/#$jMIN/$jMINX} p_oldByteArray=${3/#$jMIN/$jMINX}
     local -i l_newByteArray=0 l_oldByteArray=0 l_size=0 l_index=0 jfirst_N67088=0
     (( l_newByteArray = p_newByteArray ))
@@ -190,8 +190,8 @@ ByteUtil__m_compare_2__pAA() {
     (( 1 )); return
     (( 0 )); return
 }
-functions -M ByteUtil__m_compare_2__pAA 3 3
-ByteUtil__m_compareWithStats_4__pAIAA() {
+functions -M ByteUtil__m_compare_2__pAA__xbyteA_byteA 3 3
+ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA() {
     local -i this=${1/#$jMIN/$jMINX} p_newByteArray=${2/#$jMIN/$jMINX} p_newSize=${3/#$jMIN/$jMINX} p_oldByteArray=${4/#$jMIN/$jMINX} p_stats=${5/#$jMIN/$jMINX}
     local -i l_newByteArray=0 l_newSize=0 l_oldByteArray=0 l_stats=0 l_size=0 l_index=0 jfirst_N67576=0
     (( l_newByteArray = p_newByteArray ))
@@ -247,5 +247,5 @@ ByteUtil__m_compareWithStats_4__pAIAA() {
     (( 1 )); return
     (( 0 )); return
 }
-functions -M ByteUtil__m_compareWithStats_4__pAIAA 5 5
+functions -M ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA 5 5
 

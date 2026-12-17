@@ -94,22 +94,22 @@ PathFindingNodeCost__m_getPathFindingNodeCostInfo_0() {
     (( 0 )); return
 }
 functions -M PathFindingNodeCost__m_getPathFindingNodeCostInfo_0 1 1
-PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO() {
+PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingNodeCostInfo=${2/#$jMIN/$jMINX}
     local -i l_pathFindingNodeCostInfo=0
     (( l_pathFindingNodeCostInfo = p_pathFindingNodeCostInfo ))
     (( PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this, l_pathFindingNodeCostInfo) ))
     (( 0 )); return
 }
-functions -M PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO 2 2
-PathFindingNodeCost__m_compareTo_1__pO() {
+functions -M PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo 2 2
+PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingNodeCost=${2/#$jMIN/$jMINX}
     local -i l_pathFindingNodeCost=0
     (( l_pathFindingNodeCost = p_pathFindingNodeCost ))
     (( jm_compareTo_1__hU(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost)) )); return
     (( 0 )); return
 }
-functions -M PathFindingNodeCost__m_compareTo_1__pO 2 2
+functions -M PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost 2 2
 PathFindingNodeCost__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0 l_pathFindingNode=0

@@ -110,7 +110,7 @@ JavaHelpSetNotifier__s_isNotified_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(JavaHelpSetNotifier__sget_vector(), l_url) ))
+    (( jm_add_1__hO__xURL(JavaHelpSetNotifier__sget_vector(), l_url) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

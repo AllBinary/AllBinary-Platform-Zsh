@@ -76,41 +76,41 @@ SubDirectory__new_0() {
     (( this )); return
 }
 functions -M SubDirectory__new_0 0 0
-SubDirectory__m_search_2__pOO() {
+SubDirectory__m_search_2__pOO__xFileFilter_AbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_fileFilter=${2/#$jMIN/$jMINX} p_file=${3/#$jMIN/$jMINX}
     local -i l_fileFilter=0 l_file=0
     (( l_fileFilter = p_fileFilter ))
     (( l_file = p_file ))
-    (( jm_search_3__hOOZ(SubDirectory__uget_directory(this), l_fileFilter, l_file, 1) )); return
+    (( jm_search_3__hOOZ__xFileFilter_AbFile_boolean(SubDirectory__uget_directory(this), l_fileFilter, l_file, 1) )); return
     (( 0 )); return
 }
-functions -M SubDirectory__m_search_2__pOO 3 3
-SubDirectory__m_search_1__pO() {
+functions -M SubDirectory__m_search_2__pOO__xFileFilter_AbFile 3 3
+SubDirectory__m_search_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0
     (( l_file = p_file ))
-    (( jm_search_2__hOZ(SubDirectory__uget_directory(this), l_file, 1) )); return
+    (( jm_search_2__hOZ__xAbFile_boolean(SubDirectory__uget_directory(this), l_file, 1) )); return
     (( 0 )); return
 }
-functions -M SubDirectory__m_search_1__pO 2 2
-SubDirectory__m_search_2__pSO() {
+functions -M SubDirectory__m_search_1__pO__xAbFile 2 2
+SubDirectory__m_search_2__pSO__xString_AbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_searchValue=${2/#$jMIN/$jMINX} p_file=${3/#$jMIN/$jMINX}
     local -i l_searchValue=0 l_file=0
     (( l_searchValue = p_searchValue ))
     (( l_file = p_file ))
-    (( jm_search_3__hSOZ(SubDirectory__uget_directory(this), l_searchValue, l_file, 1) )); return
+    (( jm_search_3__hSOZ__xString_AbFile_boolean(SubDirectory__uget_directory(this), l_searchValue, l_file, 1) )); return
     (( 0 )); return
 }
-functions -M SubDirectory__m_search_2__pSO 3 3
-SubDirectory__m_search_2__pIO() {
+functions -M SubDirectory__m_search_2__pSO__xString_AbFile 3 3
+SubDirectory__m_search_2__pIO__xint_AbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_level=${2/#$jMIN/$jMINX} p_file=${3/#$jMIN/$jMINX}
     local -i l_level=0 l_file=0
     (( l_level = p_level ))
     (( l_file = p_file ))
-    (( jm_search_3__hIOZ(SubDirectory__uget_directory(this), l_level, l_file, 1) )); return
+    (( jm_search_3__hIOZ__xint_AbFile_boolean(SubDirectory__uget_directory(this), l_level, l_file, 1) )); return
     (( 0 )); return
 }
-functions -M SubDirectory__m_search_2__pIO 3 3
+functions -M SubDirectory__m_search_2__pIO__xint_AbFile 3 3
 SubDirectory__s_toString_1__pO() {
     local -i p_files=${1/#$jMIN/$jMINX}
     local -i l_files=0 l_stringBuffer=0 l_NEW_LINE=0 l_size=0 l_index=0 jfirst_N68567=0 l_file=0

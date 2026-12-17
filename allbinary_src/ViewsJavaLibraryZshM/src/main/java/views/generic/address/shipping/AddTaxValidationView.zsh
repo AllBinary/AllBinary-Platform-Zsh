@@ -61,7 +61,7 @@ AddTaxValidationView__new_1() {
 functions -M AddTaxValidationView__new_1 1 1
 AddTaxValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_taxInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N75681=0 l_aStreetAddress=0 l_e=0
+    local -i l_storeFrontInterface=0 l_taxInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N76809=0 l_aStreetAddress=0 l_e=0
     while true; do
         (( AddTaxValidationView__uset_streetAddress(this, StreetAddress__new_1(jm_getRequest_0(this))) ))
         if (( (jexc != 0) )); then
@@ -71,14 +71,14 @@ AddTaxValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_taxInterface = jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), AddTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface) ))
+        (( l_taxInterface = jm_getInstance_2__hUO__x0_StoreFrontInterface(TaxFactory__s_getInstance_0(), AddTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_taxInterface == 0))) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jm_isValid_2__hUO(l_taxInterface, AddTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0))) )); then
+        if (( jt(jb((jm_isValid_2__hUO__x0_StoreFrontInterface(l_taxInterface, AddTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0))) )); then
             (( 0 )); return
         fi
         (( l_billingAddressesEntity = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this))) ))
@@ -97,12 +97,12 @@ AddTaxValidationView__m_isValid_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N75681 = 1 ))
+        (( jfirst_N76809 = 1 ))
         while true; do
-            if (( (!jfirst_N75681) )); then
+            if (( (!jfirst_N76809) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N75681 = 0 ))
+            (( jfirst_N76809 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -124,7 +124,7 @@ AddTaxValidationView__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AddTaxValidationView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(AddTaxValidationView__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AddTaxValidationView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(AddTaxValidationView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -139,7 +139,7 @@ AddTaxValidationView__m_isValid_0() {
 functions -M AddTaxValidationView__m_isValid_0 1 1
 AddTaxValidationView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_storeFrontInterface=0 l_taxInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N76638=0 l_aStreetAddress=0 l_e=0
+    local -i l_stringBuffer=0 l_storeFrontInterface=0 l_taxInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N77766=0 l_aStreetAddress=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
@@ -149,7 +149,7 @@ AddTaxValidationView__m_validationInfo_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_taxInterface = jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), AddTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface) ))
+        (( l_taxInterface = jm_getInstance_2__hUO__x0_StoreFrontInterface(TaxFactory__s_getInstance_0(), AddTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -159,7 +159,7 @@ AddTaxValidationView__m_validationInfo_0() {
                 break
             fi
         else
-            if (( jt(jb((jm_isValid_2__hUO(l_taxInterface, AddTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0))) )); then
+            if (( jt(jb((jm_isValid_2__hUO__x0_StoreFrontInterface(l_taxInterface, AddTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0))) )); then
                 (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1989517dde818423))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -179,12 +179,12 @@ AddTaxValidationView__m_validationInfo_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N76638 = 1 ))
+        (( jfirst_N77766 = 1 ))
         while true; do
-            if (( (!jfirst_N76638) )); then
+            if (( (!jfirst_N77766) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N76638 = 0 ))
+            (( jfirst_N77766 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -209,7 +209,7 @@ AddTaxValidationView__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AddTaxValidationView__uget_logUtil(this), jr_str(jr_lit(jls_071abdcccc953723)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AddTaxValidationView__uget_logUtil(this), jr_str(jr_lit(jls_071abdcccc953723)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -228,14 +228,14 @@ AddTaxValidationView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M AddTaxValidationView__m_toValidationInfoDoc_0 1 1
-AddTaxValidationView__m_toValidationInfoNode_1__pO() {
+AddTaxValidationView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AddTaxValidationView__m_toValidationInfoNode_1__pO 2 2
+functions -M AddTaxValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 AddTaxValidationView__m_getTransformInfoInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ShippingAddressView__m_getTransformInfoInterface_0(this) )); return

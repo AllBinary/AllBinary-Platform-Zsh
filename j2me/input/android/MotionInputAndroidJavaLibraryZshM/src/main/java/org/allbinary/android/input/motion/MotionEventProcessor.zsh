@@ -51,11 +51,11 @@ MotionEventProcessor__new_0() {
     (( this )); return
 }
 functions -M MotionEventProcessor__new_0 0 0
-MotionEventProcessor__m_process_1__pO() {
+MotionEventProcessor__m_process_1__pO__xMotionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionEvent=${2/#$jMIN/$jMINX}
     local -i l_motionEvent=0
     (( l_motionEvent = p_motionEvent ))
     (( 0 )); return
 }
-functions -M MotionEventProcessor__m_process_1__pO 2 2
+functions -M MotionEventProcessor__m_process_1__pO__xMotionEvent 2 2
 

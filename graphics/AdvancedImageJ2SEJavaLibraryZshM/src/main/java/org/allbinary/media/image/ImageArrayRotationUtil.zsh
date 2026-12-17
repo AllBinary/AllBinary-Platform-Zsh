@@ -83,7 +83,7 @@ ImageArrayRotationUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ImageArrayRotationUtil__s_getInstance_0 0 0
-ImageArrayRotationUtil__m_process_3__pOSO() {
+ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor() {
     local -i this=${1/#$jMIN/$jMINX} p_imageProcessorInput=${2/#$jMIN/$jMINX} p_input=${3/#$jMIN/$jMINX} p_visitor=${4/#$jMIN/$jMINX}
     local -i l_imageProcessorInput=0 l_input=0 l_visitor=0 l_totalAngle=0 l_generatedBufferedImage=0 l_bufferedImageArray=0 l_index=0 jfirst_N68476=0
     (( l_imageProcessorInput = p_imageProcessorInput ))
@@ -121,15 +121,15 @@ ImageArrayRotationUtil__m_process_3__pOSO() {
         if (( (!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) )); then
             break
         fi
-        (( jm_putF_3__hSOS(ImageArrayRotationUtil__uget_logUtil(this), jr_concat(ImageArrayRotationUtil__uget_TOTAL_ANGLE(this), jr_strOf(l_totalAngle)), this, jgetf_RUN(ImageArrayRotationUtil__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageArrayRotationUtil__uget_logUtil(this), jr_concat(ImageArrayRotationUtil__uget_TOTAL_ANGLE(this), jr_strOf(l_totalAngle)), this, jgetf_RUN(ImageArrayRotationUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_generatedBufferedImage = jm_getRotatedImage_2__hOI(ImageJ2SERotationUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_intValue_0(l_totalAngle)) ))
+        (( l_generatedBufferedImage = jm_getRotatedImage_2__hOI__x0_int(ImageJ2SERotationUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_intValue_0(l_totalAngle)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_input, l_index) ))
+        (( jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_input, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -139,7 +139,7 @@ ImageArrayRotationUtil__m_process_3__pOSO() {
     fi
     (( 0 )); return
 }
-functions -M ImageArrayRotationUtil__m_process_3__pOSO 4 4
+functions -M ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_4631c4086c1e26ec=(116 111 116 97 108 65 110 103 108 101 58 32)
 

@@ -64,20 +64,20 @@ BaseSecretComposite__new_0() {
     (( this )); return
 }
 functions -M BaseSecretComposite__new_0 0 0
-BaseSecretComposite__m_encrypt_1__pA() {
+BaseSecretComposite__m_encrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
     local -i l_array=0
     (( l_array = p_array ))
     (( jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M BaseSecretComposite__m_encrypt_1__pA 2 2
-BaseSecretComposite__m_decrypt_1__pA() {
+functions -M BaseSecretComposite__m_encrypt_1__pA__xbyteA 2 2
+BaseSecretComposite__m_decrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
     local -i l_array=0
     (( l_array = p_array ))
     (( jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M BaseSecretComposite__m_decrypt_1__pA 2 2
+functions -M BaseSecretComposite__m_decrypt_1__pA__xbyteA 2 2
 

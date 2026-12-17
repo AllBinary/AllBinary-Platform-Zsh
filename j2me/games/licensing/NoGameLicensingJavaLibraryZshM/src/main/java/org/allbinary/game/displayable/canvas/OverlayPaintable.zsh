@@ -69,7 +69,7 @@ OverlayPaintable__m_update_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(OverlayPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(OverlayPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -80,11 +80,11 @@ OverlayPaintable__m_update_0() {
     (( 0 )); return
 }
 functions -M OverlayPaintable__m_update_0 1 1
-OverlayPaintable__m_paint_1__pO() {
+OverlayPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M OverlayPaintable__m_paint_1__pO 2 2
+functions -M OverlayPaintable__m_paint_1__pO__xGraphics 2 2
 

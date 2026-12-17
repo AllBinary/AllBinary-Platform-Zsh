@@ -51,7 +51,7 @@ AllBinaryLayerCircularPool__new_0() {
     (( this )); return
 }
 functions -M AllBinaryLayerCircularPool__new_0 0 0
-AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI() {
+AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerFactoryInterface=${2/#$jMIN/$jMINX} p_total=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerFactoryInterface=0 l_total=0 l_localIndex=0 jfirst_N66933=0
     (( l_allbinaryLayerFactoryInterface = p_allbinaryLayerFactoryInterface ))
@@ -84,5 +84,5 @@ AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI 3 3
+functions -M AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int 3 3
 

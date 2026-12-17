@@ -43,17 +43,17 @@ ARectangleFilledAnimation__m_nextFrame_0() {
     (( 0 )); return
 }
 functions -M ARectangleFilledAnimation__m_nextFrame_0 1 1
-ARectangleFilledAnimation__m_paintXY_3__pOII() {
+ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_unusedX=${3/#$jMIN/$jMINX} p_unusedY=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_unusedX=0 l_unusedY=0
     (( l_graphics = p_graphics ))
     (( l_unusedX = p_unusedX ))
     (( l_unusedY = p_unusedY ))
-    (( RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, ARectangleFilledAnimation__uget_x(this), ARectangleFilledAnimation__uget_y(this)) ))
+    (( RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ARectangleFilledAnimation__uget_x(this), ARectangleFilledAnimation__uget_y(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ARectangleFilledAnimation__m_paintXY_3__pOII 4 4
+functions -M ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

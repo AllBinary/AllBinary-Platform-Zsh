@@ -84,7 +84,7 @@ BasketTag__m_isBasketEmpty_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_emptyBoolean = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_emptyBoolean = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -102,7 +102,7 @@ BasketTag__m_isBasketEmpty_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1574b9f78af2ea7e)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1574b9f78af2ea7e)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -127,7 +127,7 @@ BasketTag__m_addItemToBasket_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_emptyBoolean = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_emptyBoolean = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -146,7 +146,7 @@ BasketTag__m_addItemToBasket_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_d95f985ee3c70b51)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3e9d19e0c8159517)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3e9d19e0c8159517)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -171,7 +171,7 @@ BasketTag__m_removeItemFromBasket_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_emptyBoolean = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_emptyBoolean = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -190,7 +190,7 @@ BasketTag__m_removeItemFromBasket_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_1cebd462652cd177)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_748e145d968db9be)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_748e145d968db9be)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -215,7 +215,7 @@ BasketTag__m_adjustBasket_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_emptyBoolean = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_emptyBoolean = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -234,7 +234,7 @@ BasketTag__m_adjustBasket_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_155e4c707a658d9e)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_afdc2ea485c0db38)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_afdc2ea485c0db38)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

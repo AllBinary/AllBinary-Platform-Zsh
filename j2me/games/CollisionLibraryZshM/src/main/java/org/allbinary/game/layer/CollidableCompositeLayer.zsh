@@ -96,7 +96,7 @@ CollidableCompositeLayer__new_4() {
 functions -M CollidableCompositeLayer__new_4 4 4
 CollidableCompositeLayer__m_getArtificialIntelligenceInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCompositeLayer__uget_commonStrings(this)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(CollidableCompositeLayer__uget_commonStrings(this)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -110,21 +110,21 @@ CollidableCompositeLayer__m_getCollidableInferface_0() {
     (( 0 )); return
 }
 functions -M CollidableCompositeLayer__m_getCollidableInferface_0 1 1
-CollidableCompositeLayer__m_setCollidableInferface_1__pO() {
+CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior() {
     local -i this=${1/#$jMIN/$jMINX} p_collidableInferface=${2/#$jMIN/$jMINX}
     local -i l_collidableInferface=0
     (( l_collidableInferface = p_collidableInferface ))
     (( CollidableCompositeLayer__uset_collidableInferface(this, l_collidableInferface) ))
     (( 0 )); return
 }
-functions -M CollidableCompositeLayer__m_setCollidableInferface_1__pO 2 2
+functions -M CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior 2 2
 CollidableCompositeLayer__m_implmentsCollidableInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 1 )); return
     (( 0 )); return
 }
 functions -M CollidableCompositeLayer__m_implmentsCollidableInterface_0 1 1
-CollidableCompositeLayer__m_toStringAppend_1__pO() {
+CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_stringBuffer=${2/#$jMIN/$jMINX}
     local -i l_stringBuffer=0 l_commonSeps=0
     (( l_stringBuffer = p_stringBuffer ))
@@ -132,7 +132,7 @@ CollidableCompositeLayer__m_toStringAppend_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AllBinaryGameLayer__m_toStringAppend_1__hO(this, l_stringBuffer) ))
+    (( AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -146,7 +146,7 @@ CollidableCompositeLayer__m_toStringAppend_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CollidableCompositeLayer__m_toStringAppend_1__pO 2 2
+functions -M CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker 2 2
 CollidableCompositeLayer__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0
@@ -154,7 +154,7 @@ CollidableCompositeLayer__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_toStringAppend_1__hO(this, l_stringBuffer) ))
+    (( jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

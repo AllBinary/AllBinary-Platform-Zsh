@@ -43,7 +43,7 @@ CapturedImageWorkerResultsEvent__init_3() {
     fi
     (( CapturedImageWorkerResultsEvent__initFields(this) ))
     (( CapturedImageWorkerResultsEvent__uset_frame(this, l_frame) ))
-    (( jm_setBufferedImage_1__hO(this, l_bufferedImage) ))
+    (( jm_setBufferedImage_1__hO__xBufferedImage(this, l_bufferedImage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -68,14 +68,14 @@ CapturedImageWorkerResultsEvent__m_getBufferedImage_0() {
     (( 0 )); return
 }
 functions -M CapturedImageWorkerResultsEvent__m_getBufferedImage_0 1 1
-CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO() {
+CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO__xBufferedImage() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX}
     local -i l_bufferedImage=0
     (( l_bufferedImage = p_bufferedImage ))
     (( CapturedImageWorkerResultsEvent__uset_bufferedImage(this, l_bufferedImage) ))
     (( 0 )); return
 }
-functions -M CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO 2 2
+functions -M CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO__xBufferedImage 2 2
 CapturedImageWorkerResultsEvent__m_getFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CapturedImageWorkerResultsEvent__uget_frame(this) )); return

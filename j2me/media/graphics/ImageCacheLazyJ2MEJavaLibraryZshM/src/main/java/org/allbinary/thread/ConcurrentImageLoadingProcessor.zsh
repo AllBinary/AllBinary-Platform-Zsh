@@ -74,7 +74,7 @@ ConcurrentImageLoadingProcessor__m_runTask_0() {
     (( 0 )); return
 }
 functions -M ConcurrentImageLoadingProcessor__m_runTask_0 1 1
-# jclass ImageCacheRunnable extends BaseImageLoadingProcessor
+# jclass ImageCacheRunnable extends ABRunnable
 # jfield ImageCacheRunnable jouter imageCache
 # jouter ImageCacheRunnable ConcurrentImageLoadingProcessor
 typeset -gi ImageCacheRunnable__sinit=0
@@ -83,7 +83,7 @@ ImageCacheRunnable__clinit() {
         (( 0 )); return
     fi
     (( ImageCacheRunnable__sinit = 1 ))
-    (( BaseImageLoadingProcessor__clinit() ))
+    (( ABRunnable__clinit() ))
     (( 0 )); return
 }
 functions -M ImageCacheRunnable__clinit 0 0
@@ -92,32 +92,33 @@ ImageCacheRunnable__initFields() {
     (( 0 )); return
 }
 functions -M ImageCacheRunnable__initFields 1 1
-ConcurrentImageLoadingProcessor__init_1() {
-    local -i this=${1/#$jMIN/$jMINX} p_imageCache=${2/#$jMIN/$jMINX}
+ImageCacheRunnable__init_2() {
+    local -i this=${1/#$jMIN/$jMINX} p_jouter=${2/#$jMIN/$jMINX} p_imageCache=${3/#$jMIN/$jMINX}
     local -i l_imageCache=0
+    (( ImageCacheRunnable__uset_jouter(this, p_jouter) ))
     (( l_imageCache = p_imageCache ))
-    (( BaseImageLoadingProcessor__init_0(this) ))
+    (( ABRunnable__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ConcurrentImageLoadingProcessor__initFields(this) ))
-    (( ConcurrentImageLoadingProcessor__uset_imageCache(this, l_imageCache) ))
+    (( ImageCacheRunnable__initFields(this) ))
+    (( ImageCacheRunnable__uset_imageCache(this, l_imageCache) ))
     (( 0 )); return
 }
-functions -M ConcurrentImageLoadingProcessor__init_1 2 2
-ConcurrentImageLoadingProcessor__new_1() {
-    local -i p_imageCache=${1/#$jMIN/$jMINX}
+functions -M ImageCacheRunnable__init_2 3 3
+ImageCacheRunnable__new_2() {
+    local -i p_jouter=${1/#$jMIN/$jMINX} p_imageCache=${2/#$jMIN/$jMINX}
     local -i this=0
-    (( ConcurrentImageLoadingProcessor__clinit() ))
-    (( this = jnew(jcid_ConcurrentImageLoadingProcessor, jsize_ConcurrentImageLoadingProcessor) ))
-    (( ConcurrentImageLoadingProcessor__init_1(this, p_imageCache) ))
+    (( ImageCacheRunnable__clinit() ))
+    (( this = jnew(jcid_ImageCacheRunnable, jsize_ImageCacheRunnable) ))
+    (( ImageCacheRunnable__init_2(this, p_jouter, p_imageCache) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( this )); return
 }
-functions -M ConcurrentImageLoadingProcessor__new_1 1 1
-ConcurrentImageLoadingProcessor__m_run_0() {
+functions -M ImageCacheRunnable__new_2 2 2
+ImageCacheRunnable__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_logUtil=0 l_progressCanvas=0 l_e=0 l_commonStrings=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
@@ -129,15 +130,15 @@ ConcurrentImageLoadingProcessor__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_waitForLoadNow_0(ConcurrentImageLoadingProcessor__uget_imageCache(this)) ))
+        (( jm_waitForLoadNow_0(ImageCacheRunnable__uget_imageCache(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_loadImages_0(ConcurrentImageLoadingProcessor__uget_imageCache(this)) ))
+        (( jm_loadImages_0(ImageCacheRunnable__uget_imageCache(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_loadRemainingAnimations_0(ConcurrentImageLoadingProcessor__uget_imageCache(this)) ))
+        (( jm_loadRemainingAnimations_0(ImageCacheRunnable__uget_imageCache(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -168,7 +169,7 @@ ConcurrentImageLoadingProcessor__m_run_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -178,5 +179,5 @@ ConcurrentImageLoadingProcessor__m_run_0() {
     fi
     (( 0 )); return
 }
-functions -M ConcurrentImageLoadingProcessor__m_run_0 1 1
+functions -M ImageCacheRunnable__m_run_0 1 1
 

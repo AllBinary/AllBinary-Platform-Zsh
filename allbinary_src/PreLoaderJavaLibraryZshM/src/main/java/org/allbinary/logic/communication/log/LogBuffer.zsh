@@ -60,17 +60,17 @@ LogBuffer__new_0() {
     (( this )); return
 }
 functions -M LogBuffer__new_0 0 0
-LogBuffer__m_add_1__pO() {
+LogBuffer__m_add_1__pO__xLog() {
     local -i this=${1/#$jMIN/$jMINX} p_log=${2/#$jMIN/$jMINX}
     local -i l_log=0
     (( l_log = p_log ))
-    (( jm_add_1__hO(LogBuffer__uget_logEntryVector(this), l_log) ))
+    (( jm_add_1__hO__xLog(LogBuffer__uget_logEntryVector(this), l_log) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LogBuffer__m_add_1__pO 2 2
+functions -M LogBuffer__m_add_1__pO__xLog 2 2
 LogBuffer__m_logAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_size=0 l_index=0 jfirst_N68526=0 l_log=0
@@ -92,7 +92,7 @@ LogBuffer__m_logAll_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putL_1__hO(LogBuffer__uget_logUtil(this), l_log) ))
+        (( jm_putL_1__hO__xLog(LogBuffer__uget_logUtil(this), l_log) ))
         if (( (jexc != 0) )); then
             break
         fi

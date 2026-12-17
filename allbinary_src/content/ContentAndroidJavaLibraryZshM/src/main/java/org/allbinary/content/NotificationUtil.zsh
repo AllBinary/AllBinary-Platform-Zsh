@@ -93,7 +93,7 @@ NotificationUtil__new_0() {
     (( this )); return
 }
 functions -M NotificationUtil__new_0 0 0
-NotificationUtil__m_notify_3__pOSS() {
+NotificationUtil__m_notify_3__pOSS__xCommand_String_String() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX} p_resource=${3/#$jMIN/$jMINX} p_message=${4/#$jMIN/$jMINX}
     local -i l_command=0 l_resource=0 l_message=0 l_context=0 l_intent=0 l_integer=0 l_FLAG_IMMUTABLE=0 l_SDK_VERSION=0 l_pendingIntent=0 l_commonStrings=0
     (( l_command = p_command ))
@@ -103,7 +103,7 @@ NotificationUtil__m_notify_3__pOSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_intent = jm_getIntent_1__hO(CommandUriAction__s_getInstance_0(), l_command) ))
+    (( l_intent = jm_getIntent_1__hO__xCommand(CommandUriAction__s_getInstance_0(), l_command) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,7 +116,7 @@ NotificationUtil__m_notify_3__pOSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_pendingIntent = PendingIntent__s_getActivity_4__hOIOI(l_context, 0, l_intent, (jt(jb((l_SDK_VERSION > 22))) ? l_FLAG_IMMUTABLE : 0)) ))
+    (( l_pendingIntent = PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int(l_context, 0, l_intent, (jt(jb((l_SDK_VERSION > 22))) ? l_FLAG_IMMUTABLE : 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -125,17 +125,17 @@ NotificationUtil__m_notify_3__pOSS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(NotificationUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_NOT_IMPLEMENTED(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(NotificationUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_NOT_IMPLEMENTED(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( 0 )); return
     fi
-    (( jm_build_5__hOOSOO(NotificationUtil__uget_notificationBuilder(this), l_context, l_command, l_message, l_integer, l_pendingIntent) ))
+    (( jm_build_5__hOOSOO__xContext_Command_String_Integer_PendingIntent(NotificationUtil__uget_notificationBuilder(this), l_context, l_command, l_message, l_integer, l_pendingIntent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M NotificationUtil__m_notify_3__pOSS 4 4
+functions -M NotificationUtil__m_notify_3__pOSS__xCommand_String_String 4 4
 

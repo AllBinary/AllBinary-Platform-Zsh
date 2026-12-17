@@ -117,14 +117,14 @@ BasicPlatormGeographicMapCellType__new_1() {
     (( this )); return
 }
 functions -M BasicPlatormGeographicMapCellType__new_1 1 1
-BasicPlatormGeographicMapCellType__m_isType_1__pO() {
+BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType() {
     local -i this=${1/#$jMIN/$jMINX} p_type=${2/#$jMIN/$jMINX}
     local -i l_type=0
     (( l_type = p_type ))
     (( jm_hasType_1__hI(this, jm_getType_0(l_type)) )); return
     (( 0 )); return
 }
-functions -M BasicPlatormGeographicMapCellType__m_isType_1__pO 2 2
+functions -M BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType 2 2
 BasicPlatormGeographicMapCellType__m_hasType_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_type=${2/#$jMIN/$jMINX}
     local -i l_type=0 l_size=0 l_index=0 jfirst_N67657=0

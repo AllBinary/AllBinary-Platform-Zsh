@@ -97,18 +97,18 @@ MiniMapLayer__m_init_0() {
     (( 0 )); return
 }
 functions -M MiniMapLayer__m_init_0 1 1
-MiniMapLayer__m_onEvent_1__pO() {
+MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M MiniMapLayer__m_onEvent_1__pO 2 2
-MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO() {
+functions -M MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPositionEvent=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPositionEvent=0 l_colorCompositeInterface=0 l_index=0
     (( l_geographicMapCellPositionEvent = p_geographicMapCellPositionEvent ))
@@ -116,7 +116,7 @@ MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_index = jm_indexOf_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface) ))
+    (( l_index = jm_indexOf_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this), l_colorCompositeInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,10 +136,10 @@ MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO 2 2
-MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO() {
+functions -M MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent 2 2
+MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPositionEvent=${2/#$jMIN/$jMINX}
-    local -i l_geographicMapCellPositionEvent=0 l_colorCompositeInterface=0 l_layerIndex=0 l_size=0 l_nextColorCompositeInterface=0 l_index=0 jfirst_N73839=0 l_geographicMapCellPosition=0 l_point=0 l_basicColor=0
+    local -i l_geographicMapCellPositionEvent=0 l_colorCompositeInterface=0 l_layerIndex=0 l_size=0 l_nextColorCompositeInterface=0 l_index=0 jfirst_N73866=0 l_geographicMapCellPosition=0 l_point=0 l_basicColor=0
     (( l_geographicMapCellPositionEvent = p_geographicMapCellPositionEvent ))
     (( l_colorCompositeInterface = jm_getSource_0(l_geographicMapCellPositionEvent) ))
     if (( (jexc != 0) )); then
@@ -152,12 +152,12 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO() {
     fi
     (( l_nextColorCompositeInterface = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N73839 = 1 ))
+    (( jfirst_N73866 = 1 ))
     while true; do
-        if (( (!jfirst_N73839) )); then
+        if (( (!jfirst_N73866) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73839 = 0 ))
+        (( jfirst_N73866 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -182,7 +182,7 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jb((l_layerIndex == ((-1))))) )); then
-        (( jm_add_1__hO(MiniMapLayer__uget_list(this), l_colorCompositeInterface) ))
+        (( jm_add_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this), l_colorCompositeInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -190,11 +190,11 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO(MiniMapLayer__uget_basicColorList(this), l_basicColor) ))
+        (( jm_add_1__hO__xBasicColor(MiniMapLayer__uget_basicColorList(this), l_basicColor) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO(MiniMapLayer__uget_positionList(this), l_point) ))
+        (( jm_add_1__hO__xGPoint(MiniMapLayer__uget_positionList(this), l_point) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -203,17 +203,17 @@ MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO() {
             (( 0 )); return
         fi
     else
-        (( jm_set_2__hIO(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point) ))
+        (( jm_set_2__hIO__xint_GPoint(MiniMapLayer__uget_positionList(this), l_layerIndex, l_point) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO 2 2
-MiniMapLayer__m_paintDots_1__pO() {
+functions -M MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent 2 2
+MiniMapLayer__m_paintDots_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_localPositionList=0 l_localBasicColorList=0 l_length=0 l_point=0 l_basicColor=0 l_index=0 jfirst_N74695=0
+    local -i l_graphics=0 l_localPositionList=0 l_localBasicColorList=0 l_length=0 l_point=0 l_basicColor=0 l_index=0 jfirst_N74722=0
     (( l_graphics = p_graphics ))
     (( l_localPositionList = MiniMapLayer__uget_positionList(this) ))
     (( l_localBasicColorList = MiniMapLayer__uget_basicColorList(this) ))
@@ -224,9 +224,9 @@ MiniMapLayer__m_paintDots_1__pO() {
     (( l_point = 0 ))
     (( l_basicColor = 0 ))
     (( l_index = l_length ))
-    (( jfirst_N74695 = 1 ))
+    (( jfirst_N74722 = 1 ))
     while true; do
-        (( jfirst_N74695 = 0 ))
+        (( jfirst_N74722 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
@@ -242,11 +242,11 @@ MiniMapLayer__m_paintDots_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setBasicColorP_1__hO(MiniMapLayer__uget_animationInterface(this), l_basicColor) ))
+        (( jm_setBasicColorP_1__hO__xBasicColor(MiniMapLayer__uget_animationInterface(this), l_basicColor) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_paintXY_3__hOUU(MiniMapLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_point) + MiniMapLayer__uget_x(this))), ji((jm_getY_0(l_point) + MiniMapLayer__uget_y(this)))) ))
+        (( jm_paintXY_3__hOUU__xGraphics_0_0(MiniMapLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_point) + MiniMapLayer__uget_x(this))), ji((jm_getY_0(l_point) + MiniMapLayer__uget_y(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -256,20 +256,20 @@ MiniMapLayer__m_paintDots_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M MiniMapLayer__m_paintDots_1__pO 2 2
-MiniMapLayer__m_paint_1__pO() {
+functions -M MiniMapLayer__m_paintDots_1__pO__xGraphics 2 2
+MiniMapLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paint_1__hO(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(MiniMapLayer__uget_allBinaryTiledLayer(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintDots_1__hO(this, l_graphics) ))
+    (( jm_paintDots_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M MiniMapLayer__m_paint_1__pO 2 2
+functions -M MiniMapLayer__m_paint_1__pO__xGraphics 2 2
 

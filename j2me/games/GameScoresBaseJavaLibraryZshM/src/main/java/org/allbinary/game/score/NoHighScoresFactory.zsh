@@ -80,12 +80,12 @@ NoHighScoresFactory__new_0() {
     (( this )); return
 }
 functions -M NoHighScoresFactory__new_0 0 0
-NoHighScoresFactory__m_fetchHighScores_2__pOO() {
+NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener() {
     local -i this=${1/#$jMIN/$jMINX} p_gameInfo=${2/#$jMIN/$jMINX} p_highScoresResultsListener=${3/#$jMIN/$jMINX}
     local -i l_gameInfo=0 l_highScoresResultsListener=0
     (( l_gameInfo = p_gameInfo ))
     (( l_highScoresResultsListener = p_highScoresResultsListener ))
-    (( jm_putF_3__hSOS(NoHighScoresFactory__uget_logUtil(this), jr_str(jr_lit(jls_59273918628ccec7)), this, jr_str(jr_lit(jls_62ed59126a358993))) ))
+    (( jm_putF_3__hSOS__xString_0_String(NoHighScoresFactory__uget_logUtil(this), jr_str(jr_lit(jls_59273918628ccec7)), this, jr_str(jr_lit(jls_62ed59126a358993))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -95,7 +95,7 @@ NoHighScoresFactory__m_fetchHighScores_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M NoHighScoresFactory__m_fetchHighScores_2__pOO 3 3
+functions -M NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener 3 3
 NoHighScoresFactory__m_createHighScoresHelper_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( HighScoresHelperBase__new_0() )); return

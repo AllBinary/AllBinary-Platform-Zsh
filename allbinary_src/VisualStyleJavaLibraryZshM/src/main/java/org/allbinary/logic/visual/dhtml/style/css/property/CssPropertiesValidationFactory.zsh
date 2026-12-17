@@ -51,9 +51,9 @@ CssPropertiesValidationFactory__new_0() {
     (( this )); return
 }
 functions -M CssPropertiesValidationFactory__new_0 0 0
-CssPropertiesValidationFactory__s_getInstance_1__pO() {
+CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList() {
     local -i p_nodeList=${1/#$jMIN/$jMINX}
-    local -i l_nodeList=0 l_propertiesVector=0 l_index=0 jfirst_N68124=0 l_node=0 l_cssPropertyValidationInterface=0
+    local -i l_nodeList=0 l_propertiesVector=0 l_index=0 jfirst_N69422=0 l_node=0 l_cssPropertyValidationInterface=0
     (( CssPropertiesValidationFactory__clinit() ))
     (( l_nodeList = p_nodeList ))
     (( l_propertiesVector = BasicArrayListD__new_0() ))
@@ -61,12 +61,12 @@ CssPropertiesValidationFactory__s_getInstance_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68124 = 1 ))
+    (( jfirst_N69422 = 1 ))
     while true; do
-        if (( (!jfirst_N68124) )); then
+        if (( (!jfirst_N69422) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68124 = 0 ))
+        (( jfirst_N69422 = 0 ))
         if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
             break
         fi
@@ -75,11 +75,11 @@ CssPropertiesValidationFactory__s_getInstance_1__pO() {
             break
         fi
         if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), jgetf_NAME(CssPropertyData__s_getInstance_0())) == 0))) )); then
-            (( l_cssPropertyValidationInterface = CssPropertyValidationFactory__s_getInstance_1__hO(l_node) ))
+            (( l_cssPropertyValidationInterface = CssPropertyValidationFactory__s_getInstance_1__hO__xNode(l_node) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO(l_propertiesVector, l_cssPropertyValidationInterface) ))
+            (( jm_add_1__hO__xValidationInterface(l_propertiesVector, l_cssPropertyValidationInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -91,8 +91,8 @@ CssPropertiesValidationFactory__s_getInstance_1__pO() {
     (( l_propertiesVector )); return
     (( 0 )); return
 }
-functions -M CssPropertiesValidationFactory__s_getInstance_1__pO 1 1
-CssPropertiesValidationFactory__s_getInstance_1__pO() {
+functions -M CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList 1 1
+CssPropertiesValidationFactory__s_getInstance_1__pO__xHashMap() {
     local -i p_hashMap=${1/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_styles=0
     (( CssPropertiesValidationFactory__clinit() ))
@@ -104,5 +104,5 @@ CssPropertiesValidationFactory__s_getInstance_1__pO() {
     (( l_styles )); return
     (( 0 )); return
 }
-functions -M CssPropertiesValidationFactory__s_getInstance_1__pO 1 1
+functions -M CssPropertiesValidationFactory__s_getInstance_1__pO__xHashMap 1 1
 

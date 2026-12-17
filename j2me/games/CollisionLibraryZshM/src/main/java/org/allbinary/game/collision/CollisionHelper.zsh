@@ -56,26 +56,26 @@ CollisionHelper__new_1() {
     (( this )); return
 }
 functions -M CollisionHelper__new_1 1 1
-CollisionHelper__m_isCollidable_1__pO() {
+CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
     (( 1 )); return
     (( 0 )); return
 }
-functions -M CollisionHelper__m_isCollidable_1__pO 2 2
+functions -M CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer 2 2
 CollisionHelper__m_getOwnerLayerInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CollisionHelper__uget_sourceLayerInterface(this) )); return
     (( 0 )); return
 }
 functions -M CollisionHelper__m_getOwnerLayerInterface_0 1 1
-CollisionHelper__m_setOwnerLayerInterface_1__pO() {
+CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
     (( CollisionHelper__uset_sourceLayerInterface(this, l_sourceLayerInterface) ))
     (( 0 )); return
 }
-functions -M CollisionHelper__m_setOwnerLayerInterface_1__pO 2 2
+functions -M CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer 2 2
 

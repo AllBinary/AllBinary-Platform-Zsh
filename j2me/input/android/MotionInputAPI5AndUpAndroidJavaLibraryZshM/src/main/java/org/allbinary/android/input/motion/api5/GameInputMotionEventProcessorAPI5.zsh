@@ -120,7 +120,7 @@ GameInputMotionEventProcessorAPI5__m_isValid_1__pI() {
     (( l_pointerId = p_pointerId ))
     if (( jt(jb((l_pointerId > GameInputMotionEventProcessorAPI5__uget_TOTAL_MINUS_ONE(this)))) )); then
         (( l_message = jr_str(jr_lit(jls_7901d82b757cbbcc)) ))
-        (( ForcedLogUtil__s_log_2__hSO(jr_concat(l_message, jr_strOfLong(l_pointerId)), this) ))
+        (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_concat(l_message, jr_strOfLong(l_pointerId)), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -131,7 +131,7 @@ GameInputMotionEventProcessorAPI5__m_isValid_1__pI() {
     (( 0 )); return
 }
 functions -M GameInputMotionEventProcessorAPI5__m_isValid_1__pI 2 2
-GameInputMotionEventProcessorAPI5__m_process_1__pO() {
+GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionEvent=${2/#$jMIN/$jMINX}
     local -i l_motionEvent=0 l_action=0 l_total=0 l_message=0 l_totalMinusOne=0 l_pointerIndex=0 jfirst_N71572=0 l_pointerId=0 l_scalableListener=0 l_x=0 l_y=0 jfirst_N70985=0 jfirst_N70406=0 l_e=0
     (( l_motionEvent = p_motionEvent ))
@@ -148,7 +148,7 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO() {
             fi
         else
             (( l_message = jr_str(jr_lit(jls_57f7ae477cd8d6a7)) ))
-            (( ForcedLogUtil__s_log_2__hSO(jr_concat(l_message, jr_strOf(jm_getPointerCount_0(l_motionEvent))), this) ))
+            (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_concat(l_message, jr_strOf(jm_getPointerCount_0(l_motionEvent))), this) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -182,7 +182,7 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_processStartMotionEvent_4__hIIUI(jr_aget(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_pointerId), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0) ))
+                    (( jm_processStartMotionEvent_4__hIIUI__xint_int_0_int(jr_aget(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_pointerId), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -219,7 +219,7 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_processEndMotionEvent_4__hIIUI(jr_aget(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_pointerId), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0) ))
+                    (( jm_processEndMotionEvent_4__hIIUI__xint_int_0_int(jr_aget(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_pointerId), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -256,7 +256,7 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_processDraggedMotionEvent_4__hIIUI(jr_aget(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_pointerId), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0) ))
+                    (( jm_processDraggedMotionEvent_4__hIIUI__xint_int_0_int(jr_aget(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_pointerId), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -271,7 +271,7 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(GameInputMotionEventProcessorAPI5__uget_logUtil(this), jgetf_EXCEPTION(GameInputMotionEventProcessorAPI5__uget_commonStrings(this)), this, jgetf_PROCESS(GameInputMotionEventProcessorAPI5__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(GameInputMotionEventProcessorAPI5__uget_logUtil(this), jgetf_EXCEPTION(GameInputMotionEventProcessorAPI5__uget_commonStrings(this)), this, jgetf_PROCESS(GameInputMotionEventProcessorAPI5__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -281,7 +281,7 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GameInputMotionEventProcessorAPI5__m_process_1__pO 2 2
+functions -M GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_7901d82b757cbbcc=(76 111 103 32 116 104 97 116 32 116 104 101 32 112 111 105 110 116 101 114 32 73 100 115 32 97 114 101 32 110 111 116 32 119 104 97 116 32 119 111 117 108 100 32 98 101 32 101 120 112 101 99 116 101 100 32 111 114 32 65 110 100 114 111 105 100 32 104 97 115 32 109 111 114 101 32 116 104 97 110 32 119 104 97 116 32 73 32 115 101 116 32 109 121 32 115 116 117 102 102 32 116 111 32 115 117 112 112 111 114 116 32 112 111 105 110 116 101 114 73 100 58 32)
 typeset -ga jls_57f7ae477cd8d6a7=(76 111 103 32 116 104 97 116 32 65 110 100 114 111 105 100 32 104 97 115 32 109 111 114 101 32 112 111 105 110 116 101 114 115 32 116 104 97 110 32 73 32 104 97 118 101 32 101 120 112 101 99 116 101 100 32 115 111 32 105 110 99 114 101 97 115 101 32 105 116 32 109 111 116 105 111 110 69 118 101 110 116 46 103 101 116 80 111 105 110 116 101 114 67 111 117 110 116 40 41 58 32)

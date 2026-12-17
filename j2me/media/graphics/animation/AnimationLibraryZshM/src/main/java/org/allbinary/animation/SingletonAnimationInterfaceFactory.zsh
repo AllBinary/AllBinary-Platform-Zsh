@@ -64,19 +64,19 @@ SingletonAnimationInterfaceFactory__m_getInstance_1__pI() {
     (( 0 )); return
 }
 functions -M SingletonAnimationInterfaceFactory__m_getInstance_1__pI 2 2
-SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO() {
+SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX}
     local -i l_animationInterface=0
     (( l_animationInterface = p_animationInterface ))
     (( SingletonAnimationInterfaceFactory__uget_animationInterface(this) )); return
     (( 0 )); return
 }
-functions -M SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO 2 2
-SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO() {
+functions -M SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation 2 2
+SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
     (( 0 )); return
 }
-functions -M SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO 2 2
+functions -M SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties 2 2
 

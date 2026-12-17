@@ -53,7 +53,7 @@ DownloadItemsRequestHelper__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_downloadableInventoryItemView = jm_getDownloadableInventoryItemView_1__hO(l_inventoryItemViewParentTagHelper, l_inventoryTag) ))
+    (( l_downloadableInventoryItemView = jm_getDownloadableInventoryItemView_1__hO__xHelperTag(l_inventoryItemViewParentTagHelper, l_inventoryTag) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,7 +84,7 @@ DownloadItemsRequestHelper__m_insert_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_insert_1__hO(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_vector) ))
+        (( jm_insert_1__hO__xBasicArrayList(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_vector) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -93,7 +93,7 @@ DownloadItemsRequestHelper__m_insert_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
+            (( jm_putF_3__hSOS__xString_0_String(DownloadItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -109,7 +109,7 @@ DownloadItemsRequestHelper__m_insert_0() {
             (( 0 )); return
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(DownloadItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(DownloadItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_db224780db715752)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DownloadItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(DownloadItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_db224780db715752)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -132,7 +132,7 @@ DownloadItemsRequestHelper__m_delete_0() {
         fi
         (( l_success = jr_str(jr_lit(jls_9450281c91ac8895)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2))) ))
+            (( jm_putF_3__hSOS__xString_0_String(DownloadItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -145,7 +145,7 @@ DownloadItemsRequestHelper__m_delete_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_c8401f85620e5321)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(DownloadItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(DownloadItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DownloadItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(DownloadItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -167,12 +167,12 @@ DownloadItemsRequestHelper__m_update_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_update_1__hO(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_values) ))
+        (( jm_update_1__hO__xHashMap(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_values) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), jr_concat(jr_concat(jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success), this, jr_str(jr_lit(jls_8d46c0eba03b9e90))) ))
+            (( jm_putF_3__hSOS__xString_0_String(DownloadItemsRequestHelper__uget_logUtil(this), jr_concat(jr_concat(jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success), this, jr_str(jr_lit(jls_8d46c0eba03b9e90))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -188,7 +188,7 @@ DownloadItemsRequestHelper__m_update_0() {
             (( 0 )); return
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(DownloadItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(DownloadItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DownloadItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(DownloadItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

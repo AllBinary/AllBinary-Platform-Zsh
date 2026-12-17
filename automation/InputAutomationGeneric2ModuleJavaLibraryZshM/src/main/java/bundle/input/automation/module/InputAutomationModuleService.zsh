@@ -40,7 +40,7 @@ InputAutomationModuleService__init_1() {
         (( 0 )); return
     fi
     (( InputAutomationModuleService__initFields(this) ))
-    (( jm_setInputAutomationModuleInterfaceArray_1__hA(this, l_inputAutomationModuleInterfaceArray) ))
+    (( jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA(this, l_inputAutomationModuleInterfaceArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -65,12 +65,12 @@ InputAutomationModuleService__m_getInputAutomationModuleInterfaceArray_0() {
     (( 0 )); return
 }
 functions -M InputAutomationModuleService__m_getInputAutomationModuleInterfaceArray_0 1 1
-InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA() {
+InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationModuleInterfaceArray=${2/#$jMIN/$jMINX}
     local -i l_inputAutomationModuleInterfaceArray=0
     (( l_inputAutomationModuleInterfaceArray = p_inputAutomationModuleInterfaceArray ))
     (( InputAutomationModuleService__uset_inputAutomationModuleInterfaceArray(this, l_inputAutomationModuleInterfaceArray) ))
     (( 0 )); return
 }
-functions -M InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA 2 2
+functions -M InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA 2 2
 

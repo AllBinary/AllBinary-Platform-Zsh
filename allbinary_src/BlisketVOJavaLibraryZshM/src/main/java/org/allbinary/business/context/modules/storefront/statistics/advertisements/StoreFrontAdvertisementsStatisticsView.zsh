@@ -56,7 +56,7 @@ StoreFrontAdvertisementsStatisticsView__new_1() {
     (( this )); return
 }
 functions -M StoreFrontAdvertisementsStatisticsView__new_1 1 1
-StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO() {
+StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_hashMap=0 l_node=0
     (( l_document = p_document ))
@@ -64,12 +64,12 @@ StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(StoreFrontAdvertisementsStatisticsData__s_getInstance_0()), l_hashMap) ))
+    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(StoreFrontAdvertisementsStatisticsData__s_getInstance_0()), l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO 2 2
+functions -M StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO__xDocument 2 2
 

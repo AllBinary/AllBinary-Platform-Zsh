@@ -59,7 +59,7 @@ XmlRpcRemoteLogClient__new_1() {
     (( this )); return
 }
 functions -M XmlRpcRemoteLogClient__new_1 1 1
-XmlRpcRemoteLogClient__m_get_1__pO() {
+XmlRpcRemoteLogClient__m_get_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0 l_param=0 l_serverUrl=0 l_index=0 l_xmlRpcClient=0 l_hashtable=0 l_result=0 l_e=0
     (( l_anyType = p_anyType ))
@@ -84,7 +84,7 @@ XmlRpcRemoteLogClient__m_get_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setClient_1__hO(this, l_xmlRpcClient) ))
+        (( jm_setClient_1__hO__xXmlRpcClient(this, l_xmlRpcClient) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -93,11 +93,11 @@ XmlRpcRemoteLogClient__m_get_1__pO() {
             break
         fi
         (( l_hashtable = l_anyType ))
-        (( jm_add_1__hO(l_param, l_hashtable) ))
+        (( jm_add_1__hO__xABHashtable(l_param, l_hashtable) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_executeWithCrypt_3__hUOO(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, XmlRpcRemoteLogClient__uget_noCrypt(this)) ))
+        (( l_result = jm_executeWithCrypt_3__hUOO__x0_BasicArrayList_0(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, XmlRpcRemoteLogClient__uget_noCrypt(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -116,7 +116,7 @@ XmlRpcRemoteLogClient__m_get_1__pO() {
             (( 0 )); return
         fi
         if (( jt(jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this)))) )); then
-            (( jm_tryAnother_1__hO(this, l_anyType) )); return
+            (( jm_tryAnother_1__hO__xAny(this, l_anyType) )); return
         else
             (( jthrow(Exception__new_1(XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG(this))) ))
             if (( (jexc != 0) )); then
@@ -126,18 +126,18 @@ XmlRpcRemoteLogClient__m_get_1__pO() {
     elif (( ((jexc != 0) && (jr_catch(jcid_XmlRpcException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_tryAnother_1__hO(this, l_anyType) )); return
+        (( jm_tryAnother_1__hO__xAny(this, l_anyType) )); return
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_tryAnother_1__hO(this, l_anyType) )); return
+        (( jm_tryAnother_1__hO__xAny(this, l_anyType) )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M XmlRpcRemoteLogClient__m_get_1__pO 2 2
+functions -M XmlRpcRemoteLogClient__m_get_1__pO__xAny 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_1307f9f02ad9182f=(83 83 76 76 111 103 83 101 114 118 46 108 111 103 85 116 105 108)
 typeset -ga jls_885bf69dc0168f36=(47)

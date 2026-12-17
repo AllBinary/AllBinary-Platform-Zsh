@@ -84,18 +84,18 @@ HtmlRow__new_2() {
     (( this )); return
 }
 functions -M HtmlRow__new_2 2 2
-HtmlRow__m_addCell_1__pO() {
+HtmlRow__m_addCell_1__pO__xHtmlCell() {
     local -i this=${1/#$jMIN/$jMINX} p_htmlCell=${2/#$jMIN/$jMINX}
     local -i l_htmlCell=0
     (( l_htmlCell = p_htmlCell ))
-    (( jm_add_1__hO(HtmlRow__uget_htmlCellsVector(this), l_htmlCell) ))
+    (( jm_add_1__hO__xHtmlCell(HtmlRow__uget_htmlCellsVector(this), l_htmlCell) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( HtmlRow__uset_numberOfColumns(this, ji((HtmlRow__uget_numberOfColumns(this) + 1))) ))
     (( 0 )); return
 }
-functions -M HtmlRow__m_addCell_1__pO 2 2
+functions -M HtmlRow__m_addCell_1__pO__xHtmlCell 2 2
 HtmlRow__m_getNumberOfColumns_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( HtmlRow__uget_numberOfColumns(this) )); return

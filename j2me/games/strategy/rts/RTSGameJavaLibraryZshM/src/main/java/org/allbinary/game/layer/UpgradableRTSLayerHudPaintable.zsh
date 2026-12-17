@@ -84,11 +84,11 @@ UpgradableRTSLayerHudPaintable__new_0() {
     (( this )); return
 }
 functions -M UpgradableRTSLayerHudPaintable__new_0 0 0
-UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO() {
+UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
-    (( SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics) ))
+    (( SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -100,13 +100,13 @@ UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( UpgradableRTSLayerHudPaintable__uset_charWidth(this, MyFontProcessor__s_defaultCharWidth_1__hO(l_font)) ))
+    (( UpgradableRTSLayerHudPaintable__uset_charWidth(this, MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO 2 2
+functions -M UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 UpgradableRTSLayerHudPaintable__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_commonButtons=0 l_displayInfoSingleton=0
@@ -146,7 +146,7 @@ UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_rtsLayer) ))
+    (( jm_update_1__hO__xRTSLayer(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -190,19 +190,19 @@ UpgradableRTSLayerHudPaintable__m_updateInfo_0() {
     (( 0 )); return
 }
 functions -M UpgradableRTSLayerHudPaintable__m_updateInfo_0 1 1
-UpgradableRTSLayerHudPaintable__m_paint_1__pO() {
+UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( SelectionHudPaintable__m_paint_1__hO(this, l_graphics) ))
+    (( SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawChars_6__hAIIUII(l_graphics, UpgradableRTSLayerHudPaintable__uget_percentCompleteArray(this), 0, UpgradableRTSLayerHudPaintable__uget_currentTotalDigits(this), ji((UpgradableRTSLayerHudPaintable__uget_imageX(this) + UpgradableRTSLayerHudPaintable__uget_percentCompleteX(this))), UpgradableRTSLayerHudPaintable__uget_costY(this), 0) ))
+    (( jm_drawChars_6__hAIIUII__x0_int_int_0_int_int(l_graphics, UpgradableRTSLayerHudPaintable__uget_percentCompleteArray(this), 0, UpgradableRTSLayerHudPaintable__uget_currentTotalDigits(this), ji((UpgradableRTSLayerHudPaintable__uget_imageX(this) + UpgradableRTSLayerHudPaintable__uget_percentCompleteX(this))), UpgradableRTSLayerHudPaintable__uget_costY(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -210,21 +210,21 @@ UpgradableRTSLayerHudPaintable__m_paint_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOUU(jm_getAnimationInterface_0(this), l_graphics, UpgradableRTSLayerHudPaintable__uget_imageX(this), UpgradableRTSLayerHudPaintable__uget_y(this)) ))
+    (( jm_paintXY_3__hOUU__xGraphics_0_0(jm_getAnimationInterface_0(this), l_graphics, UpgradableRTSLayerHudPaintable__uget_imageX(this), UpgradableRTSLayerHudPaintable__uget_y(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M UpgradableRTSLayerHudPaintable__m_paint_1__pO 2 2
-UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO() {
+functions -M UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics 2 2
+UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
     (( UpgradableRTSLayerHudPaintable__uset_rtsLayer(this, l_rtsLayer) ))
     (( 0 )); return
 }
-functions -M UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO 2 2
+functions -M UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer 2 2
 UpgradableRTSLayerHudPaintable__m_getRtsLayer_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( UpgradableRTSLayerHudPaintable__uget_rtsLayer(this) )); return

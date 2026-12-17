@@ -70,13 +70,13 @@ NullPlayerGameInputComposite__m_getName_0() {
     (( 0 )); return
 }
 functions -M NullPlayerGameInputComposite__m_getName_0 1 1
-NullPlayerGameInputComposite__m_processInput_1__pO() {
+NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
     local -i l_layerManager=0
     (( l_layerManager = p_layerManager ))
     (( 0 )); return
 }
-functions -M NullPlayerGameInputComposite__m_processInput_1__pO 2 2
+functions -M NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager 2 2
 NullPlayerGameInputComposite__m_initInputProcessors_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

@@ -74,7 +74,7 @@ HideVirtualKeyboardRunnable__m_run_0() {
         fi
         (( l_viewCompositeInterface = HideVirtualKeyboardRunnable__uget_activity(this) ))
         if (( jt(jb((l_viewCompositeInterface == 0))) )); then
-            (( ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit(jls_a95af4bdfa86fe96)), this) ))
+            (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_a95af4bdfa86fe96)), this) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -84,7 +84,7 @@ HideVirtualKeyboardRunnable__m_run_0() {
             break
         fi
         if (( jt(jb((jm_getWindowToken_0(l_view) == 0))) )); then
-            (( jm_putF_3__hSOS(HideVirtualKeyboardRunnable__uget_logUtil(this), jr_str(jr_lit(jls_fd13fd9d006f082a)), this, jgetf_RUN(l_commonStrings)) ))
+            (( jm_putF_3__hSOS__xString_0_String(HideVirtualKeyboardRunnable__uget_logUtil(this), jr_str(jr_lit(jls_fd13fd9d006f082a)), this, jgetf_RUN(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -94,7 +94,7 @@ HideVirtualKeyboardRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_hideSoftInputFromWindow_2__hOI(l_inputMethodManager, l_token, 0) ))
+        (( jm_hideSoftInputFromWindow_2__hOI__xIBinder_int(l_inputMethodManager, l_token, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -103,7 +103,7 @@ HideVirtualKeyboardRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(HideVirtualKeyboardRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(HideVirtualKeyboardRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

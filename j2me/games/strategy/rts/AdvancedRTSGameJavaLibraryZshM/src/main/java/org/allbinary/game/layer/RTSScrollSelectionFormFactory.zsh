@@ -80,7 +80,7 @@ RTSScrollSelectionFormFactory__s_getInstance_2__pSA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( MultipleScrollSelectionHorizontalForm__s_createForm_7__hSAOUIUU(l_formLabel, l_items, l_menuRectangle, jgetf_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()), 0, jgetf_BLACK(l_basicColorFactory), jgetf_WHITE(l_basicColorFactory)) )); return
+    (( MultipleScrollSelectionHorizontalForm__s_createForm_7__hSAOUIUU__xString_ABCustomItemA_Rectangle_0_int_0_0(l_formLabel, l_items, l_menuRectangle, jgetf_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()), 0, jgetf_BLACK(l_basicColorFactory), jgetf_WHITE(l_basicColorFactory)) )); return
     (( 0 )); return
 }
 functions -M RTSScrollSelectionFormFactory__s_getInstance_2__pSA 2 2

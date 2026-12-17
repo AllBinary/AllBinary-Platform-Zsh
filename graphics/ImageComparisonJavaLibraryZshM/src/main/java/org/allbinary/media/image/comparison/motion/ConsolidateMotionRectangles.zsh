@@ -51,7 +51,7 @@ ConsolidateMotionRectangles__initFields() {
 functions -M ConsolidateMotionRectangles__initFields 1 1
 ConsolidateMotionRectangles__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_motionRectangles=${2/#$jMIN/$jMINX}
-    local -i l_motionRectangles=0 l_vector=0 l_size=0 l_index=0 jfirst_N69119=0 l_motionRectangle=0
+    local -i l_motionRectangles=0 l_vector=0 l_size=0 l_index=0 jfirst_N69146=0 l_motionRectangle=0
     (( l_motionRectangles = p_motionRectangles ))
     (( MotionRectangles__init_2(this, ConsolidateMotionRectangles__uget_NAME(this), jm_getImageComparisonResult_0(l_motionRectangles)) ))
     if (( (jexc != 0) )); then
@@ -67,12 +67,12 @@ ConsolidateMotionRectangles__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69119 = 1 ))
+    (( jfirst_N69146 = 1 ))
     while true; do
-        if (( (!jfirst_N69119) )); then
+        if (( (!jfirst_N69146) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69119 = 0 ))
+        (( jfirst_N69146 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -109,12 +109,12 @@ ConsolidateMotionRectangles__new_1() {
 functions -M ConsolidateMotionRectangles__new_1 1 1
 ConsolidateMotionRectangles__m_consolidateMotionRectangles_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_vector=0 l_removeVector=0 l_size=0 l_index=0 jfirst_N69561=0 l_motionRectangle=0 l_i=0 jfirst_N69635=0 l_motionRectangle2=0 l_rectangle=0 l_rectangle2=0 l_x2=0 l_y2=0 l_rightX=0 l_bottomY=0
+    local -i l_vector=0 l_removeVector=0 l_size=0 l_index=0 jfirst_N69588=0 l_motionRectangle=0 l_i=0 jfirst_N69662=0 l_motionRectangle2=0 l_rectangle=0 l_rectangle2=0 l_x2=0 l_y2=0 l_rightX=0 l_bottomY=0
     (( l_vector = jm_getVector_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ConsolidateMotionRectangles__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6c82d879c9d1cd60)), jr_strOfLong(jm_size_0(l_vector))), this, jr_str(jr_lit(jls_b20b185992f6e5c2))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ConsolidateMotionRectangles__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6c82d879c9d1cd60)), jr_strOfLong(jm_size_0(l_vector))), this, jr_str(jr_lit(jls_b20b185992f6e5c2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,12 +127,12 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69561 = 1 ))
+    (( jfirst_N69588 = 1 ))
     while true; do
-        if (( (!jfirst_N69561) )); then
+        if (( (!jfirst_N69588) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69561 = 0 ))
+        (( jfirst_N69588 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -141,12 +141,12 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0() {
             break
         fi
         (( l_i = ji((l_index + 1)) ))
-        (( jfirst_N69635 = 1 ))
+        (( jfirst_N69662 = 1 ))
         while true; do
-            if (( (!jfirst_N69635) )); then
+            if (( (!jfirst_N69662) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N69635 = 0 ))
+            (( jfirst_N69662 = 0 ))
             if (( (!jt(jb((l_i < jm_size_0(l_vector))))) )); then
                 break
             fi
@@ -167,7 +167,7 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0() {
             (( l_rightX = ji((jgetf_x(l_rectangle2) + jgetf_width(l_rectangle2))) ))
             (( l_bottomY = ji((jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2))) ))
             if (( jt(jb((jt(jb((jt(jb((jt(jb((jgetf_x(l_rectangle) <= jgetf_x(l_rectangle2)))) && jt(jb((jgetf_y(l_rectangle) <= jgetf_y(l_rectangle2))))))) && jt(jb((l_x2 >= l_rightX)))))) && jt(jb((l_y2 >= l_bottomY)))))) )); then
-                (( jm_add_1__hO(l_removeVector, l_motionRectangle2) ))
+                (( jm_add_1__hO__xMotionRectangle(l_removeVector, l_motionRectangle2) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -180,16 +180,16 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_remove_1__hO(this, l_removeVector) ))
+    (( jm_remove_1__hO__xBasicArrayList(this, l_removeVector) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 1 1
-ConsolidateMotionRectangles__m_remove_1__pO() {
+ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_removeVector=${2/#$jMIN/$jMINX}
-    local -i l_removeVector=0 l_vector=0 l_size=0 l_index=0 jfirst_N70515=0
+    local -i l_removeVector=0 l_vector=0 l_size=0 l_index=0 jfirst_N70542=0
     (( l_removeVector = p_removeVector ))
     (( l_vector = jm_getVector_0(this) ))
     if (( (jexc != 0) )); then
@@ -200,12 +200,12 @@ ConsolidateMotionRectangles__m_remove_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70515 = 1 ))
+    (( jfirst_N70542 = 1 ))
     while true; do
-        if (( (!jfirst_N70515) )); then
+        if (( (!jfirst_N70542) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70515 = 0 ))
+        (( jfirst_N70542 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -219,7 +219,7 @@ ConsolidateMotionRectangles__m_remove_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ConsolidateMotionRectangles__m_remove_1__pO 2 2
+functions -M ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_bf1b8d84508c4cea=(99 111 110 115 111 108 105 100 97 116 101 100 77 111 116 105 111 110 82 101 99 116 97 110 103 108 101 115 95)
 typeset -ga jls_6c82d879c9d1cd60=(83 116 97 114 116 32 45 32 83 105 122 101 32 66 101 102 111 114 101 58 32)

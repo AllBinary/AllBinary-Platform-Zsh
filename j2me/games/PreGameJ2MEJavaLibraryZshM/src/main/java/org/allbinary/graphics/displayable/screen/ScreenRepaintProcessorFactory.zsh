@@ -71,7 +71,7 @@ ScreenRepaintProcessorFactory__new_0() {
     (( this )); return
 }
 functions -M ScreenRepaintProcessorFactory__new_0 0 0
-ScreenRepaintProcessorFactory__m_create_1__pO() {
+ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable() {
     local -i this=${1/#$jMIN/$jMINX} p_displayable=${2/#$jMIN/$jMINX}
     local -i l_displayable=0
     (( l_displayable = p_displayable ))
@@ -82,5 +82,5 @@ ScreenRepaintProcessorFactory__m_create_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ScreenRepaintProcessorFactory__m_create_1__pO 2 2
+functions -M ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable 2 2
 

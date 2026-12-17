@@ -71,29 +71,29 @@ PathGenerator__new_0() {
     (( this )); return
 }
 functions -M PathGenerator__new_0 0 0
-PathGenerator__m_init_2__pOI() {
+PathGenerator__m_init_2__pOI__xAny_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_totalPaths=${3/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_totalPaths=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
     (( l_totalPaths = p_totalPaths ))
     (( 0 )); return
 }
-functions -M PathGenerator__m_init_2__pOI 3 3
-PathGenerator__m_getInstanceNoCache_3__pOOI() {
+functions -M PathGenerator__m_init_2__pOI__xAny_int 3 3
+PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_pathFindingInfo=${3/#$jMIN/$jMINX} p_totalPaths=${4/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_pathFindingInfo=0 l_totalPaths=0 l_geographicMapCellPositionBasicArrayList=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
     (( l_pathFindingInfo = p_pathFindingInfo ))
     (( l_totalPaths = p_totalPaths ))
-    (( l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths) ))
+    (( l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_geographicMapCellPositionBasicArrayList )); return
     (( 0 )); return
 }
-functions -M PathGenerator__m_getInstanceNoCache_3__pOOI 4 4
-PathGenerator__m_createList_4__pOOOI() {
+functions -M PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int 4 4
+PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_geographicMapCellHistory=${3/#$jMIN/$jMINX} p_pathFindingInfo=${4/#$jMIN/$jMINX} p_totalPaths=${5/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_geographicMapCellHistory=0 l_pathFindingInfo=0 l_totalPaths=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -106,8 +106,8 @@ PathGenerator__m_createList_4__pOOOI() {
     fi
     (( 0 )); return
 }
-functions -M PathGenerator__m_createList_4__pOOOI 5 5
-PathGenerator__m_create_3__pOOI() {
+functions -M PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int 5 5
+PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_pathFindingInfo=${3/#$jMIN/$jMINX} p_totalPaths=${4/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_pathFindingInfo=0 l_totalPaths=0 l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_geographicPathFinderInterface=0 l_geographicMapCellPositionBasicArrayList=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -125,15 +125,15 @@ PathGenerator__m_create_3__pOOI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths) ))
+    (( l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_geographicMapCellPositionBasicArrayList )); return
     (( 0 )); return
 }
-functions -M PathGenerator__m_create_3__pOOI 4 4
-PathGenerator__m_createN_4__pOOIO() {
+functions -M PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int 4 4
+PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_pathFindingInfo=${3/#$jMIN/$jMINX} p_totalPaths=${4/#$jMIN/$jMINX} p_multipassState=${5/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_pathFindingInfo=0 l_totalPaths=0 l_multipassState=0 l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_geographicPathFinderInterface=0 l_geographicMapCellPositionBasicArrayList=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -152,15 +152,15 @@ PathGenerator__m_createN_4__pOOIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState) ))
+    (( l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_geographicMapCellPositionBasicArrayList )); return
     (( 0 )); return
 }
-functions -M PathGenerator__m_createN_4__pOOIO 5 5
-PathGenerator__m_isValid_2__pOO() {
+functions -M PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState 5 5
+PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory() {
     local -i this=${1/#$jMIN/$jMINX} p_pathList=${2/#$jMIN/$jMINX} p_geographicMapCellHistory=${3/#$jMIN/$jMINX}
     local -i l_pathList=0 l_geographicMapCellHistory=0
     (( l_pathList = p_pathList ))
@@ -171,5 +171,5 @@ PathGenerator__m_isValid_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M PathGenerator__m_isValid_2__pOO 3 3
+functions -M PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory 3 3
 

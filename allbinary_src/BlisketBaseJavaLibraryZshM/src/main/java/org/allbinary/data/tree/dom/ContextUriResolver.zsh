@@ -147,12 +147,12 @@ ContextUriResolver__m_resolve_2__pSS() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(ContextUriResolver__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_RESOLVE(ContextUriResolver__uget_uriResolverStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(ContextUriResolver__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_RESOLVE(ContextUriResolver__uget_uriResolverStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath)) )); return
+        (( StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath)) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_TransformerException))) )); then

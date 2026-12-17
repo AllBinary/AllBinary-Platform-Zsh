@@ -84,22 +84,22 @@ AffiliateUser__new_1() {
     (( this )); return
 }
 functions -M AffiliateUser__new_1 1 1
-AffiliateUser__m_validateSession_1__pO() {
+AffiliateUser__m_validateSession_1__pO__xWeblisketSessionInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_weblisketSession=${2/#$jMIN/$jMINX}
     local -i l_weblisketSession=0
     (( l_weblisketSession = p_weblisketSession ))
-    (( User__m_validateSession_1__hO(this, l_weblisketSession) ))
+    (( User__m_validateSession_1__hO__xWeblisketSessionInterface(this, l_weblisketSession) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_updateSession_1__hO(this, l_weblisketSession) ))
+    (( jm_updateSession_1__hO__xWeblisketSessionInterface(this, l_weblisketSession) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AffiliateUser__m_validateSession_1__pO 2 2
-AffiliateUser__m_updateSession_1__pO() {
+functions -M AffiliateUser__m_validateSession_1__pO__xWeblisketSessionInterface 2 2
+AffiliateUser__m_updateSession_1__pO__xWeblisketSessionInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_weblisketSession=${2/#$jMIN/$jMINX}
     local -i l_weblisketSession=0
     (( l_weblisketSession = p_weblisketSession ))
@@ -109,7 +109,7 @@ AffiliateUser__m_updateSession_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AffiliateUser__m_updateSession_1__pO 2 2
+functions -M AffiliateUser__m_updateSession_1__pO__xWeblisketSessionInterface 2 2
 AffiliateUser__m_isSessionValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_isValid_0(AffiliateUser__uget_affiliateSales(this)) )); return

@@ -57,7 +57,7 @@ DomDocumentFileHelper__s_createDocument_1__pO() {
     (( DomDocumentFileHelper__clinit() ))
     (( l_xmlFile = p_xmlFile ))
     while true; do
-        (( DomDocumentHelper__s_create_1__hU(AbFileInputStream__s_createFromAbFile_1__hO(l_xmlFile)) )); return
+        (( DomDocumentHelper__s_create_1__hU(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_xmlFile)) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -76,7 +76,7 @@ DomDocumentFileHelper__s_createDocument_1__pO() {
 functions -M DomDocumentFileHelper__s_createDocument_1__pO 1 1
 DomDocumentFileHelper__s_save_2__pOO() {
     local -i p_file=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_file=0 l_document=0 l_dataOutputStream=0 l_copyTransformerFactory=0 l_copyTransformer=0 l_domSource=0 l_streamResult=0 l_e=0 jsave_N70172=0
+    local -i l_file=0 l_document=0 l_dataOutputStream=0 l_copyTransformerFactory=0 l_copyTransformer=0 l_domSource=0 l_streamResult=0 l_e=0 jsave_N71470=0
     (( DomDocumentFileHelper__clinit() ))
     (( l_file = p_file ))
     (( l_document = p_document ))
@@ -104,7 +104,7 @@ DomDocumentFileHelper__s_save_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file) ))
+        (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -112,7 +112,7 @@ DomDocumentFileHelper__s_save_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult) ))
+        (( jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -130,14 +130,14 @@ DomDocumentFileHelper__s_save_2__pOO() {
             (( 0 )); return
         fi
     fi
-    (( jsave_N70172 = jexc ))
+    (( jsave_N71470 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N70172 ))
+        (( jexc = jsave_N71470 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

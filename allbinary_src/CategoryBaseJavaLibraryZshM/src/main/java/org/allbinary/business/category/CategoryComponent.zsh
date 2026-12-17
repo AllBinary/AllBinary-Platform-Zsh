@@ -77,13 +77,13 @@ CategoryComponent__m_getTransformInfoInterface_0() {
     (( 0 )); return
 }
 functions -M CategoryComponent__m_getTransformInfoInterface_0 1 1
-CategoryComponent__m_setTransformDocumentInterface_1__pO() {
+CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_viewDocumentInterface=${2/#$jMIN/$jMINX}
     local -i l_viewDocumentInterface=0
     (( l_viewDocumentInterface = p_viewDocumentInterface ))
     (( 0 )); return
 }
-functions -M CategoryComponent__m_setTransformDocumentInterface_1__pO 2 2
+functions -M CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface 2 2
 CategoryComponent__m_toXmlDoc_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_document=0
@@ -91,7 +91,7 @@ CategoryComponent__m_toXmlDoc_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(CategoryView__new_1(jm_getCategoryInterface_0(this)), l_document)) ))
+    (( jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(CategoryView__new_1(jm_getCategoryInterface_0(this)), l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

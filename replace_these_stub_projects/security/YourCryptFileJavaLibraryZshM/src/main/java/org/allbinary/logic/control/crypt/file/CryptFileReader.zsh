@@ -41,20 +41,20 @@ CryptFileReader__new_2() {
     (( this )); return
 }
 functions -M CryptFileReader__new_2 2 2
-CryptFileReader__m_get_1__pO() {
+CryptFileReader__m_get_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_fileAbPath=${2/#$jMIN/$jMINX}
     local -i l_fileAbPath=0
     (( l_fileAbPath = p_fileAbPath ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M CryptFileReader__m_get_1__pO 2 2
-CryptFileReader__m_getInputStream_1__pO() {
+functions -M CryptFileReader__m_get_1__pO__xAbPath 2 2
+CryptFileReader__m_getInputStream_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_fileAbPath=${2/#$jMIN/$jMINX}
     local -i l_fileAbPath=0
     (( l_fileAbPath = p_fileAbPath ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M CryptFileReader__m_getInputStream_1__pO 2 2
+functions -M CryptFileReader__m_getInputStream_1__pO__xAbPath 2 2
 

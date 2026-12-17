@@ -69,11 +69,11 @@ LogoValidation__init_1() {
     fi
     (( LogoValidation__initFields(this) ))
     (( LogoValidation__uset_isFile(this, 0) ))
-    (( LogoValidation__uset_logoAbPath(this, AbPath__new_2(jm_getNodeValue_0(DomSearchHelper__s_getNode_2__hSU(jgetf_IMAGEPATH(LogoData__s_getInstance_0()), jm_getChildNodes_0(l_node))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) ))
+    (( LogoValidation__uset_logoAbPath(this, AbPath__new_2(jm_getNodeValue_0(DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_IMAGEPATH(LogoData__s_getInstance_0()), jm_getChildNodes_0(l_node))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( LogoValidation__uset_logoFile(this, jm_getNodeValue_0(DomSearchHelper__s_getNode_2__hSU(jgetf_IMAGEFILENAME(LogoData__s_getInstance_0()), jm_getChildNodes_0(l_node)))) ))
+    (( LogoValidation__uset_logoFile(this, jm_getNodeValue_0(DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_IMAGEFILENAME(LogoData__s_getInstance_0()), jm_getChildNodes_0(l_node)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,7 +102,7 @@ LogoValidation__init_b_1() {
     fi
     (( LogoValidation__initFields(this) ))
     (( LogoValidation__uset_isFile(this, 1) ))
-    (( jm_getFormData_1__hO(this, l_hashMap) ))
+    (( jm_getFormData_1__hO__xHashMap(this, l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -121,7 +121,7 @@ LogoValidation__new_b_1() {
     (( this )); return
 }
 functions -M LogoValidation__new_b_1 1 1
-LogoValidation__m_getFormData_1__pO() {
+LogoValidation__m_getFormData_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_stringBuffer=0
     (( l_hashMap = p_hashMap ))
@@ -160,14 +160,14 @@ LogoValidation__m_getFormData_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_631308d52060724b))) ))
+        (( jm_putF_3__hSOS__xString_0_String(LogoValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_631308d52060724b))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M LogoValidation__m_getFormData_1__pO 2 2
+functions -M LogoValidation__m_getFormData_1__pO__xHashMap 2 2
 LogoValidation__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_valid=0 l_fileData=0 l_e=0
@@ -178,14 +178,14 @@ LogoValidation__m_isValid_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_str(jr_lit(jls_87d0ad889f1f052f)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(LogoValidation__uget_logUtil(this), jr_str(jr_lit(jls_87d0ad889f1f052f)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), jm_toString_0(LogoValidation__uget_logoAbPath(this)), 0, 512))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_98b8d82fd74e4592)), jm_toString_0(LogoValidation__uget_logoAbPath(this))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(LogoValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_98b8d82fd74e4592)), jm_toString_0(LogoValidation__uget_logoAbPath(this))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -194,7 +194,7 @@ LogoValidation__m_isValid_0() {
         fi
         if (( jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), LogoValidation__uget_logoFile(this), jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e31f66c589799e2c)), LogoValidation__uget_logoFile(this)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(LogoValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e31f66c589799e2c)), LogoValidation__uget_logoFile(this)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -207,7 +207,7 @@ LogoValidation__m_isValid_0() {
             fi
             if (( jt(jb((jt(jb((jm_getSize_0(LogoValidation__uget_logoFileItem(this)) > jgetf_MAXIMAGEFILESIZE(l_fileData)))) || jt(jb((jm_getSize_0(LogoValidation__uget_logoFileItem(this)) < jgetf_MINIMAGEFILESIZE(l_fileData))))))) )); then
                 if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                    (( jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_8c3822873d58a18b)), jr_strOfLong(jgetf_MINIMAGEFILESIZE(l_fileData))), jr_str(jr_lit(jls_a3eba53512e8d262))), jr_strOfLong(jgetf_MAXIMAGEFILESIZE(l_fileData))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this))) ))
+                    (( jm_putF_3__hSOS__xString_0_String(LogoValidation__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_8c3822873d58a18b)), jr_strOfLong(jgetf_MINIMAGEFILESIZE(l_fileData))), jr_str(jr_lit(jls_a3eba53512e8d262))), jr_strOfLong(jgetf_MAXIMAGEFILESIZE(l_fileData))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -216,7 +216,7 @@ LogoValidation__m_isValid_0() {
             fi
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_d8e57bd143b5d46f)), jr_strOf(l_valid)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(LogoValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_d8e57bd143b5d46f)), jr_strOf(l_valid)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -228,7 +228,7 @@ LogoValidation__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(LogoValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(LogoValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -260,7 +260,7 @@ LogoValidation__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(LogoValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(LogoValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -279,14 +279,14 @@ LogoValidation__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M LogoValidation__m_toValidationInfoDoc_0 1 1
-LogoValidation__m_toValidationInfoNode_1__pO() {
+LogoValidation__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M LogoValidation__m_toValidationInfoNode_1__pO 2 2
+functions -M LogoValidation__m_toValidationInfoNode_1__pO__xDocument 2 2
 LogoValidation__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringUtil=0 l_hashMap=0
@@ -325,7 +325,7 @@ LogoValidation__m_toHashMap_0() {
     (( 0 )); return
 }
 functions -M LogoValidation__m_toHashMap_0 1 1
-LogoValidation__m_toXmlNode_1__pO() {
+LogoValidation__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_hashMap=0
     (( l_document = p_document ))
@@ -333,10 +333,10 @@ LogoValidation__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(LogoData__s_getInstance_0()), l_hashMap) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(LogoData__s_getInstance_0()), l_hashMap) )); return
     (( 0 )); return
 }
-functions -M LogoValidation__m_toXmlNode_1__pO 2 2
+functions -M LogoValidation__m_toXmlNode_1__pO__xDocument 2 2
 LogoValidation__m_processLogoFile_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0
@@ -357,7 +357,7 @@ LogoValidation__m_processLogoFile_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_300b8babcd73e9a3))) ))
+        (( jm_putF_3__hSOS__xString_0_String(LogoValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_300b8babcd73e9a3))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -72,7 +72,7 @@ HighScoresPaintable__new_0() {
     (( this )); return
 }
 functions -M HighScoresPaintable__new_0 0 0
-HighScoresPaintable__m_updateMeasurement_1__pO() {
+HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -90,8 +90,8 @@ HighScoresPaintable__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HighScoresPaintable__m_updateMeasurement_1__pO 2 2
-HighScoresPaintable__m_onEvent_1__pO() {
+functions -M HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
+HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_colorChangeEvent=0
     (( l_eventObject = p_eventObject ))
@@ -102,12 +102,12 @@ HighScoresPaintable__m_onEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HighScoresPaintable__m_onEvent_1__pO 2 2
-HighScoresPaintable__m_paint_1__pO() {
+functions -M HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+HighScoresPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_width=0 l_height=0 l_heading=0 l_topScoresWidth=0 l_charHeight=0 l_columnTwoHeading=0 l_columnTwoHeadingWidth=0 l_index=0 l_largestSecondColumnWidth=0 l_list=0 l_size=0 l_vectorIndex=0 l_highScore=0 l_nextScoreWidth=0
     (( l_graphics = p_graphics ))
-    (( jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -203,27 +203,27 @@ HighScoresPaintable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HighScoresPaintable__m_paint_1__pO 2 2
-HighScoresPaintable__m_setBasicColorP_1__pO() {
+functions -M HighScoresPaintable__m_paint_1__pO__xGraphics 2 2
+HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
     (( HighScoresPaintable__uset_basicColor(this, l_basicColor) ))
     (( 0 )); return
 }
-functions -M HighScoresPaintable__m_setBasicColorP_1__pO 2 2
+functions -M HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor 2 2
 HighScoresPaintable__m_getBasicColorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( HighScoresPaintable__uget_basicColor(this) )); return
     (( 0 )); return
 }
 functions -M HighScoresPaintable__m_getBasicColorP_0 1 1
-HighScoresPaintable__m_setHighScores_1__pO() {
+HighScoresPaintable__m_setHighScores_1__pO__xHighScores() {
     local -i this=${1/#$jMIN/$jMINX} p_highScores=${2/#$jMIN/$jMINX}
     local -i l_highScores=0
     (( l_highScores = p_highScores ))
     (( HighScoresPaintable__uset_highScores(this, l_highScores) ))
     (( 0 )); return
 }
-functions -M HighScoresPaintable__m_setHighScores_1__pO 2 2
+functions -M HighScoresPaintable__m_setHighScores_1__pO__xHighScores 2 2
 

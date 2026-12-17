@@ -48,7 +48,7 @@ PlayerGameInputGameLayer__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(PlayerGameInputGameLayer__uget_logUtil(this), jr_str(jr_lit(jls_f7d2dad15b76dd0b)), this, jgetf_PAINT(l_canvasStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(PlayerGameInputGameLayer__uget_logUtil(this), jr_str(jr_lit(jls_f7d2dad15b76dd0b)), this, jgetf_PAINT(l_canvasStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -78,20 +78,20 @@ PlayerGameInputGameLayer__m_initInputProcessors_0() {
     (( 0 )); return
 }
 functions -M PlayerGameInputGameLayer__m_initInputProcessors_0 1 1
-PlayerGameInputGameLayer__m_processInput_1__pO() {
+PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_myManager=${2/#$jMIN/$jMINX}
     local -i l_myManager=0
     (( l_myManager = p_myManager ))
     (( 0 )); return
 }
-functions -M PlayerGameInputGameLayer__m_processInput_1__pO 2 2
-PlayerGameInputGameLayer__m_paint_1__pO() {
+functions -M PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager 2 2
+PlayerGameInputGameLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M PlayerGameInputGameLayer__m_paint_1__pO 2 2
+functions -M PlayerGameInputGameLayer__m_paint_1__pO__xGraphics 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_f7d2dad15b76dd0b=(68 97 110 103 101 114 32 68 97 110 103 101 114 32 68 97 110 103 101 114 58 32 83 104 111 117 108 100 32 78 111 116 32 66 101 32 67 97 108 108 101 100 32 69 120 99 101 112 116 32 70 111 114 32 84 101 115 116 105 110 103 32 73 110 112 117 116)
 

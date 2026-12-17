@@ -113,7 +113,7 @@ BaseImageAnimationFactory__m_getSequenceArray_0() {
     (( 0 )); return
 }
 functions -M BaseImageAnimationFactory__m_getSequenceArray_0 1 1
-BaseImageAnimationFactory__m_setInitialScale_1__pO() {
+BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
@@ -126,7 +126,7 @@ BaseImageAnimationFactory__m_setInitialScale_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BaseImageAnimationFactory__m_setInitialScale_1__pO 2 2
+functions -M BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2 2
 BaseImageAnimationFactory__m_getAnimationFactoryInitializationVisitorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this) )); return

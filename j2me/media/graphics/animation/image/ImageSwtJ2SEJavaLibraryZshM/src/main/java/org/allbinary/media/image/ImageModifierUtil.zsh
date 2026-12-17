@@ -83,16 +83,16 @@ ImageModifierUtil__s_getInstanceOrCreate_0() {
     (( 0 )); return
 }
 functions -M ImageModifierUtil__s_getInstanceOrCreate_0 0 0
-ImageModifierUtil__m_setBasicColorP_1__pO() {
+ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_setBasicColorP_1__pO 2 2
-ImageModifierUtil__m_setColor_4__pOOIO() {
+functions -M ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor 2 2
+ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_unusedOriginalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_imageIndex=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX}
-    local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_basicColor=0 l_newBufferedImage=0 l_swtImage=0 l_r=0 l_g=0 l_b=0 l_width=0 l_height=0 l_imageData=0 l_rx=0 l_gx=0 l_bx=0 l_index3=0 l_index=0 jfirst_N74799=0 l_index2=0 jfirst_N74807=0
+    local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_basicColor=0 l_newBufferedImage=0 l_swtImage=0 l_r=0 l_g=0 l_b=0 l_width=0 l_height=0 l_imageData=0 l_rx=0 l_gx=0 l_bx=0 l_index3=0 l_index=0 jfirst_N74832=0 l_index2=0 jfirst_N74840=0
     (( l_unusedOriginalImage = p_unusedOriginalImage ))
     (( l_image = p_image ))
     (( l_imageIndex = p_imageIndex ))
@@ -132,22 +132,22 @@ ImageModifierUtil__m_setColor_4__pOOIO() {
         (( l_bx = 0 ))
         (( l_index3 = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N74799 = 1 ))
+        (( jfirst_N74832 = 1 ))
         while true; do
-            if (( (!jfirst_N74799) )); then
+            if (( (!jfirst_N74832) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N74799 = 0 ))
+            (( jfirst_N74832 = 0 ))
             if (( (!jt(jb((l_index < l_width)))) )); then
                 break
             fi
             (( l_index2 = 0 ))
-            (( jfirst_N74807 = 1 ))
+            (( jfirst_N74840 = 1 ))
             while true; do
-                if (( (!jfirst_N74807) )); then
+                if (( (!jfirst_N74840) )); then
                     (( l_index2 = ji((l_index2 + 1)) ))
                 fi
-                (( jfirst_N74807 = 0 ))
+                (( jfirst_N74840 = 0 ))
                 if (( (!jt(jb((l_index2 < l_height)))) )); then
                     break
                 fi
@@ -189,17 +189,17 @@ ImageModifierUtil__m_setColor_4__pOOIO() {
     fi
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_setColor_4__pOOIO 5 5
-ImageModifierUtil__m_changeColor_4__pOOIO() {
+functions -M ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor 5 5
+ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_unusedOriginalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_imageIndex=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX}
-    local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_basicColor=0 l_openGLESImage=0 l_newBufferedImage=0 l_swtImage=0 l_MAX=0 l_r=0 l_g=0 l_b=0 l_rx=0 l_gx=0 l_bx=0 l_imageData=0 l_size=0 l_index=0 jfirst_N76794=0
+    local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_basicColor=0 l_openGLESImage=0 l_newBufferedImage=0 l_swtImage=0 l_MAX=0 l_r=0 l_g=0 l_b=0 l_rx=0 l_gx=0 l_bx=0 l_imageData=0 l_size=0 l_index=0 jfirst_N76827=0
     (( l_unusedOriginalImage = p_unusedOriginalImage ))
     (( l_image = p_image ))
     (( l_imageIndex = p_imageIndex ))
     (( l_basicColor = p_basicColor ))
     if (( jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) )); then
         if (( jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) )); then
-            (( l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image) ))
+            (( l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -250,12 +250,12 @@ ImageModifierUtil__m_changeColor_4__pOOIO() {
     if (( jt(jb((jgetf_depth(l_imageData) == 24))) )); then
         (( l_size = jr_alen(jgetf_data(l_imageData)) ))
         (( l_index = 0 ))
-        (( jfirst_N76794 = 1 ))
+        (( jfirst_N76827 = 1 ))
         while true; do
-            if (( (!jfirst_N76794) )); then
+            if (( (!jfirst_N76827) )); then
                 (( l_index = ji((l_index + 4)) ))
             fi
-            (( jfirst_N76794 = 0 ))
+            (( jfirst_N76827 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -293,8 +293,8 @@ ImageModifierUtil__m_changeColor_4__pOOIO() {
     fi
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_changeColor_4__pOOIO 5 5
-ImageModifierUtil__m_setAlpha_4__pOOII() {
+functions -M ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor 5 5
+ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_unusedOriginalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_imageIndex=${4/#$jMIN/$jMINX} p_alphaInt=${5/#$jMIN/$jMINX}
     local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_alphaInt=0 l_openGLESImage=0
     (( l_unusedOriginalImage = p_unusedOriginalImage ))
@@ -303,7 +303,7 @@ ImageModifierUtil__m_setAlpha_4__pOOII() {
     (( l_alphaInt = p_alphaInt ))
     if (( jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) )); then
         if (( jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) )); then
-            (( l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image) ))
+            (( l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -315,14 +315,14 @@ ImageModifierUtil__m_setAlpha_4__pOOII() {
             (( 0 )); return
         fi
     fi
-    (( jm_setAlphaSWT_2__hOI(this, l_image, l_alphaInt) ))
+    (( jm_setAlphaSWT_2__hOI__xImage_int(this, l_image, l_alphaInt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_setAlpha_4__pOOII 5 5
-ImageModifierUtil__m_setAlphaSWT_2__pOI() {
+functions -M ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int 5 5
+ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_alphaInt=${3/#$jMIN/$jMINX}
     local -i l_image=0 l_alphaInt=0 l_alpha=0 l_newBufferedImage=0 l_swtImage=0
     (( l_image = p_image ))
@@ -348,10 +348,10 @@ ImageModifierUtil__m_setAlphaSWT_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_setAlphaSWT_2__pOI 3 3
-ImageModifierUtil__m_getImageArray_1__pA() {
+functions -M ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int 3 3
+ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImageArray=${2/#$jMIN/$jMINX}
-    local -i l_originalImageArray=0 l_newImageArray=0 l_size=0 l_originalImage=0 l_index=0 jfirst_N78557=0 l_image=0 l_e=0 l_commonStrings=0
+    local -i l_originalImageArray=0 l_newImageArray=0 l_size=0 l_originalImage=0 l_index=0 jfirst_N78590=0 l_image=0 l_e=0 l_commonStrings=0
     (( l_originalImageArray = p_originalImageArray ))
     while true; do
         (( l_newImageArray = jr_newArray(jr_alen(l_originalImageArray)) ))
@@ -361,12 +361,12 @@ ImageModifierUtil__m_getImageArray_1__pA() {
         (( l_size = jr_alen(l_newImageArray) ))
         (( l_originalImage = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N78557 = 1 ))
+        (( jfirst_N78590 = 1 ))
         while true; do
-            if (( (!jfirst_N78557) )); then
+            if (( (!jfirst_N78590) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N78557 = 0 ))
+            (( jfirst_N78590 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -374,7 +374,7 @@ ImageModifierUtil__m_getImageArray_1__pA() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_image = jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage) ))
+            (( l_image = jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -396,7 +396,7 @@ ImageModifierUtil__m_getImageArray_1__pA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_69ec0a32d9bc4412)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_69ec0a32d9bc4412)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -407,8 +407,8 @@ ImageModifierUtil__m_getImageArray_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_getImageArray_1__pA 2 2
-ImageModifierUtil__m_handleImage_3__pAIO() {
+functions -M ImageModifierUtil__m_getImageArray_1__pA__xImageA 2 2
+ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image() {
     local -i this=${1/#$jMIN/$jMINX} p_imageArray=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX} p_image=${4/#$jMIN/$jMINX}
     local -i l_imageArray=0 l_index=0 l_image=0
     (( l_imageArray = p_imageArray ))
@@ -416,7 +416,7 @@ ImageModifierUtil__m_handleImage_3__pAIO() {
     (( l_image = p_image ))
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_handleImage_3__pAIO 4 4
+functions -M ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image 4 4
 ImageModifierUtil__m_reset_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

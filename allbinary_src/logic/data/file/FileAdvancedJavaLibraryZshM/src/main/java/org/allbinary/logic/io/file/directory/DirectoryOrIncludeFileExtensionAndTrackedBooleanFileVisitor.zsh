@@ -90,7 +90,7 @@ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2() {
     (( this )); return
 }
 functions -M DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2 2 2
-DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO() {
+DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0
     (( l_file = p_file ))
@@ -98,14 +98,14 @@ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO() {
         (( 1 )); return
     fi
     if (( jt(jb((jt(jb((DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this) == 0))) || jt(jb((jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this)) >= 0)))))) )); then
-        (( IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this, l_file) )); return
+        (( IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file) )); return
     else
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO 2 2
-DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS() {
+functions -M DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbFile 2 2
+DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_fileNameString=${3/#$jMIN/$jMINX}
     local -i l_file=0 l_fileNameString=0 l_filePath=0
     (( l_file = p_file ))
@@ -114,10 +114,10 @@ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS(this, l_file, l_fileNameString)) )); then
+    if (( jt(IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS__xAbFile_String(this, l_file, l_fileNameString)) )); then
         if (( jt(jnot((jb((jt(jb((jt(jm_contains_1__hS(l_filePath, jgetf_APPLICATION(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this)))) || jt(jm_contains_1__hS(l_filePath, jgetf_APP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))))))) || jt(jm_contains_1__hS(l_filePath, jgetf_HTML_TEMP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))))))))) )); then
             if (( jt(jnot((jb((jt(jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_WINDOWS(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this)))) || jt(jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_UNIX(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))))))))) )); then
-                if (( jt(jm_isTracked_1__hO(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this), l_file)) )); then
+                if (( jt(jm_isTracked_1__hO__xAbFile(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this), l_file)) )); then
                     (( 1 )); return
                 else
                     :
@@ -132,7 +132,7 @@ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS 3 3
+functions -M DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String 3 3
 DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main_1__pA() {
     local -i p_args=${1/#$jMIN/$jMINX}
     local -i l_args=0 l_commonFileStrings=0 l_list=0 l_filePath=0 l_result=0

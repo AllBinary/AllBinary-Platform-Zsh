@@ -64,14 +64,14 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_level=${2/#$jMIN/$jMINX}
     local -i l_level=0
     (( l_level = p_level ))
-    (( jm_initImageCache_2__hUI(this, ImageCacheFactory__s_getInstance_0(), l_level) ))
+    (( jm_initImageCache_2__hUI__x0_int(this, ImageCacheFactory__s_getInstance_0(), l_level) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI 2 2
-TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI() {
+TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int() {
     local -i this=${1/#$jMIN/$jMINX} p_imageCache=${2/#$jMIN/$jMINX} p_level=${3/#$jMIN/$jMINX}
     local -i l_imageCache=0 l_level=0
     (( l_imageCache = p_imageCache ))
@@ -85,7 +85,7 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
     fi
     (( 0 )); return
 }
-functions -M TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI 3 3
+functions -M TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int 3 3
 TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_level=${2/#$jMIN/$jMINX}
     local -i l_level=0 l_resourceLoadingLevelFactory=0

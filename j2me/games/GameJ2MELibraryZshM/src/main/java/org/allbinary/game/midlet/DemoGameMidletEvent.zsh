@@ -57,25 +57,25 @@ DemoGameMidletEvent__new_2() {
     (( this )); return
 }
 functions -M DemoGameMidletEvent__new_2 2 2
-DemoGameMidletEvent__m_init_1__pO() {
+DemoGameMidletEvent__m_init_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( jm_setSource_1__hO(this, l_anyType) ))
+    (( jm_setSource_1__hO__xAny(this, l_anyType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DemoGameMidletEvent__m_init_1__pO 2 2
-DemoGameMidletEvent__m_setDemoGameMidletState_1__pO() {
+functions -M DemoGameMidletEvent__m_init_1__pO__xAny 2 2
+DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState() {
     local -i this=${1/#$jMIN/$jMINX} p_demoGameMidletState=${2/#$jMIN/$jMINX}
     local -i l_demoGameMidletState=0
     (( l_demoGameMidletState = p_demoGameMidletState ))
     (( DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState) ))
     (( 0 )); return
 }
-functions -M DemoGameMidletEvent__m_setDemoGameMidletState_1__pO 2 2
+functions -M DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState 2 2
 DemoGameMidletEvent__m_getDemoGameMidletState_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( DemoGameMidletEvent__uget_demoGameMidletState(this) )); return

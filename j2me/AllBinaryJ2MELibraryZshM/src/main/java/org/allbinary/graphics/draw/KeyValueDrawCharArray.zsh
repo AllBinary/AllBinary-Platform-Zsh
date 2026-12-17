@@ -66,7 +66,7 @@ KeyValueDrawCharArray__new_2() {
     (( this )); return
 }
 functions -M KeyValueDrawCharArray__new_2 2 2
-KeyValueDrawCharArray__m_updateMeasurement_1__pO() {
+KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_labelWidth=0
     (( l_graphics = p_graphics ))
@@ -81,13 +81,13 @@ KeyValueDrawCharArray__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M KeyValueDrawCharArray__m_updateMeasurement_1__pO 2 2
-KeyValueDrawCharArray__m_paint_2__pOI() {
+functions -M KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics 2 2
+KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
     local -i l_graphics=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_y = p_y ))
-    (( jm_process_1__hO(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -95,14 +95,14 @@ KeyValueDrawCharArray__m_paint_2__pOI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawChars_6__hAIIIII(l_graphics, KeyValueDrawCharArray__uget_value(this), 0, KeyValueDrawCharArray__uget_len(this), KeyValueDrawCharArray__uget_valueX(this), l_y, 0) ))
+    (( jm_drawChars_6__hAIIIII__x0_int_int_int_int_int(l_graphics, KeyValueDrawCharArray__uget_value(this), 0, KeyValueDrawCharArray__uget_len(this), KeyValueDrawCharArray__uget_valueX(this), l_y, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M KeyValueDrawCharArray__m_paint_2__pOI 3 3
-KeyValueDrawCharArray__m_update_2__pAI() {
+functions -M KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int 3 3
+KeyValueDrawCharArray__m_update_2__pAI__xcharA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX} p_len=${3/#$jMIN/$jMINX}
     local -i l_value=0 l_len=0
     (( l_value = p_value ))
@@ -111,5 +111,5 @@ KeyValueDrawCharArray__m_update_2__pAI() {
     (( KeyValueDrawCharArray__uset_len(this, l_len) ))
     (( 0 )); return
 }
-functions -M KeyValueDrawCharArray__m_update_2__pAI 3 3
+functions -M KeyValueDrawCharArray__m_update_2__pAI__xcharA_int 3 3
 

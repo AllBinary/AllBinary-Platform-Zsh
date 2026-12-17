@@ -71,9 +71,9 @@ ImageJ2MEScaleUtil__new_0() {
     (( this )); return
 }
 functions -M ImageJ2MEScaleUtil__new_0 0 0
-ImageJ2MEScaleUtil__m_scaleArray_3__pAII() {
+ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_images=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
-    local -i l_images=0 l_width=0 l_height=0 l_scaledImages=0 l_index=0 jfirst_N71406=0
+    local -i l_images=0 l_width=0 l_height=0 l_scaledImages=0 l_index=0 jfirst_N71433=0
     (( l_images = p_images ))
     (( l_width = p_width ))
     (( l_height = p_height ))
@@ -82,13 +82,13 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII() {
         (( 0 )); return
     fi
     (( l_index = jr_alen(l_images) ))
-    (( jfirst_N71406 = 1 ))
+    (( jfirst_N71433 = 1 ))
     while true; do
-        (( jfirst_N71406 = 0 ))
+        (( jfirst_N71433 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( jr_aset(l_scaledImages, l_index, jm_scale_3__hOII(this, jr_aget(l_images, l_index), l_width, l_height)) ))
+        (( jr_aset(l_scaledImages, l_index, jm_scale_3__hOII__x0_int_int(this, jr_aget(l_images, l_index), l_width, l_height)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -99,19 +99,19 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII() {
     (( l_scaledImages )); return
     (( 0 )); return
 }
-functions -M ImageJ2MEScaleUtil__m_scaleArray_3__pAII 4 4
-ImageJ2MEScaleUtil__m_scale_3__pOII() {
+functions -M ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int 4 4
+ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
     local -i l_image=0 l_width=0 l_height=0 l_scaledImage=0
     (( l_image = p_image ))
     (( l_width = p_width ))
     (( l_height = p_height ))
-    (( l_scaledImage = jm_createImageWH_4__hOIIZ(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1) ))
+    (( l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageCopyUtil__s_getInstance_0(), l_image, l_width, l_height, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_scaledImage )); return
     (( 0 )); return
 }
-functions -M ImageJ2MEScaleUtil__m_scale_3__pOII 4 4
+functions -M ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int 4 4
 

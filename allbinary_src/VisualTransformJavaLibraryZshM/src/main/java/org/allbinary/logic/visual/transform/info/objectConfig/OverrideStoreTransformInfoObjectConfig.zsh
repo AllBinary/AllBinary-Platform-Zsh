@@ -116,16 +116,16 @@ OverrideStoreTransformInfoObjectConfig__new_4() {
     (( this )); return
 }
 functions -M OverrideStoreTransformInfoObjectConfig__new_4 4 4
-OverrideStoreTransformInfoObjectConfig__m_generate_1__pO() {
+OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_objectConfigDocument=${2/#$jMIN/$jMINX}
     local -i l_objectConfigDocument=0 l_newObjectConfigDocument=0
     (( l_objectConfigDocument = p_objectConfigDocument ))
-    (( l_newObjectConfigDocument = GenericStoreTransformInfoObjectConfig__m_generate_1__hO(this, l_objectConfigDocument) ))
+    (( l_newObjectConfigDocument = GenericStoreTransformInfoObjectConfig__m_generate_1__hO__xDocument(this, l_objectConfigDocument) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_newObjectConfigDocument )); return
     (( 0 )); return
 }
-functions -M OverrideStoreTransformInfoObjectConfig__m_generate_1__pO 2 2
+functions -M OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument 2 2
 

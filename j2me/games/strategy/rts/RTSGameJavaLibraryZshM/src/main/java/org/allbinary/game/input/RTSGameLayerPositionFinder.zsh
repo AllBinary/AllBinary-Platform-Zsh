@@ -71,12 +71,12 @@ RTSGameLayerPositionFinder__new_0() {
     (( this )); return
 }
 functions -M RTSGameLayerPositionFinder__new_0 0 0
-RTSGameLayerPositionFinder__m_getLayerInterface_1__pO() {
+RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
-    (( jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition) )); return
+    (( jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition) )); return
     (( 0 )); return
 }
-functions -M RTSGameLayerPositionFinder__m_getLayerInterface_1__pO 2 2
+functions -M RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition 2 2
 

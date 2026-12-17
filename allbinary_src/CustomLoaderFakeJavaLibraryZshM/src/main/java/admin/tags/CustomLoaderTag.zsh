@@ -84,7 +84,7 @@ CustomLoaderTag__m_setCustomLoaderWebappPath_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( URLGLOBALS__s_init_1__hO(l_urlGlobals) ))
+        (( URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -94,7 +94,7 @@ CustomLoaderTag__m_setCustomLoaderWebappPath_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CustomLoaderTag__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d153296739557ae0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CustomLoaderTag__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d153296739557ae0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -111,7 +111,7 @@ CustomLoaderTag__m_doStartTag_0() {
     local -i l_e=0
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(CustomLoaderTag__uget_logUtil(this), jgetf_START(CustomLoaderTag__uget_commonStrings(this)), this, jgetf_DO_START_TAG(CustomLoaderTag__uget_tagStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(CustomLoaderTag__uget_logUtil(this), jgetf_START(CustomLoaderTag__uget_commonStrings(this)), this, jgetf_DO_START_TAG(CustomLoaderTag__uget_tagStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi

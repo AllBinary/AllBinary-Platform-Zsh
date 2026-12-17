@@ -48,7 +48,7 @@ EmailServerConfiguration__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(EmailServerConfiguration__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(EmailServerConfiguration__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -85,20 +85,20 @@ EmailServerConfiguration__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(EmailServerConfiguration__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str(jr_lit(jls_a6c731f7b7f9fad4))) ))
+        (( jm_putF_3__hSOS__xString_0_String(EmailServerConfiguration__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str(jr_lit(jls_a6c731f7b7f9fad4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_setAccountName_1__hO(this, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_ACCOUNT())) ))
+    (( jm_setAccountName_1__hO__xString(this, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_ACCOUNT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPassword_1__hO(this, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_PASSWORD())) ))
+    (( jm_setPassword_1__hO__xString(this, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_PASSWORD())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSmtpServer_1__hO(this, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_SERVER())) ))
+    (( jm_setSmtpServer_1__hO__xString(this, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_SERVER())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -137,7 +137,7 @@ EmailServerConfiguration__init_3() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(EmailServerConfiguration__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str(jr_lit(jls_a6c731f7b7f9fad4))) ))
+        (( jm_putF_3__hSOS__xString_0_String(EmailServerConfiguration__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str(jr_lit(jls_a6c731f7b7f9fad4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -218,7 +218,7 @@ functions -M EmailServerConfiguration__m_setPassword_1__pS 2 2
 EmailServerConfiguration__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(EmailServerConfiguration__uget_logUtil(this), jm_toString_0(this), this, jr_str(jr_lit(jls_4c663edd686ed1ed))) ))
+        (( jm_putF_3__hSOS__xString_0_String(EmailServerConfiguration__uget_logUtil(this), jm_toString_0(this), this, jr_str(jr_lit(jls_4c663edd686ed1ed))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -42,11 +42,11 @@ ShippingAddressTag__init_0() {
         (( 0 )); return
     fi
     (( ShippingAddressTag__initFields(this) ))
-    (( jm_setTagHelperFactory_1__hO(this, ShippingAddressHelperFactory__new_0()) ))
+    (( jm_setTagHelperFactory_1__hO__xShippingAddressHelperFactory(this, ShippingAddressHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTagRequestHelperFactory_1__hO(this, ShippingAddressHelperFactory__new_0()) ))
+    (( jm_setTagRequestHelperFactory_1__hO__xShippingAddressHelperFactory(this, ShippingAddressHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ ShippingAddressTag__m_set_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -107,7 +107,7 @@ ShippingAddressTag__m_set_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_be15d4f28485e772)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ShippingAddressTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingAddressTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ShippingAddressTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingAddressTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -136,7 +136,7 @@ ShippingAddressTag__m_setToBillingAddress_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -155,7 +155,7 @@ ShippingAddressTag__m_setToBillingAddress_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_bddee6c3a462d9fe)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ShippingAddressTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingAddressTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4c41ca7c33040f32)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ShippingAddressTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingAddressTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4c41ca7c33040f32)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

@@ -69,24 +69,24 @@ LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0() {
     (( 0 )); return
 }
 functions -M LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0 1 1
-LayerInterfaceFactoryImageItem__m_paintXY_3__pOII() {
+LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_index=0 jfirst_N75991=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_index=0 jfirst_N76026=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y) ))
+    (( ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this)) ))
-    (( jfirst_N75991 = 1 ))
+    (( jfirst_N76026 = 1 ))
     while true; do
-        (( jfirst_N75991 = 0 ))
+        (( jfirst_N76026 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y) ))
+        (( jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -96,5 +96,5 @@ LayerInterfaceFactoryImageItem__m_paintXY_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M LayerInterfaceFactoryImageItem__m_paintXY_3__pOII 4 4
+functions -M LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

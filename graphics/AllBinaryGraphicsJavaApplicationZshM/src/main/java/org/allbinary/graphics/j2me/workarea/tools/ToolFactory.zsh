@@ -106,7 +106,7 @@ ToolFactory__m_setSelectedTool_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ToolFactory__uget_logUtil(this), jgetf_EXCEPTION(ToolFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f6f84a9c2bf5bda2)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ToolFactory__uget_logUtil(this), jgetf_EXCEPTION(ToolFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f6f84a9c2bf5bda2)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -128,7 +128,7 @@ ToolFactory__m_getSelectedToolFactory_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(ToolFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a64e10ea1382f76f)), jr_strOf(ToolFactory__uget_selectedTool(this))), this, jr_str(jr_lit(jls_58484a7cb90b24bb))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ToolFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a64e10ea1382f76f)), jr_strOf(ToolFactory__uget_selectedTool(this))), this, jr_str(jr_lit(jls_58484a7cb90b24bb))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

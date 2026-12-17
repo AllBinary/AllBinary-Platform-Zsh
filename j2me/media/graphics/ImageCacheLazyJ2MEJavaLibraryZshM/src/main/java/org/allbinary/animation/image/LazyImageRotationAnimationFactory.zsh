@@ -53,7 +53,7 @@ LazyImageRotationAnimationFactory__init_3() {
         (( 0 )); return
     fi
     if (( jt(jb((jgetf_animationBehaviorFactory(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this)) == AnimationBehaviorFactory__s_getInstance_0()))) )); then
-        (( ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
+        (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -89,14 +89,14 @@ LazyImageRotationAnimationFactory__m_getInstance_1__pI() {
     (( 0 )); return
 }
 functions -M LazyImageRotationAnimationFactory__m_getInstance_1__pI 2 2
-LazyImageRotationAnimationFactory__m_setInitialScale_1__pO() {
+LazyImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
     (( LazyImageRotationAnimationFactory__uset_scaleProperties(this, l_scaleProperties) ))
     (( 0 )); return
 }
-functions -M LazyImageRotationAnimationFactory__m_setInitialScale_1__pO 2 2
+functions -M LazyImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_1fe83860bc76887c=(85 115 105 110 103 32 100 101 102 97 117 108 116 32 65 110 105 109 97 116 105 111 110 66 101 104 97 118 105 111 114 70 97 99 116 111 114 121 32 119 105 116 104 32 73 110 100 101 120 101 100 65 110 105 109 97 116 105 111 110 70 97 99 116 111 114 121)
 

@@ -70,40 +70,40 @@ ImageUnifierProperties__m_getRows_0() {
     (( 0 )); return
 }
 functions -M ImageUnifierProperties__m_getRows_0 1 1
-ImageUnifierProperties__m_setRows_1__pO() {
+ImageUnifierProperties__m_setRows_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_rows=${2/#$jMIN/$jMINX}
     local -i l_rows=0
     (( l_rows = p_rows ))
     (( ImageUnifierProperties__uset_rows(this, l_rows) ))
     (( 0 )); return
 }
-functions -M ImageUnifierProperties__m_setRows_1__pO 2 2
+functions -M ImageUnifierProperties__m_setRows_1__pO__xInteger 2 2
 ImageUnifierProperties__m_getColumns_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageUnifierProperties__uget_columns(this) )); return
     (( 0 )); return
 }
 functions -M ImageUnifierProperties__m_getColumns_0 1 1
-ImageUnifierProperties__m_setColumns_1__pO() {
+ImageUnifierProperties__m_setColumns_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_columns=${2/#$jMIN/$jMINX}
     local -i l_columns=0
     (( l_columns = p_columns ))
     (( ImageUnifierProperties__uset_columns(this, l_columns) ))
     (( 0 )); return
 }
-functions -M ImageUnifierProperties__m_setColumns_1__pO 2 2
+functions -M ImageUnifierProperties__m_setColumns_1__pO__xInteger 2 2
 ImageUnifierProperties__m_getImageUnifierCell_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageUnifierProperties__uget_imageUnifierCell(this) )); return
     (( 0 )); return
 }
 functions -M ImageUnifierProperties__m_getImageUnifierCell_0 1 1
-ImageUnifierProperties__m_setImageUnifierCell_1__pO() {
+ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell() {
     local -i this=${1/#$jMIN/$jMINX} p_imageUnifierCell=${2/#$jMIN/$jMINX}
     local -i l_imageUnifierCell=0
     (( l_imageUnifierCell = p_imageUnifierCell ))
     (( ImageUnifierProperties__uset_imageUnifierCell(this, l_imageUnifierCell) ))
     (( 0 )); return
 }
-functions -M ImageUnifierProperties__m_setImageUnifierCell_1__pO 2 2
+functions -M ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell 2 2
 

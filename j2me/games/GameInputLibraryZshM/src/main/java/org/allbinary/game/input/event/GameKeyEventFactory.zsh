@@ -123,7 +123,7 @@ GameKeyEventFactory__m_init_0() {
             if (( (!jt(jb(((l_index2 = ((((l_index2 - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
                 break
             fi
-            (( jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2)) ))
+            (( jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII__x0_int_int(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -138,7 +138,7 @@ GameKeyEventFactory__m_init_0() {
     (( 0 )); return
 }
 functions -M GameKeyEventFactory__m_init_0 1 1
-GameKeyEventFactory__m_getInstanceForKey_2__pOI() {
+GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX} p_key=${3/#$jMIN/$jMINX}
     local -i l_anyType=0 l_key=0 l_gameKeyEvent=0
     (( l_anyType = p_anyType ))
@@ -150,8 +150,8 @@ GameKeyEventFactory__m_getInstanceForKey_2__pOI() {
     (( l_gameKeyEvent )); return
     (( 0 )); return
 }
-functions -M GameKeyEventFactory__m_getInstanceForKey_2__pOI 3 3
-GameKeyEventFactory__m_getInstanceForInput_2__pOO() {
+functions -M GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int 3 3
+GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX} p_input=${3/#$jMIN/$jMINX}
     local -i l_anyType=0 l_input=0 l_gameKeyEvent=0
     (( l_anyType = p_anyType ))
@@ -163,5 +163,5 @@ GameKeyEventFactory__m_getInstanceForInput_2__pOO() {
     (( l_gameKeyEvent )); return
     (( 0 )); return
 }
-functions -M GameKeyEventFactory__m_getInstanceForInput_2__pOO 3 3
+functions -M GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input 3 3
 

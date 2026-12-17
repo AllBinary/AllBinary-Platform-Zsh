@@ -96,18 +96,28 @@ XmlDocumentHelper__m_init_2__pIZ() {
 functions -M XmlDocumentHelper__m_init_2__pIZ 3 3
 XmlDocumentHelper__m_createTransformer_2__pIZ() {
     local -i this=${1/#$jMIN/$jMINX} p_indent=${2/#$jMIN/$jMINX} p_ignoreDeclaration=${3/#$jMIN/$jMINX}
-    local -i l_indent=0 l_ignoreDeclaration=0 l_booleanFactory=0 l_transformerFactory=0 l_transformer=0
+    local -i l_indent=0 l_ignoreDeclaration=0 l_booleanFactory=0 l_transformerFactory=0 l_e=0 l_transformer=0
     (( l_indent = p_indent ))
     (( l_ignoreDeclaration = p_ignoreDeclaration ))
     (( l_booleanFactory = BooleanFactory__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_transformerFactory = TransformerFactory__s_newInstance_0() ))
+    (( l_transformerFactory = jm_newTransformerFactory_0(XslHelper__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAttribute_2__hSI(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this), l_indent) ))
+    while true; do
+        (( jm_setAttribute_2__hSI(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this), l_indent) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        break
+    done
+    if (( ((jexc != 0) && (jr_catch(jcid_IllegalArgumentException))) )); then
+        (( l_e = jexc ))
+        (( jexc = 0 ))
+    fi
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,7 +125,7 @@ XmlDocumentHelper__m_createTransformer_2__pIZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setOutputProperty_2__hUS(l_transformer, OutputKeys__sget_ENCODING(), jgetf_UTF_8(CharacterSetData__s_getInstance_0())) ))
+    (( jm_setOutputProperty_2__hUS__x0_String(l_transformer, OutputKeys__sget_ENCODING(), jgetf_UTF_8(CharacterSetData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -146,11 +156,11 @@ XmlDocumentHelper__m_format_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_xmlString=${2/#$jMIN/$jMINX}
     local -i l_xmlString=0
     (( l_xmlString = p_xmlString ))
-    (( jm_formatWithTransformer_2__hSO(this, l_xmlString, jm_createTransformer_0(this)) )); return
+    (( jm_formatWithTransformer_2__hSO__xString_0(this, l_xmlString, jm_createTransformer_0(this)) )); return
     (( 0 )); return
 }
 functions -M XmlDocumentHelper__m_format_1__pS 2 2
-XmlDocumentHelper__m_formatWithTransformer_2__pSO() {
+XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer() {
     local -i this=${1/#$jMIN/$jMINX} p_xmlString=${2/#$jMIN/$jMINX} p_transformer=${3/#$jMIN/$jMINX}
     local -i l_xmlString=0 l_transformer=0 l_src=0 l_document=0 l_out=0
     (( l_xmlString = p_xmlString ))
@@ -159,22 +169,22 @@ XmlDocumentHelper__m_formatWithTransformer_2__pSO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_document = jm_parse_1__hO(jm_newDocumentBuilder_0(DocumentBuilderFactory__s_newInstance_0()), l_src) ))
+    (( l_document = jm_parse_1__hO__xInputSource(jm_newDocumentBuilder_0(DocumentBuilderFactory__s_newInstance_0()), l_src) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_out = StringWriter__new_0() ))
+    (( l_out = IoStringWriter__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_transform_2__hOO(l_transformer, DOMSource__new_1(l_document), StreamResult__new_1(l_out)) ))
+    (( jm_transform_2__hOO__xDOMSource_StreamResult(l_transformer, DOMSource__new_1(l_document), StreamResult__new_1(l_out)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( jm_toString_0(l_out) )); return
     (( 0 )); return
 }
-functions -M XmlDocumentHelper__m_formatWithTransformer_2__pSO 3 3
+functions -M XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer 3 3
 XmlDocumentHelper__s_toString_1__pO() {
     local -i p_document=${1/#$jMIN/$jMINX}
     local -i l_document=0 l_domSource=0 l_byteArrayOutputStream=0 l_streamResult=0 l_copyTransformerFactory=0 l_copyTransformer=0 l_e=0
@@ -193,7 +203,7 @@ XmlDocumentHelper__s_toString_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_copyTransformerFactory = TransformerFactory__s_newInstance_0() ))
+        (( l_copyTransformerFactory = jm_newTransformerFactory_0(XslHelper__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -201,7 +211,7 @@ XmlDocumentHelper__s_toString_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult) ))
+        (( jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -83,38 +83,38 @@ DropCellPositionHistory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M DropCellPositionHistory__s_getInstance_0 0 0
-DropCellPositionHistory__m_add_2__pOO() {
+DropCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_cellPosition=${2/#$jMIN/$jMINX} p_layerInterface=${3/#$jMIN/$jMINX}
     local -i l_cellPosition=0 l_layerInterface=0
     (( l_cellPosition = p_cellPosition ))
     (( l_layerInterface = p_layerInterface ))
-    (( jm_add_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition) ))
+    (( jm_add_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface) ))
+    (( jm_add_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DropCellPositionHistory__m_add_2__pOO 3 3
-DropCellPositionHistory__m_addAll_2__pOO() {
+functions -M DropCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer 3 3
+DropCellPositionHistory__m_addAll_2__pOO__xBasicArrayList_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_layerInterface=${3/#$jMIN/$jMINX}
-    local -i l_list=0 l_layerInterface=0 l_index=0 jfirst_N69148=0
+    local -i l_list=0 l_layerInterface=0 l_index=0 jfirst_N69163=0
     (( l_list = p_list ))
     (( l_layerInterface = p_layerInterface ))
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
-    (( jfirst_N69148 = 1 ))
+    (( jfirst_N69163 = 1 ))
     while true; do
-        if (( (!jfirst_N69148) )); then
+        if (( (!jfirst_N69163) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N69148 = 0 ))
+        (( jfirst_N69163 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        (( jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface) ))
+        (( jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -124,12 +124,12 @@ DropCellPositionHistory__m_addAll_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M DropCellPositionHistory__m_addAll_2__pOO 3 3
-DropCellPositionHistory__m_remove_1__pO() {
+functions -M DropCellPositionHistory__m_addAll_2__pOO__xBasicArrayList_AllBinaryLayer 3 3
+DropCellPositionHistory__m_remove_1__pO__xCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_cellPosition=${2/#$jMIN/$jMINX}
     local -i l_cellPosition=0 l_index=0
     (( l_cellPosition = p_cellPosition ))
-    (( l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition) ))
+    (( l_index = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -145,14 +145,14 @@ DropCellPositionHistory__m_remove_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M DropCellPositionHistory__m_remove_1__pO 2 2
-DropCellPositionHistory__m_removeAll_1__pO() {
+functions -M DropCellPositionHistory__m_remove_1__pO__xCellPosition 2 2
+DropCellPositionHistory__m_removeAll_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0 l_index=0
     (( l_layerInterface = p_layerInterface ))
     (( l_index = 0 ))
     while (( jt(jb((l_index != ((-1))))) )); do
-        (( l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface) ))
+        (( l_index = jm_indexOf_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -172,7 +172,7 @@ DropCellPositionHistory__m_removeAll_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M DropCellPositionHistory__m_removeAll_1__pO 2 2
+functions -M DropCellPositionHistory__m_removeAll_1__pO__xAllBinaryLayer 2 2
 DropCellPositionHistory__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_clear_0(DropCellPositionHistory__uget_positionList(this)) ))
@@ -186,29 +186,29 @@ DropCellPositionHistory__m_clear_0() {
     (( 0 )); return
 }
 functions -M DropCellPositionHistory__m_clear_0 1 1
-DropCellPositionHistory__m_isCellPositionWithDrop_1__pO() {
+DropCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_cellPosition=${2/#$jMIN/$jMINX}
     local -i l_cellPosition=0
     (( l_cellPosition = p_cellPosition ))
-    (( jm_contains_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition) )); return
+    (( jm_contains_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition) )); return
     (( 0 )); return
 }
-functions -M DropCellPositionHistory__m_isCellPositionWithDrop_1__pO 2 2
-DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO() {
+functions -M DropCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition 2 2
+DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_index=0 jfirst_N69994=0
+    local -i l_list=0 l_index=0 jfirst_N70009=0
     (( l_list = p_list ))
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
-    (( jfirst_N69994 = 1 ))
+    (( jfirst_N70009 = 1 ))
     while true; do
-        if (( (!jfirst_N69994) )); then
+        if (( (!jfirst_N70009) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N69994 = 0 ))
+        (( jfirst_N70009 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        if (( jt(jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index))) )); then
+        if (( jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index))) )); then
             (( 1 )); return
         fi
     done
@@ -218,19 +218,19 @@ DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO 2 2
-DropCellPositionHistory__m_getCellPositionWithDrop_1__pO() {
+functions -M DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList 2 2
+DropCellPositionHistory__m_getCellPositionWithDrop_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_cellPosition=0 l_index=0 jfirst_N70245=0
+    local -i l_list=0 l_cellPosition=0 l_index=0 jfirst_N70260=0
     (( l_list = p_list ))
     (( l_cellPosition = 0 ))
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
-    (( jfirst_N70245 = 1 ))
+    (( jfirst_N70260 = 1 ))
     while true; do
-        if (( (!jfirst_N70245) )); then
+        if (( (!jfirst_N70260) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N70245 = 0 ))
+        (( jfirst_N70260 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -238,7 +238,7 @@ DropCellPositionHistory__m_getCellPositionWithDrop_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isCellPositionWithDrop_1__hO(this, l_cellPosition)) )); then
+        if (( jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, l_cellPosition)) )); then
             (( l_cellPosition )); return
         fi
     done
@@ -248,12 +248,12 @@ DropCellPositionHistory__m_getCellPositionWithDrop_1__pO() {
     (( jgetf_NONE(DropCellPositionHistory__uget_cellPositionFactory(this)) )); return
     (( 0 )); return
 }
-functions -M DropCellPositionHistory__m_getCellPositionWithDrop_1__pO 2 2
-DropCellPositionHistory__m_getLayerInterface_1__pO() {
+functions -M DropCellPositionHistory__m_getCellPositionWithDrop_1__pO__xBasicArrayList 2 2
+DropCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_cellPosition=${2/#$jMIN/$jMINX}
     local -i l_cellPosition=0 l_index=0
     (( l_cellPosition = p_cellPosition ))
-    (( l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition) ))
+    (( l_index = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -264,5 +264,5 @@ DropCellPositionHistory__m_getLayerInterface_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M DropCellPositionHistory__m_getLayerInterface_1__pO 2 2
+functions -M DropCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition 2 2
 

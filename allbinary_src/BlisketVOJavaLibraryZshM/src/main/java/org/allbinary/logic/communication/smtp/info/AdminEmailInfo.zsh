@@ -50,7 +50,7 @@ AdminEmailInfo__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(AdminEmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(AdminEmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -89,7 +89,7 @@ AdminEmailInfo__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setEmailServerConfigurationInterface_1__hO(this, l_emailServerConfigurationInterface) ))
+    (( jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this, l_emailServerConfigurationInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

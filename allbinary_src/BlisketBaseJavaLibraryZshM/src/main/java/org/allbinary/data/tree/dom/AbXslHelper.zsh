@@ -70,7 +70,7 @@ AbXslHelper__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AbXslHelper__s_getInstance_0 0 0
-AbXslHelper__m_translate_2__pOO() {
+AbXslHelper__m_translate_2__pOO__xAbFile_AbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_xslFile=${2/#$jMIN/$jMINX} p_xmlFile=${3/#$jMIN/$jMINX}
     local -i l_xslFile=0 l_xmlFile=0
     (( l_xslFile = p_xslFile ))
@@ -78,8 +78,8 @@ AbXslHelper__m_translate_2__pOO() {
     (( jm_translate_2__hSS(this, jm_getAbsolutePath_0(l_xslFile), jm_getAbsolutePath_0(l_xmlFile)) )); return
     (( 0 )); return
 }
-functions -M AbXslHelper__m_translate_2__pOO 3 3
-AbXslHelper__m_translate_2__pOO() {
+functions -M AbXslHelper__m_translate_2__pOO__xAbFile_AbFile 3 3
+AbXslHelper__m_translate_2__pOO__xAbPath_AbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_xslPath=${2/#$jMIN/$jMINX} p_xmlPath=${3/#$jMIN/$jMINX}
     local -i l_xslPath=0 l_xmlPath=0
     (( l_xslPath = p_xslPath ))
@@ -87,7 +87,7 @@ AbXslHelper__m_translate_2__pOO() {
     (( jm_translate_2__hSS(this, jm_getPath_0(l_xslPath), jm_getPath_0(l_xmlPath)) )); return
     (( 0 )); return
 }
-functions -M AbXslHelper__m_translate_2__pOO 3 3
+functions -M AbXslHelper__m_translate_2__pOO__xAbPath_AbPath 3 3
 AbXslHelper__m_translate_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_xsltFilePath=${2/#$jMIN/$jMINX} p_xmlFilePath=${3/#$jMIN/$jMINX}
     local -i l_xsltFilePath=0 l_xmlFilePath=0 l_outputStream=0 l_e=0
@@ -98,7 +98,7 @@ AbXslHelper__m_translate_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toString_0(jm_translate_3__hOOO(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream))) )); return
+        (( jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream))) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

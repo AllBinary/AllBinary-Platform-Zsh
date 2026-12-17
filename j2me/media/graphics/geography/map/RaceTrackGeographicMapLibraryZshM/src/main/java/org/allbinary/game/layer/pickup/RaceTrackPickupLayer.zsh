@@ -70,7 +70,7 @@ RaceTrackPickupLayer__new_0() {
     (( this )); return
 }
 functions -M RaceTrackPickupLayer__new_0 0 0
-RaceTrackPickupLayer__m_setTiledLayer_1__pO() {
+RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_tiledLayer=${2/#$jMIN/$jMINX}
     local -i l_tiledLayer=0 l_viewPosition=0
     (( l_tiledLayer = p_tiledLayer ))
@@ -78,17 +78,17 @@ RaceTrackPickupLayer__m_setTiledLayer_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer) ))
+    (( jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition, l_tiledLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListener_1__hO(RaceTrackPickupLayer__uget_viewPositionEventHandler(this), this) ))
+    (( jm_addListener_1__hO__xAllBinaryLayer(RaceTrackPickupLayer__uget_viewPositionEventHandler(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RaceTrackPickupLayer__m_setTiledLayer_1__pO 2 2
+functions -M RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer 2 2
 RaceTrackPickupLayer__m_setDestroyed_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_destroyed=${2/#$jMIN/$jMINX}
     local -i l_destroyed=0

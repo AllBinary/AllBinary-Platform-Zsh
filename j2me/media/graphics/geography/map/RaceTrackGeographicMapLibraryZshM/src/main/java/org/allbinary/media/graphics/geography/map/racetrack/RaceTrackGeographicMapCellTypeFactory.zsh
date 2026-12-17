@@ -115,7 +115,7 @@ RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0() {
     (( 0 )); return
 }
 functions -M RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0 1 1
-RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO() {
+RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType() {
     local -i this=${1/#$jMIN/$jMINX} p_cellType=${2/#$jMIN/$jMINX}
     local -i l_cellType=0
     (( l_cellType = p_cellType ))
@@ -125,5 +125,5 @@ RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO 2 2
+functions -M RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType 2 2
 

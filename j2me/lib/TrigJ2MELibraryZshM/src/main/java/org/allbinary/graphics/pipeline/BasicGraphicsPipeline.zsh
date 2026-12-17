@@ -60,14 +60,14 @@ BasicGraphicsPipeline__new_1() {
     (( this )); return
 }
 functions -M BasicGraphicsPipeline__new_1 1 1
-BasicGraphicsPipeline__m_setInitMatrix_1__pO() {
+BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX}
     local -i l_points=0
     (( l_points = p_points ))
     (( BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points) ))
     (( 0 )); return
 }
-functions -M BasicGraphicsPipeline__m_setInitMatrix_1__pO 2 2
+functions -M BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList 2 2
 BasicGraphicsPipeline__m_createMatrix_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -111,7 +111,7 @@ BasicGraphicsPipeline__m_translate_2__pII() {
                 break
             fi
         else
-            (( jm_add_1__hO(l_newBasicArrayList, l_secondPoint) ))
+            (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -124,7 +124,7 @@ BasicGraphicsPipeline__m_translate_2__pII() {
     (( 0 )); return
 }
 functions -M BasicGraphicsPipeline__m_translate_2__pII 3 3
-BasicGraphicsPipeline__m_rotateToAngle_1__pO() {
+BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
     (( l_angle = p_angle ))
@@ -134,7 +134,7 @@ BasicGraphicsPipeline__m_rotateToAngle_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicGraphicsPipeline__m_rotateToAngle_1__pO 2 2
+functions -M BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle 2 2
 BasicGraphicsPipeline__m_rotate_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0 l_newBasicArrayList=0 l_secondPoint=0 l_y=0 l_secondX=0 l_secondY=0 l_point=0 l_pointFactory=0 l_size=0 l_sin=0 l_cos=0 l_index=0 jfirst_N68031=0
@@ -197,12 +197,12 @@ BasicGraphicsPipeline__m_rotate_1__pI() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO(l_newBasicArrayList, l_point) ))
+            (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jm_add_1__hO(l_newBasicArrayList, l_secondPoint) ))
+            (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -266,12 +266,12 @@ BasicGraphicsPipeline__m_mirror_1__pI() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO(l_newBasicArrayList, l_point) ))
+            (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jm_add_1__hO(l_newBasicArrayList, l_secondPoint) ))
+            (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint) ))
             if (( (jexc != 0) )); then
                 break
             fi

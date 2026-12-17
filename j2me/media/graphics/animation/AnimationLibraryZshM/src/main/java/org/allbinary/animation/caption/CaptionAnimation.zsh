@@ -71,39 +71,39 @@ CaptionAnimation__m_nextFrame_0() {
     (( 0 )); return
 }
 functions -M CaptionAnimation__m_nextFrame_0 1 1
-CaptionAnimation__m_paintXY_3__pOII() {
+CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_paintXY_3__hOII(CaptionAnimation__uget_animationInterface(this), l_graphics, ji((l_x + CaptionAnimation__uget_captionDx(this))), ji((l_y + CaptionAnimation__uget_captionDy(this)))) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimation__uget_animationInterface(this), l_graphics, ji((l_x + CaptionAnimation__uget_captionDx(this))), ji((l_y + CaptionAnimation__uget_captionDy(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOII(CaptionAnimation__uget_overlayAnimationInterface(this), l_graphics, ji((ji((l_x + CaptionAnimation__uget_captionDx(this))) + CaptionAnimation__uget_dx(this))), ji((ji((l_y + CaptionAnimation__uget_captionDy(this))) + CaptionAnimation__uget_dy(this)))) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimation__uget_overlayAnimationInterface(this), l_graphics, ji((ji((l_x + CaptionAnimation__uget_captionDx(this))) + CaptionAnimation__uget_dx(this))), ji((ji((l_y + CaptionAnimation__uget_captionDy(this))) + CaptionAnimation__uget_dy(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CaptionAnimation__m_paintXY_3__pOII 4 4
-CaptionAnimation__m_paintThreedXYZ_4__pOIII() {
+functions -M CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
+CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_z=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_z = p_z ))
-    (( jm_paintThreedXYZ_4__hOIII(CaptionAnimation__uget_animationInterface(this), l_graphics, ji((l_x + CaptionAnimation__uget_captionDx(this))), ji((l_y + CaptionAnimation__uget_captionDy(this))), l_z) ))
+    (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionAnimation__uget_animationInterface(this), l_graphics, ji((l_x + CaptionAnimation__uget_captionDx(this))), ji((l_y + CaptionAnimation__uget_captionDy(this))), l_z) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintThreedXYZ_4__hOIII(CaptionAnimation__uget_overlayAnimationInterface(this), l_graphics, ji((ji((l_x + CaptionAnimation__uget_captionDx(this))) + CaptionAnimation__uget_dx(this))), ji((ji((l_y + CaptionAnimation__uget_captionDy(this))) + CaptionAnimation__uget_dy(this))), l_z) ))
+    (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionAnimation__uget_overlayAnimationInterface(this), l_graphics, ji((ji((l_x + CaptionAnimation__uget_captionDx(this))) + CaptionAnimation__uget_dx(this))), ji((ji((l_y + CaptionAnimation__uget_captionDy(this))) + CaptionAnimation__uget_dy(this))), l_z) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CaptionAnimation__m_paintThreedXYZ_4__pOIII 5 5
+functions -M CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5 5
 

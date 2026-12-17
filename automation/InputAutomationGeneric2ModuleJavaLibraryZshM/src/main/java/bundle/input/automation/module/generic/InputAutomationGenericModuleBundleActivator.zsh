@@ -62,7 +62,7 @@ InputAutomationGenericModuleBundleActivator__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setServiceFactory_1__hO(this, l_inputAutomationGenericModuleServiceFactory) ))
+    (( jm_setServiceFactory_1__hO__xInputAutomationGenericModuleServiceFactory(this, l_inputAutomationGenericModuleServiceFactory) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

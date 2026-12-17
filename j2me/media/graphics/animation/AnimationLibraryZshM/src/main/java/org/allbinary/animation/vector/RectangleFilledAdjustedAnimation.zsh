@@ -46,7 +46,7 @@ RectangleFilledAdjustedAnimation__init_5() {
     (( RectangleFilledAdjustedAnimation__initFields(this) ))
     (( RectangleFilledAdjustedAnimation__uset_offsetX(this, l_offsetX) ))
     (( RectangleFilledAdjustedAnimation__uset_offsetY(this, l_offsetY) ))
-    (( jm_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -70,23 +70,23 @@ RectangleFilledAdjustedAnimation__m_nextFrame_0() {
     (( 0 )); return
 }
 functions -M RectangleFilledAdjustedAnimation__m_nextFrame_0 1 1
-RectangleFilledAdjustedAnimation__m_paintXY_3__pOII() {
+RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setBasicColorP3_3__hOOI(RectangleFilledAdjustedAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
+    (( jm_setBasicColorP3_3__hOOI__xGraphics_0_int(RectangleFilledAdjustedAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this))), ji((l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this)))) ))
+    (( RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this))), ji((l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RectangleFilledAdjustedAnimation__m_paintXY_3__pOII 4 4
+functions -M RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 RectangleFilledAdjustedAnimation__m_setOffsetX_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_offsetX=${2/#$jMIN/$jMINX}
     local -i l_offsetX=0
@@ -109,15 +109,15 @@ RectangleFilledAdjustedAnimation__m_getBasicColorP_0() {
     (( 0 )); return
 }
 functions -M RectangleFilledAdjustedAnimation__m_getBasicColorP_0 1 1
-RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO() {
+RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
-    (( RectangleFilledAnimation__m_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO 2 2
+functions -M RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor 2 2
 

@@ -70,7 +70,7 @@ ItemIndexDx__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ItemIndexDx__s_getInstance_0 0 0
-ItemIndexDx__m_getDx_4__pIOII() {
+ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX} p_dx=${4/#$jMIN/$jMINX} p_dy=${5/#$jMIN/$jMINX}
     local -i l_index=0 l_item=0 l_dx=0 l_dy=0
     (( l_index = p_index ))
@@ -80,5 +80,5 @@ ItemIndexDx__m_getDx_4__pIOII() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ItemIndexDx__m_getDx_4__pIOII 5 5
+functions -M ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int 5 5
 

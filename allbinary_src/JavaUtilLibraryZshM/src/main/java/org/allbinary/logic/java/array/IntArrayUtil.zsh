@@ -51,7 +51,7 @@ IntArrayUtil__new_0() {
     (( this )); return
 }
 functions -M IntArrayUtil__new_0 0 0
-IntArrayUtil__s_toString_1__pA() {
+IntArrayUtil__s_toString_1__pA__xintA() {
     local -i p_array=${1/#$jMIN/$jMINX}
     local -i l_array=0 l_stringBuffer=0 l_index=0 jfirst_N66099=0
     (( IntArrayUtil__clinit() ))
@@ -87,8 +87,8 @@ IntArrayUtil__s_toString_1__pA() {
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
 }
-functions -M IntArrayUtil__s_toString_1__pA 1 1
-IntArrayUtil__s_toString_1__pA() {
+functions -M IntArrayUtil__s_toString_1__pA__xintA 1 1
+IntArrayUtil__s_toString_1__pA__xintAA() {
     local -i p_array=${1/#$jMIN/$jMINX}
     local -i l_array=0 l_stringBuffer=0 l_index=0 jfirst_N66405=0 l_index2=0 jfirst_N66440=0
     (( IntArrayUtil__clinit() ))
@@ -152,8 +152,8 @@ IntArrayUtil__s_toString_1__pA() {
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
 }
-functions -M IntArrayUtil__s_toString_1__pA 1 1
-IntArrayUtil__s_toString_1__pA() {
+functions -M IntArrayUtil__s_toString_1__pA__xintAA 1 1
+IntArrayUtil__s_toString_1__pA__xintAAA() {
     local -i p_array=${1/#$jMIN/$jMINX}
     local -i l_array=0 l_stringBuffer=0 l_index=0 jfirst_N66973=0 l_index2=0 jfirst_N67008=0 l_index3=0 jfirst_N67043=0
     (( IntArrayUtil__clinit() ))
@@ -245,7 +245,7 @@ IntArrayUtil__s_toString_1__pA() {
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
 }
-functions -M IntArrayUtil__s_toString_1__pA 1 1
+functions -M IntArrayUtil__s_toString_1__pA__xintAAA 1 1
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_7e5b7db3e0de85a2=(44 32)
 typeset -ga jls_c0dbca29cc1164c4=(123)

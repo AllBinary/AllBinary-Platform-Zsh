@@ -64,7 +64,7 @@ NullRecordComparator__new_0() {
     (( this )); return
 }
 functions -M NullRecordComparator__new_0 0 0
-NullRecordComparator__m_compare_2__pAA() {
+NullRecordComparator__m_compare_2__pAA__xbyteA_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_rec1=${2/#$jMIN/$jMINX} p_rec2=${3/#$jMIN/$jMINX}
     local -i l_rec1=0 l_rec2=0
     (( l_rec1 = p_rec1 ))
@@ -72,5 +72,5 @@ NullRecordComparator__m_compare_2__pAA() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M NullRecordComparator__m_compare_2__pAA 3 3
+functions -M NullRecordComparator__m_compare_2__pAA__xbyteA_byteA 3 3
 

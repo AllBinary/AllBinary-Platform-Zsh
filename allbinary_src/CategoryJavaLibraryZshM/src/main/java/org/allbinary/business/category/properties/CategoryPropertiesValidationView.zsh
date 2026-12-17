@@ -84,7 +84,7 @@ CategoryPropertiesValidationView__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CategoryPropertiesValidationView__uget_logUtil(this), jr_str(jr_lit(jls_199b05cf1afe0de7)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CategoryPropertiesValidationView__uget_logUtil(this), jr_str(jr_lit(jls_199b05cf1afe0de7)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -103,14 +103,14 @@ CategoryPropertiesValidationView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M CategoryPropertiesValidationView__m_toValidationInfoDoc_0 1 1
-CategoryPropertiesValidationView__m_toValidationInfoNode_1__pO() {
+CategoryPropertiesValidationView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M CategoryPropertiesValidationView__m_toValidationInfoNode_1__pO 2 2
+functions -M CategoryPropertiesValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_199b05cf1afe0de7=(70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 105 110 102 111 32 101 114 114 111 114)
 typeset -ga jls_1b8ca7cb41b8f223=(118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41)

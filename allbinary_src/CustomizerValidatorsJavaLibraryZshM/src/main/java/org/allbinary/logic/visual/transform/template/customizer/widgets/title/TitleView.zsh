@@ -84,15 +84,15 @@ TitleView__init_1() {
         (( 0 )); return
     fi
     (( TitleView__initFields(this) ))
-    (( l_titleTextNode = DomSearchHelper__s_getNode_2__hSU(jgetf_TEXT(TitleData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
+    (( l_titleTextNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_TEXT(TitleData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_valueNode = DomSearchHelper__s_getNode_2__hSU(DomData__sget_VALUE(), jm_getChildNodes_0(l_titleTextNode)) ))
+    (( l_valueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(DomData__sget_VALUE(), jm_getChildNodes_0(l_titleTextNode)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( TitleView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode)) ))
+    (( TitleView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -100,7 +100,7 @@ TitleView__init_1() {
         (( TitleView__uset_title(this, TitleView__sget_NAME()) ))
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a648a70317aa806e)), jr_strOf(jm_getTitle_0(this))), this, jr_str(jr_lit(jls_3aa79dc29a743811))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TitleView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a648a70317aa806e)), jr_strOf(jm_getTitle_0(this))), this, jr_str(jr_lit(jls_3aa79dc29a743811))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -130,12 +130,12 @@ TitleView__init_b_1() {
     fi
     (( TitleView__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jgetf_CONSTRUCTOR(TitleView__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TitleView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jgetf_CONSTRUCTOR(TitleView__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_getFormData_1__hO(this, l_hashMap) ))
+    (( jm_getFormData_1__hO__xHashMap(this, l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -160,7 +160,7 @@ TitleView__m_getTitle_0() {
     (( 0 )); return
 }
 functions -M TitleView__m_getTitle_0 1 1
-TitleView__m_getFormData_1__pO() {
+TitleView__m_getFormData_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0
     (( l_hashMap = p_hashMap ))
@@ -173,7 +173,7 @@ TitleView__m_getFormData_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TitleView__m_getFormData_1__pO 2 2
+functions -M TitleView__m_getFormData_1__pO__xHashMap 2 2
 TitleView__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_hashMap=0
@@ -181,7 +181,7 @@ TitleView__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jm_getTitle_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jm_getTitle_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -189,7 +189,7 @@ TitleView__m_toHashMap_0() {
     (( 0 )); return
 }
 functions -M TitleView__m_toHashMap_0 1 1
-TitleView__m_toXmlNode_1__pO() {
+TitleView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_hashMap=0
     (( l_document = p_document ))
@@ -198,15 +198,15 @@ TitleView__m_toXmlNode_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ae1de9a7781dfb49)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_dd783253a05324a0))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TitleView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ae1de9a7781dfb49)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_dd783253a05324a0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(TitleData__s_getInstance_0()), l_hashMap) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(TitleData__s_getInstance_0()), l_hashMap) )); return
     (( 0 )); return
 }
-functions -M TitleView__m_toXmlNode_1__pO 2 2
+functions -M TitleView__m_toXmlNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_94b29531397ac579=(78 111 110 101)
 typeset -ga jls_a648a70317aa806e=(84 105 116 108 101 58 32)

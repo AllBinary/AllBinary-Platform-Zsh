@@ -395,7 +395,7 @@ PCKeyFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M PCKeyFactory__s_getInstance_0 0 0
-PCKeyFactory__m_isSubmission_1__pO() {
+PCKeyFactory__m_isSubmission_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -405,8 +405,8 @@ PCKeyFactory__m_isSubmission_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M PCKeyFactory__m_isSubmission_1__pO 2 2
-PCKeyFactory__m_isDelete_1__pO() {
+functions -M PCKeyFactory__m_isSubmission_1__pO__xInput 2 2
+PCKeyFactory__m_isDelete_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -416,8 +416,8 @@ PCKeyFactory__m_isDelete_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M PCKeyFactory__m_isDelete_1__pO 2 2
-PCKeyFactory__m_isBackSpace_1__pO() {
+functions -M PCKeyFactory__m_isDelete_1__pO__xInput 2 2
+PCKeyFactory__m_isBackSpace_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -427,8 +427,8 @@ PCKeyFactory__m_isBackSpace_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M PCKeyFactory__m_isBackSpace_1__pO 2 2
-PCKeyFactory__m_isUp_1__pO() {
+functions -M PCKeyFactory__m_isBackSpace_1__pO__xInput 2 2
+PCKeyFactory__m_isUp_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -438,8 +438,8 @@ PCKeyFactory__m_isUp_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M PCKeyFactory__m_isUp_1__pO 2 2
-PCKeyFactory__m_isDown_1__pO() {
+functions -M PCKeyFactory__m_isUp_1__pO__xInput 2 2
+PCKeyFactory__m_isDown_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -449,8 +449,8 @@ PCKeyFactory__m_isDown_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M PCKeyFactory__m_isDown_1__pO 2 2
-PCKeyFactory__m_isLeft_1__pO() {
+functions -M PCKeyFactory__m_isDown_1__pO__xInput 2 2
+PCKeyFactory__m_isLeft_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -460,8 +460,8 @@ PCKeyFactory__m_isLeft_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M PCKeyFactory__m_isLeft_1__pO 2 2
-PCKeyFactory__m_isRight_1__pO() {
+functions -M PCKeyFactory__m_isLeft_1__pO__xInput 2 2
+PCKeyFactory__m_isRight_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -471,8 +471,8 @@ PCKeyFactory__m_isRight_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M PCKeyFactory__m_isRight_1__pO 2 2
-PCKeyFactory__m_isEnter_1__pO() {
+functions -M PCKeyFactory__m_isRight_1__pO__xInput 2 2
+PCKeyFactory__m_isEnter_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -482,7 +482,7 @@ PCKeyFactory__m_isEnter_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M PCKeyFactory__m_isEnter_1__pO 2 2
+functions -M PCKeyFactory__m_isEnter_1__pO__xInput 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_455d58c06efb25a1=(85 78 75 78 79 87 78)
 typeset -ga jls_308ba88919980b48=(69 110 116 101 114)

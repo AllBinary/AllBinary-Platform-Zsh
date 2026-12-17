@@ -70,7 +70,7 @@ ModifierBaseProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ModifierBaseProcessor__s_getInstance_0 0 0
-ModifierBaseProcessor__m_updateColor_5__pOOOIO() {
+ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_imageModifierUtil=${2/#$jMIN/$jMINX} p_originalImage=${3/#$jMIN/$jMINX} p_imageToShow=${4/#$jMIN/$jMINX} p_index=${5/#$jMIN/$jMINX} p_basicColor=${6/#$jMIN/$jMINX}
     local -i l_imageModifierUtil=0 l_originalImage=0 l_imageToShow=0 l_index=0 l_basicColor=0
     (( l_imageModifierUtil = p_imageModifierUtil ))
@@ -80,8 +80,8 @@ ModifierBaseProcessor__m_updateColor_5__pOOOIO() {
     (( l_basicColor = p_basicColor ))
     (( 0 )); return
 }
-functions -M ModifierBaseProcessor__m_updateColor_5__pOOOIO 6 6
-ModifierBaseProcessor__m_updateAlpha_5__pOOOII() {
+functions -M ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor 6 6
+ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_imageModifierUtil=${2/#$jMIN/$jMINX} p_originalImage=${3/#$jMIN/$jMINX} p_imageToShow=${4/#$jMIN/$jMINX} p_index=${5/#$jMIN/$jMINX} p_alpha=${6/#$jMIN/$jMINX}
     local -i l_imageModifierUtil=0 l_originalImage=0 l_imageToShow=0 l_index=0 l_alpha=0
     (( l_imageModifierUtil = p_imageModifierUtil ))
@@ -91,5 +91,5 @@ ModifierBaseProcessor__m_updateAlpha_5__pOOOII() {
     (( l_alpha = p_alpha ))
     (( 0 )); return
 }
-functions -M ModifierBaseProcessor__m_updateAlpha_5__pOOOII 6 6
+functions -M ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int 6 6
 

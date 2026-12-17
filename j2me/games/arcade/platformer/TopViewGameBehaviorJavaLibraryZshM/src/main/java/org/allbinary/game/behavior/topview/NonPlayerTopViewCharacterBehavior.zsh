@@ -59,7 +59,7 @@ NonPlayerTopViewCharacterBehavior__new_0() {
     (( this )); return
 }
 functions -M NonPlayerTopViewCharacterBehavior__new_0 0 0
-NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO() {
+NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX} p_direction=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${6/#$jMIN/$jMINX} p_geographicMapCellTypeArray=${7/#$jMIN/$jMINX} p_geographicMapCellPosition=${8/#$jMIN/$jMINX}
     local -i l_layer=0 l_direction=0 l_x=0 l_y=0 l_geographicMapInterfaceArray=0 l_geographicMapCellTypeArray=0 l_geographicMapCellPosition=0 l_maxColumns=0 l_nextTerrainGeographicMapCellPosition=0 l_geographicMapCellPositionFactory=0 l_hasSolidBlock=0 l_terrainEvent=0
     (( l_layer = p_layer ))
@@ -90,11 +90,11 @@ NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO() {
                 (( 0 )); return
             fi
         fi
-        (( jm_getCellTypeAt_3__hAAO(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition) ))
+        (( jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_hasSolidBlock = jm_hasSolidBlock_2__hAA(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray) ))
+        (( l_hasSolidBlock = jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -103,7 +103,7 @@ NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_fireEvent_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_layer), l_terrainEvent) ))
+            (( jm_fireEvent_1__hO__xTerrainEvent(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_layer), l_terrainEvent) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -111,8 +111,8 @@ NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO() {
     fi
     (( 0 )); return
 }
-functions -M NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO 8 8
-NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII() {
+functions -M NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition 8 8
+NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX}
     local -i l_layer=0 l_geographicMapInterfaceArray=0 l_x=0 l_y=0
     (( l_layer = p_layer ))
@@ -125,5 +125,5 @@ NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII() {
     fi
     (( 0 )); return
 }
-functions -M NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII 5 5
+functions -M NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int 5 5
 

@@ -58,7 +58,7 @@ CaptureWorkerUtil__new_0() {
 functions -M CaptureWorkerUtil__new_0 0 0
 CaptureWorkerUtil__s_processProfileActionConditions_2__pOO() {
     local -i p_vector=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
-    local -i l_vector=0 l_frame=0 l_logUtil=0 l_commonStrings=0 l_size=0 l_index=0 jfirst_N68287=0 l_profileActionConditionInterface=0
+    local -i l_vector=0 l_frame=0 l_logUtil=0 l_commonStrings=0 l_size=0 l_index=0 jfirst_N68389=0 l_profileActionConditionInterface=0
     (( CaptureWorkerUtil__clinit() ))
     (( l_vector = p_vector ))
     (( l_frame = p_frame ))
@@ -79,12 +79,12 @@ CaptureWorkerUtil__s_processProfileActionConditions_2__pOO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68287 = 1 ))
+    (( jfirst_N68389 = 1 ))
     while true; do
-        if (( (!jfirst_N68287) )); then
+        if (( (!jfirst_N68389) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68287 = 0 ))
+        (( jfirst_N68389 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -92,8 +92,8 @@ CaptureWorkerUtil__s_processProfileActionConditions_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_shouldProcess_1__hO(l_profileActionConditionInterface, l_frame)) )); then
-            (( jm_process_1__hO(l_profileActionConditionInterface, l_frame) ))
+        if (( jt(jm_shouldProcess_1__hO__xLong(l_profileActionConditionInterface, l_frame)) )); then
+            (( jm_process_1__hO__xLong(l_profileActionConditionInterface, l_frame) ))
             if (( (jexc != 0) )); then
                 break
             fi

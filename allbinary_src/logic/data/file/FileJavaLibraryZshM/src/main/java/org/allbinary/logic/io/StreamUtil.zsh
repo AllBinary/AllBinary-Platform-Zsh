@@ -76,7 +76,7 @@ StreamUtil__new_0() {
     (( this )); return
 }
 functions -M StreamUtil__new_0 0 0
-StreamUtil__m_get_3__pOOA() {
+StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_outputStream=${3/#$jMIN/$jMINX} p_buffer=${4/#$jMIN/$jMINX}
     local -i l_inputStream=0 l_outputStream=0 l_buffer=0 l_len=0
     (( l_inputStream = p_inputStream ))
@@ -84,7 +84,7 @@ StreamUtil__m_get_3__pOOA() {
     (( l_buffer = p_buffer ))
     (( l_len = 0 ))
     while (( jt(1) )); do
-        (( l_len = jm_read_3__hAII(l_inputStream, l_buffer, 0, jr_alen(l_buffer)) ))
+        (( l_len = jm_read_3__hAII__xbyteA_int_int(l_inputStream, l_buffer, 0, jr_alen(l_buffer)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -93,7 +93,7 @@ StreamUtil__m_get_3__pOOA() {
         else
             break
         fi
-        (( jm_write_3__hAII(l_outputStream, l_buffer, 0, l_len) ))
+        (( jm_write_3__hAII__xbyteA_int_int(l_outputStream, l_buffer, 0, l_len) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -104,8 +104,8 @@ StreamUtil__m_get_3__pOOA() {
     (( l_outputStream )); return
     (( 0 )); return
 }
-functions -M StreamUtil__m_get_3__pOOA 4 4
-StreamUtil__m_getByteArray_3__pOOA() {
+functions -M StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA 4 4
+StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_outputStream2=${3/#$jMIN/$jMINX} p_byteArray=${4/#$jMIN/$jMINX}
     local -i l_inputStream=0 l_outputStream2=0 l_byteArray=0 l_outputStream=0 l_e=0 jsave_N69233=0
     (( l_inputStream = p_inputStream ))
@@ -113,7 +113,7 @@ StreamUtil__m_getByteArray_3__pOOA() {
     (( l_byteArray = p_byteArray ))
     (( l_outputStream = l_outputStream2 ))
     while true; do
-        (( jm_get_3__hOOA(this, l_inputStream, l_outputStream, l_byteArray) ))
+        (( jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(this, l_inputStream, l_outputStream, l_byteArray) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -130,7 +130,7 @@ StreamUtil__m_getByteArray_3__pOOA() {
     fi
     (( jsave_N69233 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(this, l_outputStream) ))
+    (( jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -142,8 +142,8 @@ StreamUtil__m_getByteArray_3__pOOA() {
     fi
     (( 0 )); return
 }
-functions -M StreamUtil__m_getByteArray_3__pOOA 4 4
-StreamUtil__m_close_1__pO() {
+functions -M StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA 4 4
+StreamUtil__m_close_1__pO__xCloseable() {
     local -i this=${1/#$jMIN/$jMINX} p_closeable=${2/#$jMIN/$jMINX}
     local -i l_closeable=0 l_e=0 l_commonStrings=0
     (( l_closeable = p_closeable ))
@@ -164,7 +164,7 @@ StreamUtil__m_close_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(StreamUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CLOSE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(StreamUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CLOSE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -175,5 +175,5 @@ StreamUtil__m_close_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M StreamUtil__m_close_1__pO 2 2
+functions -M StreamUtil__m_close_1__pO__xCloseable 2 2
 

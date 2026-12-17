@@ -56,17 +56,17 @@ FormPaintable__new_1() {
     (( this )); return
 }
 functions -M FormPaintable__new_1 1 1
-FormPaintable__m_paint_1__pO() {
+FormPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paint_1__hO(FormPaintable__uget_form(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(FormPaintable__uget_form(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FormPaintable__m_paint_1__pO 2 2
+functions -M FormPaintable__m_paint_1__pO__xGraphics 2 2
 FormPaintable__m_getForm_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( FormPaintable__uget_form(this) )); return

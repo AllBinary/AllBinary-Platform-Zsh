@@ -88,7 +88,7 @@ ShippingTag__m_setShippingType_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -107,7 +107,7 @@ ShippingTag__m_setShippingType_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_4fbc4b7fe5d16790)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ShippingTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_14d301441ac6b962)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ShippingTag__uget_logUtil(this), jgetf_EXCEPTION(ShippingTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_14d301441ac6b962)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

@@ -79,7 +79,7 @@ ImageCompleteUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ImageCompleteUtil__s_getInstance_0 0 0
-ImageCompleteUtil__m_waitForImage_2__pOS() {
+ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX}
     local -i l_image=0 l_name=0
     (( l_image = p_image ))
@@ -88,14 +88,14 @@ ImageCompleteUtil__m_waitForImage_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_waitForATime_3__hOSO(this, l_image, l_name, ImageCompleteUtil__uget_timeDelayHelper(this)) ))
+    (( jm_waitForATime_3__hOSO__xImage_String_0(this, l_image, l_name, ImageCompleteUtil__uget_timeDelayHelper(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageCompleteUtil__m_waitForImage_2__pOS 3 3
-ImageCompleteUtil__m_isReady_3__pOSO() {
+functions -M ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String 3 3
+ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_timeDelayHelper=${4/#$jMIN/$jMINX}
     local -i l_image=0 l_name=0 l_timeDelayHelper=0 l_playnImage=0
     (( l_image = p_image ))
@@ -114,8 +114,8 @@ ImageCompleteUtil__m_isReady_3__pOSO() {
     (( 1 )); return
     (( 0 )); return
 }
-functions -M ImageCompleteUtil__m_isReady_3__pOSO 4 4
-ImageCompleteUtil__m_waitForATime_3__pOSO() {
+functions -M ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper 4 4
+ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_timeDelayHelper=${4/#$jMIN/$jMINX}
     local -i l_image=0 l_name=0 l_timeDelayHelper=0 l_playnImage=0
     (( l_image = p_image ))
@@ -135,10 +135,10 @@ ImageCompleteUtil__m_waitForATime_3__pOSO() {
     fi
     (( 0 )); return
 }
-functions -M ImageCompleteUtil__m_waitForATime_3__pOSO 4 4
+functions -M ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper 4 4
 ImageCompleteUtil__m_waitForAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N72891=0
+    local -i l_hashtable=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N72961=0
     (( jm_setStartTime_0(ImageCompleteUtil__uget_allTimeDelayHelper(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -147,26 +147,26 @@ ImageCompleteUtil__m_waitForAll_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable) ))
+    (( l_objectArray = jm_getKeysAsArray_1__hO__xHashtable(HashtableUtil__s_getInstance_0(), l_hashtable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_objectArray) ))
-    (( PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit(jls_16f0c58fe8ab41fb)), jr_strOfLong(l_size)), this, jr_str(jr_lit(jls_236217299fed2b11))) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_16f0c58fe8ab41fb)), jr_strOfLong(l_size)), this, jr_str(jr_lit(jls_236217299fed2b11))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72891 = 1 ))
+    (( jfirst_N72961 = 1 ))
     while true; do
-        if (( (!jfirst_N72891) )); then
+        if (( (!jfirst_N72961) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72891 = 0 ))
+        (( jfirst_N72961 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_waitForATime_3__hOOO(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageCompleteUtil__uget_allTimeDelayHelper(this)) ))
+        (( jm_waitForATime_3__hOOO__xImage_String_0(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageCompleteUtil__uget_allTimeDelayHelper(this)) ))
         if (( (jexc != 0) )); then
             break
         fi

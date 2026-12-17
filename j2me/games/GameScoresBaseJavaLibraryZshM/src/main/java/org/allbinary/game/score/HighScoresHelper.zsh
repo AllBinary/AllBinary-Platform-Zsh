@@ -59,11 +59,11 @@ HighScoresHelper__new_0() {
     (( this )); return
 }
 functions -M HighScoresHelper__new_0 0 0
-HighScoresHelper__m_setHighScoresArray_1__pA() {
+HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA() {
     local -i this=${1/#$jMIN/$jMINX} p_highScoresArrayP=${2/#$jMIN/$jMINX}
     local -i l_highScoresArrayP=0
     (( l_highScoresArrayP = p_highScoresArrayP ))
-    (( HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP) ))
+    (( HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,7 +73,7 @@ HighScoresHelper__m_setHighScoresArray_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M HighScoresHelper__m_setHighScoresArray_1__pA 2 2
+functions -M HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA 2 2
 HighScoresHelper__m_getNextHighScores_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_highScores=0 l_index=0

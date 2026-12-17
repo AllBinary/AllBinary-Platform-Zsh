@@ -61,25 +61,25 @@ GeographicMapCellPositionEvent__new_2() {
     (( this )); return
 }
 functions -M GeographicMapCellPositionEvent__new_2 2 2
-GeographicMapCellPositionEvent__m_init_1__pO() {
+GeographicMapCellPositionEvent__m_init_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( jm_setSource_1__hO(this, l_anyType) ))
+    (( jm_setSource_1__hO__xAny(this, l_anyType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GeographicMapCellPositionEvent__m_init_1__pO 2 2
-GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO() {
+functions -M GeographicMapCellPositionEvent__m_init_1__pO__xAny 2 2
+GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
     (( GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this, l_geographicMapCellPosition) ))
     (( 0 )); return
 }
-functions -M GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO 2 2
+functions -M GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2 2
 GeographicMapCellPositionEvent__m_getGeographicMapCellPosition_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GeographicMapCellPositionEvent__uget_geographicMapCellPosition(this) )); return

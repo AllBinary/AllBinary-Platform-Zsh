@@ -84,9 +84,9 @@ VectorCenterGenerator__new_0() {
     (( this )); return
 }
 functions -M VectorCenterGenerator__new_0 0 0
-VectorCenterGenerator__m_calculate_1__pO() {
+VectorCenterGenerator__m_calculate_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N69946=0 l_item=0 l_max=0 l_middle=0 l_commonLabels=0 l_s=0 l_currentMiddleX=0 l_currentMiddleY=0
+    local -i l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N70048=0 l_item=0 l_max=0 l_middle=0 l_commonLabels=0 l_s=0 l_currentMiddleX=0 l_currentMiddleY=0
     (( l_hashMap = p_hashMap ))
     (( l_graphicItemArray = jm_toArray_0(jm_keySet_0(l_hashMap)) ))
     if (( (jexc != 0) )); then
@@ -94,12 +94,12 @@ VectorCenterGenerator__m_calculate_1__pO() {
     fi
     (( l_size = jr_alen(l_graphicItemArray) ))
     (( l_index = 0 ))
-    (( jfirst_N69946 = 1 ))
+    (( jfirst_N70048 = 1 ))
     while true; do
-        if (( (!jfirst_N69946) )); then
+        if (( (!jfirst_N70048) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69946 = 0 ))
+        (( jfirst_N70048 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -117,7 +117,7 @@ VectorCenterGenerator__m_calculate_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_abbe47b05ae333b0)), jr_strOfLong(VectorCenterGenerator__uget_minX(this))), jr_str(jr_lit(jls_fbe87815e5a8adb6))), jr_strOfLong(VectorCenterGenerator__uget_minY(this))), jr_str(jr_lit(jls_9a7126826d0bbc87))), jr_strOfLong(VectorCenterGenerator__uget_maxX(this))), jr_str(jr_lit(jls_d7ae5590014b73d5))), jr_strOfLong(VectorCenterGenerator__uget_maxY(this))), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(VectorCenterGenerator__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_abbe47b05ae333b0)), jr_strOfLong(VectorCenterGenerator__uget_minX(this))), jr_str(jr_lit(jls_fbe87815e5a8adb6))), jr_strOfLong(VectorCenterGenerator__uget_minY(this))), jr_str(jr_lit(jls_9a7126826d0bbc87))), jr_strOfLong(VectorCenterGenerator__uget_maxX(this))), jr_str(jr_lit(jls_d7ae5590014b73d5))), jr_strOfLong(VectorCenterGenerator__uget_maxY(this))), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -148,7 +148,7 @@ VectorCenterGenerator__m_calculate_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), l_s, this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(VectorCenterGenerator__uget_logUtil(this), l_s, this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -164,16 +164,16 @@ VectorCenterGenerator__m_calculate_1__pO() {
     (( VectorCenterGenerator__uset_dy(this, ji((l_middle - l_currentMiddleY))) ))
     (( 0 )); return
 }
-functions -M VectorCenterGenerator__m_calculate_1__pO 2 2
-VectorCenterGenerator__m_transform_1__pO() {
+functions -M VectorCenterGenerator__m_calculate_1__pO__xHashMap 2 2
+VectorCenterGenerator__m_transform_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N71412=0 l_item=0 l_list=0 l_newPoints=0
+    local -i l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N71514=0 l_item=0 l_list=0 l_newPoints=0
     (( l_hashMap = p_hashMap ))
-    (( jm_calculate_1__hO(this, l_hashMap) ))
+    (( jm_calculate_1__hO__xHashMap(this, l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(VectorCenterGenerator__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_b1ceb91f4bd138a4))), VectorCenterGenerator__uget_dx(this)), jr_str(jr_lit(jls_5aa435bbf6c903f6))), VectorCenterGenerator__uget_dy(this))), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(VectorCenterGenerator__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_b1ceb91f4bd138a4))), VectorCenterGenerator__uget_dx(this)), jr_str(jr_lit(jls_5aa435bbf6c903f6))), VectorCenterGenerator__uget_dy(this))), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -183,12 +183,12 @@ VectorCenterGenerator__m_transform_1__pO() {
     fi
     (( l_size = jr_alen(l_graphicItemArray) ))
     (( l_index = 0 ))
-    (( jfirst_N71412 = 1 ))
+    (( jfirst_N71514 = 1 ))
     while true; do
-        if (( (!jfirst_N71412) )); then
+        if (( (!jfirst_N71514) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71412 = 0 ))
+        (( jfirst_N71514 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -196,7 +196,7 @@ VectorCenterGenerator__m_transform_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = VectorCenterGenerator__s_translate_3__hUII(jm_getPoints_0(jm_getPointsInterface_0(l_item)), VectorCenterGenerator__uget_dx(this), VectorCenterGenerator__uget_dy(this)) ))
+        (( l_list = VectorCenterGenerator__s_translate_3__hUII__x0_int_int(jm_getPoints_0(jm_getPointsInterface_0(l_item)), VectorCenterGenerator__uget_dx(this), VectorCenterGenerator__uget_dy(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -204,11 +204,11 @@ VectorCenterGenerator__m_transform_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addPoints_1__hO(l_newPoints, l_list) ))
+        (( jm_addPoints_1__hO__xBasicArrayList(l_newPoints, l_list) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setPointsInterface_1__hO(l_item, l_newPoints) ))
+        (( jm_setPointsInterface_1__hO__xPoints(l_item, l_newPoints) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -218,10 +218,10 @@ VectorCenterGenerator__m_transform_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M VectorCenterGenerator__m_transform_1__pO 2 2
-VectorCenterGenerator__m_getInstance_1__pO() {
+functions -M VectorCenterGenerator__m_transform_1__pO__xHashMap 2 2
+VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_pointVector=${2/#$jMIN/$jMINX}
-    local -i l_pointVector=0 l_size=0 l_index=0 jfirst_N71861=0 l_point=0 l_e=0
+    local -i l_pointVector=0 l_size=0 l_index=0 jfirst_N71963=0 l_point=0 l_e=0
     (( l_pointVector = p_pointVector ))
     while true; do
         (( l_size = jm_size_0(l_pointVector) ))
@@ -229,12 +229,12 @@ VectorCenterGenerator__m_getInstance_1__pO() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N71861 = 1 ))
+        (( jfirst_N71963 = 1 ))
         while true; do
-            if (( (!jfirst_N71861) )); then
+            if (( (!jfirst_N71963) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71861 = 0 ))
+            (( jfirst_N71963 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -275,7 +275,7 @@ VectorCenterGenerator__m_getInstance_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(VectorCenterGenerator__uget_logUtil(this), jgetf_EXCEPTION(VectorCenterGenerator__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(VectorCenterGenerator__uget_logUtil(this), jgetf_EXCEPTION(VectorCenterGenerator__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(VectorCenterGenerator__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -289,7 +289,7 @@ VectorCenterGenerator__m_getInstance_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M VectorCenterGenerator__m_getInstance_1__pO 2 2
+functions -M VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList 2 2
 VectorCenterGenerator__s_translate_3__pOII() {
     local -i p_list=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
     local -i l_list=0 l_x=0 l_y=0 l_graphicsPipe=0

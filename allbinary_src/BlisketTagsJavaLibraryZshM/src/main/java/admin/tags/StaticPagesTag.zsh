@@ -42,11 +42,11 @@ StaticPagesTag__init_0() {
         (( 0 )); return
     fi
     (( StaticPagesTag__initFields(this) ))
-    (( jm_setTagHelperFactory_1__hO(this, StaticPagesHelperFactory__new_0()) ))
+    (( jm_setTagHelperFactory_1__hO__xStaticPagesHelperFactory(this, StaticPagesHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTagRequestHelperFactory_1__hO(this, StaticPagesRequestHelperFactory__new_0()) ))
+    (( jm_setTagRequestHelperFactory_1__hO__xStaticPagesRequestHelperFactory(this, StaticPagesRequestHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ StaticPagesTag__m_generateStaticPages_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -107,7 +107,7 @@ StaticPagesTag__m_generateStaticPages_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_446d9f8872e94d34)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StaticPagesTag__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e9d91a9023b7f480)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StaticPagesTag__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e9d91a9023b7f480)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -136,7 +136,7 @@ StaticPagesTag__m_makePublic_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -155,7 +155,7 @@ StaticPagesTag__m_makePublic_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_e7309c77838d8155)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StaticPagesTag__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7dbb08ed4b0c2d81)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StaticPagesTag__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7dbb08ed4b0c2d81)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

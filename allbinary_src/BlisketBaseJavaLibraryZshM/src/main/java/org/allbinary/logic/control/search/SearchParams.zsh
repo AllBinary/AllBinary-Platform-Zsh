@@ -228,39 +228,39 @@ SearchParams__m_getEndPageInt_0() {
     (( 0 )); return
 }
 functions -M SearchParams__m_getEndPageInt_0 1 1
-SearchParams__m_getParamsNode_1__pO() {
+SearchParams__m_getParamsNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_paramsNode=0
     (( l_document = p_document ))
-    (( l_paramsNode = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_PARAMS(), SearchData__sget_PARAMS()) ))
+    (( l_paramsNode = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_PARAMS(), SearchData__sget_PARAMS()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_paramsNode, jm_getFieldsNode_1__hO(this, l_document)) ))
+    (( jm_appendChild_1__hO(l_paramsNode, jm_getFieldsNode_1__hO__xDocument(this, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_paramsNode, jm_getOrderNode_1__hO(this, l_document)) ))
+    (( jm_appendChild_1__hO(l_paramsNode, jm_getOrderNode_1__hO__xDocument(this, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_paramsNode, jm_getSortByNode_1__hO(this, l_document)) ))
+    (( jm_appendChild_1__hO(l_paramsNode, jm_getSortByNode_1__hO__xDocument(this, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_paramsNode, jm_getLengthNode_1__hO(this, l_document)) ))
+    (( jm_appendChild_1__hO(l_paramsNode, jm_getLengthNode_1__hO__xDocument(this, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_paramsNode )); return
     (( 0 )); return
 }
-functions -M SearchParams__m_getParamsNode_1__pO 2 2
-SearchParams__m_getFieldsNode_1__pO() {
+functions -M SearchParams__m_getParamsNode_1__pO__xDocument 2 2
+SearchParams__m_getFieldsNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_fieldsNode=0 l_set=0 l_searchValueArray=0 l_size=0 l_index=0 jfirst_N70871=0 l_key=0 l_searchValue=0
+    local -i l_document=0 l_fieldsNode=0 l_set=0 l_searchValueArray=0 l_size=0 l_index=0 jfirst_N72169=0 l_key=0 l_searchValue=0
     (( l_document = p_document ))
-    (( l_fieldsNode = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_FIELDS(), jm_toString_0(Integer__new_1(jm_size_0(SearchParams__uget_columnsAndSearchValues(this))))) ))
+    (( l_fieldsNode = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_FIELDS(), jm_toString_0(Integer__new_1(jm_size_0(SearchParams__uget_columnsAndSearchValues(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -274,12 +274,12 @@ SearchParams__m_getFieldsNode_1__pO() {
     fi
     (( l_size = jr_alen(l_searchValueArray) ))
     (( l_index = 0 ))
-    (( jfirst_N70871 = 1 ))
+    (( jfirst_N72169 = 1 ))
     while true; do
-        if (( (!jfirst_N70871) )); then
+        if (( (!jfirst_N72169) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70871 = 0 ))
+        (( jfirst_N72169 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -291,7 +291,7 @@ SearchParams__m_getFieldsNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_fieldsNode, ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, SearchData__sget_FIELD(), l_key, ToDomHelper__s_convertNull_1__hS(l_searchValue))) ))
+        (( jm_appendChild_1__hU(l_fieldsNode, ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, SearchData__sget_FIELD(), l_key, ToDomHelper__s_convertNull_1__hS(l_searchValue))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -302,31 +302,31 @@ SearchParams__m_getFieldsNode_1__pO() {
     (( l_fieldsNode )); return
     (( 0 )); return
 }
-functions -M SearchParams__m_getFieldsNode_1__pO 2 2
-SearchParams__m_getOrderNode_1__pO() {
+functions -M SearchParams__m_getFieldsNode_1__pO__xDocument 2 2
+SearchParams__m_getOrderNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
-    (( ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_ORDER(), ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(this))) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_ORDER(), ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(this))) )); return
     (( 0 )); return
 }
-functions -M SearchParams__m_getOrderNode_1__pO 2 2
-SearchParams__m_getSortByNode_1__pO() {
+functions -M SearchParams__m_getOrderNode_1__pO__xDocument 2 2
+SearchParams__m_getSortByNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
-    (( ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_SORTBY(), ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(this))) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_SORTBY(), ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(this))) )); return
     (( 0 )); return
 }
-functions -M SearchParams__m_getSortByNode_1__pO 2 2
-SearchParams__m_getLengthNode_1__pO() {
+functions -M SearchParams__m_getSortByNode_1__pO__xDocument 2 2
+SearchParams__m_getLengthNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
-    (( ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_LENGTH(), ToDomHelper__s_convertNull_1__hO(jm_getLength_0(this))) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_LENGTH(), ToDomHelper__s_convertNull_1__hO(jm_getLength_0(this))) )); return
     (( 0 )); return
 }
-functions -M SearchParams__m_getLengthNode_1__pO 2 2
+functions -M SearchParams__m_getLengthNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_9d7da5c980fcef16=(91 48 93)
 typeset -ga jls_a885273c8732bd3b=(91)

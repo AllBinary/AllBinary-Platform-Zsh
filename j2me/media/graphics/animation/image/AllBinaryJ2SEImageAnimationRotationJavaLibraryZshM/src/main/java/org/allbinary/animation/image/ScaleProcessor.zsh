@@ -83,7 +83,7 @@ ScaleProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ScaleProcessor__s_getInstance_0 0 0
-ScaleProcessor__m_update_8__pOAAIDDDD() {
+ScaleProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_originalImageArray=${3/#$jMIN/$jMINX} p_ximageToShowArray=${4/#$jMIN/$jMINX} p_unused=${5/#$jMIN/$jMINX} p_scaleX=${6/#$jMIN/$jMINX} p_scaleY=${7/#$jMIN/$jMINX} p_maxScaleX=${8/#$jMIN/$jMINX} p_maxScaleY=${9/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_originalImageArray=0 l_ximageToShowArray=0 l_unused=0 l_scaleX=0 l_scaleY=0 l_maxScaleX=0 l_maxScaleY=0 l_e=0
     (( l_originalImage = p_originalImage ))
@@ -95,7 +95,7 @@ ScaleProcessor__m_update_8__pOAAIDDDD() {
     (( l_maxScaleX = p_maxScaleX ))
     (( l_maxScaleY = p_maxScaleY ))
     while true; do
-        (( jm_scale2_8__hOAAIDDDD(ScaleProcessor__uget_imageScaleUtil(this), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY) ))
+        (( jm_scale2_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(ScaleProcessor__uget_imageScaleUtil(this), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -104,7 +104,7 @@ ScaleProcessor__m_update_8__pOAAIDDDD() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ScaleProcessor__uget_logUtil(this), jgetf_EXCEPTION(ScaleProcessor__uget_commonStrings(this)), this, jgetf_UPDATE(ScaleProcessor__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ScaleProcessor__uget_logUtil(this), jgetf_EXCEPTION(ScaleProcessor__uget_commonStrings(this)), this, jgetf_UPDATE(ScaleProcessor__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -114,5 +114,5 @@ ScaleProcessor__m_update_8__pOAAIDDDD() {
     fi
     (( 0 )); return
 }
-functions -M ScaleProcessor__m_update_8__pOAAIDDDD 9 9
+functions -M ScaleProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float 9 9
 

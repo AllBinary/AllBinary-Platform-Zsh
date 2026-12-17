@@ -87,7 +87,7 @@ BasicGeographicMap__new_9() {
     (( this )); return
 }
 functions -M BasicGeographicMap__new_9 9 9
-BasicGeographicMap__m_getCellPosition_2__pIO() {
+BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX} p_oldGeographicMapCellPosition=${3/#$jMIN/$jMINX}
     local -i l_direction=0 l_oldGeographicMapCellPosition=0 jcont_N69613=0 jswitch_N69613=0
     (( l_direction = p_direction ))
@@ -116,8 +116,8 @@ BasicGeographicMap__m_getCellPosition_2__pIO() {
     fi
     (( 0 )); return
 }
-functions -M BasicGeographicMap__m_getCellPosition_2__pIO 3 3
-BasicGeographicMap__m_getCellPositionNoThrow_2__pIO() {
+functions -M BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition 3 3
+BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX} p_oldGeographicMapCellPosition=${3/#$jMIN/$jMINX}
     local -i l_direction=0 l_oldGeographicMapCellPosition=0 jcont_N70084=0 jswitch_N70084=0
     (( l_direction = p_direction ))
@@ -159,8 +159,8 @@ BasicGeographicMap__m_getCellPositionNoThrow_2__pIO() {
     fi
     (( 0 )); return
 }
-functions -M BasicGeographicMap__m_getCellPositionNoThrow_2__pIO 3 3
-BasicGeographicMap__m_isOfFourDirections_2__pOO() {
+functions -M BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition 3 3
+BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_oldGeographicMapCellPosition=${2/#$jMIN/$jMINX} p_newGeographicMapCellPosition=${3/#$jMIN/$jMINX}
     local -i l_oldGeographicMapCellPosition=0 l_newGeographicMapCellPosition=0 l_index=0 jfirst_N70866=0
     (( l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition ))
@@ -175,7 +175,7 @@ BasicGeographicMap__m_isOfFourDirections_2__pOO() {
         if (( (!jt(jb((l_index < 4)))) )); then
             break
         fi
-        if (( jt(jb((l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO(this, l_index, l_oldGeographicMapCellPosition)))) )); then
+        if (( jt(jb((l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition)))) )); then
             (( 1 )); return
         fi
     done
@@ -185,7 +185,7 @@ BasicGeographicMap__m_isOfFourDirections_2__pOO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M BasicGeographicMap__m_isOfFourDirections_2__pOO 3 3
+functions -M BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3 3
 BasicGeographicMap__m_getCellPositionAtXY_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
     local -i l_x=0 l_y=0 l_allBinaryTiledLayer=0 l_i_column=0 l_i_row=0
@@ -243,7 +243,7 @@ BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII() {
     (( 0 )); return
 }
 functions -M BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII 3 3
-BasicGeographicMap__m_isOnMap_1__pO() {
+BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0 l_allBinaryTiledLayer=0 l_i_column=0 l_i_row=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
@@ -266,8 +266,8 @@ BasicGeographicMap__m_isOnMap_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicGeographicMap__m_isOnMap_1__pO 2 2
-BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO() {
+functions -M BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition 2 2
+BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX} p_x2=${4/#$jMIN/$jMINX} p_y2=${5/#$jMIN/$jMINX} p_geographicMapCellPositionList=${6/#$jMIN/$jMINX}
     local -i l_x=0 l_y=0 l_x2=0 l_y2=0 l_geographicMapCellPositionList=0 l_allBinaryTiledLayer=0 l_i_columnMin=0 l_i_rowMin=0 l_i_columnMax=0 l_i_rowMax=0 l_columnIndex=0 jfirst_N72639=0 l_rowIndex=0 jfirst_N72647=0
     (( l_x = p_x ))
@@ -336,8 +336,8 @@ BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO() {
     (( l_geographicMapCellPositionList )); return
     (( 0 )); return
 }
-functions -M BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO 6 6
-BasicGeographicMap__m_getCellPositionsAt_3__pOAA() {
+functions -M BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList 6 6
+BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX} p_currentCellPositionArray=${3/#$jMIN/$jMINX} p_cellPositionArray=${4/#$jMIN/$jMINX}
     local -i l_layer=0 l_currentCellPositionArray=0 l_cellPositionArray=0 l_hasChanged=0 l_size=0 l_size2=0 l_xPortion=0 l_yPortion=0 l_index=0 jfirst_N73361=0 l_index2=0 jfirst_N73369=0 l_x=0 l_y=0
     (( l_layer = p_layer ))
@@ -397,7 +397,7 @@ BasicGeographicMap__m_getCellPositionsAt_3__pOAA() {
     (( l_hasChanged )); return
     (( 0 )); return
 }
-functions -M BasicGeographicMap__m_getCellPositionsAt_3__pOAA 4 4
+functions -M BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA 4 4
 BasicGeographicMap__m_getCellTypeAtXY_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
     local -i l_x=0 l_y=0 l_cellPosition=0
@@ -407,7 +407,7 @@ BasicGeographicMap__m_getCellTypeAtXY_2__pII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getCellTypeAt_1__hO(this, l_cellPosition) )); return
+    (( jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition) )); return
     (( 0 )); return
 }
 functions -M BasicGeographicMap__m_getCellTypeAtXY_2__pII 3 3
@@ -464,14 +464,14 @@ BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI() {
     (( 0 )); return
 }
 functions -M BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI 2 2
-BasicGeographicMap__m_getCellTypeAt_1__pO() {
+BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_cellPosition=${2/#$jMIN/$jMINX}
     local -i l_cellPosition=0
     (( l_cellPosition = p_cellPosition ))
-    (( SimpleGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition) )); return
+    (( SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition) )); return
     (( 0 )); return
 }
-functions -M BasicGeographicMap__m_getCellTypeAt_1__pO 2 2
+functions -M BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2 2
 BasicGeographicMap__m_getForegroundBasicColor_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( SimpleGeographicMap__m_getForegroundBasicColor_0(this) )); return

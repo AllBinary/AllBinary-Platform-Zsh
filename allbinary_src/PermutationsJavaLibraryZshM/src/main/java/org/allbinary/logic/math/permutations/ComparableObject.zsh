@@ -50,17 +50,17 @@ ComparableObject__new_0() {
     (( this )); return
 }
 functions -M ComparableObject__new_0 0 0
-ComparableObject__m_compareTo_1__pO() {
+ComparableObject__m_compareTo_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    if (( jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))) )); then
+    if (( jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))) )); then
         (( ((-1)) )); return
-    elif (( jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))) )); then
+    elif (( jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))) )); then
         (( 1 )); return
     fi
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ComparableObject__m_compareTo_1__pO 2 2
+functions -M ComparableObject__m_compareTo_1__pO__xAny 2 2
 

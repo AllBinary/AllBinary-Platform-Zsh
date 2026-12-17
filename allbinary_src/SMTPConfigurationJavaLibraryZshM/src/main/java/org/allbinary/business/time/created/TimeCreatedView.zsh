@@ -40,7 +40,7 @@ TimeCreatedView__init_1() {
         (( 0 )); return
     fi
     (( TimeCreatedView__initFields(this) ))
-    (( jm_setTimeCreated_1__hO(this, l_timeCreated) ))
+    (( jm_setTimeCreated_1__hO__xTimeCreated(this, l_timeCreated) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -68,7 +68,7 @@ TimeCreatedView__init_b_1() {
         (( 0 )); return
     fi
     (( TimeCreatedView__initFields(this) ))
-    (( jm_setTimeCreated_1__hO(this, TimeCreated__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node))) ))
+    (( jm_setTimeCreated_1__hO__xTimeCreated(this, TimeCreated__new_1(DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,26 +87,26 @@ TimeCreatedView__new_b_1() {
     (( this )); return
 }
 functions -M TimeCreatedView__new_b_1 1 1
-TimeCreatedView__m_toXmlNode_1__pO() {
+TimeCreatedView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
-    (( ModDomHelper__s_createTextNode_3__hOSS(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeCreated_0(this))) )); return
+    (( ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeCreated_0(this))) )); return
     (( 0 )); return
 }
-functions -M TimeCreatedView__m_toXmlNode_1__pO 2 2
+functions -M TimeCreatedView__m_toXmlNode_1__pO__xDocument 2 2
 TimeCreatedView__m_getTimeCreated_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TimeCreatedView__uget_timeCreated(this) )); return
     (( 0 )); return
 }
 functions -M TimeCreatedView__m_getTimeCreated_0 1 1
-TimeCreatedView__m_setTimeCreated_1__pO() {
+TimeCreatedView__m_setTimeCreated_1__pO__xTimeCreated() {
     local -i this=${1/#$jMIN/$jMINX} p_timeCreated=${2/#$jMIN/$jMINX}
     local -i l_timeCreated=0
     (( l_timeCreated = p_timeCreated ))
     (( TimeCreatedView__uset_timeCreated(this, l_timeCreated) ))
     (( 0 )); return
 }
-functions -M TimeCreatedView__m_setTimeCreated_1__pO 2 2
+functions -M TimeCreatedView__m_setTimeCreated_1__pO__xTimeCreated 2 2
 

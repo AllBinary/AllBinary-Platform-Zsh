@@ -56,7 +56,7 @@ OpenGLGLU__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M OpenGLGLU__s_getInstance_0 0 0
-OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD() {
+OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_eyeX=${3/#$jMIN/$jMINX} p_eyeY=${4/#$jMIN/$jMINX} p_eyeZ=${5/#$jMIN/$jMINX} p_centerX=${6/#$jMIN/$jMINX} p_centerY=${7/#$jMIN/$jMINX} p_centerZ=${8/#$jMIN/$jMINX} p_upX=${9/#$jMIN/$jMINX} p_upY=${10/#$jMIN/$jMINX} p_upZ=${11/#$jMIN/$jMINX}
     local -i l_gl=0 l_eyeX=0 l_eyeY=0 l_eyeZ=0 l_centerX=0 l_centerY=0 l_centerZ=0 l_upX=0 l_upY=0 l_upZ=0
     (( l_gl = p_gl ))
@@ -75,8 +75,8 @@ OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD 11 11
-OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI() {
+functions -M OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float 11 11
+OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_objX=${3/#$jMIN/$jMINX} p_objY=${4/#$jMIN/$jMINX} p_objZ=${5/#$jMIN/$jMINX} p_model=${6/#$jMIN/$jMINX} p_modelOffset=${7/#$jMIN/$jMINX} p_project=${8/#$jMIN/$jMINX} p_projectOffset=${9/#$jMIN/$jMINX} p_view=${10/#$jMIN/$jMINX} p_viewOffset=${11/#$jMIN/$jMINX} p_win=${12/#$jMIN/$jMINX} p_winOffset=${13/#$jMIN/$jMINX}
     local -i l_gl=0 l_objX=0 l_objY=0 l_objZ=0 l_model=0 l_modelOffset=0 l_project=0 l_projectOffset=0 l_view=0 l_viewOffset=0 l_win=0 l_winOffset=0
     (( l_gl = p_gl ))
@@ -97,8 +97,8 @@ OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI 13 13
-OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI() {
+functions -M OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int 13 13
+OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_winX=${3/#$jMIN/$jMINX} p_winY=${4/#$jMIN/$jMINX} p_winZ=${5/#$jMIN/$jMINX} p_model=${6/#$jMIN/$jMINX} p_modelOffset=${7/#$jMIN/$jMINX} p_project=${8/#$jMIN/$jMINX} p_projectOffset=${9/#$jMIN/$jMINX} p_view=${10/#$jMIN/$jMINX} p_viewOffset=${11/#$jMIN/$jMINX} p_obj=${12/#$jMIN/$jMINX} p_objOffset=${13/#$jMIN/$jMINX}
     local -i l_gl=0 l_winX=0 l_winY=0 l_winZ=0 l_model=0 l_modelOffset=0 l_project=0 l_projectOffset=0 l_view=0 l_viewOffset=0 l_obj=0 l_objOffset=0
     (( l_gl = p_gl ))
@@ -119,8 +119,8 @@ OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI 13 13
-OpenGLGLU__m_glFrustumf_7__pODDDDDD() {
+functions -M OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int 13 13
+OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_lt=${3/#$jMIN/$jMINX} p_rt=${4/#$jMIN/$jMINX} p_btm=${5/#$jMIN/$jMINX} p_top=${6/#$jMIN/$jMINX} p_zNear=${7/#$jMIN/$jMINX} p_zFar=${8/#$jMIN/$jMINX}
     local -i l_gl=0 l_lt=0 l_rt=0 l_btm=0 l_top=0 l_zNear=0 l_zFar=0
     (( l_gl = p_gl ))
@@ -136,5 +136,5 @@ OpenGLGLU__m_glFrustumf_7__pODDDDDD() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLGLU__m_glFrustumf_7__pODDDDDD 8 8
+functions -M OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float 8 8
 

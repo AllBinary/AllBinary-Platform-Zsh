@@ -76,7 +76,7 @@ Globals__new_0() {
     (( this )); return
 }
 functions -M Globals__new_0 0 0
-Globals__m_init_2__pOS() {
+Globals__m_init_2__pOS__xClassLoader_String() {
     local -i this=${1/#$jMIN/$jMINX} p_classLoader=${2/#$jMIN/$jMINX} p_pathString=${3/#$jMIN/$jMINX}
     local -i l_classLoader=0 l_pathString=0 l_commonStrings=0 l_appUrlGlobals=0 l_stringBuffer=0 l_stringValidationUtil=0
     (( l_classLoader = p_classLoader ))
@@ -93,11 +93,11 @@ Globals__m_init_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( URLGLOBALS__s_init_1__hO(l_appUrlGlobals) ))
+    (( URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader) ))
+    (( WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -121,7 +121,7 @@ Globals__m_init_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -158,7 +158,7 @@ Globals__m_init_2__pOS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -175,13 +175,13 @@ Globals__m_init_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M Globals__m_init_2__pOS 3 3
+functions -M Globals__m_init_2__pOS__xClassLoader_String 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_93c24420b6218a14=(83 101 116 116 105 110 103 32 85 112 32 65 108 108 66 105 110 97 114 121 32 83 121 115 116 101 109 32 67 111 110 102 105 103 117 114 97 116 105 111 110 32 65 114 103 115 58 32)
 typeset -ga jls_948eb83d55e491b1=(32 67 108 97 115 115 76 111 97 100 101 114 58 32)

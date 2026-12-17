@@ -70,16 +70,16 @@ FontDebugFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M FontDebugFactory__s_getInstance_0 0 0
-FontDebugFactory__m_setFont_2__pOO() {
+FontDebugFactory__m_setFont_2__pOO__xFont_Graphics() {
     local -i this=${1/#$jMIN/$jMINX} p_font=${2/#$jMIN/$jMINX} p_graphics=${3/#$jMIN/$jMINX}
     local -i l_font=0 l_graphics=0
     (( l_font = p_font ))
     (( l_graphics = p_graphics ))
-    (( jm_setFont_1__hO(l_graphics, l_font) ))
+    (( jm_setFont_1__hO__xFont(l_graphics, l_font) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FontDebugFactory__m_setFont_2__pOO 3 3
+functions -M FontDebugFactory__m_setFont_2__pOO__xFont_Graphics 3 3
 

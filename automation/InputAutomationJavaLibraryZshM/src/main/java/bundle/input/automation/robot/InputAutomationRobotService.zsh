@@ -40,7 +40,7 @@ InputAutomationRobotService__init_1() {
         (( 0 )); return
     fi
     (( InputAutomationRobotService__initFields(this) ))
-    (( jm_setInputRobotInterfaceArray_1__hA(this, l_inputRobotInterfaceArray) ))
+    (( jm_setInputRobotInterfaceArray_1__hA__xInputRobotInterfaceA(this, l_inputRobotInterfaceArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -65,12 +65,12 @@ InputAutomationRobotService__m_getInputRobotInterfaceArray_0() {
     (( 0 )); return
 }
 functions -M InputAutomationRobotService__m_getInputRobotInterfaceArray_0 1 1
-InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA() {
+InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA__xInputRobotInterfaceA() {
     local -i this=${1/#$jMIN/$jMINX} p_inputRobotInterfaceArray=${2/#$jMIN/$jMINX}
     local -i l_inputRobotInterfaceArray=0
     (( l_inputRobotInterfaceArray = p_inputRobotInterfaceArray ))
     (( InputAutomationRobotService__uset_inputRobotInterfaceArray(this, l_inputRobotInterfaceArray) ))
     (( 0 )); return
 }
-functions -M InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA 2 2
+functions -M InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA__xInputRobotInterfaceA 2 2
 

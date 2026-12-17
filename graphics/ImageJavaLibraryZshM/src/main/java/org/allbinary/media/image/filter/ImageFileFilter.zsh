@@ -50,7 +50,7 @@ ImageFileFilter__new_0() {
     (( this )); return
 }
 functions -M ImageFileFilter__new_0 0 0
-ImageFileFilter__m_accept_1__pO() {
+ImageFileFilter__m_accept_1__pO__xFile() {
     local -i this=${1/#$jMIN/$jMINX} p_f=${2/#$jMIN/$jMINX}
     local -i l_f=0 l_s=0 l_i=0 l_ext=0
     (( l_f = p_f ))
@@ -77,7 +77,7 @@ ImageFileFilter__m_accept_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ImageFileFilter__m_accept_1__pO 2 2
+functions -M ImageFileFilter__m_accept_1__pO__xFile 2 2
 ImageFileFilter__m_getDescription_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jr_str(jr_lit(jls_f8eac40489f1c972)) )); return

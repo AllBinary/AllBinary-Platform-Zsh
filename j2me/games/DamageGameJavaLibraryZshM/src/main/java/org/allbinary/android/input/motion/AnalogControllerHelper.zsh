@@ -76,7 +76,7 @@ AnalogControllerHelper__new_1() {
     (( this )); return
 }
 functions -M AnalogControllerHelper__new_1 1 1
-AnalogControllerHelper__m_right_2__pOI() {
+AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int() {
     local -i this=${1/#$jMIN/$jMINX} p_collidableDestroyableDamageableLayer=${2/#$jMIN/$jMINX} p_xAnalogValue=${3/#$jMIN/$jMINX}
     local -i l_collidableDestroyableDamageableLayer=0 l_xAnalogValue=0
     (( l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer ))
@@ -90,8 +90,8 @@ AnalogControllerHelper__m_right_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M AnalogControllerHelper__m_right_2__pOI 3 3
-AnalogControllerHelper__m_left_2__pOI() {
+functions -M AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int 3 3
+AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int() {
     local -i this=${1/#$jMIN/$jMINX} p_collidableDestroyableDamageableLayer=${2/#$jMIN/$jMINX} p_xAnalogValue=${3/#$jMIN/$jMINX}
     local -i l_collidableDestroyableDamageableLayer=0 l_xAnalogValue=0
     (( l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer ))
@@ -105,8 +105,8 @@ AnalogControllerHelper__m_left_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M AnalogControllerHelper__m_left_2__pOI 3 3
-AnalogControllerHelper__m_up_2__pOI() {
+functions -M AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int 3 3
+AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int() {
     local -i this=${1/#$jMIN/$jMINX} p_collidableDestroyableDamageableLayer=${2/#$jMIN/$jMINX} p_xAnalogValue=${3/#$jMIN/$jMINX}
     local -i l_collidableDestroyableDamageableLayer=0 l_xAnalogValue=0
     (( l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer ))
@@ -120,8 +120,8 @@ AnalogControllerHelper__m_up_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M AnalogControllerHelper__m_up_2__pOI 3 3
-AnalogControllerHelper__m_down_2__pOI() {
+functions -M AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int 3 3
+AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int() {
     local -i this=${1/#$jMIN/$jMINX} p_collidableDestroyableDamageableLayer=${2/#$jMIN/$jMINX} p_xAnalogValue=${3/#$jMIN/$jMINX}
     local -i l_collidableDestroyableDamageableLayer=0 l_xAnalogValue=0
     (( l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer ))
@@ -135,5 +135,5 @@ AnalogControllerHelper__m_down_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M AnalogControllerHelper__m_down_2__pOI 3 3
+functions -M AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int 3 3
 

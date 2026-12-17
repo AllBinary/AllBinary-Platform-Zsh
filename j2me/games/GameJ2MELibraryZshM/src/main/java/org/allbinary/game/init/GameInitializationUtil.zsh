@@ -69,7 +69,7 @@ GameInitializationUtil__new_0() {
     (( this )); return
 }
 functions -M GameInitializationUtil__new_0 0 0
-GameInitializationUtil__m_initDemo_3__pOOO() {
+GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_canvas=${3/#$jMIN/$jMINX} p_gameInitializationInterfaceFactoryInterface=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_canvas=0 l_gameInitializationInterfaceFactoryInterface=0 l_mainFeatureFactory=0 l_gameInitializationInterface=0 l_features=0 l_resourceLoadingLevelFactory=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -89,7 +89,7 @@ GameInitializationUtil__m_initDemo_3__pOOO() {
             (( 0 )); return
         fi
         if (( jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory))) )); then
-            (( jm_initGame_3__hOOO(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface) ))
+            (( jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -98,7 +98,7 @@ GameInitializationUtil__m_initDemo_3__pOOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_init_3__hOUI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))) ))
+            (( jm_init_3__hOUI__xAbeClientInformationInterface_0_int(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -119,8 +119,8 @@ GameInitializationUtil__m_initDemo_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M GameInitializationUtil__m_initDemo_3__pOOO 4 4
-GameInitializationUtil__m_initGame_3__pOOO() {
+functions -M GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory 4 4
+GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_canvas=${3/#$jMIN/$jMINX} p_gameInitializationInterfaceFactoryInterface=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_canvas=0 l_gameInitializationInterfaceFactoryInterface=0 l_gameInitializationInterface=0 l_resourceLoadingLevelFactory=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -135,7 +135,7 @@ GameInitializationUtil__m_initGame_3__pOOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_init_3__hOUI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))) ))
+        (( jm_init_3__hOUI__xAbeClientInformationInterface_0_int(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -154,7 +154,7 @@ GameInitializationUtil__m_initGame_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M GameInitializationUtil__m_initGame_3__pOOO 4 4
+functions -M GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory 4 4
 GameInitializationUtil__s_getInstance_0() {
     (( GameInitializationUtil__clinit() ))
     (( GameInitializationUtil__sget_instance() )); return

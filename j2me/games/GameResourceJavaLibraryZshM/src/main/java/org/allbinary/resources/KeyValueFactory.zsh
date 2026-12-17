@@ -79,10 +79,10 @@ KeyValueFactory__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
-    if (( jt(jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key))) )); then
+    if (( jt(jnot(jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key))) )); then
         (( l_key )); return
     fi
-    (( jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key) )); return
+    (( jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key) )); return
     (( 0 )); return
 }
 functions -M KeyValueFactory__m_get_1__pS 2 2

@@ -56,24 +56,24 @@ OpenGLUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M OpenGLUtil__s_getInstance_0 0 0
-OpenGLUtil__m_addImage_1__pO() {
+OpenGLUtil__m_addImage_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0
     (( l_image = p_image ))
     (( l_image )); return
     (( 0 )); return
 }
-functions -M OpenGLUtil__m_addImage_1__pO 2 2
+functions -M OpenGLUtil__m_addImage_1__pO__xImage 2 2
 OpenGLUtil__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
 }
 functions -M OpenGLUtil__m_clear_0 1 1
-OpenGLUtil__m_addRunnable_1__pO() {
+OpenGLUtil__m_addRunnable_1__pO__xRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_runnable=${2/#$jMIN/$jMINX}
     local -i l_runnable=0
     (( l_runnable = p_runnable ))
     (( 0 )); return
 }
-functions -M OpenGLUtil__m_addRunnable_1__pO 2 2
+functions -M OpenGLUtil__m_addRunnable_1__pO__xRunnable 2 2
 

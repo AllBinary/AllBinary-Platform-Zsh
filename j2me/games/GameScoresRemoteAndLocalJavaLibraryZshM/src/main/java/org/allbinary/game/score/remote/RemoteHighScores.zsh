@@ -74,12 +74,12 @@ RemoteHighScores__init_7() {
     (( RemoteHighScores__initFields(this) ))
     (( RemoteHighScores__uset_abeClientInformation(this, l_abeClientInformation) ))
     (( RemoteHighScores__uset_softwareInformation(this, l_softwareInformation) ))
-    (( jm_setAscending_1__hO(this, l_ascending) ))
+    (( jm_setAscending_1__hO__xBoolean(this, l_ascending) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(l_preload) )); then
-        (( jm_process_3__hOOO(RemoteHighScoresProcessorFactory__s_getInstance_0(), this, RemoteHighScores__uget_abeClientInformation(this), l_gameInfo) ))
+        (( jm_process_3__hOOO__x0_0_GameInfo(RemoteHighScoresProcessorFactory__s_getInstance_0(), this, RemoteHighScores__uget_abeClientInformation(this), l_gameInfo) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -109,7 +109,7 @@ RemoteHighScores__s_getInstance_6__pOOOSSO() {
     (( l_heading = p_heading ))
     (( l_columnTwoHeading = p_columnTwoHeading ))
     (( l_isAscending = p_isAscending ))
-    (( RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1) )); return
+    (( RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1) )); return
     (( 0 )); return
 }
 functions -M RemoteHighScores__s_getInstance_6__pOOOSSO 6 6
@@ -129,7 +129,7 @@ RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ() {
         (( 0 )); return
     fi
     while true; do
-        (( l_highScores = jm_get_1__hO(RemoteHighScores__sget_hashTable(), l_gameInfo) ))
+        (( l_highScores = jm_get_1__hO__xGameInfo(RemoteHighScores__sget_hashTable(), l_gameInfo) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -138,7 +138,7 @@ RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hOO(RemoteHighScores__sget_hashTable(), l_gameInfo, l_highScores) ))
+            (( jm_put_2__hOO__xGameInfo_HighScores(RemoteHighScores__sget_hashTable(), l_gameInfo, l_highScores) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -153,7 +153,7 @@ RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSUSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), RemoteErrorHighScoresSingletonFactory__s_getInstance_0(), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSUSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), RemoteErrorHighScoresSingletonFactory__s_getInstance_0(), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -165,26 +165,26 @@ RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ() {
     (( 0 )); return
 }
 functions -M RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ 7 7
-RemoteHighScores__m_addHighScore_1__pO() {
+RemoteHighScores__m_addHighScore_1__pO__xHighScore() {
     local -i this=${1/#$jMIN/$jMINX} p_newHighScore=${2/#$jMIN/$jMINX}
     local -i l_newHighScore=0
     (( l_newHighScore = p_newHighScore ))
-    (( jm_process_3__hOOO(RemoteHighScoresSubmissionProcessorFactory__s_getInstance_0(), this, RemoteHighScores__uget_abeClientInformation(this), l_newHighScore) ))
+    (( jm_process_3__hOOO__x0_0_HighScore(RemoteHighScoresSubmissionProcessorFactory__s_getInstance_0(), this, RemoteHighScores__uget_abeClientInformation(this), l_newHighScore) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RemoteHighScores__m_addHighScore_1__pO 2 2
-RemoteHighScores__m_update_1__pO() {
+functions -M RemoteHighScores__m_addHighScore_1__pO__xHighScore 2 2
+RemoteHighScores__m_update_1__pO__xABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_vector=0 l_size=0 l_index=0 jfirst_N72817=0 l_highScoreVector=0 l_displayName=0 l_score=0 l_longScore=0 l_highScore=0 l_NEXT_ELEMENT=0 l_commonStrings=0 l_enumeration=0 l_nextElement=0
+    local -i l_hashtable=0 l_vector=0 l_size=0 l_index=0 jfirst_N72860=0 l_highScoreVector=0 l_displayName=0 l_score=0 l_longScore=0 l_highScore=0 l_NEXT_ELEMENT=0 l_commonStrings=0 l_enumeration=0 l_nextElement=0
     (( l_hashtable = p_hashtable ))
     (( jm_clear_0(jm_getList_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_vector = jm_get_1__hO(l_hashtable, jgetf_HIGH_SCORES(RemoteHighScoresData__s_getInstance_0())) ))
+    (( l_vector = jm_get_1__hO__xAny(l_hashtable, jgetf_HIGH_SCORES(RemoteHighScoresData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -194,12 +194,12 @@ RemoteHighScores__m_update_1__pO() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N72817 = 1 ))
+        (( jfirst_N72860 = 1 ))
         while true; do
-            if (( (!jfirst_N72817) )); then
+            if (( (!jfirst_N72860) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N72817 = 0 ))
+            (( jfirst_N72860 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -223,7 +223,7 @@ RemoteHighScores__m_update_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO(jm_getList_0(this), l_highScore) ))
+            (( jm_add_1__hO__xHighScore(jm_getList_0(this), l_highScore) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -245,12 +245,12 @@ RemoteHighScores__m_update_1__pO() {
             (( 0 )); return
         fi
         (( l_nextElement = 0 ))
-        while (( jt(jm_hasMoreElements_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration)) )); do
-            (( l_nextElement = jm_nextElement_1__hO(RemoteHighScores__uget_enumerationUtil(this), l_enumeration) ))
+        while (( jt(jm_hasMoreElements_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this), l_enumeration)) )); do
+            (( l_nextElement = jm_nextElement_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this), l_enumeration) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(RemoteHighScores__uget_logUtil(this), jr_concat(l_NEXT_ELEMENT, jr_strOf(l_nextElement)), this, jgetf_PROCESS(l_commonStrings)) ))
+            (( jm_putF_3__hSOS__xString_0_String(RemoteHighScores__uget_logUtil(this), jr_concat(l_NEXT_ELEMENT, jr_strOf(l_nextElement)), this, jgetf_PROCESS(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -261,15 +261,15 @@ RemoteHighScores__m_update_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M RemoteHighScores__m_update_1__pO 2 2
-RemoteHighScores__m_setAscending_1__pO() {
+functions -M RemoteHighScores__m_update_1__pO__xABHashtable 2 2
+RemoteHighScores__m_setAscending_1__pO__xBoolean() {
     local -i this=${1/#$jMIN/$jMINX} p_ascending=${2/#$jMIN/$jMINX}
     local -i l_ascending=0
     (( l_ascending = p_ascending ))
     (( RemoteHighScores__uset_ascending(this, l_ascending) ))
     (( 0 )); return
 }
-functions -M RemoteHighScores__m_setAscending_1__pO 2 2
+functions -M RemoteHighScores__m_setAscending_1__pO__xBoolean 2 2
 RemoteHighScores__m_getAscending_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RemoteHighScores__uget_ascending(this) )); return

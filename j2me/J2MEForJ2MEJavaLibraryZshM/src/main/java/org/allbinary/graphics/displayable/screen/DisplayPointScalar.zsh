@@ -86,12 +86,12 @@ DisplayPointScalar__m_processY_1__pI() {
     (( 0 )); return
 }
 functions -M DisplayPointScalar__m_processY_1__pI 2 2
-DisplayPointScalar__m_process_1__pO() {
+DisplayPointScalar__m_process_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_point=0
     (( l_point = p_point ))
     (( l_point )); return
     (( 0 )); return
 }
-functions -M DisplayPointScalar__m_process_1__pO 2 2
+functions -M DisplayPointScalar__m_process_1__pO__xGPoint 2 2
 

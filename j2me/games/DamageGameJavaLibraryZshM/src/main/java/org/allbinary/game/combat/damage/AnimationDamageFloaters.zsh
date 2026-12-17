@@ -37,7 +37,7 @@ AnimationDamageFloaters__initFields() {
 functions -M AnimationDamageFloaters__initFields 1 1
 AnimationDamageFloaters__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX} p_animationInterfaceArray=${3/#$jMIN/$jMINX} p_dx=${4/#$jMIN/$jMINX} p_dy=${5/#$jMIN/$jMINX}
-    local -i l_layerInterface=0 l_animationInterfaceArray=0 l_dx=0 l_dy=0 l_index=0 jfirst_N71420=0
+    local -i l_layerInterface=0 l_animationInterfaceArray=0 l_dx=0 l_dy=0 l_index=0 jfirst_N71435=0
     (( l_layerInterface = p_layerInterface ))
     (( l_animationInterfaceArray = p_animationInterfaceArray ))
     (( l_dx = p_dx ))
@@ -49,12 +49,12 @@ AnimationDamageFloaters__init_4() {
     (( AnimationDamageFloaters__initFields(this) ))
     (( AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
     (( l_index = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1)) ))
-    (( jfirst_N71420 = 1 ))
+    (( jfirst_N71435 = 1 ))
     while true; do
-        if (( (!jfirst_N71420) )); then
+        if (( (!jfirst_N71435) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N71420 = 0 ))
+        (( jfirst_N71435 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -107,9 +107,9 @@ AnimationDamageFloaters__m_add_1__pI() {
     (( 0 )); return
 }
 functions -M AnimationDamageFloaters__m_add_1__pI 2 2
-AnimationDamageFloaters__m_paint_1__pO() {
+AnimationDamageFloaters__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_viewPosition=0 l_x=0 l_y=0 l_index=0 jfirst_N72148=0 l_animationInterface=0 l_delta=0 l_e=0 l_commonStrings=0 l_canvasStrings=0
+    local -i l_graphics=0 l_viewPosition=0 l_x=0 l_y=0 l_index=0 jfirst_N72163=0 l_animationInterface=0 l_delta=0 l_e=0 l_commonStrings=0 l_canvasStrings=0
     (( l_graphics = p_graphics ))
     while true; do
         (( l_viewPosition = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this)) ))
@@ -125,12 +125,12 @@ AnimationDamageFloaters__m_paint_1__pO() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N72148 = 1 ))
+        (( jfirst_N72163 = 1 ))
         while true; do
-            if (( (!jfirst_N72148) )); then
+            if (( (!jfirst_N72163) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N72148 = 0 ))
+            (( jfirst_N72163 = 0 ))
             if (( (!jt(jb((l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))))) )); then
                 break
             fi
@@ -143,7 +143,7 @@ AnimationDamageFloaters__m_paint_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_paintXY_3__hOII(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this)))) ))
+                (( jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -169,7 +169,7 @@ AnimationDamageFloaters__m_paint_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(AnimationDamageFloaters__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PAINT(l_canvasStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AnimationDamageFloaters__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PAINT(l_canvasStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -179,5 +179,5 @@ AnimationDamageFloaters__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AnimationDamageFloaters__m_paint_1__pO 2 2
+functions -M AnimationDamageFloaters__m_paint_1__pO__xGraphics 2 2
 

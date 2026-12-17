@@ -70,7 +70,7 @@ PostGameCommandFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M PostGameCommandFactory__s_getInstance_0 0 0
-PostGameCommandFactory__m_addCommands_1__pO() {
+PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_canvas=${2/#$jMIN/$jMINX}
     local -i l_canvas=0 l_operatingSystemInterface=0 l_gameCommandsFactory=0
     (( l_canvas = p_canvas ))
@@ -88,11 +88,11 @@ PostGameCommandFactory__m_addCommands_1__pO() {
             (( 0 )); return
         fi
     fi
-    (( jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas) ))
+    (( jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PostGameCommandFactory__m_addCommands_1__pO 2 2
+functions -M PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas 2 2
 

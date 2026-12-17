@@ -55,7 +55,7 @@ TouchButtonsListBuilder__new_0() {
     (( this )); return
 }
 functions -M TouchButtonsListBuilder__new_0 0 0
-TouchButtonsListBuilder__m_addList_1__pO() {
+TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0 l_size=0 l_baseTouchInput=0 l_index=0 jfirst_N66811=0
     (( l_list = p_list ))
@@ -88,16 +88,16 @@ TouchButtonsListBuilder__m_addList_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TouchButtonsListBuilder__m_addList_1__pO 2 2
-TouchButtonsListBuilder__m_add_1__pO() {
+functions -M TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList 2 2
+TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput() {
     local -i this=${1/#$jMIN/$jMINX} p_baseTouchInput=${2/#$jMIN/$jMINX}
     local -i l_baseTouchInput=0
     (( l_baseTouchInput = p_baseTouchInput ))
-    (( jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput) ))
+    (( jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TouchButtonsListBuilder__m_add_1__pO 2 2
+functions -M TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput 2 2
 

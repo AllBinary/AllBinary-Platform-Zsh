@@ -46,11 +46,11 @@ Line__init_2() {
         (( 0 )); return
     fi
     (( Line__uset_p2(this, Line__uget_p1(this)) ))
-    (( jm_setP1_1__hO(this, l_p1) ))
+    (( jm_setP1_1__hO__xGPoint(this, l_p1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setP2_1__hO(this, l_p2) ))
+    (( jm_setP2_1__hO__xGPoint(this, l_p2) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -112,7 +112,7 @@ Line__m_getP2_0() {
     (( 0 )); return
 }
 functions -M Line__m_getP2_0 1 1
-Line__m_setP1_1__pO() {
+Line__m_setP1_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_p1=${2/#$jMIN/$jMINX}
     local -i l_p1=0
     (( l_p1 = p_p1 ))
@@ -123,8 +123,8 @@ Line__m_setP1_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M Line__m_setP1_1__pO 2 2
-Line__m_setP2_1__pO() {
+functions -M Line__m_setP1_1__pO__xGPoint 2 2
+Line__m_setP2_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_p2=${2/#$jMIN/$jMINX}
     local -i l_p2=0
     (( l_p2 = p_p2 ))
@@ -135,5 +135,5 @@ Line__m_setP2_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M Line__m_setP2_1__pO 2 2
+functions -M Line__m_setP2_1__pO__xGPoint 2 2
 

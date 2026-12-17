@@ -71,7 +71,7 @@ NullWriter__m_write_1__pI() {
     (( 0 )); return
 }
 functions -M NullWriter__m_write_1__pI 2 2
-NullWriter__m_write_3__pAII() {
+NullWriter__m_write_3__pAII__xcharA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_cbuf=${2/#$jMIN/$jMINX} p_off=${3/#$jMIN/$jMINX} p_len=${4/#$jMIN/$jMINX}
     local -i l_cbuf=0 l_off=0 l_len=0
     (( l_cbuf = p_cbuf ))
@@ -79,7 +79,7 @@ NullWriter__m_write_3__pAII() {
     (( l_len = p_len ))
     (( 0 )); return
 }
-functions -M NullWriter__m_write_3__pAII 4 4
+functions -M NullWriter__m_write_3__pAII__xcharA_int_int 4 4
 NullWriter__m_write_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_str=${2/#$jMIN/$jMINX}
     local -i l_str=0

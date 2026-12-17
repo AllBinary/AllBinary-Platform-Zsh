@@ -126,29 +126,29 @@ IndexedBasicArrayListCache__m_addDefault_0() {
     (( 0 )); return
 }
 functions -M IndexedBasicArrayListCache__m_addDefault_0 1 1
-IndexedBasicArrayListCache__m_addObject_1__pO() {
+IndexedBasicArrayListCache__m_addObject_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_anyType) ))
+    (( jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this), l_anyType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M IndexedBasicArrayListCache__m_addObject_1__pO 2 2
-IndexedBasicArrayListCache__m_add_1__pO() {
+functions -M IndexedBasicArrayListCache__m_addObject_1__pO__xAny 2 2
+IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_cacheableInterface=${2/#$jMIN/$jMINX}
     local -i l_cacheableInterface=0
     (( l_cacheableInterface = p_cacheableInterface ))
-    (( jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface) ))
+    (( jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M IndexedBasicArrayListCache__m_add_1__pO 2 2
-IndexedBasicArrayListCache__m_addArray_1__pA() {
+functions -M IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface 2 2
+IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA() {
     local -i this=${1/#$jMIN/$jMINX} p_cacheableInterfaces=${2/#$jMIN/$jMINX}
     local -i l_cacheableInterfaces=0
     (( l_cacheableInterfaces = p_cacheableInterfaces ))
@@ -158,7 +158,7 @@ IndexedBasicArrayListCache__m_addArray_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M IndexedBasicArrayListCache__m_addArray_1__pA 2 2
+functions -M IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA 2 2
 IndexedBasicArrayListCache__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( IndexedBasicArrayListCache__uset_index(this, 0) ))

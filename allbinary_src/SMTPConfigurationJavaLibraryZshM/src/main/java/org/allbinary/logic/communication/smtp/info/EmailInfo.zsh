@@ -49,12 +49,12 @@ EmailInfo__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(EmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(EmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_init_3__hONN(this, l_basicEmailInfo, 0, 0) ))
+    (( jm_init_3__hONN__xBasicEmailInfo_0_0(this, l_basicEmailInfo, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -89,12 +89,12 @@ EmailInfo__init_3() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(EmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(EmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_init_3__hONN(this, l_basicEmailInfo, 0, 0) ))
+    (( jm_init_3__hONN__xBasicEmailInfo_0_0(this, l_basicEmailInfo, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -113,7 +113,7 @@ EmailInfo__new_3() {
     (( this )); return
 }
 functions -M EmailInfo__new_3 3 3
-EmailInfo__m_init_3__pOSS() {
+EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String() {
     local -i this=${1/#$jMIN/$jMINX} p_basicEmailInfo=${2/#$jMIN/$jMINX} p_htmlAttachment=${3/#$jMIN/$jMINX} p_contentBase=${4/#$jMIN/$jMINX}
     local -i l_basicEmailInfo=0 l_htmlAttachment=0 l_contentBase=0
     (( l_basicEmailInfo = p_basicEmailInfo ))
@@ -124,7 +124,7 @@ EmailInfo__m_init_3__pOSS() {
     (( EmailInfo__uset_contentBase(this, l_contentBase) ))
     (( 0 )); return
 }
-functions -M EmailInfo__m_init_3__pOSS 4 4
+functions -M EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String 4 4
 EmailInfo__m_getBasicEmailInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( EmailInfo__uget_basicEmailInfo(this) )); return

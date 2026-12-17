@@ -99,7 +99,7 @@ UserEmailEventsConfiguration__m_init_0() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(UserEmailEventsConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailEventsConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f00e3887fb98af38))) ))
+        (( jm_putF_3__hSOS__xString_0_String(UserEmailEventsConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailEventsConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f00e3887fb98af38))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -113,24 +113,24 @@ UserEmailEventsConfiguration__m_getEventConfigurationHashMap_0() {
     (( 0 )); return
 }
 functions -M UserEmailEventsConfiguration__m_getEventConfigurationHashMap_0 1 1
-UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO() {
+UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_userEmailEventConfigurationInterface=${2/#$jMIN/$jMINX}
     local -i l_userEmailEventConfigurationInterface=0
     (( l_userEmailEventConfigurationInterface = p_userEmailEventConfigurationInterface ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(UserEmailEventsConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4532221ac64acce7)), jm_log_0(l_userEmailEventConfigurationInterface)), this, jr_str(jr_lit(jls_bd9a012a335c99b0))) ))
+        (( jm_putF_3__hSOS__xString_0_String(UserEmailEventsConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4532221ac64acce7)), jm_log_0(l_userEmailEventConfigurationInterface)), this, jr_str(jr_lit(jls_bd9a012a335c99b0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_put_2__hSO(UserEmailEventsConfiguration__uget_emailEventHashMap(this), jm_getName_0(l_userEmailEventConfigurationInterface), l_userEmailEventConfigurationInterface) ))
+    (( jm_put_2__hSO__xString_UserEmailEventConfigurationInterface(UserEmailEventsConfiguration__uget_emailEventHashMap(this), jm_getName_0(l_userEmailEventConfigurationInterface), l_userEmailEventConfigurationInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO 2 2
-UserEmailEventsConfiguration__m_getEventListener_3__pOOO() {
+functions -M UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface 2 2
+UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_userEmailEventNameData=${3/#$jMIN/$jMINX} p_userInterface=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_userEmailEventNameData=0 l_userInterface=0 l_userEmailEventConfigurationInterface=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -140,10 +140,10 @@ UserEmailEventsConfiguration__m_getEventListener_3__pOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( UserEmailEventListenerFactory__s_getInstance_3__hOOO(l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface) )); return
+    (( UserEmailEventListenerFactory__s_getInstance_3__hOOO__xAbeClientInformationInterface_UserEmailEventConfigurationInterface_UserInterface(l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface) )); return
     (( 0 )); return
 }
-functions -M UserEmailEventsConfiguration__m_getEventListener_3__pOOO 4 4
+functions -M UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_f00e3887fb98af38=(32 67 111 110 115 116 114 117 99 116 111 114)
 typeset -ga jls_4532221ac64acce7=(65 100 100 105 110 103 58 32)

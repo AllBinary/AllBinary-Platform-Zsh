@@ -87,7 +87,7 @@ MapSelectionGameInputProcessor__m_process_0() {
     (( 0 )); return
 }
 functions -M MapSelectionGameInputProcessor__m_process_0 1 1
-MapSelectionGameInputProcessor__m_onInput_1__pO() {
+MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0 l_size=0 l_index=0 jfirst_N85961=0 l_anyType=0 l_key=0 l_selectedIndex=0
     (( l_list = p_list ))
@@ -109,7 +109,7 @@ MapSelectionGameInputProcessor__m_onInput_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType) ))
+        (( l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -136,7 +136,7 @@ MapSelectionGameInputProcessor__m_onInput_1__pO() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(this)) ))
+                    (( jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -159,14 +159,14 @@ MapSelectionGameInputProcessor__m_onInput_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M MapSelectionGameInputProcessor__m_onInput_1__pO 2 2
-MapSelectionGameInputProcessor__m_processInput_1__pO() {
+functions -M MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList 2 2
+MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
     local -i l_layerManager=0
     (( l_layerManager = p_layerManager ))
     (( 0 )); return
 }
-functions -M MapSelectionGameInputProcessor__m_processInput_1__pO 2 2
+functions -M MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager 2 2
 MapSelectionGameInputProcessor__m_initInputProcessors_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -184,7 +184,7 @@ MapSelectionGameInputProcessor__m_getPlayerGameInput_0() {
     (( 0 )); return
 }
 functions -M MapSelectionGameInputProcessor__m_getPlayerGameInput_0 1 1
-# jclass MapSelectionRunnable extends Processor
+# jclass MapSelectionRunnable extends ABRunnable
 # jfield MapSelectionRunnable jouter inputProcessor
 # jouter MapSelectionRunnable MapSelectionGameInputProcessor
 typeset -gi MapSelectionRunnable__sinit=0
@@ -193,7 +193,7 @@ MapSelectionRunnable__clinit() {
         (( 0 )); return
     fi
     (( MapSelectionRunnable__sinit = 1 ))
-    (( Processor__clinit() ))
+    (( ABRunnable__clinit() ))
     (( 0 )); return
 }
 functions -M MapSelectionRunnable__clinit 0 0
@@ -202,32 +202,33 @@ MapSelectionRunnable__initFields() {
     (( 0 )); return
 }
 functions -M MapSelectionRunnable__initFields 1 1
-MapSelectionGameInputProcessor__init_1() {
-    local -i this=${1/#$jMIN/$jMINX} p_inputProcessor=${2/#$jMIN/$jMINX}
+MapSelectionRunnable__init_2() {
+    local -i this=${1/#$jMIN/$jMINX} p_jouter=${2/#$jMIN/$jMINX} p_inputProcessor=${3/#$jMIN/$jMINX}
     local -i l_inputProcessor=0
+    (( MapSelectionRunnable__uset_jouter(this, p_jouter) ))
     (( l_inputProcessor = p_inputProcessor ))
-    (( Processor__init_0(this) ))
+    (( ABRunnable__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( MapSelectionGameInputProcessor__initFields(this) ))
-    (( MapSelectionGameInputProcessor__uset_inputProcessor(this, l_inputProcessor) ))
+    (( MapSelectionRunnable__initFields(this) ))
+    (( MapSelectionRunnable__uset_inputProcessor(this, l_inputProcessor) ))
     (( 0 )); return
 }
-functions -M MapSelectionGameInputProcessor__init_1 2 2
-MapSelectionGameInputProcessor__new_1() {
-    local -i p_inputProcessor=${1/#$jMIN/$jMINX}
+functions -M MapSelectionRunnable__init_2 3 3
+MapSelectionRunnable__new_2() {
+    local -i p_jouter=${1/#$jMIN/$jMINX} p_inputProcessor=${2/#$jMIN/$jMINX}
     local -i this=0
-    (( MapSelectionGameInputProcessor__clinit() ))
-    (( this = jnew(jcid_MapSelectionGameInputProcessor, jsize_MapSelectionGameInputProcessor) ))
-    (( MapSelectionGameInputProcessor__init_1(this, p_inputProcessor) ))
+    (( MapSelectionRunnable__clinit() ))
+    (( this = jnew(jcid_MapSelectionRunnable, jsize_MapSelectionRunnable) ))
+    (( MapSelectionRunnable__init_2(this, p_jouter, p_inputProcessor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( this )); return
 }
-functions -M MapSelectionGameInputProcessor__new_1 1 1
-MapSelectionGameInputProcessor__m_run_0() {
+functions -M MapSelectionRunnable__new_2 2 2
+MapSelectionRunnable__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_track=0 l_wave=0 l_e=0 l_logUtil=0 l_commonStrings=0
     while true; do
@@ -239,23 +240,23 @@ MapSelectionGameInputProcessor__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_track = ji((jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionGameInputProcessor__uget_inputProcessor(this)))) + 1)) ))
+        (( l_track = ji((jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionRunnable__uget_inputProcessor(this)))) + 1)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_wave = jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionGameInputProcessor__uget_inputProcessor(this)), l_track) ))
+        (( l_wave = jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionRunnable__uget_inputProcessor(this)), l_track) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(this)))), l_wave) ))
+        (( jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this)))), l_wave) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(this)), 0) ))
+        (( jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this)), 0) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionGameInputProcessor__uget_inputProcessor(this))) ))
+        (( jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionRunnable__uget_inputProcessor(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -280,7 +281,7 @@ MapSelectionGameInputProcessor__m_run_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -290,7 +291,7 @@ MapSelectionGameInputProcessor__m_run_0() {
     fi
     (( 0 )); return
 }
-functions -M MapSelectionGameInputProcessor__m_run_0 1 1
+functions -M MapSelectionRunnable__m_run_0 1 1
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_c20bcbbf429d0e9b=(77 97 112 32 83 101 108 101 99 116 105 111 110)
 

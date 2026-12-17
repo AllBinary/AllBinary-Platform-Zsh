@@ -59,7 +59,7 @@ NumberOnOwnGroupSequenceAI__new_4() {
     (( this )); return
 }
 functions -M NumberOnOwnGroupSequenceAI__new_4 4 4
-NumberOnOwnGroupSequenceAI__m_processAI_1__pO() {
+NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_layerInterface=0 l_index=0 l_size=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -72,7 +72,7 @@ NumberOnOwnGroupSequenceAI__m_processAI_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jb((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index))) )); then
-        (( l_size = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface) ))
+        (( l_size = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -83,11 +83,11 @@ NumberOnOwnGroupSequenceAI__m_processAI_1__pO() {
             fi
         fi
     fi
-    (( SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager) ))
+    (( SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M NumberOnOwnGroupSequenceAI__m_processAI_1__pO 2 2
+functions -M NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 

@@ -68,7 +68,7 @@ EditThemeValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_categoryLoaderInterface = CategoryLoaderFactory__s_getInstance_1__hO(l_categoryFactoryInterface) ))
+        (( l_categoryLoaderInterface = CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface(l_categoryFactoryInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -76,7 +76,7 @@ EditThemeValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_storeThemeCategoryInterface = jm_getAll_1__hO(l_categoryLoaderInterface, l_rootStoreThemeCategoryInterface) ))
+        (( l_storeThemeCategoryInterface = jm_getAll_1__hO__xCategoryInterface(l_categoryLoaderInterface, l_rootStoreThemeCategoryInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -93,16 +93,16 @@ EditThemeValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(l_domNodeInterface, l_document)) ))
+        (( jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_documentString = XmlDocumentHelper__s_toString_1__hO(l_document) ))
+        (( l_documentString = XmlDocumentHelper__s_toString_1__hO__xDocument(l_document) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(EditThemeValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1d4ca62da7af9d1e)), l_documentString), this, jgetf_CONSTRUCTOR(EditThemeValidationView__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(EditThemeValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1d4ca62da7af9d1e)), l_documentString), this, jgetf_CONSTRUCTOR(EditThemeValidationView__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -118,7 +118,7 @@ EditThemeValidationView__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(EditThemeValidationView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(EditThemeValidationView__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(EditThemeValidationView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(EditThemeValidationView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -150,7 +150,7 @@ EditThemeValidationView__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(EditThemeValidationView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(EditThemeValidationView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -169,14 +169,14 @@ EditThemeValidationView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M EditThemeValidationView__m_toValidationInfoDoc_0 1 1
-EditThemeValidationView__m_toValidationInfoNode_1__pO() {
+EditThemeValidationView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M EditThemeValidationView__m_toValidationInfoNode_1__pO 2 2
+functions -M EditThemeValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 EditThemeValidationView__m_getTransformInfoInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ThemeCustomizerView__m_getTransformInfoInterface_0(this) )); return

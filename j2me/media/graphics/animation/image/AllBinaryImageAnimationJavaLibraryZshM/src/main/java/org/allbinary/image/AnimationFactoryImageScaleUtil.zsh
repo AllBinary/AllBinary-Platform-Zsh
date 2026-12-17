@@ -75,7 +75,7 @@ AnimationFactoryImageScaleUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AnimationFactoryImageScaleUtil__s_getInstance_0 0 0
-AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII() {
+AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX} p_scaleWidth=${5/#$jMIN/$jMINX} p_scaleHeight=${6/#$jMIN/$jMINX}
     local -i l_image=0 l_width=0 l_height=0 l_scaleWidth=0 l_scaleHeight=0 l_scaledImage=0 l_scaleX=0 l_scaleY=0 l_scaledWidth=0 l_scaledHeight=0
     (( l_image = p_image ))
@@ -92,7 +92,7 @@ AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII() {
         else
             (( l_scaledWidth = jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))))) ))
             (( l_scaledHeight = jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))))) ))
-            (( l_scaledImage = jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight) ))
+            (( l_scaledImage = jm_scale_3__hOII__xImage_int_int(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -103,8 +103,8 @@ AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII() {
     (( l_scaledImage )); return
     (( 0 )); return
 }
-functions -M AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII 6 6
-AnimationFactoryImageScaleUtil__m_processAdjust_1__pO() {
+functions -M AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int 6 6
+AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory() {
     local -i this=${1/#$jMIN/$jMINX} p_baseImageAnimationFactory=${2/#$jMIN/$jMINX}
     local -i l_baseImageAnimationFactory=0 l_scaleProperties=0 l_animationFactoryInitializationVisitor=0 l_scaleX=0 l_scaleY=0
     (( l_baseImageAnimationFactory = p_baseImageAnimationFactory ))
@@ -130,5 +130,5 @@ AnimationFactoryImageScaleUtil__m_processAdjust_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AnimationFactoryImageScaleUtil__m_processAdjust_1__pO 2 2
+functions -M AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory 2 2
 

@@ -91,7 +91,7 @@ PressStartMenuPaintable__new_0() {
     (( this )); return
 }
 functions -M PressStartMenuPaintable__new_0 0 0
-PressStartMenuPaintable__m_updateMeasurement_1__pO() {
+PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -103,7 +103,7 @@ PressStartMenuPaintable__m_updateMeasurement_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PressStartMenuPaintable__uset_line(this, ji(((ji((4 * MyFontProcessor__s_defaultCharWidth_1__hO(l_font)))) + (jishr(jm_getHeight_0(l_font), 1))))) ))
+    (( PressStartMenuPaintable__uset_line(this, ji(((ji((4 * MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)))) + (jishr(jm_getHeight_0(l_font), 1))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -113,8 +113,8 @@ PressStartMenuPaintable__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PressStartMenuPaintable__m_updateMeasurement_1__pO 2 2
-PressStartMenuPaintable__m_paint_1__pO() {
+functions -M PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
+PressStartMenuPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
@@ -132,7 +132,7 @@ PressStartMenuPaintable__m_paint_1__pO() {
         fi
     fi
     if (( jt(jm_isFlash_0(this)) )); then
-        (( jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics) ))
+        (( jm_process_1__hO__xGraphics(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -143,7 +143,7 @@ PressStartMenuPaintable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PressStartMenuPaintable__m_paint_1__pO 2 2
+functions -M PressStartMenuPaintable__m_paint_1__pO__xGraphics 2 2
 PressStartMenuPaintable__m_setFlash_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_flash=${2/#$jMIN/$jMINX}
     local -i l_flash=0

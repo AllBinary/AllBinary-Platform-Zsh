@@ -64,7 +64,7 @@ NullServiceReference__m_getPropertyKeys_0() {
     (( 0 )); return
 }
 functions -M NullServiceReference__m_getPropertyKeys_0 1 1
-NullServiceReference__m_compareTo_1__pO() {
+NullServiceReference__m_compareTo_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_o=${2/#$jMIN/$jMINX}
     local -i l_o=0
     (( l_o = p_o ))
@@ -74,5 +74,5 @@ NullServiceReference__m_compareTo_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullServiceReference__m_compareTo_1__pO 2 2
+functions -M NullServiceReference__m_compareTo_1__pO__xAny 2 2
 

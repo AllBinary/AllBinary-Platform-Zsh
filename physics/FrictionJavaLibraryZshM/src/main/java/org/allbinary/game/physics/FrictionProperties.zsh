@@ -51,16 +51,16 @@ FrictionProperties__new_0() {
     (( this )); return
 }
 functions -M FrictionProperties__new_0 0 0
-FrictionProperties__m_friction_2__pOI() {
+FrictionProperties__m_friction_2__pOI__xVelocityProperties_int() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX} p_nominator=${3/#$jMIN/$jMINX}
     local -i l_velocityProperties=0 l_nominator=0
     (( l_velocityProperties = p_velocityProperties ))
     (( l_nominator = p_nominator ))
-    (( jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0()) ))
+    (( jm_reduce_3__hOII__xVelocityProperties_int_int(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FrictionProperties__m_friction_2__pOI 3 3
+functions -M FrictionProperties__m_friction_2__pOI__xVelocityProperties_int 3 3
 

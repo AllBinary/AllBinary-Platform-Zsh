@@ -155,7 +155,7 @@ LicenseClientAndServerTest__m_test_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_write_1__hO(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo) ))
+                (( jm_write_1__hO__xLicenseInitInfo(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -185,7 +185,7 @@ LicenseClientAndServerTest__m_test_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS(LicenseClientAndServerTest__uget_logUtil(this), jr_concat(l_RESULT, jm_toString_0(l_stringBuffer)), this, jr_str(jr_lit(jls_f89cb77d46507afe))) ))
+                (( jm_putF_3__hSOS__xString_0_String(LicenseClientAndServerTest__uget_logUtil(this), jr_concat(l_RESULT, jm_toString_0(l_stringBuffer)), this, jr_str(jr_lit(jls_f89cb77d46507afe))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -202,7 +202,7 @@ LicenseClientAndServerTest__m_test_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_put_4__hSOSU(LicenseClientAndServerTest__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7b1adaf17d260ebe)), jm_toString_0(l_stringBuffer)), this, jr_str(jr_lit(jls_f89cb77d46507afe)), l_e) ))
+                (( jm_put_4__hSOSU__xString_0_String_0(LicenseClientAndServerTest__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7b1adaf17d260ebe)), jm_toString_0(l_stringBuffer)), this, jr_str(jr_lit(jls_f89cb77d46507afe)), l_e) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -214,7 +214,7 @@ LicenseClientAndServerTest__m_test_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(LicenseClientAndServerTest__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_69e122b6b6f32a2d)), jr_strOfLong(jm_size_0(l_list))), jr_str(jr_lit(jls_f7f00b2cf4a9fef2))), jm_toString_0(l_list)), this, jr_str(jr_lit(jls_f89cb77d46507afe))) ))
+        (( jm_putF_3__hSOS__xString_0_String(LicenseClientAndServerTest__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_69e122b6b6f32a2d)), jr_strOfLong(jm_size_0(l_list))), jr_str(jr_lit(jls_f7f00b2cf4a9fef2))), jm_toString_0(l_list)), this, jr_str(jr_lit(jls_f89cb77d46507afe))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -223,7 +223,7 @@ LicenseClientAndServerTest__m_test_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(LicenseClientAndServerTest__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7b1adaf17d260ebe)), jm_toString_0(l_stringBuffer)), this, jr_str(jr_lit(jls_f89cb77d46507afe)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(LicenseClientAndServerTest__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7b1adaf17d260ebe)), jm_toString_0(l_stringBuffer)), this, jr_str(jr_lit(jls_f89cb77d46507afe)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -257,7 +257,7 @@ LicenseClientAndServerTest__s_main_1__pA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_6788bd4276f8e2c9)), jr_str(jr_lit(jls_6788bd4276f8e2c9)), l_e) ))
+        (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_6788bd4276f8e2c9)), jr_str(jr_lit(jls_6788bd4276f8e2c9)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

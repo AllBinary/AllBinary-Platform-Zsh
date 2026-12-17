@@ -59,19 +59,19 @@ CollidableDestroyableDamageableBehavior__new_1() {
     (( this )); return
 }
 functions -M CollidableDestroyableDamageableBehavior__new_1 1 1
-CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO() {
+CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collisionLayer=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collisionLayer=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collisionLayer = p_collisionLayer ))
     if (( jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)))) )); then
-        (( CollidableBaseBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer) )); return
+        (( CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer) )); return
     fi
     (( 0 )); return
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO 3 3
-CollidableDestroyableDamageableBehavior__m_collide_2__pOO() {
+functions -M CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3 3
+CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0 l_ownerCollidableDestroyableDamageableLayer=0 l_collidableDestroyableDamageableLayer=0
     (( l_ownerLayer = p_ownerLayer ))
@@ -84,32 +84,32 @@ CollidableDestroyableDamageableBehavior__m_collide_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableBehavior__m_collide_2__pOO 3 3
-CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO() {
+functions -M CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3 3
+CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
-    (( ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit(jls_156c905bd3ffc8ce)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_156c905bd3ffc8ce)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO 3 3
-CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO() {
+functions -M CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3 3
+CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
-    (( ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit(jls_156c905bd3ffc8ce)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_156c905bd3ffc8ce)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO 3 3
+functions -M CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_156c905bd3ffc8ce=(78 111 32 76 111 110 103 101 114 32 85 115 101 100)
 

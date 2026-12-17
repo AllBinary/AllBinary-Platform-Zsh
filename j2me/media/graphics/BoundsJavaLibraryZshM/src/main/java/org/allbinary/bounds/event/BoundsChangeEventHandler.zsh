@@ -71,17 +71,17 @@ BoundsChangeEventHandler__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M BoundsChangeEventHandler__s_getInstance_0 0 0
-BoundsChangeEventHandler__m_process_2__pOO() {
+BoundsChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX} p_eventListenerInterface=${3/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_eventListenerInterface=0 l_boundsChangeEventListener=0
     (( l_eventObject = p_eventObject ))
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( l_boundsChangeEventListener = l_eventListenerInterface ))
-    (( jm_onBoundsChangeEvent_1__hO(l_boundsChangeEventListener, l_eventObject) ))
+    (( jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent(l_boundsChangeEventListener, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BoundsChangeEventHandler__m_process_2__pOO 3 3
+functions -M BoundsChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3 3
 

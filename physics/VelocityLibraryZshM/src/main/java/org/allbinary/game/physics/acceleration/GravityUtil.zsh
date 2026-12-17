@@ -79,7 +79,7 @@ GravityUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M GravityUtil__s_getInstance_0 0 0
-GravityUtil__m_process_2__pOI() {
+GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX} p_customGravity=${3/#$jMIN/$jMINX}
     local -i l_velocityProperties=0 l_customGravity=0
     (( l_velocityProperties = p_velocityProperties ))
@@ -90,5 +90,5 @@ GravityUtil__m_process_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M GravityUtil__m_process_2__pOI 3 3
+functions -M GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int 3 3
 

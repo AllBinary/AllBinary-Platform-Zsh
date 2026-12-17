@@ -115,8 +115,8 @@ GameFeatureItemStateListener__s_add_1__pO() {
     local -i l_gameFeature=0
     (( GameFeatureItemStateListener__clinit() ))
     (( l_gameFeature = p_gameFeature ))
-    if (( jt(jnot(jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) )); then
-        (( jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature) ))
+    if (( jt(jnot(jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) )); then
+        (( jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -124,7 +124,7 @@ GameFeatureItemStateListener__s_add_1__pO() {
     (( 0 )); return
 }
 functions -M GameFeatureItemStateListener__s_add_1__pO 1 1
-GameFeatureItemStateListener__m_itemStateChanged_1__pO() {
+GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem() {
     local -i this=${1/#$jMIN/$jMINX} p_item=${2/#$jMIN/$jMINX}
     local -i l_item=0 l_itemLabel=0 l_gameFeatureUtil=0 l_e=0 l_commonStrings=0
     (( l_item = p_item ))
@@ -133,12 +133,12 @@ GameFeatureItemStateListener__m_itemStateChanged_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(GameFeatureItemStateListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jr_str(jr_lit(jls_7d018ff03cd4a5d2))) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameFeatureItemStateListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jr_str(jr_lit(jls_7d018ff03cd4a5d2))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) )); then
-            (( jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemStateListener__uget_gameOptionsForm(this), l_item) ))
+            (( jm_change_2__hOO__x0_GameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemStateListener__uget_gameOptionsForm(this), l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -148,12 +148,12 @@ GameFeatureItemStateListener__m_itemStateChanged_1__pO() {
                 break
             fi
             if (( jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) )); then
-                (( jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item) ))
+                (( jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             else
-                (( jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item) ))
+                (( jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -168,7 +168,7 @@ GameFeatureItemStateListener__m_itemStateChanged_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(GameFeatureItemStateListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_7d018ff03cd4a5d2)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(GameFeatureItemStateListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_7d018ff03cd4a5d2)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -178,7 +178,7 @@ GameFeatureItemStateListener__m_itemStateChanged_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GameFeatureItemStateListener__m_itemStateChanged_1__pO 2 2
+functions -M GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_7d018ff03cd4a5d2=(105 116 101 109 83 116 97 116 101 67 104 97 110 103 101 100)
 

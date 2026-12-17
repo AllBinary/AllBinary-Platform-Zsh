@@ -48,7 +48,7 @@ StoreFrontInventoryStatistics__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_itemVector = jm_getItems_1__hO(l_inventoryEntityInterface, l_storeFrontInterface) ))
+    (( l_itemVector = jm_getItems_1__hO__xStoreFrontInterface(l_inventoryEntityInterface, l_storeFrontInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

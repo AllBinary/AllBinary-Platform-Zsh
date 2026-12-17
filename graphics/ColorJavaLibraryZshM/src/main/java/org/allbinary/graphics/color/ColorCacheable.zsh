@@ -72,12 +72,12 @@ ColorCacheable__m_getColor_0() {
     (( 0 )); return
 }
 functions -M ColorCacheable__m_getColor_0 1 1
-ColorCacheable__m_setColor_1__pO() {
+ColorCacheable__m_setColor_1__pO__xColor() {
     local -i this=${1/#$jMIN/$jMINX} p_color=${2/#$jMIN/$jMINX}
     local -i l_color=0
     (( l_color = p_color ))
     (( ColorCacheable__uset_color(this, l_color) ))
     (( 0 )); return
 }
-functions -M ColorCacheable__m_setColor_1__pO 2 2
+functions -M ColorCacheable__m_setColor_1__pO__xColor 2 2
 

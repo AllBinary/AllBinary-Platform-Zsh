@@ -87,11 +87,11 @@ BasicWeaponPart__init_5() {
         (( 0 )); return
     fi
     (( BasicWeaponPart__initFields(this) ))
-    (( jm_init_4__hOOOO(this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship) ))
+    (( jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAnimationInterface_1__hO(this, l_animationInterface) ))
+    (( jm_setAnimationInterface_1__hO__xAnimation(this, l_animationInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -110,18 +110,18 @@ BasicWeaponPart__new_5() {
     (( this )); return
 }
 functions -M BasicWeaponPart__new_5 5 5
-BasicWeaponPart__m_init_4__pOOOO() {
+BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX} p_weaponProperties=${3/#$jMIN/$jMINX} p_scoreableInterface=${4/#$jMIN/$jMINX} p_relativeRelationship=${5/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0 l_weaponProperties=0 l_scoreableInterface=0 l_relativeRelationship=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
     (( l_weaponProperties = p_weaponProperties ))
     (( l_scoreableInterface = p_scoreableInterface ))
     (( l_relativeRelationship = p_relativeRelationship ))
-    (( jm_setOwnerLayerInterface_1__hO(this, l_sourceLayerInterface) ))
+    (( jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this, l_sourceLayerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setWeaponProperties_1__hO(this, l_weaponProperties) ))
+    (( jm_setWeaponProperties_1__hO__xWeaponProperties(this, l_weaponProperties) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -129,21 +129,21 @@ BasicWeaponPart__m_init_4__pOOOO() {
     (( BasicWeaponPart__uset_relativeRelationship(this, l_relativeRelationship) ))
     (( 0 )); return
 }
-functions -M BasicWeaponPart__m_init_4__pOOOO 5 5
-BasicWeaponPart__m_process_3__pOII() {
+functions -M BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship 5 5
+BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_angle=0 l_otherAngle=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_angle = p_angle ))
     (( l_otherAngle = p_otherAngle ))
-    (( jm_processScore_5__hOIIOO(this, l_allbinaryLayerManager, l_angle, l_otherAngle, jm_getWeaponProperties_0(this), BasicWeaponPart__uget_scoreableInterface(this)) ))
+    (( jm_processScore_5__hOIIOO__xAllBinaryLayerManager_short_short_0_0(this, l_allbinaryLayerManager, l_angle, l_otherAngle, jm_getWeaponProperties_0(this), BasicWeaponPart__uget_scoreableInterface(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicWeaponPart__m_process_3__pOII 4 4
-BasicWeaponPart__m_processScore_5__pOIIOO() {
+functions -M BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short 4 4
+BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX} p_weaponProperties=${5/#$jMIN/$jMINX} p_scoreableInterface=${6/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_angle=0 l_otherAngle=0 l_weaponProperties=0 l_scoreableInterface=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -157,36 +157,36 @@ BasicWeaponPart__m_processScore_5__pOIIOO() {
     fi
     (( 0 )); return
 }
-functions -M BasicWeaponPart__m_processScore_5__pOIIOO 6 6
+functions -M BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface 6 6
 BasicWeaponPart__m_getOwnerLayerInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicWeaponPart__uget_ownerLayerInterface(this) )); return
     (( 0 )); return
 }
 functions -M BasicWeaponPart__m_getOwnerLayerInterface_0 1 1
-BasicWeaponPart__m_setOwnerLayerInterface_1__pO() {
+BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_ownerLayerInterface=0
     (( l_ownerLayerInterface = p_ownerLayerInterface ))
     (( BasicWeaponPart__uset_ownerLayerInterface(this, l_ownerLayerInterface) ))
     (( 0 )); return
 }
-functions -M BasicWeaponPart__m_setOwnerLayerInterface_1__pO 2 2
+functions -M BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer 2 2
 BasicWeaponPart__m_getAnimationInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicWeaponPart__uget_animationInterface(this) )); return
     (( 0 )); return
 }
 functions -M BasicWeaponPart__m_getAnimationInterface_0 1 1
-BasicWeaponPart__m_setAnimationInterface_1__pO() {
+BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX}
     local -i l_animationInterface=0
     (( l_animationInterface = p_animationInterface ))
     (( BasicWeaponPart__uset_animationInterface(this, l_animationInterface) ))
     (( 0 )); return
 }
-functions -M BasicWeaponPart__m_setAnimationInterface_1__pO 2 2
-BasicWeaponPart__m_paint_1__pO() {
+functions -M BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation 2 2
+BasicWeaponPart__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_viewPosition=0 l_viewX=0 l_viewY=0
     (( l_graphics = p_graphics ))
@@ -202,32 +202,32 @@ BasicWeaponPart__m_paint_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOII(BasicWeaponPart__uget_animationInterface(this), l_graphics, l_viewX, l_viewY) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(BasicWeaponPart__uget_animationInterface(this), l_graphics, l_viewX, l_viewY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicWeaponPart__m_paint_1__pO 2 2
-BasicWeaponPart__m_paintThreed_1__pO() {
+functions -M BasicWeaponPart__m_paint_1__pO__xGraphics 2 2
+BasicWeaponPart__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M BasicWeaponPart__m_paintThreed_1__pO 2 2
+functions -M BasicWeaponPart__m_paintThreed_1__pO__xGraphics 2 2
 BasicWeaponPart__m_getWeaponProperties_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicWeaponPart__uget_weaponProperties(this) )); return
     (( 0 )); return
 }
 functions -M BasicWeaponPart__m_getWeaponProperties_0 1 1
-BasicWeaponPart__m_setWeaponProperties_1__pO() {
+BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_weaponProperties=${2/#$jMIN/$jMINX}
     local -i l_weaponProperties=0
     (( l_weaponProperties = p_weaponProperties ))
     (( BasicWeaponPart__uset_weaponProperties(this, l_weaponProperties) ))
     (( 0 )); return
 }
-functions -M BasicWeaponPart__m_setWeaponProperties_1__pO 2 2
+functions -M BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties 2 2
 

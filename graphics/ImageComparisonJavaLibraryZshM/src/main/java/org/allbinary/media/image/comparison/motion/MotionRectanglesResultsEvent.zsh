@@ -43,7 +43,7 @@ MotionRectanglesResultsEvent__init_3() {
     fi
     (( MotionRectanglesResultsEvent__initFields(this) ))
     (( MotionRectanglesResultsEvent__uset_frame(this, l_frame) ))
-    (( jm_setMotionRectangles_1__hO(this, l_motionRectangles) ))
+    (( jm_setMotionRectangles_1__hO__xMotionRectangles(this, l_motionRectangles) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -68,14 +68,14 @@ MotionRectanglesResultsEvent__m_getMotionRectangles_0() {
     (( 0 )); return
 }
 functions -M MotionRectanglesResultsEvent__m_getMotionRectangles_0 1 1
-MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO() {
+MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO__xMotionRectangles() {
     local -i this=${1/#$jMIN/$jMINX} p_motionRectangles=${2/#$jMIN/$jMINX}
     local -i l_motionRectangles=0
     (( l_motionRectangles = p_motionRectangles ))
     (( MotionRectanglesResultsEvent__uset_motionRectangles(this, l_motionRectangles) ))
     (( 0 )); return
 }
-functions -M MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO 2 2
+functions -M MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO__xMotionRectangles 2 2
 MotionRectanglesResultsEvent__m_getFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MotionRectanglesResultsEvent__uget_frame(this) )); return

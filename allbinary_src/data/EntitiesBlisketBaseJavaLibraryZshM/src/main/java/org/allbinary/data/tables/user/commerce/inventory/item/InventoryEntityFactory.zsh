@@ -91,7 +91,7 @@ InventoryEntityFactory__m_getInventoryEntityInstance_0() {
             (( 0 )); return
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(InventoryEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_6c02ee66139c0945)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(InventoryEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_6c02ee66139c0945)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

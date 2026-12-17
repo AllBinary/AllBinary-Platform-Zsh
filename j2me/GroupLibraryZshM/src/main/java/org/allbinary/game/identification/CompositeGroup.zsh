@@ -73,7 +73,7 @@ CompositeGroup__m_clear_0() {
     (( 0 )); return
 }
 functions -M CompositeGroup__m_clear_0 1 1
-CompositeGroup__m_add_1__pO() {
+CompositeGroup__m_add_1__pO__xGroup() {
     local -i this=${1/#$jMIN/$jMINX} p_groupInterface=${2/#$jMIN/$jMINX}
     local -i l_groupInterface=0 l_commonStrings=0 l_groupCommonFactory=0 l_stringBuffer=0
     (( l_groupInterface = p_groupInterface ))
@@ -105,29 +105,29 @@ CompositeGroup__m_add_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(CompositeGroup__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_ADD(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(CompositeGroup__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_ADD(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface) ))
+    (( jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CompositeGroup__m_add_1__pO 2 2
-CompositeGroup__m_isInGroup_1__pO() {
+functions -M CompositeGroup__m_add_1__pO__xGroup 2 2
+CompositeGroup__m_isInGroup_1__pO__xGroup() {
     local -i this=${1/#$jMIN/$jMINX} p_groupInterface=${2/#$jMIN/$jMINX}
     local -i l_groupInterface=0
     (( l_groupInterface = p_groupInterface ))
-    if (( jt(jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface)) )); then
+    if (( jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)) )); then
         (( 1 )); return
     else
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CompositeGroup__m_isInGroup_1__pO 2 2
+functions -M CompositeGroup__m_isInGroup_1__pO__xGroup 2 2
 CompositeGroup__m_getGroup_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CompositeGroup__uget_groupInterface(this) )); return

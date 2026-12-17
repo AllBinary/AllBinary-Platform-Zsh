@@ -81,7 +81,7 @@ NumberStringHud__new_6() {
     (( this )); return
 }
 functions -M NumberStringHud__new_6 6 6
-NumberStringHud__m_updateMeasurement_1__pO() {
+NumberStringHud__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -89,17 +89,17 @@ NumberStringHud__m_updateMeasurement_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NumberStringHud__uset_offset(this, ji((jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO(l_font)))) ))
+    (( NumberStringHud__uset_offset(this, ji((jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicHud__m_updateMeasurement_1__hO(this, l_graphics) ))
+    (( BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M NumberStringHud__m_updateMeasurement_1__pO 2 2
+functions -M NumberStringHud__m_updateMeasurement_1__pO__xGraphics 2 2
 NumberStringHud__m_get_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( NumberStringHud__uget_value(this) )); return
@@ -147,24 +147,24 @@ NumberStringHud__m_reduce_1__pI() {
     (( 0 )); return
 }
 functions -M NumberStringHud__m_reduce_1__pI 2 2
-NumberStringHud__m_paint_1__pO() {
+NumberStringHud__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, NumberStringHud__uget_PREPEND_STRING(this), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(this)), NumberStringHud__uget_valueString(this), 0, NumberStringHud__uget_valueTotalDigits(this), NumberStringHud__uget_offset(this)) ))
+    (( BasicHud__m_paintDX_8__hOAIIAIII__xGraphics_0_int_int_0_int_int_int(this, l_graphics, NumberStringHud__uget_PREPEND_STRING(this), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(this)), NumberStringHud__uget_valueString(this), 0, NumberStringHud__uget_valueTotalDigits(this), NumberStringHud__uget_offset(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M NumberStringHud__m_paint_1__pO 2 2
-NumberStringHud__m_paintXY_3__pOII() {
+functions -M NumberStringHud__m_paint_1__pO__xGraphics 2 2
+NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_charArray=0 l_len=0 l_charArray2=0 l_len2=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_process_1__hO(NumberStringHud__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(NumberStringHud__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -172,26 +172,26 @@ NumberStringHud__m_paintXY_3__pOII() {
     (( l_len = jr_alen(NumberStringHud__uget_PREPEND_STRING(this)) ))
     (( l_charArray2 = NumberStringHud__uget_valueString(this) ))
     (( l_len2 = NumberStringHud__uget_valueTotalDigits(this) ))
-    (( jm_setBasicColorP_2__hOU(NumberStringHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this)) ))
+    (( jm_setBasicColorP_2__hOU__xGraphics_0(NumberStringHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0) ))
+    (( jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_len2, ji((l_x - NumberStringHud__uget_offset(this))), l_y, 0) ))
+    (( jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0, l_len2, ji((l_x - NumberStringHud__uget_offset(this))), l_y, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M NumberStringHud__m_paintXY_3__pOII 4 4
-NumberStringHud__m_paintThreed_1__pO() {
+functions -M NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int 4 4
+NumberStringHud__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M NumberStringHud__m_paintThreed_1__pO 2 2
+functions -M NumberStringHud__m_paintThreed_1__pO__xGraphics 2 2
 

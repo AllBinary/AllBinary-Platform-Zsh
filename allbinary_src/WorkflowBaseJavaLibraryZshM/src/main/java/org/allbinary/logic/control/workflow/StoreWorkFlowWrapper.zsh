@@ -87,7 +87,7 @@ StoreWorkFlowWrapper__m_getStoreName_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(StoreWorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_26882788f0e9fb3b)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreWorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_26882788f0e9fb3b)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

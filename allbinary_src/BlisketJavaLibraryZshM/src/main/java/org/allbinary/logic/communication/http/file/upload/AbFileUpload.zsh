@@ -54,12 +54,12 @@ AbFileUpload__new_1() {
     (( this )); return
 }
 functions -M AbFileUpload__new_1 1 1
-AbFileUpload__m_getItemIterator_1__pO() {
+AbFileUpload__m_getItemIterator_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX}
     local -i l_request=0
     (( l_request = p_request ))
-    (( FileUpload__m_getItemIterator_1__hO(this, ServletRequestContext__new_1(l_request)) )); return
+    (( FileUpload__m_getItemIterator_1__hO__xServletRequestContext(this, ServletRequestContext__new_1(l_request)) )); return
     (( 0 )); return
 }
-functions -M AbFileUpload__m_getItemIterator_1__pO 2 2
+functions -M AbFileUpload__m_getItemIterator_1__pO__xHttpServletRequest 2 2
 

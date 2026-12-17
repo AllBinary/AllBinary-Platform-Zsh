@@ -90,18 +90,18 @@ ABTextFieldItem__m_getFontHeight_0() {
     (( 0 )); return
 }
 functions -M ABTextFieldItem__m_getFontHeight_0 1 1
-ABTextFieldItem__m_setBackgroundBasicColorP_1__pO() {
+ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
     (( 0 )); return
 }
-functions -M ABTextFieldItem__m_setBackgroundBasicColorP_1__pO 2 2
-ABTextFieldItem__m_setForegroundBasicColorP_1__pO() {
+functions -M ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor 2 2
+ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
     (( 0 )); return
 }
-functions -M ABTextFieldItem__m_setForegroundBasicColorP_1__pO 2 2
+functions -M ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor 2 2
 

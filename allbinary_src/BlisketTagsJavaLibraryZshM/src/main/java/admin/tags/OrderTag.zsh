@@ -88,7 +88,7 @@ OrderTag__m_process_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -107,7 +107,7 @@ OrderTag__m_process_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_b6fa569a77eb57c3)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(OrderTag__uget_logUtil(this), jgetf_EXCEPTION(OrderTag__uget_commonStrings(this)), this, jgetf_PROCESS(OrderTag__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(OrderTag__uget_logUtil(this), jgetf_EXCEPTION(OrderTag__uget_commonStrings(this)), this, jgetf_PROCESS(OrderTag__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -136,7 +136,7 @@ OrderTag__m_setPaymentGateway_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -155,7 +155,7 @@ OrderTag__m_setPaymentGateway_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_c460ab207fd18f7e)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(OrderTag__uget_logUtil(this), jgetf_EXCEPTION(OrderTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1162964b5af04770)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(OrderTag__uget_logUtil(this), jgetf_EXCEPTION(OrderTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1162964b5af04770)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -177,7 +177,7 @@ OrderTag__m_doStartTag_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hUS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this)) ))
+            (( jm_put_2__hSS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi

@@ -51,7 +51,7 @@ SetLicenseInitInfo__initFields() {
 functions -M SetLicenseInitInfo__initFields 1 1
 SetLicenseInitInfo__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_options=${2/#$jMIN/$jMINX}
-    local -i l_options=0 l_index=0 jfirst_N68790=0
+    local -i l_options=0 l_index=0 jfirst_N70439=0
     (( l_options = p_options ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -63,12 +63,12 @@ SetLicenseInitInfo__init_1() {
         (( 0 )); return
     fi
     (( l_index = 1 ))
-    (( jfirst_N68790 = 1 ))
+    (( jfirst_N70439 = 1 ))
     while true; do
-        if (( (!jfirst_N68790) )); then
+        if (( (!jfirst_N70439) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68790 = 0 ))
+        (( jfirst_N70439 = 0 ))
         if (( (!jt(jb((l_index < jr_alen(l_options))))) )); then
             break
         fi
@@ -110,7 +110,7 @@ SetLicenseInitInfo__m_getLicenseInitInfo_0() {
     (( 0 )); return
 }
 functions -M SetLicenseInitInfo__m_getLicenseInitInfo_0 1 1
-SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO() {
+SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_licenceServerVector=${2/#$jMIN/$jMINX}
     local -i l_licenceServerVector=0 l_licenseInitInfo=0 l_file=0 l_reader=0 l_lineNumberReader=0 l_e=0
     (( l_licenceServerVector = p_licenceServerVector ))
@@ -154,7 +154,7 @@ SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_write_1__hO(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo) ))
+        (( jm_write_1__hO__xLicenseInitInfo(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -181,7 +181,7 @@ SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO 2 2
+functions -M SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList 2 2
 SetLicenseInitInfo__s_main_1__pA() {
     local -i p_args=${1/#$jMIN/$jMINX}
     local -i l_args=0 l_initInfo=0
@@ -191,7 +191,7 @@ SetLicenseInitInfo__s_main_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_createNewLicenseInitInfo_1__hO(l_initInfo, BasicArrayListD__new_0()) ))
+    (( jm_createNewLicenseInitInfo_1__hO__xBasicArrayListD(l_initInfo, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

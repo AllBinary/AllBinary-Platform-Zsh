@@ -72,9 +72,9 @@ BasicRandomAI__new_4() {
     (( this )); return
 }
 functions -M BasicRandomAI__new_4 4 4
-BasicRandomAI__m_processAI_1__pO() {
+BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_repeat=0 l_repeatLikelyhoodIntegerArray=0 l_likelyhoodIntegerArray=0 l_size=0 l_likelyhoodIntegerKeyArray=0 l_index=0 jfirst_N78216=0 l_key=0
+    local -i l_allBinaryLayerManager=0 l_repeat=0 l_repeatLikelyhoodIntegerArray=0 l_likelyhoodIntegerArray=0 l_size=0 l_likelyhoodIntegerKeyArray=0 l_index=0 jfirst_N78309=0 l_key=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     if (( jt(jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) )); then
         (( BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this)))) ))
@@ -101,12 +101,12 @@ BasicRandomAI__m_processAI_1__pO() {
             (( l_size = jr_alen(BasicRandomAI__uget_keyArray(this)) ))
             (( l_likelyhoodIntegerKeyArray = 0 ))
             (( l_index = 0 ))
-            (( jfirst_N78216 = 1 ))
+            (( jfirst_N78309 = 1 ))
             while true; do
-                if (( (!jfirst_N78216) )); then
+                if (( (!jfirst_N78309) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N78216 = 0 ))
+                (( jfirst_N78309 = 0 ))
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
@@ -139,5 +139,5 @@ BasicRandomAI__m_processAI_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicRandomAI__m_processAI_1__pO 2 2
+functions -M BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 

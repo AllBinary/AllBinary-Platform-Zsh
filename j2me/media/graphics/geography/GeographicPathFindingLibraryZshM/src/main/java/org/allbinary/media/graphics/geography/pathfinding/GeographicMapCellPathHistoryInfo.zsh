@@ -77,68 +77,68 @@ GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0() {
     (( 0 )); return
 }
 functions -M GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0 1 1
-GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO() {
+GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_previousGeographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_previousGeographicMapCellPosition=0
     (( l_previousGeographicMapCellPosition = p_previousGeographicMapCellPosition ))
     (( GeographicMapCellPathHistoryInfo__uset_previousGeographicMapCellPosition(this, l_previousGeographicMapCellPosition) ))
     (( 0 )); return
 }
-functions -M GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO 2 2
+functions -M GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2 2
 GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPosition_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GeographicMapCellPathHistoryInfo__uget_previousOnPathGeographicMapCellPosition(this) )); return
     (( 0 )); return
 }
 functions -M GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPosition_0 1 1
-GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO() {
+GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_previousOnPathGeographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_previousOnPathGeographicMapCellPosition=0
     (( l_previousOnPathGeographicMapCellPosition = p_previousOnPathGeographicMapCellPosition ))
     (( GeographicMapCellPathHistoryInfo__uset_previousOnPathGeographicMapCellPosition(this, l_previousOnPathGeographicMapCellPosition) ))
     (( 0 )); return
 }
-functions -M GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO 2 2
+functions -M GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2 2
 GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellPosition_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GeographicMapCellPathHistoryInfo__uget_nextUnvisitedOnPathGeographicMapCellPosition(this) )); return
     (( 0 )); return
 }
 functions -M GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellPosition_0 1 1
-GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO() {
+GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_nextUnvisitedOnPathGeographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_nextUnvisitedOnPathGeographicMapCellPosition=0
     (( l_nextUnvisitedOnPathGeographicMapCellPosition = p_nextUnvisitedOnPathGeographicMapCellPosition ))
     (( GeographicMapCellPathHistoryInfo__uset_nextUnvisitedOnPathGeographicMapCellPosition(this, l_nextUnvisitedOnPathGeographicMapCellPosition) ))
     (( 0 )); return
 }
-functions -M GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO 2 2
+functions -M GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2 2
 GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GeographicMapCellPathHistoryInfo__uget_nextOnPathGeographicMapCellPosition(this) )); return
     (( 0 )); return
 }
 functions -M GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0 1 1
-GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO() {
+GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_nextOnPathGeographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_nextOnPathGeographicMapCellPosition=0
     (( l_nextOnPathGeographicMapCellPosition = p_nextOnPathGeographicMapCellPosition ))
     (( GeographicMapCellPathHistoryInfo__uset_nextOnPathGeographicMapCellPosition(this, l_nextOnPathGeographicMapCellPosition) ))
     (( 0 )); return
 }
-functions -M GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO 2 2
+functions -M GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2 2
 GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPosition_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GeographicMapCellPathHistoryInfo__uget_nextChosenOnPathGeographicMapCellPosition(this) )); return
     (( 0 )); return
 }
 functions -M GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPosition_0 1 1
-GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO() {
+GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_nextChosenOnPathGeographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_nextChosenOnPathGeographicMapCellPosition=0
     (( l_nextChosenOnPathGeographicMapCellPosition = p_nextChosenOnPathGeographicMapCellPosition ))
     (( GeographicMapCellPathHistoryInfo__uset_nextChosenOnPathGeographicMapCellPosition(this, l_nextChosenOnPathGeographicMapCellPosition) ))
     (( 0 )); return
 }
-functions -M GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO 2 2
+functions -M GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2 2
 

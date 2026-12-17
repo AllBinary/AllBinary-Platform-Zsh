@@ -59,7 +59,7 @@ NumberLayersSequenceAI__new_4() {
     (( this )); return
 }
 functions -M NumberLayersSequenceAI__new_4 4 4
-NumberLayersSequenceAI__m_processAI_1__pO() {
+NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -71,11 +71,11 @@ NumberLayersSequenceAI__m_processAI_1__pO() {
             fi
         fi
     fi
-    (( SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager) ))
+    (( SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M NumberLayersSequenceAI__m_processAI_1__pO 2 2
+functions -M NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 

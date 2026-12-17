@@ -79,7 +79,7 @@ PaintableToImageUtil__s_getImage_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(l_paintableInterface, l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(l_paintableInterface, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

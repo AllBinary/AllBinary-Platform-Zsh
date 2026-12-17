@@ -114,7 +114,7 @@ GenericProfileDataWorkerType__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(GenericProfileDataWorkerType__sget_hashMap(), jm_getName_0(this), this) ))
+    (( jm_put_2__hSO__xString_0(GenericProfileDataWorkerType__sget_hashMap(), jm_getName_0(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -147,18 +147,18 @@ GenericProfileDataWorkerType__m_setName_1__pS() {
     (( 0 )); return
 }
 functions -M GenericProfileDataWorkerType__m_setName_1__pS 2 2
-GenericProfileDataWorkerType__m_toXmlNode_1__pO() {
+GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
     (( l_document = p_document ))
-    (( l_node = ModDomHelper__s_createTextNode_3__hOSS(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this)) ))
+    (( l_node = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M GenericProfileDataWorkerType__m_toXmlNode_1__pO 2 2
+functions -M GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument 2 2
 GenericProfileDataWorkerType__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jr_concat(jr_str(jr_lit(jls_58ffbd99aa1b57a2)), jm_getName_0(this)) )); return
@@ -170,7 +170,7 @@ GenericProfileDataWorkerType__s_getInstance_1__pO() {
     local -i l_node=0 l_name=0
     (( GenericProfileDataWorkerType__clinit() ))
     (( l_node = p_node ))
-    (( l_name = DomNodeHelper__s_getTextNodeValue_1__hO(l_node) ))
+    (( l_name = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

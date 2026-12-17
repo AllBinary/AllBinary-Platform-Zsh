@@ -76,9 +76,9 @@ EmailEventHandlerUtil__new_0() {
     (( this )); return
 }
 functions -M EmailEventHandlerUtil__new_0 0 0
-EmailEventHandlerUtil__m_getEventHandler_3__pOOO() {
+EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_userEmailEventNameData=${3/#$jMIN/$jMINX} p_userVector=${4/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_userEmailEventNameData=0 l_userVector=0 l_stringBuffer=0 l_userEmailEventHandler=0 l_size=0 l_index=0 jfirst_N71244=0 l_userInterface=0 l_vector=0
+    local -i l_abeClientInformation=0 l_userEmailEventNameData=0 l_userVector=0 l_stringBuffer=0 l_userEmailEventHandler=0 l_size=0 l_index=0 jfirst_N71346=0 l_userInterface=0 l_vector=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_userEmailEventNameData = p_userEmailEventNameData ))
     (( l_userVector = p_userVector ))
@@ -99,7 +99,7 @@ EmailEventHandlerUtil__m_getEventHandler_3__pOOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(EmailEventHandlerUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_51daa258c8b4539e))) ))
+        (( jm_putF_3__hSOS__xString_0_String(EmailEventHandlerUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_51daa258c8b4539e))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -108,7 +108,7 @@ EmailEventHandlerUtil__m_getEventHandler_3__pOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListener_1__hO(l_userEmailEventHandler, LogUserEmailEventListenerModule__new_0()) ))
+    (( jm_addListener_1__hO__xLogUserEmailEventListenerModule(l_userEmailEventHandler, LogUserEmailEventListenerModule__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,12 +117,12 @@ EmailEventHandlerUtil__m_getEventHandler_3__pOOO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71244 = 1 ))
+    (( jfirst_N71346 = 1 ))
     while true; do
-        if (( (!jfirst_N71244) )); then
+        if (( (!jfirst_N71346) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71244 = 0 ))
+        (( jfirst_N71346 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -130,11 +130,11 @@ EmailEventHandlerUtil__m_getEventHandler_3__pOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_vector = EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO(l_abeClientInformation, l_userEmailEventNameData, l_userInterface) ))
+        (( l_vector = EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(l_abeClientInformation, l_userEmailEventNameData, l_userInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addListener_1__hO(l_userEmailEventHandler, l_vector) ))
+        (( jm_addListener_1__hO__xBasicArrayList(l_userEmailEventHandler, l_vector) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -145,7 +145,7 @@ EmailEventHandlerUtil__m_getEventHandler_3__pOOO() {
     (( l_userEmailEventHandler )); return
     (( 0 )); return
 }
-functions -M EmailEventHandlerUtil__m_getEventHandler_3__pOOO 4 4
+functions -M EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList 4 4
 EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__pOOO() {
     local -i p_abeClientInformation=${1/#$jMIN/$jMINX} p_userEmailEventNameData=${2/#$jMIN/$jMINX} p_userInterface=${3/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_userEmailEventNameData=0 l_userInterface=0 l_userConfigurationInterface=0 l_userEmailConfigurationInterface=0 l_userEmailEventsConfigurationInterface=0 l_userEmailEventListenerInterface=0 l_vector=0
@@ -165,7 +165,7 @@ EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__pOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_userEmailEventListenerInterface = jm_getEventListener_3__hOOO(l_userEmailEventsConfigurationInterface, l_abeClientInformation, l_userEmailEventNameData, l_userInterface) ))
+    (( l_userEmailEventListenerInterface = jm_getEventListener_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(l_userEmailEventsConfigurationInterface, l_abeClientInformation, l_userEmailEventNameData, l_userInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -173,7 +173,7 @@ EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__pOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_vector, l_userEmailEventListenerInterface) ))
+    (( jm_add_1__hO__xUserEmailEventListenerInterface(l_vector, l_userEmailEventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

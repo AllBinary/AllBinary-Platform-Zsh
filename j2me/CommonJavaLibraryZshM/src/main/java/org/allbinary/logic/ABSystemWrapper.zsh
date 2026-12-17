@@ -70,7 +70,7 @@ ABSystemWrapper__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ABSystemWrapper__s_getInstance_0 0 0
-ABSystemWrapper__m_arraycopy_5__pOIOII() {
+ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_src=${2/#$jMIN/$jMINX} p_srcPos=${3/#$jMIN/$jMINX} p_dest=${4/#$jMIN/$jMINX} p_destPos=${5/#$jMIN/$jMINX} p_length=${6/#$jMIN/$jMINX}
     local -i l_src=0 l_srcPos=0 l_dest=0 l_destPos=0 l_length=0
     (( l_src = p_src ))
@@ -84,7 +84,7 @@ ABSystemWrapper__m_arraycopy_5__pOIOII() {
     fi
     (( 0 )); return
 }
-functions -M ABSystemWrapper__m_arraycopy_5__pOIOII 6 6
+functions -M ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int 6 6
 ABSystemWrapper__m_currentTimeMillis_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( System__s_currentTimeMillis_0() )); return

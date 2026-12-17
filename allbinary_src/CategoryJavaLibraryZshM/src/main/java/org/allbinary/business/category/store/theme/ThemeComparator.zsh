@@ -51,7 +51,7 @@ ThemeComparator__new_0() {
     (( this )); return
 }
 functions -M ThemeComparator__new_0 0 0
-ThemeComparator__m_compare_2__pOO() {
+ThemeComparator__m_compare_2__pOO__xAny_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX} p_object2=${3/#$jMIN/$jMINX}
     local -i l_anyType=0 l_object2=0 l_string=0 l_string2=0
     (( l_anyType = p_anyType ))
@@ -61,5 +61,5 @@ ThemeComparator__m_compare_2__pOO() {
     (( jm_compareTo_1__hS(l_string, l_string2) )); return
     (( 0 )); return
 }
-functions -M ThemeComparator__m_compare_2__pOO 3 3
+functions -M ThemeComparator__m_compare_2__pOO__xAny_Any 3 3
 

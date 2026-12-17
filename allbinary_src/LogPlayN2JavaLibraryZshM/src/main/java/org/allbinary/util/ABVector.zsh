@@ -79,30 +79,30 @@ ABVector__m_isEmpty_0() {
     (( 0 )); return
 }
 functions -M ABVector__m_isEmpty_0 1 1
-ABVector__m_contains_1__pO() {
+ABVector__m_contains_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX}
     local -i l_obj=0
     (( l_obj = p_obj ))
-    (( Vector__m_contains_1__hO(this, l_obj) )); return
+    (( Vector__m_contains_1__hO__xAny(this, l_obj) )); return
     (( 0 )); return
 }
-functions -M ABVector__m_contains_1__pO 2 2
-ABVector__m_indexOf_1__pO() {
+functions -M ABVector__m_contains_1__pO__xAny 2 2
+ABVector__m_indexOf_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX}
     local -i l_obj=0
     (( l_obj = p_obj ))
-    (( Vector__m_indexOf_1__hO(this, l_obj) )); return
+    (( Vector__m_indexOf_1__hO__xAny(this, l_obj) )); return
     (( 0 )); return
 }
-functions -M ABVector__m_indexOf_1__pO 2 2
-ABVector__m_lastIndexOf_1__pO() {
+functions -M ABVector__m_indexOf_1__pO__xAny 2 2
+ABVector__m_lastIndexOf_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX}
     local -i l_obj=0
     (( l_obj = p_obj ))
-    (( Vector__m_lastIndexOf_1__hO(this, l_obj) )); return
+    (( Vector__m_lastIndexOf_1__hO__xAny(this, l_obj) )); return
     (( 0 )); return
 }
-functions -M ABVector__m_lastIndexOf_1__pO 2 2
+functions -M ABVector__m_lastIndexOf_1__pO__xAny 2 2
 ABVector__m_elementAt_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
@@ -123,18 +123,18 @@ ABVector__m_lastElement_0() {
     (( 0 )); return
 }
 functions -M ABVector__m_lastElement_0 1 1
-ABVector__m_setElementAt_2__pOI() {
+ABVector__m_setElementAt_2__pOI__xE_int() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX}
     local -i l_obj=0 l_index=0
     (( l_obj = p_obj ))
     (( l_index = p_index ))
-    (( Vector__m_setElementAt_2__hOI(this, l_obj, l_index) ))
+    (( Vector__m_setElementAt_2__hOI__xE_int(this, l_obj, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ABVector__m_setElementAt_2__pOI 3 3
+functions -M ABVector__m_setElementAt_2__pOI__xE_int 3 3
 ABVector__m_removeElementAt_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
@@ -146,37 +146,37 @@ ABVector__m_removeElementAt_1__pI() {
     (( 0 )); return
 }
 functions -M ABVector__m_removeElementAt_1__pI 2 2
-ABVector__m_addElement_1__pO() {
+ABVector__m_addElement_1__pO__xE() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX}
     local -i l_obj=0
     (( l_obj = p_obj ))
-    (( Vector__m_addElement_1__hO(this, l_obj) ))
+    (( Vector__m_addElement_1__hO__xE(this, l_obj) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ABVector__m_addElement_1__pO 2 2
-ABVector__m_insertElementAt_2__pOI() {
+functions -M ABVector__m_addElement_1__pO__xE 2 2
+ABVector__m_insertElementAt_2__pOI__xE_int() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX}
     local -i l_obj=0 l_index=0
     (( l_obj = p_obj ))
     (( l_index = p_index ))
-    (( Vector__m_insertElementAt_2__hOI(this, l_obj, l_index) ))
+    (( Vector__m_insertElementAt_2__hOI__xE_int(this, l_obj, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ABVector__m_insertElementAt_2__pOI 3 3
-ABVector__m_removeElement_1__pO() {
+functions -M ABVector__m_insertElementAt_2__pOI__xE_int 3 3
+ABVector__m_removeElement_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX}
     local -i l_obj=0
     (( l_obj = p_obj ))
-    (( Vector__m_removeElement_1__hO(this, l_obj) )); return
+    (( Vector__m_removeElement_1__hO__xAny(this, l_obj) )); return
     (( 0 )); return
 }
-functions -M ABVector__m_removeElement_1__pO 2 2
+functions -M ABVector__m_removeElement_1__pO__xAny 2 2
 ABVector__m_removeAllElements_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Vector__m_removeAllElements_0(this) ))
@@ -198,43 +198,43 @@ ABVector__m_toArray_0() {
     (( 0 )); return
 }
 functions -M ABVector__m_toArray_0 1 1
-ABVector__m_set_2__pIO() {
+ABVector__m_set_2__pIO__xint_E() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX} p_element=${3/#$jMIN/$jMINX}
     local -i l_index=0 l_element=0
     (( l_index = p_index ))
     (( l_element = p_element ))
-    (( Vector__m_set_2__hIO(this, l_index, l_element) )); return
+    (( Vector__m_set_2__hIO__xint_E(this, l_index, l_element) )); return
     (( 0 )); return
 }
-functions -M ABVector__m_set_2__pIO 3 3
-ABVector__m_add_1__pO() {
+functions -M ABVector__m_set_2__pIO__xint_E 3 3
+ABVector__m_add_1__pO__xE() {
     local -i this=${1/#$jMIN/$jMINX} p_element=${2/#$jMIN/$jMINX}
     local -i l_element=0
     (( l_element = p_element ))
-    (( Vector__m_add_1__hO(this, l_element) )); return
+    (( Vector__m_add_1__hO__xE(this, l_element) )); return
     (( 0 )); return
 }
-functions -M ABVector__m_add_1__pO 2 2
-ABVector__m_remove_1__pO() {
+functions -M ABVector__m_add_1__pO__xE 2 2
+ABVector__m_remove_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX}
     local -i l_obj=0
     (( l_obj = p_obj ))
-    (( Vector__m_remove_1__hO(this, l_obj) )); return
+    (( Vector__m_remove_1__hO__xAny(this, l_obj) )); return
     (( 0 )); return
 }
-functions -M ABVector__m_remove_1__pO 2 2
-ABVector__m_add_2__pIO() {
+functions -M ABVector__m_remove_1__pO__xAny 2 2
+ABVector__m_add_2__pIO__xint_E() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX} p_element=${3/#$jMIN/$jMINX}
     local -i l_index=0 l_element=0
     (( l_index = p_index ))
     (( l_element = p_element ))
-    (( Vector__m_add_2__hIO(this, l_index, l_element) ))
+    (( Vector__m_add_2__hIO__xint_E(this, l_index, l_element) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ABVector__m_add_2__pIO 3 3
+functions -M ABVector__m_add_2__pIO__xint_E 3 3
 ABVector__m_remove_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
@@ -252,14 +252,14 @@ ABVector__m_clear_0() {
     (( 0 )); return
 }
 functions -M ABVector__m_clear_0 1 1
-ABVector__m_equals_1__pO() {
+ABVector__m_equals_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX}
     local -i l_obj=0
     (( l_obj = p_obj ))
-    (( Vector__m_equals_1__hO(this, l_obj) )); return
+    (( Vector__m_equals_1__hO__xAny(this, l_obj) )); return
     (( 0 )); return
 }
-functions -M ABVector__m_equals_1__pO 2 2
+functions -M ABVector__m_equals_1__pO__xAny 2 2
 ABVector__m_hashCode_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Vector__m_hashCode_0(this) )); return

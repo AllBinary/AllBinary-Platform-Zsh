@@ -189,20 +189,20 @@ WindowsHardware__m_toString_0() {
     (( 0 )); return
 }
 functions -M WindowsHardware__m_toString_0 1 1
-WindowsHardware__m_compareTo_1__pO() {
+WindowsHardware__m_compareTo_1__pO__xHardwareInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_hardwareInterface=${2/#$jMIN/$jMINX}
     local -i l_hardwareInterface=0
     (( l_hardwareInterface = p_hardwareInterface ))
     (( 1 )); return
     (( 0 )); return
 }
-functions -M WindowsHardware__m_compareTo_1__pO 2 2
-WindowsHardware__m_difference_1__pO() {
+functions -M WindowsHardware__m_compareTo_1__pO__xHardwareInterface 2 2
+WindowsHardware__m_difference_1__pO__xHardwareInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_hardwareInterface=${2/#$jMIN/$jMINX}
     local -i l_hardwareInterface=0
     (( l_hardwareInterface = p_hardwareInterface ))
     (( jgetf_NULL_TABLE(StdUtil__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M WindowsHardware__m_difference_1__pO 2 2
+functions -M WindowsHardware__m_difference_1__pO__xHardwareInterface 2 2
 

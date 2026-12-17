@@ -79,7 +79,7 @@ MIDPUtil__m_createImageWH_2__pII() {
     (( 0 )); return
 }
 functions -M MIDPUtil__m_createImageWH_2__pII 3 3
-MIDPUtil__m_createImageFromByteArray_3__pAII() {
+MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_imageData=${2/#$jMIN/$jMINX} p_imageOffset=${3/#$jMIN/$jMINX} p_imageLength=${4/#$jMIN/$jMINX}
     local -i l_imageData=0 l_imageOffset=0 l_imageLength=0
     (( l_imageData = p_imageData ))
@@ -88,16 +88,16 @@ MIDPUtil__m_createImageFromByteArray_3__pAII() {
     (( Image__s_createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength) )); return
     (( 0 )); return
 }
-functions -M MIDPUtil__m_createImageFromByteArray_3__pAII 4 4
-MIDPUtil__m_createImageFromInputStream_1__pO() {
+functions -M MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int 4 4
+MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX}
     local -i l_inputStream=0
     (( l_inputStream = p_inputStream ))
     (( Image__s_createImageFromInputStream_1(l_inputStream) )); return
     (( 0 )); return
 }
-functions -M MIDPUtil__m_createImageFromInputStream_1__pO 2 2
-MIDPUtil__m_createPlayerFromInputStream_2__pOS() {
+functions -M MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream 2 2
+MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_type=${3/#$jMIN/$jMINX}
     local -i l_inputStream=0 l_type=0
     (( l_inputStream = p_inputStream ))
@@ -105,8 +105,8 @@ MIDPUtil__m_createPlayerFromInputStream_2__pOS() {
     (( Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type) )); return
     (( 0 )); return
 }
-functions -M MIDPUtil__m_createPlayerFromInputStream_2__pOS 3 3
-MIDPUtil__m_appendItem_2__pOO() {
+functions -M MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String 3 3
+MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem() {
     local -i this=${1/#$jMIN/$jMINX} p_form=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX}
     local -i l_form=0 l_item=0
     (( l_form = p_form ))
@@ -114,5 +114,5 @@ MIDPUtil__m_appendItem_2__pOO() {
     (( jm_appendItem_1(l_form, l_item) )); return
     (( 0 )); return
 }
-functions -M MIDPUtil__m_appendItem_2__pOO 3 3
+functions -M MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem 3 3
 

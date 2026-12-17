@@ -95,18 +95,18 @@ ScreenCaptureImagesWorker__m_setRunning_1__pZ() {
     (( 0 )); return
 }
 functions -M ScreenCaptureImagesWorker__m_setRunning_1__pZ 2 2
-ScreenCaptureImagesWorker__m_setThread_1__pO() {
+ScreenCaptureImagesWorker__m_setThread_1__pO__xThread() {
     local -i this=${1/#$jMIN/$jMINX} p_thread=${2/#$jMIN/$jMINX}
     local -i l_thread=0
     (( l_thread = p_thread ))
     (( 0 )); return
 }
-functions -M ScreenCaptureImagesWorker__m_setThread_1__pO 2 2
+functions -M ScreenCaptureImagesWorker__m_setThread_1__pO__xThread 2 2
 ScreenCaptureImagesWorker__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_timeHelper=0 l_bufferedImage=0 l_frame=0 l_capturedImageEvent=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_START(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_START(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -132,7 +132,7 @@ ScreenCaptureImagesWorker__m_run_0() {
                 break
             fi
             (( ScreenCaptureImagesWorker__sset_index(jladd(ScreenCaptureImagesWorker__sget_index(), 1)) ))
-            (( jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame)) ))
+            (( jm_add_1__hO__xBufferedImageFrameCacheable(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -140,11 +140,11 @@ ScreenCaptureImagesWorker__m_run_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( ScreenCaptureImagesWorker__u_fireEvent_1__hO(this, l_capturedImageEvent) ))
+            (( ScreenCaptureImagesWorker__u_fireEvent_1__hO__xCapturedImageWorkerResultsEvent(this, l_capturedImageEvent) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(ScreenCaptureImagesWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(ScreenCaptureImagesWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -156,7 +156,7 @@ ScreenCaptureImagesWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_END(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_END(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -165,7 +165,7 @@ ScreenCaptureImagesWorker__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_EXCEPTION(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_EXCEPTION(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

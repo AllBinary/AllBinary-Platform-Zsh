@@ -103,12 +103,12 @@ StoreFrontsRequestHelper__m_update_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_update_1__hO(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_hashMapData) ))
+        (( jm_update_1__hO__xHashMap(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_hashMapData) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_8d46c0eba03b9e90))) ))
+            (( jm_putF_3__hSOS__xString_0_String(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_8d46c0eba03b9e90))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -121,7 +121,7 @@ StoreFrontsRequestHelper__m_update_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_77497296a390cdd3)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90)), l_e) ))
+            (( jm_put_4__hUOSU__x0_0_String_0(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -229,11 +229,11 @@ StoreFrontsRequestHelper__m_sendStoreCreatedEmails_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_receiveEmailInfo_2__hUO(l_storeAdminUserEmailEventHandler, UserEmailEventNameData__sget_STORECREATED(), l_storeAdminEmailInfo) ))
+    (( jm_receiveEmailInfo_2__hUO__x0_EmailInfo(l_storeAdminUserEmailEventHandler, UserEmailEventNameData__sget_STORECREATED(), l_storeAdminEmailInfo) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_STORECREATED(), l_adminEmailInfo) ))
+    (( jm_receiveEmailInfo_2__hUO__x0_EmailInfo(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_STORECREATED(), l_adminEmailInfo) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -273,7 +273,7 @@ StoreFrontsRequestHelper__m_install_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_1855d41a84d6044c))) ))
+            (( jm_putF_3__hSOS__xString_0_String(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_1855d41a84d6044c))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -286,7 +286,7 @@ StoreFrontsRequestHelper__m_install_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_9db833013e878663)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1855d41a84d6044c)), l_e) ))
+            (( jm_put_4__hUOSU__x0_0_String_0(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1855d41a84d6044c)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -308,12 +308,12 @@ StoreFrontsRequestHelper__m_insert_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_insert_1__hO(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_values) ))
+        (( jm_insert_1__hO__xBasicArrayList(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_values) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
+            (( jm_putF_3__hSOS__xString_0_String(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -326,7 +326,7 @@ StoreFrontsRequestHelper__m_insert_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_1d610d00f0557a80)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_90f51d2511b08461)), l_e) ))
+            (( jm_put_4__hUOSU__x0_0_String_0(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_90f51d2511b08461)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -349,7 +349,7 @@ StoreFrontsRequestHelper__m_delete_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2))) ))
+            (( jm_putF_3__hSOS__xString_0_String(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -362,7 +362,7 @@ StoreFrontsRequestHelper__m_delete_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_fe3b8aada2f38ce0)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2)), l_e) ))
+            (( jm_put_4__hUOSU__x0_0_String_0(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

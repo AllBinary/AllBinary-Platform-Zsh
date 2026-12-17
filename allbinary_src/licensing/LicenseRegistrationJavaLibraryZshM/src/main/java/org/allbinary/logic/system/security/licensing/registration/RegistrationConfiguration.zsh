@@ -90,7 +90,7 @@ RegistrationConfiguration__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(RegistrationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(RegistrationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -137,7 +137,7 @@ RegistrationConfiguration__m_read_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a2327e2f172ca7df))), jm_toString_0(this))), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a2327e2f172ca7df))), jm_toString_0(this))), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -146,10 +146,10 @@ RegistrationConfiguration__m_read_0() {
 functions -M RegistrationConfiguration__m_read_0 1 1
 RegistrationConfiguration__m_write_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_dataOutputStream=0 l_fileInputStreamFactory=0 l_fileOutputStream=0 jsave_N71475=0
+    local -i l_dataOutputStream=0 l_fileInputStreamFactory=0 l_fileOutputStream=0 jsave_N71595=0
     (( l_dataOutputStream = 0 ))
     while true; do
-        (( jm_putF_3__hSOS(RegistrationConfiguration__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6bcb755cd2c2cbdb))), jm_toString_0(this))), this, jr_str(jr_lit(jls_80d0afcb851477df))) ))
+        (( jm_putF_3__hSOS__xString_0_String(RegistrationConfiguration__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6bcb755cd2c2cbdb))), jm_toString_0(this))), this, jr_str(jr_lit(jls_80d0afcb851477df))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -175,14 +175,14 @@ RegistrationConfiguration__m_write_0() {
         fi
         break
     done
-    (( jsave_N71475 = jexc ))
+    (( jsave_N71595 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N71475 ))
+        (( jexc = jsave_N71595 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

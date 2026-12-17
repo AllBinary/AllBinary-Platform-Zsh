@@ -65,9 +65,9 @@ FlockingAI__new_3() {
     (( this )); return
 }
 functions -M FlockingAI__new_3 3 3
-FlockingAI__m_processAI_1__pO() {
+FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_maxDistance=0 l_farAllbinaryLayer=0 l_groupLayerManagerListener=0 l_list=0 l_size=0 l_allBinaryLayer=0 l_ownerLayerInterface=0 l_index=0 jfirst_N80771=0 l_distance=0
+    local -i l_allBinaryLayerManager=0 l_maxDistance=0 l_farAllbinaryLayer=0 l_groupLayerManagerListener=0 l_list=0 l_size=0 l_allBinaryLayer=0 l_ownerLayerInterface=0 l_index=0 jfirst_N80907=0 l_distance=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_maxDistance = 0 ))
     (( l_farAllbinaryLayer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER() ))
@@ -86,12 +86,12 @@ FlockingAI__m_processAI_1__pO() {
     (( l_allBinaryLayer = 0 ))
     (( l_ownerLayerInterface = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N80771 = 1 ))
+    (( jfirst_N80907 = 1 ))
     while true; do
-        if (( (!jfirst_N80771) )); then
+        if (( (!jfirst_N80907) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80771 = 0 ))
+        (( jfirst_N80907 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -100,7 +100,7 @@ FlockingAI__m_processAI_1__pO() {
             break
         fi
         if (( jt(jb((jm_getType_0(l_allBinaryLayer) != WeaponLayer__s_getStaticType_0()))) )); then
-            (( l_distance = jm_getXYDistance_1__hO(this, l_allBinaryLayer) ))
+            (( l_distance = jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -147,8 +147,8 @@ FlockingAI__m_processAI_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FlockingAI__m_processAI_1__pO 2 2
-FlockingAI__m_getXYDistance_1__pO() {
+functions -M FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
+FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayer=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayer=0 l_ownerLayerInterface=0 l_xTotalDistance=0 l_yTotalDistance=0 l_mathUtil=0 l_totalDistance=0
     (( l_allBinaryLayer = p_allBinaryLayer ))
@@ -175,5 +175,5 @@ FlockingAI__m_getXYDistance_1__pO() {
     (( l_totalDistance )); return
     (( 0 )); return
 }
-functions -M FlockingAI__m_getXYDistance_1__pO 2 2
+functions -M FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer 2 2
 

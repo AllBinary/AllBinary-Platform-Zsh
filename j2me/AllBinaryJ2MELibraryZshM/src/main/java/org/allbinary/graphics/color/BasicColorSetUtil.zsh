@@ -71,7 +71,7 @@ BasicColorSetUtil__new_0() {
     (( this )); return
 }
 functions -M BasicColorSetUtil__new_0 0 0
-BasicColorSetUtil__m_setBasicColorP_2__pOO() {
+BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_basicColor=${3/#$jMIN/$jMINX}
     local -i l_graphics=0 l_basicColor=0
     (( l_graphics = p_graphics ))
@@ -82,8 +82,8 @@ BasicColorSetUtil__m_setBasicColorP_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M BasicColorSetUtil__m_setBasicColorP_2__pOO 3 3
-BasicColorSetUtil__m_setBasicColorP3_3__pOOI() {
+functions -M BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor 3 3
+BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_basicColor=${3/#$jMIN/$jMINX} p_value=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_basicColor=0 l_value=0
     (( l_graphics = p_graphics ))
@@ -95,5 +95,5 @@ BasicColorSetUtil__m_setBasicColorP3_3__pOOI() {
     fi
     (( 0 )); return
 }
-functions -M BasicColorSetUtil__m_setBasicColorP3_3__pOOI 4 4
+functions -M BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int 4 4
 

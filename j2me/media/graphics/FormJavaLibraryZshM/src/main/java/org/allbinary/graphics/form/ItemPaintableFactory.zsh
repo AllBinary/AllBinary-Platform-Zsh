@@ -70,12 +70,12 @@ ItemPaintableFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ItemPaintableFactory__s_getInstance_0 0 0
-ItemPaintableFactory__m_getInstanceItemPaintable_1__pO() {
+ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm() {
     local -i this=${1/#$jMIN/$jMINX} p_paintableForm=${2/#$jMIN/$jMINX}
     local -i l_paintableForm=0
     (( l_paintableForm = p_paintableForm ))
     (( ItemPaintableFactory__sget_instance() )); return
     (( 0 )); return
 }
-functions -M ItemPaintableFactory__m_getInstanceItemPaintable_1__pO 2 2
+functions -M ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm 2 2
 

@@ -56,14 +56,14 @@ Video__new_1() {
     (( this )); return
 }
 functions -M Video__new_1 1 1
-Video__m_compareTo_1__pO() {
+Video__m_compareTo_1__pO__xHardwareComponentInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_componentInterface=${2/#$jMIN/$jMINX}
     local -i l_componentInterface=0
     (( l_componentInterface = p_componentInterface ))
     (( 1 )); return
     (( 0 )); return
 }
-functions -M Video__m_compareTo_1__pO 2 2
+functions -M Video__m_compareTo_1__pO__xHardwareComponentInterface 2 2
 Video__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Video__uget_data(this) )); return

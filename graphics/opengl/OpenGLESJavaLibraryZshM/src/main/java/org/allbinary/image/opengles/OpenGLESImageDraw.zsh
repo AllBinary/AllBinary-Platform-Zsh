@@ -70,7 +70,7 @@ OpenGLESImageDraw__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M OpenGLESImageDraw__s_getInstance_0 0 0
-OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII() {
+OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_viewHeight=${3/#$jMIN/$jMINX} p_x_src=${4/#$jMIN/$jMINX} p_y_src=${5/#$jMIN/$jMINX} p_width=${6/#$jMIN/$jMINX} p_height=${7/#$jMIN/$jMINX} p_x=${8/#$jMIN/$jMINX} p_y=${9/#$jMIN/$jMINX} p_z=${10/#$jMIN/$jMINX}
     local -i l_gl=0 l_viewHeight=0 l_x_src=0 l_y_src=0 l_width=0 l_height=0 l_x=0 l_y=0 l_z=0
     (( l_gl = p_gl ))
@@ -84,8 +84,8 @@ OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII() {
     (( l_z = p_z ))
     (( 0 )); return
 }
-functions -M OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII 10 10
-OpenGLESImageDraw__m_draw_4__pOIII() {
+functions -M OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int 10 10
+OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_x=0 l_y=0 l_z=0
     (( l_gl = p_gl ))
@@ -94,5 +94,5 @@ OpenGLESImageDraw__m_draw_4__pOIII() {
     (( l_z = p_z ))
     (( 0 )); return
 }
-functions -M OpenGLESImageDraw__m_draw_4__pOIII 5 5
+functions -M OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int 5 5
 

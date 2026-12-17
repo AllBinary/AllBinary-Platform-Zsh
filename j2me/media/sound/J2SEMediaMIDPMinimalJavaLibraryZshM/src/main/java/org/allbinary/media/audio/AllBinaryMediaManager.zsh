@@ -152,8 +152,8 @@ AllBinaryMediaManager__s_createPlayer_1__pS() {
     local -i l_resource=0 l_inputStream=0 l_bufferedInputStream=0 l_e=0 l_logUtil=0 l_commonString=0
     (( AllBinaryMediaManager__clinit() ))
     (( l_resource = p_resource ))
-    if (( jt(jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR())) )); then
-        (( AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0()))) )); return
+    if (( jt(jb((jt(jb((jt(jb((l_resource != 0))) && jt(jb((Manager__sget_TONE_DEVICE_LOCATOR() != 0)))))) && jt(jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()))))) )); then
+        (( AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0()))) )); return
     elif (( jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) )); then
         while true; do
             (( l_inputStream = jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_resource) ))
@@ -178,7 +178,7 @@ AllBinaryMediaManager__s_createPlayer_1__pS() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonString), AllBinaryMediaManager__sget_THIS(), AllBinaryMediaManager__uget_CREATE_PLAYER(0), l_e) ))
+            (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jgetf_EXCEPTION(l_commonString), AllBinaryMediaManager__sget_THIS(), AllBinaryMediaManager__uget_CREATE_PLAYER(0), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

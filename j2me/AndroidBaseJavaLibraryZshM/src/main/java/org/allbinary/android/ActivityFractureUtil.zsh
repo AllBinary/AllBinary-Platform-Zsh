@@ -50,18 +50,18 @@ ActivityFractureUtil__new_0() {
     (( this )); return
 }
 functions -M ActivityFractureUtil__new_0 0 0
-ActivityFractureUtil__m_process_1__pO() {
+ActivityFractureUtil__m_process_1__pO__xActivity() {
     local -i this=${1/#$jMIN/$jMINX} p_activity=${2/#$jMIN/$jMINX}
     local -i l_activity=0
     (( l_activity = p_activity ))
     (( 0 )); return
 }
-functions -M ActivityFractureUtil__m_process_1__pO 2 2
-ActivityFractureUtil__m_setFullScreen_1__pO() {
+functions -M ActivityFractureUtil__m_process_1__pO__xActivity 2 2
+ActivityFractureUtil__m_setFullScreen_1__pO__xActivity() {
     local -i this=${1/#$jMIN/$jMINX} p_activity=${2/#$jMIN/$jMINX}
     local -i l_activity=0
     (( l_activity = p_activity ))
     (( 0 )); return
 }
-functions -M ActivityFractureUtil__m_setFullScreen_1__pO 2 2
+functions -M ActivityFractureUtil__m_setFullScreen_1__pO__xActivity 2 2
 

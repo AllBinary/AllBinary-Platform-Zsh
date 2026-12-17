@@ -96,7 +96,7 @@ MotionGestureRecognizer__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(MotionGestureRecognizer__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(MotionGestureRecognizer__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -122,7 +122,7 @@ MotionGestureRecognizer__new_1() {
     (( this )); return
 }
 functions -M MotionGestureRecognizer__new_1 1 1
-MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII() {
+MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_current=${2/#$jMIN/$jMINX} p_deviceId=${3/#$jMIN/$jMINX} p_button=${4/#$jMIN/$jMINX}
     local -i l_current=0 l_deviceId=0 l_button=0 l_event=0
     (( l_current = p_current ))
@@ -138,19 +138,19 @@ MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCurrentPoint_1__hO(l_event, l_current) ))
+    (( jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event) ))
+    (( jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return
     (( 0 )); return
 }
-functions -M MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII 4 4
-MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII() {
+functions -M MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int 4 4
+MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_current=${2/#$jMIN/$jMINX} p_deviceId=${3/#$jMIN/$jMINX} p_button=${4/#$jMIN/$jMINX}
     local -i l_current=0 l_deviceId=0 l_button=0 l_event=0
     (( l_current = p_current ))
@@ -164,19 +164,19 @@ MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCurrentPoint_1__hO(l_event, l_current) ))
+    (( jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event) ))
+    (( jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return
     (( 0 )); return
 }
-functions -M MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII 4 4
-MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII() {
+functions -M MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int 4 4
+MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_current=${2/#$jMIN/$jMINX} p_deviceId=${3/#$jMIN/$jMINX} p_buttonMask=${4/#$jMIN/$jMINX}
     local -i l_current=0 l_deviceId=0 l_buttonMask=0 l_minimumMotionGesture=0 l_gradient=0 l_absGradient=0 l_conf=0 l_touchMotionGestureFactory=0 l_newMotionGesture=0 l_diagonalToleranceHigher=0 l_diagonalToleranceLower=0 l_event=0
     (( l_current = p_current ))
@@ -191,7 +191,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setP2_1__hO(MotionGestureRecognizer__uget_line(this), l_current) ))
+    (( jm_setP2_1__hO__xGPoint(MotionGestureRecognizer__uget_line(this), l_current) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -263,7 +263,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII() {
     fi
     (( MotionGestureRecognizer__uset_previous(this, l_current) ))
     (( MotionGestureRecognizer__uset_intermediate(this, l_current) ))
-    (( l_event = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture) ))
+    (( l_event = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -271,19 +271,19 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCurrentPoint_1__hO(l_event, l_current) ))
+    (( jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event) ))
+    (( jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return
 }
-functions -M MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII 4 4
-MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII() {
+functions -M MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int 4 4
+MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_current=${2/#$jMIN/$jMINX} p_deviceId=${3/#$jMIN/$jMINX} p_button=${4/#$jMIN/$jMINX}
     local -i l_current=0 l_deviceId=0 l_button=0 l_event=0
     (( l_current = p_current ))
@@ -297,19 +297,19 @@ MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCurrentPoint_1__hO(l_event, l_current) ))
+    (( jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO(MotionGestureRecognizer__uget_movedMotionGesturesHandler(this), l_event) ))
+    (( jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_movedMotionGesturesHandler(this), l_event) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return
     (( 0 )); return
 }
-functions -M MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII 4 4
-MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII() {
+functions -M MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int 4 4
+MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_current=${2/#$jMIN/$jMINX} p_deviceId=${3/#$jMIN/$jMINX} p_button=${4/#$jMIN/$jMINX}
     local -i l_current=0 l_deviceId=0 l_button=0 l_touchMotionGestureFactory=0 l_newMotionGesture=0 l_event=0
     (( l_current = p_current ))
@@ -325,7 +325,7 @@ MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII() {
     elif (( jt(jb((l_button < 0))) )); then
         (( l_newMotionGesture = jgetf_SCROLL_DOWN(l_touchMotionGestureFactory) ))
     fi
-    (( l_event = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture) ))
+    (( l_event = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -333,18 +333,18 @@ MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCurrentPoint_1__hO(l_event, l_current) ))
+    (( jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this), l_event) ))
+    (( jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this), l_event) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return
     (( 0 )); return
 }
-functions -M MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII 4 4
+functions -M MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int 4 4
 MotionGestureRecognizer__m_getMotionGesturesHandler_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MotionGestureRecognizer__uget_motionGesturesHandler(this) )); return

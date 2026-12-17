@@ -109,13 +109,13 @@ TitleNotRequiredValidation__m_isValid_0() {
     local -i l_valid=0 l_stringBuffer=0 l_e=0
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(TitleNotRequiredValidation__uget_logUtil(this), jgetf_START(TitleNotRequiredValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(TitleNotRequiredValidation__uget_logUtil(this), jgetf_START(TitleNotRequiredValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         (( l_valid = 1 ))
-        if (( jt(jnot(jm_isValidNotRequired_3__hUII(StringValidationUtil__s_getInstance_0(), jm_getTitle_0(this), 0, jgetf_MAXLEN(TitleData__s_getInstance_0())))) )); then
+        if (( jt(jnot(jm_isValidNotRequired_3__hUII__x0_int_int(StringValidationUtil__s_getInstance_0(), jm_getTitle_0(this), 0, jgetf_MAXLEN(TitleData__s_getInstance_0())))) )); then
             (( l_valid = 0 ))
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
@@ -135,11 +135,11 @@ TitleNotRequiredValidation__m_isValid_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendboolean_1__hO(l_stringBuffer, l_valid) ))
+            (( jm_appendboolean_1__hO__xBoolean(l_stringBuffer, l_valid) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(TitleNotRequiredValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(TitleNotRequiredValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -151,7 +151,7 @@ TitleNotRequiredValidation__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TitleNotRequiredValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TitleNotRequiredValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -183,7 +183,7 @@ TitleNotRequiredValidation__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TitleNotRequiredValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TitleNotRequiredValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -202,14 +202,14 @@ TitleNotRequiredValidation__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M TitleNotRequiredValidation__m_toValidationInfoDoc_0 1 1
-TitleNotRequiredValidation__m_toValidationInfoNode_1__pO() {
+TitleNotRequiredValidation__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M TitleNotRequiredValidation__m_toValidationInfoNode_1__pO 2 2
+functions -M TitleNotRequiredValidation__m_toValidationInfoNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_a648a70317aa806e=(84 105 116 108 101 58 32)
 typeset -ga jls_1ea65a061fba19a8=(69 110 100 58 32)

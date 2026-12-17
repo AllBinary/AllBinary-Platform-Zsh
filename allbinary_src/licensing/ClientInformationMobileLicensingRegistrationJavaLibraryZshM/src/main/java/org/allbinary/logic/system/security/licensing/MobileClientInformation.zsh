@@ -89,12 +89,12 @@ MobileClientInformation__init_4() {
         (( 0 )); return
     fi
     if (( jt(jm_isHardSale_0(this)) )); then
-        (( jm_putF_3__hSOS(MobileClientInformation__uget_logUtil(this), jr_str(jr_lit(jls_3d46200709f7e269)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(MobileClientInformation__uget_logUtil(this), jr_str(jr_lit(jls_3d46200709f7e269)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( jm_putF_3__hSOS(MobileClientInformation__uget_logUtil(this), jr_str(jr_lit(jls_0c676786aa6e0b77)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(MobileClientInformation__uget_logUtil(this), jr_str(jr_lit(jls_0c676786aa6e0b77)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

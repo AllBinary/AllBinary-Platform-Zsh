@@ -70,41 +70,30 @@ InGameMenuBehavior__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M InGameMenuBehavior__s_getInstance_0 0 0
-InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO() {
+InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX} p_displayChangeEvent=${3/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0 l_displayChangeEvent=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
     (( l_displayChangeEvent = p_displayChangeEvent ))
-    (( jm_updateMenuFromEvent_1__hO(l_allBinaryGameCanvas, l_displayChangeEvent) ))
+    (( jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(l_allBinaryGameCanvas, l_displayChangeEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO 3 3
-InGameMenuBehavior__m_initSpecialPaint_1__pO() {
+functions -M InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent 3 3
+InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
-    (( jm_setNonBotPaintableP_1__hO(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas)) ))
+    (( jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InGameMenuBehavior__m_initSpecialPaint_1__pO 2 2
-InGameMenuBehavior__m_initMenu_1__pO() {
-    local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryGameCanvas=0
-    (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
-    (( jm_initMenu2_0(l_allBinaryGameCanvas) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( 0 )); return
-}
-functions -M InGameMenuBehavior__m_initMenu_1__pO 2 2
-InGameMenuBehavior__m_updateMenu_1__pO() {
+functions -M InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas 2 2
+InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -114,8 +103,19 @@ InGameMenuBehavior__m_updateMenu_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InGameMenuBehavior__m_updateMenu_1__pO 2 2
-InGameMenuBehavior__m_popupMenu_1__pO() {
+functions -M InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas 2 2
+InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas() {
+    local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
+    local -i l_allBinaryGameCanvas=0
+    (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
+    (( jm_initMenu2_0(l_allBinaryGameCanvas) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( 0 )); return
+}
+functions -M InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas 2 2
+InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -125,8 +125,8 @@ InGameMenuBehavior__m_popupMenu_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InGameMenuBehavior__m_popupMenu_1__pO 2 2
-InGameMenuBehavior__m_closeMenu_1__pO() {
+functions -M InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas 2 2
+InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -136,5 +136,5 @@ InGameMenuBehavior__m_closeMenu_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InGameMenuBehavior__m_closeMenu_1__pO 2 2
+functions -M InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas 2 2
 

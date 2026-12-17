@@ -64,11 +64,11 @@ NullEventListener__new_0() {
     (( this )); return
 }
 functions -M NullEventListener__new_0 0 0
-NullEventListener__m_onEvent_1__pO() {
+NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
     (( 0 )); return
 }
-functions -M NullEventListener__m_onEvent_1__pO 2 2
+functions -M NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 

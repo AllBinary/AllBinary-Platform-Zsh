@@ -58,7 +58,7 @@ HtmlMetaAttributeData__new_2() {
     (( this )); return
 }
 functions -M HtmlMetaAttributeData__new_2 2 2
-HtmlMetaAttributeData__m_equals_1__pO() {
+HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData() {
     local -i this=${1/#$jMIN/$jMINX} p_htmlMetaAttributeData=${2/#$jMIN/$jMINX}
     local -i l_htmlMetaAttributeData=0
     (( l_htmlMetaAttributeData = p_htmlMetaAttributeData ))
@@ -69,7 +69,7 @@ HtmlMetaAttributeData__m_equals_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HtmlMetaAttributeData__m_equals_1__pO 2 2
+functions -M HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData 2 2
 HtmlMetaAttributeData__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( HtmlMetaAttributeData__uget_name(this) )); return

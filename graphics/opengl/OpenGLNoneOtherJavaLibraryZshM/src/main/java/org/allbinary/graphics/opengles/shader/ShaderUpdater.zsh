@@ -79,12 +79,12 @@ ShaderUpdater__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ShaderUpdater__s_getInstance_0 0 0
-ShaderUpdater__m_onSurfaceCreated_2__pOO() {
+ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_eglConfig=${3/#$jMIN/$jMINX}
     local -i l_gl=0 l_eglConfig=0
     (( l_gl = p_gl ))
     (( l_eglConfig = p_eglConfig ))
     (( 0 )); return
 }
-functions -M ShaderUpdater__m_onSurfaceCreated_2__pOO 3 3
+functions -M ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig 3 3
 

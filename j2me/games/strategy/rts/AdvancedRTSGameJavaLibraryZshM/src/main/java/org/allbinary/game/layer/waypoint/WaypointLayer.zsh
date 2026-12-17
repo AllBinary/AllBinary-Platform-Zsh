@@ -48,11 +48,11 @@ WaypointLayer__init_10() {
         (( 0 )); return
     fi
     (( WaypointLayer__initFields(this) ))
-    (( jm_setCollidableInferface_1__hO(this, CollidableWaypointBehavior__new_1(1)) ))
+    (( jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this, CollidableWaypointBehavior__new_1(1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0())) ))
+    (( jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -75,32 +75,32 @@ WaypointLayer__new_10() {
     (( this )); return
 }
 functions -M WaypointLayer__new_10 10 10
-WaypointLayer__m_construct_1__pO() {
+WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsPlayerLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_rtsPlayerLayerInterface=0
     (( l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface ))
     (( WaypointLayer__uset_percentCompleteP(this, 100) ))
-    (( jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface) ))
+    (( jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WaypointLayer__m_construct_1__pO 2 2
-WaypointLayer__m_paint_1__pO() {
+functions -M WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface 2 2
+WaypointLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     if (( jt(jm_isVisible_0(this)) )); then
-        (( AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics) ))
+        (( AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M WaypointLayer__m_paint_1__pO 2 2
-WaypointLayer__m_processTick_1__pO() {
+functions -M WaypointLayer__m_paint_1__pO__xGraphics 2 2
+WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_e=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -114,7 +114,7 @@ WaypointLayer__m_processTick_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(WaypointLayer__uget_logUtil(this), jgetf_EXCEPTION(WaypointLayer__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7aa250d1cde0b946)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(WaypointLayer__uget_logUtil(this), jgetf_EXCEPTION(WaypointLayer__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7aa250d1cde0b946)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -124,7 +124,7 @@ WaypointLayer__m_processTick_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WaypointLayer__m_processTick_1__pO 2 2
+functions -M WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager 2 2
 WaypointLayer__m_damage_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_damage=${2/#$jMIN/$jMINX} p_damageType=${3/#$jMIN/$jMINX}
     local -i l_damage=0 l_damageType=0

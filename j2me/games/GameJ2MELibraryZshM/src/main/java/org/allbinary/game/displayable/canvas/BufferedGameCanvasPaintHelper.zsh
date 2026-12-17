@@ -116,7 +116,7 @@ BufferedGameCanvasPaintHelper__m_process_0() {
     (( 0 )); return
 }
 functions -M BufferedGameCanvasPaintHelper__m_process_0 1 1
-BufferedGameCanvasPaintHelper__m_paint_1__pO() {
+BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
@@ -124,13 +124,13 @@ BufferedGameCanvasPaintHelper__m_paint_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawImage_4__hOIII(l_graphics, BufferedGameCanvasPaintHelper__uget_previousImage(this), 0, 0, BufferedGameCanvasPaintHelper__uget_anchor(this)) ))
+    (( jm_drawImage_4__hOIII__x0_int_int_int(l_graphics, BufferedGameCanvasPaintHelper__uget_previousImage(this), 0, 0, BufferedGameCanvasPaintHelper__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BufferedGameCanvasPaintHelper__m_paint_1__pO 2 2
+functions -M BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_156c905bd3ffc8ce=(78 111 32 76 111 110 103 101 114 32 85 115 101 100)
 

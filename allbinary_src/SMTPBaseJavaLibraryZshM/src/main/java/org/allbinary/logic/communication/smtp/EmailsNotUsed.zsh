@@ -64,13 +64,13 @@ EmailsNotUsed__new_0() {
     (( this )); return
 }
 functions -M EmailsNotUsed__new_0 0 0
-EmailsNotUsed__m_toXmlNode_1__pO() {
+EmailsNotUsed__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_size=0 l_index=0 jfirst_N70765=0 l_email=0 l_emailNode=0 l_e=0 l_error=0
+    local -i l_document=0 l_node=0 l_size=0 l_index=0 jfirst_N72063=0 l_email=0 l_emailNode=0 l_e=0 l_error=0
     (( l_document = p_document ))
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(EmailsNotUsed__uget_logUtil(this), jgetf_START(EmailsNotUsed__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
+            (( jm_putF_3__hSOS__xString_0_String(EmailsNotUsed__uget_logUtil(this), jgetf_START(EmailsNotUsed__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -84,12 +84,12 @@ EmailsNotUsed__m_toXmlNode_1__pO() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N70765 = 1 ))
+        (( jfirst_N72063 = 1 ))
         while true; do
-            if (( (!jfirst_N70765) )); then
+            if (( (!jfirst_N72063) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70765 = 0 ))
+            (( jfirst_N72063 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -97,12 +97,12 @@ EmailsNotUsed__m_toXmlNode_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_emailNode = jm_toXmlNode_1__hO(l_email, l_document) ))
+            (( l_emailNode = jm_toXmlNode_1__hO__xDocument(l_email, l_document) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_emailNode != 0))) )); then
-                (( jm_appendChild_1__hO(l_node, l_emailNode) ))
+                (( jm_appendChild_1__hO__xNode(l_node, l_emailNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -112,7 +112,7 @@ EmailsNotUsed__m_toXmlNode_1__pO() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(EmailsNotUsed__uget_logUtil(this), jgetf_END(EmailsNotUsed__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dd783253a05324a0))) ))
+            (( jm_putF_3__hSOS__xString_0_String(EmailsNotUsed__uget_logUtil(this), jgetf_END(EmailsNotUsed__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dd783253a05324a0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -124,20 +124,20 @@ EmailsNotUsed__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(EmailsNotUsed__uget_logUtil(this), jgetf_EXCEPTION(EmailsNotUsed__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dd783253a05324a0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(EmailsNotUsed__uget_logUtil(this), jgetf_EXCEPTION(EmailsNotUsed__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dd783253a05324a0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
         (( l_error = jr_str(jr_lit(jls_35e801f25e335d1d)) ))
-        (( BasicErrorNodeUtil__s_get_2__hOS(l_document, l_error) )); return
+        (( BasicErrorNodeUtil__s_get_2__hOS__xDocument_String(l_document, l_error) )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M EmailsNotUsed__m_toXmlNode_1__pO 2 2
+functions -M EmailsNotUsed__m_toXmlNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_54c2c814e0bd60a8=(116 111 88 109 108 78 111 100 101)
 typeset -ga jls_dd783253a05324a0=(116 111 88 109 108 78 111 100 101 40 41)

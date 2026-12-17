@@ -132,17 +132,17 @@ TopToBottomImageAnimation__m_update_0() {
     (( 0 )); return
 }
 functions -M TopToBottomImageAnimation__m_update_0 1 1
-TopToBottomImageAnimation__m_paintXY_3__pOII() {
+TopToBottomImageAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_drawRegion_9__hUIIIIIIII(l_graphics, jm_getImage_0(this), jm_getStartX_0(this), jm_getStartY_0(this), jm_getDrawWidth_0(this), TopToBottomImageAnimation__uget_currentHeight(this), Sprite__sget_TRANS_NONE(), l_x, l_y, TopToBottomImageAnimation__uget_anchor(this)) ))
+    (( jm_drawRegion_9__hUIIIIIIII__x0_int_int_int_int_int_int_int_int(l_graphics, jm_getImage_0(this), jm_getStartX_0(this), jm_getStartY_0(this), jm_getDrawWidth_0(this), TopToBottomImageAnimation__uget_currentHeight(this), Sprite__sget_TRANS_NONE(), l_x, l_y, TopToBottomImageAnimation__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TopToBottomImageAnimation__m_paintXY_3__pOII 4 4
+functions -M TopToBottomImageAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

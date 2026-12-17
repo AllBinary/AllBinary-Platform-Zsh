@@ -78,7 +78,7 @@ UnitItemArrayFactory__new_1() {
     (( this )); return
 }
 functions -M UnitItemArrayFactory__new_1 1 1
-UnitItemArrayFactory__m_createFlagItem_2__pOO() {
+UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_flagResources=${2/#$jMIN/$jMINX} p_layerInterfaceFactoryInterface=${3/#$jMIN/$jMINX}
     local -i l_flagResources=0 l_layerInterfaceFactoryInterface=0 l_name=0 l_index=0
     (( l_flagResources = p_flagResources ))
@@ -94,11 +94,11 @@ UnitItemArrayFactory__m_createFlagItem_2__pOO() {
             (( 0 )); return
         fi
     fi
-    (( jm_createNamedFlagItem_3__hOSO(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface) )); return
+    (( jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface) )); return
     (( 0 )); return
 }
-functions -M UnitItemArrayFactory__m_createFlagItem_2__pOO 3 3
-UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO() {
+functions -M UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface 3 3
+UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_flagResources=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_layerInterfaceFactoryInterface=${4/#$jMIN/$jMINX}
     local -i l_flagResources=0 l_name=0 l_layerInterfaceFactoryInterface=0 l_IMAGE_CACHE=0 l_image=0 l_item=0
     (( l_flagResources = p_flagResources ))
@@ -119,7 +119,7 @@ UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO() {
     (( l_item )); return
     (( 0 )); return
 }
-functions -M UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO 4 4
+functions -M UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface 4 4
 UnitItemArrayFactory__m_getItems_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( UnitItemArrayFactory__sget_ITEMS() )); return
@@ -132,17 +132,17 @@ UnitItemArrayFactory__m_getResources_0() {
     (( 0 )); return
 }
 functions -M UnitItemArrayFactory__m_getResources_0 1 1
-UnitItemArrayFactory__m_indexOf_1__pO() {
+UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources() {
     local -i this=${1/#$jMIN/$jMINX} p_basicGameResources=${2/#$jMIN/$jMINX}
-    local -i l_basicGameResources=0 l_index=0 jfirst_N78789=0
+    local -i l_basicGameResources=0 l_index=0 jfirst_N78902=0
     (( l_basicGameResources = p_basicGameResources ))
     (( l_index = ji((jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1)) ))
-    (( jfirst_N78789 = 1 ))
+    (( jfirst_N78902 = 1 ))
     while true; do
-        if (( (!jfirst_N78789) )); then
+        if (( (!jfirst_N78902) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N78789 = 0 ))
+        (( jfirst_N78902 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -156,5 +156,5 @@ UnitItemArrayFactory__m_indexOf_1__pO() {
     (( ((-1)) )); return
     (( 0 )); return
 }
-functions -M UnitItemArrayFactory__m_indexOf_1__pO 2 2
+functions -M UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources 2 2
 

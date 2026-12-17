@@ -58,9 +58,9 @@ ItemView__new_2() {
     (( this )); return
 }
 functions -M ItemView__new_2 2 2
-ItemView__m_toXmlNode_1__pO() {
+ItemView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_keySet=0 l_node=0 l_basicItemView=0 l_stringUtil=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N69586=0 l_name=0 l_value=0 l_shippingAddressNode=0
+    local -i l_document=0 l_hashMap=0 l_keySet=0 l_node=0 l_basicItemView=0 l_stringUtil=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N70714=0 l_name=0 l_value=0 l_shippingAddressNode=0
     (( l_document = p_document ))
     (( l_hashMap = jm_toHashMap_0(ItemView__uget_itemInterface(this)) ))
     if (( (jexc != 0) )); then
@@ -78,7 +78,7 @@ ItemView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_basicItemView, l_document)) ))
+    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_basicItemView, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,12 +92,12 @@ ItemView__m_toXmlNode_1__pO() {
     fi
     (( l_size = jr_alen(l_nameArray) ))
     (( l_index = 0 ))
-    (( jfirst_N69586 = 1 ))
+    (( jfirst_N70714 = 1 ))
     while true; do
-        if (( (!jfirst_N69586) )); then
+        if (( (!jfirst_N70714) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69586 = 0 ))
+        (( jfirst_N70714 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -113,7 +113,7 @@ ItemView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value)) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -125,12 +125,12 @@ ItemView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO(jm_getShippingAddress_0(ItemView__uget_itemInterface(this)), l_document)) ))
+    (( jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO__xDocument(jm_getShippingAddress_0(ItemView__uget_itemInterface(this)), l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M ItemView__m_toXmlNode_1__pO 2 2
+functions -M ItemView__m_toXmlNode_1__pO__xDocument 2 2
 

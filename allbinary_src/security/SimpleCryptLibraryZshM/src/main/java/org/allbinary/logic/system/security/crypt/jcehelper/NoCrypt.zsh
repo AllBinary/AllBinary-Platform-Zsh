@@ -50,20 +50,20 @@ NoCrypt__new_0() {
     (( this )); return
 }
 functions -M NoCrypt__new_0 0 0
-NoCrypt__m_encrypt_1__pA() {
+NoCrypt__m_encrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
     local -i l_array=0
     (( l_array = p_array ))
     (( l_array )); return
     (( 0 )); return
 }
-functions -M NoCrypt__m_encrypt_1__pA 2 2
-NoCrypt__m_decrypt_1__pA() {
+functions -M NoCrypt__m_encrypt_1__pA__xbyteA 2 2
+NoCrypt__m_decrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
     local -i l_array=0
     (( l_array = p_array ))
     (( l_array )); return
     (( 0 )); return
 }
-functions -M NoCrypt__m_decrypt_1__pA 2 2
+functions -M NoCrypt__m_decrypt_1__pA__xbyteA 2 2
 

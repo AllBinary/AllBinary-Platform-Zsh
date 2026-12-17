@@ -91,15 +91,15 @@ CollidableBaseBehavior__m_setCollidable_1__pZ() {
     (( 0 )); return
 }
 functions -M CollidableBaseBehavior__m_setCollidable_1__pZ 2 2
-CollidableBaseBehavior__m_isCollidable_1__pO() {
+CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX}
     local -i l_ownerLayer=0
     (( l_ownerLayer = p_ownerLayer ))
     (( CollidableBaseBehavior__uget_collidable(this) )); return
     (( 0 )); return
 }
-functions -M CollidableBaseBehavior__m_isCollidable_1__pO 2 2
-CollidableBaseBehavior__m_collide_2__pOO() {
+functions -M CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer 2 2
+CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_allbinaryCollidableLayer=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_allbinaryCollidableLayer=0
     (( l_ownerLayer = p_ownerLayer ))
@@ -110,26 +110,26 @@ CollidableBaseBehavior__m_collide_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M CollidableBaseBehavior__m_collide_2__pOO 3 3
-CollidableBaseBehavior__m_isCollision_2__pOO() {
+functions -M CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3 3
+CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collisionLayer=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collisionLayer=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collisionLayer = p_collisionLayer ))
-    (( jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer) )); return
+    (( jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer) )); return
     (( 0 )); return
 }
-functions -M CollidableBaseBehavior__m_isCollision_2__pOO 3 3
-CollidableBaseBehavior__m_isCollisionInterface_2__pOO() {
+functions -M CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3 3
+CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
-    (( jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface) )); return
+    (( jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface) )); return
     (( 0 )); return
 }
-functions -M CollidableBaseBehavior__m_isCollisionInterface_2__pOO 3 3
-CollidableBaseBehavior__m_collideInterface_2__pOO() {
+functions -M CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3 3
+CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0
     (( l_ownerLayer = p_ownerLayer ))
@@ -140,21 +140,21 @@ CollidableBaseBehavior__m_collideInterface_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M CollidableBaseBehavior__m_collideInterface_2__pOO 3 3
-CollidableBaseBehavior__m_paint_2__pOO() {
+functions -M CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3 3
+CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_graphics=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_graphics=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M CollidableBaseBehavior__m_paint_2__pOO 3 3
-CollidableBaseBehavior__m_getCollisionTypeWith_1__pO() {
+functions -M CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics 3 3
+CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
     (( jgetf_NONE(CollisionTypeFactory__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M CollidableBaseBehavior__m_getCollisionTypeWith_1__pO 2 2
+functions -M CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer 2 2
 

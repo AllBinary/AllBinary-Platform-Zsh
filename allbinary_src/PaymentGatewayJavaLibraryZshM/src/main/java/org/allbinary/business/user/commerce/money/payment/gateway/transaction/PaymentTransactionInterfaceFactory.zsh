@@ -76,7 +76,7 @@ PaymentTransactionInterfaceFactory__new_0() {
     (( this )); return
 }
 functions -M PaymentTransactionInterfaceFactory__new_0 0 0
-PaymentTransactionInterfaceFactory__m_getInstance_1__pO() {
+PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory() {
     local -i this=${1/#$jMIN/$jMINX} p_orderReview=${2/#$jMIN/$jMINX}
     local -i l_orderReview=0 l_gatewayName=0 l_paymentType=0 l_paymentTransactionInterfaceFactoryInterface=0 l_paymentTransactionInterface=0 l_e=0 l_commonStrings=0
     (( l_orderReview = p_orderReview ))
@@ -94,7 +94,7 @@ PaymentTransactionInterfaceFactory__m_getInstance_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_paymentTransactionInterface = jm_getInstance_1__hO(l_paymentTransactionInterfaceFactoryInterface, l_orderReview) ))
+            (( l_paymentTransactionInterface = jm_getInstance_1__hO__xOrderHistory(l_paymentTransactionInterfaceFactoryInterface, l_orderReview) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -114,7 +114,7 @@ PaymentTransactionInterfaceFactory__m_getInstance_1__pO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(PaymentTransactionInterfaceFactory__uget_logUtil(this), jr_str(jr_lit(jls_c118278bbcdf8908)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(PaymentTransactionInterfaceFactory__uget_logUtil(this), jr_str(jr_lit(jls_c118278bbcdf8908)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -129,7 +129,7 @@ PaymentTransactionInterfaceFactory__m_getInstance_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PaymentTransactionInterfaceFactory__m_getInstance_1__pO 2 2
+functions -M PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_984d4bfad8b94149=(70 97 105 108 101 100 32 116 111 32 99 114 101 97 116 101 32 80 97 121 109 101 110 116 84 114 97 110 115 97 99 116 105 111 110 73 110 116 101 114 102 97 99 101 58 32)
 typeset -ga jls_e06f78bce2dc8d12=(71 97 116 101 119 97 121 78 97 109 101 32 105 115 58 32)

@@ -57,12 +57,12 @@ EnableFacesShaderOpenGLProcessor__new_0() {
     (( this )); return
 }
 functions -M EnableFacesShaderOpenGLProcessor__new_0 0 0
-EnableFacesShaderOpenGLProcessor__m_process_2__pOO() {
+EnableFacesShaderOpenGLProcessor__m_process_2__pOO__xGL10_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_anyType=${3/#$jMIN/$jMINX}
     local -i l_gl=0 l_anyType=0
     (( l_gl = p_gl ))
     (( l_anyType = p_anyType ))
     (( 0 )); return
 }
-functions -M EnableFacesShaderOpenGLProcessor__m_process_2__pOO 3 3
+functions -M EnableFacesShaderOpenGLProcessor__m_process_2__pOO__xGL10_Any 3 3
 

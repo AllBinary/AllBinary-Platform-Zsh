@@ -64,14 +64,14 @@ VehicleProperties__m_getVehicleFrictionProperties_0() {
     (( 0 )); return
 }
 functions -M VehicleProperties__m_getVehicleFrictionProperties_0 1 1
-VehicleProperties__m_setVehicleFrictionProperties_1__pO() {
+VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_vehicleFrictionProperties=${2/#$jMIN/$jMINX}
     local -i l_vehicleFrictionProperties=0
     (( l_vehicleFrictionProperties = p_vehicleFrictionProperties ))
     (( VehicleProperties__uset_vehicleFrictionProperties(this, l_vehicleFrictionProperties) ))
     (( 0 )); return
 }
-functions -M VehicleProperties__m_setVehicleFrictionProperties_1__pO 2 2
+functions -M VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties 2 2
 VehicleProperties__m_getVelocityProperties_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( VehicleProperties__uget_velocityProperties(this) )); return

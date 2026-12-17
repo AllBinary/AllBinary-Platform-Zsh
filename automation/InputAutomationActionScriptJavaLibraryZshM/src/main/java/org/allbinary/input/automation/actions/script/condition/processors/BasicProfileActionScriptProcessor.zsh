@@ -79,11 +79,11 @@ BasicProfileActionScriptProcessor__new_1() {
     (( this )); return
 }
 functions -M BasicProfileActionScriptProcessor__new_1 1 1
-BasicProfileActionScriptProcessor__m_actionPerformed_1__pO() {
+BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_actionEvent=${2/#$jMIN/$jMINX}
     local -i l_actionEvent=0 l_profileActionScriptConditionInterface=0
     (( l_actionEvent = p_actionEvent ))
-    (( ProfileActionScriptItem__m_actionPerformed_1__hO(this, l_actionEvent) ))
+    (( ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent(this, l_actionEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -93,7 +93,7 @@ BasicProfileActionScriptProcessor__m_actionPerformed_1__pO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_removeProcessor_1__hO(l_profileActionScriptConditionInterface, this) ))
+            (( jm_removeProcessor_1__hO__xProfileActionScriptProcessorInterface(l_profileActionScriptConditionInterface, this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -105,8 +105,8 @@ BasicProfileActionScriptProcessor__m_actionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicProfileActionScriptProcessor__m_actionPerformed_1__pO 2 2
-BasicProfileActionScriptProcessor__m_toXmlNode_1__pO() {
+functions -M BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent 2 2
+BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
     (( l_document = p_document ))
@@ -117,5 +117,5 @@ BasicProfileActionScriptProcessor__m_toXmlNode_1__pO() {
     (( l_node )); return
     (( 0 )); return
 }
-functions -M BasicProfileActionScriptProcessor__m_toXmlNode_1__pO 2 2
+functions -M BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument 2 2
 

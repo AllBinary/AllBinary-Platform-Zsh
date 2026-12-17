@@ -66,11 +66,11 @@ HighScoresCanvasInputProcessor__m_close_0() {
     (( 0 )); return
 }
 functions -M HighScoresCanvasInputProcessor__m_close_0 1 1
-HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO() {
+HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
-    (( PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent) ))
+    (( PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,12 +80,12 @@ HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO 2 2
-HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO() {
+functions -M HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent 2 2
+HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
-    (( PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent) ))
+    (( PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -95,12 +95,12 @@ HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO 2 2
-HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO() {
+functions -M HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2 2
+HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
-    (( PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent) ))
+    (( PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -110,14 +110,14 @@ HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO 2 2
-HighScoresCanvasInputProcessor__m_paint_1__pO() {
+functions -M HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2 2
+HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M HighScoresCanvasInputProcessor__m_paint_1__pO 2 2
+functions -M HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics 2 2
 HighScoresCanvasInputProcessor__m_getHighScoresCanvas_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( HighScoresCanvasInputProcessor__uget_highScoresCanvas(this) )); return

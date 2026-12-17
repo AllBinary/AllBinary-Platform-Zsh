@@ -79,7 +79,7 @@ BasicProfileActionScriptOutput__new_1() {
     (( this )); return
 }
 functions -M BasicProfileActionScriptOutput__new_1 1 1
-BasicProfileActionScriptOutput__m_toXmlNode_1__pO() {
+BasicProfileActionScriptOutput__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
     (( l_document = p_document ))
@@ -90,5 +90,5 @@ BasicProfileActionScriptOutput__m_toXmlNode_1__pO() {
     (( l_node )); return
     (( 0 )); return
 }
-functions -M BasicProfileActionScriptOutput__m_toXmlNode_1__pO 2 2
+functions -M BasicProfileActionScriptOutput__m_toXmlNode_1__pO__xDocument 2 2
 

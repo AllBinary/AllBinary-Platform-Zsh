@@ -66,25 +66,25 @@ LayerBounds__m_getRectangleP_0() {
     (( 0 )); return
 }
 functions -M LayerBounds__m_getRectangleP_0 1 1
-LayerBounds__m_visit_1__pO() {
+LayerBounds__m_visit_1__pO__xBoundsVisitorInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_boundsVisitorInterface=${2/#$jMIN/$jMINX}
     local -i l_boundsVisitorInterface=0
     (( l_boundsVisitorInterface = p_boundsVisitorInterface ))
     (( 0 )); return
 }
-functions -M LayerBounds__m_visit_1__pO 2 2
-LayerBounds__m_onEvent_1__pO() {
+functions -M LayerBounds__m_visit_1__pO__xBoundsVisitorInterface 2 2
+LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LayerBounds__m_onEvent_1__pO 2 2
-LayerBounds__m_onBoundsChangeEvent_1__pO() {
+functions -M LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_boundsChangeEvent=${2/#$jMIN/$jMINX}
     local -i l_boundsChangeEvent=0
     (( l_boundsChangeEvent = p_boundsChangeEvent ))
@@ -94,5 +94,5 @@ LayerBounds__m_onBoundsChangeEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M LayerBounds__m_onBoundsChangeEvent_1__pO 2 2
+functions -M LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent 2 2
 

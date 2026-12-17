@@ -70,11 +70,11 @@ DataOutputStreamFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M DataOutputStreamFactory__s_getInstance_0 0 0
-DataOutputStreamFactory__m_getInstanceForAbFile_1__pO() {
+DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0 l_idFileOutputStream=0 l_idOutData=0
     (( l_file = p_file ))
-    (( l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file) ))
+    (( l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,7 +85,7 @@ DataOutputStreamFactory__m_getInstanceForAbFile_1__pO() {
     (( l_idOutData )); return
     (( 0 )); return
 }
-functions -M DataOutputStreamFactory__m_getInstanceForAbFile_1__pO 2 2
+functions -M DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile 2 2
 DataOutputStreamFactory__m_getInstance_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX} p_fileName=${3/#$jMIN/$jMINX}
     local -i l_filePath=0 l_fileName=0 l_fileStreamFactory=0 l_fileOutputStream=0 l_idOutData=0

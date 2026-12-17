@@ -56,15 +56,15 @@ UpdateMyFontProcessor__new_1() {
     (( this )); return
 }
 functions -M UpdateMyFontProcessor__new_1 1 1
-UpdateMyFontProcessor__m_process_1__pO() {
+UpdateMyFontProcessor__m_process_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics) ))
+    (( jm_updateMeasurement_1__hO__xGraphics(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M UpdateMyFontProcessor__m_process_1__pO 2 2
+functions -M UpdateMyFontProcessor__m_process_1__pO__xGraphics 2 2
 

@@ -59,11 +59,11 @@ GatewayView__new_1() {
     (( this )); return
 }
 functions -M GatewayView__new_1 1 1
-GatewayView__m_getFormData_1__pO() {
+GatewayView__m_getFormData_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX}
     local -i l_request=0
     (( l_request = p_request ))
-    (( PaymentGatewayViewAbstract__m_getFormData_1__hO(this, l_request) ))
+    (( PaymentGatewayViewAbstract__m_getFormData_1__hO__xHttpServletRequest(this, l_request) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -75,12 +75,12 @@ GatewayView__m_getFormData_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GatewayView__m_getFormData_1__pO 2 2
+functions -M GatewayView__m_getFormData_1__pO__xHttpServletRequest 2 2
 GatewayView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_paymentGatewayInterface=0 l_e=0
     while true; do
-        (( l_paymentGatewayInterface = jm_getPaymentGatewayInterface_2__hSU(PaymentGatewayEntityFactory__s_getInstance_0(), jm_getStoreName_0(jm_getPaymentGatewayPrimaryKey_0(this)), jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(this)))) ))
+        (( l_paymentGatewayInterface = jm_getPaymentGatewayInterface_2__hSU__xString_0(PaymentGatewayEntityFactory__s_getInstance_0(), jm_getStoreName_0(jm_getPaymentGatewayPrimaryKey_0(this)), jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -91,7 +91,7 @@ GatewayView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(GatewayView__uget_logUtil(this), jgetf_EXCEPTION(GatewayView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e652157a9b24d3e7)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(GatewayView__uget_logUtil(this), jgetf_EXCEPTION(GatewayView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e652157a9b24d3e7)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

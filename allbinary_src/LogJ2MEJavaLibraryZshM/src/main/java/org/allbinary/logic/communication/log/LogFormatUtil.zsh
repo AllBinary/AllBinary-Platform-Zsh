@@ -124,7 +124,7 @@ LogFormatUtil__new_0() {
     (( this )); return
 }
 functions -M LogFormatUtil__new_0 0 0
-LogFormatUtil__m_get_4__pSSSO() {
+LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_className=${2/#$jMIN/$jMINX} p_functionName=${3/#$jMIN/$jMINX} p_specialMessage=${4/#$jMIN/$jMINX} p_exception=${5/#$jMIN/$jMINX}
     local -i l_className=0 l_functionName=0 l_specialMessage=0 l_exception=0 l_stringBuffer=0
     (( l_className = p_className ))
@@ -135,7 +135,7 @@ LogFormatUtil__m_get_4__pSSSO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO(this, l_exception))) ))
+    (( jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -154,7 +154,7 @@ LogFormatUtil__m_get_4__pSSSO() {
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
 }
-functions -M LogFormatUtil__m_get_4__pSSSO 5 5
+functions -M LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any 5 5
 LogFormatUtil__m_getS_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_className=${2/#$jMIN/$jMINX} p_functionName=${3/#$jMIN/$jMINX} p_specialMessage=${4/#$jMIN/$jMINX}
     local -i l_className=0 l_functionName=0 l_specialMessage=0 l_stringBuffer=0
@@ -218,7 +218,7 @@ LogFormatUtil__m_getF_2__pSS() {
     (( 0 )); return
 }
 functions -M LogFormatUtil__m_getF_2__pSS 3 3
-LogFormatUtil__m_getO_1__pO() {
+LogFormatUtil__m_getO_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_exception=${2/#$jMIN/$jMINX}
     local -i l_exception=0 l_stringBuffer=0 l_exceptionAsString=0
     (( l_exception = p_exception ))
@@ -244,7 +244,7 @@ LogFormatUtil__m_getO_1__pO() {
             (( 0 )); return
         fi
         if (( jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))))) )); then
-            (( jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(this), l_exception)) ))
+            (( jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -260,7 +260,7 @@ LogFormatUtil__m_getO_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M LogFormatUtil__m_getO_1__pO 2 2
+functions -M LogFormatUtil__m_getO_1__pO__xAny 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_94b29531397ac579=(78 111 110 101)
 typeset -ga jls_8e62ee751624b6e1=(10 76 111 103 45 69 114 114 111 114 58 32)

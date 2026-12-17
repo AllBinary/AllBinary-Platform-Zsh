@@ -83,7 +83,7 @@ DrawVerticalStringUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M DrawVerticalStringUtil__s_getInstance_0 0 0
-DrawVerticalStringUtil__m_updateMeasurement_2__pOS() {
+DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_string=${3/#$jMIN/$jMINX}
     local -i l_graphics=0 l_string=0 l_openGLFeatureUtil=0 l_font=0 l_size=0 l_aChar=0 l_offsetXArray=0 l_index=0 jfirst_N69181=0
     (( l_graphics = p_graphics ))
@@ -147,8 +147,8 @@ DrawVerticalStringUtil__m_updateMeasurement_2__pOS() {
     (( DrawVerticalStringUtil__uset_offsetXArray(this, l_offsetXArray) ))
     (( 0 )); return
 }
-functions -M DrawVerticalStringUtil__m_updateMeasurement_2__pOS 3 3
-DrawVerticalStringUtil__m_paintVerticle_5__pOSIII() {
+functions -M DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String 3 3
+DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_string=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX} p_anchor=${6/#$jMIN/$jMINX}
     local -i l_graphics=0 l_string=0 l_x=0 l_y=0 l_anchor=0 l_size=0 l_aChar=0 l_index=0 jfirst_N69573=0
     (( l_graphics = p_graphics ))
@@ -185,8 +185,8 @@ DrawVerticalStringUtil__m_paintVerticle_5__pOSIII() {
     fi
     (( 0 )); return
 }
-functions -M DrawVerticalStringUtil__m_paintVerticle_5__pOSIII 6 6
-DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII() {
+functions -M DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int 6 6
+DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_string=${3/#$jMIN/$jMINX} p_offset=${4/#$jMIN/$jMINX} p_length=${5/#$jMIN/$jMINX} p_x=${6/#$jMIN/$jMINX} p_y=${7/#$jMIN/$jMINX}
     local -i l_graphics=0 l_string=0 l_offset=0 l_length=0 l_x=0 l_y=0 l_width=0 l_e=0
     (( l_graphics = p_graphics ))
@@ -209,7 +209,7 @@ DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_3d7cb6d791ef2780))), jm_length_0(l_string)), jr_str(jr_lit(jls_e3cfa42ac0496608))), l_offset), jr_str(jr_lit(jls_f7085a9b10151385))), l_length)), this, jr_str(jr_lit(jls_73dbe26990b33831))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_3d7cb6d791ef2780))), jm_length_0(l_string)), jr_str(jr_lit(jls_e3cfa42ac0496608))), l_offset), jr_str(jr_lit(jls_f7085a9b10151385))), l_length)), this, jr_str(jr_lit(jls_73dbe26990b33831))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -219,8 +219,8 @@ DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII() {
     fi
     (( 0 )); return
 }
-functions -M DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII 7 7
-DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII() {
+functions -M DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int 7 7
+DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_stringArray=${3/#$jMIN/$jMINX} p_maxWidth=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX}
     local -i l_graphics=0 l_stringArray=0 l_maxWidth=0 l_x=0 l_y=0 l_extraLines=0 l_index=0 jfirst_N70517=0 l_string=0 l_width=0 l_minTotalLines=0 l_linePortion=0 l_offset=0 l_currentLength=0 l_size=0
     (( l_graphics = p_graphics ))
@@ -277,7 +277,7 @@ DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII() {
                         (( l_currentLength = l_linePortion ))
                     fi
                 fi
-                (( jm_drawCenterString_6__hOSIIII(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + ((l_extraLines = ((((l_extraLines + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_extraLines - 1)))) * DrawVerticalStringUtil__uget_charHeight(this))))))) ))
+                (( jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + ((l_extraLines = ((((l_extraLines + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_extraLines - 1)))) * DrawVerticalStringUtil__uget_charHeight(this))))))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -295,7 +295,7 @@ DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII() {
     fi
     (( 0 )); return
 }
-functions -M DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII 6 6
+functions -M DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int 6 6
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_3d7cb6d791ef2780=(69 120 99 101 112 116 105 111 110 58 32 115 116 114 105 110 103 76 101 110 103 116 104 58 32)
 typeset -ga jls_e3cfa42ac0496608=(32 111 102 102 115 101 116 58 32)

@@ -53,7 +53,7 @@ DomNodeHelper__new_0() {
 functions -M DomNodeHelper__new_0 0 0
 DomNodeHelper__s_getFirstChildElement_1__pO() {
     local -i p_parentNode=${1/#$jMIN/$jMINX}
-    local -i l_parentNode=0 l_node=0 l_nodeList=0 l_index=0 jfirst_N67243=0
+    local -i l_parentNode=0 l_node=0 l_nodeList=0 l_index=0 jfirst_N68371=0
     (( DomNodeHelper__clinit() ))
     (( l_parentNode = p_parentNode ))
     (( l_node = jm_getFirstChild_0(l_parentNode) ))
@@ -66,12 +66,12 @@ DomNodeHelper__s_getFirstChildElement_1__pO() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N67243 = 1 ))
+        (( jfirst_N68371 = 1 ))
         while true; do
-            if (( (!jfirst_N67243) )); then
+            if (( (!jfirst_N68371) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N67243 = 0 ))
+            (( jfirst_N68371 = 0 ))
             if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
                 break
             fi
@@ -114,17 +114,17 @@ DomNodeHelper__s_getTextNodeValue_2__pSO() {
     (( DomNodeHelper__clinit() ))
     (( l_nodeName = p_nodeName ))
     (( l_nodeList = p_nodeList ))
-    (( l_node = DomSearchHelper__s_getNode_2__hSO(l_nodeName, l_nodeList) ))
+    (( l_node = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(l_nodeName, l_nodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( DomNodeHelper__s_getTextNodeValue_1__hO(l_node) )); return
+    (( DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node) )); return
     (( 0 )); return
 }
 functions -M DomNodeHelper__s_getTextNodeValue_2__pSO 2 2
 DomNodeHelper__s_getTextNodesValue_1__pO() {
     local -i p_node=${1/#$jMIN/$jMINX}
-    local -i l_node=0 l_stringBuffer=0 l_nodeList=0 l_index=0 jfirst_N67917=0 l_nodeTextNode=0
+    local -i l_node=0 l_stringBuffer=0 l_nodeList=0 l_index=0 jfirst_N69045=0 l_nodeTextNode=0
     (( DomNodeHelper__clinit() ))
     (( l_node = p_node ))
     (( l_stringBuffer = StringMaker__new_0() ))
@@ -136,12 +136,12 @@ DomNodeHelper__s_getTextNodesValue_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67917 = 1 ))
+    (( jfirst_N69045 = 1 ))
     while true; do
-        if (( (!jfirst_N67917) )); then
+        if (( (!jfirst_N69045) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67917 = 0 ))
+        (( jfirst_N69045 = 0 ))
         if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
             break
         fi

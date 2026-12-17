@@ -84,7 +84,7 @@ MineWeaponResources__init_0() {
     (( l_SIZE_FIVE = l_SMALL ))
     (( l_SIZE_SIX = l_SMALL ))
     (( l_SIZE = jr_arrayOfN(5, l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX) ))
-    (( BasicGameResources__m_init_2__hSA(this, l_ROOT, l_SIZE) ))
+    (( BasicGameResources__m_init_2__hSA__xString_StringA(this, l_ROOT, l_SIZE) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -70,22 +70,22 @@ ViewSwapper__new_2() {
     (( this )); return
 }
 functions -M ViewSwapper__new_2 2 2
-ViewSwapper__m_setMainViews_1__pA() {
+ViewSwapper__m_setMainViews_1__pA__xViewA() {
     local -i this=${1/#$jMIN/$jMINX} p_viewArray=${2/#$jMIN/$jMINX}
     local -i l_viewArray=0
     (( l_viewArray = p_viewArray ))
     (( ViewSwapper__uset_mainViewArray(this, l_viewArray) ))
     (( 0 )); return
 }
-functions -M ViewSwapper__m_setMainViews_1__pA 2 2
-ViewSwapper__m_setTopViewArray_1__pA() {
+functions -M ViewSwapper__m_setMainViews_1__pA__xViewA 2 2
+ViewSwapper__m_setTopViewArray_1__pA__xViewA() {
     local -i this=${1/#$jMIN/$jMINX} p_topViewArray=${2/#$jMIN/$jMINX}
     local -i l_topViewArray=0
     (( l_topViewArray = p_topViewArray ))
     (( ViewSwapper__uset_topViewArray(this, l_topViewArray) ))
     (( 0 )); return
 }
-functions -M ViewSwapper__m_setTopViewArray_1__pA 2 2
+functions -M ViewSwapper__m_setTopViewArray_1__pA__xViewA 2 2
 ViewSwapper__m_setMainView_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
     local -i l_id=0 l_viewGroup=0 l_index=0 jfirst_N66398=0 jfirst_N66529=0 jfirst_N66715=0 jfirst_N66929=0

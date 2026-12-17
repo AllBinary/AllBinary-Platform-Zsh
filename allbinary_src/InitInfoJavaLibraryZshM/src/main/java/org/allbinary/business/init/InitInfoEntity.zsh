@@ -169,12 +169,12 @@ InitInfoEntity__m_get_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_hashMap = InitInfoEntity__u_getRow_1__hO(this, l_keyAndValue) ))
+        (( l_hashMap = InitInfoEntity__u_getRow_1__hO__xHashMap(this, l_keyAndValue) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_hashMap != 0))) )); then
-            (( jm_set_1__hO(InitInfo__s_getInstance_0(), l_hashMap) ))
+            (( jm_set_1__hO__xHashMap(InitInfo__s_getInstance_0(), l_hashMap) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -194,7 +194,7 @@ InitInfoEntity__m_get_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_GET(this), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_GET(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -219,7 +219,7 @@ InitInfoEntity__m_is_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_hashMap = InitInfoEntity__u_getRow_1__hO(this, l_keyAndValue) ))
+        (( l_hashMap = InitInfoEntity__u_getRow_1__hO__xHashMap(this, l_keyAndValue) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -240,7 +240,7 @@ InitInfoEntity__m_is_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_IS(this), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_IS(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -255,7 +255,7 @@ InitInfoEntity__m_is_0() {
 functions -M InitInfoEntity__m_is_0 1 1
 InitInfoEntity__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( InitInfoEntity__u_updateWhere_3__hSSU(this, InitInfoEntity__uget_NOTHING(this), InitInfoEntity__uget_NOTHING(this), jm_toHashMap_0(InitInfo__s_getInstance_0())) ))
+    (( InitInfoEntity__u_updateWhere_3__hSSU__xString_String_0(this, InitInfoEntity__uget_NOTHING(this), InitInfoEntity__uget_NOTHING(this), jm_toHashMap_0(InitInfo__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -286,7 +286,7 @@ InitInfoEntity__m_add_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( InitInfoEntity__u_insert_1__hO(this, l_values) ))
+        (( InitInfoEntity__u_insert_1__hO__xBasicArrayList(this, l_values) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -296,7 +296,7 @@ InitInfoEntity__m_add_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_ADD(this), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_ADD(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

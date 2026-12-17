@@ -40,11 +40,11 @@ MotionRectangle__init_1() {
         (( 0 )); return
     fi
     (( MotionRectangle__initFields(this) ))
-    (( jm_setRectangle_1__hO(this, l_rectangle) ))
+    (( jm_setRectangle_1__hO__xRectangle(this, l_rectangle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPixelDeltaVector_1__hO(this, BasicArrayListD__new_0()) ))
+    (( jm_setPixelDeltaVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -69,28 +69,28 @@ MotionRectangle__m_getRectangle_0() {
     (( 0 )); return
 }
 functions -M MotionRectangle__m_getRectangle_0 1 1
-MotionRectangle__m_setRectangle_1__pO() {
+MotionRectangle__m_setRectangle_1__pO__xRectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_rectangle=${2/#$jMIN/$jMINX}
     local -i l_rectangle=0
     (( l_rectangle = p_rectangle ))
     (( MotionRectangle__uset_rectangle(this, l_rectangle) ))
     (( 0 )); return
 }
-functions -M MotionRectangle__m_setRectangle_1__pO 2 2
+functions -M MotionRectangle__m_setRectangle_1__pO__xRectangle 2 2
 MotionRectangle__m_getPixelDeltaVector_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MotionRectangle__uget_pixelDeltaVector(this) )); return
     (( 0 )); return
 }
 functions -M MotionRectangle__m_getPixelDeltaVector_0 1 1
-MotionRectangle__m_setPixelDeltaVector_1__pO() {
+MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_pixelDeltaVector=${2/#$jMIN/$jMINX}
     local -i l_pixelDeltaVector=0
     (( l_pixelDeltaVector = p_pixelDeltaVector ))
     (( MotionRectangle__uset_pixelDeltaVector(this, l_pixelDeltaVector) ))
     (( 0 )); return
 }
-functions -M MotionRectangle__m_setPixelDeltaVector_1__pO 2 2
+functions -M MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList 2 2
 MotionRectangle__m_clone_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_motionRectangle=0
@@ -98,7 +98,7 @@ MotionRectangle__m_clone_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPixelDeltaVector_1__hO(l_motionRectangle, jm_clone_0(jm_getPixelDeltaVector_0(this))) ))
+    (( jm_setPixelDeltaVector_1__hO__xBasicArrayList(l_motionRectangle, jm_clone_0(jm_getPixelDeltaVector_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

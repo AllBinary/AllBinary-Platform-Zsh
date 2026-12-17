@@ -76,7 +76,7 @@ TagWorkFlowFactory__new_0() {
     (( this )); return
 }
 functions -M TagWorkFlowFactory__new_0 0 0
-TagWorkFlowFactory__m_getInstance_3__pOOO() {
+TagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_propertiesHashMap=${3/#$jMIN/$jMINX} p_pageContext=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_propertiesHashMap=0 l_pageContext=0 l_workFlowClassName=0 l_params=0 l_classes=0 l_e=0 l_stringBuffer=0 l_commonStrings=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -99,7 +99,7 @@ TagWorkFlowFactory__m_getInstance_3__pOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_aset(l_classes, 1, jm_getClass_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(jr_lit(jls_a9d13ba130eb6e27)))) ))
+        (( jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(jr_lit(jls_a9d13ba130eb6e27)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -111,7 +111,7 @@ TagWorkFlowFactory__m_getInstance_3__pOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params) )); return
+        (( jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -146,7 +146,7 @@ TagWorkFlowFactory__m_getInstance_3__pOOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(TagWorkFlowFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TagWorkFlowFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -187,7 +187,7 @@ TagWorkFlowFactory__m_getInstance_3__pOOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(TagWorkFlowFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TagWorkFlowFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -202,7 +202,7 @@ TagWorkFlowFactory__m_getInstance_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M TagWorkFlowFactory__m_getInstance_3__pOOO 4 4
+functions -M TagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_a9d13ba130eb6e27=(106 97 118 97 120 46 115 101 114 118 108 101 116 46 106 115 112 46 80 97 103 101 67 111 110 116 101 120 116)
 typeset -ga jls_7f2f4d2e94904c14=(70 97 105 108 101 100 32 84 111 32 71 101 116 32 73 110 115 116 97 110 99 101 58 32)

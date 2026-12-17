@@ -54,7 +54,7 @@ SpecialAnalogLeftGameInputProcessor__new_1() {
     (( this )); return
 }
 functions -M SpecialAnalogLeftGameInputProcessor__new_1 1 1
-SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI() {
+SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX} p_xAnalogValue=${4/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_gameKeyEvent=0 l_xAnalogValue=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -66,5 +66,5 @@ SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI() {
     fi
     (( 0 )); return
 }
-functions -M SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI 4 4
+functions -M SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4 4
 

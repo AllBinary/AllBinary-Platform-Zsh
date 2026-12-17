@@ -43,7 +43,7 @@ GenericViewTag__init_0() {
     fi
     (( GenericViewTag__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(GenericViewTag__uget_logUtil(this), jgetf_START(GenericViewTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GenericViewTag__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(GenericViewTag__uget_logUtil(this), jgetf_START(GenericViewTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GenericViewTag__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -79,7 +79,7 @@ GenericViewTag__m_setFile_1__pS() {
     local -i l_value=0
     (( l_value = p_value ))
     (( GenericViewTag__uset_file(this, l_value) ))
-    (( jm_put_2__hUS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this)) ))
+    (( jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

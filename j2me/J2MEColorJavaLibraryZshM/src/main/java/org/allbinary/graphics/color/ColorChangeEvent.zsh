@@ -59,14 +59,14 @@ ColorChangeEvent__new_1() {
     (( this )); return
 }
 functions -M ColorChangeEvent__new_1 1 1
-ColorChangeEvent__m_setBasicColorP_1__pO() {
+ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
     (( ColorChangeEvent__uset_basicColor(this, l_basicColor) ))
     (( 0 )); return
 }
-functions -M ColorChangeEvent__m_setBasicColorP_1__pO 2 2
+functions -M ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor 2 2
 ColorChangeEvent__m_getBasicColorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ColorChangeEvent__uget_basicColor(this) )); return

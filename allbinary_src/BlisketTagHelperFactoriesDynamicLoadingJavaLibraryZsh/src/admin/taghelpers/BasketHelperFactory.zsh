@@ -79,15 +79,15 @@ BasketHelperFactory__new_0() {
     (( this )); return
 }
 functions -M BasketHelperFactory__new_0 0 0
-BasketHelperFactory__m_getInstance_2__pOO() {
+BasketHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0
     (( l_hashMap = p_hashMap ))
     (( l_pageContext = p_pageContext ))
-    (( HelperFactory__s_getInstance_4__hSSOO(BasketHelperFactory__uget_FACTORYNAME(this), BasketHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext) )); return
+    (( HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(BasketHelperFactory__uget_FACTORYNAME(this), BasketHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext) )); return
     (( 0 )); return
 }
-functions -M BasketHelperFactory__m_getInstance_2__pOO 3 3
+functions -M BasketHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_03a55b65d31c0f39=(97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 66 97 115 107 101 116 72 101 108 112 101 114)
 typeset -ga jls_7b906d897ba62a04=(66 97 115 107 101 116 72 101 108 112 101 114 70 97 99 116 111 114 121)

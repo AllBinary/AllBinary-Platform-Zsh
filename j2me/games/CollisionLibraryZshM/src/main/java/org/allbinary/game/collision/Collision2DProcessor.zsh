@@ -36,7 +36,7 @@ Collision2DProcessor__new_0() {
     (( this )); return
 }
 functions -M Collision2DProcessor__new_0 0 0
-Collision2DProcessor__m_isCollision_2__pOO() {
+Collision2DProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_myLayer=${2/#$jMIN/$jMINX} p_myLayer2=${3/#$jMIN/$jMINX}
     local -i l_myLayer=0 l_myLayer2=0
     (( l_myLayer = p_myLayer ))
@@ -48,5 +48,5 @@ Collision2DProcessor__m_isCollision_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M Collision2DProcessor__m_isCollision_2__pOO 3 3
+functions -M Collision2DProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer 3 3
 

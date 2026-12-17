@@ -54,7 +54,7 @@ ImageArrayRotationAnimation__init_4() {
         (( 0 )); return
     fi
     (( ImageArrayRotationAnimation__initFields(this) ))
-    (( jm_initImageArray_3__hAOI(this, l_imageArray, l_angleInfo, l_totalAngle) ))
+    (( jm_initImageArray_3__hAOI__xImageA_AngleInfo_int(this, l_imageArray, l_angleInfo, l_totalAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,7 +73,7 @@ ImageArrayRotationAnimation__new_4() {
     (( this )); return
 }
 functions -M ImageArrayRotationAnimation__new_4 4 4
-ImageArrayRotationAnimation__m_initImageArray_3__pAOI() {
+ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int() {
     local -i this=${1/#$jMIN/$jMINX} p_imageArray=${2/#$jMIN/$jMINX} p_angleInfo=${3/#$jMIN/$jMINX} p_totalAngle=${4/#$jMIN/$jMINX}
     local -i l_imageArray=0 l_angleInfo=0 l_totalAngle=0
     (( l_imageArray = p_imageArray ))
@@ -95,12 +95,12 @@ ImageArrayRotationAnimation__m_initImageArray_3__pAOI() {
     fi
     (( 0 )); return
 }
-functions -M ImageArrayRotationAnimation__m_initImageArray_3__pAOI 4 4
-ImageArrayRotationAnimation__m_setImageArray_1__pA() {
+functions -M ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int 4 4
+ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_imageArray=${2/#$jMIN/$jMINX}
     local -i l_imageArray=0
     (( l_imageArray = p_imageArray ))
-    (( ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this, l_imageArray) ))
+    (( ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA(this, l_imageArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -110,7 +110,7 @@ ImageArrayRotationAnimation__m_setImageArray_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M ImageArrayRotationAnimation__m_setImageArray_1__pA 2 2
+functions -M ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_645ef9a5e656f58a=(87 114 111 110 103 32 78 117 109 98 101 114 32 111 102 32 70 114 97 109 101 115)
 

@@ -50,12 +50,12 @@ HighScoresCanvasChangeLevelInputProcessorFactory__new_0() {
     (( this )); return
 }
 functions -M HighScoresCanvasChangeLevelInputProcessorFactory__new_0 0 0
-HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO() {
+HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_highScoresCanvas=${2/#$jMIN/$jMINX}
     local -i l_highScoresCanvas=0
     (( l_highScoresCanvas = p_highScoresCanvas ))
     (( HighScoresCanvasLevelChangeInputProcessor__new_1(l_highScoresCanvas) )); return
     (( 0 )); return
 }
-functions -M HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO 2 2
+functions -M HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas 2 2
 

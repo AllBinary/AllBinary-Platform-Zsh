@@ -73,7 +73,7 @@ NullAllBinaryGameCanvas__m_getLayerManager_0() {
     (( 0 )); return
 }
 functions -M NullAllBinaryGameCanvas__m_getLayerManager_0 1 1
-NullAllBinaryGameCanvas__m_addCommand_1__pO() {
+NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_cmd=${2/#$jMIN/$jMINX}
     local -i l_cmd=0
     (( l_cmd = p_cmd ))
@@ -83,7 +83,7 @@ NullAllBinaryGameCanvas__m_addCommand_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullAllBinaryGameCanvas__m_addCommand_1__pO 2 2
+functions -M NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand 2 2
 NullAllBinaryGameCanvas__m_getHeight_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))
@@ -102,7 +102,7 @@ NullAllBinaryGameCanvas__m_getWidth_0() {
     (( 0 )); return
 }
 functions -M NullAllBinaryGameCanvas__m_getWidth_0 1 1
-NullAllBinaryGameCanvas__m_removeCommand_1__pO() {
+NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_cmd=${2/#$jMIN/$jMINX}
     local -i l_cmd=0
     (( l_cmd = p_cmd ))
@@ -112,8 +112,8 @@ NullAllBinaryGameCanvas__m_removeCommand_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullAllBinaryGameCanvas__m_removeCommand_1__pO 2 2
-NullAllBinaryGameCanvas__m_setCommandListener_1__pO() {
+functions -M NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand 2 2
+NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_l=${2/#$jMIN/$jMINX}
     local -i l_l=0
     (( l_l = p_l ))
@@ -123,5 +123,5 @@ NullAllBinaryGameCanvas__m_setCommandListener_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullAllBinaryGameCanvas__m_setCommandListener_1__pO 2 2
+functions -M NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener 2 2
 

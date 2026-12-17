@@ -91,7 +91,7 @@ GraphicsAnalysisUtil__s_getNominator_4__pOOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_colorCacheable = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger) ))
+        (( l_colorCacheable = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger) ))
         if (( (jexc != 0) )); then
             break
         fi

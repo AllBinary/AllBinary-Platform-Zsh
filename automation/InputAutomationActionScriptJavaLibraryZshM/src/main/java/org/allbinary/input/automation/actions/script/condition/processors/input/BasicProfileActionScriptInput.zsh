@@ -45,24 +45,24 @@ BasicProfileActionScriptInput__init_2() {
         (( 0 )); return
     fi
     (( BasicProfileActionScriptInput__initFields(this) ))
-    (( jm_putF_3__hSOS(BasicProfileActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(BasicProfileActionScriptInput__uget_commonStrings(this)), l_label), this, jgetf_CONSTRUCTOR(BasicProfileActionScriptInput__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(BasicProfileActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(BasicProfileActionScriptInput__uget_commonStrings(this)), l_label), this, jgetf_CONSTRUCTOR(BasicProfileActionScriptInput__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU(GenericProfileActionScriptInputData__sget_TYPE(), jm_getChildNodes_0(l_node)) ))
+    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU__xString_0(GenericProfileActionScriptInputData__sget_TYPE(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_inputTypeString = DomNodeHelper__s_getTextNodeValue_1__hO(l_actionNode) ))
+    (( l_inputTypeString = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_actionNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_timeNode = DomSearchHelper__s_getNodeNoThrow_2__hSU(GenericProfileActionScriptInputData__sget_DELAY(), jm_getChildNodes_0(l_node)) ))
+    (( l_timeNode = DomSearchHelper__s_getNodeNoThrow_2__hSU__xString_0(GenericProfileActionScriptInputData__sget_DELAY(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_timeNode != 0))) )); then
-        (( l_delayString = DomNodeHelper__s_getTextNodeValue_1__hO(l_timeNode) ))
+        (( l_delayString = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_timeNode) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -104,7 +104,7 @@ BasicProfileActionScriptInput__init_1() {
         (( 0 )); return
     fi
     (( BasicProfileActionScriptInput__initFields(this) ))
-    (( jm_putF_3__hSOS(BasicProfileActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(BasicProfileActionScriptInput__uget_commonStrings(this)), l_label), this, jgetf_CONSTRUCTOR(BasicProfileActionScriptInput__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(BasicProfileActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(BasicProfileActionScriptInput__uget_commonStrings(this)), l_label), this, jgetf_CONSTRUCTOR(BasicProfileActionScriptInput__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -124,7 +124,7 @@ BasicProfileActionScriptInput__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setInputRobotInterface_1__hU(this, jm_get_1__hO(l_inputRobotFactory, jm_next_0(l_iterator))) ))
+    (( jm_setInputRobotInterface_1__hU(this, jm_get_1__hO__xString(l_inputRobotFactory, jm_next_0(l_iterator))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -176,7 +176,7 @@ BasicProfileActionScriptInput__m_BasicProfileActionScriptInput_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(BasicProfileActionScriptInput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
+    (( jm_putF_3__hSOS__xString_0_String(BasicProfileActionScriptInput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -184,26 +184,26 @@ BasicProfileActionScriptInput__m_BasicProfileActionScriptInput_toHashMap_0() {
     (( 0 )); return
 }
 functions -M BasicProfileActionScriptInput__m_BasicProfileActionScriptInput_toHashMap_0 1 1
-BasicProfileActionScriptInput__m_toXmlNode_1__pO() {
+BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
     (( l_document = p_document ))
-    (( l_node = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, GenericProfileActionScriptInputData__sget_NAME(), jm_BasicProfileActionScriptInput_toHashMap_0(this)) ))
+    (( l_node = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_0(l_document, GenericProfileActionScriptInputData__sget_NAME(), jm_BasicProfileActionScriptInput_toHashMap_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M BasicProfileActionScriptInput__m_toXmlNode_1__pO 2 2
-BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO() {
+functions -M BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument 2 2
+BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_inputRobotInterface=${2/#$jMIN/$jMINX}
     local -i l_inputRobotInterface=0
     (( l_inputRobotInterface = p_inputRobotInterface ))
     (( BasicProfileActionScriptInput__uset_inputRobotInterface(this, l_inputRobotInterface) ))
     (( 0 )); return
 }
-functions -M BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO 2 2
+functions -M BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface 2 2
 BasicProfileActionScriptInput__m_getInputRobotInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicProfileActionScriptInput__uget_inputRobotInterface(this) )); return

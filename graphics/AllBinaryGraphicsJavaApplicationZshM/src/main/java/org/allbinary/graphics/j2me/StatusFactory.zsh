@@ -102,7 +102,7 @@ StatusFactory__m_setStatus_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(StatusFactory__uget_logUtil(this), jr_concat(StatusFactory__uget_STATUS_LABEL(this), l_status), this, StatusFactory__uget_SETSTATUS(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(StatusFactory__uget_logUtil(this), jr_concat(StatusFactory__uget_STATUS_LABEL(this), l_status), this, StatusFactory__uget_SETSTATUS(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -80,20 +80,20 @@ AbeFactory__new_0() {
     (( this )); return
 }
 functions -M AbeFactory__new_0 0 0
-AbeFactory__m_getInstance_2__pOS() {
+AbeFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_className=${3/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_className=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_className = p_className ))
     while true; do
-        (( jm_newInstance_0(jm_getClass_2__hOS(this, l_abeClientInformation, l_className)) )); return
+        (( jm_newInstance_0(jm_getClass_2__hOS__xAbeClientInformationInterface_String(this, l_abeClientInformation, l_className)) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AbeFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_046b952e052f9729)), l_className), this, jr_str(jr_lit(jls_5ad0ad1b0a1a3716)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbeFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_046b952e052f9729)), l_className), this, jr_str(jr_lit(jls_5ad0ad1b0a1a3716)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -106,7 +106,7 @@ AbeFactory__m_getInstance_2__pOS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AbeFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_046b952e052f9729)), l_className), this, jr_str(jr_lit(jls_5ad0ad1b0a1a3716)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbeFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_046b952e052f9729)), l_className), this, jr_str(jr_lit(jls_5ad0ad1b0a1a3716)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -118,8 +118,8 @@ AbeFactory__m_getInstance_2__pOS() {
     fi
     (( 0 )); return
 }
-functions -M AbeFactory__m_getInstance_2__pOS 3 3
-AbeFactory__m_getInstance_4__pOSAA() {
+functions -M AbeFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String 3 3
+AbeFactory__m_getInstance_4__pOSAA__xAbeClientInformationInterface_String_ClassA_AnyA() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_className=${3/#$jMIN/$jMINX} p_classes=${4/#$jMIN/$jMINX} p_params=${5/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_className=0 l_classes=0 l_params=0 l_constructor=0 l_parent=0 l_loader=0 l_myClass=0 l_e=0 l_stringBuffer=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -133,7 +133,7 @@ AbeFactory__m_getInstance_4__pOSAA() {
             break
         fi
         if (( jt(AbeFactory__uget_useCustomLoader(this)) )); then
-            (( l_loader = AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className)) ))
+            (( l_loader = AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -141,21 +141,21 @@ AbeFactory__m_getInstance_4__pOSAA() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_constructor = jm_getConstructor_1__hA(l_myClass, l_classes) ))
+            (( l_constructor = jm_getConstructor_1__hA__xClassA(l_myClass, l_classes) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_newInstance_1__hA(l_constructor, l_params) )); return
+            (( jm_newInstance_1__hA__xAnyA(l_constructor, l_params) )); return
         else
             (( l_myClass = jm_loadClass_1__hS(l_parent, l_className) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_constructor = jm_getConstructor_1__hA(l_myClass, l_classes) ))
+            (( l_constructor = jm_getConstructor_1__hA__xClassA(l_myClass, l_classes) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_newInstance_1__hA(l_constructor, l_params) )); return
+            (( jm_newInstance_1__hA__xAnyA(l_constructor, l_params) )); return
         fi
         break
     done
@@ -179,11 +179,11 @@ AbeFactory__m_getInstance_4__pOSAA() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))) ))
+            (( jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS__xConstructor_String(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(AbeFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_d5ed201f6c4179ea)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbeFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_d5ed201f6c4179ea)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -212,11 +212,11 @@ AbeFactory__m_getInstance_4__pOSAA() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))) ))
+            (( jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS__xConstructor_String(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(AbeFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_d5ed201f6c4179ea)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbeFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_d5ed201f6c4179ea)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -228,8 +228,8 @@ AbeFactory__m_getInstance_4__pOSAA() {
     fi
     (( 0 )); return
 }
-functions -M AbeFactory__m_getInstance_4__pOSAA 5 5
-AbeFactory__m_getClass_2__pOS() {
+functions -M AbeFactory__m_getInstance_4__pOSAA__xAbeClientInformationInterface_String_ClassA_AnyA 5 5
+AbeFactory__m_getClass_2__pOS__xAbeClientInformationInterface_String() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_className=${3/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_className=0 l_parent=0 l_loader=0 l_c=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -240,7 +240,7 @@ AbeFactory__m_getClass_2__pOS() {
             break
         fi
         if (( jt(AbeFactory__uget_useCustomLoader(this)) )); then
-            (( l_loader = AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className)) ))
+            (( l_loader = AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -262,7 +262,7 @@ AbeFactory__m_getClass_2__pOS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AbeFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_046b952e052f9729)), l_className), this, jr_str(jr_lit(jls_04bd7b4139f944cf)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbeFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_046b952e052f9729)), l_className), this, jr_str(jr_lit(jls_04bd7b4139f944cf)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -275,7 +275,7 @@ AbeFactory__m_getClass_2__pOS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AbeFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_046b952e052f9729)), l_className), this, jr_str(jr_lit(jls_04bd7b4139f944cf)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbeFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_046b952e052f9729)), l_className), this, jr_str(jr_lit(jls_04bd7b4139f944cf)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -287,7 +287,7 @@ AbeFactory__m_getClass_2__pOS() {
     fi
     (( 0 )); return
 }
-functions -M AbeFactory__m_getClass_2__pOS 3 3
+functions -M AbeFactory__m_getClass_2__pOS__xAbeClientInformationInterface_String 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_046b952e052f9729=(70 97 105 108 117 114 101 32 102 111 114 58 32)
 typeset -ga jls_5ad0ad1b0a1a3716=(103 101 116 73 110 115 116 97 110 99 101 40 99 108 97 115 115 110 97 109 101 41)

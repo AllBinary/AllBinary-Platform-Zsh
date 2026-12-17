@@ -54,7 +54,7 @@ TerrainPatrolAI__init_3() {
         (( 0 )); return
     fi
     (( TerrainPatrolAI__initFields(this) ))
-    (( jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this)) ))
+    (( jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,7 +92,7 @@ TerrainPatrolAI__m_update_0() {
 functions -M TerrainPatrolAI__m_update_0 1 1
 TerrainPatrolAI__m_changeDirectionIfCliffReached_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N71593=0 l_terrainEvent=0 l_basicTerrainInfo=0 l_angle=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N71651=0 l_terrainEvent=0 l_basicTerrainInfo=0 l_angle=0
     (( l_list = jm_getList_0(TerrainPatrolAI__uget_terrainEventListener(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -102,12 +102,12 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71593 = 1 ))
+    (( jfirst_N71651 = 1 ))
     while true; do
-        if (( (!jfirst_N71593) )); then
+        if (( (!jfirst_N71651) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71593 = 0 ))
+        (( jfirst_N71651 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -129,7 +129,7 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0() {
                 break
             fi
             if (( jt(jnot(TerrainPatrolAI__uget_isFollowLimitedByTerrain(this))) )); then
-                (( jm_putF_3__hSOS(TerrainPatrolAI__uget_logUtil(this), jr_str(jr_lit(jls_40777b450ae52fc8)), this, jr_str(jr_lit(jls_30aacec03300e913))) ))
+                (( jm_putF_3__hSOS__xString_0_String(TerrainPatrolAI__uget_logUtil(this), jr_str(jr_lit(jls_40777b450ae52fc8)), this, jr_str(jr_lit(jls_30aacec03300e913))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

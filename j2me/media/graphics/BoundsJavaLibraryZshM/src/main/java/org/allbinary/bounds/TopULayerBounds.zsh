@@ -54,7 +54,7 @@ TopULayerBounds__new_1() {
     (( this )); return
 }
 functions -M TopULayerBounds__new_1 1 1
-TopULayerBounds__m_visit_1__pO() {
+TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_boundsVisitorInterface=${2/#$jMIN/$jMINX}
     local -i l_boundsVisitorInterface=0
     (( l_boundsVisitorInterface = p_boundsVisitorInterface ))
@@ -78,5 +78,5 @@ TopULayerBounds__m_visit_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TopULayerBounds__m_visit_1__pO 2 2
+functions -M TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface 2 2
 

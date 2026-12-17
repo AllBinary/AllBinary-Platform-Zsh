@@ -67,7 +67,7 @@ HtmlLengthInput__new_5() {
     (( this )); return
 }
 functions -M HtmlLengthInput__new_5 5 5
-HtmlLengthInput__m_setMaxLength_1__pO() {
+HtmlLengthInput__m_setMaxLength_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_length=${2/#$jMIN/$jMINX}
     local -i l_length=0
     (( l_length = p_length ))
@@ -75,14 +75,14 @@ HtmlLengthInput__m_setMaxLength_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), jr_alen(this)) ))
+    (( HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_length(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HtmlLengthInput__m_setMaxLength_1__pO 2 2
-HtmlLengthInput__m_setSize_1__pO() {
+functions -M HtmlLengthInput__m_setMaxLength_1__pO__xInteger 2 2
+HtmlLengthInput__m_setSize_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_size=${2/#$jMIN/$jMINX}
     local -i l_size=0
     (( l_size = p_size ))
@@ -90,13 +90,13 @@ HtmlLengthInput__m_setSize_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( HtmlLengthInput__u_addAttribute_2__hSO(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_size(this)) ))
+    (( HtmlLengthInput__u_addAttribute_2__hSO__xString_0(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_size(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HtmlLengthInput__m_setSize_1__pO 2 2
+functions -M HtmlLengthInput__m_setSize_1__pO__xInteger 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_92b0500de73a3302=(77 65 88 76 69 78 71 84 72)
 typeset -ga jls_78f408da9cb626a2=(83 73 90 69)

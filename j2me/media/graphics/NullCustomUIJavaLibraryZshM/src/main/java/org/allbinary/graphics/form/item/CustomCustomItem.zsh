@@ -51,11 +51,11 @@ CustomCustomItem__new_3() {
     (( this )); return
 }
 functions -M CustomCustomItem__new_3 3 3
-CustomCustomItem__m_updateMeasurement_1__pO() {
+CustomCustomItem__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M CustomCustomItem__m_updateMeasurement_1__pO 2 2
+functions -M CustomCustomItem__m_updateMeasurement_1__pO__xGraphics 2 2
 

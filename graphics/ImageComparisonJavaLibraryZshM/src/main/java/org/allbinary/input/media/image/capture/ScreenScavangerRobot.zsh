@@ -63,7 +63,7 @@ functions -M ScreenScavangerRobot__new_0 0 0
 ScreenScavangerRobot__m_getScreenAsBufferedImages_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_dimScreenSize=0 l_rectScreenSize=0 l_robotHashtable=0 l_bufferedImageArray=0 l_index=0 l_inputRobotInterface=0
-    (( jm_putF_3__hSOS(ScreenScavangerRobot__uget_logUtil(this), jgetf_START(ScreenScavangerRobot__uget_commonStrings(this)), this, jr_str(jr_lit(jls_5e0a3e67a6b3f09d))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ScreenScavangerRobot__uget_logUtil(this), jgetf_START(ScreenScavangerRobot__uget_commonStrings(this)), this, jr_str(jr_lit(jls_5e0a3e67a6b3f09d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,11 +88,11 @@ ScreenScavangerRobot__m_getScreenAsBufferedImages_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(l_bufferedImageArray, l_index, jm_createScreenCapture_1__hO(l_inputRobotInterface, l_rectScreenSize)) ))
+    (( jr_aset(l_bufferedImageArray, l_index, jm_createScreenCapture_1__hO__xRectangle(l_inputRobotInterface, l_rectScreenSize)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ScreenScavangerRobot__uget_logUtil(this), jr_str(jr_lit(jls_12ccedd7d4d72bfe)), this, jr_str(jr_lit(jls_5e0a3e67a6b3f09d))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ScreenScavangerRobot__uget_logUtil(this), jr_str(jr_lit(jls_12ccedd7d4d72bfe)), this, jr_str(jr_lit(jls_5e0a3e67a6b3f09d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

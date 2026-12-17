@@ -71,7 +71,7 @@ PathFindingInfoFactory__new_0() {
     (( this )); return
 }
 functions -M PathFindingInfoFactory__new_0 0 0
-PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA() {
+PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_graphArray=${3/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_graphArray=0 l_commonStrings=0 l_pathFindingInfo=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -80,7 +80,7 @@ PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS(jgetf_START(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jgetf_START(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,12 +92,12 @@ PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray) ))
+    (( jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_pathFindingInfo )); return
     (( 0 )); return
 }
-functions -M PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA 3 3
+functions -M PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA 3 3
 

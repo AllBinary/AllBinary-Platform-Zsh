@@ -97,7 +97,7 @@ AbeClientInformation__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5ee0621ace0f8c81))), jm_getSpecialName_0(this))), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5ee0621ace0f8c81))), jm_getSpecialName_0(this))), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -114,7 +114,7 @@ AbeClientInformation__m_init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

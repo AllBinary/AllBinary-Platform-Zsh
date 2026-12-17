@@ -44,7 +44,7 @@ AddValidationUserView__init_1() {
         (( 0 )); return
     fi
     (( AddValidationUserView__initFields(this) ))
-    (( AddValidationUserView__uset_user(this, NewUserFactory__s_getInstance_1__hO(l_transformInfoInterface)) ))
+    (( AddValidationUserView__uset_user(this, NewUserFactory__s_getInstance_1__hO__xTransformInfoInterface(l_transformInfoInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -69,7 +69,7 @@ AddValidationUserView__m_isValid_0() {
     while true; do
         if (( jt(jb((jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(AddValidationUserView__uget_user(this))) != 0))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(AddValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_105bd93914625915)), this, jgetf_IS_VALID(AddValidationUserView__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(AddValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_105bd93914625915)), this, jgetf_IS_VALID(AddValidationUserView__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -86,7 +86,7 @@ AddValidationUserView__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AddValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(AddValidationUserView__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AddValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(AddValidationUserView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -109,7 +109,7 @@ AddValidationUserView__m_validationInfo_0() {
         fi
         if (( jt(jb((jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(AddValidationUserView__uget_user(this))) != 0))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(AddValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_013575addfa4e9c3)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
+                (( jm_putF_3__hSOS__xString_0_String(AddValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_013575addfa4e9c3)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -132,7 +132,7 @@ AddValidationUserView__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AddValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AddValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -151,14 +151,14 @@ AddValidationUserView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M AddValidationUserView__m_toValidationInfoDoc_0 1 1
-AddValidationUserView__m_toValidationInfoNode_1__pO() {
+AddValidationUserView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AddValidationUserView__m_toValidationInfoNode_1__pO 2 2
+functions -M AddValidationUserView__m_toValidationInfoNode_1__pO__xDocument 2 2
 AddValidationUserView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_view_1__hO(ValidationOnlyTempUtil__s_getInstance_0(), this) )); return

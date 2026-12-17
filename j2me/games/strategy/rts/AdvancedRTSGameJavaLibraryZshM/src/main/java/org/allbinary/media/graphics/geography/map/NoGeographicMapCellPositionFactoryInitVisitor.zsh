@@ -50,12 +50,12 @@ NoGeographicMapCellPositionFactoryInitVisitor__new_0() {
     (( this )); return
 }
 functions -M NoGeographicMapCellPositionFactoryInitVisitor__new_0 0 0
-NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO() {
+NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_tiledLayer=${2/#$jMIN/$jMINX} p_cellPosition=${3/#$jMIN/$jMINX}
     local -i l_tiledLayer=0 l_cellPosition=0
     (( l_tiledLayer = p_tiledLayer ))
     (( l_cellPosition = p_cellPosition ))
     (( 0 )); return
 }
-functions -M NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO 3 3
+functions -M NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition 3 3
 

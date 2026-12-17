@@ -46,7 +46,7 @@ PreciseConstantVelocityMovement__new_2() {
     (( this )); return
 }
 functions -M PreciseConstantVelocityMovement__new_2 2 2
-PreciseConstantVelocityMovement__m_init_3__pOII() {
+PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_speedBasicDecimal=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX}
     local -i l_speedBasicDecimal=0 l_angle=0 l_otherAngle=0
     (( l_speedBasicDecimal = p_speedBasicDecimal ))
@@ -54,8 +54,8 @@ PreciseConstantVelocityMovement__m_init_3__pOII() {
     (( l_otherAngle = p_otherAngle ))
     (( 0 )); return
 }
-functions -M PreciseConstantVelocityMovement__m_init_3__pOII 4 4
-PreciseConstantVelocityMovement__m_process_1__pO() {
+functions -M PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int 4 4
+PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX}
     local -i l_layer=0 l_mathUtil=0 l_velocityProperties=0
     (( l_layer = p_layer ))
@@ -94,5 +94,5 @@ PreciseConstantVelocityMovement__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PreciseConstantVelocityMovement__m_process_1__pO 2 2
+functions -M PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer 2 2
 

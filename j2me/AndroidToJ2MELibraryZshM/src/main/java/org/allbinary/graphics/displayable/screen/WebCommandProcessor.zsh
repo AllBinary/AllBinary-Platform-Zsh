@@ -87,7 +87,7 @@ WebCommandProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M WebCommandProcessor__s_getInstance_0 0 0
-WebCommandProcessor__m_process_3__pOOO() {
+WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas() {
     local -i this=${1/#$jMIN/$jMINX} p_midletCommandListener=${2/#$jMIN/$jMINX} p_command=${3/#$jMIN/$jMINX} p_canvas=${4/#$jMIN/$jMINX}
     local -i l_midletCommandListener=0 l_command=0 l_canvas=0 l_context=0 l_intent=0 l_e=0 l_commonStrings=0
     (( l_midletCommandListener = p_midletCommandListener ))
@@ -102,7 +102,7 @@ WebCommandProcessor__m_process_3__pOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putExtra_2__hSO(l_intent, jgetf_URL(WebCommandProcessor__uget_aboutCommandProcessor(this)), jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)) ))
+        (( jm_putExtra_2__hSO__xString_String(l_intent, jgetf_URL(WebCommandProcessor__uget_aboutCommandProcessor(this)), jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -110,7 +110,7 @@ WebCommandProcessor__m_process_3__pOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_startActivity_1__hO(l_context, l_intent) ))
+        (( jm_startActivity_1__hO__xIntent(l_context, l_intent) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -123,7 +123,7 @@ WebCommandProcessor__m_process_3__pOOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2f87bba8eb4a1e52)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2f87bba8eb4a1e52)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -133,7 +133,7 @@ WebCommandProcessor__m_process_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M WebCommandProcessor__m_process_3__pOOO 4 4
+functions -M WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_d5393284bef3efe5=(111 114 103 46 97 108 108 98 105 110 97 114 121 46 97 110 100 114 111 105 100 46 97 99 116 105 118 105 116 121 46 87 101 98 86 105 101 119 65 99 116 105 118 105 116 121)
 typeset -ga jls_2f87bba8eb4a1e52=(112 114 111 99 101 115 115)

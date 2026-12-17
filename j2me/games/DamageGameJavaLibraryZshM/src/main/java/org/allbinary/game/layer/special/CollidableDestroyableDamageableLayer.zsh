@@ -152,17 +152,17 @@ CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII() {
     (( 0 )); return
 }
 functions -M CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII 4 4
-CollidableDestroyableDamageableLayer__m_paint_1__pO() {
+CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( CollidableCompositeLayer__m_paint_1__hO(this, l_graphics) ))
+    (( CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_paint_1__pO 2 2
+functions -M CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics 2 2
 CollidableDestroyableDamageableLayer__m_damage_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_damage=${2/#$jMIN/$jMINX} p_damageType=${3/#$jMIN/$jMINX}
     local -i l_damage=0 l_damageType=0
@@ -201,15 +201,15 @@ CollidableDestroyableDamageableLayer__m_getGroupInterface_0() {
     (( 0 )); return
 }
 functions -M CollidableDestroyableDamageableLayer__m_getGroupInterface_0 1 1
-CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA() {
+CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA() {
     local -i this=${1/#$jMIN/$jMINX} p_teamInterface=${2/#$jMIN/$jMINX}
     local -i l_teamInterface=0
     (( l_teamInterface = p_teamInterface ))
     (( CollidableDestroyableDamageableLayer__uset_groupInterface(this, l_teamInterface) ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA 2 2
-CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO() {
+functions -M CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA 2 2
+CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameLayerManager=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
@@ -222,7 +222,7 @@ CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO 2 2
+functions -M CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2 2
 CollidableDestroyableDamageableLayer__m_isReadyForExplosion_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CollidableDestroyableDamageableLayer__uget_readyForExplosion(this) )); return
@@ -291,54 +291,54 @@ CollidableDestroyableDamageableLayer__m_strafeRight_0() {
     (( 0 )); return
 }
 functions -M CollidableDestroyableDamageableLayer__m_strafeRight_0 1 1
-CollidableDestroyableDamageableLayer__m_fire_2__pOO() {
+CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0
     (( l_layerManager = p_layerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_fire_2__pOO 3 3
-CollidableDestroyableDamageableLayer__m_special1_2__pOO() {
+functions -M CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0
     (( l_layerManager = p_layerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_special1_2__pOO 3 3
-CollidableDestroyableDamageableLayer__m_special2_2__pOO() {
+functions -M CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0
     (( l_layerManager = p_layerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_special2_2__pOO 3 3
-CollidableDestroyableDamageableLayer__m_special3_2__pOO() {
+functions -M CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0
     (( l_layerManager = p_layerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_special3_2__pOO 3 3
-CollidableDestroyableDamageableLayer__m_special4_2__pOO() {
+functions -M CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0
     (( l_layerManager = p_layerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_special4_2__pOO 3 3
-CollidableDestroyableDamageableLayer__m_special5_2__pOO() {
+functions -M CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0
     (( l_layerManager = p_layerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_special5_2__pOO 3 3
+functions -M CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
 CollidableDestroyableDamageableLayer__m_upAnalog_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_yAnalogValue=${2/#$jMIN/$jMINX}
     local -i l_yAnalogValue=0
@@ -367,7 +367,7 @@ CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI() {
     (( 0 )); return
 }
 functions -M CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI 2 2
-CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI() {
+CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX} p_xAnalogValue=${4/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0 l_xAnalogValue=0
     (( l_layerManager = p_layerManager ))
@@ -375,8 +375,8 @@ CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI() {
     (( l_xAnalogValue = p_xAnalogValue ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI 4 4
-CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI() {
+functions -M CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4 4
+CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX} p_xAnalogValue=${4/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0 l_xAnalogValue=0
     (( l_layerManager = p_layerManager ))
@@ -384,52 +384,52 @@ CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI() {
     (( l_xAnalogValue = p_xAnalogValue ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI 4 4
-CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO() {
+functions -M CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int 4 4
+CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_destroyedEvent=${2/#$jMIN/$jMINX}
     local -i l_destroyedEvent=0
     (( l_destroyedEvent = p_destroyedEvent ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO 2 2
+functions -M CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent 2 2
 CollidableDestroyableDamageableLayer__m_getPickupBehavior_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CollidableDestroyableDamageableLayer__uget_pickupBehavior(this) )); return
     (( 0 )); return
 }
 functions -M CollidableDestroyableDamageableLayer__m_getPickupBehavior_0 1 1
-CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO() {
+CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior() {
     local -i this=${1/#$jMIN/$jMINX} p_pickupBehavior=${2/#$jMIN/$jMINX}
     local -i l_pickupBehavior=0
     (( l_pickupBehavior = p_pickupBehavior ))
     (( CollidableDestroyableDamageableLayer__uset_pickupBehavior(this, l_pickupBehavior) ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO 2 2
-CollidableDestroyableDamageableLayer__m_addPart_1__pO() {
+functions -M CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior 2 2
+CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pickedUpLayerInterfaceFactoryInterface=${2/#$jMIN/$jMINX}
     local -i l_pickedUpLayerInterfaceFactoryInterface=0
     (( l_pickedUpLayerInterfaceFactoryInterface = p_pickedUpLayerInterfaceFactoryInterface ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_addPart_1__pO 2 2
-CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA() {
+functions -M CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface 2 2
+CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA() {
     local -i this=${1/#$jMIN/$jMINX} p_partInterfaceArray=${2/#$jMIN/$jMINX}
     local -i l_partInterfaceArray=0
     (( l_partInterfaceArray = p_partInterfaceArray ))
     (( CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(this, l_partInterfaceArray) ))
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA 2 2
+functions -M CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA 2 2
 CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP(this) )); return
     (( 0 )); return
 }
 functions -M CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0 1 1
-CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO() {
+CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_stringBuffer=${2/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_commonSeps=0 l_positionStrings=0 l_groupInterfaceArray=0 l_size=0 l_index=0 jfirst_N81261=0 l_pickupBehavior=0
+    local -i l_stringBuffer=0 l_commonSeps=0 l_positionStrings=0 l_groupInterfaceArray=0 l_size=0 l_index=0 jfirst_N82082=0 l_pickupBehavior=0
     (( l_stringBuffer = p_stringBuffer ))
     (( l_commonSeps = CommonSeps__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -439,7 +439,7 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer) ))
+    (( CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -453,12 +453,12 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO() {
     fi
     (( l_size = jr_alen(l_groupInterfaceArray) ))
     (( l_index = 0 ))
-    (( jfirst_N81261 = 1 ))
+    (( jfirst_N82082 = 1 ))
     while true; do
-        if (( (!jfirst_N81261) )); then
+        if (( (!jfirst_N82082) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N81261 = 0 ))
+        (( jfirst_N82082 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -538,7 +538,7 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO 2 2
+functions -M CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker 2 2
 CollidableDestroyableDamageableLayer__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0
@@ -546,7 +546,7 @@ CollidableDestroyableDamageableLayer__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_toStringAppend_1__hO(this, l_stringBuffer) ))
+    (( jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

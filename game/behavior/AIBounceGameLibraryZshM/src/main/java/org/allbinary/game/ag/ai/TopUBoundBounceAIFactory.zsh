@@ -50,7 +50,7 @@ TopUBoundBounceAIFactory__new_0() {
     (( this )); return
 }
 functions -M TopUBoundBounceAIFactory__new_0 0 0
-TopUBoundBounceAIFactory__m_getInstance_3__pOOO() {
+TopUBoundBounceAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_ownerLayerInterface=${3/#$jMIN/$jMINX} p_gameInput=${4/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_ownerLayerInterface=0 l_gameInput=0 l_velocityInterfaceCompositeInterface=0 l_velocityInterface=0 l_maxDistancePerTick=0 l_halfWidth=0 l_halfHeight=0 l_point=0 l_displayInfo=0 l_rectangle=0
     (( l_hashtable = p_hashtable ))
@@ -88,5 +88,5 @@ TopUBoundBounceAIFactory__m_getInstance_3__pOOO() {
     (( BoundBounceAI__new_4(l_ownerLayerInterface, l_gameInput, TopULayerBounds__new_1(l_rectangle), ReverseVelocityBoundsVisitor__new_1(l_ownerLayerInterface)) )); return
     (( 0 )); return
 }
-functions -M TopUBoundBounceAIFactory__m_getInstance_3__pOOO 4 4
+functions -M TopUBoundBounceAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput 4 4
 

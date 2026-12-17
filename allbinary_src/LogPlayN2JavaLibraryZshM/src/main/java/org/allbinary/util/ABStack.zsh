@@ -50,14 +50,14 @@ ABStack__new_0() {
     (( this )); return
 }
 functions -M ABStack__new_0 0 0
-ABStack__m_push_1__pO() {
+ABStack__m_push_1__pO__xE() {
     local -i this=${1/#$jMIN/$jMINX} p_item=${2/#$jMIN/$jMINX}
     local -i l_item=0
     (( l_item = p_item ))
-    (( Stack__m_push_1__hO(this, l_item) )); return
+    (( Stack__m_push_1__hO__xE(this, l_item) )); return
     (( 0 )); return
 }
-functions -M ABStack__m_push_1__pO 2 2
+functions -M ABStack__m_push_1__pO__xE 2 2
 ABStack__m_pop_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Stack__m_pop_0(this) )); return
@@ -76,20 +76,20 @@ ABStack__m_empty_0() {
     (( 0 )); return
 }
 functions -M ABStack__m_empty_0 1 1
-ABStack__m_search_1__pO() {
+ABStack__m_search_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX}
     local -i l_obj=0
     (( l_obj = p_obj ))
-    (( Stack__m_search_1__hO(this, l_obj) )); return
+    (( Stack__m_search_1__hO__xAny(this, l_obj) )); return
     (( 0 )); return
 }
-functions -M ABStack__m_search_1__pO 2 2
-ABStack__m_removeElement_1__pO() {
+functions -M ABStack__m_search_1__pO__xAny 2 2
+ABStack__m_removeElement_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX}
     local -i l_obj=0
     (( l_obj = p_obj ))
-    (( Stack__m_removeElement_1__hO(this, l_obj) )); return
+    (( Stack__m_removeElement_1__hO__xAny(this, l_obj) )); return
     (( 0 )); return
 }
-functions -M ABStack__m_removeElement_1__pO 2 2
+functions -M ABStack__m_removeElement_1__pO__xAny 2 2
 

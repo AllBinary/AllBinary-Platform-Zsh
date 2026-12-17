@@ -73,12 +73,12 @@ BillingAddressesView__m_getRequest_0() {
     (( 0 )); return
 }
 functions -M BillingAddressesView__m_getRequest_0 1 1
-BillingAddressesView__m_toXmlNode_1__pO() {
+BillingAddressesView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_billingAddressesNode=0 l_size=0 l_index=0 jfirst_N71372=0 l_streetAddress=0 l_e=0
+    local -i l_document=0 l_billingAddressesNode=0 l_size=0 l_index=0 jfirst_N72500=0 l_streetAddress=0 l_e=0
     (( l_document = p_document ))
     while true; do
-        (( l_billingAddressesNode = jm_createElement_1__hS(l_document, BillingAddressData__sget_MULTIPLE()) ))
+        (( l_billingAddressesNode = jm_createElement_1__hU(l_document, BillingAddressData__sget_MULTIPLE()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -87,12 +87,12 @@ BillingAddressesView__m_toXmlNode_1__pO() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N71372 = 1 ))
+        (( jfirst_N72500 = 1 ))
         while true; do
-            if (( (!jfirst_N71372) )); then
+            if (( (!jfirst_N72500) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71372 = 0 ))
+            (( jfirst_N72500 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -100,7 +100,7 @@ BillingAddressesView__m_toXmlNode_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendChild_1__hU(l_billingAddressesNode, jm_toXmlNode_1__hO(l_streetAddress, l_document)) ))
+            (( jm_appendChild_1__hU(l_billingAddressesNode, jm_toXmlNode_1__hO__xDocument(l_streetAddress, l_document)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -108,7 +108,7 @@ BillingAddressesView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_billingAddressesNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, StreetAddressData__sget_NUMBEROFADDRESSES(), jm_toString_0(Integer__new_1(jm_size_0(BillingAddressesView__uget_streetAddresses(this)))))) ))
+        (( jm_appendChild_1__hU(l_billingAddressesNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_NUMBEROFADDRESSES(), jm_toString_0(Integer__new_1(jm_size_0(BillingAddressesView__uget_streetAddresses(this)))))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -119,7 +119,7 @@ BillingAddressesView__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BillingAddressesView__uget_logUtil(this), jgetf_FAILURE(BillingAddressesView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BillingAddressesView__uget_logUtil(this), jgetf_FAILURE(BillingAddressesView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -131,10 +131,10 @@ BillingAddressesView__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BillingAddressesView__m_toXmlNode_1__pO 2 2
+functions -M BillingAddressesView__m_toXmlNode_1__pO__xDocument 2 2
 BillingAddressesView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addDomNodeInterface_1__hO(this, this) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -156,7 +156,7 @@ BillingAddressesView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BillingAddressesView__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressesView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BillingAddressesView__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressesView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

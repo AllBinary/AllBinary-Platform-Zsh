@@ -105,13 +105,13 @@ JavaHelpUtil__m_getHelpSet_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_getHelpSet_1__hO(this, l_helpSetURL) )); return
+        (( jm_getHelpSet_1__hO__xURL(this, l_helpSetURL) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_88086a3f729e44aa)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_88086a3f729e44aa)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -123,7 +123,7 @@ JavaHelpUtil__m_getHelpSet_1__pS() {
     (( 0 )); return
 }
 functions -M JavaHelpUtil__m_getHelpSet_1__pS 2 2
-JavaHelpUtil__m_getHelpSet_1__pO() {
+JavaHelpUtil__m_getHelpSet_1__pO__xURL() {
     local -i this=${1/#$jMIN/$jMINX} p_url=${2/#$jMIN/$jMINX}
     local -i l_url=0 l_e=0
     (( l_url = p_url ))
@@ -134,7 +134,7 @@ JavaHelpUtil__m_getHelpSet_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_88086a3f729e44aa)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_88086a3f729e44aa)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -145,8 +145,8 @@ JavaHelpUtil__m_getHelpSet_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M JavaHelpUtil__m_getHelpSet_1__pO 2 2
-JavaHelpUtil__m_show_1__pO() {
+functions -M JavaHelpUtil__m_getHelpSet_1__pO__xURL 2 2
+JavaHelpUtil__m_show_1__pO__xHelpSet() {
     local -i this=${1/#$jMIN/$jMINX} p_helpSet=${2/#$jMIN/$jMINX}
     local -i l_helpSet=0 l_helpBroker=0 l_e=0
     (( l_helpSet = p_helpSet ))
@@ -167,7 +167,7 @@ JavaHelpUtil__m_show_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(JavaHelpUtil__uget_logUtil(this), jr_str(jr_lit(jls_abbd07f2c2ce4954)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_86750bba1587e1b3))) ))
+        (( jm_putF_3__hSOS__xString_0_String(JavaHelpUtil__uget_logUtil(this), jr_str(jr_lit(jls_abbd07f2c2ce4954)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_86750bba1587e1b3))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -176,7 +176,7 @@ JavaHelpUtil__m_show_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_86750bba1587e1b3)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_86750bba1587e1b3)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -186,7 +186,7 @@ JavaHelpUtil__m_show_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M JavaHelpUtil__m_show_1__pO 2 2
+functions -M JavaHelpUtil__m_show_1__pO__xHelpSet 2 2
 JavaHelpUtil__s_main_1__pA() {
     local -i p_args=${1/#$jMIN/$jMINX}
     local -i l_args=0 l_javaHelpUtil=0 l_e=0

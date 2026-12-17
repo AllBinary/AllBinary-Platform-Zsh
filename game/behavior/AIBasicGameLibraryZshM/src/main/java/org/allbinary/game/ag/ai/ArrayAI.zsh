@@ -58,22 +58,22 @@ ArrayAI__new_3() {
     (( this )); return
 }
 functions -M ArrayAI__new_3 3 3
-ArrayAI__m_processAI_1__pO() {
+ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_size=0 l_index=0 jfirst_N70194=0
+    local -i l_allBinaryLayerManager=0 l_size=0 l_index=0 jfirst_N70209=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_size = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this)) ))
     (( l_index = 0 ))
-    (( jfirst_N70194 = 1 ))
+    (( jfirst_N70209 = 1 ))
     while true; do
-        if (( (!jfirst_N70194) )); then
+        if (( (!jfirst_N70209) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70194 = 0 ))
+        (( jfirst_N70209 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_processAI_1__hO(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager) ))
+        (( jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -83,7 +83,7 @@ ArrayAI__m_processAI_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ArrayAI__m_processAI_1__pO 2 2
+functions -M ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 ArrayAI__m_getArtificialIntelligenceInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ArrayAI__uget_artificialIntelligenceInterfaceArray(this) )); return

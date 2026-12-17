@@ -181,7 +181,7 @@ ImageCache__m_firstProcess_0() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_putF_3__hSOS(l_logUtil, jgetf_EXCEPTION(ImageCache__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(ImageCache__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jgetf_EXCEPTION(ImageCache__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(ImageCache__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -193,13 +193,13 @@ ImageCache__m_firstProcess_0() {
     (( 0 )); return
 }
 functions -M ImageCache__m_firstProcess_0 1 1
-ImageCache__m_addListener_1__pO() {
+ImageCache__m_addListener_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_renderer=${2/#$jMIN/$jMINX}
     local -i l_renderer=0
     (( l_renderer = p_renderer ))
     (( 0 )); return
 }
-functions -M ImageCache__m_addListener_1__pO 2 2
+functions -M ImageCache__m_addListener_1__pO__xAny 2 2
 ImageCache__m_waitForLoadNow_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_abToGBUtil=0 l_abCanvas=0
@@ -250,8 +250,8 @@ ImageCache__m_loadImageForAnimation_0() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                if (( jt(jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation)) )); then
-                    (( jm_remove_1__hO(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation) ))
+                if (( jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation)) )); then
+                    (( jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
@@ -262,8 +262,8 @@ ImageCache__m_loadImageForAnimation_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( jt(jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation)) )); then
-                (( jm_remove_1__hO(ImageCache__uget_loadSoonList(this), l_lazyImageRotationAnimation) ))
+            if (( jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation)) )); then
+                (( jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadSoonList(this), l_lazyImageRotationAnimation) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -275,13 +275,13 @@ ImageCache__m_loadImageForAnimation_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation)) )); then
-        (( jm_remove_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation) ))
+    if (( jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation)) )); then
+        (( jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((jgetf_layoutIndex(l_lazyImageRotationAnimation) != 0))) )); then
-            (( l_list = jm_getAssociated_1__hO(this, l_lazyImageRotationAnimation) ))
+            (( l_list = jm_getAssociated_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -290,7 +290,7 @@ ImageCache__m_loadImageForAnimation_0() {
                 (( 0 )); return
             fi
             if (( jt(jb((l_size > 0))) )); then
-                (( jm_addAllList_1__hO(ImageCache__uget_loadSoonList(this), l_list) ))
+                (( jm_addAllList_1__hO__xBasicArrayList(ImageCache__uget_loadSoonList(this), l_list) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -374,7 +374,7 @@ ImageCache__m_loadRemainingAnimations_0() {
             fi
         fi
         if (( jt(jb((l_lazyImageRotationAnimation != 0))) )); then
-            (( jm_loadImageForLazyAnimation_1__hO(this, l_lazyImageRotationAnimation) ))
+            (( jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -386,7 +386,7 @@ ImageCache__m_loadRemainingAnimations_0() {
     (( 0 )); return
 }
 functions -M ImageCache__m_loadRemainingAnimations_0 1 1
-ImageCache__m_loadImageForLazyAnimation_1__pO() {
+ImageCache__m_loadImageForLazyAnimation_1__pO__xLazyImageRotationAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_lazyImageRotationAnimation=${2/#$jMIN/$jMINX}
     local -i l_lazyImageRotationAnimation=0 l_image=0
     (( l_lazyImageRotationAnimation = p_lazyImageRotationAnimation ))
@@ -394,7 +394,7 @@ ImageCache__m_loadImageForLazyAnimation_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_loadImage_1__hO(this, l_image)) )); then
+    if (( jt(jm_loadImage_1__hO__xImage(this, l_image)) )); then
         (( jm_setRealAnimation_0(l_lazyImageRotationAnimation) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -404,7 +404,7 @@ ImageCache__m_loadImageForLazyAnimation_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ImageCache__m_loadImageForLazyAnimation_1__pO 2 2
+functions -M ImageCache__m_loadImageForLazyAnimation_1__pO__xLazyImageRotationAnimation 2 2
 ImageCache__m_loadNextImage_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_image=0
@@ -416,14 +416,14 @@ ImageCache__m_loadNextImage_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_loadImage_1__hO(this, l_image) ))
+    (( jm_loadImage_1__hO__xImage(this, l_image) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M ImageCache__m_loadNextImage_0 1 1
-ImageCache__m_loadImage_1__pO() {
+ImageCache__m_loadImage_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0 l_key=0 l_image2=0
     (( l_image = p_image ))
@@ -447,7 +447,7 @@ ImageCache__m_loadImage_1__pO() {
                 (( 0 )); return
             fi
             if (( jt(jm_isReady_0(l_image2)) )); then
-                (( jm_init_2__hOO(this, l_image, l_image2) ))
+                (( jm_init_2__hOO__xImage_Image(this, l_image, l_image2) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -463,8 +463,8 @@ ImageCache__m_loadImage_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ImageCache__m_loadImage_1__pO 2 2
-ImageCache__m_init_2__pOO() {
+functions -M ImageCache__m_loadImage_1__pO__xImage 2 2
+ImageCache__m_init_2__pOO__xImage_Image() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_image2=${3/#$jMIN/$jMINX}
     local -i l_image=0 l_image2=0
     (( l_image = p_image ))
@@ -475,7 +475,7 @@ ImageCache__m_init_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M ImageCache__m_init_2__pOO 3 3
+functions -M ImageCache__m_init_2__pOO__xImage_Image 3 3
 ImageCache__m_creatImage_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0 l_inputStream=0 l_image=0
@@ -484,7 +484,7 @@ ImageCache__m_creatImage_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_image = jm_createImageFromInputStream_1__hO(ImageFactory__s_getInstance_0(), l_inputStream) ))
+    (( l_image = jm_createImageFromInputStream_1__hO__xInputStream(ImageFactory__s_getInstance_0(), l_inputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -536,7 +536,7 @@ ImageCache__m_get_3__pSII() {
                 fi
                 (( ImageCache__uset_nextIndex(this, ji((ImageCache__uget_nextIndex(this) + 1))) ))
             fi
-            (( jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image) ))
+            (( jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -546,18 +546,18 @@ ImageCache__m_get_3__pSII() {
     (( 0 )); return
 }
 functions -M ImageCache__m_get_3__pSII 4 4
-ImageCache__m_getWithKey_1__pO() {
+ImageCache__m_getWithKey_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0 l_image=0 l_inputStream=0 l_e=0
     (( l_key = p_key ))
-    (( l_image = jm_getImage_1__hO(this, l_key) ))
+    (( l_image = jm_getImage_1__hO__xAny(this, l_key) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_image == NullImage__sget_NULL_IMAGE()))) )); then
         (( l_inputStream = 0 ))
         while true; do
-            (( l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream) ))
+            (( l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_inputStream) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -566,15 +566,11 @@ ImageCache__m_getWithKey_1__pO() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU(ImageCache__uget_logUtil(this), jr_str(jr_lit(jls_76750ffbe532dd46)), this, jgetf_GET(ImageCache__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ImageCache__uget_logUtil(this), jr_str(jr_lit(jls_76750ffbe532dd46)), this, jgetf_GET(ImageCache__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_4ee0cde53ce6d175))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_inputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this))) ))
-            if (( (jexc != 0) )); then
-                (( 0 )); return
-            fi
-            (( jm_gc_0(ImageCache__uget_tsUtil(this)) ))
+            (( jm_putF_3__hSOS__xString_0_String(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_4ee0cde53ce6d175))), jm_toString_1__hO__xInputStream(StringUtil__s_getInstance_0(), l_inputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -582,7 +578,11 @@ ImageCache__m_getWithKey_1__pO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this))) ))
+            (( jm_gc_0(ImageCache__uget_tsUtil(this)) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+            (( jm_putF_3__hSOS__xString_0_String(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -590,7 +590,7 @@ ImageCache__m_getWithKey_1__pO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream) ))
+            (( l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_inputStream) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -598,7 +598,7 @@ ImageCache__m_getWithKey_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hOO(ImageCache__uget_hashtable(this), l_key, l_image) ))
+        (( jm_put_2__hOO__xAny_Image(ImageCache__uget_hashtable(this), l_key, l_image) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -606,10 +606,10 @@ ImageCache__m_getWithKey_1__pO() {
     (( l_image )); return
     (( 0 )); return
 }
-functions -M ImageCache__m_getWithKey_1__pO 2 2
-ImageCache__m_getIndex_1__pO() {
+functions -M ImageCache__m_getWithKey_1__pO__xAny 2 2
+ImageCache__m_getIndex_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
-    local -i l_key=0 l_gdResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N99331=0
+    local -i l_key=0 l_gdResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N99486=0
     (( l_key = p_key ))
     (( l_gdResources = GDResources__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -618,12 +618,12 @@ ImageCache__m_getIndex_1__pO() {
     (( l_resourceStringArray = jgetf_resourceStringArray(l_gdResources) ))
     (( l_size = jr_alen(l_resourceStringArray) ))
     (( l_index = 0 ))
-    (( jfirst_N99331 = 1 ))
+    (( jfirst_N99486 = 1 ))
     while true; do
-        if (( (!jfirst_N99331) )); then
+        if (( (!jfirst_N99486) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N99331 = 0 ))
+        (( jfirst_N99486 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -634,7 +634,7 @@ ImageCache__m_getIndex_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_1d069fa4ad133694))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_1d069fa4ad133694))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -644,10 +644,10 @@ ImageCache__m_getIndex_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageCache__m_getIndex_1__pO 2 2
-ImageCache__m_createImageFromInputStream_2__pOO() {
+functions -M ImageCache__m_getIndex_1__pO__xAny 2 2
+ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_inputStream=${3/#$jMIN/$jMINX}
-    local -i l_key=0 l_inputStream=0 l_gdLazyResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N99803=0 l_width=0 l_height=0 l_image=0
+    local -i l_key=0 l_inputStream=0 l_gdLazyResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N99958=0 l_width=0 l_height=0 l_image=0
     (( l_key = p_key ))
     (( l_inputStream = p_inputStream ))
     (( l_gdLazyResources = GDLazyResources__s_getInstance_0() ))
@@ -657,17 +657,17 @@ ImageCache__m_createImageFromInputStream_2__pOO() {
     (( l_resourceStringArray = jgetf_requiredResourcesBeforeLoadingArray(l_gdLazyResources) ))
     (( l_size = jr_alen(l_resourceStringArray) ))
     (( l_index = 0 ))
-    (( jfirst_N99803 = 1 ))
+    (( jfirst_N99958 = 1 ))
     while true; do
-        if (( (!jfirst_N99803) )); then
+        if (( (!jfirst_N99958) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N99803 = 0 ))
+        (( jfirst_N99958 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
         if (( jt(jb((l_key == jr_aget(l_resourceStringArray, l_index)))) )); then
-            (( jm_creatImage_1__hO(this, l_key) )); return
+            (( jm_creatImage_1__hO__xString(this, l_key) )); return
         fi
     done
     if (( (jexc != 0) )); then
@@ -677,7 +677,7 @@ ImageCache__m_createImageFromInputStream_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_index = jm_getIndex_1__hO(this, l_key) ))
+    (( l_index = jm_getIndex_1__hO__xAny(this, l_key) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -689,18 +689,18 @@ ImageCache__m_createImageFromInputStream_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_image = jm_createImageLater_3__hOII(this, l_key, l_width, l_height) ))
+    (( l_image = jm_createImageLater_3__hOII__xString_int_int(this, l_key, l_width, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(ImageCache__uget_loadList(this), l_image) ))
+    (( jm_add_1__hO__xImage(ImageCache__uget_loadList(this), l_image) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_image )); return
     (( 0 )); return
 }
-functions -M ImageCache__m_createImageFromInputStream_2__pOO 3 3
+functions -M ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream 3 3
 ImageCache__m_createImageLater_3__pSII() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
     local -i l_key=0 l_width=0 l_height=0
@@ -711,9 +711,9 @@ ImageCache__m_createImageLater_3__pSII() {
     (( 0 )); return
 }
 functions -M ImageCache__m_createImageLater_3__pSII 4 4
-ImageCache__m_getAssociated_1__pO() {
+ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_lazyImageRotationAnimation=${2/#$jMIN/$jMINX}
-    local -i l_lazyImageRotationAnimation=0 l_list=0 l_lazyImageRotationAnimation2=0 l_size=0 l_index=0 jfirst_N100697=0 l_size2=0 jfirst_N100955=0
+    local -i l_lazyImageRotationAnimation=0 l_list=0 l_lazyImageRotationAnimation2=0 l_size=0 l_index=0 jfirst_N100852=0 l_size2=0 jfirst_N101110=0
     (( l_lazyImageRotationAnimation = p_lazyImageRotationAnimation ))
     (( l_list = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -725,12 +725,12 @@ ImageCache__m_getAssociated_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N100697 = 1 ))
+    (( jfirst_N100852 = 1 ))
     while true; do
-        if (( (!jfirst_N100697) )); then
+        if (( (!jfirst_N100852) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N100697 = 0 ))
+        (( jfirst_N100852 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -739,7 +739,7 @@ ImageCache__m_getAssociated_1__pO() {
             break
         fi
         if (( jt(jb((jgetf_instanceId(l_lazyImageRotationAnimation2) == jgetf_instanceId(l_lazyImageRotationAnimation)))) )); then
-            (( jm_add_1__hO(l_list, l_lazyImageRotationAnimation2) ))
+            (( jm_add_1__hO__xLazyImageRotationAnimation(l_list, l_lazyImageRotationAnimation2) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -753,12 +753,12 @@ ImageCache__m_getAssociated_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N100955 = 1 ))
+    (( jfirst_N101110 = 1 ))
     while true; do
-        if (( (!jfirst_N100955) )); then
+        if (( (!jfirst_N101110) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N100955 = 0 ))
+        (( jfirst_N101110 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
@@ -773,30 +773,30 @@ ImageCache__m_getAssociated_1__pO() {
     (( l_list )); return
     (( 0 )); return
 }
-functions -M ImageCache__m_getAssociated_1__pO 2 2
-ImageCache__m_add_1__pO() {
+functions -M ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation 2 2
+ImageCache__m_add_1__pO__xLazyImageRotationAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_lazyImageRotationAnimation=${2/#$jMIN/$jMINX}
     local -i l_lazyImageRotationAnimation=0
     (( l_lazyImageRotationAnimation = p_lazyImageRotationAnimation ))
-    (( jm_add_1__hO(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation) ))
+    (( jm_add_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageCache__m_add_1__pO 2 2
-ImageCache__m_insertFirst_1__pO() {
+functions -M ImageCache__m_add_1__pO__xLazyImageRotationAnimation 2 2
+ImageCache__m_insertFirst_1__pO__xLazyImageRotationAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_lazyImageRotationAnimation=${2/#$jMIN/$jMINX}
     local -i l_lazyImageRotationAnimation=0
     (( l_lazyImageRotationAnimation = p_lazyImageRotationAnimation ))
-    if (( jt(jm_contains_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation)) )); then
+    if (( jt(jm_contains_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation)) )); then
         :
     else
-        (( jm_add_1__hO(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation) ))
+        (( jm_add_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_remove_1__hO(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation) ))
+        (( jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -807,7 +807,7 @@ ImageCache__m_insertFirst_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageCache__m_insertFirst_1__pO 2 2
+functions -M ImageCache__m_insertFirst_1__pO__xLazyImageRotationAnimation 2 2
 ImageCache__m_progressEnded_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageCache__uset_progressEnded(this, 1) ))
@@ -837,7 +837,7 @@ ImageCache__m_isLazy_0() {
     (( 0 )); return
 }
 functions -M ImageCache__m_isLazy_0 1 1
-# jclass NotHTMLProcessor extends ImageCacheBase
+# jclass NotHTMLProcessor extends Processor
 # jfield NotHTMLProcessor jouter
 # jouter NotHTMLProcessor ImageCache
 typeset -gi NotHTMLProcessor__sinit=0
@@ -846,7 +846,7 @@ NotHTMLProcessor__clinit() {
         (( 0 )); return
     fi
     (( NotHTMLProcessor__sinit = 1 ))
-    (( ImageCacheBase__clinit() ))
+    (( Processor__clinit() ))
     (( 0 )); return
 }
 functions -M NotHTMLProcessor__clinit 0 0
@@ -858,7 +858,7 @@ functions -M NotHTMLProcessor__initFields 1 1
 NotHTMLProcessor__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_jouter=${2/#$jMIN/$jMINX}
     (( NotHTMLProcessor__uset_jouter(this, p_jouter) ))
-    (( ImageCacheBase__init_0(this) ))
+    (( Processor__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -877,16 +877,16 @@ NotHTMLProcessor__new_1() {
     (( this )); return
 }
 functions -M NotHTMLProcessor__new_1 1 1
-ImageCache__m_process_0() {
+NotHTMLProcessor__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_runTask_0(ImageCache__uget_concurrentImageLoadingProcessor(this)) ))
+    (( jm_runTask_0(NotHTMLProcessor__uget_concurrentImageLoadingProcessor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageCache__m_process_0 1 1
-# jclass NotHTMLEndProcessor extends ImageCacheBase
+functions -M NotHTMLProcessor__m_process_0 1 1
+# jclass NotHTMLEndProcessor extends Processor
 # jfield NotHTMLEndProcessor jouter
 # jouter NotHTMLEndProcessor ImageCache
 typeset -gi NotHTMLEndProcessor__sinit=0
@@ -895,7 +895,7 @@ NotHTMLEndProcessor__clinit() {
         (( 0 )); return
     fi
     (( NotHTMLEndProcessor__sinit = 1 ))
-    (( ImageCacheBase__clinit() ))
+    (( Processor__clinit() ))
     (( 0 )); return
 }
 functions -M NotHTMLEndProcessor__clinit 0 0
@@ -907,7 +907,7 @@ functions -M NotHTMLEndProcessor__initFields 1 1
 NotHTMLEndProcessor__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_jouter=${2/#$jMIN/$jMINX}
     (( NotHTMLEndProcessor__uset_jouter(this, p_jouter) ))
-    (( ImageCacheBase__init_0(this) ))
+    (( Processor__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -926,7 +926,7 @@ NotHTMLEndProcessor__new_1() {
     (( this )); return
 }
 functions -M NotHTMLEndProcessor__new_1 1 1
-ImageCache__m_process_0() {
+NotHTMLEndProcessor__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_progressCanvas=0
     (( l_progressCanvas = ProgressCanvasFactory__s_getInstance_0() ))
@@ -939,8 +939,8 @@ ImageCache__m_process_0() {
     fi
     (( 0 )); return
 }
-functions -M ImageCache__m_process_0 1 1
-# jclass HTMLEndProcessor extends ImageCacheBase
+functions -M NotHTMLEndProcessor__m_process_0 1 1
+# jclass HTMLEndProcessor extends Processor
 # jfield HTMLEndProcessor jouter
 # jouter HTMLEndProcessor ImageCache
 typeset -gi HTMLEndProcessor__sinit=0
@@ -949,7 +949,7 @@ HTMLEndProcessor__clinit() {
         (( 0 )); return
     fi
     (( HTMLEndProcessor__sinit = 1 ))
-    (( ImageCacheBase__clinit() ))
+    (( Processor__clinit() ))
     (( 0 )); return
 }
 functions -M HTMLEndProcessor__clinit 0 0
@@ -961,7 +961,7 @@ functions -M HTMLEndProcessor__initFields 1 1
 HTMLEndProcessor__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_jouter=${2/#$jMIN/$jMINX}
     (( HTMLEndProcessor__uset_jouter(this, p_jouter) ))
-    (( ImageCacheBase__init_0(this) ))
+    (( Processor__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -980,10 +980,10 @@ HTMLEndProcessor__new_1() {
     (( this )); return
 }
 functions -M HTMLEndProcessor__new_1 1 1
-ImageCache__m_process_0() {
+HTMLEndProcessor__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_size=0 l_progressCanvas=0
-    (( l_size = jgetf_currentLayoutRequiredTotal(ImageCache__uget_gdResources(this)) ))
+    (( l_size = jgetf_currentLayoutRequiredTotal(HTMLEndProcessor__uget_gdResources(this)) ))
     if (( jt(jb((l_size == 0))) )); then
         (( l_progressCanvas = ProgressCanvasFactory__s_getInstance_0() ))
         if (( (jexc != 0) )); then
@@ -993,7 +993,7 @@ ImageCache__m_process_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((ImageCache__uget_totalLoaded(this) > jidiv(l_size, 12)))) )); then
+    elif (( jt(jb((HTMLEndProcessor__uget_totalLoaded(this) > jidiv(l_size, 12)))) )); then
         (( l_progressCanvas = ProgressCanvasFactory__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -1002,15 +1002,15 @@ ImageCache__m_process_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( ImageCache__uset_endProcessor(this, NotHTMLEndProcessor__new_1(this)) ))
+        (( HTMLEndProcessor__uset_endProcessor(this, NotHTMLEndProcessor__new_1(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M ImageCache__m_process_0 1 1
-# jclass FirstProcessor extends ImageCacheBase
+functions -M HTMLEndProcessor__m_process_0 1 1
+# jclass FirstProcessor extends Processor
 # jfield FirstProcessor jouter
 # jouter FirstProcessor ImageCache
 typeset -gi FirstProcessor__sinit=0
@@ -1019,7 +1019,7 @@ FirstProcessor__clinit() {
         (( 0 )); return
     fi
     (( FirstProcessor__sinit = 1 ))
-    (( ImageCacheBase__clinit() ))
+    (( Processor__clinit() ))
     (( 0 )); return
 }
 functions -M FirstProcessor__clinit 0 0
@@ -1031,7 +1031,7 @@ functions -M FirstProcessor__initFields 1 1
 FirstProcessor__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_jouter=${2/#$jMIN/$jMINX}
     (( FirstProcessor__uset_jouter(this, p_jouter) ))
-    (( ImageCacheBase__init_0(this) ))
+    (( Processor__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1050,15 +1050,15 @@ FirstProcessor__new_1() {
     (( this )); return
 }
 functions -M FirstProcessor__new_1 1 1
-ImageCache__m_process_0() {
+FirstProcessor__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_firstProcess_0(this) ))
+    (( jm_firstProcess_0(FirstProcessor__uget_jouter(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageCache__m_process_0 1 1
+functions -M FirstProcessor__m_process_0 1 1
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_bc04de3e959edd12=(76 111 97 100 32 73 109 97 103 101 32 65 110 105 109 97 116 105 111 110)
 typeset -ga jls_76750ffbe532dd46=(69 120 99 101 112 116 105 111 110 58 32 84 114 121 105 110 103 32 65 103 97 105 110 32 65 102 116 101 114 32 71 67)

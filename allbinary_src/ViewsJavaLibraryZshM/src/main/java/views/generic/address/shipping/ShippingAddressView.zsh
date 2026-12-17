@@ -73,7 +73,7 @@ ShippingAddressView__m_getRequest_0() {
     (( 0 )); return
 }
 functions -M ShippingAddressView__m_getRequest_0 1 1
-ShippingAddressView__m_toXmlNode_1__pO() {
+ShippingAddressView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_formNode=0 l_e=0
     (( l_document = p_document ))
@@ -82,7 +82,7 @@ ShippingAddressView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_formNode, jm_toXmlNode_1__hO(ShippingAddressView__uget_streetAddress(this), l_document)) ))
+        (( jm_appendChild_1__hU(l_formNode, jm_toXmlNode_1__hO__xDocument(ShippingAddressView__uget_streetAddress(this), l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -93,7 +93,7 @@ ShippingAddressView__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ShippingAddressView__uget_logUtil(this), jgetf_FAILURE(ShippingAddressView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ShippingAddressView__uget_logUtil(this), jgetf_FAILURE(ShippingAddressView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -108,14 +108,14 @@ ShippingAddressView__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ShippingAddressView__m_toXmlNode_1__pO 2 2
+functions -M ShippingAddressView__m_toXmlNode_1__pO__xDocument 2 2
 ShippingAddressView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addDomNodeInterface_1__hO(this, this) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addDomNodeInterface_1__hO(this, StatesView__new_0()) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, StatesView__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -137,7 +137,7 @@ ShippingAddressView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ShippingAddressView__uget_logUtil(this), jgetf_EXCEPTION(ShippingAddressView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ShippingAddressView__uget_logUtil(this), jgetf_EXCEPTION(ShippingAddressView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

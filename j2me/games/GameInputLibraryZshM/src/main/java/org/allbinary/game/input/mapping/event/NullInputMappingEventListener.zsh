@@ -64,18 +64,18 @@ NullInputMappingEventListener__new_0() {
     (( this )); return
 }
 functions -M NullInputMappingEventListener__new_0 0 0
-NullInputMappingEventListener__m_onInputMappingEvent_1__pO() {
+NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_inputMappingEvent=${2/#$jMIN/$jMINX}
     local -i l_inputMappingEvent=0
     (( l_inputMappingEvent = p_inputMappingEvent ))
     (( 0 )); return
 }
-functions -M NullInputMappingEventListener__m_onInputMappingEvent_1__pO 2 2
-NullInputMappingEventListener__m_onEvent_1__pO() {
+functions -M NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent 2 2
+NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
     (( 0 )); return
 }
-functions -M NullInputMappingEventListener__m_onEvent_1__pO 2 2
+functions -M NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 

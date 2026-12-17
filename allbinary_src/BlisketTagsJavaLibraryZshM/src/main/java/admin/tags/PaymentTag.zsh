@@ -42,11 +42,11 @@ PaymentTag__init_0() {
         (( 0 )); return
     fi
     (( PaymentTag__initFields(this) ))
-    (( jm_setTagHelperFactory_1__hO(this, PaymentHelperFactory__new_0()) ))
+    (( jm_setTagHelperFactory_1__hO__xPaymentHelperFactory(this, PaymentHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTagRequestHelperFactory_1__hO(this, PaymentHelperFactory__new_0()) ))
+    (( jm_setTagRequestHelperFactory_1__hO__xPaymentHelperFactory(this, PaymentHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ PaymentTag__m_select_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -107,7 +107,7 @@ PaymentTag__m_select_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_b407907bd87aab68)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(PaymentTag__uget_logUtil(this), jgetf_EXCEPTION(PaymentTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ecfeb4b88fd1fd86)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(PaymentTag__uget_logUtil(this), jgetf_EXCEPTION(PaymentTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ecfeb4b88fd1fd86)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

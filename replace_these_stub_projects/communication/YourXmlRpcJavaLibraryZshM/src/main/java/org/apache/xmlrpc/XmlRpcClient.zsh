@@ -59,7 +59,7 @@ XmlRpcClient__m_setBasicAuthentication_2__pSS() {
     (( 0 )); return
 }
 functions -M XmlRpcClient__m_setBasicAuthentication_2__pSS 3 3
-XmlRpcClient__m_execute_2__pSO() {
+XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_method=${2/#$jMIN/$jMINX} p_params=${3/#$jMIN/$jMINX}
     local -i l_method=0 l_params=0
     (( l_method = p_method ))
@@ -67,8 +67,8 @@ XmlRpcClient__m_execute_2__pSO() {
     (( jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M XmlRpcClient__m_execute_2__pSO 3 3
-XmlRpcClient__m_executeWithCrypt_3__pSOO() {
+functions -M XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList 3 3
+XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_method=${2/#$jMIN/$jMINX} p_params=${3/#$jMIN/$jMINX} p_cryptInterface=${4/#$jMIN/$jMINX}
     local -i l_method=0 l_params=0 l_cryptInterface=0
     (( l_method = p_method ))
@@ -77,5 +77,5 @@ XmlRpcClient__m_executeWithCrypt_3__pSOO() {
     (( jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M XmlRpcClient__m_executeWithCrypt_3__pSOO 4 4
+functions -M XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface 4 4
 

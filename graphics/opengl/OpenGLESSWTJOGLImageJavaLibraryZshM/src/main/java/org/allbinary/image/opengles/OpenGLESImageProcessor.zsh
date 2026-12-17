@@ -70,7 +70,7 @@ OpenGLESImageProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M OpenGLESImageProcessor__s_getInstance_0 0 0
-OpenGLESImageProcessor__m_translate_3__pODD() {
+OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_translateX=${3/#$jMIN/$jMINX} p_translateY=${4/#$jMIN/$jMINX}
     local -i l_gl=0 l_translateX=0 l_translateY=0
     (( l_gl = p_gl ))
@@ -82,8 +82,8 @@ OpenGLESImageProcessor__m_translate_3__pODD() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESImageProcessor__m_translate_3__pODD 4 4
-OpenGLESImageProcessor__m_rotate_2__pOD() {
+functions -M OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float 4 4
+OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX}
     local -i l_gl=0 l_angle=0
     (( l_gl = p_gl ))
@@ -94,8 +94,8 @@ OpenGLESImageProcessor__m_rotate_2__pOD() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESImageProcessor__m_rotate_2__pOD 3 3
-OpenGLESImageProcessor__m_scale_3__pODD() {
+functions -M OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float 3 3
+OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_scaleX=${3/#$jMIN/$jMINX} p_scaleY=${4/#$jMIN/$jMINX}
     local -i l_gl=0 l_scaleX=0 l_scaleY=0
     (( l_gl = p_gl ))
@@ -107,8 +107,8 @@ OpenGLESImageProcessor__m_scale_3__pODD() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESImageProcessor__m_scale_3__pODD 4 4
-OpenGLESImageProcessor__m_colorMask_5__pODDDD() {
+functions -M OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float 4 4
+OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_red=${3/#$jMIN/$jMINX} p_green=${4/#$jMIN/$jMINX} p_blue=${5/#$jMIN/$jMINX} p_alpha=${6/#$jMIN/$jMINX}
     local -i l_gl=0 l_red=0 l_green=0 l_blue=0 l_alpha=0
     (( l_gl = p_gl ))
@@ -118,5 +118,5 @@ OpenGLESImageProcessor__m_colorMask_5__pODDDD() {
     (( l_alpha = p_alpha ))
     (( 0 )); return
 }
-functions -M OpenGLESImageProcessor__m_colorMask_5__pODDDD 6 6
+functions -M OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float 6 6
 

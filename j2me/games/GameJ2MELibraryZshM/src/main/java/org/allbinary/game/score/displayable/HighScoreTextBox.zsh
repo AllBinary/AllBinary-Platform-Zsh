@@ -97,7 +97,7 @@ HighScoreTextBox__new_9() {
     (( this )); return
 }
 functions -M HighScoreTextBox__new_9 9 9
-HighScoreTextBox__m_initCommands_1__pO() {
+HighScoreTextBox__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
     local -i l_cmdListener=0
     (( l_cmdListener = p_cmdListener ))
@@ -113,13 +113,13 @@ HighScoreTextBox__m_initCommands_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCommandListener_1__hO(this, l_cmdListener) ))
+    (( jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HighScoreTextBox__m_initCommands_1__pO 2 2
+functions -M HighScoreTextBox__m_initCommands_1__pO__xCommandListener 2 2
 HighScoreTextBox__m_open_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_open_0(HighScoreTextBox__uget_virtualKeyboardEventHandler(this)) ))
@@ -197,21 +197,21 @@ HighScoreTextBox__m_update_0() {
     (( 0 )); return
 }
 functions -M HighScoreTextBox__m_update_0 1 1
-HighScoreTextBox__m_paint_1__pO() {
+HighScoreTextBox__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( CustomTextBox__m_paint_1__hO(this, l_graphics) ))
+    (( CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(HighScoreTextBox__uget_paintable(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(HighScoreTextBox__uget_paintable(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HighScoreTextBox__m_paint_1__pO 2 2
+functions -M HighScoreTextBox__m_paint_1__pO__xGraphics 2 2
 HighScoreTextBox__m_saveHighScore_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_saveHighScore_0(HighScoreTextBox__uget_highScoreUtil(this)) ))

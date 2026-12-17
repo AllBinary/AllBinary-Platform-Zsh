@@ -49,7 +49,7 @@ J2MEGameKey__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_2__hIO(l_inputFactory, l_id, this) ))
+        (( jm_add_2__hIO__xint_0(l_inputFactory, l_id, this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

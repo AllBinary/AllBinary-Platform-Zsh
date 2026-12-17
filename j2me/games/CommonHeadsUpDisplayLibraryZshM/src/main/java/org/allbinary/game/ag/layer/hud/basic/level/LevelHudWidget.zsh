@@ -88,7 +88,7 @@ LevelHudWidget__new_3() {
     (( this )); return
 }
 functions -M LevelHudWidget__new_3 3 3
-LevelHudWidget__m_updateMeasurement_1__pO() {
+LevelHudWidget__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -100,17 +100,17 @@ LevelHudWidget__m_updateMeasurement_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( LevelHudWidget__uset_offset(this, ji((jm_charsWidth_3__hAII(l_font, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this))) + jm_getSize_0(l_font)))) ))
+    (( LevelHudWidget__uset_offset(this, ji((jm_charsWidth_3__hAII__x0_int_int(l_font, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this))) + jm_getSize_0(l_font)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicHud__m_updateMeasurement_1__hO(this, l_graphics) ))
+    (( BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LevelHudWidget__m_updateMeasurement_1__pO 2 2
+functions -M LevelHudWidget__m_updateMeasurement_1__pO__xGraphics 2 2
 LevelHudWidget__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( LevelHudWidget__uset_levelNumberCharArray(this, jm_getCharArray_1__hI(LevelHudWidget__uget_primitiveLongUtil(this), LevelHudWidget__uget_level(this))) ))
@@ -169,24 +169,24 @@ LevelHudWidget__m_isComplete_0() {
     (( 0 )); return
 }
 functions -M LevelHudWidget__m_isComplete_0 1 1
-LevelHudWidget__m_paint_1__pO() {
+LevelHudWidget__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this)), LevelHudWidget__uget_levelNumberCharArray(this), 0, LevelHudWidget__uget_levelNumberTotalDigits(this), LevelHudWidget__uget_offset(this)) ))
+    (( BasicHud__m_paintDX_8__hOAIIAIII__xGraphics_0_int_int_0_int_int_int(this, l_graphics, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this)), LevelHudWidget__uget_levelNumberCharArray(this), 0, LevelHudWidget__uget_levelNumberTotalDigits(this), LevelHudWidget__uget_offset(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LevelHudWidget__m_paint_1__pO 2 2
-LevelHudWidget__m_paintThreed_1__pO() {
+functions -M LevelHudWidget__m_paint_1__pO__xGraphics 2 2
+LevelHudWidget__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M LevelHudWidget__m_paintThreed_1__pO 2 2
+functions -M LevelHudWidget__m_paintThreed_1__pO__xGraphics 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_7d90cb299dd8103b=(76 118 32)
 

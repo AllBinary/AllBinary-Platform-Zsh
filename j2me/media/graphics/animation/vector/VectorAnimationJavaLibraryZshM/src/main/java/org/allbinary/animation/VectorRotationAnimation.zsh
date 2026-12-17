@@ -60,32 +60,32 @@ VectorRotationAnimation__new_3() {
     (( this )); return
 }
 functions -M VectorRotationAnimation__new_3 3 3
-VectorRotationAnimation__m_setFrameByDirection_1__pO() {
+VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection() {
     local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX}
     local -i l_direction=0 l_angle=0
     (( l_direction = p_direction ))
-    (( l_angle = jm_getFrameAngle_1__hO(VectorRotationAnimation__uget_directionUtil(this), l_direction) ))
+    (( l_angle = jm_getFrameAngle_1__hO__xDirection(VectorRotationAnimation__uget_directionUtil(this), l_direction) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_adjustFrameToAngle_1__hO(this, l_angle) ))
+    (( jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M VectorRotationAnimation__m_setFrameByDirection_1__pO 2 2
-VectorRotationAnimation__m_setFrameToAngle_1__pO() {
+functions -M VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection 2 2
+VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
     (( l_angle = p_angle ))
-    (( jm_adjustFrameToAngle_1__hO(this, l_angle) ))
+    (( jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M VectorRotationAnimation__m_setFrameToAngle_1__pO 2 2
+functions -M VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle 2 2
 VectorRotationAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
@@ -112,7 +112,7 @@ VectorRotationAnimation__m_adjustFrame_1__pI() {
     (( 0 )); return
 }
 functions -M VectorRotationAnimation__m_adjustFrame_1__pI 2 2
-VectorRotationAnimation__m_adjustFrameToAngle_1__pO() {
+VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_newAngle=${2/#$jMIN/$jMINX}
     local -i l_newAngle=0
     (( l_newAngle = p_newAngle ))
@@ -122,5 +122,5 @@ VectorRotationAnimation__m_adjustFrameToAngle_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M VectorRotationAnimation__m_adjustFrameToAngle_1__pO 2 2
+functions -M VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle 2 2
 

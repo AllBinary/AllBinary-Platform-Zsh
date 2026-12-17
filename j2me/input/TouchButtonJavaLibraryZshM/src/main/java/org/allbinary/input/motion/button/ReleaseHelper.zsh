@@ -56,7 +56,7 @@ ReleaseHelper__new_1() {
     (( this )); return
 }
 functions -M ReleaseHelper__new_1 1 1
-ReleaseHelper__m_release_2__pOI() {
+ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX} p_deviceId=${3/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0 l_deviceId=0 l_nextTouchButtonInput=0 l_gameKeyEvent=0 l_index=0 jfirst_N67207=0
     (( l_touchButtonInput = p_touchButtonInput ))
@@ -81,11 +81,11 @@ ReleaseHelper__m_release_2__pOI() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent) ))
+        (( jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent) ))
+        (( jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -99,5 +99,5 @@ ReleaseHelper__m_release_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M ReleaseHelper__m_release_2__pOI 3 3
+functions -M ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int 3 3
 

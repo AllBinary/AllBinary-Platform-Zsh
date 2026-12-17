@@ -86,7 +86,7 @@ PaintableForm__new_4() {
     (( this )); return
 }
 functions -M PaintableForm__new_4 4 4
-PaintableForm__m_init_2__pOO() {
+PaintableForm__m_init_2__pOO__xRectangle_FormType() {
     local -i this=${1/#$jMIN/$jMINX} p_rectangle=${2/#$jMIN/$jMINX} p_formType=${3/#$jMIN/$jMINX}
     local -i l_rectangle=0 l_formType=0 l_point=0
     (( l_rectangle = p_rectangle ))
@@ -107,7 +107,7 @@ PaintableForm__m_init_2__pOO() {
     (( PaintableForm__uset_formType(this, l_formType) ))
     (( 0 )); return
 }
-functions -M PaintableForm__m_init_2__pOO 3 3
+functions -M PaintableForm__m_init_2__pOO__xRectangle_FormType 3 3
 PaintableForm__m_getWidth_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_getWidth_0(PaintableForm__uget_rectangle(this)) )); return

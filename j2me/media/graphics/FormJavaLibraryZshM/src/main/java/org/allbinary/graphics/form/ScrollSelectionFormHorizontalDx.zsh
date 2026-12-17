@@ -56,15 +56,15 @@ ScrollSelectionFormHorizontalDx__new_1() {
     (( this )); return
 }
 functions -M ScrollSelectionFormHorizontalDx__new_1 1 1
-ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII() {
+ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX} p_dx=${4/#$jMIN/$jMINX} p_dy=${5/#$jMIN/$jMINX}
     local -i l_index=0 l_item=0 l_dx=0 l_dy=0
     (( l_index = p_index ))
     (( l_item = p_item ))
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
-    (( jm_getSelectedIndexForPointHorizontalDx_4__hIOII(ScrollSelectionFormHorizontalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy) )); return
+    (( jm_getSelectedIndexForPointHorizontalDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionFormHorizontalDx__uget_scrollSelectionForm(this), l_index, l_item, l_dx, l_dy) )); return
     (( 0 )); return
 }
-functions -M ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII 5 5
+functions -M ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int 5 5
 

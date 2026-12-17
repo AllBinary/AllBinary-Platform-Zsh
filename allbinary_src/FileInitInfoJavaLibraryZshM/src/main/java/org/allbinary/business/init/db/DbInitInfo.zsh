@@ -100,7 +100,7 @@ DbInitInfo__m_getUrl_0() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( PreLogUtil__s_put_3__hSOS(jr_concat(jgetf_URL_LABEL(DbInitInfo__uget_httpData(this)), l_url), this, DbInitInfo__uget_GET_URL(this)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jgetf_URL_LABEL(DbInitInfo__uget_httpData(this)), l_url), this, DbInitInfo__uget_GET_URL(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -116,7 +116,7 @@ DbInitInfo__m_write_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_create_1__hO(DbInitInfo__uget_directory(this), l_PATH) ))
+    (( jm_create_1__hO__xAbPath(DbInitInfo__uget_directory(this), l_PATH) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -125,7 +125,7 @@ DbInitInfo__m_write_0() {
         (( 0 )); return
     fi
     while true; do
-        (( l_newFile = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH) ))
+        (( l_newFile = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -133,7 +133,7 @@ DbInitInfo__m_write_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_newFile) ))
+        (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_newFile) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -166,31 +166,31 @@ DbInitInfo__m_write_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedJdbcDriver)) ))
+            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedJdbcDriver)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedName)) ))
+            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedName)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedUserName)) ))
+            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedUserName)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedPassword)) ))
+            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPassword)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedSchema)) ))
+            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedSchema)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedServer)) ))
+            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedServer)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedPort)) ))
+            (( jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPort)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -199,7 +199,7 @@ DbInitInfo__m_write_0() {
         done
         (( jsave_N73701 = jexc ))
         (( jexc = 0 ))
-        (( jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+        (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -215,7 +215,7 @@ DbInitInfo__m_write_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSOSU(jr_concat(jr_str(jr_lit(jls_964d30853f30929a)), jm_toString_0(l_FILEABPATH)), this, jr_str(jr_lit(jls_80d0afcb851477df)), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_concat(jr_str(jr_lit(jls_964d30853f30929a)), jm_toString_0(l_FILEABPATH)), this, jr_str(jr_lit(jls_80d0afcb851477df)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -235,12 +235,12 @@ DbInitInfo__m_load_0() {
         (( 0 )); return
     fi
     while true; do
-        (( l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH) ))
+        (( l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_isFile_0(l_file)) )); then
-            (( l_iFile = AbFileInputStream__s_createFromAbFile_1__hO(l_file) ))
+            (( l_iFile = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -313,7 +313,7 @@ DbInitInfo__m_load_0() {
             done
             (( jsave_N75381 = jexc ))
             (( jexc = 0 ))
-            (( jm_close_1__hO(StreamUtil__s_getInstance_0(), l_iData) ))
+            (( jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_iData) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -326,7 +326,7 @@ DbInitInfo__m_load_0() {
         else
             (( DbInitInfo__uset_hasRead(this, 0) ))
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit(jls_9a5737b524e62429)), jm_toString_0(l_FILEABPATH)), this, jgetf_LOAD(DbInitInfo__uget_commonStrings(this))) ))
+                (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_9a5737b524e62429)), jm_toString_0(l_FILEABPATH)), this, jgetf_LOAD(DbInitInfo__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -338,7 +338,7 @@ DbInitInfo__m_load_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSOSU(jr_concat(jr_str(jr_lit(jls_e121ab220ea8d5de)), jm_toString_0(l_FILEABPATH)), this, jgetf_LOAD(DbInitInfo__uget_commonStrings(this)), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_concat(jr_str(jr_lit(jls_e121ab220ea8d5de)), jm_toString_0(l_FILEABPATH)), this, jgetf_LOAD(DbInitInfo__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -375,7 +375,7 @@ DbInitInfo__m_updateIfNeeded_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(DbInitInfo__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7baea45d7bb81817)), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(DbInitInfo__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7baea45d7bb81817)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -394,7 +394,7 @@ DbInitInfo__m_getName_0() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit(jls_5e76f9640107b2bb)), DbConnectionInfo__m_getName_0(this)), this, jr_str(jr_lit(jls_1c4cb3ad35faf026))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_5e76f9640107b2bb)), DbConnectionInfo__m_getName_0(this)), this, jr_str(jr_lit(jls_1c4cb3ad35faf026))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -410,7 +410,7 @@ DbInitInfo__m_getUserName_0() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit(jls_5e76f9640107b2bb)), jr_strOf(DbConnectionInfo__m_getUserName_0(this))), this, jr_str(jr_lit(jls_cc5ca0dde1d66cd5))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_5e76f9640107b2bb)), jr_strOf(DbConnectionInfo__m_getUserName_0(this))), this, jr_str(jr_lit(jls_cc5ca0dde1d66cd5))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -70,7 +70,7 @@ OpenGLESImageTranslate__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M OpenGLESImageTranslate__s_getInstance_0 0 0
-OpenGLESImageTranslate__m_translate_4__pOODD() {
+OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_openGLESImage=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_openGLESImage=0 l_x=0 l_y=0
     (( l_gl = p_gl ))
@@ -79,13 +79,13 @@ OpenGLESImageTranslate__m_translate_4__pOODD() {
     (( l_y = p_y ))
     (( 0 )); return
 }
-functions -M OpenGLESImageTranslate__m_translate_4__pOODD 5 5
-OpenGLESImageTranslate__m_translate2_2__pOO() {
+functions -M OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float 5 5
+OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_openGLESImage=${3/#$jMIN/$jMINX}
     local -i l_gl=0 l_openGLESImage=0
     (( l_gl = p_gl ))
     (( l_openGLESImage = p_openGLESImage ))
     (( 0 )); return
 }
-functions -M OpenGLESImageTranslate__m_translate2_2__pOO 3 3
+functions -M OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage 3 3
 

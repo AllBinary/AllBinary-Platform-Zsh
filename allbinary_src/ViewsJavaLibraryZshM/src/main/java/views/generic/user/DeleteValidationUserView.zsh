@@ -57,7 +57,7 @@ DeleteValidationUserView__init_1() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(DeleteValidationUserView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_0b0f6329a51a5e75)), DeleteValidationUserView__uget_userName(this)), this, jgetf_CONSTRUCTOR(DeleteValidationUserView__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(DeleteValidationUserView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_0b0f6329a51a5e75)), DeleteValidationUserView__uget_userName(this)), this, jgetf_CONSTRUCTOR(DeleteValidationUserView__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -99,7 +99,7 @@ DeleteValidationUserView__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(DeleteValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(DeleteValidationUserView__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DeleteValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(DeleteValidationUserView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -144,7 +144,7 @@ DeleteValidationUserView__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(DeleteValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DeleteValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -163,14 +163,14 @@ DeleteValidationUserView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M DeleteValidationUserView__m_toValidationInfoDoc_0 1 1
-DeleteValidationUserView__m_toValidationInfoNode_1__pO() {
+DeleteValidationUserView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M DeleteValidationUserView__m_toValidationInfoNode_1__pO 2 2
+functions -M DeleteValidationUserView__m_toValidationInfoNode_1__pO__xDocument 2 2
 DeleteValidationUserView__m_getTransformInfoInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( UserView__m_getTransformInfoInterface_0(this) )); return

@@ -64,12 +64,12 @@ PlatformBitmapBaseFactory__new_0() {
     (( this )); return
 }
 functions -M PlatformBitmapBaseFactory__new_0 0 0
-PlatformBitmapBaseFactory__m_createBitmap_1__pO() {
+PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0
     (( l_image = p_image ))
     (( PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE() )); return
     (( 0 )); return
 }
-functions -M PlatformBitmapBaseFactory__m_createBitmap_1__pO 2 2
+functions -M PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage 2 2
 

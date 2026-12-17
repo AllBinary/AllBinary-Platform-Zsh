@@ -36,7 +36,7 @@ AbFileOutputStream__s_createFromAbFile_1__pO() {
     local -i l_file=0
     (( AbFileOutputStream__clinit() ))
     (( l_file = p_file ))
-    (( AbFileOutputStream__new_1(FileOutputStream__new_1(AbFileNativeUtil__s_get_1__hO(l_file))) )); return
+    (( AbFileOutputStream__new_1(FileOutputStream__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))) )); return
     (( 0 )); return
 }
 functions -M AbFileOutputStream__s_createFromAbFile_1__pO 1 1
@@ -109,30 +109,30 @@ AbFileOutputStream__m_getChannel_0() {
     (( 0 )); return
 }
 functions -M AbFileOutputStream__m_getChannel_0 1 1
-AbFileOutputStream__m_write_1__pA() {
+AbFileOutputStream__m_write_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_buffer=${2/#$jMIN/$jMINX}
     local -i l_buffer=0
     (( l_buffer = p_buffer ))
-    (( jm_write_1__hA(AbFileOutputStream__uget_fileOutputStream(this), l_buffer) ))
+    (( jm_write_1__hA__xbyteA(AbFileOutputStream__uget_fileOutputStream(this), l_buffer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AbFileOutputStream__m_write_1__pA 2 2
-AbFileOutputStream__m_write_3__pAII() {
+functions -M AbFileOutputStream__m_write_1__pA__xbyteA 2 2
+AbFileOutputStream__m_write_3__pAII__xbyteA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_buffer=${2/#$jMIN/$jMINX} p_offset=${3/#$jMIN/$jMINX} p_count=${4/#$jMIN/$jMINX}
     local -i l_buffer=0 l_offset=0 l_count=0
     (( l_buffer = p_buffer ))
     (( l_offset = p_offset ))
     (( l_count = p_count ))
-    (( jm_write_3__hAII(AbFileOutputStream__uget_fileOutputStream(this), l_buffer, l_offset, l_count) ))
+    (( jm_write_3__hAII__xbyteA_int_int(AbFileOutputStream__uget_fileOutputStream(this), l_buffer, l_offset, l_count) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AbFileOutputStream__m_write_3__pAII 4 4
+functions -M AbFileOutputStream__m_write_3__pAII__xbyteA_int_int 4 4
 AbFileOutputStream__m_write_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_b=${2/#$jMIN/$jMINX}
     local -i l_b=0

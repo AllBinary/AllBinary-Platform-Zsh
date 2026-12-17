@@ -62,7 +62,7 @@ LogoImageFileUtil__new_2() {
     (( this )); return
 }
 functions -M LogoImageFileUtil__new_2 2 2
-LogoImageFileUtil__m_saveFiles_1__pO() {
+LogoImageFileUtil__m_saveFiles_1__pO__xFileItem() {
     local -i this=${1/#$jMIN/$jMINX} p_fileItem=${2/#$jMIN/$jMINX}
     local -i l_fileItem=0 l_originalImageFile=0
     (( l_fileItem = p_fileItem ))
@@ -86,13 +86,13 @@ LogoImageFileUtil__m_saveFiles_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_write_2__hOO(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(jm_get_0(l_fileItem)), l_originalImageFile) ))
+    (( jm_write_2__hOO__xByteArrayInputStream_AbFile(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(jm_get_0(l_fileItem)), l_originalImageFile) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LogoImageFileUtil__m_saveFiles_1__pO 2 2
+functions -M LogoImageFileUtil__m_saveFiles_1__pO__xFileItem 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_0ff2c2928b05618e=(73 109 97 103 101 32 70 105 108 101 32 78 97 109 101 32 87 97 115 32 78 117 108 108)
 typeset -ga jls_d0259dc23d1b881f=(85 110 97 98 108 101 32 116 111 32 115 97 118 101 32 102 105 108 101 32 116 111 32 110 111 110 32 99 114 101 97 116 97 98 108 101 32 100 105 114 101 99 116 111 114 121)

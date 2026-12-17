@@ -40,7 +40,7 @@ Item__init_1() {
         (( 0 )); return
     fi
     (( Item__initFields(this) ))
-    (( jm_setData_1__hO(this, l_itemHashMap) ))
+    (( jm_setData_1__hO__xHashMap(this, l_itemHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -93,7 +93,7 @@ Item__new_0() {
     (( this )); return
 }
 functions -M Item__new_0 0 0
-Item__m_setData_1__pO() {
+Item__m_setData_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_itemHashMap=${2/#$jMIN/$jMINX}
     local -i l_itemHashMap=0
     (( l_itemHashMap = p_itemHashMap ))
@@ -117,27 +117,27 @@ Item__m_setData_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_NAME(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_NAME())) ))
+    (( jm_put_2__hSU__xString_0(l_itemHashMap, StreetAddressData__sget_NAME(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_NAME())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_STREET(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_STREET())) ))
+    (( jm_put_2__hSU__xString_0(l_itemHashMap, StreetAddressData__sget_STREET(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_STREET())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_CITY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_CITY())) ))
+    (( jm_put_2__hSU__xString_0(l_itemHashMap, StreetAddressData__sget_CITY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_CITY())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_STATE(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_STATE())) ))
+    (( jm_put_2__hSU__xString_0(l_itemHashMap, StreetAddressData__sget_STATE(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_STATE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_CODE(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_CODE())) ))
+    (( jm_put_2__hSU__xString_0(l_itemHashMap, StreetAddressData__sget_CODE(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_CODE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_COUNTRY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_COUNTRY())) ))
+    (( jm_put_2__hSU__xString_0(l_itemHashMap, StreetAddressData__sget_COUNTRY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_COUNTRY())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -147,7 +147,7 @@ Item__m_setData_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M Item__m_setData_1__pO 2 2
+functions -M Item__m_setData_1__pO__xHashMap 2 2
 Item__m_setGroup_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
@@ -180,14 +180,14 @@ Item__m_setShippingCost_1__pS() {
     (( 0 )); return
 }
 functions -M Item__m_setShippingCost_1__pS 2 2
-Item__m_setShippingAddress_1__pO() {
+Item__m_setShippingAddress_1__pO__xStreetAddress() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
     (( Item__uset_shippingAddress(this, l_value) ))
     (( 0 )); return
 }
-functions -M Item__m_setShippingAddress_1__pO 2 2
+functions -M Item__m_setShippingAddress_1__pO__xStreetAddress 2 2
 Item__m_setSpecial_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0

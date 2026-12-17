@@ -90,12 +90,12 @@ AdvertisementCampaign__m_setName_1__pS() {
     (( 0 )); return
 }
 functions -M AdvertisementCampaign__m_setName_1__pS 2 2
-AdvertisementCampaign__m_search_1__pO() {
+AdvertisementCampaign__m_search_1__pO__xAdvertisementSearchInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_advertisementSearchInterface=${2/#$jMIN/$jMINX}
     local -i l_advertisementSearchInterface=0
     (( l_advertisementSearchInterface = p_advertisementSearchInterface ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AdvertisementCampaign__m_search_1__pO 2 2
+functions -M AdvertisementCampaign__m_search_1__pO__xAdvertisementSearchInterface 2 2
 

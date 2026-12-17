@@ -70,28 +70,28 @@ PreResourceImageUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M PreResourceImageUtil__s_getInstance_0 0 0
-PreResourceImageUtil__m_encapsulate_1__pO() {
+PreResourceImageUtil__m_encapsulate_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0
     (( l_image = p_image ))
     (( l_image )); return
     (( 0 )); return
 }
-functions -M PreResourceImageUtil__m_encapsulate_1__pO 2 2
-PreResourceImageUtil__m_updateGL_2__pOO() {
+functions -M PreResourceImageUtil__m_encapsulate_1__pO__xImage 2 2
+PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX}
     local -i l_gl=0 l_image=0
     (( l_gl = p_gl ))
     (( l_image = p_image ))
     (( 0 )); return
 }
-functions -M PreResourceImageUtil__m_updateGL_2__pOO 3 3
-PreResourceImageUtil__m_update_2__pOO() {
+functions -M PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image 3 3
+PreResourceImageUtil__m_update_2__pOO__xGraphics_Image() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX}
     local -i l_graphics=0 l_image=0
     (( l_graphics = p_graphics ))
     (( l_image = p_image ))
     (( 0 )); return
 }
-functions -M PreResourceImageUtil__m_update_2__pOO 3 3
+functions -M PreResourceImageUtil__m_update_2__pOO__xGraphics_Image 3 3
 

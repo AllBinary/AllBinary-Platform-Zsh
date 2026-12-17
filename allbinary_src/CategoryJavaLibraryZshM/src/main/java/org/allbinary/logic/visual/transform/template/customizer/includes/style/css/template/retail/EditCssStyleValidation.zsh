@@ -117,17 +117,17 @@ EditCssStyleValidation__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M EditCssStyleValidation__m_toValidationInfoDoc_0 1 1
-EditCssStyleValidation__m_toValidationInfoNode_1__pO() {
+EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M EditCssStyleValidation__m_toValidationInfoNode_1__pO 2 2
-EditCssStyleValidation__m_toXmlNode_1__pO() {
+functions -M EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument 2 2
+EditCssStyleValidation__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_styleNode=0 l_size=0 l_i=0 jfirst_N68596=0 l_styleDomNodeInterface=0
+    local -i l_document=0 l_node=0 l_styleNode=0 l_size=0 l_i=0 jfirst_N69724=0 l_styleDomNodeInterface=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, jgetf_NAME(StylesData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
@@ -137,11 +137,11 @@ EditCssStyleValidation__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_node, l_styleNode) ))
+    (( jm_appendChild_1__hO__xNode(l_node, l_styleNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO(ColorsView__new_0(), l_document)) ))
+    (( jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO__xDocument(ColorsView__new_0(), l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -150,12 +150,12 @@ EditCssStyleValidation__m_toXmlNode_1__pO() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N68596 = 1 ))
+    (( jfirst_N69724 = 1 ))
     while true; do
-        if (( (!jfirst_N68596) )); then
+        if (( (!jfirst_N69724) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N68596 = 0 ))
+        (( jfirst_N69724 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -163,7 +163,7 @@ EditCssStyleValidation__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO(l_styleDomNodeInterface, l_document)) ))
+        (( jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -174,5 +174,5 @@ EditCssStyleValidation__m_toXmlNode_1__pO() {
     (( l_node )); return
     (( 0 )); return
 }
-functions -M EditCssStyleValidation__m_toXmlNode_1__pO 2 2
+functions -M EditCssStyleValidation__m_toXmlNode_1__pO__xDocument 2 2
 

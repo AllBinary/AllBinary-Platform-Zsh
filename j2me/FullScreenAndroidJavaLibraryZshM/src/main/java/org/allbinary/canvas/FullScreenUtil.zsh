@@ -70,21 +70,21 @@ FullScreenUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M FullScreenUtil__s_getInstance_0 0 0
-FullScreenUtil__m_initOnRun_2__pOO() {
+FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_fullScreenInterface=${2/#$jMIN/$jMINX} p_commandListener=${3/#$jMIN/$jMINX}
     local -i l_fullScreenInterface=0 l_commandListener=0
     (( l_fullScreenInterface = p_fullScreenInterface ))
     (( l_commandListener = p_commandListener ))
     (( 0 )); return
 }
-functions -M FullScreenUtil__m_initOnRun_2__pOO 3 3
-FullScreenUtil__m_init_1__pO() {
+functions -M FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener 3 3
+FullScreenUtil__m_init_1__pO__xCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_fullScreenInterface=${2/#$jMIN/$jMINX}
     local -i l_fullScreenInterface=0
     (( l_fullScreenInterface = p_fullScreenInterface ))
     (( 0 )); return
 }
-functions -M FullScreenUtil__m_init_1__pO 2 2
+functions -M FullScreenUtil__m_init_1__pO__xCanvas 2 2
 FullScreenUtil__m_isScreenChange_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_isFullScreen=${2/#$jMIN/$jMINX}
     local -i l_isFullScreen=0
@@ -93,12 +93,12 @@ FullScreenUtil__m_isScreenChange_1__pZ() {
     (( 0 )); return
 }
 functions -M FullScreenUtil__m_isScreenChange_1__pZ 2 2
-FullScreenUtil__m_isScreenChangeCanvas_1__pO() {
+FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_fullScreenInterface=${2/#$jMIN/$jMINX}
     local -i l_fullScreenInterface=0
     (( l_fullScreenInterface = p_fullScreenInterface ))
     (( jm_isScreenChange_1__hZ(this, jm_isFullScreenMode_0(l_fullScreenInterface)) )); return
     (( 0 )); return
 }
-functions -M FullScreenUtil__m_isScreenChangeCanvas_1__pO 2 2
+functions -M FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas 2 2
 

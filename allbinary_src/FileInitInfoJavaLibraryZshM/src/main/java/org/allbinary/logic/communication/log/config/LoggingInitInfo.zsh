@@ -118,11 +118,11 @@ LoggingInitInfo__s_getDoc_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH) ))
+    (( l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_document = DomDocumentHelper__s_create_1__hO(AbFileLocalInputStream__new_1(l_file)) ))
+    (( l_document = DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(l_file)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -152,7 +152,7 @@ LoggingInitInfo__s_write_0() {
 }
 functions -M LoggingInitInfo__s_write_0 0 0
 LoggingInitInfo__s_read_0() {
-    local -i l_document=0 l_logConfigsNodeList=0 l_logConfigsNode=0 l_logConfigNodeVector=0 l_size=0 l_i=0 jfirst_N71818=0 l_node=0 l_logConfigInfo=0 l_e=0
+    local -i l_document=0 l_logConfigsNodeList=0 l_logConfigsNode=0 l_logConfigNodeVector=0 l_size=0 l_i=0 jfirst_N73116=0 l_node=0 l_logConfigInfo=0 l_e=0
     (( LoggingInitInfo__clinit() ))
     while true; do
         (( l_document = LoggingInitInfo__s_getDoc_0() ))
@@ -167,7 +167,7 @@ LoggingInitInfo__s_read_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_logConfigNodeVector = DomSearchHelper__s_getAllNodes_2__hSU(jgetf_NAME(LogConfigData__s_getInstance_0()), jm_getChildNodes_0(l_logConfigsNode)) ))
+        (( l_logConfigNodeVector = DomSearchHelper__s_getAllNodes_2__hSU__xString_0(jgetf_NAME(LogConfigData__s_getInstance_0()), jm_getChildNodes_0(l_logConfigsNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -180,12 +180,12 @@ LoggingInitInfo__s_read_0() {
             break
         fi
         (( l_i = 0 ))
-        (( jfirst_N71818 = 1 ))
+        (( jfirst_N73116 = 1 ))
         while true; do
-            if (( (!jfirst_N71818) )); then
+            if (( (!jfirst_N73116) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N71818 = 0 ))
+            (( jfirst_N73116 = 0 ))
             if (( (!jt(jb((l_i < l_size)))) )); then
                 break
             fi
@@ -197,7 +197,7 @@ LoggingInitInfo__s_read_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo) ))
+            (( jm_add_1__hO__xLogConfig(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -283,7 +283,7 @@ LoggingInitInfo__s_get_0() {
 }
 functions -M LoggingInitInfo__s_get_0 0 0
 LoggingInitInfo__s_getTypeNameList_0() {
-    local -i l_allLogTypeVector=0 l_size=0 l_index=0 jfirst_N72777=0 l_logConfigInfo=0 l_logTypeVector=0
+    local -i l_allLogTypeVector=0 l_size=0 l_index=0 jfirst_N74075=0 l_logConfigInfo=0 l_logTypeVector=0
     (( LoggingInitInfo__clinit() ))
     (( LoggingInitInfo__s_updateIfNeeded_0() ))
     if (( (jexc != 0) )); then
@@ -298,12 +298,12 @@ LoggingInitInfo__s_getTypeNameList_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72777 = 1 ))
+    (( jfirst_N74075 = 1 ))
     while true; do
-        if (( (!jfirst_N72777) )); then
+        if (( (!jfirst_N74075) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72777 = 0 ))
+        (( jfirst_N74075 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -316,7 +316,7 @@ LoggingInitInfo__s_getTypeNameList_0() {
             break
         fi
         if (( jt(jm_isEnabled_0(l_logConfigInfo)) )); then
-            (( jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector) ))
+            (( jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -330,7 +330,7 @@ LoggingInitInfo__s_getTypeNameList_0() {
 }
 functions -M LoggingInitInfo__s_getTypeNameList_0 0 0
 LoggingInitInfo__s_getTypeList_0() {
-    local -i l_allLogTypeVector=0 l_size=0 l_index=0 jfirst_N73211=0 l_logConfigInfo=0 l_logTypeVector=0
+    local -i l_allLogTypeVector=0 l_size=0 l_index=0 jfirst_N74509=0 l_logConfigInfo=0 l_logTypeVector=0
     (( LoggingInitInfo__clinit() ))
     (( LoggingInitInfo__s_updateIfNeeded_0() ))
     if (( (jexc != 0) )); then
@@ -345,12 +345,12 @@ LoggingInitInfo__s_getTypeList_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73211 = 1 ))
+    (( jfirst_N74509 = 1 ))
     while true; do
-        if (( (!jfirst_N73211) )); then
+        if (( (!jfirst_N74509) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73211 = 0 ))
+        (( jfirst_N74509 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -363,7 +363,7 @@ LoggingInitInfo__s_getTypeList_0() {
             break
         fi
         if (( jt(jm_isEnabled_0(l_logConfigInfo)) )); then
-            (( jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector) ))
+            (( jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -390,7 +390,7 @@ LoggingInitInfo__m_toString_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( XmlDocumentHelper__s_toString_1__hO(l_document) )); return
+        (( XmlDocumentHelper__s_toString_1__hO__xDocument(l_document) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

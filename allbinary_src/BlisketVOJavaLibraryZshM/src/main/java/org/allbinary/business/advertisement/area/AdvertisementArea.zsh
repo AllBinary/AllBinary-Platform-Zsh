@@ -137,14 +137,14 @@ AdvertisementArea__m_setDescription_1__pS() {
     (( 0 )); return
 }
 functions -M AdvertisementArea__m_setDescription_1__pS 2 2
-AdvertisementArea__m_setConstraints_1__pO() {
+AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_advertisementConstraintsInterface=${2/#$jMIN/$jMINX}
     local -i l_advertisementConstraintsInterface=0
     (( l_advertisementConstraintsInterface = p_advertisementConstraintsInterface ))
     (( AdvertisementArea__uset_advertisementAreaConstraintsInterface(this, AdvertisementArea__uget_advertisementAreaConstraintsInterface(this)) ))
     (( 0 )); return
 }
-functions -M AdvertisementArea__m_setConstraints_1__pO 2 2
+functions -M AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface 2 2
 AdvertisementArea__m_setCampaign_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_campaign=${2/#$jMIN/$jMINX}
     local -i l_campaign=0

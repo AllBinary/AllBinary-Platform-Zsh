@@ -59,7 +59,7 @@ EndLevelTouchButtonsBuilder__m_getList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_list=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS(EndLevelTouchButtonsBuilder__uget_logUtil(this), jgetf_START(EndLevelTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelTouchButtonsBuilder__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(EndLevelTouchButtonsBuilder__uget_logUtil(this), jgetf_START(EndLevelTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelTouchButtonsBuilder__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -79,7 +79,7 @@ EndLevelTouchButtonsBuilder__m_getList_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addList_1__hO(this, l_list) ))
+        (( jm_addList_1__hO__xBasicArrayList(this, l_list) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -89,7 +89,7 @@ EndLevelTouchButtonsBuilder__m_getList_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(EndLevelTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(EndLevelTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelTouchButtonsBuilder__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(EndLevelTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(EndLevelTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelTouchButtonsBuilder__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

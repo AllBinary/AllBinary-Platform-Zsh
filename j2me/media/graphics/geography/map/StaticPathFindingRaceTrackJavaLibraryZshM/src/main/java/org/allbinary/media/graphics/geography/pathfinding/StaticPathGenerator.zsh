@@ -46,7 +46,7 @@ StaticPathGenerator__init_0() {
         (( 0 )); return
     fi
     (( StaticPathGenerator__initFields(this) ))
-    (( PreLogUtil__s_put_3__hSOS(jr_str(jr_lit(jls_68e5ecab388baa78)), this, jgetf_CONSTRUCTOR(CommonStrings__s_getInstance_0())) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_68e5ecab388baa78)), this, jgetf_CONSTRUCTOR(CommonStrings__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -64,15 +64,15 @@ StaticPathGenerator__new_0() {
     (( this )); return
 }
 functions -M StaticPathGenerator__new_0 0 0
-StaticPathGenerator__m_init_2__pOI() {
+StaticPathGenerator__m_init_2__pOI__xAny_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_totalPaths=${3/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_totalPaths=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
     (( l_totalPaths = p_totalPaths ))
     (( 0 )); return
 }
-functions -M StaticPathGenerator__m_init_2__pOI 3 3
-StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO() {
+functions -M StaticPathGenerator__m_init_2__pOI__xAny_int 3 3
+StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO__xBasicGeographicMapCellPositionFactory_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPositionFactory=${2/#$jMIN/$jMINX} p_pathList=${3/#$jMIN/$jMINX}
     local -i l_geographicMapCellPositionFactory=0 l_pathList=0 l_list=0 l_size=0 l_basicGeographicMapCellPosition=0 l_geographicMapCellPosition=0 l_index=0 jfirst_N71604=0
     (( l_geographicMapCellPositionFactory = p_geographicMapCellPositionFactory ))
@@ -105,7 +105,7 @@ StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCel
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_list, l_geographicMapCellPosition) ))
+        (( jm_add_1__hO__xGeographicMapCellPosition(l_list, l_geographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -116,8 +116,8 @@ StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCel
     (( l_list )); return
     (( 0 )); return
 }
-functions -M StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO 3 3
-StaticPathGenerator__m_createList_4__pOOOI() {
+functions -M StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO__xBasicGeographicMapCellPositionFactory_BasicArrayList 3 3
+StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_geographicMapCellHistory=${3/#$jMIN/$jMINX} p_pathFindingInfo=${4/#$jMIN/$jMINX} p_totalPaths=${5/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_geographicMapCellHistory=0 l_pathFindingInfo=0 l_totalPaths=0 l_commonStrings=0 l_pathCacheFactory=0 l_mapIdInteger=0 l_list=0 l_smallIntegerSingletonFactory=0 l_geographicMapCellPositionFactory=0 l_id=0 l_basicList=0 l_size=0 l_pathList=0 l_index=0 jfirst_N72558=0 l_e=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -137,7 +137,7 @@ StaticPathGenerator__m_createList_4__pOOOI() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = jm_getOrCreate_1__hO(l_pathCacheFactory, l_mapIdInteger) ))
+        (( l_list = jm_getOrCreate_1__hO__xInteger(l_pathCacheFactory, l_mapIdInteger) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -177,11 +177,11 @@ StaticPathGenerator__m_createList_4__pOOOI() {
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
-                (( l_pathList = jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO(this, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index)) ))
+                (( l_pathList = jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO__xBasicGeographicMapCellPositionFactory_BasicArrayList(this, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_add_1__hO(l_list, l_pathList) ))
+                (( jm_add_1__hO__xBasicArrayList(l_list, l_pathList) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -189,7 +189,7 @@ StaticPathGenerator__m_createList_4__pOOOI() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hOO(l_pathCacheFactory, l_mapIdInteger, l_list) ))
+            (( jm_add_2__hOO__xInteger_BasicArrayList(l_pathCacheFactory, l_mapIdInteger, l_list) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -198,7 +198,7 @@ StaticPathGenerator__m_createList_4__pOOOI() {
                 break
             fi
         fi
-        (( jm_putF_3__hSOS(StaticPathGenerator__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_20bbba9ebbfe9fd5))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_list))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(StaticPathGenerator__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_20bbba9ebbfe9fd5))), jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), l_list))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -208,7 +208,7 @@ StaticPathGenerator__m_createList_4__pOOOI() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(StaticPathGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(StaticPathGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -219,7 +219,7 @@ StaticPathGenerator__m_createList_4__pOOOI() {
     fi
     (( 0 )); return
 }
-functions -M StaticPathGenerator__m_createList_4__pOOOI 5 5
+functions -M StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int 5 5
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_68e5ecab388baa78=(85 115 105 110 103 32 83 116 97 116 105 99 32 80 97 116 104 32 70 105 110 100 105 110 103)
 typeset -ga jls_20bbba9ebbfe9fd5=(85 115 105 110 103 32 67 97 99 104 101 100 32 80 97 116 104 40 115 41 58 32)

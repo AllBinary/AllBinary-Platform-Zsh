@@ -109,7 +109,7 @@ NullPathFindingLayer__m_getHudPaintable_0() {
     (( 0 )); return
 }
 functions -M NullPathFindingLayer__m_getHudPaintable_0 1 1
-NullPathFindingLayer__m_handleCost_1__pO() {
+NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX}
     local -i l_ownerLayer=0
     (( l_ownerLayer = p_ownerLayer ))
@@ -119,7 +119,7 @@ NullPathFindingLayer__m_handleCost_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullPathFindingLayer__m_handleCost_1__pO 2 2
+functions -M NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface 2 2
 NullPathFindingLayer__m_getParentLayer_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))
@@ -138,7 +138,7 @@ NullPathFindingLayer__m_getRTSLayer2LogHelper_0() {
     (( 0 )); return
 }
 functions -M NullPathFindingLayer__m_getRTSLayer2LogHelper_0 1 1
-NullPathFindingLayer__m_setTarget_1__pO() {
+NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_targetGameLayer=${2/#$jMIN/$jMINX}
     local -i l_targetGameLayer=0
     (( l_targetGameLayer = p_targetGameLayer ))
@@ -148,8 +148,8 @@ NullPathFindingLayer__m_setTarget_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullPathFindingLayer__m_setTarget_1__pO 2 2
-NullPathFindingLayer__m_init_2__pOO() {
+functions -M NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface 2 2
+NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellHistory=${2/#$jMIN/$jMINX} p_geographicMapCellPositionBasicArrayList=${3/#$jMIN/$jMINX}
     local -i l_geographicMapCellHistory=0 l_geographicMapCellPositionBasicArrayList=0
     (( l_geographicMapCellHistory = p_geographicMapCellHistory ))
@@ -160,8 +160,8 @@ NullPathFindingLayer__m_init_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M NullPathFindingLayer__m_init_2__pOO 3 3
-NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO() {
+functions -M NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList 3 3
+NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
@@ -171,8 +171,8 @@ NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO 2 2
-NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO() {
+functions -M NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition 2 2
+NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_pathsList=${2/#$jMIN/$jMINX}
     local -i l_pathsList=0
     (( l_pathsList = p_pathsList ))
@@ -182,8 +182,8 @@ NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO 2 2
-NullPathFindingLayer__m_teleportTo_1__pO() {
+functions -M NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList 2 2
+NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
@@ -193,7 +193,7 @@ NullPathFindingLayer__m_teleportTo_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullPathFindingLayer__m_teleportTo_1__pO 2 2
+functions -M NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition 2 2
 NullPathFindingLayer__m_setLoad_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0
@@ -264,7 +264,7 @@ NullPathFindingLayer__m_trackToDXY_2__pII() {
     (( 0 )); return
 }
 functions -M NullPathFindingLayer__m_trackToDXY_2__pII 3 3
-NullPathFindingLayer__m_buildingChase_2__pOO() {
+NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayer=${2/#$jMIN/$jMINX} p_cellPosition=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayer=0 l_cellPosition=0
     (( l_allbinaryLayer = p_allbinaryLayer ))
@@ -275,7 +275,7 @@ NullPathFindingLayer__m_buildingChase_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M NullPathFindingLayer__m_buildingChase_2__pOO 3 3
+functions -M NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition 3 3
 NullPathFindingLayer__m_getTrackingEvent_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))

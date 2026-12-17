@@ -51,14 +51,14 @@ HealLayer__new_0() {
     (( this )); return
 }
 functions -M HealLayer__new_0 0 0
-HealLayer__m_paint_1__pO() {
+HealLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M HealLayer__m_paint_1__pO 2 2
-HealLayer__m_visit_1__pO() {
+functions -M HealLayer__m_paint_1__pO__xGraphics 2 2
+HealLayer__m_visit_1__pO__xHealthInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_healthInterface=${2/#$jMIN/$jMINX}
     local -i l_healthInterface=0
     (( l_healthInterface = p_healthInterface ))
@@ -68,14 +68,14 @@ HealLayer__m_visit_1__pO() {
             (( 0 )); return
         fi
     else
-        (( jm_putF_3__hSOS(HealLayer__uget_logUtil(this), jr_str(jr_lit(jls_3aadde9aa20f07e2)), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
+        (( jm_putF_3__hSOS__xString_0_String(HealLayer__uget_logUtil(this), jr_str(jr_lit(jls_3aadde9aa20f07e2)), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M HealLayer__m_visit_1__pO 2 2
+functions -M HealLayer__m_visit_1__pO__xHealthInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_3aadde9aa20f07e2=(72 101 97 108 32 97 116 116 101 109 112 116 32 111 110 32 100 101 97 100 58 32 68 111 101 115 32 110 111 116 32 99 117 114 114 101 110 116 108 121 32 111 99 99 117 114)
 typeset -ga jls_e246c779473efd5b=(118 105 115 105 116)

@@ -73,17 +73,17 @@ SpriteIndexedAnimation__m_getAnimationSize_0() {
     (( 0 )); return
 }
 functions -M SpriteIndexedAnimation__m_getAnimationSize_0 1 1
-SpriteIndexedAnimation__m_setBasicColorP_1__pO() {
+SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
-    local -i l_basicColor=0 l_index=0 jfirst_N73762=0
+    local -i l_basicColor=0 l_index=0 jfirst_N73789=0
     (( l_basicColor = p_basicColor ))
     (( l_index = 0 ))
-    (( jfirst_N73762 = 1 ))
+    (( jfirst_N73789 = 1 ))
     while true; do
-        if (( (!jfirst_N73762) )); then
+        if (( (!jfirst_N73789) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73762 = 0 ))
+        (( jfirst_N73789 = 0 ))
         if (( (!jt(jb((l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))))) )); then
             break
         fi
@@ -100,7 +100,7 @@ SpriteIndexedAnimation__m_setBasicColorP_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M SpriteIndexedAnimation__m_setBasicColorP_1__pO 2 2
+functions -M SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor 2 2
 SpriteIndexedAnimation__m_getBasicColorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)) < jm_getFrame_0(this)))) )); then
@@ -111,7 +111,7 @@ SpriteIndexedAnimation__m_getBasicColorP_0() {
     (( 0 )); return
 }
 functions -M SpriteIndexedAnimation__m_getBasicColorP_0 1 1
-SpriteIndexedAnimation__m_paintFrame_4__pOIII() {
+SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_frame=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_frame=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -126,14 +126,14 @@ SpriteIndexedAnimation__m_paintFrame_4__pOIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M SpriteIndexedAnimation__m_paintFrame_4__pOIII 5 5
-SpriteIndexedAnimation__m_paintXY_3__pOII() {
+functions -M SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int 5 5
+SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -143,24 +143,24 @@ SpriteIndexedAnimation__m_paintXY_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M SpriteIndexedAnimation__m_paintXY_3__pOII 4 4
-SpriteIndexedAnimation__m_paint_1__pO() {
+functions -M SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
+SpriteIndexedAnimation__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M SpriteIndexedAnimation__m_paint_1__pO 2 2
+functions -M SpriteIndexedAnimation__m_paint_1__pO__xGraphics 2 2
 SpriteIndexedAnimation__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_nextFrame_0(SpriteIndexedAnimation__uget_sprite(this)) ))
@@ -218,13 +218,13 @@ SpriteIndexedAnimation__m_getLastFrame_0() {
     (( 0 )); return
 }
 functions -M SpriteIndexedAnimation__m_getLastFrame_0 1 1
-SpriteIndexedAnimation__m_setSequence_1__pA() {
+SpriteIndexedAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
     local -i l_sequence=0
     (( l_sequence = p_sequence ))
     (( 0 )); return
 }
-functions -M SpriteIndexedAnimation__m_setSequence_1__pA 2 2
+functions -M SpriteIndexedAnimation__m_setSequence_1__pA__xintA 2 2
 SpriteIndexedAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PrimitiveIntUtil__s_getArrayInstance_0() )); return

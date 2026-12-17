@@ -54,15 +54,15 @@ Aggression__init_3() {
         (( 0 )); return
     fi
     (( Aggression__initFields(this) ))
-    (( jm_setRam_1__hO(this, l_ram) ))
+    (( jm_setRam_1__hO__xInteger(this, l_ram) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setProjectile_1__hO(this, l_projectile) ))
+    (( jm_setProjectile_1__hO__xInteger(this, l_projectile) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDrops_1__hO(this, l_drops) ))
+    (( jm_setDrops_1__hO__xInteger(this, l_drops) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,40 +87,40 @@ Aggression__m_getRam_0() {
     (( 0 )); return
 }
 functions -M Aggression__m_getRam_0 1 1
-Aggression__m_setRam_1__pO() {
+Aggression__m_setRam_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_ram=${2/#$jMIN/$jMINX}
     local -i l_ram=0
     (( l_ram = p_ram ))
     (( Aggression__uset_ram(this, l_ram) ))
     (( 0 )); return
 }
-functions -M Aggression__m_setRam_1__pO 2 2
+functions -M Aggression__m_setRam_1__pO__xInteger 2 2
 Aggression__m_getProjectile_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Aggression__uget_projectile(this) )); return
     (( 0 )); return
 }
 functions -M Aggression__m_getProjectile_0 1 1
-Aggression__m_setProjectile_1__pO() {
+Aggression__m_setProjectile_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_projectile=${2/#$jMIN/$jMINX}
     local -i l_projectile=0
     (( l_projectile = p_projectile ))
     (( Aggression__uset_projectile(this, l_projectile) ))
     (( 0 )); return
 }
-functions -M Aggression__m_setProjectile_1__pO 2 2
+functions -M Aggression__m_setProjectile_1__pO__xInteger 2 2
 Aggression__m_getDrops_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Aggression__uget_drops(this) )); return
     (( 0 )); return
 }
 functions -M Aggression__m_getDrops_0 1 1
-Aggression__m_setDrops_1__pO() {
+Aggression__m_setDrops_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_drops=${2/#$jMIN/$jMINX}
     local -i l_drops=0
     (( l_drops = p_drops ))
     (( Aggression__uset_drops(this, l_drops) ))
     (( 0 )); return
 }
-functions -M Aggression__m_setDrops_1__pO 2 2
+functions -M Aggression__m_setDrops_1__pO__xInteger 2 2
 

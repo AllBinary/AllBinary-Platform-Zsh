@@ -84,19 +84,19 @@ AllBinaryFlickerAndroidImageRotationAnimation__new_5() {
     (( this )); return
 }
 functions -M AllBinaryFlickerAndroidImageRotationAnimation__new_5 5 5
-AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO() {
+AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0 l_changed=0
     (( l_basicColor = p_basicColor ))
     (( l_changed = 0 ))
     if (( jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))))))) )); then
-        (( jm_setColor_4__hOUIO(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), jm_getImage_0(this), 0, l_basicColor) ))
+        (( jm_setColor_4__hOUIO__x0_0_int_BasicColor(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), jm_getImage_0(this), 0, l_basicColor) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_changed = 1 ))
     fi
-    (( ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -112,18 +112,18 @@ AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO 2 2
-AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO() {
+functions -M AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor 2 2
+AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
-    (( jm_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO 2 2
+functions -M AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor 2 2
 AllBinaryFlickerAndroidImageRotationAnimation__m_setAlpha_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_alpha=${2/#$jMIN/$jMINX}
     local -i l_alpha=0 l_changed=0
@@ -136,7 +136,7 @@ AllBinaryFlickerAndroidImageRotationAnimation__m_setAlpha_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAlpha_4__hOUIU(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), jm_getImage_0(this), 0, AllBinaryFlickerAndroidImageRotationAnimation__uget_alphaP(this)) ))
+    (( jm_setAlpha_4__hOUIU__x0_0_int_0(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), jm_getImage_0(this), 0, AllBinaryFlickerAndroidImageRotationAnimation__uget_alphaP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -189,7 +189,7 @@ AllBinaryFlickerAndroidImageRotationAnimation__m_previousRotation_0() {
 functions -M AllBinaryFlickerAndroidImageRotationAnimation__m_previousRotation_0 1 1
 AllBinaryFlickerAndroidImageRotationAnimation__m_updateImage_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_rotate_4__hUOOU(AllBinaryFlickerAndroidImageRotationAnimation__uget_androidImageUtil(this), jm_getImage_0(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix(this), jgetf_paint(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this))) ))
+    (( jm_rotate_4__hUOOU__x0_Image_Matrix_0(AllBinaryFlickerAndroidImageRotationAnimation__uget_androidImageUtil(this), jm_getImage_0(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix(this), jgetf_paint(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

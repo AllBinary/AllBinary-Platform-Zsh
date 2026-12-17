@@ -80,7 +80,7 @@ PreGameSelectorPaintable__m_update_0() {
     (( 0 )); return
 }
 functions -M PreGameSelectorPaintable__m_update_0 1 1
-PreGameSelectorPaintable__m_paint_1__pO() {
+PreGameSelectorPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
@@ -88,17 +88,17 @@ PreGameSelectorPaintable__m_paint_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_3__hOSI(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0) ))
+    (( jm_paint_3__hOSI__xGraphics_String_int(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(jm_getPreGameSelectionForm_0(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(jm_getPreGameSelectionForm_0(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PreGameSelectorPaintable__m_paint_1__pO 2 2
+functions -M PreGameSelectorPaintable__m_paint_1__pO__xGraphics 2 2
 PreGameSelectorPaintable__m_getPreGameSelectionForm_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PreGameSelectorPaintable__uget_preGameScrollSelectionForm(this) )); return

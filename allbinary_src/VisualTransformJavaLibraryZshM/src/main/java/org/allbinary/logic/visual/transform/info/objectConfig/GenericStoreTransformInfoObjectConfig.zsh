@@ -124,7 +124,7 @@ GenericStoreTransformInfoObjectConfig__new_4() {
     (( this )); return
 }
 functions -M GenericStoreTransformInfoObjectConfig__new_4 4 4
-GenericStoreTransformInfoObjectConfig__m_generate_1__pO() {
+GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_objectConfigDocument=${2/#$jMIN/$jMINX}
     local -i l_objectConfigDocument=0 l_stringBuffer=0 l_transformInfoHttpStoreInterface=0 l_objectConfigDocumentString=0 l_replaceHashMap=0
     (( l_objectConfigDocument = p_objectConfigDocument ))
@@ -148,7 +148,7 @@ GenericStoreTransformInfoObjectConfig__m_generate_1__pO() {
                 (( 0 )); return
             fi
         fi
-        (( jm_putF_3__hSOS(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
+        (( jm_putF_3__hSOS__xString_0_String(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -157,19 +157,19 @@ GenericStoreTransformInfoObjectConfig__m_generate_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_objectConfigDocumentString = XmlDocumentHelper__s_toString_1__hO(l_objectConfigDocument) ))
+    (( l_objectConfigDocumentString = XmlDocumentHelper__s_toString_1__hO__xDocument(l_objectConfigDocument) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_replaceHashMap = jm_createReplaceHashMap_2__hOS(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString) ))
+    (( l_replaceHashMap = jm_createReplaceHashMap_2__hOS__xTransformInfoHttp_String(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_generate_2__hSO(this, l_objectConfigDocumentString, l_replaceHashMap) )); return
+    (( jm_generate_2__hSO__xString_HashMap(this, l_objectConfigDocumentString, l_replaceHashMap) )); return
     (( 0 )); return
 }
-functions -M GenericStoreTransformInfoObjectConfig__m_generate_1__pO 2 2
-GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS() {
+functions -M GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument 2 2
+GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoHttpStoreInterface=${2/#$jMIN/$jMINX} p_objectConfigDocumentString=${3/#$jMIN/$jMINX}
     local -i l_transformInfoHttpStoreInterface=0 l_objectConfigDocumentString=0 l_storeName=0 l_hashMap=0 l_transformInfoObjectConfigData=0 l_pageName=0
     (( l_transformInfoHttpStoreInterface = p_transformInfoHttpStoreInterface ))
@@ -178,7 +178,7 @@ GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_hashMap = jm_createHashMap_2__hOS(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString) ))
+    (( l_hashMap = jm_createHashMap_2__hOS__xTransformInfoHttp_String(this, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -201,8 +201,8 @@ GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS() {
     (( l_hashMap )); return
     (( 0 )); return
 }
-functions -M GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS 3 3
-GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS() {
+functions -M GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String 3 3
+GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoHttpStoreInterface=${2/#$jMIN/$jMINX} p_objectConfigDocumentString=${3/#$jMIN/$jMINX}
     local -i l_transformInfoHttpStoreInterface=0 l_objectConfigDocumentString=0 l_hashMap=0 l_storeName=0 l_propertiesHashMap=0 l_templateNameOverride=0 l_templateNameStringBuffer=0 l_templateNameKey=0 l_templateInterface=0 l_selectedTemplate=0
     (( l_transformInfoHttpStoreInterface = p_transformInfoHttpStoreInterface ))
@@ -219,12 +219,12 @@ GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_templateNameOverride = jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(l_propertiesHashMap, jgetf_PARTIAL(TransformInfoData__s_getInstance_0()))) ))
+    (( l_templateNameOverride = jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(l_propertiesHashMap, jgetf_PARTIAL(TransformInfoData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a0108f803cec5440)), l_templateNameOverride), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
+        (( jm_putF_3__hSOS__xString_0_String(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a0108f803cec5440)), l_templateNameOverride), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -254,7 +254,7 @@ GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS() {
         (( 0 )); return
     fi
     if (( jt(jb((jm_indexOf_1__hS(l_objectConfigDocumentString, l_templateNameKey) != ((-1))))) )); then
-        (( l_templateInterface = jm_getInstance_4__hOSUU(TransformTemplateFactory__s_getInstance_0(), GenericStoreTransformInfoObjectConfig__uget_abeClientInformation(this), jm_toString_0(l_templateNameStringBuffer), jm_getPropertiesHashMap_0(l_transformInfoHttpStoreInterface), jm_getPageContext_0(l_transformInfoHttpStoreInterface)) ))
+        (( l_templateInterface = jm_getInstance_4__hOSUU__x0_String_0_0(TransformTemplateFactory__s_getInstance_0(), GenericStoreTransformInfoObjectConfig__uget_abeClientInformation(this), jm_toString_0(l_templateNameStringBuffer), jm_getPropertiesHashMap_0(l_transformInfoHttpStoreInterface), jm_getPageContext_0(l_transformInfoHttpStoreInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -270,8 +270,8 @@ GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS() {
     (( l_hashMap )); return
     (( 0 )); return
 }
-functions -M GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS 3 3
-GenericStoreTransformInfoObjectConfig__m_generate_2__pSO() {
+functions -M GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String 3 3
+GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_objectConfigDocumentString=${2/#$jMIN/$jMINX} p_hashMap=${3/#$jMIN/$jMINX}
     local -i l_objectConfigDocumentString=0 l_hashMap=0 l_replace=0 l_newObjectConfigDocument=0
     (( l_objectConfigDocumentString = p_objectConfigDocumentString ))
@@ -285,7 +285,7 @@ GenericStoreTransformInfoObjectConfig__m_generate_2__pSO() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4f4b33a74005914e)), XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument)), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
+        (( jm_putF_3__hSOS__xString_0_String(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4f4b33a74005914e)), XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument)), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -293,7 +293,7 @@ GenericStoreTransformInfoObjectConfig__m_generate_2__pSO() {
     (( l_newObjectConfigDocument )); return
     (( 0 )); return
 }
-functions -M GenericStoreTransformInfoObjectConfig__m_generate_2__pSO 3 3
+functions -M GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_bb0c080f92bd0649=(84 114 97 110 115 102 111 114 109 73 110 102 111 58 32)
 typeset -ga jls_8f267ee64c521223=(78 111 32 79 119 110 101 114 33 63 35 64)

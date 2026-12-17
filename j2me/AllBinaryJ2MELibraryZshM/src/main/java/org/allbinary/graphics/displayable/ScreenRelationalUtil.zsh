@@ -56,14 +56,14 @@ ScreenRelationalUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ScreenRelationalUtil__s_getInstance_0 0 0
-ScreenRelationalUtil__m_getScaleImage_1__pO() {
+ScreenRelationalUtil__m_getScaleImage_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0
     (( l_image = p_image ))
     (( jm_getScaleWH_2__hII(this, jm_getWidth_0(l_image), jm_getHeight_0(l_image)) )); return
     (( 0 )); return
 }
-functions -M ScreenRelationalUtil__m_getScaleImage_1__pO 2 2
+functions -M ScreenRelationalUtil__m_getScaleImage_1__pO__xImage 2 2
 ScreenRelationalUtil__m_getScaleWH_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_aWidth=${2/#$jMIN/$jMINX} p_aHeight=${3/#$jMIN/$jMINX}
     local -i l_aWidth=0 l_aHeight=0

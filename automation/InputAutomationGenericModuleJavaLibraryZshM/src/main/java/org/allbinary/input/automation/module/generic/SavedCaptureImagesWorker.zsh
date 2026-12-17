@@ -85,13 +85,13 @@ SavedCaptureImagesWorker__new_1() {
     (( this )); return
 }
 functions -M SavedCaptureImagesWorker__new_1 1 1
-SavedCaptureImagesWorker__m_setThread_1__pO() {
+SavedCaptureImagesWorker__m_setThread_1__pO__xThread() {
     local -i this=${1/#$jMIN/$jMINX} p_thread=${2/#$jMIN/$jMINX}
     local -i l_thread=0
     (( l_thread = p_thread ))
     (( 0 )); return
 }
-functions -M SavedCaptureImagesWorker__m_setThread_1__pO 2 2
+functions -M SavedCaptureImagesWorker__m_setThread_1__pO__xThread 2 2
 SavedCaptureImagesWorker__m_isRunning_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( SavedCaptureImagesWorker__uget_running(this) )); return
@@ -110,7 +110,7 @@ SavedCaptureImagesWorker__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_timeHelper=0 l_frame=0 l_filePathStringBuffer=0 l_filePath=0 l_file=0 l_bufferedImage=0 l_capturedImageEvent=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS(SavedCaptureImagesWorker__uget_logUtil(this), jgetf_START(SavedCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(SavedCaptureImagesWorker__uget_logUtil(this), jgetf_START(SavedCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -151,7 +151,7 @@ SavedCaptureImagesWorker__m_run_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(SavedCaptureImagesWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ea53f42ac41d9bfd)), l_filePath), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(SavedCaptureImagesWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ea53f42ac41d9bfd)), l_filePath), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -160,12 +160,12 @@ SavedCaptureImagesWorker__m_run_0() {
                 break
             fi
             if (( jt(jm_isFile_0(l_file)) )); then
-                (( l_bufferedImage = ImageIO__s_read_1__hO(l_file) ))
+                (( l_bufferedImage = ImageIO__s_read_1__hO__xFile(l_file) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 (( SavedCaptureImagesWorker__sset_index(jladd(SavedCaptureImagesWorker__sget_index(), 1)) ))
-                (( jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame)) ))
+                (( jm_add_1__hO__xBufferedImageFrameCacheable(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -173,17 +173,17 @@ SavedCaptureImagesWorker__m_run_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_fireEvent_1__hO(this, l_capturedImageEvent) ))
+                (( jm_fireEvent_1__hO__xCapturedImageWorkerResultsEvent(this, l_capturedImageEvent) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             else
-                (( jm_putF_3__hSOS(SavedCaptureImagesWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_856adb16d4b6ed9d)), l_filePath), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(SavedCaptureImagesWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_856adb16d4b6ed9d)), l_filePath), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
-            (( jm_putF_3__hSOS(SavedCaptureImagesWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(SavedCaptureImagesWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -195,7 +195,7 @@ SavedCaptureImagesWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(SavedCaptureImagesWorker__uget_logUtil(this), jgetf_END(SavedCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(SavedCaptureImagesWorker__uget_logUtil(this), jgetf_END(SavedCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -204,7 +204,7 @@ SavedCaptureImagesWorker__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(SavedCaptureImagesWorker__uget_logUtil(this), jgetf_EXCEPTION(SavedCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(SavedCaptureImagesWorker__uget_logUtil(this), jgetf_EXCEPTION(SavedCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -59,14 +59,14 @@ InputMappingEvent__new_1() {
     (( this )); return
 }
 functions -M InputMappingEvent__new_1 1 1
-InputMappingEvent__m_setInputToGameKeyMapping_1__pO() {
+InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping() {
     local -i this=${1/#$jMIN/$jMINX} p_inputToGameKeyMapping=${2/#$jMIN/$jMINX}
     local -i l_inputToGameKeyMapping=0
     (( l_inputToGameKeyMapping = p_inputToGameKeyMapping ))
     (( InputMappingEvent__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping) ))
     (( 0 )); return
 }
-functions -M InputMappingEvent__m_setInputToGameKeyMapping_1__pO 2 2
+functions -M InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping 2 2
 InputMappingEvent__m_getInputToGameKeyMapping_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( InputMappingEvent__uget_inputToGameKeyMapping(this) )); return

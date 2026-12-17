@@ -56,7 +56,7 @@ TextItemNumberVisitor__new_0() {
     (( this )); return
 }
 functions -M TextItemNumberVisitor__new_0 0 0
-TextItemNumberVisitor__m_visit_1__pO() {
+TextItemNumberVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0 l_value=0 l_stringValidationUtil=0 l_e=0 l_commonStrings=0
     (( l_anyType = p_anyType ))
@@ -83,7 +83,7 @@ TextItemNumberVisitor__m_visit_1__pO() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_put_4__hSOSU(TextItemNumberVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e) ))
+                (( jm_put_4__hSOSU__xString_0_String_0(TextItemNumberVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -98,7 +98,7 @@ TextItemNumberVisitor__m_visit_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TextItemNumberVisitor__m_visit_1__pO 2 2
+functions -M TextItemNumberVisitor__m_visit_1__pO__xAny 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_bb8bfbb4e84b5904=(78 117 109 98 101 114 115 32 79 110 108 121)
 

@@ -85,11 +85,11 @@ RaceTrackDropCellPositionGenerator__m_init_0() {
     (( 0 )); return
 }
 functions -M RaceTrackDropCellPositionGenerator__m_init_0 1 1
-RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO() {
+RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0 l_raceTrackGeographicMapCellType=0 l_raceTrackGeographicMapCellTypeFactory=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
-    (( l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition) ))
+    (( l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -100,8 +100,8 @@ RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO 2 2
-RaceTrackDropCellPositionGenerator__m_update_2__pOO() {
+functions -M RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition 2 2
+RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX} p_geographicMapInterface=${3/#$jMIN/$jMINX}
     local -i l_allBinaryGameLayerManager=0 l_geographicMapInterface=0 l_baseRaceTrackGeographicMap=0 l_roadGeographicMapCellHistory=0 l_trackedList=0 l_geographicMapCellPosition=0 l_lastIndex=0 l_total=0 l_ahead=0 l_index=0 jfirst_N72918=0 l_size=0 jfirst_N73353=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
@@ -147,10 +147,10 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO() {
         fi
         (( l_total = 0 ))
         (( l_ahead = l_index ))
-        while (( jt(jm_isDropAllowedAt_1__hO(this, jm_get_1__hI(l_trackedList, l_ahead))) )); do
+        while (( jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, jm_get_1__hI(l_trackedList, l_ahead))) )); do
             (( l_total = ji((l_total + 1)) ))
             if (( jt(jb((l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(this)))) )); then
-                (( jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition) ))
+                (( jm_add_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -182,7 +182,7 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO() {
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        (( jm_drop_2__hOI(this, l_allBinaryGameLayerManager, l_index) ))
+        (( jm_drop_2__hOI__xAllBinaryGameLayerManager_int(this, l_allBinaryGameLayerManager, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -192,8 +192,8 @@ RaceTrackDropCellPositionGenerator__m_update_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M RaceTrackDropCellPositionGenerator__m_update_2__pOO 3 3
-RaceTrackDropCellPositionGenerator__m_processTick_1__pO() {
+functions -M RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3 3
+RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_index=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -202,15 +202,15 @@ RaceTrackDropCellPositionGenerator__m_processTick_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_drop_2__hOI(this, l_allBinaryLayerManager, l_index) ))
+        (( jm_drop_2__hOI__xAllBinaryLayerManager_int(this, l_allBinaryLayerManager, l_index) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M RaceTrackDropCellPositionGenerator__m_processTick_1__pO 2 2
-RaceTrackDropCellPositionGenerator__m_drop_2__pOI() {
+functions -M RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager 2 2
+RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_index=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -221,5 +221,5 @@ RaceTrackDropCellPositionGenerator__m_drop_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M RaceTrackDropCellPositionGenerator__m_drop_2__pOI 3 3
+functions -M RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int 3 3
 

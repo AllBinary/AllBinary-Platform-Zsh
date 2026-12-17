@@ -39,7 +39,7 @@ BasicProfileActionScriptProcessorNode__init_1() {
         (( 0 )); return
     fi
     (( BasicProfileActionScriptProcessorNode__initFields(this) ))
-    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU(GenericProfileActionScriptProcessorData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
+    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU__xString_0(GenericProfileActionScriptProcessorData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,7 +79,7 @@ BasicProfileActionScriptProcessorNode__new_0() {
     (( this )); return
 }
 functions -M BasicProfileActionScriptProcessorNode__new_0 0 0
-BasicProfileActionScriptProcessorNode__m_toXmlNode_1__pO() {
+BasicProfileActionScriptProcessorNode__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
     (( l_document = p_document ))
@@ -90,5 +90,5 @@ BasicProfileActionScriptProcessorNode__m_toXmlNode_1__pO() {
     (( l_node )); return
     (( 0 )); return
 }
-functions -M BasicProfileActionScriptProcessorNode__m_toXmlNode_1__pO 2 2
+functions -M BasicProfileActionScriptProcessorNode__m_toXmlNode_1__pO__xDocument 2 2
 

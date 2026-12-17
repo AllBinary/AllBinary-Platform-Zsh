@@ -63,12 +63,12 @@ SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI() {
     (( 0 )); return
 }
 functions -M SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI 2 2
-SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA() {
+SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA() {
     local -i this=${1/#$jMIN/$jMINX} p_animationArray=${2/#$jMIN/$jMINX}
     local -i l_animationArray=0
     (( l_animationArray = p_animationArray ))
     (( SimultaneousCompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this))) )); return
     (( 0 )); return
 }
-functions -M SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA 2 2
+functions -M SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA 2 2
 

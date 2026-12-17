@@ -56,13 +56,13 @@ OpenGLThreadUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M OpenGLThreadUtil__s_getInstance_0 0 0
-OpenGLThreadUtil__m_set_1__pO() {
+OpenGLThreadUtil__m_set_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_glSurfaceView=${2/#$jMIN/$jMINX}
     local -i l_glSurfaceView=0
     (( l_glSurfaceView = p_glSurfaceView ))
     (( 0 )); return
 }
-functions -M OpenGLThreadUtil__m_set_1__pO 2 2
+functions -M OpenGLThreadUtil__m_set_1__pO__xAny 2 2
 OpenGLThreadUtil__m_onPause_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

@@ -72,7 +72,7 @@ InventoryViewFactory__s_getInstance_1__pO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_b41a74eba9d19659)), jr_str(jr_lit(jls_b587a053bede793a)), l_e) ))
+            (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_b41a74eba9d19659)), jr_str(jr_lit(jls_b587a053bede793a)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

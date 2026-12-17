@@ -75,7 +75,7 @@ AlwaysRepaintBehavior__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AlwaysRepaintBehavior__s_getInstance_0 0 0
-AlwaysRepaintBehavior__m_repaint_1__pO() {
+AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_canvas=${2/#$jMIN/$jMINX}
     local -i l_canvas=0 l_features=0 l_openGLFeatureFactory=0 l_thread=0
     (( l_canvas = p_canvas ))
@@ -104,14 +104,14 @@ AlwaysRepaintBehavior__m_repaint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AlwaysRepaintBehavior__m_repaint_1__pO 2 2
-AlwaysRepaintBehavior__m_onChangeRepaint_1__pO() {
+functions -M AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas 2 2
+AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_canvas=${2/#$jMIN/$jMINX}
     local -i l_canvas=0
     (( l_canvas = p_canvas ))
     (( 0 )); return
 }
-functions -M AlwaysRepaintBehavior__m_onChangeRepaint_1__pO 2 2
+functions -M AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_6903fb8155f6dbc6=(65 108 119 97 121 115 82 101 112 97 105 110 116 66 101 104 97 118 105 111 114)
 

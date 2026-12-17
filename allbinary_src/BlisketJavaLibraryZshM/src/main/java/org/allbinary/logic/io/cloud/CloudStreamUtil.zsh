@@ -75,11 +75,11 @@ CloudStreamUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M CloudStreamUtil__s_getInstance_0 0 0
-CloudStreamUtil__m_getFile_1__pO() {
+CloudStreamUtil__m_getFile_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0 l_inputStream=0 l_available=0
     (( l_file = p_file ))
-    (( l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file) ))
+    (( l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -89,7 +89,7 @@ CloudStreamUtil__m_getFile_1__pO() {
     fi
     if (( jt(jb((l_available > 0))) )); then
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_49d46e07f69e2972)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
+            (( jm_putF_3__hSOS__xString_0_String(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_49d46e07f69e2972)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -98,8 +98,8 @@ CloudStreamUtil__m_getFile_1__pO() {
     (( l_inputStream )); return
     (( 0 )); return
 }
-functions -M CloudStreamUtil__m_getFile_1__pO 2 2
-CloudStreamUtil__m_getFileAnyWhere_1__pO() {
+functions -M CloudStreamUtil__m_getFile_1__pO__xAbFile 2 2
+CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0 l_inputStream=0 l_available=0
     (( l_file = p_file ))
@@ -113,13 +113,13 @@ CloudStreamUtil__m_getFileAnyWhere_1__pO() {
     fi
     if (( jt(jb((l_available > 0))) )); then
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_31f5bf04f3110efc)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
+            (( jm_putF_3__hSOS__xString_0_String(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_31f5bf04f3110efc)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
     else
-        (( l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file) ))
+        (( l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -129,7 +129,7 @@ CloudStreamUtil__m_getFileAnyWhere_1__pO() {
         fi
         if (( jt(jb((l_available > 0))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_49d46e07f69e2972)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
+                (( jm_putF_3__hSOS__xString_0_String(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_49d46e07f69e2972)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -139,8 +139,8 @@ CloudStreamUtil__m_getFileAnyWhere_1__pO() {
     (( l_inputStream )); return
     (( 0 )); return
 }
-functions -M CloudStreamUtil__m_getFileAnyWhere_1__pO 2 2
-CloudStreamUtil__m_getFileLocal_1__pO() {
+functions -M CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile 2 2
+CloudStreamUtil__m_getFileLocal_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0 l_inputStream=0 l_available=0
     (( l_file = p_file ))
@@ -154,7 +154,7 @@ CloudStreamUtil__m_getFileLocal_1__pO() {
     fi
     if (( jt(jb((l_available > 0))) )); then
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_31f5bf04f3110efc)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
+            (( jm_putF_3__hSOS__xString_0_String(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_31f5bf04f3110efc)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -163,7 +163,7 @@ CloudStreamUtil__m_getFileLocal_1__pO() {
     (( l_inputStream )); return
     (( 0 )); return
 }
-functions -M CloudStreamUtil__m_getFileLocal_1__pO 2 2
+functions -M CloudStreamUtil__m_getFileLocal_1__pO__xAbFile 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_49d46e07f69e2972=(67 108 111 117 100 32 70 105 108 101 32 66 121 116 101 115 58 32)
 typeset -ga jls_d391f95661861f72=(112 114 111 99 101 115 115 82 101 113 117 101 115 116 40 41)

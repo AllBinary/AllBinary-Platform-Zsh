@@ -63,12 +63,12 @@ ImmediateCommandFormInputProcessor__new_4() {
     (( this )); return
 }
 functions -M ImmediateCommandFormInputProcessor__new_4 4 4
-ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO() {
+ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0 l_e=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
     while true; do
-        (( CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent) ))
+        (( CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -87,7 +87,7 @@ ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_PRESS_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_PRESS_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -97,13 +97,13 @@ ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO 2 2
-ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO() {
+functions -M ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent 2 2
+ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0 l_e=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
     while true; do
-        (( CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent) ))
+        (( CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -122,7 +122,7 @@ ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_DOWN_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_DOWN_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -132,13 +132,13 @@ ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO 2 2
-ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO() {
+functions -M ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2 2
+ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0 l_e=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
     while true; do
-        (( CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent) ))
+        (( CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -157,7 +157,7 @@ ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_UP_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_UP_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -167,13 +167,13 @@ ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO 2 2
-ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO() {
+functions -M ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2 2
+ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGestureEvent=${2/#$jMIN/$jMINX}
     local -i l_motionGestureEvent=0 l_e=0
     (( l_motionGestureEvent = p_motionGestureEvent ))
     while true; do
-        (( CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent) ))
+        (( CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -192,7 +192,7 @@ ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_954246a088ceb8b6)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_954246a088ceb8b6)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -202,7 +202,7 @@ ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO 2 2
+functions -M ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_954246a088ceb8b6=(111 110 77 111 116 105 111 110 71 101 115 116 117 114 101 69 118 101 110 116)
 

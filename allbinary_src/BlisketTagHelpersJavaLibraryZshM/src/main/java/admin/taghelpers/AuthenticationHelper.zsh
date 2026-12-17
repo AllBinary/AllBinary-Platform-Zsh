@@ -75,7 +75,7 @@ AuthenticationHelper__init_b_2() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATION(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hOOS(AuthenticationHelper__uget_logUtil(this), jm_outputSessionInfo_0(this), this, jgetf_CONSTRUCTOR(AuthenticationHelper__uget_commonStrings(this))) ))
+        (( jm_putF_3__hOOS__x0_0_String(AuthenticationHelper__uget_logUtil(this), jm_outputSessionInfo_0(this), this, jgetf_CONSTRUCTOR(AuthenticationHelper__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -135,7 +135,7 @@ AuthenticationHelper__m_invalidateSession_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c5291c3f4c579209)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c5291c3f4c579209)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -198,7 +198,7 @@ AuthenticationHelper__m_isSessionOld_0() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS(AuthenticationHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_b65ea446164ac7c8))) ))
+                (( jm_putF_3__hSOS__xString_0_String(AuthenticationHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_b65ea446164ac7c8))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -207,7 +207,7 @@ AuthenticationHelper__m_isSessionOld_0() {
         fi
     else
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATION(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(AuthenticationHelper__uget_logUtil(this), jr_str(jr_lit(jls_4082e7547ca78101)), this, jr_str(jr_lit(jls_b65ea446164ac7c8))) ))
+            (( jm_putF_3__hSOS__xString_0_String(AuthenticationHelper__uget_logUtil(this), jr_str(jr_lit(jls_4082e7547ca78101)), this, jr_str(jr_lit(jls_b65ea446164ac7c8))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -270,14 +270,14 @@ AuthenticationHelper__m_isRarelyUsedSession_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS(AuthenticationHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_3723c588121373a4))) ))
+            (( jm_putF_3__hSOS__xString_0_String(AuthenticationHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_3723c588121373a4))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
     else
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATION(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(AuthenticationHelper__uget_logUtil(this), jr_str(jr_lit(jls_4082e7547ca78101)), this, jr_str(jr_lit(jls_3723c588121373a4))) ))
+            (( jm_putF_3__hSOS__xString_0_String(AuthenticationHelper__uget_logUtil(this), jr_str(jr_lit(jls_4082e7547ca78101)), this, jr_str(jr_lit(jls_3723c588121373a4))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -307,7 +307,7 @@ AuthenticationHelper__m_validRole_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_9b16aa54aa868bba)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_20c8cb7a44e2bff1)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_20c8cb7a44e2bff1)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -348,7 +348,7 @@ AuthenticationHelper__m_invalidRole_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_44f24ea3fa725a9b)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d9ddc366a1afda89)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d9ddc366a1afda89)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -371,9 +371,9 @@ AuthenticationHelper__m_isAuthenticated_0() {
     (( 0 )); return
 }
 functions -M AuthenticationHelper__m_isAuthenticated_0 1 1
-AuthenticationHelper__m_isAuthenticationSessionValid_1__pO() {
+AuthenticationHelper__m_isAuthenticationSessionValid_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_roles=${2/#$jMIN/$jMINX}
-    local -i l_roles=0 l_basicUserRole=0 l_basicUserRoleArray=0 l_size=0 l_index=0 jfirst_N76171=0 l_mustBeOfRole=0 l_userEntityInterface=0 l_userInterface=0 l_e=0
+    local -i l_roles=0 l_basicUserRole=0 l_basicUserRoleArray=0 l_size=0 l_index=0 jfirst_N76273=0 l_mustBeOfRole=0 l_userEntityInterface=0 l_userInterface=0 l_e=0
     (( l_roles = p_roles ))
     while true; do
         if (( jt(jb((AuthenticationHelper__uget_role(this) != 0))) )); then
@@ -389,12 +389,12 @@ AuthenticationHelper__m_isAuthenticationSessionValid_1__pO() {
                     fi
                     (( l_size = jr_alen(l_basicUserRoleArray) ))
                     (( l_index = 0 ))
-                    (( jfirst_N76171 = 1 ))
+                    (( jfirst_N76273 = 1 ))
                     while true; do
-                        if (( (!jfirst_N76171) )); then
+                        if (( (!jfirst_N76273) )); then
                             (( l_index = ji((l_index + 1)) ))
                         fi
-                        (( jfirst_N76171 = 0 ))
+                        (( jfirst_N76273 = 0 ))
                         if (( (!jt(jb((l_index < l_size)))) )); then
                             break
                         fi
@@ -402,7 +402,7 @@ AuthenticationHelper__m_isAuthenticationSessionValid_1__pO() {
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        if (( jt(jm_equals_1__hO(l_basicUserRole, l_mustBeOfRole)) )); then
+                        if (( jt(jm_equals_1__hO__xBasicUserRole(l_basicUserRole, l_mustBeOfRole)) )); then
                             if (( jt(jm_equals_1__hU(l_basicUserRole, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0()))) )); then
                                 (( l_userEntityInterface = UserEntityFactory__s_getInstance_0() ))
                                 if (( (jexc != 0) )); then
@@ -427,7 +427,7 @@ AuthenticationHelper__m_isAuthenticationSessionValid_1__pO() {
             fi
         else
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATION(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(AuthenticationHelper__uget_logUtil(this), jr_str(jr_lit(jls_4082e7547ca78101)), this, jr_str(jr_lit(jls_fb721f0d94fc7565))) ))
+                (( jm_putF_3__hSOS__xString_0_String(AuthenticationHelper__uget_logUtil(this), jr_str(jr_lit(jls_4082e7547ca78101)), this, jr_str(jr_lit(jls_fb721f0d94fc7565))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -440,7 +440,7 @@ AuthenticationHelper__m_isAuthenticationSessionValid_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_61fa543375c40276)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_61fa543375c40276)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -452,16 +452,16 @@ AuthenticationHelper__m_isAuthenticationSessionValid_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AuthenticationHelper__m_isAuthenticationSessionValid_1__pO 2 2
+functions -M AuthenticationHelper__m_isAuthenticationSessionValid_1__pO__xBasicArrayList 2 2
 AuthenticationHelper__m_nextAttempt_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((jt(jb((AuthenticationHelper__uget_attemptsInteger(this) != 0))) && jt(jb((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this)) > 0)))))) )); then
-        (( jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(ji((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this)) + 1)))) ))
+        (( jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(ji((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this)) + 1)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(1)) ))
+        (( jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(1)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -476,7 +476,7 @@ AuthenticationHelper__m_processIfNewLogin_2__pSS() {
     (( l_password = p_password ))
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(AuthenticationHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_bd01752265bd321f)), l_userName), this, jr_str(jr_lit(jls_be8dd19e23bcce20))) ))
+            (( jm_putF_3__hSOS__xString_0_String(AuthenticationHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_bd01752265bd321f)), l_userName), this, jr_str(jr_lit(jls_be8dd19e23bcce20))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -497,7 +497,7 @@ AuthenticationHelper__m_processIfNewLogin_2__pSS() {
                     break
                 fi
                 if (( jt(jm_booleanValue_0(jm_isSessionValid_0(l_userInterface))) )); then
-                    (( jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(0)) ))
+                    (( jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this), Integer__new_1(0)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -521,7 +521,7 @@ AuthenticationHelper__m_processIfNewLogin_2__pSS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_be8dd19e23bcce20)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_be8dd19e23bcce20)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -556,7 +556,7 @@ AuthenticationHelper__m_processInvalidation_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_AUTHENTICATIONERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_362c828655e5667c)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AuthenticationHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_362c828655e5667c)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

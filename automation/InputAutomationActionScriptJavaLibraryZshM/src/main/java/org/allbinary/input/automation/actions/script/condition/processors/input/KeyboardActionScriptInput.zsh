@@ -55,18 +55,18 @@ KeyboardActionScriptInput__initFields() {
 functions -M KeyboardActionScriptInput__initFields 1 1
 KeyboardActionScriptInput__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_vector=0 l_index=0 jfirst_N71479=0 l_childNode=0 l_keyString=0 l_time=0 l_value=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_vector=0 l_index=0 jfirst_N72777=0 l_childNode=0 l_keyString=0 l_time=0 l_value=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptInput__init_2(this, KeyboardActionScriptInput__uget_NAME(this), l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( KeyboardActionScriptInput__initFields(this) ))
-    (( jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jgetf_START(KeyboardActionScriptInput__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(KeyboardActionScriptInput__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(KeyboardActionScriptInput__uget_logUtil(this), jgetf_START(KeyboardActionScriptInput__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(KeyboardActionScriptInput__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU(KeyboardActionScriptInputData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
+    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU__xString_0(KeyboardActionScriptInputData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,12 +80,12 @@ KeyboardActionScriptInput__init_1() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N71479 = 1 ))
+        (( jfirst_N72777 = 1 ))
         while true; do
-            if (( (!jfirst_N71479) )); then
+            if (( (!jfirst_N72777) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71479 = 0 ))
+            (( jfirst_N72777 = 0 ))
             if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
                 break
             fi
@@ -94,7 +94,7 @@ KeyboardActionScriptInput__init_1() {
                 break
             fi
             if (( jt(jm_startsWith_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_KEY())) )); then
-                (( l_keyString = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_keyString = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -103,7 +103,7 @@ KeyboardActionScriptInput__init_1() {
                     break
                 fi
             elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS()) == 0))) )); then
-                (( l_time = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_time = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -112,7 +112,7 @@ KeyboardActionScriptInput__init_1() {
                     break
                 fi
             elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_PRESS()) == 0))) )); then
-                (( l_value = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_value = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -121,7 +121,7 @@ KeyboardActionScriptInput__init_1() {
                     break
                 fi
             elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_RELEASE()) == 0))) )); then
-                (( l_value = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_value = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -139,7 +139,7 @@ KeyboardActionScriptInput__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setKeyArray_1__hA(this, jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector)))) ))
+        (( jm_setKeyArray_1__hA(this, jm_toArrayType_1__hA__xIntegerA(l_vector, jr_newArray(jm_size_0(l_vector)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -284,12 +284,12 @@ KeyboardActionScriptInput__m_getKeyArray_0() {
     (( 0 )); return
 }
 functions -M KeyboardActionScriptInput__m_getKeyArray_0 1 1
-KeyboardActionScriptInput__m_setKeyArray_1__pA() {
+KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA() {
     local -i this=${1/#$jMIN/$jMINX} p_keyArray=${2/#$jMIN/$jMINX}
     local -i l_keyArray=0
     (( l_keyArray = p_keyArray ))
     if (( jt(jb((l_keyArray != 0))) )); then
-        (( jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jr_strOfLong(jr_alen(l_keyArray))), this, jr_str(jr_lit(jls_cf686d87749b04e8))) ))
+        (( jm_putF_3__hSOS__xString_0_String(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jr_strOfLong(jr_alen(l_keyArray))), this, jr_str(jr_lit(jls_cf686d87749b04e8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -297,7 +297,7 @@ KeyboardActionScriptInput__m_setKeyArray_1__pA() {
     (( KeyboardActionScriptInput__uset_keyArray(this, l_keyArray) ))
     (( 0 )); return
 }
-functions -M KeyboardActionScriptInput__m_setKeyArray_1__pA 2 2
+functions -M KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA 2 2
 KeyboardActionScriptInput__m_showDialog_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_setVisible_1__hZ(jm_getKeyActionJDialog_0(KeyboardActionScriptInput__uget_keyboardActionScriptInputJPanel(this)), 1) ))
@@ -317,7 +317,7 @@ KeyboardActionScriptInput__m_setText_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_text=${2/#$jMIN/$jMINX}
     local -i l_text=0 l_integerArray=0
     (( l_text = p_text ))
-    (( jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_text), this, jr_str(jr_lit(jls_7df2a499fc26b13d))) ))
+    (( jm_putF_3__hSOS__xString_0_String(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_text), this, jr_str(jr_lit(jls_7df2a499fc26b13d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -325,7 +325,7 @@ KeyboardActionScriptInput__m_setText_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setKeyArray_1__hA(this, l_integerArray) ))
+    (( jm_setKeyArray_1__hA__xIntegerA(this, l_integerArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -347,8 +347,8 @@ KeyboardActionScriptInput__s_getText_1__pA() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(KeyUtil__s_isNormallyDisplayed_1__hO(l_nextInteger)) )); then
-            (( jm_append_1__hU(l_stringBuffer, AwtKeyEvent__s_getKeyText_1__hO(l_nextInteger)) ))
+        if (( jt(KeyUtil__s_isNormallyDisplayed_1__hO__xInteger(l_nextInteger)) )); then
+            (( jm_append_1__hU(l_stringBuffer, AwtKeyEvent__s_getKeyText_1__hO__xInteger(l_nextInteger)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -371,7 +371,7 @@ KeyboardActionScriptInput__m_integerArrayValue_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_text=${2/#$jMIN/$jMINX}
     local -i l_text=0 l_vector=0 l_index=0 l_aChar=0 l_endIndex=0 l_nextCharString=0 l_integerArray=0
     (( l_text = p_text ))
-    (( jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_text), this, jr_str(jr_lit(jls_854d9eeb9b1cd3d8))) ))
+    (( jm_putF_3__hSOS__xString_0_String(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_text), this, jr_str(jr_lit(jls_854d9eeb9b1cd3d8))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -396,7 +396,7 @@ KeyboardActionScriptInput__m_integerArrayValue_1__pS() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_str(jr_lit(jls_99386df7f02dc9c4))), l_nextCharString), this, jr_str(jr_lit(jls_854d9eeb9b1cd3d8))) ))
+                    (( jm_putF_3__hSOS__xString_0_String(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_str(jr_lit(jls_99386df7f02dc9c4))), l_nextCharString), this, jr_str(jr_lit(jls_854d9eeb9b1cd3d8))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -421,7 +421,7 @@ KeyboardActionScriptInput__m_integerArrayValue_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_integerArray = jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector))) ))
+    (( l_integerArray = jm_toArrayType_1__hA__xIntegerA(l_vector, jr_newArray(jm_size_0(l_vector))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -431,18 +431,18 @@ KeyboardActionScriptInput__m_integerArrayValue_1__pS() {
 functions -M KeyboardActionScriptInput__m_integerArrayValue_1__pS 2 2
 KeyboardActionScriptInput__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_index=0 jfirst_N75165=0
+    local -i l_hashMap=0 l_index=0 jfirst_N76463=0
     (( l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75165 = 1 ))
+    (( jfirst_N76463 = 1 ))
     while true; do
-        if (( (!jfirst_N75165) )); then
+        if (( (!jfirst_N76463) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75165 = 0 ))
+        (( jfirst_N76463 = 0 ))
         if (( (!jt(jb((l_index < jr_alen(jm_getKeyArray_0(this)))))) )); then
             break
         fi
@@ -466,7 +466,7 @@ KeyboardActionScriptInput__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
+    (( jm_putF_3__hSOS__xString_0_String(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -474,23 +474,23 @@ KeyboardActionScriptInput__m_toHashMap_0() {
     (( 0 )); return
 }
 functions -M KeyboardActionScriptInput__m_toHashMap_0 1 1
-KeyboardActionScriptInput__m_toXmlNode_1__pO() {
+KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
     (( l_document = p_document ))
-    (( l_node = BasicProfileActionScriptInput__m_toXmlNode_1__hO(this, l_document) ))
+    (( l_node = BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument(this, l_document) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, KeyboardActionScriptInputData__sget_NAME(), jm_toHashMap_0(this))) ))
+    (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_0(l_document, KeyboardActionScriptInputData__sget_NAME(), jm_toHashMap_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M KeyboardActionScriptInput__m_toXmlNode_1__pO 2 2
-KeyboardActionScriptInput__m_process_1__pO() {
+functions -M KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument 2 2
+KeyboardActionScriptInput__m_process_1__pO__xLong() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
     (( l_frame = p_frame ))
@@ -500,10 +500,10 @@ KeyboardActionScriptInput__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M KeyboardActionScriptInput__m_process_1__pO 2 2
+functions -M KeyboardActionScriptInput__m_process_1__pO__xLong 2 2
 KeyboardActionScriptInput__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jm_toString_0(this), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
+    (( jm_putF_3__hSOS__xString_0_String(KeyboardActionScriptInput__uget_logUtil(this), jm_toString_0(this), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

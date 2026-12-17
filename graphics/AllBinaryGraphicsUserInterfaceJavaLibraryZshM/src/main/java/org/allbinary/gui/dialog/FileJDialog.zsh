@@ -97,14 +97,14 @@ FileJDialog__new_2() {
     (( this )); return
 }
 functions -M FileJDialog__new_2 2 2
-FileJDialog__m_addFinishedListener_1__pO() {
+FileJDialog__m_addFinishedListener_1__pO__xFileJDialogListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_finishedListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_finishedListenerInterface=0
     (( l_finishedListenerInterface = p_finishedListenerInterface ))
     (( FileJDialog__uset_finishedListenerInterface(this, l_finishedListenerInterface) ))
     (( 0 )); return
 }
-functions -M FileJDialog__m_addFinishedListener_1__pO 2 2
+functions -M FileJDialog__m_addFinishedListener_1__pO__xFileJDialogListenerInterface 2 2
 FileJDialog__m_initComponents_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_layout=0
@@ -116,7 +116,7 @@ FileJDialog__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(FileJDialog__uget_jFileChooser1(this), FileJDialog_1__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(FileJDialog__uget_jFileChooser1(this), FileJDialog_1__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -124,15 +124,15 @@ FileJDialog__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(FileJDialog__u_getContentPane_0(this), l_layout) ))
+    (( jm_setLayout_1__hO__xGroupLayout(FileJDialog__u_getContentPane_0(this), l_layout) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHorizontalGroup_1__hU(l_layout, jm_add_2__hUU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addContainerGap_0(jm_add_4__hOUUU(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), FileJDialog__uget_jFileChooser1(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))))))) ))
+    (( jm_setHorizontalGroup_1__hU(l_layout, jm_add_2__hUU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addContainerGap_0(jm_add_4__hOUUU__xJFileChooser_0_0_0(jm_addContainerGap_2__hUI__x0_short(jm_createSequentialGroup_0(l_layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), FileJDialog__uget_jFileChooser1(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVerticalGroup_1__hU(l_layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_4__hOUIU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), FileJDialog__uget_jFileChooser1(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 357, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()))) ))
+    (( jm_setVerticalGroup_1__hU(l_layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI__x0_short(jm_add_4__hOUIU__xJFileChooser_0_int_0(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), FileJDialog__uget_jFileChooser1(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 357, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -143,11 +143,11 @@ FileJDialog__m_initComponents_0() {
     (( 0 )); return
 }
 functions -M FileJDialog__m_initComponents_0 1 1
-FileJDialog__m_jFileChooser1ActionPerformed_1__pO() {
+FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_files=0
     (( l_evt = p_evt ))
-    (( jm_putF_3__hSOS(FileJDialog__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1821bf416b391296)), jr_strOf(jm_getActionCommand_0(l_evt))), this, jr_str(jr_lit(jls_d2dd9bc75466e186))) ))
+    (( jm_putF_3__hSOS__xString_0_String(FileJDialog__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1821bf416b391296)), jr_strOf(jm_getActionCommand_0(l_evt))), this, jr_str(jr_lit(jls_d2dd9bc75466e186))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -163,7 +163,7 @@ FileJDialog__m_jFileChooser1ActionPerformed_1__pO() {
     fi
     if (( jt(jb((jm_getActionCommand_0(l_evt) == jgetf_APPROVE_SELECTION(jm_getJFileChooser1_0(this))))) )); then
         if (( jt(jb((jt(jb((l_files != 0))) && jt(jb((jr_alen(l_files) > 0)))))) )); then
-            (( jm_onFiles_1__hA(FileJDialog__uget_finishedListenerInterface(this), l_files) ))
+            (( jm_onFiles_1__hA__xFileA(FileJDialog__uget_finishedListenerInterface(this), l_files) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -171,13 +171,13 @@ FileJDialog__m_jFileChooser1ActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FileJDialog__m_jFileChooser1ActionPerformed_1__pO 2 2
+functions -M FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent 2 2
 FileJDialog__s_main_1__pA() {
     local -i p_args=${1/#$jMIN/$jMINX}
     local -i l_args=0
     (( FileJDialog__clinit() ))
     (( l_args = p_args ))
-    (( EventQueue__s_invokeLater_1__hO(FileJDialog_2__new_1(0)) ))
+    (( EventQueue__s_invokeLater_1__hO__xARunnable(FileJDialog_2__new_1(0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -190,14 +190,14 @@ FileJDialog__m_getJFileChooser1_0() {
     (( 0 )); return
 }
 functions -M FileJDialog__m_getJFileChooser1_0 1 1
-FileJDialog__m_setJFileChooser1_1__pO() {
+FileJDialog__m_setJFileChooser1_1__pO__xJFileChooser() {
     local -i this=${1/#$jMIN/$jMINX} p_jFileChooser1=${2/#$jMIN/$jMINX}
     local -i l_jFileChooser1=0
     (( l_jFileChooser1 = p_jFileChooser1 ))
     (( FileJDialog__uset_jFileChooser1(this, l_jFileChooser1) ))
     (( 0 )); return
 }
-functions -M FileJDialog__m_setJFileChooser1_1__pO 2 2
+functions -M FileJDialog__m_setJFileChooser1_1__pO__xJFileChooser 2 2
 # jclass FileJDialog_1 extends ActionListener
 # jfield FileJDialog_1 jouter
 # jouter FileJDialog_1 FileJDialog
@@ -226,17 +226,17 @@ FileJDialog_1__new_1() {
     (( this )); return
 }
 functions -M FileJDialog_1__new_1 1 1
-FileJDialog_1__m_actionPerformed_1__pO() {
+FileJDialog_1__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU(this, l_evt) ))
+    (( FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FileJDialog_1__m_actionPerformed_1__pO 2 2
+functions -M FileJDialog_1__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass FileJDialog_2 extends ARunnable
 # jfield FileJDialog_2 jouter
 # jouter FileJDialog_2 FileJDialog

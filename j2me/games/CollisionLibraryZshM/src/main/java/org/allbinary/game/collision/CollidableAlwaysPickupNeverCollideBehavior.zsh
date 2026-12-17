@@ -51,12 +51,12 @@ CollidableAlwaysPickupNeverCollideBehavior__new_0() {
     (( this )); return
 }
 functions -M CollidableAlwaysPickupNeverCollideBehavior__new_0 0 0
-CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO() {
+CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
     (( jgetf_PICKUP(CollisionTypeFactory__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO 2 2
+functions -M CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer 2 2
 

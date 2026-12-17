@@ -55,23 +55,23 @@ RequestHandler__new_0() {
     (( this )); return
 }
 functions -M RequestHandler__new_0 0 0
-RequestHandler__m_init_1__pO() {
+RequestHandler__m_init_1__pO__xServletConfig() {
     local -i this=${1/#$jMIN/$jMINX} p_config=${2/#$jMIN/$jMINX}
     local -i l_config=0
     (( l_config = p_config ))
-    (( HttpServlet__m_init_1__hO(this, l_config) ))
+    (( HttpServlet__m_init_1__hO__xServletConfig(this, l_config) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RequestHandler__m_init_1__pO 2 2
+functions -M RequestHandler__m_init_1__pO__xServletConfig 2 2
 RequestHandler__m_destroy_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
 }
 functions -M RequestHandler__m_destroy_0 1 1
-RequestHandler__m_processRequest_2__pOO() {
+RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX} p_response=${3/#$jMIN/$jMINX}
     local -i l_request=0 l_response=0 l_out=0 l_workflowInterface=0 l_e=0
     (( l_request = p_request ))
@@ -85,7 +85,7 @@ RequestHandler__m_processRequest_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_workflowInterface = RequestWorkFlowFactory__s_getInstance_4__hOOUU(l_request, l_response, jm_getServletConfig_0(this), jm_getServletContext_0(this)) ))
+        (( l_workflowInterface = RequestWorkFlowFactory__s_getInstance_4__hOOUU__xServletRequest_ServletResponse_0_0(l_request, l_response, jm_getServletConfig_0(this), jm_getServletContext_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -109,7 +109,7 @@ RequestHandler__m_processRequest_2__pOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(RequestHandler__uget_logUtil(this), jr_str(jr_lit(jls_531fa6280e9ae682)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(RequestHandler__uget_logUtil(this), jr_str(jr_lit(jls_531fa6280e9ae682)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -122,7 +122,7 @@ RequestHandler__m_processRequest_2__pOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(RequestHandler__uget_logUtil(this), jr_str(jr_lit(jls_2ad86cf2e0c72883)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(RequestHandler__uget_logUtil(this), jr_str(jr_lit(jls_2ad86cf2e0c72883)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -137,31 +137,31 @@ RequestHandler__m_processRequest_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M RequestHandler__m_processRequest_2__pOO 3 3
-RequestHandler__m_doGet_2__pOO() {
+functions -M RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse 3 3
+RequestHandler__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX} p_response=${3/#$jMIN/$jMINX}
     local -i l_request=0 l_response=0
     (( l_request = p_request ))
     (( l_response = p_response ))
-    (( jm_processRequest_2__hOO(this, l_request, l_response) ))
+    (( jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RequestHandler__m_doGet_2__pOO 3 3
-RequestHandler__m_doPost_2__pOO() {
+functions -M RequestHandler__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse 3 3
+RequestHandler__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX} p_response=${3/#$jMIN/$jMINX}
     local -i l_request=0 l_response=0
     (( l_request = p_request ))
     (( l_response = p_response ))
-    (( jm_processRequest_2__hOO(this, l_request, l_response) ))
+    (( jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RequestHandler__m_doPost_2__pOO 3 3
+functions -M RequestHandler__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse 3 3
 RequestHandler__m_getServletInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jr_str(jr_lit(jls_6e6afe50960fa159)) )); return

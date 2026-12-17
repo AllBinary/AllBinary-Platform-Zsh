@@ -70,11 +70,11 @@ HttpFilePermissionsUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M HttpFilePermissionsUtil__s_getInstance_0 0 0
-HttpFilePermissionsUtil__m_create_1__pO() {
+HttpFilePermissionsUtil__m_create_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX}
     local -i l_path=0 l_file=0
     (( l_path = p_path ))
-    (( l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_path) ))
+    (( l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -86,5 +86,5 @@ HttpFilePermissionsUtil__m_create_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HttpFilePermissionsUtil__m_create_1__pO 2 2
+functions -M HttpFilePermissionsUtil__m_create_1__pO__xAbPath 2 2
 

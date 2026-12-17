@@ -79,21 +79,21 @@ GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0 0 0
-GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO() {
+GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyCompleteMotionGestureInputEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyCompleteMotionGestureInputEvent=0
     (( l_gameKeyCompleteMotionGestureInputEvent = p_gameKeyCompleteMotionGestureInputEvent ))
-    (( jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent) ))
+    (( jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO 2 2
+functions -M GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent 2 2
 GameKeyCompleteMotionGestureInputEventFactory__m_updateAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_index=0 jfirst_N68532=0 l_gameKeyCompleteMotionGestureInputEvent=0
-    (( jm_putF_3__hSOS(GameKeyCompleteMotionGestureInputEventFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_size_0(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)))), this, jr_str(jr_lit(jls_98f37eb3e7d8f3f1))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameKeyCompleteMotionGestureInputEventFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_size_0(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)))), this, jr_str(jr_lit(jls_98f37eb3e7d8f3f1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

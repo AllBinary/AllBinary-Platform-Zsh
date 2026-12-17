@@ -51,21 +51,21 @@ OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__new_0() {
     (( this )); return
 }
 functions -M OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__new_0 0 0
-OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_processAt_3__pOOI() {
+OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX} p_layerInterface=${3/#$jMIN/$jMINX} p_index=${4/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_layerInterface=0 l_index=0 l_artificialIntelligenceCompositeInterface=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_layerInterface = p_layerInterface ))
     (( l_index = p_index ))
     (( l_artificialIntelligenceCompositeInterface = l_layerInterface ))
-    (( jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager) ))
+    (( jm_processAI_1__hO__xAllBinaryLayerManager(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_processAt_3__pOOI 4 4
-OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO() {
+functions -M OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int 4 4
+OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
@@ -76,5 +76,5 @@ OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_isProcessorLa
     fi
     (( 0 )); return
 }
-functions -M OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO 2 2
+functions -M OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer 2 2
 

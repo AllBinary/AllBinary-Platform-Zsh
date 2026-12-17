@@ -75,7 +75,7 @@ ShaderInitializer__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ShaderInitializer__s_getInstance_0 0 0
-ShaderInitializer__m_init_3__pOAA() {
+ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_shader=${3/#$jMIN/$jMINX} p_attributeArray=${4/#$jMIN/$jMINX}
     local -i l_gl=0 l_shader=0 l_attributeArray=0
     (( l_gl = p_gl ))
@@ -84,5 +84,5 @@ ShaderInitializer__m_init_3__pOAA() {
     (( ((-1)) )); return
     (( 0 )); return
 }
-functions -M ShaderInitializer__m_init_3__pOAA 4 4
+functions -M ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA 4 4
 

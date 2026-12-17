@@ -95,7 +95,7 @@ GameGraphicsResourceUtil__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(GameGraphicsResourceUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(GameGraphicsResourceUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -138,11 +138,11 @@ GameGraphicsResourceUtil__m_getString_0() {
     elif (( jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory))) )); then
         (( l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory) ))
     fi
-    (( jm_getStringForFeature_1__hO(this, l_graphicsFeature) )); return
+    (( jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature) )); return
     (( 0 )); return
 }
 functions -M GameGraphicsResourceUtil__m_getString_0 1 1
-GameGraphicsResourceUtil__m_getStringForFeature_1__pO() {
+GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_graphicsFeature=${2/#$jMIN/$jMINX}
     local -i l_graphicsFeature=0 l_stringBuffer=0 l_graphicsFeatureFactory=0 l_features=0
     (( l_graphicsFeature = p_graphicsFeature ))
@@ -201,7 +201,7 @@ GameGraphicsResourceUtil__m_getStringForFeature_1__pO() {
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
 }
-functions -M GameGraphicsResourceUtil__m_getStringForFeature_1__pO 2 2
+functions -M GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature 2 2
 GameGraphicsResourceUtil__m_getName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GameGraphicsResourceUtil__uget_name(this) )); return

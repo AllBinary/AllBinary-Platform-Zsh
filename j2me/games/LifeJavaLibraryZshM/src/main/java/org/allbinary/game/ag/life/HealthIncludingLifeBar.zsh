@@ -93,26 +93,26 @@ HealthIncludingLifeBar__m_onHealthChange_0() {
     (( 0 )); return
 }
 functions -M HealthIncludingLifeBar__m_onHealthChange_0 1 1
-HealthIncludingLifeBar__m_paint_1__pO() {
+HealthIncludingLifeBar__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paintXY_3__hOII(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HealthIncludingLifeBar__m_paint_1__pO 2 2
-HealthIncludingLifeBar__m_paintThreed_1__pO() {
+functions -M HealthIncludingLifeBar__m_paint_1__pO__xGraphics 2 2
+HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paintThreedXYZ_4__hOIII(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0, 0) ))
+    (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HealthIncludingLifeBar__m_paintThreed_1__pO 2 2
+functions -M HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics 2 2
 

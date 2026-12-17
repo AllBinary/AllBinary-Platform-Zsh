@@ -70,7 +70,7 @@ ChangeColorProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ChangeColorProcessor__s_getInstance_0 0 0
-ChangeColorProcessor__m_updateColor_5__pOOOIO() {
+ChangeColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_imageModifierUtil=${2/#$jMIN/$jMINX} p_originalImage=${3/#$jMIN/$jMINX} p_imageToShow=${4/#$jMIN/$jMINX} p_index=${5/#$jMIN/$jMINX} p_basicColor=${6/#$jMIN/$jMINX}
     local -i l_imageModifierUtil=0 l_originalImage=0 l_imageToShow=0 l_index=0 l_basicColor=0
     (( l_imageModifierUtil = p_imageModifierUtil ))
@@ -78,11 +78,11 @@ ChangeColorProcessor__m_updateColor_5__pOOOIO() {
     (( l_imageToShow = p_imageToShow ))
     (( l_index = p_index ))
     (( l_basicColor = p_basicColor ))
-    (( jm_changeColor_4__hOOIO(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor) ))
+    (( jm_changeColor_4__hOOIO__xImage_Image_int_BasicColor(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ChangeColorProcessor__m_updateColor_5__pOOOIO 6 6
+functions -M ChangeColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor 6 6
 

@@ -64,7 +64,7 @@ PathFindingNodeCostInfoFactoryBase__new_0() {
     (( this )); return
 }
 functions -M PathFindingNodeCostInfoFactoryBase__new_0 0 0
-PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL() {
+PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_comingFromGeographicMapCellPosition=${3/#$jMIN/$jMINX} p_geographicMapCellPosition=${4/#$jMIN/$jMINX} p_costFromStart=${5/#$jMIN/$jMINX} p_costToEnd=${6/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_comingFromGeographicMapCellPosition=0 l_geographicMapCellPosition=0 l_costFromStart=0 l_costToEnd=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -78,8 +78,8 @@ PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL() {
     fi
     (( 0 )); return
 }
-functions -M PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL 6 6
-PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO() {
+functions -M PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long 6 6
+PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_comingFromGeographicMapCellPosition=${3/#$jMIN/$jMINX} p_geographicMapCellPosition=${4/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_comingFromGeographicMapCellPosition=0 l_geographicMapCellPosition=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -91,5 +91,5 @@ PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO 4 4
+functions -M PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition 4 4
 

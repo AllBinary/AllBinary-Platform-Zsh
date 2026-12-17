@@ -58,21 +58,21 @@ MainGameDemoStatePaintable__new_2() {
     (( this )); return
 }
 functions -M MainGameDemoStatePaintable__new_2 2 2
-MainGameDemoStatePaintable__m_paint_1__pO() {
+MainGameDemoStatePaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M MainGameDemoStatePaintable__m_paint_1__pO 2 2
+functions -M MainGameDemoStatePaintable__m_paint_1__pO__xGraphics 2 2
 MainGameDemoStatePaintable__m_getOwnershipPaintableInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this) )); return

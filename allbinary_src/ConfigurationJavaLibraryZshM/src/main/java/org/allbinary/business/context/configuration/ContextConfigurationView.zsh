@@ -48,7 +48,7 @@ ContextConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_emailConfigurationNode = DomSearchHelper__s_getNode_2__hSO(EmailServerConfigurationData__sget_NAME(), l_childNodeList) ))
+    (( l_emailConfigurationNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(EmailServerConfigurationData__sget_NAME(), l_childNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -56,7 +56,7 @@ ContextConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setEmailServerConfigurationInterface_1__hO(ContextConfigurationView__uget_contextConfigurationInterface(this), jm_getEmailConfigurationInterface_0(l_emailServerConfigurationView)) ))
+    (( jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(ContextConfigurationView__uget_contextConfigurationInterface(this), jm_getEmailConfigurationInterface_0(l_emailServerConfigurationView)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,7 +106,7 @@ ContextConfigurationView__m_getContextConfigurationInterface_0() {
     (( 0 )); return
 }
 functions -M ContextConfigurationView__m_getContextConfigurationInterface_0 1 1
-ContextConfigurationView__m_toXmlNode_1__pO() {
+ContextConfigurationView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0 l_emailServerConfigurationView=0
     (( l_document = p_document ))
@@ -118,12 +118,12 @@ ContextConfigurationView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_emailServerConfigurationView, l_document)) ))
+    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_emailServerConfigurationView, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M ContextConfigurationView__m_toXmlNode_1__pO 2 2
+functions -M ContextConfigurationView__m_toXmlNode_1__pO__xDocument 2 2
 

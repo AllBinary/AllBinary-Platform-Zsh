@@ -70,7 +70,7 @@ ScaleBaseProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ScaleBaseProcessor__s_getInstance_0 0 0
-ScaleBaseProcessor__m_update_8__pOAAIDDDD() {
+ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_originalImageArray=${3/#$jMIN/$jMINX} p_imageToShowArray=${4/#$jMIN/$jMINX} p_index=${5/#$jMIN/$jMINX} p_scaleX=${6/#$jMIN/$jMINX} p_scaleY=${7/#$jMIN/$jMINX} p_maxScaleX=${8/#$jMIN/$jMINX} p_maxScaleY=${9/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_originalImageArray=0 l_imageToShowArray=0 l_index=0 l_scaleX=0 l_scaleY=0 l_maxScaleX=0 l_maxScaleY=0
     (( l_originalImage = p_originalImage ))
@@ -83,5 +83,5 @@ ScaleBaseProcessor__m_update_8__pOAAIDDDD() {
     (( l_maxScaleY = p_maxScaleY ))
     (( 0 )); return
 }
-functions -M ScaleBaseProcessor__m_update_8__pOAAIDDDD 9 9
+functions -M ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float 9 9
 

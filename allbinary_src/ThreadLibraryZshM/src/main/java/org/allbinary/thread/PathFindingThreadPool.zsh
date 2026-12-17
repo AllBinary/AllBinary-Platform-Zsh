@@ -76,42 +76,42 @@ PathFindingThreadPool__new_3() {
     (( this )); return
 }
 functions -M PathFindingThreadPool__new_3 3 3
-PathFindingThreadPool__m_runTaskWithPriority_1__pO() {
+PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_task=${2/#$jMIN/$jMINX}
     local -i l_task=0
     (( l_task = p_task ))
-    (( ThreadPool__m_runTaskWithPriority_1__hO(this, l_task) ))
+    (( ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PathFindingThreadPool__m_runTaskWithPriority_1__pO 2 2
-PathFindingThreadPool__m_runTask_1__pO() {
+functions -M PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable 2 2
+PathFindingThreadPool__m_runTask_1__pO__xRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_task=${2/#$jMIN/$jMINX}
     local -i l_task=0
     (( l_task = p_task ))
-    (( ThreadPool__m_runTask_1__hO(this, l_task) ))
+    (( ThreadPool__m_runTask_1__hO__xRunnable(this, l_task) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PathFindingThreadPool__m_runTask_1__pO 2 2
-PathFindingThreadPool__m_startTask_1__pO() {
+functions -M PathFindingThreadPool__m_runTask_1__pO__xRunnable 2 2
+PathFindingThreadPool__m_startTask_1__pO__xRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_task=${2/#$jMIN/$jMINX}
     local -i l_task=0
     (( l_task = p_task ))
     (( 0 )); return
 }
-functions -M PathFindingThreadPool__m_startTask_1__pO 2 2
-PathFindingThreadPool__m_completedTask_1__pO() {
+functions -M PathFindingThreadPool__m_startTask_1__pO__xRunnable 2 2
+PathFindingThreadPool__m_completedTask_1__pO__xRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_task=${2/#$jMIN/$jMINX}
     local -i l_task=0
     (( l_task = p_task ))
     (( 0 )); return
 }
-functions -M PathFindingThreadPool__m_completedTask_1__pO 2 2
+functions -M PathFindingThreadPool__m_completedTask_1__pO__xRunnable 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_b1e2cc9fa6a76a59=(80 97 116 104 70 105 110 100 105 110 103)
 

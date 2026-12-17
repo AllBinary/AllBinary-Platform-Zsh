@@ -58,7 +58,7 @@ ImageActionScriptOutputProcessor__new_0() {
 functions -M ImageActionScriptOutputProcessor__new_0 0 0
 ImageActionScriptOutputProcessor__s_process_2__pOO() {
     local -i p_imageActionScriptOutputInterface=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
-    local -i l_imageActionScriptOutputInterface=0 l_frame=0 l_logUtil=0 l_commonStrings=0 l_imageTypes=0 l_vector=0 l_size=0 l_index=0 jfirst_N68658=0 l_imageType=0 l_imageIOInterface=0
+    local -i l_imageActionScriptOutputInterface=0 l_frame=0 l_logUtil=0 l_commonStrings=0 l_imageTypes=0 l_vector=0 l_size=0 l_index=0 jfirst_N68760=0 l_imageType=0 l_imageIOInterface=0
     (( ImageActionScriptOutputProcessor__clinit() ))
     (( l_imageActionScriptOutputInterface = p_imageActionScriptOutputInterface ))
     (( l_frame = p_frame ))
@@ -87,12 +87,12 @@ ImageActionScriptOutputProcessor__s_process_2__pOO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68658 = 1 ))
+    (( jfirst_N68760 = 1 ))
     while true; do
-        if (( (!jfirst_N68658) )); then
+        if (( (!jfirst_N68760) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68658 = 0 ))
+        (( jfirst_N68760 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -100,11 +100,11 @@ ImageActionScriptOutputProcessor__s_process_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_imageIOInterface = InputImageIOInterfaceFactory__s_getInstance_1__hO(l_imageType) ))
+        (( l_imageIOInterface = InputImageIOInterfaceFactory__s_getInstance_1__hO__xInputImageType(l_imageType) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_save_1__hO(l_imageIOInterface, l_frame) ))
+        (( jm_save_1__hO__xLong(l_imageIOInterface, l_frame) ))
         if (( (jexc != 0) )); then
             break
         fi

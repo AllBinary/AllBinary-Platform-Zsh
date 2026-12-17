@@ -154,7 +154,7 @@ HtmlTable__new_4() {
     (( this )); return
 }
 functions -M HtmlTable__new_4 4 4
-HtmlTable__m_addRow_1__pO() {
+HtmlTable__m_addRow_1__pO__xHtmlRow() {
     local -i this=${1/#$jMIN/$jMINX} p_htmlRow=${2/#$jMIN/$jMINX}
     local -i l_htmlRow=0
     (( l_htmlRow = p_htmlRow ))
@@ -164,13 +164,13 @@ HtmlTable__m_addRow_1__pO() {
             (( 0 )); return
         fi
     fi
-    (( jm_add_1__hO(HtmlTable__uget_htmlRowsVector(this), l_htmlRow) ))
+    (( jm_add_1__hO__xHtmlRow(HtmlTable__uget_htmlRowsVector(this), l_htmlRow) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HtmlTable__m_addRow_1__pO 2 2
+functions -M HtmlTable__m_addRow_1__pO__xHtmlRow 2 2
 HtmlTable__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringUtil=0 l_result=0 l_attributeKeys=0 l_i=0 jfirst_N69551=0 l_key=0 l_value=0 l_size=0 jfirst_N70003=0

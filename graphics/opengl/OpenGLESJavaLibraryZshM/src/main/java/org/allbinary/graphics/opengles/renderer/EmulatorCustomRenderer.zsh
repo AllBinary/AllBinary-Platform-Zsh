@@ -63,12 +63,12 @@ EmulatorCustomRenderer__new_0() {
     (( this )); return
 }
 functions -M EmulatorCustomRenderer__new_0 0 0
-EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO() {
+EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_eglConfig=${3/#$jMIN/$jMINX}
     local -i l_gl=0 l_eglConfig=0 l_initEmulatorFactory=0 l_WAIT_FOR_EMULATOR=0 l_e=0
     (( l_gl = p_gl ))
     (( l_eglConfig = p_eglConfig ))
-    (( jm_putF_3__hSOS(EmulatorCustomRenderer__uget_logUtil(this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(EmulatorCustomRenderer__uget_logUtil(this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,7 +80,7 @@ EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO() {
         while true; do
             (( l_WAIT_FOR_EMULATOR = jr_str(jr_lit(jls_278ed6056ee3897b)) ))
             while (( jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory))) )); do
-                (( PreLogUtil__s_put_3__hSOS(l_WAIT_FOR_EMULATOR, this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this))) ))
+                (( PreLogUtil__s_put_3__hSOS__xString_0_String(l_WAIT_FOR_EMULATOR, this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -97,7 +97,7 @@ EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU(EmulatorCustomRenderer__uget_logUtil(this), jgetf_EXCEPTION(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(EmulatorCustomRenderer__uget_logUtil(this), jgetf_EXCEPTION(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -108,7 +108,7 @@ EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO 3 3
+functions -M EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_278ed6056ee3897b=(87 97 105 116 105 110 103 32 111 110 32 69 109 117 108 97 116 111 114 32 73 110 105 116 105 97 108 105 122 97 116 105 111 110)
 

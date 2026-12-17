@@ -43,7 +43,7 @@ TransformTag__init_0() {
     fi
     (( TransformTag__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TransformTag__uget_logUtil(this), jgetf_START(TransformTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformTag__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransformTag__uget_logUtil(this), jgetf_START(TransformTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformTag__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -72,7 +72,7 @@ TransformTag__init_1() {
     fi
     (( TransformTag__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TransformTag__uget_logUtil(this), jgetf_START(TransformTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformTag__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransformTag__uget_logUtil(this), jgetf_START(TransformTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformTag__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -107,7 +107,7 @@ TransformTag__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TransformTag__uget_logUtil(this), jgetf_EXCEPTION(TransformTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TransformTag__uget_logUtil(this), jgetf_EXCEPTION(TransformTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -128,7 +128,7 @@ TransformTag__m_doStartTag_0() {
     local -i l_stringBuffer=0 l_e=0
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(TransformTag__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f0a7f14a6c7dbd5d)), jm_toString_0(jm_getPropertiesHashMap_0(this))), this, jgetf_DO_START_TAG(TransformTag__uget_tagStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(TransformTag__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f0a7f14a6c7dbd5d)), jm_toString_0(jm_getPropertiesHashMap_0(this))), this, jgetf_DO_START_TAG(TransformTag__uget_tagStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -154,7 +154,7 @@ TransformTag__m_doStartTag_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(TransformTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(TransformTag__uget_tagStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(TransformTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(TransformTag__uget_tagStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -168,7 +168,7 @@ TransformTag__m_doStartTag_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(TransformTag__uget_logUtil(this), jr_str(jr_lit(jls_05ae8b2dce950d0b)), this, jgetf_DO_START_TAG(TransformTag__uget_tagStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(TransformTag__uget_logUtil(this), jr_str(jr_lit(jls_05ae8b2dce950d0b)), this, jgetf_DO_START_TAG(TransformTag__uget_tagStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi

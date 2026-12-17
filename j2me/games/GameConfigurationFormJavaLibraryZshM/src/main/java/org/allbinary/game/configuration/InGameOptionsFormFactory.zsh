@@ -85,7 +85,7 @@ InGameOptionsFormFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M InGameOptionsFormFactory__s_getInstance_0 0 0
-InGameOptionsFormFactory__m_init_5__pOOSOO() {
+InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_commandListener=${2/#$jMIN/$jMINX} p_initInterface=${3/#$jMIN/$jMINX} p_title=${4/#$jMIN/$jMINX} p_backgrounBasicColor=${5/#$jMIN/$jMINX} p_foregroundBasicColor=${6/#$jMIN/$jMINX}
     local -i l_commandListener=0 l_initInterface=0 l_title=0 l_backgrounBasicColor=0 l_foregroundBasicColor=0 l_e=0 l_commonStrings=0
     (( l_commandListener = p_commandListener ))
@@ -113,7 +113,7 @@ InGameOptionsFormFactory__m_init_5__pOOSOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(InGameOptionsFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InGameOptionsFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -123,7 +123,7 @@ InGameOptionsFormFactory__m_init_5__pOOSOO() {
     fi
     (( 0 )); return
 }
-functions -M InGameOptionsFormFactory__m_init_5__pOOSOO 6 6
+functions -M InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor 6 6
 InGameOptionsFormFactory__m_get_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( InGameOptionsFormFactory__uget_SINGLETON(this) )); return

@@ -64,12 +64,12 @@ DownloadableItemView__new_1() {
     (( this )); return
 }
 functions -M DownloadableItemView__new_1 1 1
-DownloadableItemView__m_toXmlNode_1__pO() {
+DownloadableItemView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_totalTime=0 l_calendar=0 l_year=0 l_month=0 l_day=0 l_hour=0 l_minute=0 l_second=0 l_yearDelta=0 l_monthDelta=0 l_dayDelta=0 l_hourDelta=0 l_minuteDelta=0 l_secondDelta=0 l_keySet=0 l_node=0 l_stringUtil=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N72093=0 l_name=0 l_value=0
+    local -i l_document=0 l_hashMap=0 l_totalTime=0 l_calendar=0 l_year=0 l_month=0 l_day=0 l_hour=0 l_minute=0 l_second=0 l_yearDelta=0 l_monthDelta=0 l_dayDelta=0 l_hourDelta=0 l_minuteDelta=0 l_secondDelta=0 l_keySet=0 l_node=0 l_stringUtil=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N73221=0 l_name=0 l_value=0
     (( l_document = p_document ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(DownloadableItemView__uget_logUtil(this), jgetf_START(DownloadableItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
+        (( jm_putF_3__hSOS__xString_0_String(DownloadableItemView__uget_logUtil(this), jgetf_START(DownloadableItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -138,27 +138,27 @@ DownloadableItemView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_YEARS(), Integer__s_valueOf_1__hI(ji((l_yearDelta - l_year)))) ))
+    (( jm_put_2__hSU__xString_0(l_hashMap, DownloadItemData__sget_VALID_TIME_YEARS(), Integer__s_valueOf_1__hI(ji((l_yearDelta - l_year)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_MONTHS(), Integer__s_valueOf_1__hI(ji((l_monthDelta - l_month)))) ))
+    (( jm_put_2__hSU__xString_0(l_hashMap, DownloadItemData__sget_VALID_TIME_MONTHS(), Integer__s_valueOf_1__hI(ji((l_monthDelta - l_month)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_DAYS(), Integer__s_valueOf_1__hI(ji((l_dayDelta - l_day)))) ))
+    (( jm_put_2__hSU__xString_0(l_hashMap, DownloadItemData__sget_VALID_TIME_DAYS(), Integer__s_valueOf_1__hI(ji((l_dayDelta - l_day)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_HOURS(), Integer__s_valueOf_1__hI(ji((l_hourDelta - l_hour)))) ))
+    (( jm_put_2__hSU__xString_0(l_hashMap, DownloadItemData__sget_VALID_TIME_HOURS(), Integer__s_valueOf_1__hI(ji((l_hourDelta - l_hour)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_MINUTES(), Integer__s_valueOf_1__hI(ji((l_minuteDelta - l_minute)))) ))
+    (( jm_put_2__hSU__xString_0(l_hashMap, DownloadItemData__sget_VALID_TIME_MINUTES(), Integer__s_valueOf_1__hI(ji((l_minuteDelta - l_minute)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_SECONDS(), Integer__s_valueOf_1__hI(ji((l_secondDelta - l_second)))) ))
+    (( jm_put_2__hSU__xString_0(l_hashMap, DownloadItemData__sget_VALID_TIME_SECONDS(), Integer__s_valueOf_1__hI(ji((l_secondDelta - l_second)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -180,12 +180,12 @@ DownloadableItemView__m_toXmlNode_1__pO() {
     fi
     (( l_size = jr_alen(l_nameArray) ))
     (( l_index = 0 ))
-    (( jfirst_N72093 = 1 ))
+    (( jfirst_N73221 = 1 ))
     while true; do
-        if (( (!jfirst_N72093) )); then
+        if (( (!jfirst_N73221) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72093 = 0 ))
+        (( jfirst_N73221 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -201,7 +201,7 @@ DownloadableItemView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value)) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -212,7 +212,7 @@ DownloadableItemView__m_toXmlNode_1__pO() {
     (( l_node )); return
     (( 0 )); return
 }
-functions -M DownloadableItemView__m_toXmlNode_1__pO 2 2
+functions -M DownloadableItemView__m_toXmlNode_1__pO__xDocument 2 2
 DownloadableItemView__m_toXmlDoc_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

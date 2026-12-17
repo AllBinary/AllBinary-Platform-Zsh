@@ -64,13 +64,13 @@ SelectableTextItem__m_isFocusable_0() {
     (( 0 )); return
 }
 functions -M SelectableTextItem__m_isFocusable_0 1 1
-SelectableTextItem__m_paintXY_3__pOII() {
+SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_stringComponent=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_process_1__hO(SelectableTextItem__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(SelectableTextItem__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,11 +84,11 @@ SelectableTextItem__m_paintXY_3__pOII() {
             (( 0 )); return
         fi
     fi
-    (( jm_drawString_4__hUIII(l_graphics, jm_getLabel_0(this), ji((l_x + 2)), l_y, 0) ))
+    (( jm_drawString_4__hUIII__x0_int_int_int(l_graphics, jm_getLabel_0(this), ji((l_x + 2)), l_y, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M SelectableTextItem__m_paintXY_3__pOII 4 4
+functions -M SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

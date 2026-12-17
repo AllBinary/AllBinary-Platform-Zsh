@@ -51,7 +51,7 @@ NoThirdPartyStore__new_0() {
     (( this )); return
 }
 functions -M NoThirdPartyStore__new_0 0 0
-NoThirdPartyStore__m_authorize_1__pO() {
+NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_clientInformationInterface=${2/#$jMIN/$jMINX}
     local -i l_clientInformationInterface=0
     (( l_clientInformationInterface = p_clientInformationInterface ))
@@ -61,5 +61,5 @@ NoThirdPartyStore__m_authorize_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NoThirdPartyStore__m_authorize_1__pO 2 2
+functions -M NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface 2 2
 

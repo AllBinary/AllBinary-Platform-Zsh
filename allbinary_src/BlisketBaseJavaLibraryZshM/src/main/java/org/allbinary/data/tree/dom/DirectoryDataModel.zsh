@@ -44,7 +44,7 @@ DirectoryDataModel__init_1() {
         (( 0 )); return
     fi
     (( DirectoryDataModel__initFields(this) ))
-    (( DirectoryDataModel__uset_fileBasicArrayList(this, jm_search_1__hO(Directory__s_getInstance_0(), l_file)) ))
+    (( DirectoryDataModel__uset_fileBasicArrayList(this, jm_search_1__hO__xAbFile(Directory__s_getInstance_0(), l_file)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,23 +79,23 @@ DirectoryDataModel__m_getTransformInfoInterface_0() {
     (( 0 )); return
 }
 functions -M DirectoryDataModel__m_getTransformInfoInterface_0 1 1
-DirectoryDataModel__m_setTransformDocumentInterface_1__pO() {
+DirectoryDataModel__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_transformDocumentInterface=${2/#$jMIN/$jMINX}
     local -i l_transformDocumentInterface=0
     (( l_transformDocumentInterface = p_transformDocumentInterface ))
     (( DirectoryDataModel__uset_transformDocumentInterface(this, l_transformDocumentInterface) ))
     (( 0 )); return
 }
-functions -M DirectoryDataModel__m_setTransformDocumentInterface_1__pO 2 2
+functions -M DirectoryDataModel__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface 2 2
 DirectoryDataModel__m_getTransformDocumentInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( DirectoryDataModel__uget_transformDocumentInterface(this) )); return
     (( 0 )); return
 }
 functions -M DirectoryDataModel__m_getTransformDocumentInterface_0 1 1
-DirectoryDataModel__m_toXmlNode_1__pO() {
+DirectoryDataModel__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_dirNode=0 l_size=0 l_nextFile=0 l_fileNode=0 l_index=0 jfirst_N69687=0
+    local -i l_document=0 l_dirNode=0 l_size=0 l_nextFile=0 l_fileNode=0 l_index=0 jfirst_N70985=0
     (( l_document = p_document ))
     (( l_dirNode = jm_createElement_1__hS(l_document, jr_str(jr_lit(jls_e0a8bf5a3e5721e5))) ))
     if (( (jexc != 0) )); then
@@ -108,12 +108,12 @@ DirectoryDataModel__m_toXmlNode_1__pO() {
     (( l_nextFile = 0 ))
     (( l_fileNode = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N69687 = 1 ))
+    (( jfirst_N70985 = 1 ))
     while true; do
-        if (( (!jfirst_N69687) )); then
+        if (( (!jfirst_N70985) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69687 = 0 ))
+        (( jfirst_N70985 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -121,11 +121,11 @@ DirectoryDataModel__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_fileNode = jm_toXmlNode_1__hO(FileDomDataModel__new_1(l_nextFile), l_document) ))
+        (( l_fileNode = jm_toXmlNode_1__hO__xDocument(FileDomDataModel__new_1(l_nextFile), l_document) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_dirNode, l_fileNode) ))
+        (( jm_appendChild_1__hO__xNode(l_dirNode, l_fileNode) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -136,7 +136,7 @@ DirectoryDataModel__m_toXmlNode_1__pO() {
     (( l_dirNode )); return
     (( 0 )); return
 }
-functions -M DirectoryDataModel__m_toXmlNode_1__pO 2 2
+functions -M DirectoryDataModel__m_toXmlNode_1__pO__xDocument 2 2
 DirectoryDataModel__m_toXmlDoc_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_getDoc_0(jm_getTransformDocumentInterface_0(this)) )); return
@@ -150,7 +150,7 @@ DirectoryDataModel__m_view_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_node) ))
+    (( jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

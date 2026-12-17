@@ -86,11 +86,11 @@ FileStreamFactory__m_getFileInputStreamInstance_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH) ))
+    (( l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AbFileInputStream__s_createFromAbFile_1__hO(l_file) )); return
+    (( AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file) )); return
     (( 0 )); return
 }
 functions -M FileStreamFactory__m_getFileInputStreamInstance_2__pSS 3 3
@@ -103,7 +103,7 @@ FileStreamFactory__m_getFileOutputStreamInstance_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH) ))
+    (( l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,7 +117,7 @@ FileStreamFactory__m_getFileOutputStreamInstance_2__pSS() {
             (( 0 )); return
         fi
     fi
-    (( AbFileOutputStream__s_createFromAbFile_1__hO(l_file) )); return
+    (( AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file) )); return
     (( 0 )); return
 }
 functions -M FileStreamFactory__m_getFileOutputStreamInstance_2__pSS 3 3
@@ -130,7 +130,7 @@ FileStreamFactory__m_delete_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH) ))
+    (( l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

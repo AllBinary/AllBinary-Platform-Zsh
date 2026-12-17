@@ -48,7 +48,7 @@ GameDifficultyOptions__init_5() {
         (( 0 )); return
     fi
     (( GameDifficultyOptions__initFields(this) ))
-    (( jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(this), jgetf_START(GameDifficultyOptions__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameDifficultyOptions__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameDifficultyOptions__uget_logUtil(this), jgetf_START(GameDifficultyOptions__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameDifficultyOptions__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -57,7 +57,7 @@ GameDifficultyOptions__init_5() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initCommands_1__hO(this, l_commandListener) ))
+    (( jm_initCommands_1__hO__xCommandListener(this, l_commandListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -120,7 +120,7 @@ GameDifficultyOptions__m_save_0() {
     (( 0 )); return
 }
 functions -M GameDifficultyOptions__m_save_0 1 1
-GameDifficultyOptions__m_initCommands_1__pO() {
+GameDifficultyOptions__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
     local -i l_cmdListener=0 l_gameCommandsFactory=0
     (( l_cmdListener = p_cmdListener ))
@@ -136,20 +136,20 @@ GameDifficultyOptions__m_initCommands_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCommandListener_1__hO(this, l_cmdListener) ))
+    (( jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameDifficultyOptions__m_initCommands_1__pO 2 2
+functions -M GameDifficultyOptions__m_initCommands_1__pO__xCommandListener 2 2
 GameDifficultyOptions__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_deleteAll_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_3__hOSI(this, GameDifficultyOptions__uget_list(this), jr_str(jr_lit(jls_a2377820dadfaff2)), Choice__sget_EXCLUSIVE()) ))
+    (( jm_add_3__hOSI__x0_String_int(this, GameDifficultyOptions__uget_list(this), jr_str(jr_lit(jls_a2377820dadfaff2)), Choice__sget_EXCLUSIVE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -160,13 +160,13 @@ GameDifficultyOptions__m_update_0() {
     (( 0 )); return
 }
 functions -M GameDifficultyOptions__m_update_0 1 1
-GameDifficultyOptions__m_add_3__pOSI() {
+GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
     local -i l_list=0 l_name=0 l_option=0 l_choiceGroup=0
     (( l_list = p_list ))
     (( l_name = p_name ))
     (( l_option = p_option ))
-    (( l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option) ))
+    (( l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -176,16 +176,16 @@ GameDifficultyOptions__m_add_3__pOSI() {
             (( 0 )); return
         fi
     fi
-    (( jm_appendItem_2__hOO(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup) ))
+    (( jm_appendItem_2__hOO__x0_ChoiceGroup(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameDifficultyOptions__m_add_3__pOSI 4 4
-GameDifficultyOptions__m_getChoiceGroup_3__pOSI() {
+functions -M GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int 4 4
+GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_NAME=0 l_choiceGroup=0 l_size=0 l_anyType=0 l_index=0 jfirst_N80069=0
+    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_NAME=0 l_choiceGroup=0 l_size=0 l_anyType=0 l_index=0 jfirst_N80178=0
     (( l_list = p_list ))
     (( l_name = p_name ))
     (( l_option = p_option ))
@@ -201,12 +201,12 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI() {
     fi
     (( l_anyType = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N80069 = 1 ))
+    (( jfirst_N80178 = 1 ))
     while true; do
-        if (( (!jfirst_N80069) )); then
+        if (( (!jfirst_N80178) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80069 = 0 ))
+        (( jfirst_N80178 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -214,11 +214,11 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NAME), jm_toString_0(l_anyType))), this, l_METHOD_NAME) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameDifficultyOptions__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NAME), jm_toString_0(l_anyType))), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE()) ))
+        (( jm_append_2__hSU__xString_0(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -229,7 +229,7 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI() {
     (( l_choiceGroup )); return
     (( 0 )); return
 }
-functions -M GameDifficultyOptions__m_getChoiceGroup_3__pOSI 4 4
+functions -M GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int 4 4
 GameDifficultyOptions__m_setSelectedId_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
     local -i l_id=0 l_choiceGroup=0

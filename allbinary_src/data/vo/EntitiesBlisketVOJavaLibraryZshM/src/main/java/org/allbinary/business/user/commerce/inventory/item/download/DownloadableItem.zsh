@@ -296,7 +296,7 @@ DownloadableItem__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_values, DownloadItemData__sget_ID(), jm_getId_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_ID(), jm_getId_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -308,31 +308,31 @@ DownloadableItem__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_values, DownloadItemData__sget_SYSTEM(), jm_getSystem_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_SYSTEM(), jm_getSystem_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_values, DownloadItemData__sget_PLATFORM(), jm_getPlatform_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_PLATFORM(), jm_getPlatform_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_values, DownloadItemData__sget_SPECIAL_NAME(), jm_getSpecialName_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_SPECIAL_NAME(), jm_getSpecialName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_values, DownloadItemData__sget_VERSION(), jm_getVersion_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_VERSION(), jm_getVersion_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_values, DownloadItemData__sget_CHANGES(), jm_getChanges_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_CHANGES(), jm_getChanges_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_values, DownloadItemData__sget_LICENSE_FILE(), jm_getLicenseFile_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_LICENSE_FILE(), jm_getLicenseFile_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_values, DownloadItemData__sget_FILE(), jm_getFile_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_FILE(), jm_getFile_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -344,7 +344,7 @@ DownloadableItem__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_values, DownloadItemData__sget_RETRIES(), jm_getRetries_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_RETRIES(), jm_getRetries_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

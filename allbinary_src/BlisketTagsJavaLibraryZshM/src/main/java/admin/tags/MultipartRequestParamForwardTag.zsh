@@ -67,14 +67,14 @@ MultipartRequestParamForwardTag__m_setCommand_1__pS() {
     (( 0 )); return
 }
 functions -M MultipartRequestParamForwardTag__m_setCommand_1__pS 2 2
-MultipartRequestParamForwardTag__m_setParamVector_1__pO() {
+MultipartRequestParamForwardTag__m_setParamVector_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_paramVector=${2/#$jMIN/$jMINX}
     local -i l_paramVector=0
     (( l_paramVector = p_paramVector ))
     (( MultipartRequestParamForwardTag__uset_paramVector(this, l_paramVector) ))
     (( 0 )); return
 }
-functions -M MultipartRequestParamForwardTag__m_setParamVector_1__pO 2 2
+functions -M MultipartRequestParamForwardTag__m_setParamVector_1__pO__xBasicArrayList 2 2
 MultipartRequestParamForwardTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_parentTag=0 l_hashMap=0 l_multipartRequestParamForwardHelper=0 l_e=0
@@ -83,7 +83,7 @@ MultipartRequestParamForwardTag__m_doStartTag_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_isValid_2__hOO(ParentInventoryTagHelper__s_getInstance_0(), this, l_parentTag) ))
+        (( jm_isValid_2__hOO__x0_HelperTag(ParentInventoryTagHelper__s_getInstance_0(), this, l_parentTag) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -91,7 +91,7 @@ MultipartRequestParamForwardTag__m_doStartTag_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_2__hSO(l_hashMap, AbTagData__sget_PARENT(), l_parentTag) ))
+        (( jm_put_2__hSO__xString_HelperTag(l_hashMap, AbTagData__sget_PARENT(), l_parentTag) ))
         if (( (jexc != 0) )); then
             break
         fi

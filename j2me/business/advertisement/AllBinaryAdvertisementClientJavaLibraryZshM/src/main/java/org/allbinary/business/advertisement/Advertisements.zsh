@@ -63,19 +63,19 @@ Advertisements__new_0() {
     (( this )); return
 }
 functions -M Advertisements__new_0 0 0
-Advertisements__m_addPage_1__pO() {
+Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_advertisementProcessorInterface=${2/#$jMIN/$jMINX}
     local -i l_advertisementProcessorInterface=0
     (( l_advertisementProcessorInterface = p_advertisementProcessorInterface ))
-    if (( jt(jnot(jm_contains_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) )); then
-        (( jm_add_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface) ))
+    if (( jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) )); then
+        (( jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M Advertisements__m_addPage_1__pO 2 2
+functions -M Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface 2 2
 Advertisements__m_startRandomPage_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_size=0 l_random=0 l_advertisementProcessorInterface=0
@@ -151,19 +151,19 @@ Advertisements__m_stopAllPage_0() {
     (( 0 )); return
 }
 functions -M Advertisements__m_stopAllPage_0 1 1
-Advertisements__m_addBanner_1__pO() {
+Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_advertisementProcessorInterface=${2/#$jMIN/$jMINX}
     local -i l_advertisementProcessorInterface=0
     (( l_advertisementProcessorInterface = p_advertisementProcessorInterface ))
-    if (( jt(jnot(jm_contains_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) )); then
-        (( jm_add_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface) ))
+    if (( jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) )); then
+        (( jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M Advertisements__m_addBanner_1__pO 2 2
+functions -M Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface 2 2
 Advertisements__m_startAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_index=0 jfirst_N67835=0 l_advertisementProcessorInterface=0

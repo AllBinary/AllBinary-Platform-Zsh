@@ -82,12 +82,12 @@ PrimaryWaypointHelper__m_getWaypointLayer_0() {
     (( 0 )); return
 }
 functions -M PrimaryWaypointHelper__m_getWaypointLayer_0 1 1
-PrimaryWaypointHelper__m_setWaypointLayer_1__pO() {
+PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_waypointLayer=${2/#$jMIN/$jMINX}
     local -i l_waypointLayer=0
     (( l_waypointLayer = p_waypointLayer ))
     (( PrimaryWaypointHelper__uset_waypointLayer(this, l_waypointLayer) ))
     (( 0 )); return
 }
-functions -M PrimaryWaypointHelper__m_setWaypointLayer_1__pO 2 2
+functions -M PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer 2 2
 

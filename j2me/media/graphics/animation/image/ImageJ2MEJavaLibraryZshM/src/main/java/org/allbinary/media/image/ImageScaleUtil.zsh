@@ -71,7 +71,7 @@ ImageScaleUtil__new_0() {
     (( this )); return
 }
 functions -M ImageScaleUtil__new_0 0 0
-ImageScaleUtil__m_createImage2_7__pOODDDDZ() {
+ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_imageCache=${2/#$jMIN/$jMINX} p_originalImage=${3/#$jMIN/$jMINX} p_scaleNominatorX=${4/#$jMIN/$jMINX} p_scaleDenominatorX=${5/#$jMIN/$jMINX} p_scaleNominatorY=${6/#$jMIN/$jMINX} p_scaleDenominatorY=${7/#$jMIN/$jMINX} p_cached=${8/#$jMIN/$jMINX}
     local -i l_imageCache=0 l_originalImage=0 l_scaleNominatorX=0 l_scaleDenominatorX=0 l_scaleNominatorY=0 l_scaleDenominatorY=0 l_cached=0
     (( l_imageCache = p_imageCache ))
@@ -81,11 +81,11 @@ ImageScaleUtil__m_createImage2_7__pOODDDDZ() {
     (( l_scaleNominatorY = p_scaleNominatorY ))
     (( l_scaleDenominatorY = p_scaleDenominatorY ))
     (( l_cached = p_cached ))
-    (( jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1) )); return
+    (( jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1) )); return
     (( 0 )); return
 }
-functions -M ImageScaleUtil__m_createImage2_7__pOODDDDZ 8 8
-ImageScaleUtil__m_createImage3_8__pOODDDDZZ() {
+functions -M ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean 8 8
+ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_imageCache=${2/#$jMIN/$jMINX} p_originalImage=${3/#$jMIN/$jMINX} p_scaleNominatorX=${4/#$jMIN/$jMINX} p_scaleDenominatorX=${5/#$jMIN/$jMINX} p_scaleNominatorY=${6/#$jMIN/$jMINX} p_scaleDenominatorY=${7/#$jMIN/$jMINX} p_cached=${8/#$jMIN/$jMINX} p_mutable=${9/#$jMIN/$jMINX}
     local -i l_imageCache=0 l_originalImage=0 l_scaleNominatorX=0 l_scaleDenominatorX=0 l_scaleNominatorY=0 l_scaleDenominatorY=0 l_cached=0 l_mutable=0
     (( l_imageCache = p_imageCache ))
@@ -99,5 +99,5 @@ ImageScaleUtil__m_createImage3_8__pOODDDDZZ() {
     (( l_originalImage )); return
     (( 0 )); return
 }
-functions -M ImageScaleUtil__m_createImage3_8__pOODDDDZZ 9 9
+functions -M ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean 9 9
 

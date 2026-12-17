@@ -48,7 +48,7 @@ CircleAnimation__init_3() {
     (( CircleAnimation__initFields(this) ))
     (( CircleAnimation__uset_width(this, l_width) ))
     (( CircleAnimation__uset_height(this, l_height) ))
-    (( jm_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -72,13 +72,13 @@ CircleAnimation__m_nextFrame_0() {
     (( 0 )); return
 }
 functions -M CircleAnimation__m_nextFrame_0 1 1
-CircleAnimation__m_paintXY_3__pOII() {
+CircleAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setBasicColorP3_3__hOOI(CircleAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
+    (( jm_setBasicColorP3_3__hOOI__xGraphics_0_int(CircleAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,22 +88,22 @@ CircleAnimation__m_paintXY_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M CircleAnimation__m_paintXY_3__pOII 4 4
+functions -M CircleAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 CircleAnimation__m_getBasicColorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Animation__m_getBasicColorP_0(this) )); return
     (( 0 )); return
 }
 functions -M CircleAnimation__m_getBasicColorP_0 1 1
-CircleAnimation__m_setBasicColorP_1__pO() {
+CircleAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
-    (( Animation__m_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CircleAnimation__m_setBasicColorP_1__pO 2 2
+functions -M CircleAnimation__m_setBasicColorP_1__pO__xBasicColor 2 2
 

@@ -148,39 +148,39 @@ CurrentDisplayableFactory__new_0() {
     (( this )); return
 }
 functions -M CurrentDisplayableFactory__new_0 0 0
-CurrentDisplayableFactory__m_setMyCanvas_1__pO() {
+CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_displayable=${2/#$jMIN/$jMINX}
     local -i l_displayable=0
     (( l_displayable = p_displayable ))
     if (( jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_displayable(this)), jcid_MyCanvas))) )); then
-        if (( jt(jm_hasChild_1__hO(l_displayable, CurrentDisplayableFactory__uget_displayable(this))) )); then
-            (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_2e212364d0b7485d))), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_displayable))), this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(this)) ))
+        if (( jt(jm_hasChild_1__hO__xMyCanvas(l_displayable, CurrentDisplayableFactory__uget_displayable(this))) )); then
+            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_2e212364d0b7485d))), jm_toString_1__hO__xMyCanvas(CurrentDisplayableFactory__uget_stringUtil(this), l_displayable))), this, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
             (( 0 )); return
         fi
     fi
-    (( jm_setDisplayable_1__hO(this, l_displayable) ))
+    (( jm_setDisplayable_1__hO__xMyCanvas(this, l_displayable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CurrentDisplayableFactory__m_setMyCanvas_1__pO 2 2
-CurrentDisplayableFactory__m_setDisplayable_1__pO() {
+functions -M CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas 2 2
+CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable() {
     local -i this=${1/#$jMIN/$jMINX} p_displayable=${2/#$jMIN/$jMINX}
     local -i l_displayable=0
     (( l_displayable = p_displayable ))
     (( CurrentDisplayableFactory__uset_displayable(this, l_displayable) ))
-    (( jm_setOpenGlReadydisplayable_1__hO(this, l_displayable) ))
+    (( jm_setOpenGlReadydisplayable_1__hO__xDisplayable(this, l_displayable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CurrentDisplayableFactory__m_setDisplayable_1__pO 2 2
-CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO() {
+functions -M CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable 2 2
+CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable() {
     local -i this=${1/#$jMIN/$jMINX} p_openGlReadydisplayable=${2/#$jMIN/$jMINX}
     local -i l_openGlReadydisplayable=0
     (( l_openGlReadydisplayable = p_openGlReadydisplayable ))
@@ -191,18 +191,18 @@ CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO 2 2
+functions -M CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable 2 2
 CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CurrentDisplayableFactory__uget_openGlReadydisplayable(this) )); return
     (( 0 )); return
 }
 functions -M CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0 1 1
-CurrentDisplayableFactory__m_setRunnable_1__pO() {
+CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_runnable=${2/#$jMIN/$jMINX}
     local -i l_runnable=0
     (( l_runnable = p_runnable ))
-    (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this)) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -213,17 +213,17 @@ CurrentDisplayableFactory__m_setRunnable_1__pO() {
             (( 0 )); return
         fi
     else
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(this)), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M CurrentDisplayableFactory__m_setRunnable_1__pO 2 2
+functions -M CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable 2 2
 CurrentDisplayableFactory__m_clearRunnable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, CurrentDisplayableFactory__uget_CLEAR_RUNNABLE(this)) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, CurrentDisplayableFactory__uget_CLEAR_RUNNABLE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -254,7 +254,7 @@ CurrentDisplayableFactory__m_update_0() {
         (( 0 )); return
     fi
     if (( jt(jb((jt(SWTUtil__sget_isSWT()) && jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))))))) )); then
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jgetf_SPACE(l_commonSeps)), SWTUtil__sget_SWT()), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jgetf_SPACE(l_commonSeps)), SWTUtil__sget_SWT()), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -263,7 +263,7 @@ CurrentDisplayableFactory__m_update_0() {
             (( 0 )); return
         fi
     elif (( jt(J2MEUtil__s_isHTML_0()) )); then
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jgetf_SPACE(l_commonSeps)), jgetf_HTML(GraphicsStrings__s_getInstance_0())), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this)))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jgetf_SPACE(l_commonSeps)), jgetf_HTML(GraphicsStrings__s_getInstance_0())), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this)))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -272,7 +272,7 @@ CurrentDisplayableFactory__m_update_0() {
             (( 0 )); return
         fi
     elif (( jt(jb((jt(jb((jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_openGlReadydisplayable(this)), jcid_DemoCanvas))) || jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_openGlReadydisplayable(this)), jcid_AllBinaryGameCanvas)))))) || jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))))) )); then
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jgetf_SPACE(l_commonSeps)), jm_toString_0(jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this)))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jgetf_SPACE(l_commonSeps)), jm_toString_0(jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this)))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -281,7 +281,7 @@ CurrentDisplayableFactory__m_update_0() {
             (( 0 )); return
         fi
     else
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -305,18 +305,18 @@ CurrentDisplayableFactory__m_getUsedRunnable_0() {
     (( 0 )); return
 }
 functions -M CurrentDisplayableFactory__m_getUsedRunnable_0 1 1
-CurrentDisplayableFactory__m_setUsedRunnable_1__pO() {
+CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_usedRunnable=${2/#$jMIN/$jMINX}
     local -i l_usedRunnable=0
     (( l_usedRunnable = p_usedRunnable ))
-    (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this))), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), l_usedRunnable))), this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(this)) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this))), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(this), l_usedRunnable))), this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( CurrentDisplayableFactory__uset_usedRunnable(this, l_usedRunnable) ))
     (( 0 )); return
 }
-functions -M CurrentDisplayableFactory__m_setUsedRunnable_1__pO 2 2
+functions -M CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_ccfee39800aaa22e=(115 101 116 68 105 115 112 108 97 121 97 98 108 101)
 typeset -ga jls_f11c0ee927412121=(115 101 116 82 117 110 110 97 98 108 101)

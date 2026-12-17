@@ -83,120 +83,120 @@ RTSLayer2SelectedLogHelper__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M RTSLayer2SelectedLogHelper__s_getInstance_0 0 0
-RTSLayer2SelectedLogHelper__m_steeringUp_1__pO() {
+RTSLayer2SelectedLogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
-    (( jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_295eda4cbb79cb07)))), this, RTSLayer2SelectedLogHelper__uget_TRACK_TO_FIRE_OR_MOVE(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_295eda4cbb79cb07)))), this, RTSLayer2SelectedLogHelper__uget_TRACK_TO_FIRE_OR_MOVE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayer2SelectedLogHelper__m_steeringUp_1__pO 2 2
-RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO() {
+functions -M RTSLayer2SelectedLogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface 2 2
+RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
-    (( jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_8caafe48e942aef2)))), this, RTSLayer2SelectedLogHelper__uget_TRACK_TO_FIRE_OR_MOVE(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_8caafe48e942aef2)))), this, RTSLayer2SelectedLogHelper__uget_TRACK_TO_FIRE_OR_MOVE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO 2 2
-RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO() {
+functions -M RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface 2 2
+RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
-    (( jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_ef6684c8ad586b69)))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_ef6684c8ad586b69)))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO 2 2
-RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI() {
+functions -M RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface 2 2
+RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0 l_angle=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( l_angle = p_angle ))
-    (( jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_14b26f7705036a99))), l_angle)), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_14b26f7705036a99))), l_angle)), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI 3 3
-RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI() {
+functions -M RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int 3 3
+RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0 l_angle=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( l_angle = p_angle ))
-    (( jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_90f8eea92225460e))), l_angle)), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_90f8eea92225460e))), l_angle)), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI 3 3
-RTSLayer2SelectedLogHelper__m_buildingDown_1__pO() {
+functions -M RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int 3 3
+RTSLayer2SelectedLogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
-    (( jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_7c42d2961ef3ed7a)))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_7c42d2961ef3ed7a)))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayer2SelectedLogHelper__m_buildingDown_1__pO 2 2
-RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI() {
+functions -M RTSLayer2SelectedLogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface 2 2
+RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0 l_angle=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( l_angle = p_angle ))
-    (( jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_a780161d6c65006f))), l_angle)), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_a780161d6c65006f))), l_angle)), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI 3 3
-RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI() {
+functions -M RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int 3 3
+RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0 l_angle=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( l_angle = p_angle ))
-    (( jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_e123b631865c3ff8))), l_angle)), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_e123b631865c3ff8))), l_angle)), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI 3 3
-RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO() {
+functions -M RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int 3 3
+RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
-    (( jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_125e961aade413e4)))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_125e961aade413e4)))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO 2 2
-RTSLayer2SelectedLogHelper__m_buildingRight_1__pO() {
+functions -M RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO__xPathFindingLayerInterface 2 2
+RTSLayer2SelectedLogHelper__m_buildingRight_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
-    (( jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_7e8b07062440bde4)))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(RTSLayer2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(jr_lit(jls_7e8b07062440bde4)))), this, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayer2SelectedLogHelper__m_buildingRight_1__pO 2 2
+functions -M RTSLayer2SelectedLogHelper__m_buildingRight_1__pO__xPathFindingLayerInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_087cb8274627167b=(116 114 97 99 107 84 111 58 102 105 114 101 79 114 77 111 118 101)
 typeset -ga jls_c30d9b3e2b764e39=(98 117 105 108 100 105 110 103 67 104 97 115 101)

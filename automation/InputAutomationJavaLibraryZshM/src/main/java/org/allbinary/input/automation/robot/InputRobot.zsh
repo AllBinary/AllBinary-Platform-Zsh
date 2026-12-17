@@ -100,13 +100,13 @@ InputRobot__m_getMousePoint_0() {
     (( 0 )); return
 }
 functions -M InputRobot__m_getMousePoint_0 1 1
-InputRobot__m_mouseMoveToTarget_3__pOOO() {
+InputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer() {
     local -i this=${1/#$jMIN/$jMINX} p_rectangle=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_rectangle=0 l_x=0 l_y=0 l_point=0 l_message=0
     (( l_rectangle = p_rectangle ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( l_point = PointHelper__s_getCenterPoint_1__hO(l_rectangle) ))
+    (( l_point = PointHelper__s_getCenterPoint_1__hO__xRectangle(l_rectangle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -114,18 +114,18 @@ InputRobot__m_mouseMoveToTarget_3__pOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_message = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_7a4fae4bc912db69))), jgetf_x(l_point)), jr_str(jr_lit(jls_cde30ef03a33059f))), jgetf_y(l_point)), jr_str(jr_lit(jls_7c0110c408dcb1c4))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_rectangle))) ))
+    (( l_message = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_7a4fae4bc912db69))), jgetf_x(l_point)), jr_str(jr_lit(jls_cde30ef03a33059f))), jgetf_y(l_point)), jr_str(jr_lit(jls_7c0110c408dcb1c4))), jm_toString_1__hO__xRectangle(StringUtil__s_getInstance_0(), l_rectangle))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(InputRobot__uget_logUtil(this), l_message, this, jr_str(jr_lit(jls_a4c85ba22cb2d5c1))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputRobot__uget_logUtil(this), l_message, this, jr_str(jr_lit(jls_a4c85ba22cb2d5c1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputRobot__m_mouseMoveToTarget_3__pOOO 4 4
-InputRobot__m_mouseMove_1__pO() {
+functions -M InputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer 4 4
+InputRobot__m_mouseMove_1__pO__xPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_point=0
     (( l_point = p_point ))
@@ -135,7 +135,7 @@ InputRobot__m_mouseMove_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputRobot__m_mouseMove_1__pO 2 2
+functions -M InputRobot__m_mouseMove_1__pO__xPoint 2 2
 InputRobot__m_mouseMove_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
     local -i l_x=0 l_y=0 l_message=0
@@ -149,142 +149,142 @@ InputRobot__m_mouseMove_2__pII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(InputRobot__uget_logUtil(this), l_message, this, jr_str(jr_lit(jls_2bb14462e25034fb))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputRobot__uget_logUtil(this), l_message, this, jr_str(jr_lit(jls_2bb14462e25034fb))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M InputRobot__m_mouseMove_2__pII 3 3
-InputRobot__m_mouseMoveToTarget_1__pO() {
+InputRobot__m_mouseMoveToTarget_1__pO__xRectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_rectangle=${2/#$jMIN/$jMINX}
     local -i l_rectangle=0
     (( l_rectangle = p_rectangle ))
-    (( jm_mouseMoveToTarget_3__hOII(this, l_rectangle, 0, 0) ))
+    (( jm_mouseMoveToTarget_3__hOII__xRectangle_int_int(this, l_rectangle, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputRobot__m_mouseMoveToTarget_1__pO 2 2
-InputRobot__m_createScreenCapture_1__pO() {
+functions -M InputRobot__m_mouseMoveToTarget_1__pO__xRectangle 2 2
+InputRobot__m_createScreenCapture_1__pO__xRectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_screenRect=${2/#$jMIN/$jMINX}
     local -i l_screenRect=0
     (( l_screenRect = p_screenRect ))
-    (( jm_createScreenCapture_1__hO(InputRobot__uget_robot(this), l_screenRect) )); return
+    (( jm_createScreenCapture_1__hO__xRectangle(InputRobot__uget_robot(this), l_screenRect) )); return
     (( 0 )); return
 }
-functions -M InputRobot__m_createScreenCapture_1__pO 2 2
-InputRobot__m_delay_1__pO() {
+functions -M InputRobot__m_createScreenCapture_1__pO__xRectangle 2 2
+InputRobot__m_delay_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_ms=${2/#$jMIN/$jMINX}
     local -i l_ms=0
     (( l_ms = p_ms ))
-    (( jm_delay_1__hO(InputRobot__uget_robot(this), l_ms) ))
+    (( jm_delay_1__hO__xInteger(InputRobot__uget_robot(this), l_ms) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputRobot__m_delay_1__pO 2 2
+functions -M InputRobot__m_delay_1__pO__xInteger 2 2
 InputRobot__m_getAutoDelay_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_getAutoDelay_0(InputRobot__uget_robot(this)) )); return
     (( 0 )); return
 }
 functions -M InputRobot__m_getAutoDelay_0 1 1
-InputRobot__m_getPixelColor_2__pOO() {
+InputRobot__m_getPixelColor_2__pOO__xInteger_Integer() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
     local -i l_x=0 l_y=0
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_getPixelColor_2__hOO(InputRobot__uget_robot(this), l_x, l_y) )); return
+    (( jm_getPixelColor_2__hOO__xInteger_Integer(InputRobot__uget_robot(this), l_x, l_y) )); return
     (( 0 )); return
 }
-functions -M InputRobot__m_getPixelColor_2__pOO 3 3
+functions -M InputRobot__m_getPixelColor_2__pOO__xInteger_Integer 3 3
 InputRobot__m_isAutoWaitForIdle_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_isAutoWaitForIdle_0(InputRobot__uget_robot(this)) )); return
     (( 0 )); return
 }
 functions -M InputRobot__m_isAutoWaitForIdle_0 1 1
-InputRobot__m_keyPress_1__pO() {
+InputRobot__m_keyPress_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_keycode=${2/#$jMIN/$jMINX}
     local -i l_keycode=0
     (( l_keycode = p_keycode ))
-    (( jm_keyPress_1__hO(InputRobot__uget_robot(this), l_keycode) ))
+    (( jm_keyPress_1__hO__xInteger(InputRobot__uget_robot(this), l_keycode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputRobot__m_keyPress_1__pO 2 2
-InputRobot__m_keyRelease_1__pO() {
+functions -M InputRobot__m_keyPress_1__pO__xInteger 2 2
+InputRobot__m_keyRelease_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_keycode=${2/#$jMIN/$jMINX}
     local -i l_keycode=0
     (( l_keycode = p_keycode ))
-    (( jm_keyRelease_1__hO(InputRobot__uget_robot(this), l_keycode) ))
+    (( jm_keyRelease_1__hO__xInteger(InputRobot__uget_robot(this), l_keycode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputRobot__m_keyRelease_1__pO 2 2
-InputRobot__m_mouseMove_2__pOO() {
+functions -M InputRobot__m_keyRelease_1__pO__xInteger 2 2
+InputRobot__m_mouseMove_2__pOO__xInteger_Integer() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
     local -i l_x=0 l_y=0
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_mouseMove_2__hOO(InputRobot__uget_robot(this), l_x, l_y) ))
+    (( jm_mouseMove_2__hOO__xInteger_Integer(InputRobot__uget_robot(this), l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputRobot__m_mouseMove_2__pOO 3 3
-InputRobot__m_mousePress_1__pO() {
+functions -M InputRobot__m_mouseMove_2__pOO__xInteger_Integer 3 3
+InputRobot__m_mousePress_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_buttons=${2/#$jMIN/$jMINX}
     local -i l_buttons=0
     (( l_buttons = p_buttons ))
-    (( jm_mousePress_1__hO(InputRobot__uget_robot(this), l_buttons) ))
+    (( jm_mousePress_1__hO__xInteger(InputRobot__uget_robot(this), l_buttons) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputRobot__m_mousePress_1__pO 2 2
-InputRobot__m_mouseRelease_1__pO() {
+functions -M InputRobot__m_mousePress_1__pO__xInteger 2 2
+InputRobot__m_mouseRelease_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_buttons=${2/#$jMIN/$jMINX}
     local -i l_buttons=0
     (( l_buttons = p_buttons ))
-    (( jm_mouseRelease_1__hO(InputRobot__uget_robot(this), l_buttons) ))
+    (( jm_mouseRelease_1__hO__xInteger(InputRobot__uget_robot(this), l_buttons) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputRobot__m_mouseRelease_1__pO 2 2
-InputRobot__m_mouseWheel_1__pO() {
+functions -M InputRobot__m_mouseRelease_1__pO__xInteger 2 2
+InputRobot__m_mouseWheel_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_wheelAmt=${2/#$jMIN/$jMINX}
     local -i l_wheelAmt=0
     (( l_wheelAmt = p_wheelAmt ))
-    (( jm_mouseWheel_1__hO(InputRobot__uget_robot(this), l_wheelAmt) ))
+    (( jm_mouseWheel_1__hO__xInteger(InputRobot__uget_robot(this), l_wheelAmt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputRobot__m_mouseWheel_1__pO 2 2
-InputRobot__m_setAutoDelay_1__pO() {
+functions -M InputRobot__m_mouseWheel_1__pO__xInteger 2 2
+InputRobot__m_setAutoDelay_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_ms=${2/#$jMIN/$jMINX}
     local -i l_ms=0
     (( l_ms = p_ms ))
-    (( jm_setAutoDelay_1__hO(InputRobot__uget_robot(this), l_ms) ))
+    (( jm_setAutoDelay_1__hO__xInteger(InputRobot__uget_robot(this), l_ms) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputRobot__m_setAutoDelay_1__pO 2 2
+functions -M InputRobot__m_setAutoDelay_1__pO__xInteger 2 2
 InputRobot__m_setAutoWaitForIdle_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_isOn=${2/#$jMIN/$jMINX}
     local -i l_isOn=0

@@ -51,7 +51,7 @@ ItemFactoryUnused__new_0() {
     (( this )); return
 }
 functions -M ItemFactoryUnused__new_0 0 0
-ItemFactoryUnused__s_getInstance_1__pO() {
+ItemFactoryUnused__s_getInstance_1__pO__xHashMap() {
     local -i p_hashMap=${1/#$jMIN/$jMINX}
     local -i l_hashMap=0
     (( ItemFactoryUnused__clinit() ))
@@ -59,8 +59,8 @@ ItemFactoryUnused__s_getInstance_1__pO() {
     (( Item__new_1(l_hashMap) )); return
     (( 0 )); return
 }
-functions -M ItemFactoryUnused__s_getInstance_1__pO 1 1
-ItemFactoryUnused__s_getInstance_1__pO() {
+functions -M ItemFactoryUnused__s_getInstance_1__pO__xHashMap 1 1
+ItemFactoryUnused__s_getInstance_1__pO__xHttpServletRequest() {
     local -i p_request=${1/#$jMIN/$jMINX}
     local -i l_request=0
     (( ItemFactoryUnused__clinit() ))
@@ -68,5 +68,5 @@ ItemFactoryUnused__s_getInstance_1__pO() {
     (( Item__new_1(jm_toHashMap_0(RequestParams__new_1(l_request))) )); return
     (( 0 )); return
 }
-functions -M ItemFactoryUnused__s_getInstance_1__pO 1 1
+functions -M ItemFactoryUnused__s_getInstance_1__pO__xHttpServletRequest 1 1
 

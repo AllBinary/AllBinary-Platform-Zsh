@@ -54,7 +54,7 @@ CollidableCharacterNoDamageBehavior__new_1() {
     (( this )); return
 }
 functions -M CollidableCharacterNoDamageBehavior__new_1 1 1
-CollidableCharacterNoDamageBehavior__m_collide_2__pOO() {
+CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0 l_collisionTypeFactory=0 l_collisionType=0 l_collidableDestroyableDamageableLayer=0
     (( l_ownerLayer = p_ownerLayer ))
@@ -63,13 +63,13 @@ CollidableCharacterNoDamageBehavior__m_collide_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer) ))
+    (( l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory)))) )); then
         (( l_collidableDestroyableDamageableLayer = l_ownerLayer ))
-        (( jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface) ))
+        (( jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -78,17 +78,17 @@ CollidableCharacterNoDamageBehavior__m_collide_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M CollidableCharacterNoDamageBehavior__m_collide_2__pOO 3 3
-CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO() {
+functions -M CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3 3
+CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCharacterNoDamageBehavior__uget_commonStrings(this)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(CollidableCharacterNoDamageBehavior__uget_commonStrings(this)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO 3 3
+functions -M CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3 3
 

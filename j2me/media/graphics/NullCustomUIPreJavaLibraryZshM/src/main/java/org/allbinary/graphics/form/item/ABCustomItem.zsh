@@ -68,14 +68,14 @@ ABCustomItem__new_3() {
     (( this )); return
 }
 functions -M ABCustomItem__new_3 3 3
-ABCustomItem__m_setOwner_1__pO() {
+ABCustomItem__m_setOwner_1__pO__xScreen() {
     local -i this=${1/#$jMIN/$jMINX} p_owner=${2/#$jMIN/$jMINX}
     local -i l_owner=0
     (( l_owner = p_owner ))
     (( 0 )); return
 }
-functions -M ABCustomItem__m_setOwner_1__pO 2 2
-ABCustomItem__m_paintXY_3__pOII() {
+functions -M ABCustomItem__m_setOwner_1__pO__xScreen 2 2
+ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -83,8 +83,8 @@ ABCustomItem__m_paintXY_3__pOII() {
     (( l_y = p_y ))
     (( 0 )); return
 }
-functions -M ABCustomItem__m_paintXY_3__pOII 4 4
-ABCustomItem__m_paintUnselected_3__pOII() {
+functions -M ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int 4 4
+ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -92,7 +92,7 @@ ABCustomItem__m_paintUnselected_3__pOII() {
     (( l_y = p_y ))
     (( 0 )); return
 }
-functions -M ABCustomItem__m_paintUnselected_3__pOII 4 4
+functions -M ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int 4 4
 ABCustomItem__m_isFocusable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -150,11 +150,11 @@ ABCustomItem__m_getMinimumHeight_0() {
     (( 0 )); return
 }
 functions -M ABCustomItem__m_getMinimumHeight_0 1 1
-ABCustomItem__m_preMeasurement_1__pO() {
+ABCustomItem__m_preMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M ABCustomItem__m_preMeasurement_1__pO 2 2
+functions -M ABCustomItem__m_preMeasurement_1__pO__xGraphics 2 2
 

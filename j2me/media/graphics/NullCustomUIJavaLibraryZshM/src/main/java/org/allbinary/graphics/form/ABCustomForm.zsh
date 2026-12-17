@@ -89,30 +89,30 @@ ABCustomForm__m_delete_1__pI() {
     (( 0 )); return
 }
 functions -M ABCustomForm__m_delete_1__pI 2 2
-ABCustomForm__m_append_1__pO() {
+ABCustomForm__m_append_1__pO__xABCustomItem() {
     local -i this=${1/#$jMIN/$jMINX} p_item=${2/#$jMIN/$jMINX}
     local -i l_item=0
     (( l_item = p_item ))
     (( ((-1)) )); return
     (( 0 )); return
 }
-functions -M ABCustomForm__m_append_1__pO 2 2
-ABCustomForm__m_insert_2__pIO() {
+functions -M ABCustomForm__m_append_1__pO__xABCustomItem 2 2
+ABCustomForm__m_insert_2__pIO__xint_ABCustomItem() {
     local -i this=${1/#$jMIN/$jMINX} p_itemNum=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX}
     local -i l_itemNum=0 l_item=0
     (( l_itemNum = p_itemNum ))
     (( l_item = p_item ))
     (( 0 )); return
 }
-functions -M ABCustomForm__m_insert_2__pIO 3 3
-ABCustomForm__m_set_2__pIO() {
+functions -M ABCustomForm__m_insert_2__pIO__xint_ABCustomItem 3 3
+ABCustomForm__m_set_2__pIO__xint_ABCustomItem() {
     local -i this=${1/#$jMIN/$jMINX} p_itemNum=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX}
     local -i l_itemNum=0 l_item=0
     (( l_itemNum = p_itemNum ))
     (( l_item = p_item ))
     (( 0 )); return
 }
-functions -M ABCustomForm__m_set_2__pIO 3 3
+functions -M ABCustomForm__m_set_2__pIO__xint_ABCustomItem 3 3
 ABCustomForm__m_get_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_itemNum=${2/#$jMIN/$jMINX}
     local -i l_itemNum=0
@@ -130,13 +130,13 @@ ABCustomForm__m_getWidth_0() {
     (( 0 )); return
 }
 functions -M ABCustomForm__m_getWidth_0 1 1
-ABCustomForm__m_paint_1__pO() {
+ABCustomForm__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M ABCustomForm__m_paint_1__pO 2 2
+functions -M ABCustomForm__m_paint_1__pO__xGraphics 2 2
 ABCustomForm__m_getTitle_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return

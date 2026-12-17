@@ -70,7 +70,7 @@ ComparisonImageInputOutput__new_0() {
     (( this )); return
 }
 functions -M ComparisonImageInputOutput__new_0 0 0
-ComparisonImageInputOutput__m_save_1__pO() {
+ComparisonImageInputOutput__m_save_1__pO__xLong() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0 l_commonStrings=0 l_imageComparisonResultFrameCacheable=0 l_imageComparisonResult=0
     (( l_frame = p_frame ))
@@ -79,7 +79,7 @@ ComparisonImageInputOutput__m_save_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jb((l_frame > 0))) )); then
-        (( l_imageComparisonResultFrameCacheable = jm_get_1__hO((ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame) ))
+        (( l_imageComparisonResultFrameCacheable = jm_get_1__hO__xLong((ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -88,26 +88,26 @@ ComparisonImageInputOutput__m_save_1__pO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_save_2__hOU(this, l_imageComparisonResult, jm_getFrame_0(l_imageComparisonResultFrameCacheable)) ))
+            (( jm_save_2__hOU__xImageComparisonResult_0(this, l_imageComparisonResult, jm_getFrame_0(l_imageComparisonResultFrameCacheable)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         else
-            (( jm_putF_3__hSOS(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3dba5c0205876872)), jr_strOf(l_frame)), this, jgetf_SAVE(l_commonStrings)) ))
+            (( jm_putF_3__hSOS__xString_0_String(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3dba5c0205876872)), jr_strOf(l_frame)), this, jgetf_SAVE(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
     else
-        (( jm_putF_3__hSOS(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c0a45b52d6ae7733)), jr_strOf(l_frame)), this, jgetf_SAVE(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c0a45b52d6ae7733)), jr_strOf(l_frame)), this, jgetf_SAVE(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M ComparisonImageInputOutput__m_save_1__pO 2 2
-ComparisonImageInputOutput__m_save_2__pOO() {
+functions -M ComparisonImageInputOutput__m_save_1__pO__xLong 2 2
+ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long() {
     local -i this=${1/#$jMIN/$jMINX} p_imageComparisonResult=${2/#$jMIN/$jMINX} p_frame=${3/#$jMIN/$jMINX}
     local -i l_imageComparisonResult=0 l_frame=0 l_commonStrings=0 l_filePathStringBuffer=0 l_filePathStringBuffer1=0 l_filePath1=0 l_filePathStringBuffer2=0 l_filePath2=0 l_bufferedImageCacheables=0 l_bufferedImageArray=0 l_imagePersistanceUtil=0
     (( l_imageComparisonResult = p_imageComparisonResult ))
@@ -172,15 +172,15 @@ ComparisonImageInputOutput__m_save_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_bufferedImageCacheables = ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO(l_imageComparisonResult) ))
+    (( l_bufferedImageCacheables = ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO__xImageComparisonResult(l_imageComparisonResult) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_287a6874b0c6a7d4)), l_filePath1), this, jgetf_SAVE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_287a6874b0c6a7d4)), l_filePath1), this, jgetf_SAVE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7186147dfa0ec89d)), l_filePath2), this, jgetf_SAVE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7186147dfa0ec89d)), l_filePath2), this, jgetf_SAVE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -200,17 +200,17 @@ ComparisonImageInputOutput__m_save_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, l_filePath1, jr_aget(l_bufferedImageArray, 0)) ))
+    (( jm_saveWithImageIO_2__hSO__xString_0(l_imagePersistanceUtil, l_filePath1, jr_aget(l_bufferedImageArray, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, l_filePath2, jr_aget(l_bufferedImageArray, 1)) ))
+    (( jm_saveWithImageIO_2__hSO__xString_0(l_imagePersistanceUtil, l_filePath2, jr_aget(l_bufferedImageArray, 1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ComparisonImageInputOutput__m_save_2__pOO 3 3
+functions -M ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_7174b3a5dd4abb22=(95 67 104 97 110 103 101 100 95)
 typeset -ga jls_3dba5c0205876872=(67 111 109 112 97 114 105 115 111 110 32 82 101 115 117 108 116 115 32 78 111 116 32 65 118 97 105 108 97 98 108 101 32 102 111 114 32 79 117 116 112 117 116 58 32)

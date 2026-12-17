@@ -60,7 +60,7 @@ LockablePaintable__new_1() {
     (( this )); return
 }
 functions -M LockablePaintable__new_1 1 1
-LockablePaintable__m_paint_4__pOIII() {
+LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_currentIndex=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_currentIndex=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -68,14 +68,14 @@ LockablePaintable__m_paint_4__pOIII() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     if (( jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jb((l_currentIndex >= jm_getLockedIndex_0(this))))))) )); then
-        (( jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y) ))
+        (( jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, l_x, l_y) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M LockablePaintable__m_paint_4__pOIII 5 5
+functions -M LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int 5 5
 LockablePaintable__m_getLockedIndex_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( LockablePaintable__uget_lockedIndex(this) )); return

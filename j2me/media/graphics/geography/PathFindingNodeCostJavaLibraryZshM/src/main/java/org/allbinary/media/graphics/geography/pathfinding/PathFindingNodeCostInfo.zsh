@@ -110,7 +110,7 @@ PathFindingNodeCostInfo__m_addCostFromStart_1__pL() {
     (( 0 )); return
 }
 functions -M PathFindingNodeCostInfo__m_addCostFromStart_1__pL 2 2
-PathFindingNodeCostInfo__m_compareTo_1__pO() {
+PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingNodeCostInfo=${2/#$jMIN/$jMINX}
     local -i l_pathFindingNodeCostInfo=0
     (( l_pathFindingNodeCostInfo = p_pathFindingNodeCostInfo ))
@@ -122,7 +122,7 @@ PathFindingNodeCostInfo__m_compareTo_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M PathFindingNodeCostInfo__m_compareTo_1__pO 2 2
+functions -M PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo 2 2
 PathFindingNodeCostInfo__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0

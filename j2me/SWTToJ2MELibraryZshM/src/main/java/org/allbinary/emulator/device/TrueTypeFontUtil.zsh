@@ -92,7 +92,7 @@ TrueTypeFontUtil__new_0() {
     (( this )); return
 }
 functions -M TrueTypeFontUtil__new_0 0 0
-TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO() {
+TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_filename=${3/#$jMIN/$jMINX} p_cellSize=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_filename=0 l_cellSize=0 l_basicColor=0 l_canvasStrings=0 l_openGLCapabilities=0 l_FONT_ATLAS_1024=0 l_image=0 l_FONT_ATLAS_512=0 l_e=0 l_commonStrings=0
     (( l_gl = p_gl ))
@@ -119,7 +119,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image)) ))
+                (( TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -133,7 +133,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image)) ))
+                (( TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -147,7 +147,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image)) ))
+                (( TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -165,7 +165,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_EXCEPTION(l_commonStrings), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jgetf_EXCEPTION(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -179,11 +179,11 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO() {
     fi
     (( 0 )); return
 }
-functions -M TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO 5 5
+functions -M TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor 5 5
 TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_image=0 l_imageLoader=0 l_width=0 l_height=0 l_pixels=0 l_imageData=0 l_index=0 jfirst_N81788=0 l_row=0 jfirst_N81903=0
-    (( l_image = jm_getFontBitmap_3__hNUU(this, 0, TrueTypeFontUtil__uget_cellSize(this), jgetf_WHITE(BasicColorFactory__s_getInstance_0())) ))
+    local -i l_image=0 l_imageLoader=0 l_width=0 l_height=0 l_pixels=0 l_imageData=0 l_index=0 jfirst_N81920=0 l_row=0 jfirst_N82035=0
+    (( l_image = jm_getFontBitmap_3__hNUU__x0_INT_0(this, 0, TrueTypeFontUtil__uget_cellSize(this), jgetf_WHITE(BasicColorFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -203,7 +203,7 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getRGB_7__hAIIIIII(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height) ))
+    (( jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -212,12 +212,12 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N81788 = 1 ))
+    (( jfirst_N81920 = 1 ))
     while true; do
-        if (( (!jfirst_N81788) )); then
+        if (( (!jfirst_N81920) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N81788 = 0 ))
+        (( jfirst_N81920 = 0 ))
         if (( (!jt(jb((l_index < jr_alen(l_pixels))))) )); then
             break
         fi
@@ -230,16 +230,16 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
         (( 0 )); return
     fi
     (( l_row = 0 ))
-    (( jfirst_N81903 = 1 ))
+    (( jfirst_N82035 = 1 ))
     while true; do
-        if (( (!jfirst_N81903) )); then
+        if (( (!jfirst_N82035) )); then
             (( l_row = ji((l_row + 1)) ))
         fi
-        (( jfirst_N81903 = 0 ))
+        (( jfirst_N82035 = 0 ))
         if (( (!jt(jb((l_row < l_height)))) )); then
             break
         fi
-        (( jm_setPixels_5__hIIIAI(l_imageData, 0, l_row, l_width, l_pixels, ji((l_row * l_width))) ))
+        (( jm_setPixels_5__hIIIAI__xint_int_int_intA_int(l_imageData, 0, l_row, l_width, l_pixels, ji((l_row * l_width))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -262,9 +262,9 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
     (( 0 )); return
 }
 functions -M TrueTypeFontUtil__m_saveFontAtlasAsFile_0 1 1
-TrueTypeFontUtil__m_getFontBitmap_3__pSIO() {
+TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_filename=${2/#$jMIN/$jMINX} p_cellSize=${3/#$jMIN/$jMINX} p_basicColor=${4/#$jMIN/$jMINX}
-    local -i l_filename=0 l_cellSize=0 l_basicColor=0 l_cellsPerRow2=0 l_cellsPerRow3=0 l_cellsPerRow4=0 l_cellsPerRow5=0 l_cellsPerRow6=0 l_cellsPerRow7=0 l_image=0 l_graphics=0 l_biggestHeight=0 l_bounds=0 l_x=0 l_y=0 l_index=0 jfirst_N82923=0
+    local -i l_filename=0 l_cellSize=0 l_basicColor=0 l_cellsPerRow2=0 l_cellsPerRow3=0 l_cellsPerRow4=0 l_cellsPerRow5=0 l_cellsPerRow6=0 l_cellsPerRow7=0 l_image=0 l_graphics=0 l_biggestHeight=0 l_bounds=0 l_x=0 l_y=0 l_index=0 jfirst_N83055=0
     (( l_filename = p_filename ))
     (( l_cellSize = p_cellSize ))
     (( l_basicColor = p_basicColor ))
@@ -294,12 +294,12 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO() {
     (( l_x = 0 ))
     (( l_y = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N82923 = 1 ))
+    (( jfirst_N83055 = 1 ))
     while true; do
-        if (( (!jfirst_N82923) )); then
+        if (( (!jfirst_N83055) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N82923 = 0 ))
+        (( jfirst_N83055 = 0 ))
         if (( (!jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) )); then
             break
         fi
@@ -347,7 +347,7 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO() {
         fi
         (( l_y = ji((l_y + l_cellSize)) ))
         (( l_y = ji((l_y - (jishr(l_cellSize, 2)))) ))
-        (( jm_drawChar_4__hUIII(l_graphics, jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0), l_x, l_y, 0) ))
+        (( jm_drawChar_4__hUIII__x0_int_int_int(l_graphics, jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0), l_x, l_y, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -358,10 +358,10 @@ TrueTypeFontUtil__m_getFontBitmap_3__pSIO() {
     (( l_image )); return
     (( 0 )); return
 }
-functions -M TrueTypeFontUtil__m_getFontBitmap_3__pSIO 4 4
+functions -M TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor 4 4
 TrueTypeFontUtil__m_getFontWidths_2__pSI() {
     local -i this=${1/#$jMIN/$jMINX} p_filename=${2/#$jMIN/$jMINX} p_fontSize=${3/#$jMIN/$jMINX}
-    local -i l_filename=0 l_fontSize=0 l_commonStrings=0 l_index=0 jfirst_N84071=0 l_shortPatternIndex=0 l_w=0
+    local -i l_filename=0 l_fontSize=0 l_commonStrings=0 l_index=0 jfirst_N84203=0 l_shortPatternIndex=0 l_w=0
     (( l_filename = p_filename ))
     (( l_fontSize = p_fontSize ))
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
@@ -369,12 +369,12 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N84071 = 1 ))
+    (( jfirst_N84203 = 1 ))
     while true; do
-        if (( (!jfirst_N84071) )); then
+        if (( (!jfirst_N84203) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N84071 = 0 ))
+        (( jfirst_N84203 = 0 ))
         if (( (!jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) )); then
             break
         fi

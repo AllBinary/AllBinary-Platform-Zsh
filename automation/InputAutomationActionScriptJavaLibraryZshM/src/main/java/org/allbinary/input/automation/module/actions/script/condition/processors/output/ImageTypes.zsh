@@ -58,7 +58,7 @@ ImageTypes__new_0() {
 functions -M ImageTypes__new_0 0 0
 ImageTypes__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N68504=0 l_childNode=0 l_nextImageTypeString=0
+    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N69802=0 l_childNode=0 l_nextImageTypeString=0
     (( l_node = p_node ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -70,12 +70,12 @@ ImageTypes__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68504 = 1 ))
+    (( jfirst_N69802 = 1 ))
     while true; do
-        if (( (!jfirst_N68504) )); then
+        if (( (!jfirst_N69802) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68504 = 0 ))
+        (( jfirst_N69802 = 0 ))
         if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
             break
         fi
@@ -84,7 +84,7 @@ ImageTypes__init_1() {
             break
         fi
         if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPE()) == 0))) )); then
-            (( l_nextImageTypeString = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+            (( l_nextImageTypeString = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -119,7 +119,7 @@ ImageTypes__new_1() {
 functions -M ImageTypes__new_1 1 1
 ImageTypes__s_valueOf_1__pA() {
     local -i p_anyType=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_imageTypes=0 l_index=0 jfirst_N68932=0 l_imageType=0
+    local -i l_anyType=0 l_imageTypes=0 l_index=0 jfirst_N70230=0 l_imageType=0
     (( ImageTypes__clinit() ))
     (( l_anyType = p_anyType ))
     (( l_imageTypes = ImageTypes__new_0() ))
@@ -127,20 +127,20 @@ ImageTypes__s_valueOf_1__pA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68932 = 1 ))
+    (( jfirst_N70230 = 1 ))
     while true; do
-        if (( (!jfirst_N68932) )); then
+        if (( (!jfirst_N70230) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68932 = 0 ))
+        (( jfirst_N70230 = 0 ))
         if (( (!jt(jb((l_index < jr_alen(l_anyType))))) )); then
             break
         fi
-        (( l_imageType = InputImageType__s_getInstance_1__hO(jr_aget(l_anyType, l_index)) ))
+        (( l_imageType = InputImageType__s_getInstance_1__hO__xString(jr_aget(l_anyType, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(jm_getVector_0(l_imageTypes), l_imageType) ))
+        (( jm_add_1__hO__xInputImageType(jm_getVector_0(l_imageTypes), l_imageType) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -158,9 +158,9 @@ ImageTypes__m_getVector_0() {
     (( 0 )); return
 }
 functions -M ImageTypes__m_getVector_0 1 1
-ImageTypes__m_toXmlNode_1__pO() {
+ImageTypes__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_newNode=0 l_size=0 l_index=0 jfirst_N69369=0 l_imageType=0
+    local -i l_document=0 l_newNode=0 l_size=0 l_index=0 jfirst_N70667=0 l_imageType=0
     (( l_document = p_document ))
     (( l_newNode = jm_createElement_1__hS(l_document, ImageActionScriptOutputData__sget_TYPES()) ))
     if (( (jexc != 0) )); then
@@ -171,12 +171,12 @@ ImageTypes__m_toXmlNode_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69369 = 1 ))
+    (( jfirst_N70667 = 1 ))
     while true; do
-        if (( (!jfirst_N69369) )); then
+        if (( (!jfirst_N70667) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69369 = 0 ))
+        (( jfirst_N70667 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -184,7 +184,7 @@ ImageTypes__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createTextNode_3__hOSS(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType))) ))
+        (( jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -195,10 +195,10 @@ ImageTypes__m_toXmlNode_1__pO() {
     (( l_newNode )); return
     (( 0 )); return
 }
-functions -M ImageTypes__m_toXmlNode_1__pO 2 2
+functions -M ImageTypes__m_toXmlNode_1__pO__xDocument 2 2
 ImageTypes__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_size=0 l_index=0 jfirst_N69789=0 l_imageType=0
+    local -i l_stringBuffer=0 l_size=0 l_index=0 jfirst_N71087=0 l_imageType=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -212,12 +212,12 @@ ImageTypes__m_toString_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69789 = 1 ))
+    (( jfirst_N71087 = 1 ))
     while true; do
-        if (( (!jfirst_N69789) )); then
+        if (( (!jfirst_N71087) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69789 = 0 ))
+        (( jfirst_N71087 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

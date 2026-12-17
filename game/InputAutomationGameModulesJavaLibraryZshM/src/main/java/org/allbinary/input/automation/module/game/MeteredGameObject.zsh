@@ -63,19 +63,19 @@ MeteredGameObject__init_4() {
         (( 0 )); return
     fi
     (( MeteredGameObject__initFields(this) ))
-    (( jm_setRatios_1__hA(this, jr_newArray(jr_alen(l_bufferedImage))) ))
+    (( jm_setRatios_1__hA__xDoubleA(this, jr_newArray(jr_alen(l_bufferedImage))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMinX_1__hO(this, l_minX) ))
+    (( jm_setMinX_1__hO__xInteger(this, l_minX) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMaxX_1__hO(this, l_maxX) ))
+    (( jm_setMaxX_1__hO__xInteger(this, l_maxX) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setY_1__hO(this, l_y) ))
+    (( jm_setY_1__hO__xInteger(this, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -247,70 +247,70 @@ MeteredGameObject__m_toString_0() {
     (( 0 )); return
 }
 functions -M MeteredGameObject__m_toString_0 1 1
-MeteredGameObject__m_setRatios_1__pA() {
+MeteredGameObject__m_setRatios_1__pA__xDoubleA() {
     local -i this=${1/#$jMIN/$jMINX} p_ratios=${2/#$jMIN/$jMINX}
     local -i l_ratios=0
     (( l_ratios = p_ratios ))
     (( MeteredGameObject__uset_ratios(this, l_ratios) ))
     (( 0 )); return
 }
-functions -M MeteredGameObject__m_setRatios_1__pA 2 2
+functions -M MeteredGameObject__m_setRatios_1__pA__xDoubleA 2 2
 MeteredGameObject__m_getMinX_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MeteredGameObject__uget_minX(this) )); return
     (( 0 )); return
 }
 functions -M MeteredGameObject__m_getMinX_0 1 1
-MeteredGameObject__m_setMinX_1__pO() {
+MeteredGameObject__m_setMinX_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_minX=${2/#$jMIN/$jMINX}
     local -i l_minX=0
     (( l_minX = p_minX ))
     (( MeteredGameObject__uset_minX(this, l_minX) ))
     (( 0 )); return
 }
-functions -M MeteredGameObject__m_setMinX_1__pO 2 2
+functions -M MeteredGameObject__m_setMinX_1__pO__xInteger 2 2
 MeteredGameObject__m_getMaxX_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MeteredGameObject__uget_maxX(this) )); return
     (( 0 )); return
 }
 functions -M MeteredGameObject__m_getMaxX_0 1 1
-MeteredGameObject__m_setMaxX_1__pO() {
+MeteredGameObject__m_setMaxX_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_maxX=${2/#$jMIN/$jMINX}
     local -i l_maxX=0
     (( l_maxX = p_maxX ))
     (( MeteredGameObject__uset_maxX(this, l_maxX) ))
     (( 0 )); return
 }
-functions -M MeteredGameObject__m_setMaxX_1__pO 2 2
+functions -M MeteredGameObject__m_setMaxX_1__pO__xInteger 2 2
 MeteredGameObject__m_getY_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MeteredGameObject__uget_y(this) )); return
     (( 0 )); return
 }
 functions -M MeteredGameObject__m_getY_0 1 1
-MeteredGameObject__m_setY_1__pO() {
+MeteredGameObject__m_setY_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_y=${2/#$jMIN/$jMINX}
     local -i l_y=0
     (( l_y = p_y ))
     (( MeteredGameObject__uset_y(this, l_y) ))
     (( 0 )); return
 }
-functions -M MeteredGameObject__m_setY_1__pO 2 2
+functions -M MeteredGameObject__m_setY_1__pO__xInteger 2 2
 MeteredGameObject__m_getSize_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MeteredGameObject__uget_size(this) )); return
     (( 0 )); return
 }
 functions -M MeteredGameObject__m_getSize_0 1 1
-MeteredGameObject__m_setSize_1__pO() {
+MeteredGameObject__m_setSize_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_size=${2/#$jMIN/$jMINX}
     local -i l_size=0
     (( l_size = p_size ))
     (( MeteredGameObject__uset_size(this, l_size) ))
     (( 0 )); return
 }
-functions -M MeteredGameObject__m_setSize_1__pO 2 2
+functions -M MeteredGameObject__m_setSize_1__pO__xInteger 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_4f79fd60fcf910c2=(82 97 116 105 111 115 58 32)
 typeset -ga jls_e19e8b73d9c9b580=(105 115 71 111 111 100 58 32)

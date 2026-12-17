@@ -50,13 +50,13 @@ BasicRandomAIFactory__new_0() {
     (( this )); return
 }
 functions -M BasicRandomAIFactory__new_0 0 0
-BasicRandomAIFactory__m_getInstance_3__pOOO() {
+BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_ownerLayerInterface=${3/#$jMIN/$jMINX} p_gameInput=${4/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_ownerLayerInterface=0 l_gameInput=0 l_visitor=0 l_inputProbability=0
     (( l_hashtable = p_hashtable ))
     (( l_ownerLayerInterface = p_ownerLayerInterface ))
     (( l_gameInput = p_gameInput ))
-    (( l_visitor = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR()) ))
+    (( l_visitor = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -66,14 +66,14 @@ BasicRandomAIFactory__m_getInstance_3__pOOO() {
             (( 0 )); return
         fi
     fi
-    (( l_inputProbability = jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY()) ))
+    (( l_inputProbability = jm_get_1__hO__xAny(l_hashtable, InputProbability__sget_INPUT_PROBABILITY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( BasicRandomAI__new_4(l_ownerLayerInterface, l_gameInput, l_inputProbability, l_visitor) )); return
     (( 0 )); return
 }
-functions -M BasicRandomAIFactory__m_getInstance_3__pOOO 4 4
+functions -M BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_08b14a310e209c91=(78 111 32 86 105 115 105 116 111 114 32 80 114 111 118 105 100 101 100)
 

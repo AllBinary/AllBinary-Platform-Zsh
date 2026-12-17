@@ -102,16 +102,16 @@ InGameFeatureChoiceGroups__m_get_0() {
     (( 0 )); return
 }
 functions -M InGameFeatureChoiceGroups__m_get_0 1 1
-InGameFeatureChoiceGroups__m_add_2__pSO() {
+InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX} p_list=${3/#$jMIN/$jMINX}
     local -i l_name=0 l_list=0
     (( l_name = p_name ))
     (( l_list = p_list ))
-    (( jm_put_2__hSO(InGameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list) ))
+    (( jm_put_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InGameFeatureChoiceGroups__m_add_2__pSO 3 3
+functions -M InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList 3 3
 

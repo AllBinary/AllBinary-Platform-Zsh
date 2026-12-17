@@ -88,7 +88,7 @@ BasicTextEmailTag__m_send_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_anyType = jm_getInstance_2__hOU(BasicTextEmailHelperFactory__new_0(), l_propertiesHashMap, BasicTextEmailTag__uget_pageContext(this)) ))
+        (( l_anyType = jm_getInstance_2__hOU__xHashMap_0(BasicTextEmailHelperFactory__new_0(), l_propertiesHashMap, BasicTextEmailTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -96,7 +96,7 @@ BasicTextEmailTag__m_send_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -108,7 +108,7 @@ BasicTextEmailTag__m_send_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_cfc249561f698a20)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicTextEmailTag__uget_logUtil(this), jgetf_EXCEPTION(BasicTextEmailTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_88c14458169ee8ff)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicTextEmailTag__uget_logUtil(this), jgetf_EXCEPTION(BasicTextEmailTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_88c14458169ee8ff)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

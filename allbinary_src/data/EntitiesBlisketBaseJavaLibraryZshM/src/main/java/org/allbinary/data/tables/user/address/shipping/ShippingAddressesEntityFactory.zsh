@@ -92,7 +92,7 @@ ShippingAddressesEntityFactory__m_getInstance_1__pS() {
             (( 0 )); return
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ShippingAddressesEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2cdbdbba464db8f4)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ShippingAddressesEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2cdbdbba464db8f4)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

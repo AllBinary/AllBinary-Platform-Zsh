@@ -50,25 +50,25 @@ Paintable__new_0() {
     (( this )); return
 }
 functions -M Paintable__new_0 0 0
-Paintable__m_setBasicColorP_1__pO() {
+Paintable__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
     (( 0 )); return
 }
-functions -M Paintable__m_setBasicColorP_1__pO 2 2
-Paintable__m_paint_1__pO() {
+functions -M Paintable__m_setBasicColorP_1__pO__xBasicColor 2 2
+Paintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M Paintable__m_paint_1__pO 2 2
-Paintable__m_paintThreed_1__pO() {
+functions -M Paintable__m_paint_1__pO__xGraphics 2 2
+Paintable__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M Paintable__m_paintThreed_1__pO 2 2
+functions -M Paintable__m_paintThreed_1__pO__xGraphics 2 2
 

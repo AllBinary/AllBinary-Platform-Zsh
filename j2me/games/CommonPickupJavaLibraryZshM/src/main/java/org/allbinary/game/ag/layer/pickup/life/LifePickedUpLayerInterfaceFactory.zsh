@@ -60,7 +60,7 @@ LifePickedUpLayerInterfaceFactory__s_init_0() {
 functions -M LifePickedUpLayerInterfaceFactory__s_init_0 0 0
 LifePickedUpLayerInterfaceFactory__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( PickedUpLayerInterfaceFactory__init_3(this, jgetf_LIFE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0)) ))
+    (( PickedUpLayerInterfaceFactory__init_3(this, jgetf_LIFE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII__x0_int_int(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LifeResources__s_getInstance_0())), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,15 +91,15 @@ LifePickedUpLayerInterfaceFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M LifePickedUpLayerInterfaceFactory__s_getInstance_0 0 0
-LifePickedUpLayerInterfaceFactory__m_process_1__pO() {
+LifePickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
-    (( jm_visit_1__hO(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface) ))
+    (( jm_visit_1__hO__xAllBinaryLayer(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LifePickedUpLayerInterfaceFactory__m_process_1__pO 2 2
+functions -M LifePickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer 2 2
 

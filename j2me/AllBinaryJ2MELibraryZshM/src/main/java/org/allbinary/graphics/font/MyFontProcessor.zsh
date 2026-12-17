@@ -79,7 +79,7 @@ MyFontProcessor__s_defaultStringWidth_2__pOI() {
     (( MyFontProcessor__clinit() ))
     (( l_font = p_font ))
     (( l_size = p_size ))
-    (( ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size)) )); return
+    (( ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * l_size)) )); return
     (( 0 )); return
 }
 functions -M MyFontProcessor__s_defaultStringWidth_2__pOI 2 2
@@ -89,11 +89,11 @@ MyFontProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M MyFontProcessor__s_getInstance_0 0 0
-MyFontProcessor__m_process_1__pO() {
+MyFontProcessor__m_process_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M MyFontProcessor__m_process_1__pO 2 2
+functions -M MyFontProcessor__m_process_1__pO__xGraphics 2 2
 

@@ -104,29 +104,29 @@ FileUtil__new_0() {
     (( this )); return
 }
 functions -M FileUtil__new_0 0 0
-FileUtil__m_write_2__pOO() {
+FileUtil__m_write_2__pOO__xInputStream_AbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_file=${3/#$jMIN/$jMINX}
     local -i l_inputStream=0 l_file=0 l_dataOutputStream=0
     (( l_inputStream = p_inputStream ))
     (( l_file = p_file ))
-    (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file) ))
+    (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_write_2__hOO(this, l_inputStream, l_dataOutputStream) ))
+    (( jm_write_2__hOO__xInputStream_AbDataOutputStream(this, l_inputStream, l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_write_2__pOO 3 3
-FileUtil__m_write_2__pOO() {
+functions -M FileUtil__m_write_2__pOO__xInputStream_AbFile 3 3
+FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_dataOutputStream=${3/#$jMIN/$jMINX}
-    local -i l_inputStream=0 l_dataOutputStream=0 jsave_N73292=0
+    local -i l_inputStream=0 l_dataOutputStream=0 jsave_N73412=0
     (( l_inputStream = p_inputStream ))
     (( l_dataOutputStream = p_dataOutputStream ))
     while true; do
-        (( l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384)) ))
+        (( l_dataOutputStream = jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -136,29 +136,29 @@ FileUtil__m_write_2__pOO() {
         fi
         break
     done
-    (( jsave_N73292 = jexc ))
+    (( jsave_N73412 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N73292 ))
+        (( jexc = jsave_N73412 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_write_2__pOO 3 3
-FileUtil__m_write_3__pOOA() {
+functions -M FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream 3 3
+FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_dataOutputStream=${3/#$jMIN/$jMINX} p_buffer=${4/#$jMIN/$jMINX}
-    local -i l_inputStream=0 l_dataOutputStream=0 l_buffer=0 jsave_N73533=0
+    local -i l_inputStream=0 l_dataOutputStream=0 l_buffer=0 jsave_N73653=0
     (( l_inputStream = p_inputStream ))
     (( l_dataOutputStream = p_dataOutputStream ))
     (( l_buffer = p_buffer ))
     while true; do
-        (( l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer) ))
+        (( l_dataOutputStream = jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -168,28 +168,28 @@ FileUtil__m_write_3__pOOA() {
         fi
         break
     done
-    (( jsave_N73533 = jexc ))
+    (( jsave_N73653 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N73533 ))
+        (( jexc = jsave_N73653 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_write_3__pOOA 4 4
-FileUtil__m_copy_2__pOO() {
+functions -M FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA 4 4
+FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_dataInputStream=${2/#$jMIN/$jMINX} p_dataOutputStream=${3/#$jMIN/$jMINX}
-    local -i l_dataInputStream=0 l_dataOutputStream=0 jsave_N73781=0
+    local -i l_dataInputStream=0 l_dataOutputStream=0 jsave_N73901=0
     (( l_dataInputStream = p_dataInputStream ))
     (( l_dataOutputStream = p_dataOutputStream ))
     while true; do
-        (( l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384)) ))
+        (( l_dataOutputStream = jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -199,26 +199,26 @@ FileUtil__m_copy_2__pOO() {
         fi
         break
     done
-    (( jsave_N73781 = jexc ))
+    (( jsave_N73901 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataInputStream) ))
+    (( jm_close_1__hO__xAbFileInputStream(StreamUtil__s_getInstance_0(), l_dataInputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N73781 ))
+        (( jexc = jsave_N73901 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_copy_2__pOO 3 3
-FileUtil__m_fixPath_4__pOOOS() {
+functions -M FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream 3 3
+FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_path=${3/#$jMIN/$jMINX} p_realPath=${4/#$jMIN/$jMINX} p_cloud=${5/#$jMIN/$jMINX}
     local -i l_file=0 l_path=0 l_realPath=0 l_cloud=0 l_beginIndex=0 l_endIndex=0 l_fixedPathString=0 l_fixedPath=0 l_string=0 l_outPath=0
     (( l_file = p_file ))
@@ -241,7 +241,7 @@ FileUtil__m_fixPath_4__pOOOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_create_1__hO(FileUtil__uget_directory(this), l_fixedPath) ))
+    (( jm_create_1__hO__xAbPath(FileUtil__uget_directory(this), l_fixedPath) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -250,7 +250,7 @@ FileUtil__m_fixPath_4__pOOOS() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) )); then
-        (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), l_string, this, jr_str(jr_lit(jls_c8a563161bf26a53))) ))
+        (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), l_string, this, jr_str(jr_lit(jls_c8a563161bf26a53))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -262,22 +262,22 @@ FileUtil__m_fixPath_4__pOOOS() {
     (( l_outPath )); return
     (( 0 )); return
 }
-functions -M FileUtil__m_fixPath_4__pOOOS 5 5
-FileUtil__m_copyToCloud_4__pOOOS() {
+functions -M FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String 5 5
+FileUtil__m_copyToCloud_4__pOOOS__xAbFile_AbPath_AbPath_String() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_path=${3/#$jMIN/$jMINX} p_realPath=${4/#$jMIN/$jMINX} p_cloud=${5/#$jMIN/$jMINX}
     local -i l_file=0 l_path=0 l_realPath=0 l_cloud=0
     (( l_file = p_file ))
     (( l_path = p_path ))
     (( l_realPath = p_realPath ))
     (( l_cloud = p_cloud ))
-    (( jm_copyToCloud_6__hOOOSZZ(this, l_file, l_path, l_realPath, l_cloud, 0, 0) ))
+    (( jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(this, l_file, l_path, l_realPath, l_cloud, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_copyToCloud_4__pOOOS 5 5
-FileUtil__m_copyToCloud_6__pOOOSZZ() {
+functions -M FileUtil__m_copyToCloud_4__pOOOS__xAbFile_AbPath_AbPath_String 5 5
+FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_path=${3/#$jMIN/$jMINX} p_realPath=${4/#$jMIN/$jMINX} p_cloud=${5/#$jMIN/$jMINX} p_overwriteNewer=${6/#$jMIN/$jMINX} p_overwriteAll=${7/#$jMIN/$jMINX}
     local -i l_file=0 l_path=0 l_realPath=0 l_cloud=0 l_overwriteNewer=0 l_overwriteAll=0 l_outPath=0 l_outFile=0 l_stringBuffer=0 l_dataOutputStream=0 l_fileInputStream=0 l_e=0
     (( l_file = p_file ))
@@ -287,15 +287,15 @@ FileUtil__m_copyToCloud_6__pOOOSZZ() {
     (( l_overwriteNewer = p_overwriteNewer ))
     (( l_overwriteAll = p_overwriteAll ))
     while true; do
-        (( l_outPath = jm_fixPath_4__hOOOS(this, l_file, l_path, l_realPath, l_cloud) ))
+        (( l_outPath = jm_fixPath_4__hOOOS__xAbFile_AbPath_AbPath_String(this, l_file, l_path, l_realPath, l_cloud) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_outFile = AbFile__s_createAbFileFromAbPath_1__hO(l_outPath) ))
+        (( l_outFile = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_outPath) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_copyPrepare_4__hOOZZ(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll))) )); then
+        if (( jt(jnot(jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll))) )); then
             (( 0 )); return
         else
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) )); then
@@ -323,13 +323,13 @@ FileUtil__m_copyToCloud_6__pOOOSZZ() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d))) ))
+                (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
         fi
-        (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_outFile) ))
+        (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_outFile) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -337,7 +337,7 @@ FileUtil__m_copyToCloud_6__pOOOSZZ() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_copy_2__hOO(this, l_fileInputStream, l_dataOutputStream) ))
+        (( jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this, l_fileInputStream, l_dataOutputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -363,7 +363,7 @@ FileUtil__m_copyToCloud_6__pOOOSZZ() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -378,20 +378,20 @@ FileUtil__m_copyToCloud_6__pOOOSZZ() {
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_copyToCloud_6__pOOOSZZ 7 7
-FileUtil__m_copyToCloud_2__pOO() {
+functions -M FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean 7 7
+FileUtil__m_copyToCloud_2__pOO__xAbFile_AbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_outFile=${3/#$jMIN/$jMINX}
     local -i l_file=0 l_outFile=0
     (( l_file = p_file ))
     (( l_outFile = p_outFile ))
-    (( jm_copyToCloud_4__hOOZZ(this, l_file, l_outFile, 0, 0) ))
+    (( jm_copyToCloud_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_file, l_outFile, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_copyToCloud_2__pOO 3 3
-FileUtil__m_copyToCloud_4__pOOZZ() {
+functions -M FileUtil__m_copyToCloud_2__pOO__xAbFile_AbFile 3 3
+FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_outFile=${3/#$jMIN/$jMINX} p_overwriteNewer=${4/#$jMIN/$jMINX} p_overwriteAll=${5/#$jMIN/$jMINX}
     local -i l_file=0 l_outFile=0 l_overwriteNewer=0 l_overwriteAll=0 l_stringBuffer=0 l_dataOutputStream=0 l_fileInputStream=0 l_e=0
     (( l_file = p_file ))
@@ -403,7 +403,7 @@ FileUtil__m_copyToCloud_4__pOOZZ() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_copyPrepare_4__hOOZZ(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll))) )); then
+        if (( jt(jnot(jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll))) )); then
             (( 0 )); return
         else
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) )); then
@@ -431,13 +431,13 @@ FileUtil__m_copyToCloud_4__pOOZZ() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d))) ))
+                (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
         fi
-        (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_outFile) ))
+        (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_outFile) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -445,7 +445,7 @@ FileUtil__m_copyToCloud_4__pOOZZ() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_copy_2__hOO(this, l_fileInputStream, l_dataOutputStream) ))
+        (( jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this, l_fileInputStream, l_dataOutputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -471,7 +471,7 @@ FileUtil__m_copyToCloud_4__pOOZZ() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -486,8 +486,8 @@ FileUtil__m_copyToCloud_4__pOOZZ() {
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_copyToCloud_4__pOOZZ 5 5
-FileUtil__m_copyPrepare_4__pOOZZ() {
+functions -M FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean 5 5
+FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_fromFile=${2/#$jMIN/$jMINX} p_toFile=${3/#$jMIN/$jMINX} p_overwriteNewer=${4/#$jMIN/$jMINX} p_overwriteAll=${5/#$jMIN/$jMINX}
     local -i l_fromFile=0 l_toFile=0 l_overwriteNewer=0 l_overwriteAll=0 l_stringBuffer=0
     (( l_fromFile = p_fromFile ))
@@ -513,7 +513,7 @@ FileUtil__m_copyPrepare_4__pOOZZ() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
+                (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -552,7 +552,7 @@ FileUtil__m_copyPrepare_4__pOOZZ() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
+                (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -594,7 +594,7 @@ FileUtil__m_copyPrepare_4__pOOZZ() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
+                (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -610,20 +610,20 @@ FileUtil__m_copyPrepare_4__pOOZZ() {
     (( 1 )); return
     (( 0 )); return
 }
-functions -M FileUtil__m_copyPrepare_4__pOOZZ 5 5
-FileUtil__m_copyFile_2__pOO() {
+functions -M FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean 5 5
+FileUtil__m_copyFile_2__pOO__xAbFile_AbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_fromFile=${2/#$jMIN/$jMINX} p_toFile=${3/#$jMIN/$jMINX}
     local -i l_fromFile=0 l_toFile=0
     (( l_fromFile = p_fromFile ))
     (( l_toFile = p_toFile ))
-    (( jm_copyFile_4__hOOZZ(this, l_fromFile, l_toFile, 0, 0) ))
+    (( jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_fromFile, l_toFile, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_copyFile_2__pOO 3 3
-FileUtil__m_copyFile_4__pOOZZ() {
+functions -M FileUtil__m_copyFile_2__pOO__xAbFile_AbFile 3 3
+FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_fromFile=${2/#$jMIN/$jMINX} p_toFile=${3/#$jMIN/$jMINX} p_overwriteNewer=${4/#$jMIN/$jMINX} p_overwriteAll=${5/#$jMIN/$jMINX}
     local -i l_fromFile=0 l_toFile=0 l_overwriteNewer=0 l_overwriteAll=0 l_stringBuffer=0 l_dataOutputStream=0 l_fileInputStream=0 l_e=0
     (( l_fromFile = p_fromFile ))
@@ -660,23 +660,23 @@ FileUtil__m_copyFile_4__pOOZZ() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
+            (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        if (( jt(jnot(jm_copyPrepare_4__hOOZZ(this, l_fromFile, l_toFile, l_overwriteNewer, l_overwriteAll))) )); then
+        if (( jt(jnot(jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_fromFile, l_toFile, l_overwriteNewer, l_overwriteAll))) )); then
             (( 0 )); return
         fi
-        (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_toFile) ))
+        (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_toFile) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_fileInputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_fromFile) ))
+        (( l_fileInputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_fromFile) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_copy_2__hOO(this, l_fileInputStream, l_dataOutputStream) ))
+        (( jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this, l_fileInputStream, l_dataOutputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -706,7 +706,7 @@ FileUtil__m_copyFile_4__pOOZZ() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -721,7 +721,7 @@ FileUtil__m_copyFile_4__pOOZZ() {
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_copyFile_4__pOOZZ 5 5
+functions -M FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean 5 5
 FileUtil__s_getNewDirectory_1__pO() {
     local -i p_fromFile=${1/#$jMIN/$jMINX}
     local -i l_fromFile=0 l_newDirectory=0 l_separatorChar=0 l_lastIndex=0
@@ -759,16 +759,16 @@ FileUtil__s_getNewDirectory_1__pO() {
     (( 0 )); return
 }
 functions -M FileUtil__s_getNewDirectory_1__pO 1 1
-FileUtil__m_copyDirectoryPortion_6__pOOZZII() {
+FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_fromDirectoryAbPath=${2/#$jMIN/$jMINX} p_toDirectoryAbPath=${3/#$jMIN/$jMINX} p_overwriteNewer=${4/#$jMIN/$jMINX} p_overwriteAll=${5/#$jMIN/$jMINX} p_current=${6/#$jMIN/$jMINX} p_total=${7/#$jMIN/$jMINX}
-    local -i l_fromDirectoryAbPath=0 l_toDirectoryAbPath=0 l_overwriteNewer=0 l_overwriteAll=0 l_current=0 l_total=0 l_file=0 l_fileList=0 l_size=0 l_stringBuffer=0 l_portion=0 l_start=0 l_end=0 l_nextFile=0 l_index=0 jfirst_N80906=0 l_path=0 l_beginIndex=0 l_newPath=0 l_toFile=0
+    local -i l_fromDirectoryAbPath=0 l_toDirectoryAbPath=0 l_overwriteNewer=0 l_overwriteAll=0 l_current=0 l_total=0 l_file=0 l_fileList=0 l_size=0 l_stringBuffer=0 l_portion=0 l_start=0 l_end=0 l_nextFile=0 l_index=0 jfirst_N81026=0 l_path=0 l_beginIndex=0 l_newPath=0 l_toFile=0
     (( l_fromDirectoryAbPath = p_fromDirectoryAbPath ))
     (( l_toDirectoryAbPath = p_toDirectoryAbPath ))
     (( l_overwriteNewer = p_overwriteNewer ))
     (( l_overwriteAll = p_overwriteAll ))
     (( l_current = p_current ))
     (( l_total = p_total ))
-    (( l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_fromDirectoryAbPath) ))
+    (( l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromDirectoryAbPath) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -778,7 +778,7 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII() {
             (( 0 )); return
         fi
     fi
-    (( l_fileList = jm_search_2__hOZ(FileUtil__uget_directory(this), l_file, 1) ))
+    (( l_fileList = jm_search_2__hOZ__xAbFile_boolean(FileUtil__uget_directory(this), l_file, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -829,19 +829,19 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) )); then
-        (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_76b78b5acbbe08d2))) ))
+        (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_76b78b5acbbe08d2))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( l_nextFile = 0 ))
     (( l_index = l_start ))
-    (( jfirst_N80906 = 1 ))
+    (( jfirst_N81026 = 1 ))
     while true; do
-        if (( (!jfirst_N80906) )); then
+        if (( (!jfirst_N81026) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80906 = 0 ))
+        (( jfirst_N81026 = 0 ))
         if (( (!jt(jb((l_index < l_end)))) )); then
             break
         fi
@@ -870,11 +870,11 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_toFile = AbFile__s_createAbFileFromAbPath_1__hO(AbPath__new_2(l_newPath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) ))
+            (( l_toFile = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(l_newPath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_copyFile_4__hOOZZ(this, l_nextFile, l_toFile, l_overwriteNewer, l_overwriteAll) ))
+            (( jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_nextFile, l_toFile, l_overwriteNewer, l_overwriteAll) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -885,10 +885,10 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII() {
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_copyDirectoryPortion_6__pOOZZII 7 7
-FileUtil__m_copyDirectory_2__pOO() {
+functions -M FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int 7 7
+FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_fromFile=${2/#$jMIN/$jMINX} p_to=${3/#$jMIN/$jMINX}
-    local -i l_fromFile=0 l_to=0 l_stringBuffer=0 l_newDirectory=0 l_newDirectoryAbPath=0 l_fileArray=0 l_size=0 l_file=0 l_index=0 jfirst_N82824=0 l_e=0
+    local -i l_fromFile=0 l_to=0 l_stringBuffer=0 l_newDirectory=0 l_newDirectoryAbPath=0 l_fileArray=0 l_size=0 l_file=0 l_index=0 jfirst_N82944=0 l_e=0
     (( l_fromFile = p_fromFile ))
     (( l_to = p_to ))
     while true; do
@@ -913,12 +913,12 @@ FileUtil__m_copyDirectory_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_7204a4a0a245d2a4))) ))
+            (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_7204a4a0a245d2a4))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( l_newDirectory = FileUtil__s_getNewDirectory_1__hO(l_fromFile) ))
+        (( l_newDirectory = FileUtil__s_getNewDirectory_1__hO__xAbFile(l_fromFile) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -926,7 +926,7 @@ FileUtil__m_copyDirectory_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_create_1__hO(FileUtil__uget_directory(this), l_newDirectoryAbPath))) )); then
+        if (( jt(jnot(jm_create_1__hO__xAbPath(FileUtil__uget_directory(this), l_newDirectoryAbPath))) )); then
             (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_6ab78281fde63b6b)), jr_strOf(l_newDirectoryAbPath)))) ))
             if (( (jexc != 0) )); then
                 break
@@ -966,19 +966,19 @@ FileUtil__m_copyDirectory_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_7204a4a0a245d2a4))) ))
+            (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_7204a4a0a245d2a4))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         (( l_file = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N82824 = 1 ))
+        (( jfirst_N82944 = 1 ))
         while true; do
-            if (( (!jfirst_N82824) )); then
+            if (( (!jfirst_N82944) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N82824 = 0 ))
+            (( jfirst_N82944 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -987,12 +987,12 @@ FileUtil__m_copyDirectory_2__pOO() {
                 break
             fi
             if (( jt(jm_isFile_0(l_file)) )); then
-                (( jm_copyFile_2__hOU(this, l_file, AbFile__s_createAbFilePathAndName_2__hSS(jm_toString_0(l_newDirectoryAbPath), jm_getName_0(l_file))) ))
+                (( jm_copyFile_2__hOU__xAbFile_0(this, l_file, AbFile__s_createAbFilePathAndName_2__hSS(jm_toString_0(l_newDirectoryAbPath), jm_getName_0(l_file))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( jt(jm_isDirectory_0(l_file)) )); then
-                (( jm_copyDirectory_2__hOU(this, l_file, AbFile__s_createAbFileFromAbPath_1__hO(l_newDirectoryAbPath)) ))
+                (( jm_copyDirectory_2__hOU__xAbFile_0(this, l_file, AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_newDirectoryAbPath)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -1032,7 +1032,7 @@ FileUtil__m_copyDirectory_2__pOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_7204a4a0a245d2a4)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_7204a4a0a245d2a4)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1047,10 +1047,10 @@ FileUtil__m_copyDirectory_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_copyDirectory_2__pOO 3 3
-FileUtil__m_copy_2__pOO() {
+functions -M FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile 3 3
+FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_fromAbPath=${2/#$jMIN/$jMINX} p_to=${3/#$jMIN/$jMINX}
-    local -i l_fromAbPath=0 l_to=0 l_COPY=0 l_stringBuffer=0 l_fromLocationFile=0 l_toLocationFile=0 l_file=0 l_fileArray=0 l_index=0 jfirst_N84714=0 l_aFile=0 l_e=0
+    local -i l_fromAbPath=0 l_to=0 l_COPY=0 l_stringBuffer=0 l_fromLocationFile=0 l_toLocationFile=0 l_file=0 l_fileArray=0 l_index=0 jfirst_N84834=0 l_aFile=0 l_e=0
     (( l_fromAbPath = p_fromAbPath ))
     (( l_to = p_to ))
     (( l_COPY = jr_str(jr_lit(jls_7f8615ad1d00bf74)) ))
@@ -1076,7 +1076,7 @@ FileUtil__m_copy_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY) ))
+            (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1093,21 +1093,21 @@ FileUtil__m_copy_2__pOO() {
                 break
             fi
         fi
-        (( l_fromLocationFile = AbFile__s_createAbFileFromAbPath_1__hO(l_fromAbPath) ))
+        (( l_fromLocationFile = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromAbPath) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_toLocationFile = AbFile__s_createAbFileFromAbPath_1__hO(l_to) ))
+        (( l_toLocationFile = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_to) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_isFile_0(l_fromLocationFile)) )); then
             if (( jt(jm_isDirectory_0(l_toLocationFile)) )); then
-                (( l_file = AbFile__s_createAbFileWithChild_2__hOS(l_toLocationFile, jm_getName_0(l_fromLocationFile)) ))
+                (( l_file = AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile, jm_getName_0(l_fromLocationFile)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_copyFile_2__hOO(this, l_fromLocationFile, l_file) ))
+                (( jm_copyFile_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_file) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -1140,13 +1140,13 @@ FileUtil__m_copy_2__pOO() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY) ))
+                    (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 fi
             else
-                (( jm_copyFile_2__hOO(this, l_fromLocationFile, l_toLocationFile) ))
+                (( jm_copyFile_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_toLocationFile) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -1175,7 +1175,7 @@ FileUtil__m_copy_2__pOO() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY) ))
+                    (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -1184,7 +1184,7 @@ FileUtil__m_copy_2__pOO() {
         elif (( jt(jb((jt(jm_isDirectory_0(l_fromLocationFile)) && jt(jm_isDirectory_0(l_toLocationFile))))) )); then
             if (( jt(jb((jm_charAt_1__hI(jm_toFileSystemString_0(l_fromAbPath), ji((jm_length_0(jm_toFileSystemString_0(l_fromAbPath)) - 1))) == File__sget_separatorChar()))) )); then
                 if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) )); then
-                    (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_ec0e88a9db4f6a95)), FileUtil__s_getInstance_0(), l_COPY) ))
+                    (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_ec0e88a9db4f6a95)), FileUtil__s_getInstance_0(), l_COPY) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -1194,12 +1194,12 @@ FileUtil__m_copy_2__pOO() {
                     break
                 fi
                 (( l_index = 0 ))
-                (( jfirst_N84714 = 1 ))
+                (( jfirst_N84834 = 1 ))
                 while true; do
-                    if (( (!jfirst_N84714) )); then
+                    if (( (!jfirst_N84834) )); then
                         (( l_index = ji((l_index + 1)) ))
                     fi
-                    (( jfirst_N84714 = 0 ))
+                    (( jfirst_N84834 = 0 ))
                     if (( (!jt(jb((l_index < jr_alen(l_fileArray))))) )); then
                         break
                     fi
@@ -1208,16 +1208,16 @@ FileUtil__m_copy_2__pOO() {
                         break
                     fi
                     if (( jt(jm_isFile_0(l_file)) )); then
-                        (( l_aFile = AbFile__s_createAbFileWithChild_2__hOS(l_toLocationFile, jm_getName_0(l_file)) ))
+                        (( l_aFile = AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile, jm_getName_0(l_file)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        (( jm_copyFile_2__hOO(this, l_file, l_aFile) ))
+                        (( jm_copyFile_2__hOO__xAbFile_AbFile(this, l_file, l_aFile) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                     elif (( jt(jm_isDirectory_0(l_file)) )); then
-                        (( jm_copyDirectory_2__hOO(this, l_file, l_toLocationFile) ))
+                        (( jm_copyDirectory_2__hOO__xAbFile_AbFile(this, l_file, l_toLocationFile) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
@@ -1232,24 +1232,24 @@ FileUtil__m_copy_2__pOO() {
                     break
                 fi
                 if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) )); then
-                    (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_2d0707e6a6845327)), FileUtil__s_getInstance_0(), l_COPY) ))
+                    (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_2d0707e6a6845327)), FileUtil__s_getInstance_0(), l_COPY) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 fi
             else
                 if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) )); then
-                    (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_e77e0c348e88053c)), FileUtil__s_getInstance_0(), l_COPY) ))
+                    (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_e77e0c348e88053c)), FileUtil__s_getInstance_0(), l_COPY) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 fi
-                (( jm_copyDirectory_2__hOO(this, l_fromLocationFile, l_toLocationFile) ))
+                (( jm_copyDirectory_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_toLocationFile) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) )); then
-                    (( jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_3e7a8ab991995c6d)), FileUtil__s_getInstance_0(), l_COPY) ))
+                    (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_3e7a8ab991995c6d)), FileUtil__s_getInstance_0(), l_COPY) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -1283,7 +1283,7 @@ FileUtil__m_copy_2__pOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY, l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY, l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1298,21 +1298,21 @@ FileUtil__m_copy_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M FileUtil__m_copy_2__pOO 3 3
-FileUtil__m_shouldSkip_2__pOA() {
+functions -M FileUtil__m_copy_2__pOO__xAbPath_AbPath 3 3
+FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_skipFiles=${3/#$jMIN/$jMINX}
-    local -i l_file=0 l_skipFiles=0 l_size=0 l_skipFile=0 l_index=0 jfirst_N86563=0
+    local -i l_file=0 l_skipFiles=0 l_size=0 l_skipFile=0 l_index=0 jfirst_N86683=0
     (( l_file = p_file ))
     (( l_skipFiles = p_skipFiles ))
     (( l_size = jr_alen(l_skipFiles) ))
     (( l_skipFile = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N86563 = 1 ))
+    (( jfirst_N86683 = 1 ))
     while true; do
-        if (( (!jfirst_N86563) )); then
+        if (( (!jfirst_N86683) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N86563 = 0 ))
+        (( jfirst_N86683 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -1330,15 +1330,15 @@ FileUtil__m_shouldSkip_2__pOA() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M FileUtil__m_shouldSkip_2__pOA 3 3
+functions -M FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA 3 3
 FileUtil__m_write_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX} p_string=${3/#$jMIN/$jMINX}
-    local -i l_filePath=0 l_string=0 l_dataOutputStream=0 l_fileInputStreamFactory=0 l_fileOutputStream=0 jsave_N86975=0
+    local -i l_filePath=0 l_string=0 l_dataOutputStream=0 l_fileInputStreamFactory=0 l_fileOutputStream=0 jsave_N87095=0
     (( l_filePath = p_filePath ))
     (( l_string = p_string ))
     (( l_dataOutputStream = 0 ))
     while true; do
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), FileUtil__uget_WRITE_LABEL(this)), l_filePath), FileUtil__uget_DATA_LABEL(this)), l_string)), this, FileUtil__uget_WRITE_METHOD(this)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), FileUtil__uget_WRITE_LABEL(this)), l_filePath), FileUtil__uget_DATA_LABEL(this)), l_string)), this, FileUtil__uget_WRITE_METHOD(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1354,7 +1354,7 @@ FileUtil__m_write_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_write_3__hUII(l_dataOutputStream, jm_getBytes_0(l_string), 0, jm_length_0(l_string)) ))
+        (( jm_write_3__hUII__x0_int_int(l_dataOutputStream, jm_getBytes_0(l_string), 0, jm_length_0(l_string)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1364,14 +1364,14 @@ FileUtil__m_write_2__pSS() {
         fi
         break
     done
-    (( jsave_N86975 = jexc ))
+    (( jsave_N87095 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N86975 ))
+        (( jexc = jsave_N87095 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -1379,16 +1379,16 @@ FileUtil__m_write_2__pSS() {
     (( 0 )); return
 }
 functions -M FileUtil__m_write_2__pSS 3 3
-FileUtil__m_loadFileAsList_3__pOIA() {
+FileUtil__m_loadFileAsList_3__pOIA__xAbFile_int_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_max=${3/#$jMIN/$jMINX} p_byteArray1=${4/#$jMIN/$jMINX}
     local -i l_file=0 l_max=0 l_byteArray1=0
     (( l_file = p_file ))
     (( l_max = p_max ))
     (( l_byteArray1 = p_byteArray1 ))
-    (( jm_loadFileAsList_3__hOIA(FileUtil2__s_getInstance_0(), l_file, l_max, l_byteArray1) )); return
+    (( jm_loadFileAsList_3__hOIA__xAbFile_int_byteA(FileUtil2__s_getInstance_0(), l_file, l_max, l_byteArray1) )); return
     (( 0 )); return
 }
-functions -M FileUtil__m_loadFileAsList_3__pOIA 4 4
+functions -M FileUtil__m_loadFileAsList_3__pOIA__xAbFile_int_byteA 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_78a3ef91796e15ea=(87 114 105 116 101 32 102 105 108 101 58 32)
 typeset -ga jls_ccb811158c2ae619=(32 100 97 116 97 58 32)

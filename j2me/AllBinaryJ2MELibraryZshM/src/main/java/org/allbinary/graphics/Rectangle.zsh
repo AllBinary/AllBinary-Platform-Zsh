@@ -66,14 +66,14 @@ Rectangle__m_getPoint_0() {
     (( 0 )); return
 }
 functions -M Rectangle__m_getPoint_0 1 1
-Rectangle__m_setPoint_1__pO() {
+Rectangle__m_setPoint_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_point=0
     (( l_point = p_point ))
     (( Rectangle__uset_point(this, l_point) ))
     (( 0 )); return
 }
-functions -M Rectangle__m_setPoint_1__pO 2 2
+functions -M Rectangle__m_setPoint_1__pO__xGPoint 2 2
 Rectangle__m_getMaxX_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ji((jm_getX_0(Rectangle__uget_point(this)) + Rectangle__uget_width(this))) )); return

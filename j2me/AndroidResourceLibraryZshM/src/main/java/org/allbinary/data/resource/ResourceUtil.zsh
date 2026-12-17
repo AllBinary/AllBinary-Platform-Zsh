@@ -93,7 +93,7 @@ ResourceUtil__m_setLoadingPaths_2__pSS() {
     local -i l_path=0 l_ext=0
     (( l_path = p_path ))
     (( l_ext = p_ext ))
-    (( jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str(jr_lit(jls_482edfa5d397afc1))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str(jr_lit(jls_482edfa5d397afc1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,22 +106,22 @@ ResourceUtil__m_getContext_0() {
     (( 0 )); return
 }
 functions -M ResourceUtil__m_getContext_0 1 1
-ResourceUtil__m_setContextFromActivity_1__pO() {
+ResourceUtil__m_setContextFromActivity_1__pO__xActivity() {
     local -i this=${1/#$jMIN/$jMINX} p_activity=${2/#$jMIN/$jMINX}
     local -i l_activity=0
     (( l_activity = p_activity ))
     (( ResourceUtil__uset_context(this, l_activity) ))
     (( 0 )); return
 }
-functions -M ResourceUtil__m_setContextFromActivity_1__pO 2 2
-ResourceUtil__m_setContext_1__pO() {
+functions -M ResourceUtil__m_setContextFromActivity_1__pO__xActivity 2 2
+ResourceUtil__m_setContext_1__pO__xContext() {
     local -i this=${1/#$jMIN/$jMINX} p_aContext=${2/#$jMIN/$jMINX}
     local -i l_aContext=0
     (( l_aContext = p_aContext ))
     (( ResourceUtil__uset_context(this, l_aContext) ))
     (( 0 )); return
 }
-functions -M ResourceUtil__m_setContext_1__pO 2 2
+functions -M ResourceUtil__m_setContext_1__pO__xContext 2 2
 ResourceUtil__m_getResourceId_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0 l_value=0
@@ -131,7 +131,7 @@ ResourceUtil__m_getResourceId_1__pS() {
         (( 0 )); return
     fi
     if (( jt(jb((DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0()))) )); then
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_resource), jgetf_COLON(CommonSeps__s_getInstance_0())), jm_toString_0(l_value))), this, jr_str(jr_lit(jls_7e2f8096119f105b))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_resource), jgetf_COLON(CommonSeps__s_getInstance_0())), jm_toString_0(l_value))), this, jr_str(jr_lit(jls_7e2f8096119f105b))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -140,33 +140,33 @@ ResourceUtil__m_getResourceId_1__pS() {
     (( 0 )); return
 }
 functions -M ResourceUtil__m_getResourceId_1__pS 2 2
-ResourceUtil__m_addResource_2__pSO() {
+ResourceUtil__m_addResource_2__pSO__xString_Integer() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX}
     local -i l_resource=0 l_value=0
     (( l_resource = p_resource ))
     (( l_value = p_value ))
     if (( jt(jb((DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0()))) )); then
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_resource), jgetf_COLON(CommonSeps__s_getInstance_0())), jm_toString_0(l_value))), this, jr_str(jr_lit(jls_d75800b46eb79e79))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_resource), jgetf_COLON(CommonSeps__s_getInstance_0())), jm_toString_0(l_value))), this, jr_str(jr_lit(jls_d75800b46eb79e79))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_containsDuplicate_2__hSO(this, l_resource, l_value)) )); then
-            (( ForcedLogUtil__s_log_2__hSO(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_14abb34095e2678c))), l_resource)), this) ))
+        if (( jt(jm_containsDuplicate_2__hSO__xString_Integer(this, l_resource, l_value)) )); then
+            (( ForcedLogUtil__s_log_2__hSO__xString_0(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_14abb34095e2678c))), l_resource)), this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
     fi
-    (( jm_put_2__hSO(ResourceUtil__uget_hashMap(this), l_resource, l_value) ))
+    (( jm_put_2__hSO__xString_Integer(ResourceUtil__uget_hashMap(this), l_resource, l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ResourceUtil__m_addResource_2__pSO 3 3
-ResourceUtil__m_containsDuplicate_2__pSO() {
+functions -M ResourceUtil__m_addResource_2__pSO__xString_Integer 3 3
+ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX}
-    local -i l_resource=0 l_value=0 l_objectArray=0 l_index=0 jfirst_N72382=0 l_integer=0
+    local -i l_resource=0 l_value=0 l_objectArray=0 l_index=0 jfirst_N73928=0 l_integer=0
     (( l_resource = p_resource ))
     (( l_value = p_value ))
     (( l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), ResourceUtil__uget_hashMap(this)) ))
@@ -174,13 +174,13 @@ ResourceUtil__m_containsDuplicate_2__pSO() {
         (( 0 )); return
     fi
     (( l_index = jr_alen(l_objectArray) ))
-    (( jfirst_N72382 = 1 ))
+    (( jfirst_N73928 = 1 ))
     while true; do
-        (( jfirst_N72382 = 0 ))
+        (( jfirst_N73928 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( l_integer = jm_get_1__hO(ResourceUtil__uget_hashMap(this), jr_aget(l_objectArray, l_index)) ))
+        (( l_integer = jm_get_1__hO__xAny(ResourceUtil__uget_hashMap(this), jr_aget(l_objectArray, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -198,19 +198,19 @@ ResourceUtil__m_containsDuplicate_2__pSO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ResourceUtil__m_containsDuplicate_2__pSO 3 3
-ResourceUtil__m_setResources_1__pO() {
+functions -M ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer 3 3
+ResourceUtil__m_setResources_1__pO__xResources() {
     local -i this=${1/#$jMIN/$jMINX} p_resources=${2/#$jMIN/$jMINX}
     local -i l_resources=0
     (( l_resources = p_resources ))
-    (( jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_02a9d31d4de8db95))), jr_classNameOf(l_resources))), this, jr_str(jr_lit(jls_e4af7d3d0efb00a1))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_02a9d31d4de8db95))), jr_classNameOf(l_resources))), this, jr_str(jr_lit(jls_e4af7d3d0efb00a1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( ResourceUtil__uset_resources(this, l_resources) ))
     (( 0 )); return
 }
-functions -M ResourceUtil__m_setResources_1__pO 2 2
+functions -M ResourceUtil__m_setResources_1__pO__xResources 2 2
 ResourceUtil__m_getResourceAsStream_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0 l_integer=0 l_id=0 l_resources=0 l_inputStream=0

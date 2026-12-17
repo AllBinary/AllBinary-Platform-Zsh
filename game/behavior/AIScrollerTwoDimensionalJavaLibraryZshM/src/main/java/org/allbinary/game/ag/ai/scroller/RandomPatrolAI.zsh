@@ -74,7 +74,7 @@ RandomPatrolAI__m_updateRandomDistance_0() {
     (( 0 )); return
 }
 functions -M RandomPatrolAI__m_updateRandomDistance_0 1 1
-RandomPatrolAI__m_processAI_1__pO() {
+RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -99,7 +99,7 @@ RandomPatrolAI__m_processAI_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M RandomPatrolAI__m_processAI_1__pO 2 2
+functions -M RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 RandomPatrolAI__m_nextDirection_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasePatrolAI__m_nextDirection_0(this) ))

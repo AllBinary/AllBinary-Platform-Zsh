@@ -50,7 +50,7 @@ OpenGLVUtilBase__new_0() {
     (( this )); return
 }
 functions -M OpenGLVUtilBase__new_0 0 0
-OpenGLVUtilBase__m_glTexEnvix_4__pOIII() {
+OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_target=${3/#$jMIN/$jMINX} p_pname=${4/#$jMIN/$jMINX} p_param=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_target=0 l_pname=0 l_param=0
     (( l_gl = p_gl ))
@@ -59,8 +59,8 @@ OpenGLVUtilBase__m_glTexEnvix_4__pOIII() {
     (( l_param = p_param ))
     (( 0 )); return
 }
-functions -M OpenGLVUtilBase__m_glTexEnvix_4__pOIII 5 5
-OpenGLVUtilBase__m_glTexParameterix_4__pOIII() {
+functions -M OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int 5 5
+OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_target=${3/#$jMIN/$jMINX} p_pname=${4/#$jMIN/$jMINX} p_param=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_target=0 l_pname=0 l_param=0
     (( l_gl = p_gl ))
@@ -69,8 +69,8 @@ OpenGLVUtilBase__m_glTexParameterix_4__pOIII() {
     (( l_param = p_param ))
     (( 0 )); return
 }
-functions -M OpenGLVUtilBase__m_glTexParameterix_4__pOIII 5 5
-OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ() {
+functions -M OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int 5 5
+OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_textureId=${3/#$jMIN/$jMINX} p_target=${4/#$jMIN/$jMINX} p_generateMipMap=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_textureId=0 l_target=0 l_generateMipMap=0
     (( l_gl = p_gl ))
@@ -79,5 +79,5 @@ OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ() {
     (( l_generateMipMap = p_generateMipMap ))
     (( 0 )); return
 }
-functions -M OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ 5 5
+functions -M OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean 5 5
 

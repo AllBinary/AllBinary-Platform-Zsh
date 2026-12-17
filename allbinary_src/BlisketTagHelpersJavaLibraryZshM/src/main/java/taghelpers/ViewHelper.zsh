@@ -57,7 +57,7 @@ ViewHelper__init_2() {
         (( 0 )); return
     fi
     (( ViewHelper__initFields(this) ))
-    (( ViewHelper__uset_componentInterface(this, jm_getInstance_3__hOOO(TransformFactory__s_getInstance_0(), ViewHelper__uget_abeClientInformation(this), l_hashMap, l_pageContext)) ))
+    (( ViewHelper__uset_componentInterface(this, jm_getInstance_3__hOOO__x0_HashMap_PageContext(TransformFactory__s_getInstance_0(), ViewHelper__uget_abeClientInformation(this), l_hashMap, l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,7 +102,7 @@ ViewHelper__m_view_0() {
             (( l_error = jr_concat(l_error, jr_str(jr_lit(jls_8a5344634db4594c))) ))
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ViewHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ViewHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -141,7 +141,7 @@ ViewHelper__m_toXmlDoc_0() {
             (( l_error = jr_concat(l_error, jr_str(jr_lit(jls_8a5344634db4594c))) ))
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ViewHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ViewHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -175,14 +175,14 @@ ViewHelper__m_getTransformDocumentInterface_0() {
     (( 0 )); return
 }
 functions -M ViewHelper__m_getTransformDocumentInterface_0 1 1
-ViewHelper__m_setTransformDocumentInterface_1__pO() {
+ViewHelper__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_viewDocumentInterface=${2/#$jMIN/$jMINX}
     local -i l_viewDocumentInterface=0
     (( l_viewDocumentInterface = p_viewDocumentInterface ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ViewHelper__m_setTransformDocumentInterface_1__pO 2 2
+functions -M ViewHelper__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_2deeec39a047b27a=(70 97 105 108 101 100 32 116 111 32 86 105 101 119 58 32)
 typeset -ga jls_8a5344634db4594c=(85 110 107 110 111 119 110)

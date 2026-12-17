@@ -68,7 +68,7 @@ FallingPickupLayer__new_1() {
     (( this )); return
 }
 functions -M FallingPickupLayer__new_1 1 1
-FallingPickupLayer__m_processTick_1__pO() {
+FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -78,7 +78,7 @@ FallingPickupLayer__m_processTick_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FallingPickupLayer__m_processTick_1__pO 2 2
+functions -M FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager 2 2
 FallingPickupLayer__m_implmentsTickableInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 1 )); return

@@ -84,18 +84,18 @@ SystemHardwareFactory__new_0() {
     (( this )); return
 }
 functions -M SystemHardwareFactory__new_0 0 0
-SystemHardwareFactory__m_getInstance_1__pO() {
+SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem() {
     local -i this=${1/#$jMIN/$jMINX} p_operatingSystemInterface=${2/#$jMIN/$jMINX}
     local -i l_operatingSystemInterface=0 l_e=0
     (( l_operatingSystemInterface = p_operatingSystemInterface ))
     while true; do
         if (( jt(jb((SystemHardwareFactory__uget_hardwareInterface(this) == NoHardware__s_getInstance_0()))) )); then
-            (( SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface)) ))
+            (( SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( jm_putF_3__hSOS(SystemHardwareFactory__uget_logUtil(this), jr_str(jr_lit(jls_fb46311bf1eba9f7)), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(SystemHardwareFactory__uget_logUtil(this), jr_str(jr_lit(jls_fb46311bf1eba9f7)), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -104,7 +104,7 @@ SystemHardwareFactory__m_getInstance_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(SystemHardwareFactory__uget_logUtil(this), jgetf_EXCEPTION(SystemHardwareFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(SystemHardwareFactory__uget_logUtil(this), jgetf_EXCEPTION(SystemHardwareFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -115,7 +115,7 @@ SystemHardwareFactory__m_getInstance_1__pO() {
     (( SystemHardwareFactory__uget_hardwareInterface(this) )); return
     (( 0 )); return
 }
-functions -M SystemHardwareFactory__m_getInstance_1__pO 2 2
+functions -M SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem 2 2
 SystemHardwareFactory__s_static_toString_0() {
     local -i l_systemHardwareFactory=0 l_osBuffer=0
     (( SystemHardwareFactory__clinit() ))

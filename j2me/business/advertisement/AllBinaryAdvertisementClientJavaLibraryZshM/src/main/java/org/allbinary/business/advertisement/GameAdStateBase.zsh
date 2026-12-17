@@ -60,14 +60,14 @@ GameAdStateBase__new_1() {
     (( this )); return
 }
 functions -M GameAdStateBase__new_1 1 1
-GameAdStateBase__m_initViewArray_1__pA() {
+GameAdStateBase__m_initViewArray_1__pA__xAnyA() {
     local -i this=${1/#$jMIN/$jMINX} p_viewArray=${2/#$jMIN/$jMINX}
     local -i l_viewArray=0
     (( l_viewArray = p_viewArray ))
     (( 0 )); return
 }
-functions -M GameAdStateBase__m_initViewArray_1__pA 2 2
-GameAdStateBase__m_onStart_1__pO() {
+functions -M GameAdStateBase__m_initViewArray_1__pA__xAnyA 2 2
+GameAdStateBase__m_onStart_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
@@ -77,7 +77,7 @@ GameAdStateBase__m_onStart_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GameAdStateBase__m_onStart_1__pO 2 2
+functions -M GameAdStateBase__m_onStart_1__pO__xAny 2 2
 GameAdStateBase__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -107,25 +107,25 @@ GameAdStateBase__m_hide_0() {
     (( 0 )); return
 }
 functions -M GameAdStateBase__m_hide_0 1 1
-GameAdStateBase__m_onEvent_1__pO() {
+GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameAdStateBase__m_onEvent_1__pO 2 2
-GameAdStateBase__m_processAdState_2__pOO() {
+functions -M GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType() {
     local -i this=${1/#$jMIN/$jMINX} p_gameState=${2/#$jMIN/$jMINX} p_gameType=${3/#$jMIN/$jMINX}
     local -i l_gameState=0 l_gameType=0
     (( l_gameState = p_gameState ))
     (( l_gameType = p_gameType ))
     (( 0 )); return
 }
-functions -M GameAdStateBase__m_processAdState_2__pOO 3 3
+functions -M GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType 3 3
 GameAdStateBase__m_processPageAdState_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

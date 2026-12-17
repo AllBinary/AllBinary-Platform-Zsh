@@ -77,14 +77,14 @@ TerrainEventCircularStaticPool__s_getInstance_0() {
 functions -M TerrainEventCircularStaticPool__s_getInstance_0 0 0
 TerrainEventCircularStaticPool__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_initAllBinaryEventCircularPool_1__hO(TerrainEventCircularStaticPool__uget_EVENT_POOL(this), TerrainEventFactory__new_0()) ))
+    (( jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory(TerrainEventCircularStaticPool__uget_EVENT_POOL(this), TerrainEventFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M TerrainEventCircularStaticPool__m_init_0 1 1
-TerrainEventCircularStaticPool__m_getNext_1__pO() {
+TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_basicTerrainInfo=${2/#$jMIN/$jMINX}
     local -i l_basicTerrainInfo=0 l_trackingEvent=0
     (( l_basicTerrainInfo = p_basicTerrainInfo ))
@@ -92,12 +92,12 @@ TerrainEventCircularStaticPool__m_getNext_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicTerrainInfoForCircularStaticPool_1__hO(l_trackingEvent, l_basicTerrainInfo) ))
+    (( jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent, l_basicTerrainInfo) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_trackingEvent )); return
     (( 0 )); return
 }
-functions -M TerrainEventCircularStaticPool__m_getNext_1__pO 2 2
+functions -M TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo 2 2
 

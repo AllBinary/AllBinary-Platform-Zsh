@@ -76,7 +76,7 @@ ImageRotationUtil__new_0() {
     (( this )); return
 }
 functions -M ImageRotationUtil__new_0 0 0
-ImageRotationUtil__m_rotateImage_3__pOOI() {
+ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_totalAngle=${4/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0 l_totalAngle=0 l_j2seImage=0 l_newBufferedImage=0 l_originalAwtImage=0 l_originalJ2SEImage=0
     (( l_originalImage = p_originalImage ))
@@ -102,20 +102,20 @@ ImageRotationUtil__m_rotateImage_3__pOOI() {
                 (( 0 )); return
             fi
         fi
-        (( jm_rotateImage_3__hOOI(ImageRotationUtil__uget_imageJ2SERotationUtil(this), l_originalAwtImage, l_newBufferedImage, l_totalAngle) ))
+        (( jm_rotateImage_3__hOOI__xImage_BufferedImage_int(ImageRotationUtil__uget_imageJ2SERotationUtil(this), l_originalAwtImage, l_newBufferedImage, l_totalAngle) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( PreLogUtil__s_putOE_4__hSOSO(jr_str(jr_lit(jls_dea9fd9f3fc99b3a)), this, jr_str(jr_lit(jls_930c783b57b5d856)), Exception__new_0()) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_0_String_Exception(jr_str(jr_lit(jls_dea9fd9f3fc99b3a)), this, jr_str(jr_lit(jls_930c783b57b5d856)), Exception__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M ImageRotationUtil__m_rotateImage_3__pOOI 4 4
-ImageRotationUtil__m_createRotatedImage_2__pOI() {
+functions -M ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int 4 4
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_rotationInDegrees=${3/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_rotationInDegrees=0 l_image=0 l_originalAwtImage=0 l_originalJ2SEImage=0 l_j2seImage=0 l_newBufferedImage=0 l_bufferedImage=0
     (( l_originalImage = p_originalImage ))
@@ -144,7 +144,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_bufferedImage = jm_createRotatedImage_3__hOOI(ImageRotationUtil__uget_imageJ2SERotationUtil(this), l_originalAwtImage, l_newBufferedImage, l_rotationInDegrees) ))
+        (( l_bufferedImage = jm_createRotatedImage_3__hOOI__xImage_BufferedImage_int(ImageRotationUtil__uget_imageJ2SERotationUtil(this), l_originalAwtImage, l_newBufferedImage, l_rotationInDegrees) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -157,7 +157,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M ImageRotationUtil__m_createRotatedImage_2__pOI 3 3
+functions -M ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_dea9fd9f3fc99b3a=(78 111 116 32 77 117 116 97 98 108 101)
 typeset -ga jls_930c783b57b5d856=(103 101 116 82 111 116 97 116 101 100 73 109 97 103 101)

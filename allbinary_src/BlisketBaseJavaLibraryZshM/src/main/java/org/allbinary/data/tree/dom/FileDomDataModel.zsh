@@ -56,7 +56,7 @@ FileDomDataModel__new_1() {
     (( this )); return
 }
 functions -M FileDomDataModel__new_1 1 1
-FileDomDataModel__m_toXmlNode_1__pO() {
+FileDomDataModel__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_tableMappingInterface=0 l_hashMap=0
     (( l_document = p_document ))
@@ -68,10 +68,10 @@ FileDomDataModel__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jr_str(jr_lit(jls_aca5337dca3de218)), l_hashMap) )); return
+    (( ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jr_str(jr_lit(jls_aca5337dca3de218)), l_hashMap) )); return
     (( 0 )); return
 }
-functions -M FileDomDataModel__m_toXmlNode_1__pO 2 2
+functions -M FileDomDataModel__m_toXmlNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_aca5337dca3de218=(102 105 108 101)
 

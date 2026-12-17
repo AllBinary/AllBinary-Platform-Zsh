@@ -127,14 +127,14 @@ BasicTopViewGeographicMapCellType__new_3() {
     (( this )); return
 }
 functions -M BasicTopViewGeographicMapCellType__new_3 3 3
-BasicTopViewGeographicMapCellType__m_isType_1__pO() {
+BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType() {
     local -i this=${1/#$jMIN/$jMINX} p_type=${2/#$jMIN/$jMINX}
     local -i l_type=0
     (( l_type = p_type ))
     (( jm_hasType_1__hI(this, jm_getType_0(l_type)) )); return
     (( 0 )); return
 }
-functions -M BasicTopViewGeographicMapCellType__m_isType_1__pO 2 2
+functions -M BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType 2 2
 BasicTopViewGeographicMapCellType__m_hasType_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_type=${2/#$jMIN/$jMINX}
     local -i l_type=0 l_size=0 l_index=0 jfirst_N68949=0

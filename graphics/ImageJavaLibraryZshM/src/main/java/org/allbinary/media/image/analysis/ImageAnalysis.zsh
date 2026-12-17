@@ -76,7 +76,7 @@ ImageAnalysis__new_0() {
     (( this )); return
 }
 functions -M ImageAnalysis__new_0 0 0
-ImageAnalysis__m_process_2__pAO() {
+ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_colorRangeInterface=${3/#$jMIN/$jMINX}
     local -i l_bufferedImageArray=0 l_colorRangeInterface=0 l_commonStrings=0 l_imageAnalysisResultsArray=0 l_index=0 jfirst_N69377=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
@@ -85,7 +85,7 @@ ImageAnalysis__m_process_2__pAO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ImageAnalysis__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jm_toString_0(l_colorRangeInterface)), this, jgetf_PROCESS(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(ImageAnalysis__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jm_toString_0(l_colorRangeInterface)), this, jgetf_PROCESS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -103,7 +103,7 @@ ImageAnalysis__m_process_2__pAO() {
         if (( (!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) )); then
             break
         fi
-        (( jr_aset(l_imageAnalysisResultsArray, l_index, ImageAnalysis__s_process_2__hOO(jr_aget(l_bufferedImageArray, l_index), l_colorRangeInterface)) ))
+        (( jr_aset(l_imageAnalysisResultsArray, l_index, ImageAnalysis__s_process_2__hOO__x0_ColorRangeInterface(jr_aget(l_bufferedImageArray, l_index), l_colorRangeInterface)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -114,7 +114,7 @@ ImageAnalysis__m_process_2__pAO() {
     (( l_imageAnalysisResultsArray )); return
     (( 0 )); return
 }
-functions -M ImageAnalysis__m_process_2__pAO 3 3
+functions -M ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface 3 3
 ImageAnalysis__s_process_2__pOO() {
     local -i p_bufferedImage=${1/#$jMIN/$jMINX} p_colorRangeInterface=${2/#$jMIN/$jMINX}
     local -i l_bufferedImage=0 l_colorRangeInterface=0 l_imageAnalysisResults=0 l_redTotal=0 l_greenTotal=0 l_blueTotal=0 l_indexY=0 jfirst_N69755=0 l_indexX=0 jfirst_N69763=0 l_keyInteger=0 l_colorCacheable=0 l_color=0 l_totalPixels=0 l_colorAverage=0
@@ -152,7 +152,7 @@ ImageAnalysis__s_process_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_colorCacheable = jm_get_1__hO(ColorCacheFactory__s_getInstance_0(), l_keyInteger) ))
+            (( l_colorCacheable = jm_get_1__hO__xInteger(ColorCacheFactory__s_getInstance_0(), l_keyInteger) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -160,11 +160,11 @@ ImageAnalysis__s_process_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( ImageAnalysis__s_processColorRangeResults_3__hOOO(l_imageAnalysisResults, l_colorRangeInterface, l_color) ))
+            (( ImageAnalysis__s_processColorRangeResults_3__hOOO__xImageAnalysisResults_ColorRangeInterface_Color(l_imageAnalysisResults, l_colorRangeInterface, l_color) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( ImageAnalysis__s_processImageColorResults_3__hUOO(jm_getImageColorResults_0(l_imageAnalysisResults), l_colorRangeInterface, l_color) ))
+            (( ImageAnalysis__s_processImageColorResults_3__hUOO__x0_ColorRangeInterface_Color(jm_getImageColorResults_0(l_imageAnalysisResults), l_colorRangeInterface, l_color) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -219,7 +219,7 @@ ImageAnalysis__s_processColorRangeResults_3__pOOO() {
     (( l_imageAnalysisResults = p_imageAnalysisResults ))
     (( l_colorRangeInterface = p_colorRangeInterface ))
     (( l_color = p_color ))
-    if (( jt(jm_isInRange_1__hO(l_colorRangeInterface, l_color)) )); then
+    if (( jt(jm_isInRange_1__hO__xColor(l_colorRangeInterface, l_color)) )); then
         (( jm_addMatchingPixelsChecked_0(jm_getImageColorRangeResults_0(l_imageAnalysisResults)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

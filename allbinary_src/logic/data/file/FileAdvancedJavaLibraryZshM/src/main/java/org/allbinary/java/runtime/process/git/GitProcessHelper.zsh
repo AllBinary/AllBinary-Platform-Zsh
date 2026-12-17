@@ -72,7 +72,7 @@ GitProcessHelper__init_0() {
         (( 0 )); return
     fi
     (( l_THIS_IS_SLOW = jr_str(jr_lit(jls_a495eec8050d1b3d)) ))
-    (( jm_putF_3__hSOS(l_logUtil, l_THIS_IS_SLOW, this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(l_logUtil, l_THIS_IS_SLOW, this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,7 +101,7 @@ GitProcessHelper__m_trackedFiles_2__pSS() {
 functions -M GitProcessHelper__m_trackedFiles_2__pSS 3 3
 GitProcessHelper__m_trackedFiles_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_rootAsString=${2/#$jMIN/$jMINX} p_pathspec=${3/#$jMIN/$jMINX} p_suffix=${4/#$jMIN/$jMINX}
-    local -i l_rootAsString=0 l_pathspec=0 l_suffix=0 l_process=0 l_output=0 l_exitCode=0 l_files=0 l_start=0 l_relativePath=0 l_index=0 jfirst_N78428=0
+    local -i l_rootAsString=0 l_pathspec=0 l_suffix=0 l_process=0 l_output=0 l_exitCode=0 l_files=0 l_start=0 l_relativePath=0 l_index=0 jfirst_N78436=0
     (( l_rootAsString = p_rootAsString ))
     (( l_pathspec = p_pathspec ))
     (( l_suffix = p_suffix ))
@@ -130,12 +130,12 @@ GitProcessHelper__m_trackedFiles_3__pSSS() {
     (( l_start = 0 ))
     (( l_relativePath = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N78428 = 1 ))
+    (( jfirst_N78436 = 1 ))
     while true; do
-        if (( (!jfirst_N78428) )); then
+        if (( (!jfirst_N78436) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78428 = 0 ))
+        (( jfirst_N78436 = 0 ))
         if (( (!jt(jb((l_index < jr_alen(l_output))))) )); then
             break
         fi
@@ -160,12 +160,12 @@ GitProcessHelper__m_trackedFiles_3__pSSS() {
     (( 0 )); return
 }
 functions -M GitProcessHelper__m_trackedFiles_3__pSSS 4 4
-GitProcessHelper__m_isTracked_1__pO() {
+GitProcessHelper__m_isTracked_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0 l_nativeFile=0 l_parentFile=0 l_process=0 l_e=0
     (( l_file = p_file ))
     while true; do
-        (( l_nativeFile = AbFileNativeUtil__s_get_1__hO(l_file) ))
+        (( l_nativeFile = AbFileNativeUtil__s_get_1__hO__xAbFile(l_file) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -194,7 +194,7 @@ GitProcessHelper__m_isTracked_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GitProcessHelper__m_isTracked_1__pO 2 2
+functions -M GitProcessHelper__m_isTracked_1__pO__xAbFile 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_a495eec8050d1b3d=(84 104 105 115 32 105 115 32 115 108 111 119 32 99 111 110 115 105 100 101 114 32 112 97 116 104 32 101 120 99 108 117 115 105 111 110 32 105 110 115 116 101 97 100)
 typeset -ga jls_9276f6e90c8cb264=(46 106 97 118 97)

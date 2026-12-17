@@ -88,7 +88,7 @@ IdGeneratorEntity__m_get_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_hashMap = AbSqlBean__m_getRow_1__hO(this, l_keysAndValues) ))
+    (( l_hashMap = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,16 +106,16 @@ IdGeneratorEntity__m_get_1__pS() {
     (( 0 )); return
 }
 functions -M IdGeneratorEntity__m_get_1__pS 2 2
-IdGeneratorEntity__m_insert_1__pO() {
+IdGeneratorEntity__m_insert_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_values=${2/#$jMIN/$jMINX}
     local -i l_values=0 l_e=0
     (( l_values = p_values ))
     while true; do
-        (( AbSqlBean__m_insert_1__hO(this, l_values) ))
+        (( AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOU(IdGeneratorEntity__uget_logUtil(this), jgetf_SUCCESS(IdGeneratorEntity__uget_commonStrings(this)), this, IdGeneratorEntity__uget_INSERT(this)) ))
+        (( jm_putF_3__hSOU__xString_0_0(IdGeneratorEntity__uget_logUtil(this), jgetf_SUCCESS(IdGeneratorEntity__uget_commonStrings(this)), this, IdGeneratorEntity__uget_INSERT(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -124,7 +124,7 @@ IdGeneratorEntity__m_insert_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOUU(IdGeneratorEntity__uget_logUtil(this), jgetf_FAILURE(IdGeneratorEntity__uget_commonStrings(this)), this, IdGeneratorEntity__uget_INSERT(this), l_e) ))
+        (( jm_put_4__hSOUU__xString_0_0_0(IdGeneratorEntity__uget_logUtil(this), jgetf_FAILURE(IdGeneratorEntity__uget_commonStrings(this)), this, IdGeneratorEntity__uget_INSERT(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -134,7 +134,7 @@ IdGeneratorEntity__m_insert_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M IdGeneratorEntity__m_insert_1__pO 2 2
+functions -M IdGeneratorEntity__m_insert_1__pO__xBasicArrayList 2 2
 IdGeneratorEntity__m_delete_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0 l_e=0
@@ -144,7 +144,7 @@ IdGeneratorEntity__m_delete_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(IdGeneratorEntity__uget_logUtil(this), jgetf_SUCCESS(IdGeneratorEntity__uget_commonStrings(this)), this, jgetf_delete(IdGeneratorEntity__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(IdGeneratorEntity__uget_logUtil(this), jgetf_SUCCESS(IdGeneratorEntity__uget_commonStrings(this)), this, jgetf_delete(IdGeneratorEntity__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -153,7 +153,7 @@ IdGeneratorEntity__m_delete_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(IdGeneratorEntity__uget_logUtil(this), jgetf_FAILURE(IdGeneratorEntity__uget_commonStrings(this)), this, jgetf_delete(IdGeneratorEntity__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(IdGeneratorEntity__uget_logUtil(this), jgetf_FAILURE(IdGeneratorEntity__uget_commonStrings(this)), this, jgetf_delete(IdGeneratorEntity__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -164,7 +164,7 @@ IdGeneratorEntity__m_delete_1__pS() {
     (( 0 )); return
 }
 functions -M IdGeneratorEntity__m_delete_1__pS 2 2
-IdGeneratorEntity__m_update_2__pSO() {
+IdGeneratorEntity__m_update_2__pSO__xString_Long() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX}
     local -i l_name=0 l_value=0 l_map=0
     (( l_name = p_name ))
@@ -181,24 +181,24 @@ IdGeneratorEntity__m_update_2__pSO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_1__hO(this, l_map) ))
+    (( jm_update_1__hO__xHashMap(this, l_map) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M IdGeneratorEntity__m_update_2__pSO 3 3
-IdGeneratorEntity__m_update_1__pO() {
+functions -M IdGeneratorEntity__m_update_2__pSO__xString_Long 3 3
+IdGeneratorEntity__m_update_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0
     (( l_hashMap = p_hashMap ))
-    (( AbSqlBean__m_updateWhere_3__hSOO(this, IdGeneratorEntity__uget_NAME(this), jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this)), l_hashMap) ))
+    (( AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, IdGeneratorEntity__uget_NAME(this), jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this)), l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M IdGeneratorEntity__m_update_1__pO 2 2
+functions -M IdGeneratorEntity__m_update_1__pO__xHashMap 2 2
 IdGeneratorEntity__m_createTable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_returnStr=0

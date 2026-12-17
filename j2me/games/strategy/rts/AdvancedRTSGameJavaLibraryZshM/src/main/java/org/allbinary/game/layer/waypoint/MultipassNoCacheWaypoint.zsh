@@ -61,28 +61,28 @@ MultipassNoCacheWaypoint__new_2() {
     (( this )); return
 }
 functions -M MultipassNoCacheWaypoint__new_2 2 2
-MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO() {
+MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameLayerManager=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
-    (( WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager) ))
+    (( WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO 2 2
+functions -M MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2 2
 MultipassNoCacheWaypoint__m_releaseCachedPaths_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
 }
 functions -M MultipassNoCacheWaypoint__m_releaseCachedPaths_0 1 1
-MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO() {
+MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0 l_startGeographicMapCellPosition=0 l_endGeographicMapCellPosition=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_raceTrackGeographicMap=0 l_raceTrackGeographicMapCellTypeFactory=0 l_customMapGenerator=0 l_customMapArray=0 l_pathFindingInfo=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
     (( l_startGeographicMapCellPosition = l_geographicMapCellPosition ))
-    (( l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO(this, l_startGeographicMapCellPosition) ))
+    (( l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this, l_startGeographicMapCellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -129,15 +129,15 @@ MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_pathFindingInfo = jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray) ))
+    (( l_pathFindingInfo = jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_pathFindingInfo )); return
     (( 0 )); return
 }
-functions -M MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO 2 2
-MultipassNoCacheWaypoint__m_getPathsList_3__pOOO() {
+functions -M MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition 2 2
+MultipassNoCacheWaypoint__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX} p_pathFindingInfo=${3/#$jMIN/$jMINX} p_multipassState=${4/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0 l_pathFindingInfo=0 l_multipassState=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_list=0 l_e=0 l_commonStrings=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
@@ -145,7 +145,7 @@ MultipassNoCacheWaypoint__m_getPathsList_3__pOOO() {
     (( l_multipassState = p_multipassState ))
     while true; do
         if (( jt(jb((l_pathFindingInfo == 0))) )); then
-            (( jm_putF_3__hSOS(MultipassNoCacheWaypoint__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_00a295ffcb4f2302)), jr_strOf(l_pathFindingInfo)), this, jr_str(jr_lit(jls_00662f2faca10bf8))) ))
+            (( jm_putF_3__hSOS__xString_0_String(MultipassNoCacheWaypoint__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_00a295ffcb4f2302)), jr_strOf(l_pathFindingInfo)), this, jr_str(jr_lit(jls_00662f2faca10bf8))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -156,7 +156,7 @@ MultipassNoCacheWaypoint__m_getPathsList_3__pOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = jm_createN_4__hOOIO(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState) ))
+        (( l_list = jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2, l_multipassState) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -179,7 +179,7 @@ MultipassNoCacheWaypoint__m_getPathsList_3__pOOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(MultipassNoCacheWaypoint__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_00662f2faca10bf8)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(MultipassNoCacheWaypoint__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_00662f2faca10bf8)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -190,27 +190,27 @@ MultipassNoCacheWaypoint__m_getPathsList_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M MultipassNoCacheWaypoint__m_getPathsList_3__pOOO 4 4
-MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO() {
+functions -M MultipassNoCacheWaypoint__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState 4 4
+MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_startGeographicMapCellPosition=${2/#$jMIN/$jMINX}
-    local -i l_startGeographicMapCellPosition=0 l_endList=0 l_endGeographicMapCellPosition=0 l_index=0 jfirst_N82012=0
+    local -i l_startGeographicMapCellPosition=0 l_endList=0 l_endGeographicMapCellPosition=0 l_index=0 jfirst_N82027=0
     (( l_startGeographicMapCellPosition = p_startGeographicMapCellPosition ))
     (( l_endList = jm_getEndGeographicMapCellPositionList_0(MultipassNoCacheWaypoint__uget_ownerLayer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_endGeographicMapCellPosition = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_endList) ))
+    (( l_endGeographicMapCellPosition = jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_endList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_startGeographicMapCellPosition == l_endGeographicMapCellPosition))) )); then
         (( l_index = ji((jm_size_0(l_endList) - 1)) ))
-        (( jfirst_N82012 = 1 ))
+        (( jfirst_N82027 = 1 ))
         while true; do
-            if (( (!jfirst_N82012) )); then
+            if (( (!jfirst_N82027) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N82012 = 0 ))
+            (( jfirst_N82027 = 0 ))
             if (( (!jt(jb((l_index >= 0)))) )); then
                 break
             fi
@@ -229,25 +229,25 @@ MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO() {
     (( l_endGeographicMapCellPosition )); return
     (( 0 )); return
 }
-functions -M MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO 2 2
-MultipassNoCacheWaypoint__m_onEvent_1__pO() {
+functions -M MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition 2 2
+MultipassNoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M MultipassNoCacheWaypoint__m_onEvent_1__pO 2 2
-MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO() {
+functions -M MultipassNoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_event=${2/#$jMIN/$jMINX}
     local -i l_event=0
     (( l_event = p_event ))
     (( 0 )); return
 }
-functions -M MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO 2 2
+functions -M MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent 2 2
 MultipassNoCacheWaypoint__m_reset_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_clear_0(jm_getConnectedWaypointList_0(this)) ))
@@ -257,7 +257,7 @@ MultipassNoCacheWaypoint__m_reset_0() {
     (( 0 )); return
 }
 functions -M MultipassNoCacheWaypoint__m_reset_0 1 1
-MultipassNoCacheWaypoint__m_visit_1__pO() {
+MultipassNoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_unitLayer=${2/#$jMIN/$jMINX}
     local -i l_unitLayer=0 l_size=0 l_unitWaypointBehavior=0 l_rtsLayer=0
     (( l_unitLayer = p_unitLayer ))
@@ -279,7 +279,7 @@ MultipassNoCacheWaypoint__m_visit_1__pO() {
                 break
             fi
             if (( jt(jm_isDestroyed_0(l_rtsLayer)) )); then
-                (( jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer) ))
+                (( jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -288,7 +288,7 @@ MultipassNoCacheWaypoint__m_visit_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer) ))
+                (( jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0, l_rtsLayer) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -301,7 +301,7 @@ MultipassNoCacheWaypoint__m_visit_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M MultipassNoCacheWaypoint__m_visit_1__pO 2 2
+functions -M MultipassNoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_f63c0ef27ae7530d=(83 116 97 114 116 32 115 104 111 117 108 100 32 110 111 116 32 98 101 32 69 110 100 58 32)
 typeset -ga jls_00a295ffcb4f2302=(112 97 116 104 70 105 110 100 105 110 103 73 110 102 111 58 32)

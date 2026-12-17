@@ -95,7 +95,7 @@ CommandForm__init_4() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(CommandForm__uget_logUtil(this), jgetf_EXCEPTION(CommandForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(CommandForm__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(CommandForm__uget_logUtil(this), jgetf_EXCEPTION(CommandForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(CommandForm__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -118,16 +118,16 @@ CommandForm__new_4() {
     (( this )); return
 }
 functions -M CommandForm__new_4 4 4
-CommandForm__m_initCommands_1__pO() {
+CommandForm__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
     local -i l_cmdListener=0
     (( l_cmdListener = p_cmdListener ))
     (( 0 )); return
 }
-functions -M CommandForm__m_initCommands_1__pO 2 2
+functions -M CommandForm__m_initCommands_1__pO__xCommandListener 2 2
 CommandForm__m_open_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b))) ))
+    (( jm_putF_3__hSOS__xString_0_String(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,7 +136,7 @@ CommandForm__m_open_0() {
 functions -M CommandForm__m_open_0 1 1
 CommandForm__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jgetf_CLOSE(CommandForm__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jgetf_CLOSE(CommandForm__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -158,39 +158,39 @@ CommandForm__m_getSourceId_0() {
     (( 0 )); return
 }
 functions -M CommandForm__m_getSourceId_0 1 1
-CommandForm__m_addCommand_1__pO() {
+CommandForm__m_addCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0
     (( l_command = p_command ))
-    (( jm_push_1__hO(CommandForm__uget_commandStack(this), l_command) ))
+    (( jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Form__m_addCommand_1__hO(this, l_command) ))
+    (( Form__m_addCommand_1__hO__xCommand(this, l_command) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CommandForm__m_addCommand_1__pO 2 2
+functions -M CommandForm__m_addCommand_1__pO__xCommand 2 2
 CommandForm__m_removeAllCommands_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N77903=0
+    local -i l_size=0 l_index=0 jfirst_N78666=0
     (( l_size = jm_size_0(CommandForm__uget_commandStack(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N77903 = 1 ))
+    (( jfirst_N78666 = 1 ))
     while true; do
-        if (( (!jfirst_N77903) )); then
+        if (( (!jfirst_N78666) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77903 = 0 ))
+        (( jfirst_N78666 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this))) ))
+        (( Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this))) ))
         if (( (jexc != 0) )); then
             break
         fi

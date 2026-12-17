@@ -50,7 +50,7 @@ PathFinderGraphVisitorBase__new_0() {
     (( this )); return
 }
 functions -M PathFinderGraphVisitorBase__new_0 0 0
-PathFinderGraphVisitorBase__m_visit_3__pOOO() {
+PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_graph=${2/#$jMIN/$jMINX} p_startPathFindingNodeList=${3/#$jMIN/$jMINX} p_endPathFindingNodeList=${4/#$jMIN/$jMINX}
     local -i l_graph=0 l_startPathFindingNodeList=0 l_endPathFindingNodeList=0
     (( l_graph = p_graph ))
@@ -62,8 +62,8 @@ PathFinderGraphVisitorBase__m_visit_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M PathFinderGraphVisitorBase__m_visit_3__pOOO 4 4
-PathFinderGraphVisitorBase__m_fixPath_3__pOOO() {
+functions -M PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList 4 4
+PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_startPathFindingNodeList=${2/#$jMIN/$jMINX} p_endPathFindingNodeList=${3/#$jMIN/$jMINX} p_pathList=${4/#$jMIN/$jMINX}
     local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_pathList=0
     (( l_startPathFindingNodeList = p_startPathFindingNodeList ))
@@ -75,8 +75,8 @@ PathFinderGraphVisitorBase__m_fixPath_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M PathFinderGraphVisitorBase__m_fixPath_3__pOOO 4 4
-PathFinderGraphVisitorBase__m_isValid_1__pO() {
+functions -M PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList 4 4
+PathFinderGraphVisitorBase__m_isValid_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_graphPath=${2/#$jMIN/$jMINX}
     local -i l_graphPath=0
     (( l_graphPath = p_graphPath ))
@@ -86,8 +86,8 @@ PathFinderGraphVisitorBase__m_isValid_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PathFinderGraphVisitorBase__m_isValid_1__pO 2 2
-PathFinderGraphVisitorBase__m_getInvalidReason_1__pO() {
+functions -M PathFinderGraphVisitorBase__m_isValid_1__pO__xAny 2 2
+PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_graphPath=${2/#$jMIN/$jMINX}
     local -i l_graphPath=0
     (( l_graphPath = p_graphPath ))
@@ -97,5 +97,5 @@ PathFinderGraphVisitorBase__m_getInvalidReason_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PathFinderGraphVisitorBase__m_getInvalidReason_1__pO 2 2
+functions -M PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny 2 2
 

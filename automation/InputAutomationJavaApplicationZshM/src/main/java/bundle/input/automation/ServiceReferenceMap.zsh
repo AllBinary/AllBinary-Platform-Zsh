@@ -68,31 +68,31 @@ ServiceReferenceMap__m_isEmpty_0() {
     (( 0 )); return
 }
 functions -M ServiceReferenceMap__m_isEmpty_0 1 1
-ServiceReferenceMap__m_containsKey_1__pO() {
+ServiceReferenceMap__m_containsKey_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ServiceReferenceMap__m_containsKey_1__pO 2 2
-ServiceReferenceMap__m_containsValue_1__pO() {
+functions -M ServiceReferenceMap__m_containsKey_1__pO__xAny 2 2
+ServiceReferenceMap__m_containsValue_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ServiceReferenceMap__m_containsValue_1__pO 2 2
-ServiceReferenceMap__m_get_1__pO() {
+functions -M ServiceReferenceMap__m_containsValue_1__pO__xAny 2 2
+ServiceReferenceMap__m_get_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
-    (( jm_getProperty_1__hO(ServiceReferenceMap__uget_serviceReference(this), l_key) )); return
+    (( jm_getProperty_1__hO__xString(ServiceReferenceMap__uget_serviceReference(this), l_key) )); return
     (( 0 )); return
 }
-functions -M ServiceReferenceMap__m_get_1__pO 2 2
-ServiceReferenceMap__m_put_2__pOO() {
+functions -M ServiceReferenceMap__m_get_1__pO__xAny 2 2
+ServiceReferenceMap__m_put_2__pOO__xAny_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX}
     local -i l_key=0 l_value=0
     (( l_key = p_key ))
@@ -100,22 +100,22 @@ ServiceReferenceMap__m_put_2__pOO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ServiceReferenceMap__m_put_2__pOO 3 3
-ServiceReferenceMap__m_remove_1__pO() {
+functions -M ServiceReferenceMap__m_put_2__pOO__xAny_Any 3 3
+ServiceReferenceMap__m_remove_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ServiceReferenceMap__m_remove_1__pO 2 2
-ServiceReferenceMap__m_putAll_1__pO() {
+functions -M ServiceReferenceMap__m_remove_1__pO__xAny 2 2
+ServiceReferenceMap__m_putAll_1__pO__xMap() {
     local -i this=${1/#$jMIN/$jMINX} p_m=${2/#$jMIN/$jMINX}
     local -i l_m=0
     (( l_m = p_m ))
     (( 0 )); return
 }
-functions -M ServiceReferenceMap__m_putAll_1__pO 2 2
+functions -M ServiceReferenceMap__m_putAll_1__pO__xMap 2 2
 ServiceReferenceMap__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

@@ -86,7 +86,7 @@ RTSLayerCostAnimation__new_2() {
     (( this )); return
 }
 functions -M RTSLayerCostAnimation__new_2 2 2
-RTSLayerCostAnimation__m_updateMeasurement_1__pO() {
+RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -108,19 +108,19 @@ RTSLayerCostAnimation__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M RTSLayerCostAnimation__m_updateMeasurement_1__pO 2 2
-RTSLayerCostAnimation__m_onEvent_1__pO() {
+functions -M RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics 2 2
+RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_event=${2/#$jMIN/$jMINX}
     local -i l_event=0
     (( l_event = p_event ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayerCostAnimation__m_onEvent_1__pO 2 2
-RTSLayerCostAnimation__m_onTechEvent_1__pO() {
+functions -M RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_event=${2/#$jMIN/$jMINX}
     local -i l_event=0 l_e=0 l_commonStrings=0
     (( l_event = p_event ))
@@ -138,7 +138,7 @@ RTSLayerCostAnimation__m_onTechEvent_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(RTSLayerCostAnimation__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_591db2311f70106c)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(RTSLayerCostAnimation__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_591db2311f70106c)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -148,7 +148,7 @@ RTSLayerCostAnimation__m_onTechEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M RTSLayerCostAnimation__m_onTechEvent_1__pO 2 2
+functions -M RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject 2 2
 RTSLayerCostAnimation__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RTSLayerCostAnimation__uset_len(this, 0) ))
@@ -163,17 +163,17 @@ RTSLayerCostAnimation__m_update_0() {
     (( 0 )); return
 }
 functions -M RTSLayerCostAnimation__m_update_0 1 1
-RTSLayerCostAnimation__m_paintXY_3__pOII() {
+RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_adjustedCostY=0 l_xa=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_process_1__hO(RTSLayerCostAnimation__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(RTSLayerCostAnimation__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Animation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y) ))
+    (( Animation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -186,13 +186,13 @@ RTSLayerCostAnimation__m_paintXY_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawChars_6__hAIIIII(l_graphics, RTSLayerCostAnimation__uget_costString(this), 0, RTSLayerCostAnimation__uget_len(this), ji((l_x + RTSLayerCostAnimation__uget_adjustedCostX(this))), ji((l_y + l_adjustedCostY)), 0) ))
+    (( jm_drawChars_6__hAIIIII__x0_int_int_int_int_int(l_graphics, RTSLayerCostAnimation__uget_costString(this), 0, RTSLayerCostAnimation__uget_len(this), ji((l_x + RTSLayerCostAnimation__uget_adjustedCostX(this))), ji((l_y + l_adjustedCostY)), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayerCostAnimation__m_paintXY_3__pOII 4 4
+functions -M RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_d39da613f96695e4=(36)
 typeset -ga jls_591db2311f70106c=(111 110 84 101 99 104 69 118 101 110 116)

@@ -70,16 +70,16 @@ MidletExitProcessorFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M MidletExitProcessorFactory__s_getInstance_0 0 0
-MidletExitProcessorFactory__m_getExitInstance_1__pO() {
+MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet() {
     local -i this=${1/#$jMIN/$jMINX} p_midlet=${2/#$jMIN/$jMINX}
     local -i l_midlet=0
     (( l_midlet = p_midlet ))
-    if (( jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO(l_midlet)) || jt(J2MEUtil__s_isJ2ME_0())))) )); then
+    if (( jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet)) || jt(J2MEUtil__s_isJ2ME_0())))) )); then
         (( Processor__s_getInstance_0() )); return
     else
         (( MidletExitProcessor__new_1(l_midlet) )); return
     fi
     (( 0 )); return
 }
-functions -M MidletExitProcessorFactory__m_getExitInstance_1__pO 2 2
+functions -M MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet 2 2
 

@@ -67,14 +67,14 @@ LayerManagerEvent__m_getLayerInterface_0() {
     (( 0 )); return
 }
 functions -M LayerManagerEvent__m_getLayerInterface_0 1 1
-LayerManagerEvent__m_setLayerInterface_1__pO() {
+LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
     (( LayerManagerEvent__uset_layerInterface(this, l_layerInterface) ))
     (( 0 )); return
 }
-functions -M LayerManagerEvent__m_setLayerInterface_1__pO 2 2
+functions -M LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer 2 2
 LayerManagerEvent__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0

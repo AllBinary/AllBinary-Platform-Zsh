@@ -84,32 +84,32 @@ WaypointBase__m_getSound_0() {
     (( 0 )); return
 }
 functions -M WaypointBase__m_getSound_0 1 1
-WaypointBase__m_setAllBinaryGameLayerManager_1__pO() {
+WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameLayerManager=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
     (( WaypointBase__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager) ))
     (( 0 )); return
 }
-functions -M WaypointBase__m_setAllBinaryGameLayerManager_1__pO 2 2
+functions -M WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2 2
 WaypointBase__m_getConnectedWaypointList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( WaypointBase__uget_connectedWaypointList(this) )); return
     (( 0 )); return
 }
 functions -M WaypointBase__m_getConnectedWaypointList_0 1 1
-WaypointBase__m_onEvent_1__pO() {
+WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WaypointBase__m_onEvent_1__pO 2 2
-WaypointBase__m_getPathFindingInfo_1__pO() {
+functions -M WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
@@ -119,8 +119,8 @@ WaypointBase__m_getPathFindingInfo_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WaypointBase__m_getPathFindingInfo_1__pO 2 2
-WaypointBase__m_getPathsList_3__pOOO() {
+functions -M WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition 2 2
+WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX} p_pathFindingInfo=${3/#$jMIN/$jMINX} p_multipassState=${4/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0 l_pathFindingInfo=0 l_multipassState=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
@@ -132,8 +132,8 @@ WaypointBase__m_getPathsList_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M WaypointBase__m_getPathsList_3__pOOO 4 4
-WaypointBase__m_getPathsListRunnable_1__pO() {
+functions -M WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState 4 4
+WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
@@ -143,8 +143,8 @@ WaypointBase__m_getPathsListRunnable_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WaypointBase__m_getPathsListRunnable_1__pO 2 2
-WaypointBase__m_getPathsListFromCacheOnly_1__pO() {
+functions -M WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition 2 2
+WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
@@ -154,14 +154,14 @@ WaypointBase__m_getPathsListFromCacheOnly_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WaypointBase__m_getPathsListFromCacheOnly_1__pO 2 2
-WaypointBase__m_visit_1__pO() {
+functions -M WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition 2 2
+WaypointBase__m_visit_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_unitLayer=${2/#$jMIN/$jMINX}
     local -i l_unitLayer=0
     (( l_unitLayer = p_unitLayer ))
     (( 0 )); return
 }
-functions -M WaypointBase__m_visit_1__pO 2 2
+functions -M WaypointBase__m_visit_1__pO__xPathFindingLayerInterface 2 2
 WaypointBase__m_reset_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

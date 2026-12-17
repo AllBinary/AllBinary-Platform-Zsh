@@ -50,11 +50,11 @@ LoadTextures__new_0() {
     (( this )); return
 }
 functions -M LoadTextures__new_0 0 0
-LoadTextures__m_load_1__pO() {
+LoadTextures__m_load_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
     (( 0 )); return
 }
-functions -M LoadTextures__m_load_1__pO 2 2
+functions -M LoadTextures__m_load_1__pO__xGL10 2 2
 

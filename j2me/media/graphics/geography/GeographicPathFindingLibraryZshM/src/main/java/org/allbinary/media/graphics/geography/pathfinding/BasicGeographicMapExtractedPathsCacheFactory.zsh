@@ -74,7 +74,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII() {
             if (( (!jt(jb((l_index >= BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths(this))))) )); then
                 break
             fi
-            (( jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths)) ))
+            (( jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -98,7 +98,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0() {
     (( 0 )); return
 }
 functions -M BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0 1 1
-BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO() {
+BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0 l_index=0 jfirst_N67035=0
     (( l_list = p_list ))
@@ -112,7 +112,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO() {
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        (( jm_release_1__hO(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list, l_index)) ))
+        (( jm_release_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -124,11 +124,11 @@ BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), l_list) ))
+    (( jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO 2 2
+functions -M BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList 2 2
 

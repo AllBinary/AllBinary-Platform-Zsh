@@ -95,25 +95,25 @@ ResourceUtil__m_setLoadingPaths_2__pSS() {
     local -i l_path=0 l_ext=0
     (( l_path = p_path ))
     (( l_ext = p_ext ))
-    (( jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str(jr_lit(jls_482edfa5d397afc1))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str(jr_lit(jls_482edfa5d397afc1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M ResourceUtil__m_setLoadingPaths_2__pSS 3 3
-ResourceUtil__m_setClassLoader_1__pO() {
+ResourceUtil__m_setClassLoader_1__pO__xClassLoader() {
     local -i this=${1/#$jMIN/$jMINX} p_classLoader=${2/#$jMIN/$jMINX}
     local -i l_classLoader=0
     (( l_classLoader = p_classLoader ))
-    (( jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_02a9d31d4de8db95))), jr_classNameOf(l_classLoader))), this, jr_str(jr_lit(jls_205946cd36297f78))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_02a9d31d4de8db95))), jr_classNameOf(l_classLoader))), this, jr_str(jr_lit(jls_205946cd36297f78))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( ResourceUtil__sset_classLoader(l_classLoader) ))
     (( 0 )); return
 }
-functions -M ResourceUtil__m_setClassLoader_1__pO 2 2
+functions -M ResourceUtil__m_setClassLoader_1__pO__xClassLoader 2 2
 ResourceUtil__m_getResourceAsStream_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0 l_inputStream=0
@@ -181,14 +181,14 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI() {
     (( 0 )); return
 }
 functions -M ResourceUtil__m_getResourceAsStreamAtStart_2__pSI 3 3
-ResourceUtil__m_addResource_2__pSO() {
+ResourceUtil__m_addResource_2__pSO__xString_Integer() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX}
     local -i l_resource=0 l_value=0
     (( l_resource = p_resource ))
     (( l_value = p_value ))
     (( 0 )); return
 }
-functions -M ResourceUtil__m_addResource_2__pSO 3 3
+functions -M ResourceUtil__m_addResource_2__pSO__xString_Integer 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_482edfa5d397afc1=(115 101 116 76 111 97 100 105 110 103 80 97 116 104 115)
 typeset -ga jls_02a9d31d4de8db95=(82 101 115 111 117 114 99 101 32 76 111 97 100 101 114 58 32)

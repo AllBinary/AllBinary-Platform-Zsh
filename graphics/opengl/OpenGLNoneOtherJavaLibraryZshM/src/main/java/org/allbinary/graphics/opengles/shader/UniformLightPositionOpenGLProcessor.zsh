@@ -55,12 +55,12 @@ UniformLightPositionOpenGLProcessor__new_2() {
     (( this )); return
 }
 functions -M UniformLightPositionOpenGLProcessor__new_2 2 2
-UniformLightPositionOpenGLProcessor__m_process_2__pOO() {
+UniformLightPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_unused=${3/#$jMIN/$jMINX}
     local -i l_gl=0 l_unused=0
     (( l_gl = p_gl ))
     (( l_unused = p_unused ))
     (( 0 )); return
 }
-functions -M UniformLightPositionOpenGLProcessor__m_process_2__pOO 3 3
+functions -M UniformLightPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any 3 3
 

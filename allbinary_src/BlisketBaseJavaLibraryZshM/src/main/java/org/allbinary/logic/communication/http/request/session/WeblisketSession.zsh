@@ -69,7 +69,7 @@ WeblisketSession__init_b_2() {
         (( 0 )); return
     fi
     if (( jt(jb((jm_getStoreName_0(this) == 0))) )); then
-        (( jm_setStoreName_1__hO(this, jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))) ))
+        (( jm_setStoreName_1__hO__xString(this, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -137,33 +137,33 @@ WeblisketSession__m_setAuthenticated_0() {
     (( 0 )); return
 }
 functions -M WeblisketSession__m_setAuthenticated_0 1 1
-WeblisketSession__m_setRole_1__pO() {
+WeblisketSession__m_setRole_1__pO__xUserRole() {
     local -i this=${1/#$jMIN/$jMINX} p_aRole=${2/#$jMIN/$jMINX}
     local -i l_aRole=0
     (( l_aRole = p_aRole ))
-    (( jm_setAttribute_2__hSO(WeblisketSession__uget_session(this), jm_toString_0(UserRoleData__sget_NAME()), l_aRole) ))
+    (( jm_setAttribute_2__hSO__xString_UserRole(WeblisketSession__uget_session(this), jm_toString_0(UserRoleData__sget_NAME()), l_aRole) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WeblisketSession__m_setRole_1__pO 2 2
-WeblisketSession__m_setAttempts_1__pO() {
+functions -M WeblisketSession__m_setRole_1__pO__xUserRole 2 2
+WeblisketSession__m_setAttempts_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( jm_setAttribute_2__hSO(WeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS(), l_value) ))
+    (( jm_setAttribute_2__hSO__xString_Integer(WeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS(), l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WeblisketSession__m_setAttempts_1__pO 2 2
+functions -M WeblisketSession__m_setAttempts_1__pO__xInteger 2 2
 WeblisketSession__m_setTimeout_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( jm_setAttribute_2__hUS(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT(), l_value) ))
+    (( jm_setAttribute_2__hUS__x0_String(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT(), l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -174,7 +174,7 @@ WeblisketSession__m_setStoreName_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( jm_setAttribute_2__hUS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value) ))
+    (( jm_setAttribute_2__hSS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -225,7 +225,7 @@ WeblisketSession__m_getTimeout_0() {
 functions -M WeblisketSession__m_getTimeout_0 1 1
 WeblisketSession__m_getStoreName_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_getAttribute_1__hU(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0())) )); return
+    (( jm_getAttribute_1__hS(WeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0())) )); return
     (( 0 )); return
 }
 functions -M WeblisketSession__m_getStoreName_0 1 1
@@ -266,7 +266,7 @@ WeblisketSession__m_getOrder_0() {
                 (( 0 )); return
             fi
         fi
-        (( jm_setAttribute_2__hSO(WeblisketSession__uget_session(this), l_basketName, l_orderInterface) ))
+        (( jm_setAttribute_2__hSO__xString_OrderInterface(WeblisketSession__uget_session(this), l_basketName, l_orderInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

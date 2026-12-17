@@ -96,14 +96,14 @@ VectorInfo__m_getPoints_0() {
     (( 0 )); return
 }
 functions -M VectorInfo__m_getPoints_0 1 1
-VectorInfo__m_setPoints_1__pA() {
+VectorInfo__m_setPoints_1__pA__xintAA() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX}
     local -i l_points=0
     (( l_points = p_points ))
     (( VectorInfo__uset_points(this, l_points) ))
     (( 0 )); return
 }
-functions -M VectorInfo__m_setPoints_1__pA 2 2
+functions -M VectorInfo__m_setPoints_1__pA__xintAA 2 2
 VectorInfo__m_getTotalFrames_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( VectorInfo__uget_totalFrames(this) )); return

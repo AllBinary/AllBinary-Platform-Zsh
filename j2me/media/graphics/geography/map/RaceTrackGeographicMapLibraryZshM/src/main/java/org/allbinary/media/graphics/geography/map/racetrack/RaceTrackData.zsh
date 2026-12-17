@@ -108,28 +108,28 @@ RaceTrackData__new_7() {
     (( this )); return
 }
 functions -M RaceTrackData__new_7 7 7
-RaceTrackData__m_setMapArray_1__pA() {
+RaceTrackData__m_setMapArray_1__pA__xintAA() {
     local -i this=${1/#$jMIN/$jMINX} p_mapArray=${2/#$jMIN/$jMINX}
     local -i l_mapArray=0
     (( l_mapArray = p_mapArray ))
     (( RaceTrackData__uset_mapArray(this, l_mapArray) ))
     (( 0 )); return
 }
-functions -M RaceTrackData__m_setMapArray_1__pA 2 2
+functions -M RaceTrackData__m_setMapArray_1__pA__xintAA 2 2
 RaceTrackData__m_getMapArray_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RaceTrackData__uget_mapArray(this) )); return
     (( 0 )); return
 }
 functions -M RaceTrackData__m_getMapArray_0 1 1
-RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA() {
+RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_cellTypeIdToGeographicMapCellTypeArray=${2/#$jMIN/$jMINX}
     local -i l_cellTypeIdToGeographicMapCellTypeArray=0
     (( l_cellTypeIdToGeographicMapCellTypeArray = p_cellTypeIdToGeographicMapCellTypeArray ))
     (( RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray(this, l_cellTypeIdToGeographicMapCellTypeArray) ))
     (( 0 )); return
 }
-functions -M RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA 2 2
+functions -M RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA 2 2
 RaceTrackData__m_getCellTypeIdToGeographicMapCellTypeArray_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RaceTrackData__uget_cellTypeIdToGeographicMapCellTypeArray(this) )); return
@@ -170,42 +170,42 @@ RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0() {
     (( 0 )); return
 }
 functions -M RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0 1 1
-RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA() {
+RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA() {
     local -i this=${1/#$jMIN/$jMINX} p_overPassGeographicMapCellPositionArray=${2/#$jMIN/$jMINX}
     local -i l_overPassGeographicMapCellPositionArray=0
     (( l_overPassGeographicMapCellPositionArray = p_overPassGeographicMapCellPositionArray ))
     (( RaceTrackData__uset_overPassGeographicMapCellPositionArray(this, l_overPassGeographicMapCellPositionArray) ))
     (( 0 )); return
 }
-functions -M RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA 2 2
+functions -M RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA 2 2
 RaceTrackData__m_getTileSetImage_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RaceTrackData__uget_tileSetImage(this) )); return
     (( 0 )); return
 }
 functions -M RaceTrackData__m_getTileSetImage_0 1 1
-RaceTrackData__m_setTileSetImage_1__pO() {
+RaceTrackData__m_setTileSetImage_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_tileSetImage=${2/#$jMIN/$jMINX}
     local -i l_tileSetImage=0
     (( l_tileSetImage = p_tileSetImage ))
     (( RaceTrackData__uset_tileSetImage(this, l_tileSetImage) ))
     (( 0 )); return
 }
-functions -M RaceTrackData__m_setTileSetImage_1__pO 2 2
+functions -M RaceTrackData__m_setTileSetImage_1__pO__xImage 2 2
 RaceTrackData__m_getMiniTileSetImage_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RaceTrackData__uget_miniTileSetImage(this) )); return
     (( 0 )); return
 }
 functions -M RaceTrackData__m_getMiniTileSetImage_0 1 1
-RaceTrackData__m_setMiniTileSetImage_1__pO() {
+RaceTrackData__m_setMiniTileSetImage_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_miniTileSetImage=${2/#$jMIN/$jMINX}
     local -i l_miniTileSetImage=0
     (( l_miniTileSetImage = p_miniTileSetImage ))
     (( RaceTrackData__uset_miniTileSetImage(this, l_miniTileSetImage) ))
     (( 0 )); return
 }
-functions -M RaceTrackData__m_setMiniTileSetImage_1__pO 2 2
+functions -M RaceTrackData__m_setMiniTileSetImage_1__pO__xImage 2 2
 RaceTrackData__m_getMiniCellWidth_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RaceTrackData__uget_miniCellWidth(this) )); return
@@ -234,14 +234,14 @@ RaceTrackData__m_setMiniCellHeight_1__pI() {
     (( 0 )); return
 }
 functions -M RaceTrackData__m_setMiniCellHeight_1__pI 2 2
-RaceTrackData__m_setId_1__pO() {
+RaceTrackData__m_setId_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
     local -i l_id=0
     (( l_id = p_id ))
     (( RaceTrackData__uset_id(this, l_id) ))
     (( 0 )); return
 }
-functions -M RaceTrackData__m_setId_1__pO 2 2
+functions -M RaceTrackData__m_setId_1__pO__xInteger 2 2
 RaceTrackData__m_getId_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RaceTrackData__uget_id(this) )); return

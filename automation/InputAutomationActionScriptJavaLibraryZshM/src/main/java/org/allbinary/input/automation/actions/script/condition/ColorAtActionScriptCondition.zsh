@@ -55,7 +55,7 @@ ColorAtActionScriptCondition__initFields() {
 functions -M ColorAtActionScriptCondition__initFields 1 1
 ColorAtActionScriptCondition__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N72220=0 l_childNode=0 l_locationX=0 l_locationY=0 l_string=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N73518=0 l_childNode=0 l_locationX=0 l_locationY=0 l_string=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptCondition__init_2(this, ColorAtActionScriptCondition__sget_NAME(), l_node) ))
     if (( (jexc != 0) )); then
@@ -66,7 +66,7 @@ ColorAtActionScriptCondition__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU(ColorAtActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
+    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU__xString_0(ColorAtActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,12 +76,12 @@ ColorAtActionScriptCondition__init_1() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N72220 = 1 ))
+        (( jfirst_N73518 = 1 ))
         while true; do
-            if (( (!jfirst_N72220) )); then
+            if (( (!jfirst_N73518) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N72220 = 0 ))
+            (( jfirst_N73518 = 0 ))
             if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
                 break
             fi
@@ -90,7 +90,7 @@ ColorAtActionScriptCondition__init_1() {
                 break
             fi
             if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_LOCATION_X()) == 0))) )); then
-                (( l_locationX = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_locationX = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -99,7 +99,7 @@ ColorAtActionScriptCondition__init_1() {
                     break
                 fi
             elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_LOCATION_Y()) == 0))) )); then
-                (( l_locationY = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_locationY = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -108,7 +108,7 @@ ColorAtActionScriptCondition__init_1() {
                     break
                 fi
             elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_RED()) == 0))) )); then
-                (( l_string = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_string = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -117,7 +117,7 @@ ColorAtActionScriptCondition__init_1() {
                     break
                 fi
             elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_RED()) == 0))) )); then
-                (( l_string = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_string = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -126,7 +126,7 @@ ColorAtActionScriptCondition__init_1() {
                     break
                 fi
             elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_GREEN()) == 0))) )); then
-                (( l_string = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_string = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -135,7 +135,7 @@ ColorAtActionScriptCondition__init_1() {
                     break
                 fi
             elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_GREEN()) == 0))) )); then
-                (( l_string = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_string = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -144,7 +144,7 @@ ColorAtActionScriptCondition__init_1() {
                     break
                 fi
             elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_BLUE()) == 0))) )); then
-                (( l_string = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_string = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -153,7 +153,7 @@ ColorAtActionScriptCondition__init_1() {
                     break
                 fi
             elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_BLUE()) == 0))) )); then
-                (( l_string = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_string = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -235,14 +235,14 @@ ColorAtActionScriptCondition__m_getPoint_0() {
     (( 0 )); return
 }
 functions -M ColorAtActionScriptCondition__m_getPoint_0 1 1
-ColorAtActionScriptCondition__m_setPoint_1__pO() {
+ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_point=0
     (( l_point = p_point ))
     (( ColorAtActionScriptCondition__uset_point(this, l_point) ))
     (( 0 )); return
 }
-functions -M ColorAtActionScriptCondition__m_setPoint_1__pO 2 2
+functions -M ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint 2 2
 ColorAtActionScriptCondition__m_showDialog_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_setVisible_1__hZ(jm_getColorAtActionJDialog_0(ColorAtActionScriptCondition__uget_colorAtActionScriptConditionJPanel(this)), 1) ))
@@ -291,7 +291,7 @@ ColorAtActionScriptCondition__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ColorAtActionScriptCondition__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ColorAtActionScriptCondition__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -299,22 +299,22 @@ ColorAtActionScriptCondition__m_toHashMap_0() {
     (( 0 )); return
 }
 functions -M ColorAtActionScriptCondition__m_toHashMap_0 1 1
-ColorAtActionScriptCondition__m_toXmlNode_1__pO() {
+ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
     (( l_document = p_document ))
-    (( l_node = BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this, l_document) ))
+    (( l_node = BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this, l_document) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, ColorAtActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this))) ))
+    (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_0(l_document, ColorAtActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M ColorAtActionScriptCondition__m_toXmlNode_1__pO 2 2
+functions -M ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument 2 2
 ColorAtActionScriptCondition__m_shouldProcess_1__pL() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0 l_capturedBufferedImageCacheable=0 l_bufferedImage=0 l_automaticCacheInterface=0 l_colorInteger=0 l_colorCacheable=0 l_color=0
@@ -335,7 +335,7 @@ ColorAtActionScriptCondition__m_shouldProcess_1__pL() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_colorCacheable = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger) ))
+    (( l_colorCacheable = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -343,7 +343,7 @@ ColorAtActionScriptCondition__m_shouldProcess_1__pL() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isInRange_1__hO(ColorAtActionScriptCondition__uget_colorRangeInterface(this), l_color)) )); then
+    if (( jt(jm_isInRange_1__hO__xColor(ColorAtActionScriptCondition__uget_colorRangeInterface(this), l_color)) )); then
         (( BasicProfileActionScriptCondition__m_shouldProcess_1__hL(this, l_frame) )); return
     fi
     (( 0 )); return
@@ -357,7 +357,7 @@ ColorAtActionScriptCondition__m_log_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ColorAtActionScriptCondition__uget_logUtil(this), l_message, this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ColorAtActionScriptCondition__uget_logUtil(this), l_message, this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -370,14 +370,14 @@ ColorAtActionScriptCondition__m_getColorRangeInterface_0() {
     (( 0 )); return
 }
 functions -M ColorAtActionScriptCondition__m_getColorRangeInterface_0 1 1
-ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO() {
+ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_colorRangeInterface=${2/#$jMIN/$jMINX}
     local -i l_colorRangeInterface=0
     (( l_colorRangeInterface = p_colorRangeInterface ))
     (( ColorAtActionScriptCondition__uset_colorRangeInterface(this, l_colorRangeInterface) ))
     (( 0 )); return
 }
-functions -M ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO 2 2
+functions -M ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_129ff50a18b6e5e6=(73 102 32 67 111 108 111 114 32 65 116)
 typeset -ga jls_ca5fa7f4039dfd77=(67 111 108 111 114 32 65 116 32 65 99 116 105 111 110 32 83 99 114 105 112 116 32 67 111 110 100 105 116 105 111 110 32 78 111 100 101 32 78 117 108 108)

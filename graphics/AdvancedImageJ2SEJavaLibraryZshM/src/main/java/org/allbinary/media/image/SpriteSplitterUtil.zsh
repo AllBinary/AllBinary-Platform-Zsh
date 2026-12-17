@@ -107,7 +107,7 @@ SpriteSplitterUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M SpriteSplitterUtil__s_getInstance_0 0 0
-SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
+SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor() {
     local -i this=${1/#$jMIN/$jMINX} p_imageProcessorInput=${2/#$jMIN/$jMINX} p_totalFrames=${3/#$jMIN/$jMINX} p_totalAnimations=${4/#$jMIN/$jMINX} p_widthReduction=${5/#$jMIN/$jMINX} p_heightReduction=${6/#$jMIN/$jMINX} p_increaseWidth=${7/#$jMIN/$jMINX} p_increaseHeight=${8/#$jMIN/$jMINX} p_spriteType=${9/#$jMIN/$jMINX} p_visitor=${10/#$jMIN/$jMINX}
     local -i l_imageProcessorInput=0 l_totalFrames=0 l_totalAnimations=0 l_widthReduction=0 l_heightReduction=0 l_increaseWidth=0 l_increaseHeight=0 l_spriteType=0 l_visitor=0 l_bufferedImage=0 l_generatedBufferedImageArray=0 l_bufferedImageArray=0 l_index=0 jfirst_N70170=0 l_cellHeight=0 l_cellWidth=0 l_columns=0 l_rows=0 l_imageUtil=0 l_nameEnding=0 l_x=0 l_y=0 l_index2=0 jfirst_N73134=0 l_index3=0 jfirst_N73180=0 l_imageUnifierProperties=0 l_imageUnifierCell=0 jfirst_N74276=0 l_tempBufferedImageArray=0 jfirst_N74388=0 l_generatedBufferedImage=0 l_totalFrames2=0 jfirst_N70774=0 jfirst_N70820=0 jfirst_N71973=0 jfirst_N72085=0
     (( l_imageProcessorInput = p_imageProcessorInput ))
@@ -139,7 +139,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), l_spriteType, this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(SpriteSplitterUtil__uget_logUtil(this), l_spriteType, this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -158,11 +158,11 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_ebf6494107884ad2)), jr_strOfLong(l_columns)), jr_str(jr_lit(jls_d4442b5167763a74))), jr_strOfLong(l_rows)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(SpriteSplitterUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_ebf6494107884ad2)), jr_strOfLong(l_columns)), jr_str(jr_lit(jls_d4442b5167763a74))), jr_strOfLong(l_rows)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_be30dcaeb8f45e62)), jr_strOfLong(l_cellHeight)), jr_str(jr_lit(jls_d765739cd3f18a51))), jr_strOfLong(l_cellWidth)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(SpriteSplitterUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_be30dcaeb8f45e62)), jr_strOfLong(l_cellHeight)), jr_str(jr_lit(jls_d765739cd3f18a51))), jr_strOfLong(l_cellWidth)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -200,7 +200,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
                         break
                     fi
                     if (( jt(jb((jt(jb((l_increaseWidth != 0))) || jt(jb((l_increaseHeight != 0)))))) )); then
-                        (( jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ(l_imageUtil, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1)) ))
+                        (( jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ__x0_int_int_boolean_boolean(l_imageUtil, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
@@ -209,7 +209,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_visit_3__hUSI(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index) ))
+                    (( jm_visit_3__hUSI__x0_String_int(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -221,7 +221,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_str(jr_lit(jls_23e038f39876c562)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(SpriteSplitterUtil__uget_logUtil(this), jr_str(jr_lit(jls_23e038f39876c562)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -241,7 +241,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setImageUnifierCell_1__hO(l_imageUnifierProperties, l_imageUnifierCell) ))
+            (( jm_setImageUnifierCell_1__hO__xImageUnifierCell(l_imageUnifierProperties, l_imageUnifierCell) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -282,11 +282,11 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_generatedBufferedImage = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties) ))
+                (( l_generatedBufferedImage = jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index) ))
+                (( jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -312,7 +312,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_str(jr_lit(jls_5d7bcc60cde0adbe)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(SpriteSplitterUtil__uget_logUtil(this), jr_str(jr_lit(jls_5d7bcc60cde0adbe)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -346,7 +346,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
                         break
                     fi
                     if (( jt(jb((jt(jb((l_increaseWidth != 0))) || jt(jb((l_increaseHeight != 0)))))) )); then
-                        (( jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ(ImageUtil__s_getInstance_0(), jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1)) ))
+                        (( jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ__x0_int_int_boolean_boolean(ImageUtil__s_getInstance_0(), jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
@@ -355,7 +355,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_visit_3__hUSI(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index) ))
+                    (( jm_visit_3__hUSI__x0_String_int(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -383,11 +383,11 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setImageUnifierCell_1__hO(l_imageUnifierProperties, l_imageUnifierCell) ))
+            (( jm_setImageUnifierCell_1__hO__xImageUnifierCell(l_imageUnifierProperties, l_imageUnifierCell) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_str(jr_lit(jls_4c1e84d884797b8c)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(SpriteSplitterUtil__uget_logUtil(this), jr_str(jr_lit(jls_4c1e84d884797b8c)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -428,11 +428,11 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_generatedBufferedImage = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties) ))
+                (( l_generatedBufferedImage = jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index) ))
+                (( jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -447,7 +447,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO() {
     fi
     (( 0 )); return
 }
-functions -M SpriteSplitterUtil__m_process_9__pOIIIIIISO 10 10
+functions -M SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor 10 10
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_ea1536b13a383bc1=(82 111 119 32 84 111 116 97 108 58)
 typeset -ga jls_bdc4058b72417e96=(67 111 108 117 109 110 32 84 111 116 97 108 58)

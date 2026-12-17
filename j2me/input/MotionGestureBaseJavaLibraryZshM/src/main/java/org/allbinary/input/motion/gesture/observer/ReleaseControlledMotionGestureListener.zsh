@@ -60,7 +60,7 @@ ReleaseControlledMotionGestureListener__init_1() {
         (( 0 )); return
     fi
     (( ReleaseControlledMotionGestureListener__initFields(this) ))
-    (( jm_putF_3__hSOS(ReleaseControlledMotionGestureListener__uget_logUtil(this), jgetf_START(ReleaseControlledMotionGestureListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ReleaseControlledMotionGestureListener__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ReleaseControlledMotionGestureListener__uget_logUtil(this), jgetf_START(ReleaseControlledMotionGestureListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ReleaseControlledMotionGestureListener__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,106 +80,106 @@ ReleaseControlledMotionGestureListener__new_1() {
     (( this )); return
 }
 functions -M ReleaseControlledMotionGestureListener__new_1 1 1
-ReleaseControlledMotionGestureListener__m_onEvent_1__pO() {
+ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(ReleaseControlledMotionGestureListener__uget_commonStrings(this)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(ReleaseControlledMotionGestureListener__uget_commonStrings(this)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_onEvent_1__pO 2 2
-ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO() {
+functions -M ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_ev=${2/#$jMIN/$jMINX}
     local -i l_ev=0
     (( l_ev = p_ev ))
-    (( jm_onMotionGestureEvent_1__hO(this, l_ev) ))
+    (( jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO 2 2
-ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO() {
+functions -M ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
+ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_ev=${2/#$jMIN/$jMINX}
     local -i l_ev=0
     (( l_ev = p_ev ))
-    (( jm_onMotionGestureEvent_1__hO(this, l_ev) ))
+    (( jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO 2 2
-ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO() {
+functions -M ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
+ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_ev=${2/#$jMIN/$jMINX}
     local -i l_ev=0
     (( l_ev = p_ev ))
-    (( jm_onMotionGestureEvent_1__hO(this, l_ev) ))
+    (( jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO 2 2
-ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO() {
+functions -M ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
+ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_ev=${2/#$jMIN/$jMINX}
     local -i l_ev=0
     (( l_ev = p_ev ))
-    (( jm_onMotionGestureEvent_1__hO(this, l_ev) ))
+    (( jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO 2 2
-ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO() {
+functions -M ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
+ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_ev=${2/#$jMIN/$jMINX}
     local -i l_ev=0
     (( l_ev = p_ev ))
-    (( jm_onMotionGestureEvent_1__hO(this, l_ev) ))
+    (( jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO 2 2
-ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO() {
+functions -M ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
+ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_ev=${2/#$jMIN/$jMINX}
     local -i l_ev=0
     (( l_ev = p_ev ))
-    (( jm_onMotionGestureEvent_1__hO(this, l_ev) ))
+    (( jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO 2 2
-ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO() {
+functions -M ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
+ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_ev=${2/#$jMIN/$jMINX}
     local -i l_ev=0
     (( l_ev = p_ev ))
-    (( jm_onMotionGestureEvent_1__hO(this, l_ev) ))
+    (( jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO 2 2
-ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO() {
+functions -M ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
+ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_ev=${2/#$jMIN/$jMINX}
     local -i l_ev=0
     (( l_ev = p_ev ))
-    (( jm_onMotionGestureEvent_1__hO(this, l_ev) ))
+    (( jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO 2 2
-ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO() {
+functions -M ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
+ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_ev=${2/#$jMIN/$jMINX}
     local -i l_ev=0
     (( l_ev = p_ev ))
@@ -188,21 +188,21 @@ ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_onMotionGestureEvent_1__hO(this, l_ev) ))
+    (( jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO 2 2
-ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO() {
+functions -M ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
+ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGestureEvent=${2/#$jMIN/$jMINX}
     local -i l_motionGestureEvent=0
     (( l_motionGestureEvent = p_motionGestureEvent ))
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO 2 2
-ReleaseControlledMotionGestureListener__m_released_1__pO() {
+functions -M ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
+ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_ev=${2/#$jMIN/$jMINX}
     local -i l_ev=0 l_e=0
     (( l_ev = p_ev ))
@@ -224,7 +224,7 @@ ReleaseControlledMotionGestureListener__m_released_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ReleaseControlledMotionGestureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this))), jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this, jr_str(jr_lit(jls_07f0f8afd997460f)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ReleaseControlledMotionGestureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this))), jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this, jr_str(jr_lit(jls_07f0f8afd997460f)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -234,8 +234,8 @@ ReleaseControlledMotionGestureListener__m_released_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_released_1__pO 2 2
-ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO() {
+functions -M ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent 2 2
+ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_ev=${2/#$jMIN/$jMINX}
     local -i l_ev=0 l_motionGestureInput=0
     (( l_ev = p_ev ))
@@ -247,12 +247,12 @@ ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jb((l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())))) )); then
-        (( jm_onPressedMotionGestureEvent_1__hO(this, l_ev) ))
+        (( jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())))) )); then
-        (( jm_released_1__hO(this, l_ev) ))
+        (( jm_released_1__hO__xMotionGestureEvent(this, l_ev) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -267,7 +267,7 @@ ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO 2 2
+functions -M ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_07f0f8afd997460f=(114 101 108 101 97 115 101)
 

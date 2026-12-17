@@ -68,23 +68,23 @@ TouchButtonsPaintable__new_1() {
     (( this )); return
 }
 functions -M TouchButtonsPaintable__new_1 1 1
-TouchButtonsPaintable__m_paint_1__pO() {
+TouchButtonsPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_list=0 l_touchButton=0 l_index=0 jfirst_N68955=0 jfirst_N69114=0
+    local -i l_graphics=0 l_list=0 l_touchButton=0 l_index=0 jfirst_N68982=0 jfirst_N69141=0
     (( l_graphics = p_graphics ))
     (( l_list = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP3_3__hOOI(TouchButtonsPaintable__uget_basicSetColorUtil(this), l_graphics, TouchButtonsPaintable__uget_foregroundBasicColor(this), TouchButtonsPaintable__uget_foregroundColor(this)) ))
+    (( jm_setBasicColorP3_3__hOOI__xGraphics_0_int(TouchButtonsPaintable__uget_basicSetColorUtil(this), l_graphics, TouchButtonsPaintable__uget_foregroundBasicColor(this), TouchButtonsPaintable__uget_foregroundColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_touchButton = 0 ))
     (( l_index = jm_size_0(l_list) ))
-    (( jfirst_N68955 = 1 ))
+    (( jfirst_N68982 = 1 ))
     while true; do
-        (( jfirst_N68955 = 0 ))
+        (( jfirst_N68982 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
@@ -92,7 +92,7 @@ TouchButtonsPaintable__m_paint_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_paint_1__hO(l_touchButton, l_graphics) ))
+        (( jm_paint_1__hO__xGraphics(l_touchButton, l_graphics) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -101,9 +101,9 @@ TouchButtonsPaintable__m_paint_1__pO() {
         (( 0 )); return
     fi
     (( l_index = jm_size_0(l_list) ))
-    (( jfirst_N69114 = 1 ))
+    (( jfirst_N69141 = 1 ))
     while true; do
-        (( jfirst_N69114 = 0 ))
+        (( jfirst_N69141 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
@@ -111,7 +111,7 @@ TouchButtonsPaintable__m_paint_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_paintHint_1__hO(l_touchButton, l_graphics) ))
+        (( jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -121,5 +121,5 @@ TouchButtonsPaintable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TouchButtonsPaintable__m_paint_1__pO 2 2
+functions -M TouchButtonsPaintable__m_paint_1__pO__xGraphics 2 2
 

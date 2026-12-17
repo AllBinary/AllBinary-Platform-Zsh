@@ -51,14 +51,14 @@ MachineAccessControlAddress__new_0() {
     (( this )); return
 }
 functions -M MachineAccessControlAddress__new_0 0 0
-MachineAccessControlAddress__m_compareTo_1__pO() {
+MachineAccessControlAddress__m_compareTo_1__pO__xHardwareComponentInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_componentInterface=${2/#$jMIN/$jMINX}
     local -i l_componentInterface=0
     (( l_componentInterface = p_componentInterface ))
     (( 1 )); return
     (( 0 )); return
 }
-functions -M MachineAccessControlAddress__m_compareTo_1__pO 2 2
+functions -M MachineAccessControlAddress__m_compareTo_1__pO__xHardwareComponentInterface 2 2
 MachineAccessControlAddress__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return

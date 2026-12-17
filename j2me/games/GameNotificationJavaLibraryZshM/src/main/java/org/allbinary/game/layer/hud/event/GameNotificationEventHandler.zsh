@@ -86,7 +86,7 @@ GameNotificationEventHandler__m_removeAllListeners_0() {
         (( 0 )); return
     fi
     if (( jt(jb((l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER()))) )); then
-        (( jm_addListenerInterface_1__hO(this, l_eventListenerInterface) ))
+        (( jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -100,7 +100,7 @@ GameNotificationEventHandler__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M GameNotificationEventHandler__s_getInstance_0 0 0
-GameNotificationEventHandler__m_process_2__pOO() {
+GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX} p_eventListenerInterface=${3/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_eventListenerInterface=0 l_gameNotificationListenerInterface=0
     (( l_eventObject = p_eventObject ))
@@ -109,11 +109,11 @@ GameNotificationEventHandler__m_process_2__pOO() {
         (( 0 )); return
     fi
     (( l_gameNotificationListenerInterface = l_eventListenerInterface ))
-    (( jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface, l_eventObject) ))
+    (( jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(l_gameNotificationListenerInterface, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameNotificationEventHandler__m_process_2__pOO 3 3
+functions -M GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3 3
 

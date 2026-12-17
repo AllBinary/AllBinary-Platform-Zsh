@@ -61,26 +61,26 @@ TopBarView__new_1() {
 functions -M TopBarView__new_1 1 1
 TopBarView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addDomNodeInterface_1__hO(this, this) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M TopBarView__m_addDomNodeInterfaces_0 1 1
-TopBarView__m_toXmlNode_1__pO() {
+TopBarView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_e=0
     (( l_document = p_document ))
     while true; do
-        (( jm_toXmlNode_1__hO(TopBarView__uget_heading(this), l_document) )); return
+        (( jm_toXmlNode_1__hO__xDocument(TopBarView__uget_heading(this), l_document) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TopBarView__uget_logUtil(this), jgetf_FAILURE(TopBarView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TopBarView__uget_logUtil(this), jgetf_FAILURE(TopBarView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -95,7 +95,7 @@ TopBarView__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TopBarView__m_toXmlNode_1__pO 2 2
+functions -M TopBarView__m_toXmlNode_1__pO__xDocument 2 2
 TopBarView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
@@ -111,7 +111,7 @@ TopBarView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TopBarView__uget_logUtil(this), jgetf_EXCEPTION(TopBarView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TopBarView__uget_logUtil(this), jgetf_EXCEPTION(TopBarView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

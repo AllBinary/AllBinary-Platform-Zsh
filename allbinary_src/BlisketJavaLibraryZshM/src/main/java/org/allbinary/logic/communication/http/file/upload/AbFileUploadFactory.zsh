@@ -76,7 +76,7 @@ AbFileUploadFactory__new_0() {
     (( this )); return
 }
 functions -M AbFileUploadFactory__new_0 0 0
-AbFileUploadFactory__m_getFileItemStreamList_1__pO() {
+AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_httpServletRequest=${2/#$jMIN/$jMINX}
     local -i l_httpServletRequest=0 l_fileUpload=0 l_iterator=0 l_items=0 l_fileItemStream=0 l_fileItem=0 l_e=0 l_commonStrings=0
     (( l_httpServletRequest = p_httpServletRequest ))
@@ -85,7 +85,7 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_iterator = jm_getItemIterator_1__hO(l_fileUpload, l_httpServletRequest) ))
+        (( l_iterator = jm_getItemIterator_1__hO__xHttpServletRequest(l_fileUpload, l_httpServletRequest) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -98,15 +98,15 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( HttpFileUploadUtil__s_log_1__hO(l_fileItemStream) ))
+            (( HttpFileUploadUtil__s_log_1__hO__xFileItemStream(l_fileItemStream) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_fileItem = AbFileItem__new_3(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), jm_getBytes_1__hO(FileItemUtil__s_getInstance_0(), l_fileItemStream)) ))
+            (( l_fileItem = AbFileItem__new_3(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), jm_getBytes_1__hO__xFileItemStream(FileItemUtil__s_getInstance_0(), l_fileItemStream)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO(l_items, l_fileItem) ))
+            (( jm_add_1__hO__xAbFileItem(l_items, l_fileItem) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -125,7 +125,7 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2ed604f302e577dd)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2ed604f302e577dd)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -140,8 +140,8 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AbFileUploadFactory__m_getFileItemStreamList_1__pO 2 2
-AbFileUploadFactory__m_getFileItemList_1__pO() {
+functions -M AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest 2 2
+AbFileUploadFactory__m_getFileItemList_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_httpServletRequest=${2/#$jMIN/$jMINX}
     local -i l_httpServletRequest=0 l_abFileUpload=0 l_e=0 l_commonStrings=0
     (( l_httpServletRequest = p_httpServletRequest ))
@@ -150,7 +150,7 @@ AbFileUploadFactory__m_getFileItemList_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_parseRequest_1__hO(l_abFileUpload, l_httpServletRequest) )); return
+        (( jm_parseRequest_1__hO__xHttpServletRequest(l_abFileUpload, l_httpServletRequest) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -161,7 +161,7 @@ AbFileUploadFactory__m_getFileItemList_1__pO() {
             (( 0 )); return
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2ed604f302e577dd)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2ed604f302e577dd)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -176,7 +176,7 @@ AbFileUploadFactory__m_getFileItemList_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AbFileUploadFactory__m_getFileItemList_1__pO 2 2
+functions -M AbFileUploadFactory__m_getFileItemList_1__pO__xHttpServletRequest 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_2ed604f302e577dd=(103 101 116 40 41)
 

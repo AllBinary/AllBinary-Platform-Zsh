@@ -74,13 +74,13 @@ CustomTextAnimation__new_3() {
     (( this )); return
 }
 functions -M CustomTextAnimation__new_3 3 3
-CustomTextAnimation__m_paintXY_3__pOII() {
+CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_existingFont=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(CustomTextAnimation__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,21 +88,21 @@ CustomTextAnimation__m_paintXY_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), CustomTextAnimation__uget_font(this), l_graphics) ))
+    (( jm_setFont_2__hOO__x0_Graphics(CustomTextAnimation__uget_fontDebugFactory(this), CustomTextAnimation__uget_font(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( TextAnimation__m_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y) ))
+    (( TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics) ))
+    (( jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CustomTextAnimation__m_paintXY_3__pOII 4 4
+functions -M CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 CustomTextAnimation__m_setScale_2__pDD() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleX=${2/#$jMIN/$jMINX} p_scaleY=${3/#$jMIN/$jMINX}
     local -i l_scaleX=0 l_scaleY=0
@@ -122,18 +122,18 @@ CustomTextAnimation__m_setScale_2__pDD() {
     (( 0 )); return
 }
 functions -M CustomTextAnimation__m_setScale_2__pDD 3 3
-CustomTextAnimation__m_setTextWithOnMeasure_2__pSO() {
+CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener() {
     local -i this=${1/#$jMIN/$jMINX} p_text=${2/#$jMIN/$jMINX} p_textChangeListener=${3/#$jMIN/$jMINX}
     local -i l_text=0 l_textChangeListener=0
     (( l_text = p_text ))
     (( l_textChangeListener = p_textChangeListener ))
-    (( TextAnimation__m_setTextWithOnMeasure_2__hSO(this, l_text, l_textChangeListener) ))
+    (( TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this, l_text, l_textChangeListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CustomTextAnimation__m_setTextWithOnMeasure_2__pSO 3 3
+functions -M CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener 3 3
 CustomTextAnimation__m_setText_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_text=${2/#$jMIN/$jMINX}
     local -i l_text=0

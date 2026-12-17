@@ -55,7 +55,7 @@ NoImageComparatorConstraints__new_0() {
     (( this )); return
 }
 functions -M NoImageComparatorConstraints__new_0 0 0
-NoImageComparatorConstraints__m_isColorAllowed_3__pIOO() {
+NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX} p_point=${3/#$jMIN/$jMINX} p_color=${4/#$jMIN/$jMINX}
     local -i l_frame=0 l_point=0 l_color=0
     (( l_frame = p_frame ))
@@ -64,13 +64,13 @@ NoImageComparatorConstraints__m_isColorAllowed_3__pIOO() {
     (( 1 )); return
     (( 0 )); return
 }
-functions -M NoImageComparatorConstraints__m_isColorAllowed_3__pIOO 4 4
-NoImageComparatorConstraints__m_isImageValid_1__pO() {
+functions -M NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color 4 4
+NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX}
     local -i l_bufferedImage=0
     (( l_bufferedImage = p_bufferedImage ))
     (( 1 )); return
     (( 0 )); return
 }
-functions -M NoImageComparatorConstraints__m_isImageValid_1__pO 2 2
+functions -M NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage 2 2
 

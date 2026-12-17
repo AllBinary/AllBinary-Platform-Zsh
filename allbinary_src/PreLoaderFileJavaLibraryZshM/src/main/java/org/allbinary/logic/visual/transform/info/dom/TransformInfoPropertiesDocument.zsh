@@ -48,7 +48,7 @@ TransformInfoPropertiesDocument__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( TransformInfoPropertiesDocument__uset_document(this, DomDocumentFileHelper__s_createDocument_1__hO(l_xmlFile)) ))
+    (( TransformInfoPropertiesDocument__uset_document(this, DomDocumentFileHelper__s_createDocument_1__hO__xAbFile(l_xmlFile)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -69,7 +69,7 @@ TransformInfoPropertiesDocument__new_1() {
 functions -M TransformInfoPropertiesDocument__new_1 1 1
 TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_transformInfoPropertiesHashMap=0 l_transformInfosNode=0 l_transformInfosChildNodeList=0 l_transformInfoNodeVector=0 l_size=0 l_node=0 l_transformInfoProperties=0 l_index=0 jfirst_N71845=0 l_e=0 l_commonStrings=0
+    local -i l_transformInfoPropertiesHashMap=0 l_transformInfosNode=0 l_transformInfosChildNodeList=0 l_transformInfoNodeVector=0 l_size=0 l_node=0 l_transformInfoProperties=0 l_index=0 jfirst_N73143=0 l_e=0 l_commonStrings=0
     while true; do
         (( l_transformInfoPropertiesHashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
@@ -83,12 +83,12 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_transformInfoNodeVector = DomSearchHelper__s_getAllNodes_2__hSO(jgetf_NAME(TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList) ))
+        (( l_transformInfoNodeVector = DomSearchHelper__s_getAllNodes_2__hSO__xString_NodeList(jgetf_NAME(TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(TransformInfoPropertiesDocument__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_02928ebd43d97c04)), jr_strOfLong(jm_size_0(l_transformInfoNodeVector))), this, jr_str(jr_lit(jls_9a5b38768899aafe))) ))
+            (( jm_putF_3__hSOS__xString_0_String(TransformInfoPropertiesDocument__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_02928ebd43d97c04)), jr_strOfLong(jm_size_0(l_transformInfoNodeVector))), this, jr_str(jr_lit(jls_9a5b38768899aafe))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -100,12 +100,12 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
         (( l_node = 0 ))
         (( l_transformInfoProperties = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N71845 = 1 ))
+        (( jfirst_N73143 = 1 ))
         while true; do
-            if (( (!jfirst_N71845) )); then
+            if (( (!jfirst_N73143) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71845 = 0 ))
+            (( jfirst_N73143 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -113,11 +113,11 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_transformInfoProperties = jm_getInstance_1__hO(TransformInfoPropertiesFactory__s_getInstance_0(), l_node) ))
+            (( l_transformInfoProperties = jm_getInstance_1__hO__xNode(TransformInfoPropertiesFactory__s_getInstance_0(), l_node) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSO(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties) ))
+            (( jm_put_2__hSO__xString_TransformInfoProperties(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -136,7 +136,7 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(TransformInfoPropertiesDocument__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9a5b38768899aafe)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TransformInfoPropertiesDocument__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9a5b38768899aafe)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

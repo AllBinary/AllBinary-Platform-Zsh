@@ -106,14 +106,14 @@ UserConfiguration__m_getUserEmailConfigurationInterface_0() {
     (( 0 )); return
 }
 functions -M UserConfiguration__m_getUserEmailConfigurationInterface_0 1 1
-UserConfiguration__m_setUserEmailConfigurationInterface_1__pO() {
+UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_userEmailConfigurationInterface=${2/#$jMIN/$jMINX}
     local -i l_userEmailConfigurationInterface=0
     (( l_userEmailConfigurationInterface = p_userEmailConfigurationInterface ))
     (( UserConfiguration__uset_userEmailConfigurationInterface(this, l_userEmailConfigurationInterface) ))
     (( 0 )); return
 }
-functions -M UserConfiguration__m_setUserEmailConfigurationInterface_1__pO 2 2
+functions -M UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface 2 2
 UserConfiguration__m_getTimeCreated_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( UserConfiguration__uget_timeCreated(this) )); return
@@ -126,20 +126,20 @@ UserConfiguration__m_getTimeLastModified_0() {
     (( 0 )); return
 }
 functions -M UserConfiguration__m_getTimeLastModified_0 1 1
-UserConfiguration__m_setTimeCreated_1__pO() {
+UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated() {
     local -i this=${1/#$jMIN/$jMINX} p_timeCreated=${2/#$jMIN/$jMINX}
     local -i l_timeCreated=0
     (( l_timeCreated = p_timeCreated ))
     (( UserConfiguration__uset_timeCreated(this, l_timeCreated) ))
     (( 0 )); return
 }
-functions -M UserConfiguration__m_setTimeCreated_1__pO 2 2
-UserConfiguration__m_setTimeLastModified_1__pO() {
+functions -M UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated 2 2
+UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified() {
     local -i this=${1/#$jMIN/$jMINX} p_timeLastModified=${2/#$jMIN/$jMINX}
     local -i l_timeLastModified=0
     (( l_timeLastModified = p_timeLastModified ))
     (( UserConfiguration__uset_timeLastModified(this, l_timeLastModified) ))
     (( 0 )); return
 }
-functions -M UserConfiguration__m_setTimeLastModified_1__pO 2 2
+functions -M UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified 2 2
 

@@ -70,7 +70,7 @@ AllBinaryThreedTiledLayerFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AllBinaryThreedTiledLayerFactory__s_getInstance_0 0 0
-AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO() {
+AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData() {
     local -i this=${1/#$jMIN/$jMINX} p_raceTrackInfo=${2/#$jMIN/$jMINX} p_raceTrackData=${3/#$jMIN/$jMINX}
     local -i l_raceTrackInfo=0 l_raceTrackData=0
     (( l_raceTrackInfo = p_raceTrackInfo ))
@@ -81,7 +81,7 @@ AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO 3 3
+functions -M AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_f5557e83150e26c9=(78 111 32 84 104 114 101 101 100)
 

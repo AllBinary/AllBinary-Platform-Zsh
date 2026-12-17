@@ -88,11 +88,11 @@ ViewPositionBase__m_getZ2_0() {
     (( 0 )); return
 }
 functions -M ViewPositionBase__m_getZ2_0 1 1
-ViewPositionBase__m_setAllbinaryLayer_1__pO() {
+ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayer=${2/#$jMIN/$jMINX}
     local -i l_allbinaryLayer=0
     (( l_allbinaryLayer = p_allbinaryLayer ))
     (( 0 )); return
 }
-functions -M ViewPositionBase__m_setAllbinaryLayer_1__pO 2 2
+functions -M ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny 2 2
 

@@ -42,7 +42,7 @@ MotionRectanglesResultsFrameCacheable__init_2() {
     fi
     (( MotionRectanglesResultsFrameCacheable__initFields(this) ))
     (( MotionRectanglesResultsFrameCacheable__uset_frame(this, l_frame) ))
-    (( jm_setMotionRectangles_1__hO(this, l_motionRectangles) ))
+    (( jm_setMotionRectangles_1__hO__xMotionRectangles(this, l_motionRectangles) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,14 +73,14 @@ MotionRectanglesResultsFrameCacheable__m_getMotionRectangles_0() {
     (( 0 )); return
 }
 functions -M MotionRectanglesResultsFrameCacheable__m_getMotionRectangles_0 1 1
-MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO() {
+MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO__xMotionRectangles() {
     local -i this=${1/#$jMIN/$jMINX} p_motionRectangles=${2/#$jMIN/$jMINX}
     local -i l_motionRectangles=0
     (( l_motionRectangles = p_motionRectangles ))
     (( MotionRectanglesResultsFrameCacheable__uset_motionRectangles(this, l_motionRectangles) ))
     (( 0 )); return
 }
-functions -M MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO 2 2
+functions -M MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO__xMotionRectangles 2 2
 MotionRectanglesResultsFrameCacheable__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0

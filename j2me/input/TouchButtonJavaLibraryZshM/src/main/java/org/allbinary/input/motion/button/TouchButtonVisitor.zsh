@@ -50,12 +50,12 @@ TouchButtonVisitor__new_0() {
     (( this )); return
 }
 functions -M TouchButtonVisitor__new_0 0 0
-TouchButtonVisitor__m_process_2__pOS() {
+TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX} p_string=${3/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0 l_string=0
     (( l_touchButtonInput = p_touchButtonInput ))
     (( l_string = p_string ))
     (( 0 )); return
 }
-functions -M TouchButtonVisitor__m_process_2__pOS 3 3
+functions -M TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String 3 3
 

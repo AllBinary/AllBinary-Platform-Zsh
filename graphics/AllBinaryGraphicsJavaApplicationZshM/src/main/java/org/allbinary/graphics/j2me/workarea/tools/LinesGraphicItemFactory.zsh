@@ -50,12 +50,12 @@ LinesGraphicItemFactory__new_0() {
     (( this )); return
 }
 functions -M LinesGraphicItemFactory__new_0 0 0
-LinesGraphicItemFactory__m_getInstance_1__pO() {
+LinesGraphicItemFactory__m_getInstance_1__pO__xCanvasJPanel() {
     local -i this=${1/#$jMIN/$jMINX} p_canvasJPanel=${2/#$jMIN/$jMINX}
     local -i l_canvasJPanel=0
     (( l_canvasJPanel = p_canvasJPanel ))
     (( LinesGraphicItem__new_0() )); return
     (( 0 )); return
 }
-functions -M LinesGraphicItemFactory__m_getInstance_1__pO 2 2
+functions -M LinesGraphicItemFactory__m_getInstance_1__pO__xCanvasJPanel 2 2
 

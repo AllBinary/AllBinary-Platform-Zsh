@@ -42,11 +42,11 @@ OrderItemsTag__init_0() {
         (( 0 )); return
     fi
     (( OrderItemsTag__initFields(this) ))
-    (( jm_setTagHelperFactory_1__hO(this, OrderItemsHelperFactory__new_0()) ))
+    (( jm_setTagHelperFactory_1__hO__xOrderItemsHelperFactory(this, OrderItemsHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTagRequestHelperFactory_1__hO(this, OrderItemsRequestHelperFactory__new_0()) ))
+    (( jm_setTagRequestHelperFactory_1__hO__xOrderItemsRequestHelperFactory(this, OrderItemsRequestHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -89,7 +89,7 @@ OrderItemsTag__m_setOrderStatus_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+            (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -103,12 +103,12 @@ OrderItemsTag__m_setOrderStatus_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_method = jm_getMethod_2__hSA(l_helperClass, jr_str(jr_lit(jls_29e318a7bcd91fb1)), l_methodParams) ))
+            (( l_method = jm_getMethod_2__hSA__xString_ClassA(l_helperClass, jr_str(jr_lit(jls_29e318a7bcd91fb1)), l_methodParams) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( l_methodArgs = jr_arrayOfN(1, OrderItemsTag__uget_status(this)) ))
-            (( l_result = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs) ))
+            (( l_result = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -128,7 +128,7 @@ OrderItemsTag__m_setOrderStatus_0() {
         (( jexc = 0 ))
         (( l_error = jr_concat(jr_str(jr_lit(jls_2755562e4970b1ad)), OrderItemsTag__uget_status(this)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(OrderItemsTag__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7e21d2c19b0a4f96)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(OrderItemsTag__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7e21d2c19b0a4f96)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

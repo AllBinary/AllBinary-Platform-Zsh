@@ -95,13 +95,13 @@ LicenseInitInfoUtil__new_0() {
     (( this )); return
 }
 functions -M LicenseInitInfoUtil__new_0 0 0
-LicenseInitInfoUtil__m_write_1__pO() {
+LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_initData=${2/#$jMIN/$jMINX}
     local -i l_initData=0
     (( l_initData = p_initData ))
     (( 0 )); return
 }
-functions -M LicenseInitInfoUtil__m_write_1__pO 2 2
+functions -M LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo 2 2
 LicenseInitInfoUtil__m_read_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_readAgain_1__hI(this, 0) )); return

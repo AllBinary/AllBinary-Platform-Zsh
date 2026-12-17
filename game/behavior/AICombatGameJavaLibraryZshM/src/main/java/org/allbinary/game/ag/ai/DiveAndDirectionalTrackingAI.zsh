@@ -124,7 +124,7 @@ DiveAndDirectionalTrackingAI__new_4() {
     (( this )); return
 }
 functions -M DiveAndDirectionalTrackingAI__new_4 4 4
-DiveAndDirectionalTrackingAI__m_processAI_1__pO() {
+DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -139,7 +139,7 @@ DiveAndDirectionalTrackingAI__m_processAI_1__pO() {
         fi
     fi
     if (( jt(jnot(DiveAndDirectionalTrackingAI__uget_diveP(this))) )); then
-        (( jm_target_1__hO(this, l_allBinaryLayerManager) ))
+        (( jm_target_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -159,7 +159,7 @@ DiveAndDirectionalTrackingAI__m_processAI_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M DiveAndDirectionalTrackingAI__m_processAI_1__pO 2 2
+functions -M DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 DiveAndDirectionalTrackingAI__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( DiveAndDirectionalTrackingAI__uset_diveP(this, 0) ))
@@ -174,7 +174,7 @@ DiveAndDirectionalTrackingAI__m_init_0() {
     (( 0 )); return
 }
 functions -M DiveAndDirectionalTrackingAI__m_init_0 1 1
-DiveAndDirectionalTrackingAI__m_target_1__pO() {
+DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_lastTrackingEvent=0 l_layerInterface=0 l_ownerLayerInterface=0 l_groupArray=0 l_ownerGroupArray=0 l_x=0 l_y=0 l_yDistance=0 l_xDistance=0 l_directionFactory=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -256,7 +256,7 @@ DiveAndDirectionalTrackingAI__m_target_1__pO() {
                 (( 0 )); return
             fi
         else
-            (( jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager) ))
+            (( jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -264,7 +264,7 @@ DiveAndDirectionalTrackingAI__m_target_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M DiveAndDirectionalTrackingAI__m_target_1__pO 2 2
+functions -M DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager 2 2
 DiveAndDirectionalTrackingAI__m_verticalTargeting_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX}
     local -i l_x=0 l_ownerLayerInterface=0
@@ -471,29 +471,29 @@ DiveAndDirectionalTrackingAI__m_isBeyondTarget_0() {
     (( 0 )); return
 }
 functions -M DiveAndDirectionalTrackingAI__m_isBeyondTarget_0 1 1
-DiveAndDirectionalTrackingAI__m_onEvent_1__pO() {
+DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DiveAndDirectionalTrackingAI__m_onEvent_1__pO 2 2
-DiveAndDirectionalTrackingAI__m_onMovement_1__pO() {
+functions -M DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_trackingEvent=${2/#$jMIN/$jMINX}
     local -i l_trackingEvent=0
     (( l_trackingEvent = p_trackingEvent ))
-    (( jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent) ))
+    (( jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DiveAndDirectionalTrackingAI__m_onMovement_1__pO 2 2
-DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO() {
+functions -M DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent 2 2
+DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_destroyedEvent=${2/#$jMIN/$jMINX}
     local -i l_destroyedEvent=0
     (( l_destroyedEvent = p_destroyedEvent ))
@@ -509,8 +509,8 @@ DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO 2 2
-DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO() {
+functions -M DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent 2 2
+DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection() {
     local -i this=${1/#$jMIN/$jMINX} p_lastDirection=${2/#$jMIN/$jMINX}
     local -i l_lastDirection=0 l_value=0
     (( l_lastDirection = p_lastDirection ))
@@ -527,7 +527,7 @@ DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO 2 2
+functions -M DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection 2 2
 DiveAndDirectionalTrackingAI__m_setLastKey_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_lastKey=${2/#$jMIN/$jMINX}
     local -i l_lastKey=0

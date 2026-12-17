@@ -92,13 +92,13 @@ LayerCollisionUtil__new_0() {
     (( this )); return
 }
 functions -M LayerCollisionUtil__new_0 0 0
-LayerCollisionUtil__m_isCollision_2__pOO() {
+LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_myLayer=${2/#$jMIN/$jMINX} p_myLayer2=${3/#$jMIN/$jMINX}
     local -i l_myLayer=0 l_myLayer2=0
     (( l_myLayer = p_myLayer ))
     (( l_myLayer2 = p_myLayer2 ))
-    (( jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2) )); return
+    (( jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2) )); return
     (( 0 )); return
 }
-functions -M LayerCollisionUtil__m_isCollision_2__pOO 3 3
+functions -M LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer 3 3
 

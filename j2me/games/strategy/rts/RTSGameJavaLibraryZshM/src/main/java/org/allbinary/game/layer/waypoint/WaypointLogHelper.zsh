@@ -70,23 +70,23 @@ WaypointLogHelper__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M WaypointLogHelper__s_getInstance_0 0 0
-WaypointLogHelper__m_onWaypointEvent_2__pOO() {
+WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedAdvancedRTSGameLayer=${2/#$jMIN/$jMINX} p_advancedRTSGameLayer=${3/#$jMIN/$jMINX}
     local -i l_associatedAdvancedRTSGameLayer=0 l_advancedRTSGameLayer=0
     (( l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer ))
     (( l_advancedRTSGameLayer = p_advancedRTSGameLayer ))
     (( 0 )); return
 }
-functions -M WaypointLogHelper__m_onWaypointEvent_2__pOO 3 3
-WaypointLogHelper__m_addWaypointFromBuilding_2__pOO() {
+functions -M WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface 3 3
+WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedAdvancedRTSGameLayer=${2/#$jMIN/$jMINX} p_advancedRTSGameLayer=${3/#$jMIN/$jMINX}
     local -i l_associatedAdvancedRTSGameLayer=0 l_advancedRTSGameLayer=0
     (( l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer ))
     (( l_advancedRTSGameLayer = p_advancedRTSGameLayer ))
     (( 0 )); return
 }
-functions -M WaypointLogHelper__m_addWaypointFromBuilding_2__pOO 3 3
-WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO() {
+functions -M WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface 3 3
+WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedAdvancedRTSGameLayer=${2/#$jMIN/$jMINX} p_advancedRTSGameLayer=${3/#$jMIN/$jMINX} p_list=${4/#$jMIN/$jMINX}
     local -i l_associatedAdvancedRTSGameLayer=0 l_advancedRTSGameLayer=0 l_list=0
     (( l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer ))
@@ -94,8 +94,8 @@ WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO() {
     (( l_list = p_list ))
     (( 0 )); return
 }
-functions -M WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO 4 4
-WaypointLogHelper__m_insertWaypoint_4__pOIOS() {
+functions -M WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList 4 4
+WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedAdvancedRTSGameLayer=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX} p_rtsLayer=${4/#$jMIN/$jMINX} p_waypointName=${5/#$jMIN/$jMINX}
     local -i l_associatedAdvancedRTSGameLayer=0 l_index=0 l_rtsLayer=0 l_waypointName=0
     (( l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer ))
@@ -104,8 +104,8 @@ WaypointLogHelper__m_insertWaypoint_4__pOIOS() {
     (( l_waypointName = p_waypointName ))
     (( 0 )); return
 }
-functions -M WaypointLogHelper__m_insertWaypoint_4__pOIOS 5 5
-WaypointLogHelper__m_insertWaypointList_5__pOIOSO() {
+functions -M WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String 5 5
+WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedAdvancedRTSGameLayer=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX} p_rtsLayer=${4/#$jMIN/$jMINX} p_waypointName=${5/#$jMIN/$jMINX} p_list=${6/#$jMIN/$jMINX}
     local -i l_associatedAdvancedRTSGameLayer=0 l_index=0 l_rtsLayer=0 l_waypointName=0 l_list=0
     (( l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer ))
@@ -115,38 +115,38 @@ WaypointLogHelper__m_insertWaypointList_5__pOIOSO() {
     (( l_list = p_list ))
     (( 0 )); return
 }
-functions -M WaypointLogHelper__m_insertWaypointList_5__pOIOSO 6 6
-WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO() {
+functions -M WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList 6 6
+WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedAdvancedRTSGameLayer=${2/#$jMIN/$jMINX} p_pathsList=${3/#$jMIN/$jMINX}
     local -i l_associatedAdvancedRTSGameLayer=0 l_pathsList=0
     (( l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer ))
     (( l_pathsList = p_pathsList ))
     (( 0 )); return
 }
-functions -M WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO 3 3
-WaypointLogHelper__m_moveAwayFromBuilding_1__pO() {
+functions -M WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList 3 3
+WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedAdvancedRTSGameLayer=${2/#$jMIN/$jMINX}
     local -i l_associatedAdvancedRTSGameLayer=0
     (( l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer ))
     (( 0 )); return
 }
-functions -M WaypointLogHelper__m_moveAwayFromBuilding_1__pO 2 2
-WaypointLogHelper__m_needToMove_2__pOO() {
+functions -M WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface 2 2
+WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedAdvancedRTSGameLayer=${2/#$jMIN/$jMINX} p_unitWaypointBehavior=${3/#$jMIN/$jMINX}
     local -i l_associatedAdvancedRTSGameLayer=0 l_unitWaypointBehavior=0
     (( l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer ))
     (( l_unitWaypointBehavior = p_unitWaypointBehavior ))
     (( 0 )); return
 }
-functions -M WaypointLogHelper__m_needToMove_2__pOO 3 3
-WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO() {
+functions -M WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase 3 3
+WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedAdvancedRTSGameLayer=${2/#$jMIN/$jMINX}
     local -i l_associatedAdvancedRTSGameLayer=0
     (( l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer ))
     (( 0 )); return
 }
-functions -M WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO 2 2
-WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO() {
+functions -M WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface 2 2
+WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedAdvancedRTSGameLayer=${2/#$jMIN/$jMINX} p_existingCurrentPathGeographicMapCellPosition=${3/#$jMIN/$jMINX} p_currentPathGeographicMapCellPosition=${4/#$jMIN/$jMINX}
     local -i l_associatedAdvancedRTSGameLayer=0 l_existingCurrentPathGeographicMapCellPosition=0 l_currentPathGeographicMapCellPosition=0
     (( l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer ))
@@ -154,8 +154,8 @@ WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO() {
     (( l_currentPathGeographicMapCellPosition = p_currentPathGeographicMapCellPosition ))
     (( 0 )); return
 }
-functions -M WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO 4 4
-WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO() {
+functions -M WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition 4 4
+WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedAdvancedRTSGameLayer=${2/#$jMIN/$jMINX} p_existingNextUnvisitedPathGeographicMapCellPosition=${3/#$jMIN/$jMINX} p_nextUnvisitedPathGeographicMapCellPosition=${4/#$jMIN/$jMINX}
     local -i l_associatedAdvancedRTSGameLayer=0 l_existingNextUnvisitedPathGeographicMapCellPosition=0 l_nextUnvisitedPathGeographicMapCellPosition=0
     (( l_associatedAdvancedRTSGameLayer = p_associatedAdvancedRTSGameLayer ))
@@ -163,5 +163,5 @@ WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO() {
     (( l_nextUnvisitedPathGeographicMapCellPosition = p_nextUnvisitedPathGeographicMapCellPosition ))
     (( 0 )); return
 }
-functions -M WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO 4 4
+functions -M WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition 4 4
 

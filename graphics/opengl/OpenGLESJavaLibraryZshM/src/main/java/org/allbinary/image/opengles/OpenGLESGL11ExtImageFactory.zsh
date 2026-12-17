@@ -50,7 +50,7 @@ OpenGLESGL11ExtImageFactory__new_0() {
     (( this )); return
 }
 functions -M OpenGLESGL11ExtImageFactory__new_0 0 0
-OpenGLESGL11ExtImageFactory__m_getInstance_3__pOOO() {
+OpenGLESGL11ExtImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_bitmapFactory=${3/#$jMIN/$jMINX} p_textureFactory=${4/#$jMIN/$jMINX}
     local -i l_image=0 l_bitmapFactory=0 l_textureFactory=0
     (( l_image = p_image ))
@@ -59,5 +59,5 @@ OpenGLESGL11ExtImageFactory__m_getInstance_3__pOOO() {
     (( OpenGLESGL11ExtImage__new_3(l_image, l_bitmapFactory, l_textureFactory) )); return
     (( 0 )); return
 }
-functions -M OpenGLESGL11ExtImageFactory__m_getInstance_3__pOOO 4 4
+functions -M OpenGLESGL11ExtImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory 4 4
 

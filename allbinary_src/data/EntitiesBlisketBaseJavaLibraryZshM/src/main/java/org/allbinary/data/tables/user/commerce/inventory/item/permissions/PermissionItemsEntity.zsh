@@ -68,17 +68,17 @@ PermissionItemsEntity__new_0() {
     (( this )); return
 }
 functions -M PermissionItemsEntity__new_0 0 0
-PermissionItemsEntity__m_insert_1__pO() {
+PermissionItemsEntity__m_insert_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_values=${2/#$jMIN/$jMINX}
     local -i l_values=0 l_e=0
     (( l_values = p_values ))
     while true; do
-        (( AbSqlBean__m_insert_1__hO(this, l_values) ))
+        (( AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOU(PermissionItemsEntity__uget_logUtil(this), jgetf_SUCCESS(PermissionItemsEntity__uget_commonStrings(this)), this, PermissionItemsEntity__uget_INSERT(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(PermissionItemsEntity__uget_logUtil(this), jgetf_SUCCESS(PermissionItemsEntity__uget_commonStrings(this)), this, PermissionItemsEntity__uget_INSERT(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -89,7 +89,7 @@ PermissionItemsEntity__m_insert_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOUU(PermissionItemsEntity__uget_logUtil(this), jgetf_FAILURE(PermissionItemsEntity__uget_commonStrings(this)), this, PermissionItemsEntity__uget_INSERT(this), l_e) ))
+            (( jm_put_4__hSOUU__xString_0_0_0(PermissionItemsEntity__uget_logUtil(this), jgetf_FAILURE(PermissionItemsEntity__uget_commonStrings(this)), this, PermissionItemsEntity__uget_INSERT(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -100,7 +100,7 @@ PermissionItemsEntity__m_insert_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PermissionItemsEntity__m_insert_1__pO 2 2
+functions -M PermissionItemsEntity__m_insert_1__pO__xBasicArrayList 2 2
 PermissionItemsEntity__m_delete_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0 l_e=0
@@ -111,7 +111,7 @@ PermissionItemsEntity__m_delete_1__pS() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(PermissionItemsEntity__uget_logUtil(this), jgetf_SUCCESS(PermissionItemsEntity__uget_commonStrings(this)), this, jgetf_delete(PermissionItemsEntity__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(PermissionItemsEntity__uget_logUtil(this), jgetf_SUCCESS(PermissionItemsEntity__uget_commonStrings(this)), this, jgetf_delete(PermissionItemsEntity__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -122,7 +122,7 @@ PermissionItemsEntity__m_delete_1__pS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(PermissionItemsEntity__uget_logUtil(this), jgetf_FAILURE(PermissionItemsEntity__uget_commonStrings(this)), this, jgetf_delete(PermissionItemsEntity__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(PermissionItemsEntity__uget_logUtil(this), jgetf_FAILURE(PermissionItemsEntity__uget_commonStrings(this)), this, jgetf_delete(PermissionItemsEntity__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -159,17 +159,17 @@ PermissionItemsEntity__m_createTable_0() {
     (( 0 )); return
 }
 functions -M PermissionItemsEntity__m_createTable_0 1 1
-PermissionItemsEntity__m_update_1__pO() {
+PermissionItemsEntity__m_update_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_updatedValues=${2/#$jMIN/$jMINX}
     local -i l_updatedValues=0
     (( l_updatedValues = p_updatedValues ))
-    (( AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_ID(PermissionItemsEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_ID(PermissionItemsEntity__uget_basicItemData(this))), l_updatedValues) ))
+    (( AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_ID(PermissionItemsEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_ID(PermissionItemsEntity__uget_basicItemData(this))), l_updatedValues) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PermissionItemsEntity__m_update_1__pO 2 2
+functions -M PermissionItemsEntity__m_update_1__pO__xHashMap 2 2
 PermissionItemsEntity__m_dropTable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AbSqlBean__m_dropTable_0(this) )); return

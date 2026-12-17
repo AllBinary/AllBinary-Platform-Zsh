@@ -60,7 +60,7 @@ DelayedConstantVelocityMovement__new_2() {
     (( this )); return
 }
 functions -M DelayedConstantVelocityMovement__new_2 2 2
-DelayedConstantVelocityMovement__m_init_3__pOII() {
+DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_speedBasicDecimal=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX}
     local -i l_speedBasicDecimal=0 l_angle=0 l_otherAngle=0
     (( l_speedBasicDecimal = p_speedBasicDecimal ))
@@ -68,18 +68,18 @@ DelayedConstantVelocityMovement__m_init_3__pOII() {
     (( l_otherAngle = p_otherAngle ))
     (( 0 )); return
 }
-functions -M DelayedConstantVelocityMovement__m_init_3__pOII 4 4
-DelayedConstantVelocityMovement__m_process_1__pO() {
+functions -M DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int 4 4
+DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX}
     local -i l_layer=0
     (( l_layer = p_layer ))
     if (( jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) )); then
-        (( BasicConstantVelocityMovement__m_process_1__hO(this, l_layer) ))
+        (( BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M DelayedConstantVelocityMovement__m_process_1__pO 2 2
+functions -M DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer 2 2
 

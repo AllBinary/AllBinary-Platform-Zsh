@@ -50,12 +50,12 @@ TileMapPlacementVisitor__new_0() {
     (( this )); return
 }
 functions -M TileMapPlacementVisitor__new_0 0 0
-TileMapPlacementVisitor__m_visit_2__pOA() {
+TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA() {
     local -i this=${1/#$jMIN/$jMINX} p_lastMap=${2/#$jMIN/$jMINX} p_mapData=${3/#$jMIN/$jMINX}
     local -i l_lastMap=0 l_mapData=0
     (( l_lastMap = p_lastMap ))
     (( l_mapData = p_mapData ))
     (( 0 )); return
 }
-functions -M TileMapPlacementVisitor__m_visit_2__pOA 3 3
+functions -M TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA 3 3
 

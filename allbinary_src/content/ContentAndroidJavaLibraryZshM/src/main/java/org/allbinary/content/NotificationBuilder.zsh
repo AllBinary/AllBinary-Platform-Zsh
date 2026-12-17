@@ -64,7 +64,7 @@ NotificationBuilder__new_0() {
     (( this )); return
 }
 functions -M NotificationBuilder__new_0 0 0
-NotificationBuilder__m_build_5__pOOSOO() {
+NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent() {
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX} p_command=${3/#$jMIN/$jMINX} p_message=${4/#$jMIN/$jMINX} p_integer=${5/#$jMIN/$jMINX} p_pendingIntent=${6/#$jMIN/$jMINX}
     local -i l_context=0 l_command=0 l_message=0 l_integer=0 l_pendingIntent=0
     (( l_context = p_context ))
@@ -75,5 +75,5 @@ NotificationBuilder__m_build_5__pOOSOO() {
     (( NullParcelable__sget_NULL_PARCELABLE() )); return
     (( 0 )); return
 }
-functions -M NotificationBuilder__m_build_5__pOOSOO 6 6
+functions -M NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent 6 6
 

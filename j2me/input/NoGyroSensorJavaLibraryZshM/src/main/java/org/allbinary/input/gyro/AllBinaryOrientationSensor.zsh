@@ -49,14 +49,14 @@ AllBinaryOrientationSensor__initFields() {
     (( 0 )); return
 }
 functions -M AllBinaryOrientationSensor__initFields 1 1
-AllBinaryOrientationSensor__m_setListener_1__pO() {
+AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_completeMotionGestureInputEventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_completeMotionGestureInputEventListenerInterface=0
     (( l_completeMotionGestureInputEventListenerInterface = p_completeMotionGestureInputEventListenerInterface ))
     (( AllBinaryOrientationSensor__uset_listener(this, l_completeMotionGestureInputEventListenerInterface) ))
     (( 0 )); return
 }
-functions -M AllBinaryOrientationSensor__m_setListener_1__pO 2 2
+functions -M AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface 2 2
 AllBinaryOrientationSensor__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AllBinarySensor__init_0(this) ))

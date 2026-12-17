@@ -60,14 +60,14 @@ Intermission__new_0() {
     (( this )); return
 }
 functions -M Intermission__new_0 0 0
-Intermission__m_setListener_1__pO() {
+Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_enableListener=${2/#$jMIN/$jMINX}
     local -i l_enableListener=0
     (( l_enableListener = p_enableListener ))
     (( Intermission__uset_intermissionEnableListener(this, l_enableListener) ))
     (( 0 )); return
 }
-functions -M Intermission__m_setListener_1__pO 2 2
+functions -M Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface 2 2
 Intermission__m_getTimeDelayHelper_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Intermission__uget_timeElapsedHelper(this) )); return

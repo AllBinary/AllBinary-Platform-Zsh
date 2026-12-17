@@ -189,7 +189,7 @@ Health__m_damage_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( ForcedLogUtil__s_log_2__hSO(jm_toString_0(l_stringBuffer), this) ))
+        (( ForcedLogUtil__s_log_2__hSO__xString_0(jm_toString_0(l_stringBuffer), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -259,14 +259,14 @@ Health__m_getHealth_0() {
     (( 0 )); return
 }
 functions -M Health__m_getHealth_0 1 1
-Health__m_addListener_1__pO() {
+Health__m_addListener_1__pO__xHealthListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_healthGraphic=${2/#$jMIN/$jMINX}
     local -i l_healthGraphic=0
     (( l_healthGraphic = p_healthGraphic ))
     (( Health__uset_healthListenerInterface(this, l_healthGraphic) ))
     (( 0 )); return
 }
-functions -M Health__m_addListener_1__pO 2 2
+functions -M Health__m_addListener_1__pO__xHealthListenerInterface 2 2
 Health__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0

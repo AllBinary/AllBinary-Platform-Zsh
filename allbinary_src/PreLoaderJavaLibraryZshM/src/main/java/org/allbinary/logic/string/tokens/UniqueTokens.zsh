@@ -152,9 +152,9 @@ UniqueTokens__new_0() {
     (( this )); return
 }
 functions -M UniqueTokens__new_0 0 0
-UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO() {
+UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_stringVector=${2/#$jMIN/$jMINX}
-    local -i l_stringVector=0 l_hashSet=0 l_index=0 l_commonSeps=0 l_keywords=0 l_tokenizer=0 l_keywordVector=0 l_forIndex=0 jfirst_N68815=0 l_cleanString=0 l_spaceTokenizer=0 l_subKeywordVector=0 l_spaceIndex=0 jfirst_N69234=0 l_subCleanString=0 l_e=0
+    local -i l_stringVector=0 l_hashSet=0 l_index=0 l_commonSeps=0 l_keywords=0 l_tokenizer=0 l_keywordVector=0 l_forIndex=0 jfirst_N69998=0 l_cleanString=0 l_spaceTokenizer=0 l_subKeywordVector=0 l_spaceIndex=0 jfirst_N70417=0 l_subCleanString=0 l_e=0
     (( l_stringVector = p_stringVector ))
     while true; do
         (( l_hashSet = HashSet__new_0() ))
@@ -175,17 +175,17 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_keywordVector = jm_getTokensFromString_2__hSO(l_tokenizer, l_keywords, BasicArrayListD__new_0()) ))
+            (( l_keywordVector = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_keywords, BasicArrayListD__new_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( l_forIndex = 0 ))
-            (( jfirst_N68815 = 1 ))
+            (( jfirst_N69998 = 1 ))
             while true; do
-                if (( (!jfirst_N68815) )); then
+                if (( (!jfirst_N69998) )); then
                     (( l_forIndex = ji((l_forIndex + 1)) ))
                 fi
-                (( jfirst_N68815 = 0 ))
+                (( jfirst_N69998 = 0 ))
                 if (( (!jt(jb((l_forIndex < jm_size_0(l_keywordVector))))) )); then
                     break
                 fi
@@ -212,17 +212,17 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_subKeywordVector = jm_getTokensFromString_2__hSO(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0()) ))
+                    (( l_subKeywordVector = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0()) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                     (( l_spaceIndex = 0 ))
-                    (( jfirst_N69234 = 1 ))
+                    (( jfirst_N70417 = 1 ))
                     while true; do
-                        if (( (!jfirst_N69234) )); then
+                        if (( (!jfirst_N70417) )); then
                             (( l_spaceIndex = ji((l_spaceIndex + 1)) ))
                         fi
-                        (( jfirst_N69234 = 0 ))
+                        (( jfirst_N70417 = 0 ))
                         if (( (!jt(jb((l_spaceIndex < jm_size_0(l_subKeywordVector))))) )); then
                             break
                         fi
@@ -266,7 +266,7 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO 2 2
+functions -M UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList 2 2
 UniqueTokens__m_numberOnly_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_subCleaningString=${2/#$jMIN/$jMINX}
     local -i l_subCleaningString=0 l_e=0
@@ -292,19 +292,19 @@ UniqueTokens__m_numberOnly_1__pS() {
 functions -M UniqueTokens__m_numberOnly_1__pS 2 2
 UniqueTokens__m_isSpecialCharacter_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_subCleaningString=${2/#$jMIN/$jMINX}
-    local -i l_subCleaningString=0 l_index=0 jfirst_N69864=0
+    local -i l_subCleaningString=0 l_index=0 jfirst_N71047=0
     (( l_subCleaningString = p_subCleaningString ))
     (( l_index = 0 ))
-    (( jfirst_N69864 = 1 ))
+    (( jfirst_N71047 = 1 ))
     while true; do
-        if (( (!jfirst_N69864) )); then
+        if (( (!jfirst_N71047) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69864 = 0 ))
+        (( jfirst_N71047 = 0 ))
         if (( (!jt(jb((l_index < jm_size_0(UniqueTokens__uget_specialCharacters(this)))))) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hO(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) == 0))) )); then
+        if (( jt(jb((jm_compareTo_1__hO__xString(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) == 0))) )); then
             (( 1 )); return
         fi
     done

@@ -111,91 +111,91 @@ BasicVelocityProperties__m_getVelocityZBasicDecimalP_0() {
     (( 0 )); return
 }
 functions -M BasicVelocityProperties__m_getVelocityZBasicDecimalP_0 1 1
-BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO() {
+BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction() {
     local -i this=${1/#$jMIN/$jMINX} p_magnitudeBasicDecimal=${2/#$jMIN/$jMINX} p_direction=${3/#$jMIN/$jMINX} p_otherDirection=${4/#$jMIN/$jMINX}
     local -i l_magnitudeBasicDecimal=0 l_direction=0 l_otherDirection=0 l_angle=0 l_otherAngle=0
     (( l_magnitudeBasicDecimal = p_magnitudeBasicDecimal ))
     (( l_direction = p_direction ))
     (( l_otherDirection = p_otherDirection ))
-    (( l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction) ))
+    (( l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection) ))
+    (( l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle) ))
+    (( jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO 4 4
-BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO() {
+functions -M BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction 4 4
+BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction() {
     local -i this=${1/#$jMIN/$jMINX} p_magnitude=${2/#$jMIN/$jMINX} p_direction=${3/#$jMIN/$jMINX} p_otherDirection=${4/#$jMIN/$jMINX}
     local -i l_magnitude=0 l_direction=0 l_otherDirection=0 l_angle=0 l_otherAngle=0
     (( l_magnitude = p_magnitude ))
     (( l_direction = p_direction ))
     (( l_otherDirection = p_otherDirection ))
-    (( l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction) ))
+    (( l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection) ))
+    (( l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle) ))
+    (( jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO 4 4
-BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO() {
+functions -M BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction 4 4
+BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction() {
     local -i this=${1/#$jMIN/$jMINX} p_magnitudeBasicDecimal=${2/#$jMIN/$jMINX} p_direction=${3/#$jMIN/$jMINX} p_otherDirection=${4/#$jMIN/$jMINX}
     local -i l_magnitudeBasicDecimal=0 l_direction=0 l_otherDirection=0 l_angle=0 l_otherAngle=0
     (( l_magnitudeBasicDecimal = p_magnitudeBasicDecimal ))
     (( l_direction = p_direction ))
     (( l_otherDirection = p_otherDirection ))
-    (( l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction) ))
+    (( l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection) ))
+    (( l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle) ))
+    (( jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO 4 4
-BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO() {
+functions -M BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction 4 4
+BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction() {
     local -i this=${1/#$jMIN/$jMINX} p_magnitude=${2/#$jMIN/$jMINX} p_direction=${3/#$jMIN/$jMINX} p_otherDirection=${4/#$jMIN/$jMINX}
     local -i l_magnitude=0 l_direction=0 l_otherDirection=0 l_angle=0 l_otherAngle=0
     (( l_magnitude = p_magnitude ))
     (( l_direction = p_direction ))
     (( l_otherDirection = p_otherDirection ))
-    (( l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction) ))
+    (( l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection) ))
+    (( l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle) ))
+    (( jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO 4 4
-BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO() {
+functions -M BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction 4 4
+BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle() {
     local -i this=${1/#$jMIN/$jMINX} p_magnitudeBasicDecimal=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX}
     local -i l_magnitudeBasicDecimal=0 l_angle=0 l_otherAngle=0 l_magnitude=0
     (( l_magnitudeBasicDecimal = p_magnitudeBasicDecimal ))
@@ -205,14 +205,14 @@ BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle) ))
+    (( jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO 4 4
-BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO() {
+functions -M BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle 4 4
+BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle() {
     local -i this=${1/#$jMIN/$jMINX} p_magnitudeBasicDecimal=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX}
     local -i l_magnitudeBasicDecimal=0 l_angle=0 l_otherAngle=0 l_magnitude=0
     (( l_magnitudeBasicDecimal = p_magnitudeBasicDecimal ))
@@ -222,14 +222,14 @@ BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle) ))
+    (( jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO 4 4
-BasicVelocityProperties__m_setVelocity_3__pLOO() {
+functions -M BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle 4 4
+BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle() {
     local -i this=${1/#$jMIN/$jMINX} p_magnitude=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX}
     local -i l_magnitude=0 l_angle=0 l_otherAngle=0
     (( l_magnitude = p_magnitude ))
@@ -241,8 +241,8 @@ BasicVelocityProperties__m_setVelocity_3__pLOO() {
     fi
     (( 0 )); return
 }
-functions -M BasicVelocityProperties__m_setVelocity_3__pLOO 4 4
-BasicVelocityProperties__m_addVelocity_3__pLOO() {
+functions -M BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle 4 4
+BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle() {
     local -i this=${1/#$jMIN/$jMINX} p_magnitude=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX}
     local -i l_magnitude=0 l_angle=0 l_otherAngle=0
     (( l_magnitude = p_magnitude ))
@@ -254,7 +254,7 @@ BasicVelocityProperties__m_addVelocity_3__pLOO() {
     fi
     (( 0 )); return
 }
-functions -M BasicVelocityProperties__m_addVelocity_3__pLOO 4 4
+functions -M BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle 4 4
 BasicVelocityProperties__m_setVelocityi_3__pLII() {
     local -i this=${1/#$jMIN/$jMINX} p_magnitude=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX}
     local -i l_magnitude=0 l_angle=0 l_otherAngle=0 l_xVector=0 l_yVector=0 l_zVector=0

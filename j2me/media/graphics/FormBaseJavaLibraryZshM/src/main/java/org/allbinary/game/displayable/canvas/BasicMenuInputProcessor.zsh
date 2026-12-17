@@ -66,32 +66,32 @@ BasicMenuInputProcessor__new_3() {
     (( this )); return
 }
 functions -M BasicMenuInputProcessor__new_3 3 3
-BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO() {
+BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGestureEvent=${2/#$jMIN/$jMINX}
     local -i l_motionGestureEvent=0
     (( l_motionGestureEvent = p_motionGestureEvent ))
-    (( jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent) ))
+    (( jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO 2 2
-BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO() {
+functions -M BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
+BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGestureEvent=${2/#$jMIN/$jMINX}
     local -i l_motionGestureEvent=0
     (( l_motionGestureEvent = p_motionGestureEvent ))
     (( 0 )); return
 }
-functions -M BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO 2 2
-BasicMenuInputProcessor__m_setCanvas_1__pO() {
+functions -M BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
+BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_canvas=${2/#$jMIN/$jMINX}
     local -i l_canvas=0
     (( l_canvas = p_canvas ))
     (( BasicMenuInputProcessor__uset_canvas(this, l_canvas) ))
     (( 0 )); return
 }
-functions -M BasicMenuInputProcessor__m_setCanvas_1__pO 2 2
+functions -M BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas 2 2
 BasicMenuInputProcessor__m_getCanvas_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicMenuInputProcessor__uget_canvas(this) )); return

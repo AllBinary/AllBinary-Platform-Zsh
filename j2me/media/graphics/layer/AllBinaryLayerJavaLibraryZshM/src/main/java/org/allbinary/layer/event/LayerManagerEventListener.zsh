@@ -50,25 +50,25 @@ LayerManagerEventListener__new_0() {
     (( this )); return
 }
 functions -M LayerManagerEventListener__new_0 0 0
-LayerManagerEventListener__m_onEvent_1__pO() {
+LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
     (( 0 )); return
 }
-functions -M LayerManagerEventListener__m_onEvent_1__pO 2 2
-LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO() {
+functions -M LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManagerEvent=${2/#$jMIN/$jMINX}
     local -i l_layerManagerEvent=0
     (( l_layerManagerEvent = p_layerManagerEvent ))
     (( 0 )); return
 }
-functions -M LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO 2 2
-LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO() {
+functions -M LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent 2 2
+LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManagerEvent=${2/#$jMIN/$jMINX}
     local -i l_layerManagerEvent=0
     (( l_layerManagerEvent = p_layerManagerEvent ))
     (( 0 )); return
 }
-functions -M LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO 2 2
+functions -M LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent 2 2
 

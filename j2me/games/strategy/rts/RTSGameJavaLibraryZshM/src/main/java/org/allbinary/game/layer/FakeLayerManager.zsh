@@ -68,7 +68,7 @@ FakeLayerManager__m_getGeographicMapInterface_0() {
     (( 0 )); return
 }
 functions -M FakeLayerManager__m_getGeographicMapInterface_0 1 1
-FakeLayerManager__m_setGeographicMapInterface_1__pA() {
+FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX}
     local -i l_geographicMapInterfaceArray=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
@@ -79,7 +79,7 @@ FakeLayerManager__m_setGeographicMapInterface_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M FakeLayerManager__m_setGeographicMapInterface_1__pA 2 2
+functions -M FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA 2 2
 FakeLayerManager__m_geographicMapCellTypeArray_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( FakeLayerManager__uget_cachedGeographicMapCellTypes(this) )); return

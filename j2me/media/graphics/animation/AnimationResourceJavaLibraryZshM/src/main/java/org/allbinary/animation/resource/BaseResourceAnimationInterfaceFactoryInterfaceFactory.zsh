@@ -84,7 +84,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a85e17dc4b2aa7b7))), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a85e17dc4b2aa7b7))), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -95,32 +95,32 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI() {
     (( 0 )); return
 }
 functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI 2 2
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI() {
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int() {
     local -i this=${1/#$jMIN/$jMINX} p_imageCache=${2/#$jMIN/$jMINX} p_level=${3/#$jMIN/$jMINX}
     local -i l_imageCache=0 l_level=0
     (( l_imageCache = p_imageCache ))
     (( l_level = p_level ))
     (( 0 )); return
 }
-functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI 3 3
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO() {
+functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int 3 3
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_animationInterfaceFactoryInterface=${3/#$jMIN/$jMINX}
     local -i l_resource=0 l_animationInterfaceFactoryInterface=0
     (( l_resource = p_resource ))
     (( l_animationInterfaceFactoryInterface = p_animationInterfaceFactoryInterface ))
-    if (( jt(jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource)) )); then
+    if (( jt(jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource)) )); then
         (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6b489aa3cb1cbc56))), l_resource)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface) ))
+    (( jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO 3 3
+functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface 3 3
 BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0 l_basicAnimationInterfaceFactoryInterfaceCanBeNull=0
@@ -151,18 +151,18 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS() {
     (( 0 )); return
 }
 functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS 2 2
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO() {
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_rectangle=${3/#$jMIN/$jMINX}
     local -i l_resource=0 l_rectangle=0
     (( l_resource = p_resource ))
     (( l_rectangle = p_rectangle ))
-    (( jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle) ))
+    (( jm_put_2__hSO__xString_Rectangle(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO 3 3
+functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle 3 3
 BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArrays_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0 l_valueCanBeNull=0 l_rectangleArrayOfArrays=0
@@ -180,18 +180,18 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArra
     (( 0 )); return
 }
 functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArrays_1__pS 2 2
-BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA() {
+BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_rectangleArrayOfArrays=${3/#$jMIN/$jMINX}
     local -i l_resource=0 l_rectangleArrayOfArrays=0
     (( l_resource = p_resource ))
     (( l_rectangleArrayOfArrays = p_rectangleArrayOfArrays ))
-    (( jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays) ))
+    (( jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA 3 3
+functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA 3 3
 BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

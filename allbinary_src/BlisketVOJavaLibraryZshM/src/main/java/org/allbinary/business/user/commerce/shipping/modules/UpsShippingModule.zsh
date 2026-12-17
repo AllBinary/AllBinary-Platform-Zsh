@@ -60,14 +60,14 @@ UpsShippingModule__new_0() {
     (( this )); return
 }
 functions -M UpsShippingModule__new_0 0 0
-UpsShippingModule__m_getCost_1__pO() {
+UpsShippingModule__m_getCost_1__pO__xOrderInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_order=${2/#$jMIN/$jMINX}
     local -i l_order=0
     (( l_order = p_order ))
     (( Money__new_0() )); return
     (( 0 )); return
 }
-functions -M UpsShippingModule__m_getCost_1__pO 2 2
+functions -M UpsShippingModule__m_getCost_1__pO__xOrderInterface 2 2
 UpsShippingModule__m_getDescription_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( UpsShippingModule__uget_description(this) )); return

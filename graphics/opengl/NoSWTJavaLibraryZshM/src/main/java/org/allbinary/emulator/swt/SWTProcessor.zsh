@@ -75,7 +75,7 @@ SWTProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M SWTProcessor__s_getInstance_0 0 0
-SWTProcessor__m_process_1__pO() {
+SWTProcessor__m_process_1__pO__xEclipseDisplay() {
     local -i this=${1/#$jMIN/$jMINX} p_display=${2/#$jMIN/$jMINX}
     local -i l_display=0
     (( l_display = p_display ))
@@ -85,5 +85,5 @@ SWTProcessor__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M SWTProcessor__m_process_1__pO 2 2
+functions -M SWTProcessor__m_process_1__pO__xEclipseDisplay 2 2
 

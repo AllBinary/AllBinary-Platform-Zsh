@@ -64,7 +64,7 @@ OrderHistoryEntity__new_0() {
     (( this )); return
 }
 functions -M OrderHistoryEntity__new_0 0 0
-OrderHistoryEntity__m_insert_2__pSO() {
+OrderHistoryEntity__m_insert_2__pSO__xString_Order() {
     local -i this=${1/#$jMIN/$jMINX} p_userName=${2/#$jMIN/$jMINX} p_order=${3/#$jMIN/$jMINX}
     local -i l_userName=0 l_order=0 l_vector=0 l_paymentInterface=0 l_billingAddress=0 l_shippingAddress=0 l_abeClientInformation=0 l_storeFrontInterface=0 l_shippingInterface=0 l_shippingCost=0 l_basketInterface=0 l_subTotal=0 l_taxRate=0 l_tax=0 l_total=0 l_empty=0 l_ZERO=0 l_calendar=0 l_time=0 l_random=0 l_e=0
     (( l_userName = p_userName ))
@@ -98,7 +98,7 @@ OrderHistoryEntity__m_insert_2__pSO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_shippingCost = jm_getCost_1__hO(l_shippingInterface, l_order) ))
+        (( l_shippingCost = jm_getCost_1__hO__xOrder(l_shippingInterface, l_order) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -110,7 +110,7 @@ OrderHistoryEntity__m_insert_2__pSO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_taxRate = jm_getTaxRate_2__hOO(jm_getInstance_2__hOO(TaxFactory__s_getInstance_0(), l_abeClientInformation, l_storeFrontInterface), l_shippingAddress, l_storeFrontInterface) ))
+        (( l_taxRate = jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface(jm_getInstance_2__hOO__xAbeClientInformationInterface_StoreFrontInterface(TaxFactory__s_getInstance_0(), l_abeClientInformation, l_storeFrontInterface), l_shippingAddress, l_storeFrontInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -134,7 +134,7 @@ OrderHistoryEntity__m_insert_2__pSO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_multiply_1__hO(l_tax, l_taxRate) ))
+        (( jm_multiply_1__hO__xFloat(l_tax, l_taxRate) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -387,12 +387,12 @@ OrderHistoryEntity__m_insert_2__pSO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_insert_1__hO(this, l_vector) ))
+        (( jm_insert_1__hO__xBasicArrayList(this, l_vector) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOU(OrderHistoryEntity__uget_logUtil(this), jgetf_SUCCESS(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(OrderHistoryEntity__uget_logUtil(this), jgetf_SUCCESS(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -403,7 +403,7 @@ OrderHistoryEntity__m_insert_2__pSO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOUU(OrderHistoryEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3c5a15524b0c048b)), jr_strOf(l_vector)), this, OrderHistoryEntity__uget_INSERT(this), l_e) ))
+            (( jm_put_4__hSOUU__xString_0_0_0(OrderHistoryEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3c5a15524b0c048b)), jr_strOf(l_vector)), this, OrderHistoryEntity__uget_INSERT(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -414,18 +414,18 @@ OrderHistoryEntity__m_insert_2__pSO() {
     fi
     (( 0 )); return
 }
-functions -M OrderHistoryEntity__m_insert_2__pSO 3 3
-OrderHistoryEntity__m_insert_1__pO() {
+functions -M OrderHistoryEntity__m_insert_2__pSO__xString_Order 3 3
+OrderHistoryEntity__m_insert_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_values=${2/#$jMIN/$jMINX}
     local -i l_values=0 l_e=0
     (( l_values = p_values ))
     while true; do
-        (( AbSqlBean__m_insert_1__hO(this, l_values) ))
+        (( AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOU(OrderHistoryEntity__uget_logUtil(this), jgetf_SUCCESS(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(OrderHistoryEntity__uget_logUtil(this), jgetf_SUCCESS(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -436,7 +436,7 @@ OrderHistoryEntity__m_insert_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOUU(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this), l_e) ))
+            (( jm_put_4__hSOUU__xString_0_0_0(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -447,7 +447,7 @@ OrderHistoryEntity__m_insert_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OrderHistoryEntity__m_insert_1__pO 2 2
+functions -M OrderHistoryEntity__m_insert_1__pO__xBasicArrayList 2 2
 OrderHistoryEntity__m_setStatus_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_orderId=${2/#$jMIN/$jMINX} p_status=${3/#$jMIN/$jMINX}
     local -i l_orderId=0 l_status=0 l_calendar=0 l_time=0 l_updateHashMap=0 l_e=0
@@ -481,7 +481,7 @@ OrderHistoryEntity__m_setStatus_2__pSS() {
                 break
             fi
         fi
-        (( AbSqlBean__m_updateWhere_3__hSSO(this, OrderData__sget_ID(), l_orderId, l_updateHashMap) ))
+        (( AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this, OrderData__sget_ID(), l_orderId, l_updateHashMap) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -491,7 +491,7 @@ OrderHistoryEntity__m_setStatus_2__pSS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b8dea85dbbee0f66)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b8dea85dbbee0f66)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -529,7 +529,7 @@ OrderHistoryEntity__m_setPaymentMethod_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( AbSqlBean__m_updateWhere_3__hSSO(this, OrderData__sget_ID(), l_orderId, l_updateHashMap) ))
+        (( AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this, OrderData__sget_ID(), l_orderId, l_updateHashMap) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -539,7 +539,7 @@ OrderHistoryEntity__m_setPaymentMethod_2__pSS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9d07b54eb7e4c715)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9d07b54eb7e4c715)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -551,9 +551,9 @@ OrderHistoryEntity__m_setPaymentMethod_2__pSS() {
     (( 0 )); return
 }
 functions -M OrderHistoryEntity__m_setPaymentMethod_2__pSS 3 3
-OrderHistoryEntity__m_getStoreOrders_1__pO() {
+OrderHistoryEntity__m_getStoreOrders_1__pO__xStoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFrontInterface=${2/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_orderReviewVector=0 l_whereHashMap=0 l_orderHashMapVector=0 l_size=0 l_i=0 jfirst_N86272=0 l_orderReviewHashMap=0 l_orderReview=0
+    local -i l_storeFrontInterface=0 l_orderReviewVector=0 l_whereHashMap=0 l_orderHashMapVector=0 l_size=0 l_i=0 jfirst_N86374=0 l_orderReviewHashMap=0 l_orderReview=0
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( l_orderReviewVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -567,7 +567,7 @@ OrderHistoryEntity__m_getStoreOrders_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_orderHashMapVector = AbSqlBean__m_getRows_1__hO(this, l_whereHashMap) ))
+    (( l_orderHashMapVector = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_whereHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -576,12 +576,12 @@ OrderHistoryEntity__m_getStoreOrders_1__pO() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N86272 = 1 ))
+    (( jfirst_N86374 = 1 ))
     while true; do
-        if (( (!jfirst_N86272) )); then
+        if (( (!jfirst_N86374) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N86272 = 0 ))
+        (( jfirst_N86374 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -593,7 +593,7 @@ OrderHistoryEntity__m_getStoreOrders_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_orderReviewVector, l_orderReview) ))
+        (( jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -604,10 +604,10 @@ OrderHistoryEntity__m_getStoreOrders_1__pO() {
     (( l_orderReviewVector )); return
     (( 0 )); return
 }
-functions -M OrderHistoryEntity__m_getStoreOrders_1__pO 2 2
+functions -M OrderHistoryEntity__m_getStoreOrders_1__pO__xStoreFrontInterface 2 2
 OrderHistoryEntity__m_getOrders_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_userName=${2/#$jMIN/$jMINX}
-    local -i l_userName=0 l_orderReviewVector=0 l_whereHashMap=0 l_orderHashMapVector=0 l_size=0 l_index=0 jfirst_N86814=0 l_orderReviewHashMap=0 l_orderReview=0
+    local -i l_userName=0 l_orderReviewVector=0 l_whereHashMap=0 l_orderHashMapVector=0 l_size=0 l_index=0 jfirst_N86916=0 l_orderReviewHashMap=0 l_orderReview=0
     (( l_userName = p_userName ))
     (( l_orderReviewVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -621,7 +621,7 @@ OrderHistoryEntity__m_getOrders_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_orderHashMapVector = AbSqlBean__m_getRows_1__hO(this, l_whereHashMap) ))
+    (( l_orderHashMapVector = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_whereHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -630,12 +630,12 @@ OrderHistoryEntity__m_getOrders_1__pS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N86814 = 1 ))
+    (( jfirst_N86916 = 1 ))
     while true; do
-        if (( (!jfirst_N86814) )); then
+        if (( (!jfirst_N86916) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N86814 = 0 ))
+        (( jfirst_N86916 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -647,7 +647,7 @@ OrderHistoryEntity__m_getOrders_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_orderReviewVector, l_orderReview) ))
+        (( jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -661,7 +661,7 @@ OrderHistoryEntity__m_getOrders_1__pS() {
 functions -M OrderHistoryEntity__m_getOrders_1__pS 2 2
 OrderHistoryEntity__m_getOrders_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_status=${2/#$jMIN/$jMINX} p_fromDate=${3/#$jMIN/$jMINX} p_toDate=${4/#$jMIN/$jMINX}
-    local -i l_status=0 l_fromDate=0 l_toDate=0 l_orderReviewVector=0 l_whereHashMap=0 l_orderHashMapVector=0 l_size=0 l_index=0 jfirst_N87384=0 l_orderReviewHashMap=0 l_orderReview=0
+    local -i l_status=0 l_fromDate=0 l_toDate=0 l_orderReviewVector=0 l_whereHashMap=0 l_orderHashMapVector=0 l_size=0 l_index=0 jfirst_N87486=0 l_orderReviewHashMap=0 l_orderReview=0
     (( l_status = p_status ))
     (( l_fromDate = p_fromDate ))
     (( l_toDate = p_toDate ))
@@ -677,7 +677,7 @@ OrderHistoryEntity__m_getOrders_3__pSSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_orderHashMapVector = AbSqlBean__m_getRowsWhereBetween_4__hOSSS(this, l_whereHashMap, OrderHistoryData__sget_ORDERDATE(), l_fromDate, l_toDate) ))
+    (( l_orderHashMapVector = AbSqlBean__m_getRowsWhereBetween_4__hOSSS__xHashMap_String_String_String(this, l_whereHashMap, OrderHistoryData__sget_ORDERDATE(), l_fromDate, l_toDate) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -686,12 +686,12 @@ OrderHistoryEntity__m_getOrders_3__pSSS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N87384 = 1 ))
+    (( jfirst_N87486 = 1 ))
     while true; do
-        if (( (!jfirst_N87384) )); then
+        if (( (!jfirst_N87486) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N87384 = 0 ))
+        (( jfirst_N87486 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -703,7 +703,7 @@ OrderHistoryEntity__m_getOrders_3__pSSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_orderReviewVector, l_orderReview) ))
+        (( jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -717,7 +717,7 @@ OrderHistoryEntity__m_getOrders_3__pSSS() {
 functions -M OrderHistoryEntity__m_getOrders_3__pSSS 4 4
 OrderHistoryEntity__m_getOrders_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_fromDate=${2/#$jMIN/$jMINX} p_toDate=${3/#$jMIN/$jMINX}
-    local -i l_fromDate=0 l_toDate=0 l_orderReviewVector=0 l_orderHashMapVector=0 l_size=0 l_index=0 jfirst_N87882=0 l_orderReviewHashMap=0 l_orderReview=0
+    local -i l_fromDate=0 l_toDate=0 l_orderReviewVector=0 l_orderHashMapVector=0 l_size=0 l_index=0 jfirst_N87984=0 l_orderReviewHashMap=0 l_orderReview=0
     (( l_fromDate = p_fromDate ))
     (( l_toDate = p_toDate ))
     (( l_orderReviewVector = BasicArrayListD__new_0() ))
@@ -733,12 +733,12 @@ OrderHistoryEntity__m_getOrders_2__pSS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N87882 = 1 ))
+    (( jfirst_N87984 = 1 ))
     while true; do
-        if (( (!jfirst_N87882) )); then
+        if (( (!jfirst_N87984) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N87882 = 0 ))
+        (( jfirst_N87984 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -750,7 +750,7 @@ OrderHistoryEntity__m_getOrders_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_orderReviewVector, l_orderReview) ))
+        (( jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -774,7 +774,7 @@ OrderHistoryEntity__m_getOrder_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_orderReviewHashMap = AbSqlBean__m_getRow_1__hO(this, l_whereHashMap) ))
+    (( l_orderReviewHashMap = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_whereHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1137,13 +1137,13 @@ OrderHistoryEntity__m_dropTable_0() {
     (( 0 )); return
 }
 functions -M OrderHistoryEntity__m_dropTable_0 1 1
-OrderHistoryEntity__m_update_2__pOO() {
+OrderHistoryEntity__m_update_2__pOO__xHashMap_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_whereHashMap=${2/#$jMIN/$jMINX} p_orderHashMap=${3/#$jMIN/$jMINX}
     local -i l_whereHashMap=0 l_orderHashMap=0 l_e=0
     (( l_whereHashMap = p_whereHashMap ))
     (( l_orderHashMap = p_orderHashMap ))
     while true; do
-        (( OrderHistoryEntity__u_updateWhere_2__hOO(this, l_whereHashMap, l_orderHashMap) ))
+        (( OrderHistoryEntity__u_updateWhere_2__hOO__xHashMap_HashMap(this, l_whereHashMap, l_orderHashMap) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1162,7 +1162,7 @@ OrderHistoryEntity__m_update_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M OrderHistoryEntity__m_update_2__pOO 3 3
+functions -M OrderHistoryEntity__m_update_2__pOO__xHashMap_HashMap 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_cfe044e29cf50899=(111 114 100 101 114 104 105 115 116 111 114 121)
 typeset -ga jls_3c5a15524b0c048b=(67 111 109 109 97 110 100 32 70 97 105 108 101 100 58 32)

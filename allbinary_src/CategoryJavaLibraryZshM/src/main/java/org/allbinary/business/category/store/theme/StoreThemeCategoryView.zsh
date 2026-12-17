@@ -54,11 +54,11 @@ StoreThemeCategoryView__new_1() {
     (( this )); return
 }
 functions -M StoreThemeCategoryView__new_1 1 1
-StoreThemeCategoryView__m_toXmlNode_1__pO() {
+StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_storeThemeCategoryInterface=0 l_themeValidationArray=0 l_size=0 l_index=0 jfirst_N68743=0 l_themeValidation=0
+    local -i l_document=0 l_node=0 l_storeThemeCategoryInterface=0 l_themeValidationArray=0 l_size=0 l_index=0 jfirst_N69871=0 l_themeValidation=0
     (( l_document = p_document ))
-    (( l_node = CategoryView__m_toXmlNode_1__hO(this, l_document) ))
+    (( l_node = CategoryView__m_toXmlNode_1__hO__xDocument(this, l_document) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -70,18 +70,18 @@ StoreThemeCategoryView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Arrays__s_sort_2__hAO(l_themeValidationArray, ThemeComparator__new_0()) ))
+    (( Arrays__s_sort_2__hAO__xThemeValidationA_ThemeComparator(l_themeValidationArray, ThemeComparator__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_themeValidationArray) ))
     (( l_index = 0 ))
-    (( jfirst_N68743 = 1 ))
+    (( jfirst_N69871 = 1 ))
     while true; do
-        if (( (!jfirst_N68743) )); then
+        if (( (!jfirst_N69871) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68743 = 0 ))
+        (( jfirst_N69871 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -89,7 +89,7 @@ StoreThemeCategoryView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_themeValidation, l_document)) ))
+        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_themeValidation, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -100,5 +100,5 @@ StoreThemeCategoryView__m_toXmlNode_1__pO() {
     (( l_node )); return
     (( 0 )); return
 }
-functions -M StoreThemeCategoryView__m_toXmlNode_1__pO 2 2
+functions -M StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument 2 2
 

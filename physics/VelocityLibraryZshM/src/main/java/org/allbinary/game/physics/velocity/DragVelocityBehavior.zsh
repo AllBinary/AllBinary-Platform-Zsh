@@ -64,7 +64,7 @@ DragVelocityBehavior__new_0() {
     (( this )); return
 }
 functions -M DragVelocityBehavior__new_0 0 0
-DragVelocityBehavior__m_reduce_3__pOII() {
+DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX} p_nominator=${3/#$jMIN/$jMINX} p_denominator=${4/#$jMIN/$jMINX}
     local -i l_velocityProperties=0 l_nominator=0 l_denominator=0 l_basicDecimal=0
     (( l_velocityProperties = p_velocityProperties ))
@@ -100,8 +100,8 @@ DragVelocityBehavior__m_reduce_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M DragVelocityBehavior__m_reduce_3__pOII 4 4
-DragVelocityBehavior__m_reduceX_3__pOII() {
+functions -M DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int 4 4
+DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX} p_nominator=${3/#$jMIN/$jMINX} p_denominator=${4/#$jMIN/$jMINX}
     local -i l_velocityProperties=0 l_nominator=0 l_denominator=0 l_basicDecimal=0
     (( l_velocityProperties = p_velocityProperties ))
@@ -123,8 +123,8 @@ DragVelocityBehavior__m_reduceX_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M DragVelocityBehavior__m_reduceX_3__pOII 4 4
-DragVelocityBehavior__m_reduceY_3__pOII() {
+functions -M DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int 4 4
+DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX} p_nominator=${3/#$jMIN/$jMINX} p_denominator=${4/#$jMIN/$jMINX}
     local -i l_velocityProperties=0 l_nominator=0 l_denominator=0 l_basicDecimal=0
     (( l_velocityProperties = p_velocityProperties ))
@@ -146,5 +146,5 @@ DragVelocityBehavior__m_reduceY_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M DragVelocityBehavior__m_reduceY_3__pOII 4 4
+functions -M DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int 4 4
 

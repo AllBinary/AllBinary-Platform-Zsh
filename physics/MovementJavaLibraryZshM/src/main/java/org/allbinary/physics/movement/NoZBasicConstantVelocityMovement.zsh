@@ -49,7 +49,7 @@ NoZBasicConstantVelocityMovement__init_2() {
         (( 0 )); return
     fi
     (( NoZBasicConstantVelocityMovement__initFields(this) ))
-    (( jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal) ))
+    (( jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this, l_basicDecimal) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -69,7 +69,7 @@ NoZBasicConstantVelocityMovement__new_2() {
     (( this )); return
 }
 functions -M NoZBasicConstantVelocityMovement__new_2 2 2
-NoZBasicConstantVelocityMovement__m_init_3__pOII() {
+NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_speedBasicDecimal=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX}
     local -i l_speedBasicDecimal=0 l_angle=0 l_otherAngle=0 l_angleFactory=0
     (( l_speedBasicDecimal = p_speedBasicDecimal ))
@@ -80,14 +80,14 @@ NoZBasicConstantVelocityMovement__m_init_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVelocityWithBigDecimal_3__hOUU(NoZBasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle)) ))
+    (( jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_0_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M NoZBasicConstantVelocityMovement__m_init_3__pOII 4 4
-NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII() {
+functions -M NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int 4 4
+NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX} p_radius=${3/#$jMIN/$jMINX} p_angle=${4/#$jMIN/$jMINX} p_otherAngle=${5/#$jMIN/$jMINX}
     local -i l_layer=0 l_radius=0 l_angle=0 l_otherAngle=0 l_scaleFactorValue=0 l_xVector=0 l_yVector=0
     (( l_layer = p_layer ))
@@ -112,8 +112,8 @@ NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII() {
     fi
     (( 0 )); return
 }
-functions -M NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII 5 5
-NoZBasicConstantVelocityMovement__m_process_1__pO() {
+functions -M NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int 5 5
+NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX}
     local -i l_layer=0
     (( l_layer = p_layer ))
@@ -123,7 +123,7 @@ NoZBasicConstantVelocityMovement__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NoZBasicConstantVelocityMovement__m_process_1__pO 2 2
+functions -M NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer 2 2
 NoZBasicConstantVelocityMovement__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_toString_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this)) )); return
@@ -145,22 +145,22 @@ NoZBasicConstantVelocityMovement__m_getVelocityProperties_0() {
     (( 0 )); return
 }
 functions -M NoZBasicConstantVelocityMovement__m_getVelocityProperties_0 1 1
-NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO() {
+NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX}
     local -i l_velocityProperties=0
     (( l_velocityProperties = p_velocityProperties ))
     (( NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties) ))
     (( 0 )); return
 }
-functions -M NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO 2 2
-NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO() {
+functions -M NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties 2 2
+NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal() {
     local -i this=${1/#$jMIN/$jMINX} p_speedBasicDecimal=${2/#$jMIN/$jMINX}
     local -i l_speedBasicDecimal=0
     (( l_speedBasicDecimal = p_speedBasicDecimal ))
     (( NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal) ))
     (( 0 )); return
 }
-functions -M NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO 2 2
+functions -M NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal 2 2
 NoZBasicConstantVelocityMovement__m_getSpeedBasicDecimal_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( NoZBasicConstantVelocityMovement__uget_speedBasicDecimal(this) )); return

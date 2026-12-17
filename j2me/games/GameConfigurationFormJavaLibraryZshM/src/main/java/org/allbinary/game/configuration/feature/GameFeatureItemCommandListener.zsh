@@ -60,7 +60,7 @@ GameFeatureItemCommandListener__new_1() {
     (( this )); return
 }
 functions -M GameFeatureItemCommandListener__new_1 1 1
-GameFeatureItemCommandListener__m_commandAction_2__pOO() {
+GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX}
     local -i l_command=0 l_item=0 l_itemLabel=0 l_e=0 l_commonStrings=0
     (( l_command = p_command ))
@@ -70,12 +70,12 @@ GameFeatureItemCommandListener__m_commandAction_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(GameFeatureItemCommandListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0())) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameFeatureItemCommandListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) )); then
-            (( jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this), l_item) ))
+            (( jm_change_2__hOO__x0_GameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this), l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -89,7 +89,7 @@ GameFeatureItemCommandListener__m_commandAction_2__pOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(GameFeatureItemCommandListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(GameFeatureItemCommandListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -99,5 +99,5 @@ GameFeatureItemCommandListener__m_commandAction_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M GameFeatureItemCommandListener__m_commandAction_2__pOO 3 3
+functions -M GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem 3 3
 

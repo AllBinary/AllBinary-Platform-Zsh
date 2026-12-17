@@ -42,11 +42,11 @@ QuoteRequestTag__init_0() {
         (( 0 )); return
     fi
     (( QuoteRequestTag__initFields(this) ))
-    (( jm_setTagHelperFactory_1__hO(this, QuoteHelperFactory__new_0()) ))
+    (( jm_setTagHelperFactory_1__hO__xQuoteHelperFactory(this, QuoteHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTagRequestHelperFactory_1__hO(this, QuoteRequestHelperFactory__new_0()) ))
+    (( jm_setTagRequestHelperFactory_1__hO__xQuoteRequestHelperFactory(this, QuoteRequestHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ QuoteRequestTag__m_email_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -107,7 +107,7 @@ QuoteRequestTag__m_email_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_b66d37f6d9d8f5db)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(QuoteRequestTag__uget_logUtil(this), jgetf_EXCEPTION(QuoteRequestTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0d5d5fa687d9cc96)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(QuoteRequestTag__uget_logUtil(this), jgetf_EXCEPTION(QuoteRequestTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0d5d5fa687d9cc96)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

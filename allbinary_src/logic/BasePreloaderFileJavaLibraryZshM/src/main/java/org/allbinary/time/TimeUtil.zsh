@@ -84,7 +84,7 @@ TimeUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M TimeUtil__s_getInstance_0 0 0
-TimeUtil__m_setCalendar_5__pOSSSS() {
+TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String() {
     local -i this=${1/#$jMIN/$jMINX} p_calendar=${2/#$jMIN/$jMINX} p_yearString=${3/#$jMIN/$jMINX} p_monthString=${4/#$jMIN/$jMINX} p_dayString=${5/#$jMIN/$jMINX} p_hourString=${6/#$jMIN/$jMINX}
     local -i l_calendar=0 l_yearString=0 l_monthString=0 l_dayString=0 l_hourString=0 l_year=0 l_month=0 l_day=0 l_hour=0
     (( l_calendar = p_calendar ))
@@ -114,8 +114,8 @@ TimeUtil__m_setCalendar_5__pOSSSS() {
     fi
     (( 0 )); return
 }
-functions -M TimeUtil__m_setCalendar_5__pOSSSS 6 6
-TimeUtil__m_setCalendarWithTime_7__pOSSSSSS() {
+functions -M TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String 6 6
+TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String() {
     local -i this=${1/#$jMIN/$jMINX} p_calendar=${2/#$jMIN/$jMINX} p_yearString=${3/#$jMIN/$jMINX} p_monthString=${4/#$jMIN/$jMINX} p_dayString=${5/#$jMIN/$jMINX} p_hourString=${6/#$jMIN/$jMINX} p_minuteString=${7/#$jMIN/$jMINX} p_secondString=${8/#$jMIN/$jMINX}
     local -i l_calendar=0 l_yearString=0 l_monthString=0 l_dayString=0 l_hourString=0 l_minuteString=0 l_secondString=0 l_year=0 l_month=0 l_day=0 l_hour=0 l_minute=0 l_second=0
     (( l_calendar = p_calendar ))
@@ -155,8 +155,8 @@ TimeUtil__m_setCalendarWithTime_7__pOSSSSSS() {
     fi
     (( 0 )); return
 }
-functions -M TimeUtil__m_setCalendarWithTime_7__pOSSSSSS 8 8
-TimeUtil__m_setExpirationCalendar_7__pOSSSSSS() {
+functions -M TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String 8 8
+TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String() {
     local -i this=${1/#$jMIN/$jMINX} p_calendar=${2/#$jMIN/$jMINX} p_yearsString=${3/#$jMIN/$jMINX} p_monthsString=${4/#$jMIN/$jMINX} p_daysString=${5/#$jMIN/$jMINX} p_hoursString=${6/#$jMIN/$jMINX} p_minutesString=${7/#$jMIN/$jMINX} p_secondsString=${8/#$jMIN/$jMINX}
     local -i l_calendar=0 l_yearsString=0 l_monthsString=0 l_daysString=0 l_hoursString=0 l_minutesString=0 l_secondsString=0 l_year=0 l_month=0 l_day=0 l_hour=0 l_minute=0 l_second=0
     (( l_calendar = p_calendar ))
@@ -196,7 +196,7 @@ TimeUtil__m_setExpirationCalendar_7__pOSSSSSS() {
     fi
     (( 0 )); return
 }
-functions -M TimeUtil__m_setExpirationCalendar_7__pOSSSSSS 8 8
+functions -M TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String 8 8
 TimeUtil__m_getTotalTime_6__pSSSSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_yearString=${2/#$jMIN/$jMINX} p_monthString=${3/#$jMIN/$jMINX} p_dayString=${4/#$jMIN/$jMINX} p_hourString=${5/#$jMIN/$jMINX} p_minuteString=${6/#$jMIN/$jMINX} p_secondString=${7/#$jMIN/$jMINX}
     local -i l_yearString=0 l_monthString=0 l_dayString=0 l_hourString=0 l_minuteString=0 l_secondString=0 l_time=0 l_timeDelta=0
@@ -210,7 +210,7 @@ TimeUtil__m_getTotalTime_6__pSSSSSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setExpirationCalendar_7__hOSSSSSS(this, TimeUtil__sget_calendar(), l_yearString, l_monthString, l_dayString, l_hourString, l_minuteString, l_secondString) ))
+    (( jm_setExpirationCalendar_7__hOSSSSSS__x0_String_String_String_String_String_String(this, TimeUtil__sget_calendar(), l_yearString, l_monthString, l_dayString, l_hourString, l_minuteString, l_secondString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

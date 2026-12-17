@@ -84,7 +84,7 @@ CanvasDrawLineString__new_2() {
     (( this )); return
 }
 functions -M CanvasDrawLineString__new_2 2 2
-CanvasDrawLineString__m_updateMeasurement_1__pO() {
+CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -102,22 +102,22 @@ CanvasDrawLineString__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CanvasDrawLineString__m_updateMeasurement_1__pO 2 2
-CanvasDrawLineString__m_paint_3__pOSI() {
+functions -M CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics 2 2
+CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_string=${3/#$jMIN/$jMINX} p_line=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_string=0 l_line=0
     (( l_graphics = p_graphics ))
     (( l_string = p_string ))
     (( l_line = p_line ))
-    (( jm_process_1__hO(CanvasDrawLineString__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(CanvasDrawLineString__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawCenterString_6__hOSIIII(CanvasDrawLineString__uget_drawStringUtil(this), l_graphics, l_string, 0, jm_length_0(l_string), CanvasDrawLineString__uget_x(this), ji((CanvasDrawLineString__uget_y(this) + (ji((l_line * CanvasDrawLineString__uget_fontHeight(this))))))) ))
+    (( jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(CanvasDrawLineString__uget_drawStringUtil(this), l_graphics, l_string, 0, jm_length_0(l_string), CanvasDrawLineString__uget_x(this), ji((CanvasDrawLineString__uget_y(this) + (ji((l_line * CanvasDrawLineString__uget_fontHeight(this))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CanvasDrawLineString__m_paint_3__pOSI 4 4
+functions -M CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int 4 4
 

@@ -62,7 +62,7 @@ BasePathFinderGraphVisitor__new_4() {
     (( this )); return
 }
 functions -M BasePathFinderGraphVisitor__new_4 4 4
-BasePathFinderGraphVisitor__m_visit_3__pOOO() {
+BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_graph=${2/#$jMIN/$jMINX} p_startPathFindingNodeList=${3/#$jMIN/$jMINX} p_endPathFindingNodeList=${4/#$jMIN/$jMINX}
     local -i l_graph=0 l_startPathFindingNodeList=0 l_endPathFindingNodeList=0
     (( l_graph = p_graph ))
@@ -70,8 +70,8 @@ BasePathFinderGraphVisitor__m_visit_3__pOOO() {
     (( l_endPathFindingNodeList = p_endPathFindingNodeList ))
     (( 0 )); return
 }
-functions -M BasePathFinderGraphVisitor__m_visit_3__pOOO 4 4
-BasePathFinderGraphVisitor__m_fixPath_3__pOOO() {
+functions -M BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList 4 4
+BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_startPathFindingNodeList=${2/#$jMIN/$jMINX} p_endPathFindingNodeList=${3/#$jMIN/$jMINX} p_pathList=${4/#$jMIN/$jMINX}
     local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_pathList=0 l_startPathFindingNode=0 l_index=0 jfirst_N68980=0
     (( l_startPathFindingNodeList = p_startPathFindingNodeList ))
@@ -96,7 +96,7 @@ BasePathFinderGraphVisitor__m_fixPath_3__pOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addAt_2__hIU(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode)) ))
+        (( jm_addAt_2__hIU__xint_0(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -106,21 +106,21 @@ BasePathFinderGraphVisitor__m_fixPath_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M BasePathFinderGraphVisitor__m_fixPath_3__pOOO 4 4
-BasePathFinderGraphVisitor__m_isValid_1__pO() {
+functions -M BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList 4 4
+BasePathFinderGraphVisitor__m_isValid_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_graphPath=${2/#$jMIN/$jMINX}
     local -i l_graphPath=0
     (( l_graphPath = p_graphPath ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M BasePathFinderGraphVisitor__m_isValid_1__pO 2 2
-BasePathFinderGraphVisitor__m_getInvalidReason_1__pO() {
+functions -M BasePathFinderGraphVisitor__m_isValid_1__pO__xAny 2 2
+BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_graphPath=${2/#$jMIN/$jMINX}
     local -i l_graphPath=0
     (( l_graphPath = p_graphPath ))
     (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M BasePathFinderGraphVisitor__m_getInvalidReason_1__pO 2 2
+functions -M BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny 2 2
 

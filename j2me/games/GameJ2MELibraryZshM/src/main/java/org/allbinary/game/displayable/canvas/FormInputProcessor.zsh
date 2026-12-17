@@ -90,7 +90,7 @@ FormInputProcessor__m_keyPressedByDevice_2__pII() {
     (( l_keyCode = p_keyCode ))
     (( l_deviceId = p_deviceId ))
     while true; do
-        (( PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this))), l_deviceId)), this, jgetf_KEY_PRESSED(FormInputProcessor__uget_gameInputStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOU__xString_0_0(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this))), l_deviceId)), this, jgetf_KEY_PRESSED(FormInputProcessor__uget_gameInputStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -98,11 +98,11 @@ FormInputProcessor__m_keyPressedByDevice_2__pII() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_gameKeyEvent = jm_getInstanceForInput_2__hOO(FormInputProcessor__uget_gameKeyEventFactory(this), FormInputProcessor__uget_allBinaryGameCanvas(this), l_input) ))
+        (( l_gameKeyEvent = jm_getInstanceForInput_2__hOO__x0_Input(FormInputProcessor__uget_gameKeyEventFactory(this), FormInputProcessor__uget_allBinaryGameCanvas(this), l_input) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_fireEventForGameKeyEvent_1__hO(FormInputProcessor__uget_downKeyEventHandler(this), l_gameKeyEvent) ))
+        (( jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent(FormInputProcessor__uget_downKeyEventHandler(this), l_gameKeyEvent) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -111,7 +111,7 @@ FormInputProcessor__m_keyPressedByDevice_2__pII() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(FormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(FormInputProcessor__uget_commonStrings(this)), this, jgetf_ADD_KEY_EVENT(FormInputProcessor__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(FormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(FormInputProcessor__uget_commonStrings(this)), this, jgetf_ADD_KEY_EVENT(FormInputProcessor__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -122,7 +122,7 @@ FormInputProcessor__m_keyPressedByDevice_2__pII() {
     (( 0 )); return
 }
 functions -M FormInputProcessor__m_keyPressedByDevice_2__pII 3 3
-FormInputProcessor__m_keyReleasedByDevice_3__pOII() {
+FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_canvas=${2/#$jMIN/$jMINX} p_keyCode=${3/#$jMIN/$jMINX} p_deviceId=${4/#$jMIN/$jMINX}
     local -i l_canvas=0 l_keyCode=0 l_deviceId=0 l_input=0 l_gameKey=0 l_gameKeyEventSourceInterface=0 l_gameKeyEvent=0 l_e=0
     (( l_canvas = p_canvas ))
@@ -133,8 +133,8 @@ FormInputProcessor__m_keyReleasedByDevice_3__pOII() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isEnter_1__hO(FormInputProcessor__uget_platformKeyFactory(this), l_input)) )); then
-            (( PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this))), l_deviceId)), this, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(this))) ))
+        if (( jt(jm_isEnter_1__hO__xInput(FormInputProcessor__uget_platformKeyFactory(this), l_input)) )); then
+            (( PreLogUtil__s_put_3__hSOU__xString_0_0(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this))), l_deviceId)), this, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -143,15 +143,15 @@ FormInputProcessor__m_keyReleasedByDevice_3__pOII() {
                 break
             fi
             (( l_gameKeyEventSourceInterface = l_canvas ))
-            (( l_gameKeyEvent = jm_getInstanceForInput_2__hOO(FormInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey) ))
+            (( l_gameKeyEvent = jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(FormInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_fireEvent_1__hO(FormInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent) ))
+            (( jm_fireEvent_1__hO__xGameKeyEvent(FormInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(FormInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent) ))
+            (( jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(FormInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -161,7 +161,7 @@ FormInputProcessor__m_keyReleasedByDevice_3__pOII() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(FormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(FormInputProcessor__uget_commonStrings(this)), this, jgetf_ADD_KEY_EVENT(FormInputProcessor__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(FormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(FormInputProcessor__uget_commonStrings(this)), this, jgetf_ADD_KEY_EVENT(FormInputProcessor__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -171,5 +171,5 @@ FormInputProcessor__m_keyReleasedByDevice_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M FormInputProcessor__m_keyReleasedByDevice_3__pOII 4 4
+functions -M FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int 4 4
 

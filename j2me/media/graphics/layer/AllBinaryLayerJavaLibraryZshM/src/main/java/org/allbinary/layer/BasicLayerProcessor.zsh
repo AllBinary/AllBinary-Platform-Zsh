@@ -74,20 +74,20 @@ BasicLayerProcessor__new_0() {
     (( this )); return
 }
 functions -M BasicLayerProcessor__new_0 0 0
-BasicLayerProcessor__m_add_1__pO() {
+BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
-    if (( jt(jnot(jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface))) )); then
-        (( jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface) ))
+    if (( jt(jnot(jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface))) )); then
+        (( jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M BasicLayerProcessor__m_add_1__pO 2 2
-BasicLayerProcessor__m_process_1__pO() {
+functions -M BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer 2 2
+BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -97,7 +97,7 @@ BasicLayerProcessor__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicLayerProcessor__m_process_1__pO 2 2
+functions -M BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager 2 2
 BasicLayerProcessor__m_getList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicLayerProcessor__uget_list(this) )); return

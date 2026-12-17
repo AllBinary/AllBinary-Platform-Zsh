@@ -82,17 +82,17 @@ PositionWidget__m_set_1__pI() {
     (( 0 )); return
 }
 functions -M PositionWidget__m_set_1__pI 2 2
-PositionWidget__m_paint_1__pO() {
+PositionWidget__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this)) ))
+    (( BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PositionWidget__uget_positionString(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PositionWidget__m_paint_1__pO 2 2
+functions -M PositionWidget__m_paint_1__pO__xGraphics 2 2
 PositionWidget__s_toString_1__pI() {
     local -i p_position=${1/#$jMIN/$jMINX}
     local -i l_position=0 l_stringBuffer=0

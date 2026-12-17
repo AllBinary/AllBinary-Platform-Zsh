@@ -61,7 +61,7 @@ PreGameLockablePaintable__new_2() {
     (( this )); return
 }
 functions -M PreGameLockablePaintable__new_2 2 2
-PreGameLockablePaintable__m_paint_4__pOIII() {
+PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_currentIndex=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_currentIndex=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -69,14 +69,14 @@ PreGameLockablePaintable__m_paint_4__pOIII() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     if (( jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jb((jm_getSelectedIndex_0(jm_getPaintableForm_0(this)) >= jm_getLockedIndex_0(this))))))) )); then
-        (( jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this))), ji((jm_getDy_0(jm_getPaintableForm_0(this)) + 34))) ))
+        (( jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this))), ji((jm_getDy_0(jm_getPaintableForm_0(this)) + 34))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M PreGameLockablePaintable__m_paint_4__pOIII 5 5
+functions -M PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int 5 5
 PreGameLockablePaintable__m_getPaintableForm_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PreGameLockablePaintable__uget_paintableForm(this) )); return

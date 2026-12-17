@@ -69,11 +69,11 @@ AdvancedRTSLayerUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AdvancedRTSLayerUtil__s_getInstance_0 0 0
-AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO() {
+AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_baseRaceTrackGeographicMap=${2/#$jMIN/$jMINX}
     local -i l_baseRaceTrackGeographicMap=0 l_hashtable=0
     (( l_baseRaceTrackGeographicMap = p_baseRaceTrackGeographicMap ))
-    (( l_hashtable = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap) ))
+    (( l_hashtable = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,5 +84,5 @@ AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO() {
     (( l_hashtable )); return
     (( 0 )); return
 }
-functions -M AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO 2 2
+functions -M AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap 2 2
 

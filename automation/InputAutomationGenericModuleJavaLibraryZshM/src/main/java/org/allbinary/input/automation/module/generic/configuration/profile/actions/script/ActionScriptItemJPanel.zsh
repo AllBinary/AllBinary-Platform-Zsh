@@ -62,70 +62,70 @@ ActionScriptItemJPanel__m_getNewActionScriptInputJPanel_0() {
     (( 0 )); return
 }
 functions -M ActionScriptItemJPanel__m_getNewActionScriptInputJPanel_0 1 1
-ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO() {
+ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO__xJPanel() {
     local -i this=${1/#$jMIN/$jMINX} p_newActionScriptInputJPanel=${2/#$jMIN/$jMINX}
     local -i l_newActionScriptInputJPanel=0
     (( l_newActionScriptInputJPanel = p_newActionScriptInputJPanel ))
     (( ActionScriptItemJPanel__uset_newActionScriptInputJPanel(this, l_newActionScriptInputJPanel) ))
     (( 0 )); return
 }
-functions -M ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO 2 2
+functions -M ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO__xJPanel 2 2
 ActionScriptItemJPanel__m_getRemoveJPanel_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ActionScriptItemJPanel__uget_removeJPanel(this) )); return
     (( 0 )); return
 }
 functions -M ActionScriptItemJPanel__m_getRemoveJPanel_0 1 1
-ActionScriptItemJPanel__m_setRemoveJPanel_1__pO() {
+ActionScriptItemJPanel__m_setRemoveJPanel_1__pO__xJPanel() {
     local -i this=${1/#$jMIN/$jMINX} p_removeJPanel=${2/#$jMIN/$jMINX}
     local -i l_removeJPanel=0
     (( l_removeJPanel = p_removeJPanel ))
     (( ActionScriptItemJPanel__uset_removeJPanel(this, l_removeJPanel) ))
     (( 0 )); return
 }
-functions -M ActionScriptItemJPanel__m_setRemoveJPanel_1__pO 2 2
+functions -M ActionScriptItemJPanel__m_setRemoveJPanel_1__pO__xJPanel 2 2
 ActionScriptItemJPanel__m_getScriptItemJPanel_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ActionScriptItemJPanel__uget_scriptItemJPanel(this) )); return
     (( 0 )); return
 }
 functions -M ActionScriptItemJPanel__m_getScriptItemJPanel_0 1 1
-ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO() {
+ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO__xJPanel() {
     local -i this=${1/#$jMIN/$jMINX} p_scriptItemJPanel=${2/#$jMIN/$jMINX}
     local -i l_scriptItemJPanel=0
     (( l_scriptItemJPanel = p_scriptItemJPanel ))
     (( ActionScriptItemJPanel__uset_scriptItemJPanel(this, l_scriptItemJPanel) ))
     (( 0 )); return
 }
-functions -M ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO 2 2
+functions -M ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO__xJPanel 2 2
 ActionScriptItemJPanel__m_getNewActionScriptConditionJPanel_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this) )); return
     (( 0 )); return
 }
 functions -M ActionScriptItemJPanel__m_getNewActionScriptConditionJPanel_0 1 1
-ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO() {
+ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO__xJPanel() {
     local -i this=${1/#$jMIN/$jMINX} p_newActionScriptConditionJPanel=${2/#$jMIN/$jMINX}
     local -i l_newActionScriptConditionJPanel=0
     (( l_newActionScriptConditionJPanel = p_newActionScriptConditionJPanel ))
     (( ActionScriptItemJPanel__uset_newActionScriptConditionJPanel(this, l_newActionScriptConditionJPanel) ))
     (( 0 )); return
 }
-functions -M ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO 2 2
+functions -M ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO__xJPanel 2 2
 ActionScriptItemJPanel__m_getChildActionScriptConditionJPanel_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this) )); return
     (( 0 )); return
 }
 functions -M ActionScriptItemJPanel__m_getChildActionScriptConditionJPanel_0 1 1
-ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO() {
+ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO__xJPanel() {
     local -i this=${1/#$jMIN/$jMINX} p_childActionScriptConditionJPanel=${2/#$jMIN/$jMINX}
     local -i l_childActionScriptConditionJPanel=0
     (( l_childActionScriptConditionJPanel = p_childActionScriptConditionJPanel ))
     (( ActionScriptItemJPanel__uset_childActionScriptConditionJPanel(this, l_childActionScriptConditionJPanel) ))
     (( 0 )); return
 }
-functions -M ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO 2 2
+functions -M ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO__xJPanel 2 2
 ActionScriptItemJPanel__m_initComponents_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_childActionScriptConditionJPanelLayout=0 l_layout=0
@@ -149,7 +149,7 @@ ActionScriptItemJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GridLayout__new_2(1, 0)) ))
+    (( jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GridLayout__new_2(1, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -157,7 +157,7 @@ ActionScriptItemJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), l_childActionScriptConditionJPanelLayout) ))
+    (( jm_setLayout_1__hO__xGroupLayout(ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), l_childActionScriptConditionJPanelLayout) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -169,19 +169,19 @@ ActionScriptItemJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GridLayout__new_2(1, 0)) ))
+    (( jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GridLayout__new_2(1, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(ActionScriptItemJPanel__uget_scriptItemJPanel(this), GridLayout__new_2(1, 1)) ))
+    (( jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_scriptItemJPanel(this), GridLayout__new_2(1, 1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(ActionScriptItemJPanel__uget_removeJPanel(this), GridLayout__new_2(1, 1)) ))
+    (( jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_removeJPanel(this), GridLayout__new_2(1, 1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMinimumSize_1__hO(ActionScriptItemJPanel__uget_removeJPanel(this), Dimension__new_2(30, 20)) ))
+    (( jm_setMinimumSize_1__hO__xDimension(ActionScriptItemJPanel__uget_removeJPanel(this), Dimension__new_2(30, 20)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -189,15 +189,15 @@ ActionScriptItemJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(this, l_layout) ))
+    (( jm_setLayout_1__hO__xGroupLayout(this, l_layout) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_4__hOUUI(jm_addComponent_4__hOUII(jm_addComponent_4__hOUII(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUII(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_layout), ActionScriptItemJPanel__uget_scriptItemJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), 167, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_removeJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 56, Short__sget_MAX_VALUE())), ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 229, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 229, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())) ))
+    (( jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_4__hOUUI__xJPanel_0_0_short(jm_addComponent_4__hOUII__xJPanel_0_int_short(jm_addComponent_4__hOUII__xJPanel_0_int_short(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUII__xJPanel_0_int_short(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU__xJPanel_0_int_0(jm_createSequentialGroup_0(l_layout), ActionScriptItemJPanel__uget_scriptItemJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), 167, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_removeJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 56, Short__sget_MAX_VALUE())), ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 229, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 229, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addComponent_5__hOUUII(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ActionScriptItemJPanel__uget_scriptItemJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 31, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_removeJPanel(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 31, Short__sget_MAX_VALUE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), 28, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), 30, GroupLayout__sget_PREFERRED_SIZE()))) ))
+    (( jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUIU__xJPanel_0_int_0(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU__xJPanel_0_int_0(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU__xJPanel_0_0_0(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addComponent_5__hOUUII__xJPanel_0_0_int_short(jm_addComponent_4__hOUII__xJPanel_0_int_short(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ActionScriptItemJPanel__uget_scriptItemJPanel(this), GroupLayout__sget_DEFAULT_SIZE(), 31, Short__sget_MAX_VALUE()), ActionScriptItemJPanel__uget_removeJPanel(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 31, Short__sget_MAX_VALUE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), 28, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this), GroupLayout__sget_PREFERRED_SIZE(), 30, GroupLayout__sget_PREFERRED_SIZE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

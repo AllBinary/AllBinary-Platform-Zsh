@@ -65,7 +65,7 @@ BasicInputMappingHelpPaintable__new_2() {
     (( this )); return
 }
 functions -M BasicInputMappingHelpPaintable__new_2 2 2
-BasicInputMappingHelpPaintable__m_update_2__pOO() {
+BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
     local -i this=${1/#$jMIN/$jMINX} p_selectedGameKey=${2/#$jMIN/$jMINX} p_selectedInput=${3/#$jMIN/$jMINX}
     local -i l_selectedGameKey=0 l_selectedInput=0 l_gameKeyMapping=0 l_EQUAL=0 l_stringMaker=0 l_size=0 l_keyInfo=0 l_gameInputMapping=0 l_gameKey=0 l_list=0 l_index=0 jfirst_N69665=0
     (( l_selectedGameKey = p_selectedGameKey ))
@@ -105,7 +105,7 @@ BasicInputMappingHelpPaintable__m_update_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey) ))
+        (( l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -113,7 +113,7 @@ BasicInputMappingHelpPaintable__m_update_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO(this, l_list))))) ))
+        (( jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list))))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -121,14 +121,14 @@ BasicInputMappingHelpPaintable__m_update_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo) ))
+    (( HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicInputMappingHelpPaintable__m_update_2__pOO 3 3
-BasicInputMappingHelpPaintable__m_get_1__pO() {
+functions -M BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input 3 3
+BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_keyList=${2/#$jMIN/$jMINX}
     local -i l_keyList=0 l_commonSeps=0 l_stringBuffer=0 l_AND=0 l_key=0 l_size=0 l_index=0 jfirst_N70340=0
     (( l_keyList = p_keyList ))
@@ -195,7 +195,7 @@ BasicInputMappingHelpPaintable__m_get_1__pO() {
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
 }
-functions -M BasicInputMappingHelpPaintable__m_get_1__pO 2 2
+functions -M BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_b093236ab89a68c4=(72 101 108 112 32 83 99 114 101 101 110)
 typeset -ga jls_ad3c014ab73f323b=(32 61 32)

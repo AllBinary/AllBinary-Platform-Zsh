@@ -73,11 +73,11 @@ PostGameCommandFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M PostGameCommandFactory__s_getInstance_0 0 0
-PostGameCommandFactory__m_addCommands_1__pO() {
+PostGameCommandFactory__m_addCommands_1__pO__xCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_canvas=${2/#$jMIN/$jMINX}
     local -i l_canvas=0
     (( l_canvas = p_canvas ))
     (( 0 )); return
 }
-functions -M PostGameCommandFactory__m_addCommands_1__pO 2 2
+functions -M PostGameCommandFactory__m_addCommands_1__pO__xCanvas 2 2
 

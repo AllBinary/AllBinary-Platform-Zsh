@@ -94,7 +94,7 @@ SmallIntegerSingletonFactory__m_getMin_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6098773b2361e32a))), SmallIntegerSingletonFactory__uget_MIN(this))), this, jr_str(jr_lit(jls_f9d195e55e5525a8))) ))
+            (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6098773b2361e32a))), SmallIntegerSingletonFactory__uget_MIN(this))), this, jr_str(jr_lit(jls_f9d195e55e5525a8))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -107,7 +107,7 @@ SmallIntegerSingletonFactory__m_getMin_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_1b7b6be253741e90))), SmallIntegerSingletonFactory__uget_MIN(this))), this, jr_str(jr_lit(jls_f9d195e55e5525a8))) ))
+            (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_1b7b6be253741e90))), SmallIntegerSingletonFactory__uget_MIN(this))), this, jr_str(jr_lit(jls_f9d195e55e5525a8))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -122,7 +122,7 @@ SmallIntegerSingletonFactory__m_getMin_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSO(l_logUtil, jr_str(jr_lit(jls_f19f6cc352bfcdc4)), this, jr_str(jr_lit(jls_f9d195e55e5525a8)), Exception__new_0()) ))
+        (( jm_put_4__hSOSO__xString_0_String_Exception(l_logUtil, jr_str(jr_lit(jls_f19f6cc352bfcdc4)), this, jr_str(jr_lit(jls_f9d195e55e5525a8)), Exception__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -81,7 +81,7 @@ JarUtil__m_show_0() {
                 if (( jt(jnot(jm_isDirectory_0(l_entry))) )); then
                     (( l_offset = 0 ))
                     (( l_i = 0 ))
-                    while (( jt(jb((((l_i = jm_read_3__hAII(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset))))) != ((-1))))) )); do
+                    while (( jt(jb((((l_i = jm_read_3__hAII__xbyteA_int_int(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset))))) != ((-1))))) )); do
                         (( l_offset = ji((l_offset + l_i)) ))
                         if (( jt(jb((l_offset >= jr_alen(l_cache)))) )); then
                             (( l_newcache = jr_newArray(ji((jr_alen(l_cache) + 1024))) ))

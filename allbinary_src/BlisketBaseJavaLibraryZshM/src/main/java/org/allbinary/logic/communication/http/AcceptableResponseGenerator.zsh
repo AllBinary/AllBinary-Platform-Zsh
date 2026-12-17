@@ -76,7 +76,7 @@ AcceptableResponseGenerator__new_0() {
     (( this )); return
 }
 functions -M AcceptableResponseGenerator__new_0 0 0
-AcceptableResponseGenerator__m_get_1__pO() {
+AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_httpServletRequest=${2/#$jMIN/$jMINX}
     local -i l_httpServletRequest=0 l_commonStrings=0 l_acceptableResponseUtil=0 l_acceptable=0 l_result=0 l_size=0 l_index=0 jfirst_N68742=0 l_e=0
     (( l_httpServletRequest = p_httpServletRequest ))
@@ -98,7 +98,7 @@ AcceptableResponseGenerator__m_get_1__pO() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(AcceptableResponseGenerator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_aa768c412713c340)), l_acceptable), this, jgetf_GET(l_commonStrings)) ))
+            (( jm_putF_3__hSOS__xString_0_String(AcceptableResponseGenerator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_aa768c412713c340)), l_acceptable), this, jgetf_GET(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -130,7 +130,7 @@ AcceptableResponseGenerator__m_get_1__pO() {
             fi
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(AcceptableResponseGenerator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_59d2f7c8987bafba)), l_result), this, jgetf_GET(l_commonStrings)) ))
+            (( jm_putF_3__hSOS__xString_0_String(AcceptableResponseGenerator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_59d2f7c8987bafba)), l_result), this, jgetf_GET(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -142,7 +142,7 @@ AcceptableResponseGenerator__m_get_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AcceptableResponseGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AcceptableResponseGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -157,7 +157,7 @@ AcceptableResponseGenerator__m_get_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AcceptableResponseGenerator__m_get_1__pO 2 2
+functions -M AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_458b3fc68358dfbe=(97 99 99 101 112 116)
 typeset -ga jls_aa768c412713c340=(82 101 113 117 101 115 116 32 84 121 112 101 58 32)

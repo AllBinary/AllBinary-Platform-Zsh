@@ -46,7 +46,7 @@ AdminConfiguration__init_0() {
         (( 0 )); return
     fi
     (( AdminConfiguration__initFields(this) ))
-    (( jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -77,7 +77,7 @@ AdminConfiguration__init_1() {
         (( 0 )); return
     fi
     (( AdminConfiguration__initFields(this) ))
-    (( jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,11 +109,11 @@ AdminConfiguration__init_b_1() {
         (( 0 )); return
     fi
     (( AdminConfiguration__initFields(this) ))
-    (( jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getFormData_1__hO(this, l_storeHashMap) ))
+    (( jm_getFormData_1__hO__xHashMap(this, l_storeHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,21 +132,21 @@ AdminConfiguration__new_b_1() {
     (( this )); return
 }
 functions -M AdminConfiguration__new_b_1 1 1
-AdminConfiguration__m_getFormData_1__pO() {
+AdminConfiguration__m_getFormData_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_storeHashMap=${2/#$jMIN/$jMINX}
     local -i l_storeHashMap=0
     (( l_storeHashMap = p_storeHashMap ))
-    (( jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_daefb3d9787ba8bf))) ))
+    (( jm_putF_3__hSOS__xString_0_String(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_daefb3d9787ba8bf))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setContextConfigurationInterface_1__hO(this, ContextConfiguration__new_1(l_storeHashMap)) ))
+    (( jm_setContextConfigurationInterface_1__hO__xContextConfigurationInterface(this, ContextConfiguration__new_1(l_storeHashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AdminConfiguration__m_getFormData_1__pO 2 2
+functions -M AdminConfiguration__m_getFormData_1__pO__xHashMap 2 2
 AdminConfiguration__m_write_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_contextConfigurationDomDocumentMapping=0 l_cryptFileWriter=0
@@ -171,14 +171,14 @@ AdminConfiguration__m_getContextConfigurationInterface_0() {
     (( 0 )); return
 }
 functions -M AdminConfiguration__m_getContextConfigurationInterface_0 1 1
-AdminConfiguration__m_setContextConfigurationInterface_1__pO() {
+AdminConfiguration__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_contextConfigurationInterface=${2/#$jMIN/$jMINX}
     local -i l_contextConfigurationInterface=0
     (( l_contextConfigurationInterface = p_contextConfigurationInterface ))
     (( AdminConfiguration__uset_contextConfigurationInterface(this, l_contextConfigurationInterface) ))
     (( 0 )); return
 }
-functions -M AdminConfiguration__m_setContextConfigurationInterface_1__pO 2 2
+functions -M AdminConfiguration__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_daefb3d9787ba8bf=(103 101 116 70 111 114 109 68 97 116 97)
 

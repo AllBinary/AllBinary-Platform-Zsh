@@ -40,7 +40,7 @@ AdvertisementAreaConstraints__init_1() {
         (( 0 )); return
     fi
     (( AdvertisementAreaConstraints__initFields(this) ))
-    (( l_node = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(AdvertisementAreaData__s_getInstance_0()), jm_getChildNodes_0(l_document)) ))
+    (( l_node = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(AdvertisementAreaData__s_getInstance_0()), jm_getChildNodes_0(l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -67,22 +67,22 @@ AdvertisementAreaConstraints__new_1() {
     (( this )); return
 }
 functions -M AdvertisementAreaConstraints__new_1 1 1
-AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO() {
+AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_displayInBrowserContraintsInterface=${2/#$jMIN/$jMINX}
     local -i l_displayInBrowserContraintsInterface=0
     (( l_displayInBrowserContraintsInterface = p_displayInBrowserContraintsInterface ))
     (( AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this, l_displayInBrowserContraintsInterface) ))
     (( 0 )); return
 }
-functions -M AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO 2 2
-AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO() {
+functions -M AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface 2 2
+AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_twoDimensionConstraintsInterface=${2/#$jMIN/$jMINX}
     local -i l_twoDimensionConstraintsInterface=0
     (( l_twoDimensionConstraintsInterface = p_twoDimensionConstraintsInterface ))
     (( AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface(this, l_twoDimensionConstraintsInterface) ))
     (( 0 )); return
 }
-functions -M AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO 2 2
+functions -M AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface 2 2
 AdvertisementAreaConstraints__m_getDisplayInBrowserContraints_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AdvertisementAreaConstraints__uget_displayInBrowserContraintsInterface(this) )); return

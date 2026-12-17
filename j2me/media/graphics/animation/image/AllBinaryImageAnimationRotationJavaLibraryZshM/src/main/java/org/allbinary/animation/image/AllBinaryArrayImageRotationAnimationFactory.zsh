@@ -109,7 +109,7 @@ AllBinaryArrayImageRotationAnimationFactory__new_5() {
 functions -M AllBinaryArrayImageRotationAnimationFactory__new_5 5 5
 AllBinaryArrayImageRotationAnimationFactory__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setImageArray_1__hU(this, jm_generate_3__hUII(ImageToRotationImageArrayUtil__s_getInstance_0(), jm_getImage_0(this), jm_getAngleIncrement_0(this), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()))) ))
+    (( jm_setImageArray_1__hU(this, jm_generate_3__hUII__x0_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), jm_getImage_0(this), jm_getAngleIncrement_0(this), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -130,7 +130,7 @@ AllBinaryArrayImageRotationAnimationFactory__m_initDXY_2__pII() {
 functions -M AllBinaryArrayImageRotationAnimationFactory__m_initDXY_2__pII 3 3
 AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
-    local -i l_instanceId=0 l_scaledImageArray=0 l_size=0 l_image=0 l_index=0 jfirst_N74391=0
+    local -i l_instanceId=0 l_scaledImageArray=0 l_size=0 l_image=0 l_index=0 jfirst_N74418=0
     (( l_instanceId = p_instanceId ))
     (( l_scaledImageArray = jr_newArray(jr_alen(AllBinaryArrayImageRotationAnimationFactory__uget_imageArray(this))) ))
     if (( (jexc != 0) )); then
@@ -142,16 +142,16 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74391 = 1 ))
+    (( jfirst_N74418 = 1 ))
     while true; do
-        if (( (!jfirst_N74391) )); then
+        if (( (!jfirst_N74418) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74391 = 0 ))
+        (( jfirst_N74418 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)))) ))
+        (( jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -171,14 +171,14 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI() {
     (( 0 )); return
 }
 functions -M AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI 2 2
-AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA() {
+AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_imageArray=${2/#$jMIN/$jMINX}
     local -i l_imageArray=0
     (( l_imageArray = p_imageArray ))
     (( AllBinaryArrayImageRotationAnimationFactory__uset_imageArray(this, l_imageArray) ))
     (( 0 )); return
 }
-functions -M AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA 2 2
+functions -M AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA 2 2
 AllBinaryArrayImageRotationAnimationFactory__m_getAngleIncrement_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AllBinaryArrayImageRotationAnimationFactory__uget_angleIncrement(this) )); return

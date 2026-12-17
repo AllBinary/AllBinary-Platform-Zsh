@@ -33,7 +33,7 @@ BasicTopViewGeographicMapCellTypeFactory__initFields() {
 functions -M BasicTopViewGeographicMapCellTypeFactory__initFields 1 1
 BasicTopViewGeographicMapCellTypeFactory__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_tileTypeToTileIdsMap=${2/#$jMIN/$jMINX} p_maxTileId=${3/#$jMIN/$jMINX}
-    local -i l_tileTypeToTileIdsMap=0 l_maxTileId=0 l_commonStrings=0 l_basicTopViewGeographicMapStrings=0 l_geographicMapCellTypeFactory=0 l_geographicMapCellTypeArray=0 l_type=0 l_BLOCK_CELL_TYPE=0 l_OFF_MAP_CELL_TYPE=0 l_FLOOR_CELL_TYPE=0 l_DOOR_CELL_TYPE=0 l_STAIRS_UP_CELL_TYPE=0 l_STAIRS_DOWN_CELL_TYPE=0 l_OTHER_CELL_TYPE=0 l_keyArray=0 l_size=0 l_idsWithTypeList=0 l_key=0 l_basicPlatormGeographicMapCellType=0 l_index=0 jfirst_N69310=0
+    local -i l_tileTypeToTileIdsMap=0 l_maxTileId=0 l_commonStrings=0 l_basicTopViewGeographicMapStrings=0 l_geographicMapCellTypeFactory=0 l_geographicMapCellTypeArray=0 l_type=0 l_BLOCK_CELL_TYPE=0 l_OFF_MAP_CELL_TYPE=0 l_FLOOR_CELL_TYPE=0 l_DOOR_CELL_TYPE=0 l_STAIRS_UP_CELL_TYPE=0 l_STAIRS_DOWN_CELL_TYPE=0 l_OTHER_CELL_TYPE=0 l_keyArray=0 l_size=0 l_idsWithTypeList=0 l_key=0 l_basicPlatormGeographicMapCellType=0 l_index=0 jfirst_N69353=0
     (( l_tileTypeToTileIdsMap = p_tileTypeToTileIdsMap ))
     (( l_maxTileId = p_maxTileId ))
     (( GeographicMapCellTypeFactory__init_0(this) ))
@@ -45,7 +45,7 @@ BasicTopViewGeographicMapCellTypeFactory__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(BasicTopViewGeographicMapCellTypeFactory__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(BasicTopViewGeographicMapCellTypeFactory__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -81,7 +81,7 @@ BasicTopViewGeographicMapCellTypeFactory__init_2() {
     (( l_STAIRS_UP_CELL_TYPE = l_BLOCK_CELL_TYPE ))
     (( l_STAIRS_DOWN_CELL_TYPE = l_BLOCK_CELL_TYPE ))
     (( l_OTHER_CELL_TYPE = l_BLOCK_CELL_TYPE ))
-    (( l_keyArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap) ))
+    (( l_keyArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -90,12 +90,12 @@ BasicTopViewGeographicMapCellTypeFactory__init_2() {
     (( l_key = 0 ))
     (( l_basicPlatormGeographicMapCellType = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N69310 = 1 ))
+    (( jfirst_N69353 = 1 ))
     while true; do
-        if (( (!jfirst_N69310) )); then
+        if (( (!jfirst_N69353) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69310 = 0 ))
+        (( jfirst_N69353 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -212,17 +212,17 @@ BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0() {
     (( 0 )); return
 }
 functions -M BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0 1 1
-BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO() {
+BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType() {
     local -i this=${1/#$jMIN/$jMINX} p_cellType=${2/#$jMIN/$jMINX}
     local -i l_cellType=0
     (( l_cellType = p_cellType ))
-    if (( jt(jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType)) )); then
+    if (( jt(jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType)) )); then
         (( 1 )); return
     fi
     (( 0 )); return
     (( 0 )); return
 }
-functions -M BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO 2 2
+functions -M BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType 2 2
 BasicTopViewGeographicMapCellTypeFactory__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a8290b09916aabb8))), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_BLOCK_CELL_TYPE(this))), jr_str(jr_lit(jls_28df2cd237d8bb5a))), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this))), jr_str(jr_lit(jls_e6f171b57456434e))), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_OTHER_CELL_TYPE(this))), jr_str(jr_lit(jls_b1769773eb9c4564))), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_OFF_MAP_CELL_TYPE(this))), jr_str(jr_lit(jls_53f37c6e013632ec))), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_DOOR_CELL_TYPE(this))), jr_str(jr_lit(jls_df706fe95eda0ef8))), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_STAIRS_DOWN_CELL_TYPE(this))), jr_str(jr_lit(jls_e6b61c6348f647eb))), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_STAIRS_UP_CELL_TYPE(this)))) )); return

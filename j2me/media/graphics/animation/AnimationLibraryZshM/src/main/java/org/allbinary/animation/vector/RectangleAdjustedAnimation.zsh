@@ -48,7 +48,7 @@ RectangleAdjustedAnimation__init_5() {
     (( RectangleAdjustedAnimation__uset_height(this, l_height) ))
     (( RectangleAdjustedAnimation__uset_offsetX(this, l_offsetX) ))
     (( RectangleAdjustedAnimation__uset_offsetY(this, l_offsetY) ))
-    (( jm_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -72,13 +72,13 @@ RectangleAdjustedAnimation__m_nextFrame_0() {
     (( 0 )); return
 }
 functions -M RectangleAdjustedAnimation__m_nextFrame_0 1 1
-RectangleAdjustedAnimation__m_paintXY_3__pOII() {
+RectangleAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setBasicColorP3_3__hOOI(RectangleAdjustedAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
+    (( jm_setBasicColorP3_3__hOOI__xGraphics_0_int(RectangleAdjustedAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ RectangleAdjustedAnimation__m_paintXY_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M RectangleAdjustedAnimation__m_paintXY_3__pOII 4 4
+functions -M RectangleAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 RectangleAdjustedAnimation__m_setWidth_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX}
     local -i l_width=0
@@ -127,15 +127,15 @@ RectangleAdjustedAnimation__m_getBasicColorP_0() {
     (( 0 )); return
 }
 functions -M RectangleAdjustedAnimation__m_getBasicColorP_0 1 1
-RectangleAdjustedAnimation__m_setBasicColorP_1__pO() {
+RectangleAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
-    (( Animation__m_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RectangleAdjustedAnimation__m_setBasicColorP_1__pO 2 2
+functions -M RectangleAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor 2 2
 

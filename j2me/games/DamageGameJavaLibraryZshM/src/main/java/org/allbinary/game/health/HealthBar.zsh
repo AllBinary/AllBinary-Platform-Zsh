@@ -78,26 +78,26 @@ HealthBar__m_onHealthChange_0() {
     (( 0 )); return
 }
 functions -M HealthBar__m_onHealthChange_0 1 1
-HealthBar__m_paint_1__pO() {
+HealthBar__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paintXY_3__hOII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(HealthBar__uget_animationInterface(this), l_graphics, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HealthBar__m_paint_1__pO 2 2
-HealthBar__m_paintThreed_1__pO() {
+functions -M HealthBar__m_paint_1__pO__xGraphics 2 2
+HealthBar__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paintThreedXYZ_4__hOIII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0) ))
+    (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HealthBar__m_paintThreed_1__pO 2 2
+functions -M HealthBar__m_paintThreed_1__pO__xGraphics 2 2
 

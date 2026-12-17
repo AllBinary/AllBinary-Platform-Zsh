@@ -51,7 +51,7 @@ RectangleCollisionUtil__new_0() {
     (( this )); return
 }
 functions -M RectangleCollisionUtil__new_0 0 0
-RectangleCollisionUtil__s_isCollision_2__pOO() {
+RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint() {
     local -i p_rectangle=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_rectangle=0 l_point=0
     (( RectangleCollisionUtil__clinit() ))
@@ -64,8 +64,8 @@ RectangleCollisionUtil__s_isCollision_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M RectangleCollisionUtil__s_isCollision_2__pOO 2 2
-RectangleCollisionUtil__s_isCollision_2__pOO() {
+functions -M RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint 2 2
+RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle() {
     local -i p_rectangle1=${1/#$jMIN/$jMINX} p_rectangle2=${2/#$jMIN/$jMINX}
     local -i l_rectangle1=0 l_rectangle2=0
     (( RectangleCollisionUtil__clinit() ))
@@ -74,7 +74,7 @@ RectangleCollisionUtil__s_isCollision_2__pOO() {
     (( RectangleCollisionUtil__s_isCollision_8__hIIIIIIII(jgetf_x(l_rectangle1), jgetf_y(l_rectangle1), ji((jgetf_x(l_rectangle1) + jgetf_width(l_rectangle1))), ji((jgetf_y(l_rectangle1) + jgetf_height(l_rectangle1))), jgetf_x(l_rectangle2), jgetf_y(l_rectangle2), ji((jgetf_x(l_rectangle2) + jgetf_width(l_rectangle2))), ji((jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2)))) )); return
     (( 0 )); return
 }
-functions -M RectangleCollisionUtil__s_isCollision_2__pOO 2 2
+functions -M RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle 2 2
 RectangleCollisionUtil__s_isCollision_8__pIIIIIIII() {
     local -i p_rectX1=${1/#$jMIN/$jMINX} p_rectY1=${2/#$jMIN/$jMINX} p_rectX2=${3/#$jMIN/$jMINX} p_rectY2=${4/#$jMIN/$jMINX} p_rect2X1=${5/#$jMIN/$jMINX} p_rect2Y1=${6/#$jMIN/$jMINX} p_rect2X2=${7/#$jMIN/$jMINX} p_rect2Y2=${8/#$jMIN/$jMINX}
     local -i l_rectX1=0 l_rectY1=0 l_rectX2=0 l_rectY2=0 l_rect2X1=0 l_rect2Y1=0 l_rect2X2=0 l_rect2Y2=0

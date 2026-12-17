@@ -68,14 +68,14 @@ HighScores__new_3() {
     (( this )); return
 }
 functions -M HighScores__new_3 3 3
-HighScores__m_setList_1__pO() {
+HighScores__m_setList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_orderedHighScoresList=${2/#$jMIN/$jMINX}
     local -i l_orderedHighScoresList=0
     (( l_orderedHighScoresList = p_orderedHighScoresList ))
     (( HighScores__uset_orderedHighScoresList(this, l_orderedHighScoresList) ))
     (( 0 )); return
 }
-functions -M HighScores__m_setList_1__pO 2 2
+functions -M HighScores__m_setList_1__pO__xBasicArrayList 2 2
 HighScores__m_getList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( HighScores__uget_orderedHighScoresList(this) )); return
@@ -94,17 +94,17 @@ HighScores__m_getTotal_0() {
     (( 0 )); return
 }
 functions -M HighScores__m_getTotal_0 1 1
-HighScores__m_addHighScore_1__pO() {
+HighScores__m_addHighScore_1__pO__xHighScore() {
     local -i this=${1/#$jMIN/$jMINX} p_newHighScore=${2/#$jMIN/$jMINX}
     local -i l_newHighScore=0
     (( l_newHighScore = p_newHighScore ))
-    (( jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore) ))
+    (( jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HighScores__m_addHighScore_1__pO 2 2
+functions -M HighScores__m_addHighScore_1__pO__xHighScore 2 2
 HighScores__m_getHeading_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( HighScores__uget_heading(this) )); return
@@ -123,14 +123,14 @@ HighScores__m_getColumnTwoHeading_0() {
     (( 0 )); return
 }
 functions -M HighScores__m_getColumnTwoHeading_0 1 1
-HighScores__m_isBestScore_1__pO() {
+HighScores__m_isBestScore_1__pO__xHighScore() {
     local -i this=${1/#$jMIN/$jMINX} p_newHighScore=${2/#$jMIN/$jMINX}
     local -i l_newHighScore=0
     (( l_newHighScore = p_newHighScore ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M HighScores__m_isBestScore_1__pO 2 2
+functions -M HighScores__m_isBestScore_1__pO__xHighScore 2 2
 HighScores__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0

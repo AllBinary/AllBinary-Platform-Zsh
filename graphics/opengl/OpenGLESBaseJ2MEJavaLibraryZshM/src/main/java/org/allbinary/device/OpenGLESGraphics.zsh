@@ -46,20 +46,20 @@ OpenGLESGraphics__new_0() {
     (( this )); return
 }
 functions -M OpenGLESGraphics__new_0 0 0
-OpenGLESGraphics__m_updateGL_1__pO() {
+OpenGLESGraphics__m_updateGL_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
     (( 0 )); return
 }
-functions -M OpenGLESGraphics__m_updateGL_1__pO 2 2
-OpenGLESGraphics__m_set_1__pO() {
+functions -M OpenGLESGraphics__m_updateGL_1__pO__xGL 2 2
+OpenGLESGraphics__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
     (( 0 )); return
 }
-functions -M OpenGLESGraphics__m_set_1__pO 2 2
+functions -M OpenGLESGraphics__m_set_1__pO__xGL 2 2
 OpenGLESGraphics__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -86,7 +86,7 @@ OpenGLESGraphics__m_getGlP_0() {
     (( 0 )); return
 }
 functions -M OpenGLESGraphics__m_getGlP_0 1 1
-OpenGLESGraphics__m_setFontDebug_2__pOO() {
+OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase() {
     local -i this=${1/#$jMIN/$jMINX} p_font=${2/#$jMIN/$jMINX} p_fontDebug=${3/#$jMIN/$jMINX}
     local -i l_font=0 l_fontDebug=0
     (( l_font = p_font ))
@@ -97,5 +97,5 @@ OpenGLESGraphics__m_setFontDebug_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESGraphics__m_setFontDebug_2__pOO 3 3
+functions -M OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase 3 3
 

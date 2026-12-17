@@ -40,7 +40,7 @@ HealLayerCircularStaticPool__init_2() {
         (( 0 )); return
     fi
     (( HealLayerCircularStaticPool__initFields(this) ))
-    (( AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total) ))
+    (( AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -59,7 +59,7 @@ HealLayerCircularStaticPool__new_2() {
     (( this )); return
 }
 functions -M HealLayerCircularStaticPool__new_2 2 2
-HealLayerCircularStaticPool__m_visit_1__pO() {
+HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0 l_healLayer=0 l_healthInterfaceCompositeInterface=0 l_healthInterface=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
@@ -72,11 +72,11 @@ HealLayerCircularStaticPool__m_visit_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_visit_1__hO(l_healLayer, l_healthInterface) ))
+    (( jm_visit_1__hO__xHealthInterface(l_healLayer, l_healthInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HealLayerCircularStaticPool__m_visit_1__pO 2 2
+functions -M HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer 2 2
 

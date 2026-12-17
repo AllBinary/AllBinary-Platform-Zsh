@@ -70,66 +70,66 @@ RTSLayer2LogHelper__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M RTSLayer2LogHelper__s_getInstance_0 0 0
-RTSLayer2LogHelper__m_steeringUp_1__pO() {
+RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( 0 )); return
 }
-functions -M RTSLayer2LogHelper__m_steeringUp_1__pO 2 2
-RTSLayer2LogHelper__m_steeringFireOrStop_1__pO() {
+functions -M RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface 2 2
+RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( 0 )); return
 }
-functions -M RTSLayer2LogHelper__m_steeringFireOrStop_1__pO 2 2
-RTSLayer2LogHelper__m_buildingAbove_1__pO() {
+functions -M RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface 2 2
+RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( 0 )); return
 }
-functions -M RTSLayer2LogHelper__m_buildingAbove_1__pO 2 2
-RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI() {
+functions -M RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface 2 2
+RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0 l_angle=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( l_angle = p_angle ))
     (( 0 )); return
 }
-functions -M RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI 3 3
-RTSLayer2LogHelper__m_buildingChaseRight_2__pOI() {
+functions -M RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int 3 3
+RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0 l_angle=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( l_angle = p_angle ))
     (( 0 )); return
 }
-functions -M RTSLayer2LogHelper__m_buildingChaseRight_2__pOI 3 3
-RTSLayer2LogHelper__m_buildingDown_1__pO() {
+functions -M RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int 3 3
+RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( 0 )); return
 }
-functions -M RTSLayer2LogHelper__m_buildingDown_1__pO 2 2
-RTSLayer2LogHelper__m_buildingChaseDown_2__pOI() {
+functions -M RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface 2 2
+RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0 l_angle=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( l_angle = p_angle ))
     (( 0 )); return
 }
-functions -M RTSLayer2LogHelper__m_buildingChaseDown_2__pOI 3 3
-RTSLayer2LogHelper__m_buildingChaseUp_2__pOI() {
+functions -M RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int 3 3
+RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0 l_angle=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( l_angle = p_angle ))
     (( 0 )); return
 }
-functions -M RTSLayer2LogHelper__m_buildingChaseUp_2__pOI 3 3
+functions -M RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int 3 3
 RTSLayer2LogHelper__m_buildingLeft_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

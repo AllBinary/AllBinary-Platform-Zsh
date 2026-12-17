@@ -70,15 +70,15 @@ BaseMenuBehavior__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M BaseMenuBehavior__s_getInstance_0 0 0
-BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO() {
+BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX} p_displayChangeEvent=${3/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0 l_displayChangeEvent=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
     (( l_displayChangeEvent = p_displayChangeEvent ))
     (( 0 )); return
 }
-functions -M BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO 3 3
-BaseMenuBehavior__m_initSpecialPaint_1__pO() {
+functions -M BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent 3 3
+BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -88,33 +88,33 @@ BaseMenuBehavior__m_initSpecialPaint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BaseMenuBehavior__m_initSpecialPaint_1__pO 2 2
-BaseMenuBehavior__m_initMenu_1__pO() {
+functions -M BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas 2 2
+BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
     (( 0 )); return
 }
-functions -M BaseMenuBehavior__m_initMenu_1__pO 2 2
-BaseMenuBehavior__m_updateMenu_1__pO() {
+functions -M BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas 2 2
+BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
     (( 0 )); return
 }
-functions -M BaseMenuBehavior__m_updateMenu_1__pO 2 2
-BaseMenuBehavior__m_popupMenu_1__pO() {
+functions -M BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas 2 2
+BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
     (( 0 )); return
 }
-functions -M BaseMenuBehavior__m_popupMenu_1__pO 2 2
-BaseMenuBehavior__m_closeMenu_1__pO() {
+functions -M BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas 2 2
+BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
     (( 0 )); return
 }
-functions -M BaseMenuBehavior__m_closeMenu_1__pO 2 2
+functions -M BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas 2 2
 

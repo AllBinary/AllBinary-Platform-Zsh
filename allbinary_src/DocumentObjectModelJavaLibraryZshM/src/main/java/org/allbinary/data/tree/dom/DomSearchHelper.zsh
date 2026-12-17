@@ -53,7 +53,7 @@ DomSearchHelper__new_0() {
 functions -M DomSearchHelper__new_0 0 0
 DomSearchHelper__s_getNodeNoThrow_2__pSO() {
     local -i p_nodeName=${1/#$jMIN/$jMINX} p_nodeList=${2/#$jMIN/$jMINX}
-    local -i l_nodeName=0 l_nodeList=0 l_numberOfNodes=0 l_index=0 jfirst_N67134=0 l_node=0
+    local -i l_nodeName=0 l_nodeList=0 l_numberOfNodes=0 l_index=0 jfirst_N68262=0 l_node=0
     (( DomSearchHelper__clinit() ))
     (( l_nodeName = p_nodeName ))
     (( l_nodeList = p_nodeList ))
@@ -62,12 +62,12 @@ DomSearchHelper__s_getNodeNoThrow_2__pSO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67134 = 1 ))
+    (( jfirst_N68262 = 1 ))
     while true; do
-        if (( (!jfirst_N67134) )); then
+        if (( (!jfirst_N68262) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67134 = 0 ))
+        (( jfirst_N68262 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfNodes)))) )); then
             break
         fi
@@ -92,7 +92,7 @@ DomSearchHelper__s_getNode_2__pSO() {
     (( DomSearchHelper__clinit() ))
     (( l_nodeName = p_nodeName ))
     (( l_nodeList = p_nodeList ))
-    (( l_node = DomSearchHelper__s_getNodeNoThrow_2__hSO(l_nodeName, l_nodeList) ))
+    (( l_node = DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList(l_nodeName, l_nodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -113,7 +113,7 @@ DomSearchHelper__s_getChildNodeList_2__pSO() {
     (( DomSearchHelper__clinit() ))
     (( l_nodeName = p_nodeName ))
     (( l_nodeList = p_nodeList ))
-    (( l_node = DomSearchHelper__s_getNode_2__hSO(l_nodeName, l_nodeList) ))
+    (( l_node = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(l_nodeName, l_nodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,7 +127,7 @@ DomSearchHelper__s_getAllNodes_2__pSO() {
     (( DomSearchHelper__clinit() ))
     (( l_nodeName = p_nodeName ))
     (( l_nodeList = p_nodeList ))
-    (( l_vector = DomSearchHelper__s_getAllNodesNoThrow_2__hSO(l_nodeName, l_nodeList) ))
+    (( l_vector = DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList(l_nodeName, l_nodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -144,7 +144,7 @@ DomSearchHelper__s_getAllNodes_2__pSO() {
 functions -M DomSearchHelper__s_getAllNodes_2__pSO 2 2
 DomSearchHelper__s_getAllNodesNoThrow_2__pSO() {
     local -i p_nodeName=${1/#$jMIN/$jMINX} p_nodeList=${2/#$jMIN/$jMINX}
-    local -i l_nodeName=0 l_nodeList=0 l_nodeVector=0 l_numberOfNodes=0 l_index=0 jfirst_N68120=0 l_node=0
+    local -i l_nodeName=0 l_nodeList=0 l_nodeVector=0 l_numberOfNodes=0 l_index=0 jfirst_N69248=0 l_node=0
     (( DomSearchHelper__clinit() ))
     (( l_nodeName = p_nodeName ))
     (( l_nodeList = p_nodeList ))
@@ -157,12 +157,12 @@ DomSearchHelper__s_getAllNodesNoThrow_2__pSO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68120 = 1 ))
+    (( jfirst_N69248 = 1 ))
     while true; do
-        if (( (!jfirst_N68120) )); then
+        if (( (!jfirst_N69248) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68120 = 0 ))
+        (( jfirst_N69248 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfNodes)))) )); then
             break
         fi
@@ -171,7 +171,7 @@ DomSearchHelper__s_getAllNodesNoThrow_2__pSO() {
             break
         fi
         if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0))) )); then
-            (( jm_add_1__hO(l_nodeVector, l_node) ))
+            (( jm_add_1__hO__xNode(l_nodeVector, l_node) ))
             if (( (jexc != 0) )); then
                 break
             fi

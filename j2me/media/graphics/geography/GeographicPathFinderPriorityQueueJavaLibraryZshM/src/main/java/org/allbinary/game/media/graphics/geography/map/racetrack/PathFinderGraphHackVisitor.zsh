@@ -57,51 +57,51 @@ PathFinderGraphHackVisitor__new_4() {
     (( this )); return
 }
 functions -M PathFinderGraphHackVisitor__new_4 4 4
-PathFinderGraphHackVisitor__m_visit_3__pOOO() {
+PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_graph=${2/#$jMIN/$jMINX} p_startPathFindingNodeList=${3/#$jMIN/$jMINX} p_endPathFindingNodeList=${4/#$jMIN/$jMINX}
     local -i l_graph=0 l_startPathFindingNodeList=0 l_endPathFindingNodeList=0
     (( l_graph = p_graph ))
     (( l_startPathFindingNodeList = p_startPathFindingNodeList ))
     (( l_endPathFindingNodeList = p_endPathFindingNodeList ))
-    (( jm_fixStart_2__hOO(this, l_graph, l_startPathFindingNodeList) ))
+    (( jm_fixStart_2__hOO__xAny_BasicArrayList(this, l_graph, l_startPathFindingNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fixEnd_2__hOO(this, l_graph, l_endPathFindingNodeList) ))
+    (( jm_fixEnd_2__hOO__xAny_BasicArrayList(this, l_graph, l_endPathFindingNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fixOverPassEdges_1__hO(this, l_graph) ))
+    (( jm_fixOverPassEdges_1__hO__xAny(this, l_graph) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PathFinderGraphHackVisitor__m_visit_3__pOOO 4 4
-PathFinderGraphHackVisitor__m_fixStart_2__pOO() {
+functions -M PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList 4 4
+PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_graph=${2/#$jMIN/$jMINX} p_startPathFindingNodeList=${3/#$jMIN/$jMINX}
     local -i l_graph=0 l_startPathFindingNodeList=0
     (( l_graph = p_graph ))
     (( l_startPathFindingNodeList = p_startPathFindingNodeList ))
     (( 0 )); return
 }
-functions -M PathFinderGraphHackVisitor__m_fixStart_2__pOO 3 3
-PathFinderGraphHackVisitor__m_fixEnd_2__pOO() {
+functions -M PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList 3 3
+PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_graph=${2/#$jMIN/$jMINX} p_endPathFindingNodeList=${3/#$jMIN/$jMINX}
     local -i l_graph=0 l_endPathFindingNodeList=0
     (( l_graph = p_graph ))
     (( l_endPathFindingNodeList = p_endPathFindingNodeList ))
     (( 0 )); return
 }
-functions -M PathFinderGraphHackVisitor__m_fixEnd_2__pOO 3 3
-PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO() {
+functions -M PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList 3 3
+PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_graph=${2/#$jMIN/$jMINX}
     local -i l_graph=0
     (( l_graph = p_graph ))
     (( 0 )); return
 }
-functions -M PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO 2 2
-PathFinderGraphHackVisitor__m_fixPath_3__pOOO() {
+functions -M PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny 2 2
+PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_startPathFindingNodeList=${2/#$jMIN/$jMINX} p_endPathFindingNodeList=${3/#$jMIN/$jMINX} p_pathList=${4/#$jMIN/$jMINX}
     local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_pathList=0
     (( l_startPathFindingNodeList = p_startPathFindingNodeList ))
@@ -109,20 +109,20 @@ PathFinderGraphHackVisitor__m_fixPath_3__pOOO() {
     (( l_pathList = p_pathList ))
     (( 0 )); return
 }
-functions -M PathFinderGraphHackVisitor__m_fixPath_3__pOOO 4 4
-PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO() {
+functions -M PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList 4 4
+PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_pathList=${2/#$jMIN/$jMINX}
     local -i l_pathList=0
     (( l_pathList = p_pathList ))
     (( 0 )); return
 }
-functions -M PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO 2 2
-PathFinderGraphHackVisitor__m_isValid_1__pO() {
+functions -M PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList 2 2
+PathFinderGraphHackVisitor__m_isValid_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_graphPath=${2/#$jMIN/$jMINX}
     local -i l_graphPath=0
     (( l_graphPath = p_graphPath ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M PathFinderGraphHackVisitor__m_isValid_1__pO 2 2
+functions -M PathFinderGraphHackVisitor__m_isValid_1__pO__xAny 2 2
 

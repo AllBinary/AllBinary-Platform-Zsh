@@ -91,14 +91,14 @@ functions -M TouchButtonFactory__new_0 0 0
 TouchButtonFactory__m_defaultList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this)) ))
-    (( jm_toggle_2__hZO(this, 0, TouchButtonFactory__uget_LIST(this)) ))
+    (( jm_toggle_2__hZO__xboolean_0(this, 0, TouchButtonFactory__uget_LIST(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M TouchButtonFactory__m_defaultList_0 1 1
-TouchButtonFactory__m_toggle_2__pZO() {
+TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_save=${2/#$jMIN/$jMINX} p_list=${3/#$jMIN/$jMINX}
     local -i l_save=0 l_list=0
     (( l_save = p_save ))
@@ -124,8 +124,8 @@ TouchButtonFactory__m_toggle_2__pZO() {
     fi
     (( 0 )); return
 }
-functions -M TouchButtonFactory__m_toggle_2__pZO 3 3
-TouchButtonFactory__m_setList_1__pO() {
+functions -M TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList 3 3
+TouchButtonFactory__m_setList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0
     (( l_list = p_list ))
@@ -138,7 +138,7 @@ TouchButtonFactory__m_setList_1__pO() {
     (( TouchButtonFactory__uset_list(this, l_list) ))
     (( 0 )); return
 }
-functions -M TouchButtonFactory__m_setList_1__pO 2 2
+functions -M TouchButtonFactory__m_setList_1__pO__xBasicArrayList 2 2
 TouchButtonFactory__m_getList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TouchButtonFactory__uget_list(this) )); return

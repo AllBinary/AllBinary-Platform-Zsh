@@ -91,7 +91,7 @@ GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPositionList
     (( 0 )); return
 }
 functions -M GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPositionList_0 1 1
-GeographicMapCellPositionAreaBase__m_update_1__pO() {
+GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -101,5 +101,5 @@ GeographicMapCellPositionAreaBase__m_update_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GeographicMapCellPositionAreaBase__m_update_1__pO 2 2
+functions -M GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap 2 2
 

@@ -64,24 +64,24 @@ VirtualKeyboard__new_0() {
     (( this )); return
 }
 functions -M VirtualKeyboard__new_0 0 0
-VirtualKeyboard__m_onEvent_1__pO() {
+VirtualKeyboard__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M VirtualKeyboard__m_onEvent_1__pO 2 2
-VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO() {
+functions -M VirtualKeyboard__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_virtualKeyboardEvent=${2/#$jMIN/$jMINX}
     local -i l_virtualKeyboardEvent=0
     (( l_virtualKeyboardEvent = p_virtualKeyboardEvent ))
     (( 0 )); return
 }
-functions -M VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO 2 2
+functions -M VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent 2 2
 VirtualKeyboard__m_forceHide_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

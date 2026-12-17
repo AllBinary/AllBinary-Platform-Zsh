@@ -75,15 +75,15 @@ CaptionAnimationHelperBase__m_tick_0() {
     (( 0 )); return
 }
 functions -M CaptionAnimationHelperBase__m_tick_0 1 1
-CaptionAnimationHelperBase__m_update_2__pSO() {
+CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_message=${2/#$jMIN/$jMINX} p_basicColor=${3/#$jMIN/$jMINX}
     local -i l_message=0 l_basicColor=0
     (( l_message = p_message ))
     (( l_basicColor = p_basicColor ))
     (( 0 )); return
 }
-functions -M CaptionAnimationHelperBase__m_update_2__pSO 3 3
-CaptionAnimationHelperBase__m_paintXY_3__pOII() {
+functions -M CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor 3 3
+CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -91,5 +91,5 @@ CaptionAnimationHelperBase__m_paintXY_3__pOII() {
     (( l_y = p_y ))
     (( 0 )); return
 }
-functions -M CaptionAnimationHelperBase__m_paintXY_3__pOII 4 4
+functions -M CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

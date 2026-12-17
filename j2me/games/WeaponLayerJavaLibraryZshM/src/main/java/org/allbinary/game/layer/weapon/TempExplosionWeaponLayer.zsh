@@ -55,7 +55,7 @@ TempExplosionWeaponLayer__new_6() {
     (( this )); return
 }
 functions -M TempExplosionWeaponLayer__new_6 6 6
-TempExplosionWeaponLayer__m_processTick_1__pO() {
+TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -69,11 +69,11 @@ TempExplosionWeaponLayer__m_processTick_1__pO() {
             (( 0 )); return
         fi
     fi
-    (( SimpleWeaponLayer__m_processTick_1__hO(this, l_allBinaryLayerManager) ))
+    (( SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TempExplosionWeaponLayer__m_processTick_1__pO 2 2
+functions -M TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager 2 2
 

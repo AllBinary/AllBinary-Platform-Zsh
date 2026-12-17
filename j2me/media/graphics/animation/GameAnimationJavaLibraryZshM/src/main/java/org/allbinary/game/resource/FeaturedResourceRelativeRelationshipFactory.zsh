@@ -76,9 +76,9 @@ FeaturedResourceRelativeRelationshipFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M FeaturedResourceRelativeRelationshipFactory__s_getInstance_0 0 0
-FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO() {
+FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_layer=${3/#$jMIN/$jMINX}
-    local -i l_resource=0 l_layer=0 l_featureReleaseList=0 l_size=0 l_index=0 jfirst_N69844=0 l_featureInterface=0 l_list=0
+    local -i l_resource=0 l_layer=0 l_featureReleaseList=0 l_size=0 l_index=0 jfirst_N69859=0 l_featureInterface=0 l_list=0
     (( l_resource = p_resource ))
     (( l_layer = p_layer ))
     (( l_featureReleaseList = jm_getList_0(this) ))
@@ -90,12 +90,12 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69844 = 1 ))
+    (( jfirst_N69859 = 1 ))
     while true; do
-        if (( (!jfirst_N69844) )); then
+        if (( (!jfirst_N69859) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69844 = 0 ))
+        (( jfirst_N69859 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -109,7 +109,7 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
                 break
             fi
             if (( jt(jb((l_list != jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))))) )); then
-                (( jm_duplicate_2__hOO(this, l_list, l_layer) )); return
+                (( jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(this, l_list, l_layer) )); return
             fi
         fi
     done
@@ -122,10 +122,10 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
     fi
     (( 0 )); return
 }
-functions -M FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO 3 3
-FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO() {
+functions -M FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer 3 3
+FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_layer=${3/#$jMIN/$jMINX}
-    local -i l_list=0 l_layer=0 l_pointFactory=0 l_newList=0 l_size=0 l_index=0 jfirst_N70436=0 l_relativeRelationship=0
+    local -i l_list=0 l_layer=0 l_pointFactory=0 l_newList=0 l_size=0 l_index=0 jfirst_N70451=0 l_relativeRelationship=0
     (( l_list = p_list ))
     (( l_layer = p_layer ))
     (( l_pointFactory = PointFactory__s_getInstance_0() ))
@@ -141,12 +141,12 @@ FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70436 = 1 ))
+    (( jfirst_N70451 = 1 ))
     while true; do
-        if (( (!jfirst_N70436) )); then
+        if (( (!jfirst_N70451) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70436 = 0 ))
+        (( jfirst_N70451 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -154,7 +154,7 @@ FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))) ))
+        (( jm_add_1__hO__xRelativeLayerRelationship(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -165,7 +165,7 @@ FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO() {
     (( l_newList )); return
     (( 0 )); return
 }
-functions -M FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO 3 3
+functions -M FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_da5f35821bdf37e5=(78 111 116 32 97 118 97 105 108 97 98 108 101 32 102 111 114 32 99 117 114 114 101 110 116 32 102 101 97 116 117 114 101 32 115 101 108 101 99 116 105 111 110 32 111 114 32 82 101 115 111 117 114 99 101 58 32)
 

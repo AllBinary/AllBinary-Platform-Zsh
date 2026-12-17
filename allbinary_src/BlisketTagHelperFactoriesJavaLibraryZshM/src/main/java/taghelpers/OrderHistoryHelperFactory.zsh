@@ -56,7 +56,7 @@ OrderHistoryHelperFactory__new_0() {
     (( this )); return
 }
 functions -M OrderHistoryHelperFactory__new_0 0 0
-OrderHistoryHelperFactory__m_getInstance_2__pOO() {
+OrderHistoryHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0 l_e=0 l_commonStrings=0
     (( l_hashMap = p_hashMap ))
@@ -73,7 +73,7 @@ OrderHistoryHelperFactory__m_getInstance_2__pOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(OrderHistoryHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -85,5 +85,5 @@ OrderHistoryHelperFactory__m_getInstance_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M OrderHistoryHelperFactory__m_getInstance_2__pOO 3 3
+functions -M OrderHistoryHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext 3 3
 

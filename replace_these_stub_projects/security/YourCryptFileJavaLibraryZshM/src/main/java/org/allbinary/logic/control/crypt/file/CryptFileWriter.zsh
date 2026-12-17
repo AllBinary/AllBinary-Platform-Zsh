@@ -41,12 +41,12 @@ CryptFileWriter__new_2() {
     (( this )); return
 }
 functions -M CryptFileWriter__new_2 2 2
-CryptFileWriter__m_write_2__pOO() {
+CryptFileWriter__m_write_2__pOO__xAbPath_Document() {
     local -i this=${1/#$jMIN/$jMINX} p_fileAbPath=${2/#$jMIN/$jMINX} p_document=${3/#$jMIN/$jMINX}
     local -i l_fileAbPath=0 l_document=0
     (( l_fileAbPath = p_fileAbPath ))
     (( l_document = p_document ))
     (( 0 )); return
 }
-functions -M CryptFileWriter__m_write_2__pOO 3 3
+functions -M CryptFileWriter__m_write_2__pOO__xAbPath_Document 3 3
 

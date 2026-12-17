@@ -70,7 +70,7 @@ ActivityFractureUtilAPI30__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ActivityFractureUtilAPI30__s_getInstance_0 0 0
-ActivityFractureUtilAPI30__m_setFullScreen_1__pO() {
+ActivityFractureUtilAPI30__m_setFullScreen_1__pO__xActivity() {
     local -i this=${1/#$jMIN/$jMINX} p_activity=${2/#$jMIN/$jMINX}
     local -i l_activity=0 l_window=0 l_windowInsetsController=0
     (( l_activity = p_activity ))
@@ -78,7 +78,7 @@ ActivityFractureUtilAPI30__m_setFullScreen_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_windowInsetsController = WindowCompat__s_getInsetsController_2__hOU(l_window, jm_getDecorView_0(l_window)) ))
+    (( l_windowInsetsController = WindowCompat__s_getInsetsController_2__hOU__xWindow_0(l_window, jm_getDecorView_0(l_window)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,5 +92,5 @@ ActivityFractureUtilAPI30__m_setFullScreen_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ActivityFractureUtilAPI30__m_setFullScreen_1__pO 2 2
+functions -M ActivityFractureUtilAPI30__m_setFullScreen_1__pO__xActivity 2 2
 

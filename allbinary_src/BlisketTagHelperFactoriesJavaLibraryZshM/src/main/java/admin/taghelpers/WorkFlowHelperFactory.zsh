@@ -56,7 +56,7 @@ WorkFlowHelperFactory__new_0() {
     (( this )); return
 }
 functions -M WorkFlowHelperFactory__new_0 0 0
-WorkFlowHelperFactory__m_getInstance_2__pOO() {
+WorkFlowHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0 l_e=0
     (( l_hashMap = p_hashMap ))
@@ -69,7 +69,7 @@ WorkFlowHelperFactory__m_getInstance_2__pOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(WorkFlowHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(WorkFlowHelperFactory__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(WorkFlowHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(WorkFlowHelperFactory__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -81,5 +81,5 @@ WorkFlowHelperFactory__m_getInstance_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M WorkFlowHelperFactory__m_getInstance_2__pOO 3 3
+functions -M WorkFlowHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext 3 3
 

@@ -166,7 +166,7 @@ LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI() {
             (( 0 )); return
         fi
     else
-        (( jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_96d1d7f2ee93a7b6))), l_deviceId), jr_str(jr_lit(jls_d9d9772e5a3bc54e)))), this, jr_str(jr_lit(jls_6d0e3edec84d2dd0))) ))
+        (( jm_putF_3__hSOS__xString_0_String(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_96d1d7f2ee93a7b6))), l_deviceId), jr_str(jr_lit(jls_d9d9772e5a3bc54e)))), this, jr_str(jr_lit(jls_6d0e3edec84d2dd0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -180,7 +180,7 @@ LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI() {
         (( 0 )); return
     fi
     (( LocalPlayerInputIdFactory__uset_totalDevicesMapped(this, ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) + 1))) ))
-    (( jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_96d1d7f2ee93a7b6))), l_deviceId), jr_str(jr_lit(jls_d8b47a59299d9700))), l_index), jr_str(jr_lit(jls_3db6dcc6f7c9a322))), LocalPlayerInputIdFactory__uget_totalDevicesMapped(this))), this, jr_str(jr_lit(jls_6d0e3edec84d2dd0))) ))
+    (( jm_putF_3__hSOS__xString_0_String(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_96d1d7f2ee93a7b6))), l_deviceId), jr_str(jr_lit(jls_d8b47a59299d9700))), l_index), jr_str(jr_lit(jls_3db6dcc6f7c9a322))), LocalPlayerInputIdFactory__uget_totalDevicesMapped(this))), this, jr_str(jr_lit(jls_6d0e3edec84d2dd0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -225,7 +225,7 @@ LocalPlayerInputIdFactory__m_setPlayerInPlay_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_playerInputId=${2/#$jMIN/$jMINX}
     local -i l_playerInputId=0
     (( l_playerInputId = p_playerInputId ))
-    (( jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_4b7d3a24d026aa05))), l_playerInputId)), this, jr_str(jr_lit(jls_7ede5896acf83091))) ))
+    (( jm_putF_3__hSOS__xString_0_String(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_4b7d3a24d026aa05))), l_playerInputId)), this, jr_str(jr_lit(jls_7ede5896acf83091))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -240,7 +240,7 @@ LocalPlayerInputIdFactory__m_setPlayerOutOfPlay_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_playerInputId=${2/#$jMIN/$jMINX}
     local -i l_playerInputId=0
     (( l_playerInputId = p_playerInputId ))
-    (( jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_35c64f6054404f1f))), l_playerInputId)), this, jr_str(jr_lit(jls_689efb936fed7a9f))) ))
+    (( jm_putF_3__hSOS__xString_0_String(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_35c64f6054404f1f))), l_playerInputId)), this, jr_str(jr_lit(jls_689efb936fed7a9f))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -71,7 +71,7 @@ TransformInfoHttpStoreFactory__new_0() {
     (( this )); return
 }
 functions -M TransformInfoHttpStoreFactory__new_0 0 0
-TransformInfoHttpStoreFactory__m_getInstance_3__pOOO() {
+TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_databaseHashMap=${2/#$jMIN/$jMINX} p_propertiesHashMap=${3/#$jMIN/$jMINX} p_pageContext=${4/#$jMIN/$jMINX}
     local -i l_databaseHashMap=0 l_propertiesHashMap=0 l_pageContext=0
     (( l_databaseHashMap = p_databaseHashMap ))
@@ -80,5 +80,5 @@ TransformInfoHttpStoreFactory__m_getInstance_3__pOOO() {
     (( TransformInfoHttpStore__new_3(l_databaseHashMap, l_propertiesHashMap, l_pageContext) )); return
     (( 0 )); return
 }
-functions -M TransformInfoHttpStoreFactory__m_getInstance_3__pOOO 4 4
+functions -M TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext 4 4
 

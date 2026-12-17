@@ -51,9 +51,9 @@ CssElementsValidationFactory__new_0() {
     (( this )); return
 }
 functions -M CssElementsValidationFactory__new_0 0 0
-CssElementsValidationFactory__s_getInstance_1__pO() {
+CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList() {
     local -i p_cssElementStyleNodeList=${1/#$jMIN/$jMINX}
-    local -i l_cssElementStyleNodeList=0 l_styles=0 l_size=0 l_cssElementStyleNode=0 l_cssValidationInterface=0 l_index=0 jfirst_N68173=0
+    local -i l_cssElementStyleNodeList=0 l_styles=0 l_size=0 l_cssElementStyleNode=0 l_cssValidationInterface=0 l_index=0 jfirst_N69471=0
     (( CssElementsValidationFactory__clinit() ))
     (( l_cssElementStyleNodeList = p_cssElementStyleNodeList ))
     (( l_styles = BasicArrayListD__new_0() ))
@@ -67,12 +67,12 @@ CssElementsValidationFactory__s_getInstance_1__pO() {
     (( l_cssElementStyleNode = 0 ))
     (( l_cssValidationInterface = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N68173 = 1 ))
+    (( jfirst_N69471 = 1 ))
     while true; do
-        if (( (!jfirst_N68173) )); then
+        if (( (!jfirst_N69471) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68173 = 0 ))
+        (( jfirst_N69471 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -80,11 +80,11 @@ CssElementsValidationFactory__s_getInstance_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_cssValidationInterface = CssElementValidationFactory__s_getInstance_1__hO(l_cssElementStyleNode) ))
+        (( l_cssValidationInterface = CssElementValidationFactory__s_getInstance_1__hO__xNode(l_cssElementStyleNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_styles, l_cssValidationInterface) ))
+        (( jm_add_1__hO__xValidationInterface(l_styles, l_cssValidationInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -95,8 +95,8 @@ CssElementsValidationFactory__s_getInstance_1__pO() {
     (( l_styles )); return
     (( 0 )); return
 }
-functions -M CssElementsValidationFactory__s_getInstance_1__pO 1 1
-CssElementsValidationFactory__s_getInstance_1__pO() {
+functions -M CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList 1 1
+CssElementsValidationFactory__s_getInstance_1__pO__xHashMap() {
     local -i p_hashMap=${1/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_styles=0
     (( CssElementsValidationFactory__clinit() ))
@@ -108,5 +108,5 @@ CssElementsValidationFactory__s_getInstance_1__pO() {
     (( l_styles )); return
     (( 0 )); return
 }
-functions -M CssElementsValidationFactory__s_getInstance_1__pO 1 1
+functions -M CssElementsValidationFactory__s_getInstance_1__pO__xHashMap 1 1
 

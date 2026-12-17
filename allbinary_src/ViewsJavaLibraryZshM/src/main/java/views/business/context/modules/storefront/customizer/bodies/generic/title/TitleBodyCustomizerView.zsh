@@ -75,18 +75,18 @@ TitleBodyCustomizerView__new_1() {
 functions -M TitleBodyCustomizerView__new_1 1 1
 TitleBodyCustomizerView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addDomNodeInterface_1__hO(this, TitleBodyCustomizerView__uget_titleBody(this)) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, TitleBodyCustomizerView__uget_titleBody(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addDomNodeInterface_1__hO(this, this) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M TitleBodyCustomizerView__m_addDomNodeInterfaces_0 1 1
-TitleBodyCustomizerView__m_toXmlNode_1__pO() {
+TitleBodyCustomizerView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_pageName=0
     (( l_document = p_document ))
@@ -97,10 +97,10 @@ TitleBodyCustomizerView__m_toXmlNode_1__pO() {
     if (( jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_pageName)) )); then
         (( l_pageName = TitleBodyCustomizerView__sget_NAME() ))
     fi
-    (( ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName) )); return
     (( 0 )); return
 }
-functions -M TitleBodyCustomizerView__m_toXmlNode_1__pO 2 2
+functions -M TitleBodyCustomizerView__m_toXmlNode_1__pO__xDocument 2 2
 TitleBodyCustomizerView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_success=0 l_result=0 l_e=0
@@ -120,7 +120,7 @@ TitleBodyCustomizerView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TitleBodyCustomizerView__uget_logUtil(this), jgetf_EXCEPTION(TitleBodyCustomizerView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TitleBodyCustomizerView__uget_logUtil(this), jgetf_EXCEPTION(TitleBodyCustomizerView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

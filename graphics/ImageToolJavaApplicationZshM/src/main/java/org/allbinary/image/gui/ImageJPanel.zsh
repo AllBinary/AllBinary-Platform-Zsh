@@ -80,16 +80,16 @@ ImageJPanel__new_1() {
     (( this )); return
 }
 functions -M ImageJPanel__new_1 1 1
-ImageJPanel__m_paint_1__pO() {
+ImageJPanel__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     if (( jt(jnot(ImageJPanel__uget_isDrawn(this))) )); then
-        (( jm_putF_3__hSOS(ImageJPanel__uget_logUtil(this), jgetf_START(ImageJPanel__uget_commonStrings(this)), this, jgetf_PAINT(ImageJPanel__uget_canvasStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageJPanel__uget_logUtil(this), jgetf_START(ImageJPanel__uget_commonStrings(this)), this, jgetf_PAINT(ImageJPanel__uget_canvasStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_drawImage_6__hOIIUUN(l_graphics, ImageJPanel__uget_bufferedImage(this), 0, 0, jm_getWidth_1__hN(ImageJPanel__uget_bufferedImage(this), 0), jm_getHeight_1__hN(ImageJPanel__uget_bufferedImage(this), 0), 0) ))
+        (( jm_drawImage_6__hOIIUUN__xBufferedImage_int_int_0_0_0(l_graphics, ImageJPanel__uget_bufferedImage(this), 0, 0, jm_getWidth_1__hN(ImageJPanel__uget_bufferedImage(this), 0), jm_getHeight_1__hN(ImageJPanel__uget_bufferedImage(this), 0), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -97,7 +97,7 @@ ImageJPanel__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageJPanel__m_paint_1__pO 2 2
+functions -M ImageJPanel__m_paint_1__pO__xGraphics 2 2
 ImageJPanel__m_initComponents_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_layout=0
@@ -105,7 +105,7 @@ ImageJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(this, l_layout) ))
+    (( jm_setLayout_1__hO__xGroupLayout(this, l_layout) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

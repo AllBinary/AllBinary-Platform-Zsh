@@ -61,9 +61,9 @@ PaymentGatewaysView__new_2() {
     (( this )); return
 }
 functions -M PaymentGatewaysView__new_2 2 2
-PaymentGatewaysView__m_toXmlNode_1__pO() {
+PaymentGatewaysView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_storeName=0 l_paymentGatewaysNode=0 l_size=0 l_index=0 jfirst_N71319=0 l_paymentType=0 l_hashMap=0 l_paymentGatewayNode=0 l_e=0
+    local -i l_document=0 l_storeName=0 l_paymentGatewaysNode=0 l_size=0 l_index=0 jfirst_N72447=0 l_paymentType=0 l_hashMap=0 l_paymentGatewayNode=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_storeName = jm_getStoreName_0(jm_getTransformInfoInterface_0(this)) ))
@@ -79,12 +79,12 @@ PaymentGatewaysView__m_toXmlNode_1__pO() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N71319 = 1 ))
+        (( jfirst_N72447 = 1 ))
         while true; do
-            if (( (!jfirst_N71319) )); then
+            if (( (!jfirst_N72447) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71319 = 0 ))
+            (( jfirst_N72447 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -100,11 +100,11 @@ PaymentGatewaysView__m_toXmlNode_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_paymentGatewayNode = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap) ))
+            (( l_paymentGatewayNode = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendChild_1__hO(l_paymentGatewaysNode, l_paymentGatewayNode) ))
+            (( jm_appendChild_1__hO__xNode(l_paymentGatewaysNode, l_paymentGatewayNode) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -119,7 +119,7 @@ PaymentGatewaysView__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(PaymentGatewaysView__uget_logUtil(this), jgetf_FAILURE(PaymentGatewaysView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(PaymentGatewaysView__uget_logUtil(this), jgetf_FAILURE(PaymentGatewaysView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -134,10 +134,10 @@ PaymentGatewaysView__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PaymentGatewaysView__m_toXmlNode_1__pO 2 2
+functions -M PaymentGatewaysView__m_toXmlNode_1__pO__xDocument 2 2
 PaymentGatewaysView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addDomNodeInterface_1__hO(this, this) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -160,7 +160,7 @@ PaymentGatewaysView__m_view_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_42bea18e8923f130)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(PaymentGatewaysView__uget_logUtil(this), jgetf_EXCEPTION(PaymentGatewaysView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(PaymentGatewaysView__uget_logUtil(this), jgetf_EXCEPTION(PaymentGatewaysView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

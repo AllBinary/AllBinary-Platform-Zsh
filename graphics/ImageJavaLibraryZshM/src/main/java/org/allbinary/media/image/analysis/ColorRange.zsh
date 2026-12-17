@@ -142,7 +142,7 @@ ColorRange__m_setMaxBlue_1__pI() {
     (( 0 )); return
 }
 functions -M ColorRange__m_setMaxBlue_1__pI 2 2
-ColorRange__m_isInRange_1__pO() {
+ColorRange__m_isInRange_1__pO__xColor() {
     local -i this=${1/#$jMIN/$jMINX} p_color=${2/#$jMIN/$jMINX}
     local -i l_color=0
     (( l_color = p_color ))
@@ -153,7 +153,7 @@ ColorRange__m_isInRange_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ColorRange__m_isInRange_1__pO 2 2
+functions -M ColorRange__m_isInRange_1__pO__xColor 2 2
 ColorRange__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0

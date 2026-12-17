@@ -101,15 +101,15 @@ RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0() {
     (( 0 )); return
 }
 functions -M RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0 1 1
-RaceTrackAdjacentDropLayerFactory__m_add_1__pO() {
+RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterfaceFactoryInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterfaceFactoryInterface=0
     (( l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface ))
-    (( jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface) ))
+    (( jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RaceTrackAdjacentDropLayerFactory__m_add_1__pO 2 2
+functions -M RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface 2 2
 

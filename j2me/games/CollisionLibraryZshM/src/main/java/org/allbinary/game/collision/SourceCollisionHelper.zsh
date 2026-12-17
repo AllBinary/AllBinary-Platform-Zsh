@@ -54,7 +54,7 @@ SourceCollisionHelper__new_1() {
     (( this )); return
 }
 functions -M SourceCollisionHelper__new_1 1 1
-SourceCollisionHelper__m_isCollidable_1__pO() {
+SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
@@ -64,5 +64,5 @@ SourceCollisionHelper__m_isCollidable_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M SourceCollisionHelper__m_isCollidable_1__pO 2 2
+functions -M SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer 2 2
 

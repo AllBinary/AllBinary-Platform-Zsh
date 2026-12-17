@@ -62,7 +62,7 @@ BasicCrypt__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9af46513ee5478bc)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9af46513ee5478bc)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -86,18 +86,18 @@ BasicCrypt__new_1() {
     (( this )); return
 }
 functions -M BasicCrypt__new_1 1 1
-BasicCrypt__m_encrypt_1__pA() {
+BasicCrypt__m_encrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
     local -i l_array=0 l_e=0
     (( l_array = p_array ))
     while true; do
-        (( jm_mutilate_1__hA(this, l_array) )); return
+        (( jm_mutilate_1__hA__xbyteA(this, l_array) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit(jls_dd73901c2fa68014)), this, jr_str(jr_lit(jls_a20a03fd57c26623)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit(jls_dd73901c2fa68014)), this, jr_str(jr_lit(jls_a20a03fd57c26623)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -108,19 +108,19 @@ BasicCrypt__m_encrypt_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M BasicCrypt__m_encrypt_1__pA 2 2
-BasicCrypt__m_decrypt_1__pA() {
+functions -M BasicCrypt__m_encrypt_1__pA__xbyteA 2 2
+BasicCrypt__m_decrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
     local -i l_array=0 l_e=0
     (( l_array = p_array ))
     while true; do
-        (( jm_mutilate_1__hA(this, l_array) )); return
+        (( jm_mutilate_1__hA__xbyteA(this, l_array) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit(jls_22f660162dab4e66)), this, jr_str(jr_lit(jls_e7f5efc7fcc17f95)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit(jls_22f660162dab4e66)), this, jr_str(jr_lit(jls_e7f5efc7fcc17f95)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -131,8 +131,8 @@ BasicCrypt__m_decrypt_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M BasicCrypt__m_decrypt_1__pA 2 2
-BasicCrypt__m_mutilate_1__pA() {
+functions -M BasicCrypt__m_decrypt_1__pA__xbyteA 2 2
+BasicCrypt__m_mutilate_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
     local -i l_array=0 l_value=0 l_index=0 jfirst_N67760=0
     (( l_array = p_array ))
@@ -151,7 +151,7 @@ BasicCrypt__m_mutilate_1__pA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this), l_array, l_value) ))
+        (( l_array = jm_xor_2__hAI__xbyteA_byte(BasicCrypt__uget_byteUtil(this), l_array, l_value) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -162,7 +162,7 @@ BasicCrypt__m_mutilate_1__pA() {
     (( l_array )); return
     (( 0 )); return
 }
-functions -M BasicCrypt__m_mutilate_1__pA 2 2
+functions -M BasicCrypt__m_mutilate_1__pA__xbyteA 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_9af46513ee5478bc=(65 98 67 114 121 112 116 40 97 108 103 44 107 101 121 41)
 typeset -ga jls_dd73901c2fa68014=(69 110 99 114 121 112 116 32 70 97 105 108 101 100)

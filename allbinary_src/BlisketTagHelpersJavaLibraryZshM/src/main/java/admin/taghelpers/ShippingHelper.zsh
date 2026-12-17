@@ -106,7 +106,7 @@ ShippingHelper__m_setShippingType_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(ShippingHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_14d301441ac6b962))) ))
+            (( jm_putF_3__hSOS__xString_0_String(ShippingHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_14d301441ac6b962))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -119,7 +119,7 @@ ShippingHelper__m_setShippingType_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_4fbc4b7fe5d16790)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ShippingHelper__uget_logUtil(this), jgetf_EXCEPTION(ShippingHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_14d301441ac6b962)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ShippingHelper__uget_logUtil(this), jgetf_EXCEPTION(ShippingHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_14d301441ac6b962)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

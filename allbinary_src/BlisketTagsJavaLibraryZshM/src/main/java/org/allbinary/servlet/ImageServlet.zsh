@@ -59,14 +59,14 @@ ImageServlet__new_0() {
     (( this )); return
 }
 functions -M ImageServlet__new_0 0 0
-ImageServlet__m_processRequest_2__pOO() {
+ImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX} p_response=${3/#$jMIN/$jMINX}
     local -i l_request=0 l_response=0 l_inputStream=0 l_requestURI=0 l_file=0 l_outputStream=0 l_byteArray=0 l_e=0 jsave_N71279=0
     (( l_request = p_request ))
     (( l_response = p_response ))
     (( l_inputStream = 0 ))
     while true; do
-        (( jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request) ))
+        (( jm_init_1__hO__xHttpServletRequest(BlisketServletUtil__s_getInstance_0(), l_request) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -78,7 +78,7 @@ ImageServlet__m_processRequest_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_inputStream = jm_getFileLocal_1__hO(CloudStreamUtil__s_getInstance_0(), l_file) ))
+        (( l_inputStream = jm_getFileLocal_1__hO__xAbFile(CloudStreamUtil__s_getInstance_0(), l_file) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -86,7 +86,7 @@ ImageServlet__m_processRequest_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_byteArray = jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newArray(16384)) ))
+        (( l_byteArray = jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newArray(16384)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -94,7 +94,7 @@ ImageServlet__m_processRequest_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_write_1__hA(jm_getOutputStream_0(l_response), l_byteArray) ))
+        (( jm_write_1__hA__xbyteA(jm_getOutputStream_0(l_response), l_byteArray) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -104,7 +104,7 @@ ImageServlet__m_processRequest_2__pOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ImageServlet__uget_logUtil(this), jgetf_EXCEPTION(ImageServlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ImageServlet__uget_logUtil(this), jgetf_EXCEPTION(ImageServlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -116,7 +116,7 @@ ImageServlet__m_processRequest_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream))) )); then
+    if (( jt(jnot(jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream))) )); then
         (( jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -130,31 +130,31 @@ ImageServlet__m_processRequest_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M ImageServlet__m_processRequest_2__pOO 3 3
-ImageServlet__m_doGet_2__pOO() {
+functions -M ImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse 3 3
+ImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX} p_response=${3/#$jMIN/$jMINX}
     local -i l_request=0 l_response=0
     (( l_request = p_request ))
     (( l_response = p_response ))
-    (( jm_processRequest_2__hOO(this, l_request, l_response) ))
+    (( jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageServlet__m_doGet_2__pOO 3 3
-ImageServlet__m_doPost_2__pOO() {
+functions -M ImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse 3 3
+ImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX} p_response=${3/#$jMIN/$jMINX}
     local -i l_request=0 l_response=0
     (( l_request = p_request ))
     (( l_response = p_response ))
-    (( jm_processRequest_2__hOO(this, l_request, l_response) ))
+    (( jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageServlet__m_doPost_2__pOO 3 3
+functions -M ImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse 3 3
 ImageServlet__m_getServletInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jr_str(jr_lit(jls_3fafc906cce7ada7)) )); return

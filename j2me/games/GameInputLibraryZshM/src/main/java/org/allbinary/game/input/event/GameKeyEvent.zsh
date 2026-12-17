@@ -99,17 +99,17 @@ GameKeyEvent__new_6() {
     (( this )); return
 }
 functions -M GameKeyEvent__new_6 6 6
-GameKeyEvent__m_init_1__pO() {
+GameKeyEvent__m_init_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( jm_setSource_1__hO(this, l_anyType) ))
+    (( jm_setSource_1__hO__xAny(this, l_anyType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameKeyEvent__m_init_1__pO 2 2
+functions -M GameKeyEvent__m_init_1__pO__xAny 2 2
 GameKeyEvent__m_setRepeatEvents_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_repeated=${2/#$jMIN/$jMINX}
     local -i l_repeated=0

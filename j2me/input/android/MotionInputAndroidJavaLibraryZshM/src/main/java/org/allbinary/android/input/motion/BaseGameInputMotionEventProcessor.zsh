@@ -64,13 +64,13 @@ BaseGameInputMotionEventProcessor__new_0() {
     (( this )); return
 }
 functions -M BaseGameInputMotionEventProcessor__new_0 0 0
-BaseGameInputMotionEventProcessor__m_process_1__pO() {
+BaseGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionEvent=${2/#$jMIN/$jMINX}
     local -i l_motionEvent=0
     (( l_motionEvent = p_motionEvent ))
     (( 0 )); return
 }
-functions -M BaseGameInputMotionEventProcessor__m_process_1__pO 2 2
+functions -M BaseGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent 2 2
 BaseGameInputMotionEventProcessor__m_addListener_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_motionGesturesHandler=0

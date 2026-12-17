@@ -63,12 +63,12 @@ AutoCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI() {
     (( 0 )); return
 }
 functions -M AutoCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI 2 2
-AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA() {
+AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterfaceArray=${2/#$jMIN/$jMINX}
     local -i l_animationInterfaceArray=0
     (( l_animationInterfaceArray = p_animationInterfaceArray ))
     (( AutoCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(AutoCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this))) )); return
     (( 0 )); return
 }
-functions -M AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA 2 2
+functions -M AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA 2 2
 

@@ -73,7 +73,7 @@ NullRTSLayer__m_getName_0() {
     (( 0 )); return
 }
 functions -M NullRTSLayer__m_getName_0 1 1
-NullRTSLayer__m_processInput_1__pO() {
+NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
     local -i l_layerManager=0
     (( l_layerManager = p_layerManager ))
@@ -83,7 +83,7 @@ NullRTSLayer__m_processInput_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullRTSLayer__m_processInput_1__pO 2 2
+functions -M NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager 2 2
 NullRTSLayer__m_initInputProcessors_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))
@@ -111,7 +111,7 @@ NullRTSLayer__m_getCurrentScrollSelectionForm_0() {
     (( 0 )); return
 }
 functions -M NullRTSLayer__m_getCurrentScrollSelectionForm_0 1 1
-NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO() {
+NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm() {
     local -i this=${1/#$jMIN/$jMINX} p_currentScrollSelectionForm=${2/#$jMIN/$jMINX}
     local -i l_currentScrollSelectionForm=0
     (( l_currentScrollSelectionForm = p_currentScrollSelectionForm ))
@@ -121,7 +121,7 @@ NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO 2 2
+functions -M NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm 2 2
 NullRTSLayer__m_getBuildingScrollSelectionForm_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))
@@ -140,7 +140,7 @@ NullRTSLayer__m_getPlayerGameInput_0() {
     (( 0 )); return
 }
 functions -M NullRTSLayer__m_getPlayerGameInput_0 1 1
-NullRTSLayer__m_onEvent_1__pO() {
+NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
@@ -150,8 +150,8 @@ NullRTSLayer__m_onEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullRTSLayer__m_onEvent_1__pO 2 2
-NullRTSLayer__m_onDestroyed_1__pO() {
+functions -M NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_destroyedEvent=${2/#$jMIN/$jMINX}
     local -i l_destroyedEvent=0
     (( l_destroyedEvent = p_destroyedEvent ))
@@ -161,8 +161,8 @@ NullRTSLayer__m_onDestroyed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullRTSLayer__m_onDestroyed_1__pO 2 2
-NullRTSLayer__m_processTick_1__pO() {
+functions -M NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent 2 2
+NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -172,7 +172,7 @@ NullRTSLayer__m_processTick_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullRTSLayer__m_processTick_1__pO 2 2
+functions -M NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager 2 2
 NullRTSLayer__m_getCapital_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))
@@ -188,7 +188,7 @@ NullRTSLayer__m_getRTSFormInput_0() {
     (( 0 )); return
 }
 functions -M NullRTSLayer__m_getRTSFormInput_0 1 1
-NullRTSLayer__m_add_1__pO() {
+NullRTSLayer__m_add_1__pO__xSound() {
     local -i this=${1/#$jMIN/$jMINX} p_sound=${2/#$jMIN/$jMINX}
     local -i l_sound=0
     (( l_sound = p_sound ))
@@ -198,7 +198,7 @@ NullRTSLayer__m_add_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullRTSLayer__m_add_1__pO 2 2
+functions -M NullRTSLayer__m_add_1__pO__xSound 2 2
 NullRTSLayer__m_getPlayerOwnedRTSLayers_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))

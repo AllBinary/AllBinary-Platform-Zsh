@@ -147,7 +147,7 @@ BasicTouchInputFactory__new_0() {
     (( this )); return
 }
 functions -M BasicTouchInputFactory__new_0 0 0
-BasicTouchInputFactory__m_init_1__pO() {
+BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping() {
     local -i this=${1/#$jMIN/$jMINX} p_inputToGameKeyMapping=${2/#$jMIN/$jMINX}
     local -i l_inputToGameKeyMapping=0
     (( l_inputToGameKeyMapping = p_inputToGameKeyMapping ))
@@ -205,31 +205,31 @@ BasicTouchInputFactory__m_init_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_updateAllFromList_2__hOO(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping) ))
+        (( jm_updateAllFromList_2__hOO__x0_InputToGameKeyMapping(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M BasicTouchInputFactory__m_init_1__pO 2 2
-BasicTouchInputFactory__m_updateAll_1__pO() {
+functions -M BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping 2 2
+BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping() {
     local -i this=${1/#$jMIN/$jMINX} p_inputToGameKeyMapping=${2/#$jMIN/$jMINX}
     local -i l_inputToGameKeyMapping=0
     (( l_inputToGameKeyMapping = p_inputToGameKeyMapping ))
-    (( jm_updateAllFromList_2__hOO(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping) ))
+    (( jm_updateAllFromList_2__hOO__x0_InputToGameKeyMapping(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicTouchInputFactory__m_updateAll_1__pO 2 2
-BasicTouchInputFactory__m_updateAllFromList_2__pOO() {
+functions -M BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping 2 2
+BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_inputToGameKeyMapping=${3/#$jMIN/$jMINX}
     local -i l_list=0 l_inputToGameKeyMapping=0 l_touchButtonInput=0 l_index=0 jfirst_N71622=0
     (( l_list = p_list ))
     (( l_inputToGameKeyMapping = p_inputToGameKeyMapping ))
-    (( jm_putF_3__hSOS(BasicTouchInputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_size_0(l_list))), this, jr_str(jr_lit(jls_98f37eb3e7d8f3f1))) ))
+    (( jm_putF_3__hSOS__xString_0_String(BasicTouchInputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_size_0(l_list))), this, jr_str(jr_lit(jls_98f37eb3e7d8f3f1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -248,7 +248,7 @@ BasicTouchInputFactory__m_updateAllFromList_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping) ))
+        (( jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput, l_inputToGameKeyMapping) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -258,7 +258,7 @@ BasicTouchInputFactory__m_updateAllFromList_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M BasicTouchInputFactory__m_updateAllFromList_2__pOO 3 3
+functions -M BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping 3 3
 BasicTouchInputFactory__m_getList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicTouchInputFactory__uget_list(this) )); return

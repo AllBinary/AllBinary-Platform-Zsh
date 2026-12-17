@@ -56,7 +56,7 @@ TransactionType__new_1() {
     (( this )); return
 }
 functions -M TransactionType__new_1 1 1
-TransactionType__m_isEqual_1__pO() {
+TransactionType__m_isEqual_1__pO__xTransactionType() {
     local -i this=${1/#$jMIN/$jMINX} p_transactionType=${2/#$jMIN/$jMINX}
     local -i l_transactionType=0
     (( l_transactionType = p_transactionType ))
@@ -67,7 +67,7 @@ TransactionType__m_isEqual_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TransactionType__m_isEqual_1__pO 2 2
+functions -M TransactionType__m_isEqual_1__pO__xTransactionType 2 2
 TransactionType__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TransactionType__uget_name(this) )); return

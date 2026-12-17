@@ -75,7 +75,7 @@ OrderProcessorUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M OrderProcessorUtil__s_getInstance_0 0 0
-OrderProcessorUtil__m_process_2__pSO() {
+OrderProcessorUtil__m_process_2__pSO__xString_Order() {
     local -i this=${1/#$jMIN/$jMINX} p_userName=${2/#$jMIN/$jMINX} p_order=${3/#$jMIN/$jMINX}
     local -i l_userName=0 l_order=0 l_orderItems=0 l_orderHistory=0
     (( l_userName = p_userName ))
@@ -103,7 +103,7 @@ OrderProcessorUtil__m_process_2__pSO() {
     (( OrderProcessorUtil__uget_ORDER_PROCESSED(this) )); return
     (( 0 )); return
 }
-functions -M OrderProcessorUtil__m_process_2__pSO 3 3
+functions -M OrderProcessorUtil__m_process_2__pSO__xString_Order 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_d39efdb39da5943f=(79 114 100 101 114 32 80 114 111 99 101 115 115 101 100)
 

@@ -71,17 +71,17 @@ Points__m_getPoints_0() {
     (( 0 )); return
 }
 functions -M Points__m_getPoints_0 1 1
-Points__m_addPoints_1__pO() {
+Points__m_addPoints_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_vector=${2/#$jMIN/$jMINX}
     local -i l_vector=0
     (( l_vector = p_vector ))
-    (( jm_addAll2_1__hO(Points__uget_pointVector(this), l_vector) ))
+    (( jm_addAll2_1__hO__xBasicArrayList(Points__uget_pointVector(this), l_vector) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M Points__m_addPoints_1__pO 2 2
+functions -M Points__m_addPoints_1__pO__xBasicArrayList 2 2
 Points__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((jm_size_0(Points__uget_pointVector(this)) > 1))) )); then

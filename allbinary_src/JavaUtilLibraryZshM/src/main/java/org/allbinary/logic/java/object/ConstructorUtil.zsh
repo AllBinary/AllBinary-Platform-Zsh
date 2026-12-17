@@ -83,7 +83,7 @@ ConstructorUtil__s_viewAll_2__pOS() {
         if (( (!jt(jb((l_index < jr_alen(l_constructor))))) )); then
             break
         fi
-        (( jm_append_1__hU(l_stringBuffer, ConstructorUtil__s_view_2__hOS(jr_aget(l_constructor, l_index), l_lineBreak)) ))
+        (( jm_append_1__hU(l_stringBuffer, ConstructorUtil__s_view_2__hOS__x0_String(jr_aget(l_constructor, l_index), l_lineBreak)) ))
         if (( (jexc != 0) )); then
             break
         fi

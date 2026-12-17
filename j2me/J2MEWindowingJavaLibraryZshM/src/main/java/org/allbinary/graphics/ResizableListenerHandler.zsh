@@ -70,13 +70,13 @@ ResizableListenerHandler__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ResizableListenerHandler__s_getInstance_0 0 0
-ResizableListenerHandler__m_setListener_1__pO() {
+ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_resizableListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_resizableListenerInterface=0
     (( l_resizableListenerInterface = p_resizableListenerInterface ))
     (( 0 )); return
 }
-functions -M ResizableListenerHandler__m_setListener_1__pO 2 2
+functions -M ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface 2 2
 ResizableListenerHandler__m_fire_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_isFullScreen=${2/#$jMIN/$jMINX}
     local -i l_isFullScreen=0

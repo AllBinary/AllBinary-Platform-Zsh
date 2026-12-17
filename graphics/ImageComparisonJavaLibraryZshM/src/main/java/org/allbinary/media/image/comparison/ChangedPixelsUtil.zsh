@@ -153,7 +153,7 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
         if (( (!jt(jb((l_index < jr_alen(l_bufferedImageCacheables))))) )); then
             break
         fi
-        (( l_bufferedImageCacheable = jm_remove_1__hO(l_poolInterface, l_bufferedImageInfo) ))
+        (( l_bufferedImageCacheable = jm_remove_1__hO__xBufferedImageInfo(l_poolInterface, l_bufferedImageInfo) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -161,7 +161,7 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setRGB_7__hIIIIAII(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, l_index)), ChangedPixelsUtil__sget_START_X(), ChangedPixelsUtil__sget_START_Y(), jm_getWidth_0(l_bufferedImageInfo), jm_getHeight_0(l_bufferedImageInfo), ChangedPixelsUtil__sget_CLEAR_INT_ARRAY(), ChangedPixelsUtil__sget_OFFSET(), ChangedPixelsUtil__sget_SCAN_SIZE()) ))
+        (( jm_setRGB_7__hIIIIAII__xint_int_int_int_0_int_int(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, l_index)), ChangedPixelsUtil__sget_START_X(), ChangedPixelsUtil__sget_START_Y(), jm_getWidth_0(l_bufferedImageInfo), jm_getHeight_0(l_bufferedImageInfo), ChangedPixelsUtil__sget_CLEAR_INT_ARRAY(), ChangedPixelsUtil__sget_OFFSET(), ChangedPixelsUtil__sget_SCAN_SIZE()) ))
         if (( (jexc != 0) )); then
             break
         fi

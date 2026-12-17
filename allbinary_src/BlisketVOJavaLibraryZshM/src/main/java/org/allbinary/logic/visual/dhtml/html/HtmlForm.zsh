@@ -104,28 +104,28 @@ HtmlForm__m_setGet_0() {
     (( 0 )); return
 }
 functions -M HtmlForm__m_setGet_0 1 1
-HtmlForm__m_addInput_1__pO() {
+HtmlForm__m_addInput_1__pO__xHtmlInput() {
     local -i this=${1/#$jMIN/$jMINX} p_htmlInput=${2/#$jMIN/$jMINX}
     local -i l_htmlInput=0
     (( l_htmlInput = p_htmlInput ))
-    (( jm_add_1__hO(HtmlForm__uget_inputs(this), l_htmlInput) ))
+    (( jm_add_1__hO__xHtmlInput(HtmlForm__uget_inputs(this), l_htmlInput) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HtmlForm__m_addInput_1__pO 2 2
-HtmlForm__m_addTable_1__pO() {
+functions -M HtmlForm__m_addInput_1__pO__xHtmlInput 2 2
+HtmlForm__m_addTable_1__pO__xHtmlTable() {
     local -i this=${1/#$jMIN/$jMINX} p_htmlTable=${2/#$jMIN/$jMINX}
     local -i l_htmlTable=0
     (( l_htmlTable = p_htmlTable ))
-    (( jm_add_1__hO(HtmlForm__uget_inputs(this), l_htmlTable) ))
+    (( jm_add_1__hO__xHtmlTable(HtmlForm__uget_inputs(this), l_htmlTable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HtmlForm__m_addTable_1__pO 2 2
+functions -M HtmlForm__m_addTable_1__pO__xHtmlTable 2 2
 HtmlForm__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringUtil=0 l_result=0 l_inputArray=0 l_inputSize=0 l_i=0 jfirst_N69034=0

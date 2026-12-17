@@ -37,7 +37,7 @@ InputAutomationModuleConfigurations__initFields() {
 functions -M InputAutomationModuleConfigurations__initFields 1 1
 InputAutomationModuleConfigurations__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_file=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_file=0 l_bytes=0 l_idFile=0 l_length=0 l_data=0 l_endIndex=0 l_document=0 l_nodeList=0 l_nameNodeList=0 l_index=0 jfirst_N78286=0 l_node=0
+    local -i l_abeClientInformation=0 l_file=0 l_bytes=0 l_idFile=0 l_length=0 l_data=0 l_endIndex=0 l_document=0 l_nodeList=0 l_nameNodeList=0 l_index=0 jfirst_N78409=0 l_node=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_file = p_file ))
     (( Object__init_0(this) ))
@@ -45,7 +45,7 @@ InputAutomationModuleConfigurations__init_2() {
         (( 0 )); return
     fi
     (( InputAutomationModuleConfigurations__initFields(this) ))
-    (( jm_setHashMap_1__hO(this, HashMap__new_0()) ))
+    (( jm_setHashMap_1__hO__xHashMap(this, HashMap__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -57,7 +57,7 @@ InputAutomationModuleConfigurations__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_length = jm_read_1__hA(l_idFile, l_bytes) ))
+    (( l_length = jm_read_1__hA__xbyteA(l_idFile, l_bytes) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -82,17 +82,17 @@ InputAutomationModuleConfigurations__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_864b58f81fb9eb53)), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_864b58f81fb9eb53)), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N78286 = 1 ))
+        (( jfirst_N78409 = 1 ))
         while true; do
-            if (( (!jfirst_N78286) )); then
+            if (( (!jfirst_N78409) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N78286 = 0 ))
+            (( jfirst_N78409 = 0 ))
             if (( (!jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) )); then
                 break
             fi
@@ -100,7 +100,7 @@ InputAutomationModuleConfigurations__init_2() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO(this, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node)) ))
+            (( jm_add_1__hO__xInputAutomationModuleConfiguration(this, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -126,7 +126,7 @@ InputAutomationModuleConfigurations__new_2() {
 functions -M InputAutomationModuleConfigurations__new_2 2 2
 InputAutomationModuleConfigurations__init_b_2() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_document=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_document=0 l_nameNodeList=0 l_index=0 jfirst_N78722=0 l_node=0
+    local -i l_abeClientInformation=0 l_document=0 l_nameNodeList=0 l_index=0 jfirst_N78845=0 l_node=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_document = p_document ))
     (( Object__init_0(this) ))
@@ -134,7 +134,7 @@ InputAutomationModuleConfigurations__init_b_2() {
         (( 0 )); return
     fi
     (( InputAutomationModuleConfigurations__initFields(this) ))
-    (( jm_setHashMap_1__hO(this, HashMap__new_0()) ))
+    (( jm_setHashMap_1__hO__xHashMap(this, HashMap__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -142,17 +142,17 @@ InputAutomationModuleConfigurations__init_b_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_864b58f81fb9eb53)), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_864b58f81fb9eb53)), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N78722 = 1 ))
+    (( jfirst_N78845 = 1 ))
     while true; do
-        if (( (!jfirst_N78722) )); then
+        if (( (!jfirst_N78845) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78722 = 0 ))
+        (( jfirst_N78845 = 0 ))
         if (( (!jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) )); then
             break
         fi
@@ -160,7 +160,7 @@ InputAutomationModuleConfigurations__init_b_2() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(this, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node)) ))
+        (( jm_add_1__hO__xInputAutomationModuleConfiguration(this, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -185,14 +185,14 @@ InputAutomationModuleConfigurations__new_b_2() {
 functions -M InputAutomationModuleConfigurations__new_b_2 2 2
 InputAutomationModuleConfigurations__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationModuleConfigurationList=${2/#$jMIN/$jMINX}
-    local -i l_inputAutomationModuleConfigurationList=0 l_size=0 l_inputAutomationModuleConfiguration=0 l_index=0 jfirst_N79094=0
+    local -i l_inputAutomationModuleConfigurationList=0 l_size=0 l_inputAutomationModuleConfiguration=0 l_index=0 jfirst_N79217=0
     (( l_inputAutomationModuleConfigurationList = p_inputAutomationModuleConfigurationList ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( InputAutomationModuleConfigurations__initFields(this) ))
-    (( jm_setHashMap_1__hO(this, HashMap__new_0()) ))
+    (( jm_setHashMap_1__hO__xHashMap(this, HashMap__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -202,12 +202,12 @@ InputAutomationModuleConfigurations__init_1() {
     fi
     (( l_inputAutomationModuleConfiguration = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N79094 = 1 ))
+    (( jfirst_N79217 = 1 ))
     while true; do
-        if (( (!jfirst_N79094) )); then
+        if (( (!jfirst_N79217) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79094 = 0 ))
+        (( jfirst_N79217 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -215,7 +215,7 @@ InputAutomationModuleConfigurations__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(this, l_inputAutomationModuleConfiguration) ))
+        (( jm_add_1__hO__xInputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -245,7 +245,7 @@ InputAutomationModuleConfigurations__init_0() {
         (( 0 )); return
     fi
     (( InputAutomationModuleConfigurations__initFields(this) ))
-    (( jm_setHashMap_1__hO(this, HashMap__new_0()) ))
+    (( jm_setHashMap_1__hO__xHashMap(this, HashMap__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -263,18 +263,18 @@ InputAutomationModuleConfigurations__new_0() {
     (( this )); return
 }
 functions -M InputAutomationModuleConfigurations__new_0 0 0
-InputAutomationModuleConfigurations__m_add_1__pO() {
+InputAutomationModuleConfigurations__m_add_1__pO__xInputAutomationModuleConfiguration() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationModuleConfiguration=${2/#$jMIN/$jMINX}
     local -i l_inputAutomationModuleConfiguration=0
     (( l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration ))
-    (( jm_put_2__hSO(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleConfiguration) ))
+    (( jm_put_2__hSO__xString_InputAutomationModuleConfiguration(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleConfiguration) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationModuleConfigurations__m_add_1__pO 2 2
-InputAutomationModuleConfigurations__m_remove_1__pO() {
+functions -M InputAutomationModuleConfigurations__m_add_1__pO__xInputAutomationModuleConfiguration 2 2
+InputAutomationModuleConfigurations__m_remove_1__pO__xInputAutomationModuleConfiguration() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationModuleConfiguration=${2/#$jMIN/$jMINX}
     local -i l_inputAutomationModuleConfiguration=0
     (( l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration ))
@@ -284,21 +284,21 @@ InputAutomationModuleConfigurations__m_remove_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationModuleConfigurations__m_remove_1__pO 2 2
+functions -M InputAutomationModuleConfigurations__m_remove_1__pO__xInputAutomationModuleConfiguration 2 2
 InputAutomationModuleConfigurations__m_getHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( InputAutomationModuleConfigurations__uget_hashMap(this) )); return
     (( 0 )); return
 }
 functions -M InputAutomationModuleConfigurations__m_getHashMap_0 1 1
-InputAutomationModuleConfigurations__m_setHashMap_1__pO() {
+InputAutomationModuleConfigurations__m_setHashMap_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0
     (( l_hashMap = p_hashMap ))
     (( InputAutomationModuleConfigurations__uset_hashMap(this, l_hashMap) ))
     (( 0 )); return
 }
-functions -M InputAutomationModuleConfigurations__m_setHashMap_1__pO 2 2
+functions -M InputAutomationModuleConfigurations__m_setHashMap_1__pO__xHashMap 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_864b58f81fb9eb53=(78 117 109 98 101 114 32 79 102 32 77 111 100 117 108 101 40 115 41 32 83 112 101 99 105 102 105 101 100 58 32)
 typeset -ga jls_2df6bd72b229b6d4=(67 111 110 116 114 117 99 116 111 114)

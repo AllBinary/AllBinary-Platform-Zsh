@@ -158,7 +158,7 @@ GameInfo__m_setCurrentLevel_1__pI() {
     local -i l_currentLevel=0
     (( l_currentLevel = p_currentLevel ))
     (( GameInfo__uset_currentLevel(this, l_currentLevel) ))
-    (( jm_putF_3__hSOS(GameInfo__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), GameInfo__uget_NEW_LEVEL(this)), jm_getCurrentLevel_0(this))), this, GameInfo__uget_SET_CURRENT_LEVEL(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameInfo__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), GameInfo__uget_NEW_LEVEL(this)), jm_getCurrentLevel_0(this))), this, GameInfo__uget_SET_CURRENT_LEVEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -170,7 +170,7 @@ GameInfo__m_nextGameLevel_0() {
     if (( jt(jb((jm_getCurrentLevel_0(this) < jm_getHighestLevel_0(this)))) )); then
         (( GameInfo__uset_currentLevel(this, ji((GameInfo__uget_currentLevel(this) + 1))) ))
     fi
-    (( jm_putF_3__hSOS(GameInfo__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NEXT(CommonLabels__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), GameInfo__uget_NEW_LEVEL(this)), jm_getCurrentLevel_0(this))), this, GameInfo__uget_NEXT_GAME_LEVEL(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameInfo__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NEXT(CommonLabels__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), GameInfo__uget_NEW_LEVEL(this)), jm_getCurrentLevel_0(this))), this, GameInfo__uget_NEXT_GAME_LEVEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

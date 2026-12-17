@@ -88,7 +88,7 @@ LockedFeatureNotificationUtil__m_fire_0() {
     (( 0 )); return
 }
 functions -M LockedFeatureNotificationUtil__m_fire_0 1 1
-LockedFeatureNotificationUtil__m_fireWithColor_1__pO() {
+LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
@@ -96,7 +96,7 @@ LockedFeatureNotificationUtil__m_fireWithColor_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,5 +106,5 @@ LockedFeatureNotificationUtil__m_fireWithColor_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M LockedFeatureNotificationUtil__m_fireWithColor_1__pO 2 2
+functions -M LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor 2 2
 

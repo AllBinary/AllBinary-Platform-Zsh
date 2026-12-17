@@ -84,7 +84,7 @@ GeographicMapDirectionUtil__new_0() {
     (( this )); return
 }
 functions -M GeographicMapDirectionUtil__new_0 0 0
-GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO() {
+GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_fromGeographicMapCellPosition=${2/#$jMIN/$jMINX} p_toGeographicMapCellPosition=${3/#$jMIN/$jMINX}
     local -i l_fromGeographicMapCellPosition=0 l_toGeographicMapCellPosition=0 l_fromColumn=0 l_fromRow=0 l_goColumn=0 l_goRow=0 l_directionFactory=0
     (( l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition ))
@@ -128,8 +128,8 @@ GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition
     (( jgetf_NOT_BORDERED_WITH(l_directionFactory) )); return
     (( 0 )); return
 }
-functions -M GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO 3 3
-GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO() {
+functions -M GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3 3
+GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_fromGeographicMapCellPosition=${2/#$jMIN/$jMINX} p_toGeographicMapCellPosition=${3/#$jMIN/$jMINX}
     local -i l_fromGeographicMapCellPosition=0 l_toGeographicMapCellPosition=0 l_fromColumn=0 l_fromRow=0 l_goColumn=0 l_goRow=0 l_directionFactory=0
     (( l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition ))
@@ -189,8 +189,8 @@ GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPos
     (( jgetf_NOT_BORDERED_WITH(l_directionFactory) )); return
     (( 0 )); return
 }
-functions -M GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO 3 3
-GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO() {
+functions -M GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3 3
+GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_fromGeographicMapCellPosition=${2/#$jMIN/$jMINX} p_toGeographicMapCellPosition=${3/#$jMIN/$jMINX}
     local -i l_fromGeographicMapCellPosition=0 l_toGeographicMapCellPosition=0 l_fromColumn=0 l_fromRow=0 l_goColumn=0 l_goRow=0 l_directionFactory=0 l_stringMaker=0 l_string=0
     (( l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition ))
@@ -228,7 +228,7 @@ GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO(
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition)), jr_str(jr_lit(jls_b94c0891000282f6))), CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition))) ))
+    (( l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition)), jr_str(jr_lit(jls_b94c0891000282f6))), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -242,8 +242,8 @@ GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO(
     fi
     (( 0 )); return
 }
-functions -M GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO 3 3
-GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO() {
+functions -M GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3 3
+GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_fromGeographicMapCellPosition=${2/#$jMIN/$jMINX} p_toGeographicMapCellPosition=${3/#$jMIN/$jMINX}
     local -i l_fromGeographicMapCellPosition=0 l_toGeographicMapCellPosition=0 l_fromColumn=0 l_fromRow=0 l_goColumn=0 l_goRow=0 l_directionFactory=0 l_stringBuffer=0
     (( l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition ))
@@ -301,7 +301,7 @@ GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2_
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition)) ))
+    (( jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -309,7 +309,7 @@ GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2_
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition)) ))
+    (( jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -319,7 +319,7 @@ GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2_
     fi
     (( 0 )); return
 }
-functions -M GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO 3 3
+functions -M GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_a892e9cbaf84a9ef=(67 101 108 108 32 80 111 115 105 116 105 111 110 32 115 104 111 117 108 100 32 104 97 118 101 32 98 101 101 110 32 99 97 99 104 101 100 33 33 33)
 typeset -ga jls_8dfdd94fc8cfef0e=(69 114 114 111 114 58 32)

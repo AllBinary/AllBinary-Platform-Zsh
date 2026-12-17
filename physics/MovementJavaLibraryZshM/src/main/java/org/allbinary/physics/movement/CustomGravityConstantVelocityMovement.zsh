@@ -61,15 +61,15 @@ CustomGravityConstantVelocityMovement__new_2() {
     (( this )); return
 }
 functions -M CustomGravityConstantVelocityMovement__new_2 2 2
-CustomGravityConstantVelocityMovement__m_process_1__pO() {
+CustomGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX}
     local -i l_layer=0 l_velocityProperties=0
     (( l_layer = p_layer ))
-    (( BasicConstantVelocityMovement__m_process_1__hO(this, l_layer) ))
+    (( BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_process_2__hUI(CustomGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), CustomGravityConstantVelocityMovement__uget_customGravity(this)) ))
+    (( jm_process_2__hUI__x0_int(CustomGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), CustomGravityConstantVelocityMovement__uget_customGravity(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -83,5 +83,5 @@ CustomGravityConstantVelocityMovement__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CustomGravityConstantVelocityMovement__m_process_1__pO 2 2
+functions -M CustomGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer 2 2
 

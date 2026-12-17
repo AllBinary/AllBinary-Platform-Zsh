@@ -69,9 +69,9 @@ BasicTransformer__new_2() {
     (( this )); return
 }
 functions -M BasicTransformer__new_2 2 2
-BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO() {
+BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
-    local -i l_file=0 l_outputStream=0 l_inputStream=0 l_abCrypt=0 l_decrypted=0 l_e=0 l_stringBuffer=0 jsave_N73428=0
+    local -i l_file=0 l_outputStream=0 l_inputStream=0 l_abCrypt=0 l_decrypted=0 l_e=0 l_stringBuffer=0 jsave_N73565=0
     (( l_file = p_file ))
     (( l_outputStream = 0 ))
     (( l_inputStream = 0 ))
@@ -80,15 +80,15 @@ BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file) ))
+        (( l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_outputStream = jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384)) ))
+        (( l_outputStream = jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_abCrypt = AbCrypt__new_2(KeySpecFactory__sget_DESEDE(), jm_getKey_2__hOS(AbKeys__s_getInstance_0(), BasicTransformer__uget_abeClientInformation(this), jm_getAbsolutePath_0(l_file))) ))
+        (( l_abCrypt = AbCrypt__new_2(KeySpecFactory__sget_DESEDE(), jm_getKey_2__hOS__x0_String(AbKeys__s_getInstance_0(), BasicTransformer__uget_abeClientInformation(this), jm_getAbsolutePath_0(l_file))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -97,16 +97,16 @@ BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1bbea8acce18f6c0)), jr_strOf(jr_newString1(l_decrypted))), this, jr_str(jr_lit(jls_afcd60c88d48e798))) ))
+            (( jm_putF_3__hSOS__xString_0_String(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1bbea8acce18f6c0)), jr_strOf(jr_newString1(l_decrypted))), this, jr_str(jr_lit(jls_afcd60c88d48e798))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( jm_setInputStream_1__hO(this, ByteArrayInputStream__new_1(l_decrypted)) ))
+        (( jm_setInputStream_1__hO__xInputStream(this, ByteArrayInputStream__new_1(l_decrypted)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setURIResolver_1__hO(this, BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()))) ))
+        (( jm_setURIResolver_1__hO__xURIResolver(this, BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -136,7 +136,7 @@ BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(BasicTransformer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_3834e01ae76122e2)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicTransformer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_3834e01ae76122e2)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -146,28 +146,28 @@ BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO() {
             (( 0 )); return
         fi
     fi
-    (( jsave_N73428 = jexc ))
+    (( jsave_N73565 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(BasicTransformer__uget_streamUtil(this), l_outputStream) ))
+    (( jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_close_1__hO(BasicTransformer__uget_streamUtil(this), l_inputStream) ))
+    (( jm_close_1__hO__xAbFileInputStream(BasicTransformer__uget_streamUtil(this), l_inputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N73428 ))
+        (( jexc = jsave_N73565 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO 2 2
+functions -M BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO__xAbFile 2 2
 BasicTransformer__m_setEncryptedTemplateAsInputStream_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_outputStream=0 l_inputStream=0 l_abCrypt=0 l_decrypted=0 l_e=0 jsave_N74571=0
+    local -i l_outputStream=0 l_inputStream=0 l_abCrypt=0 l_decrypted=0 l_e=0 jsave_N74708=0
     (( l_outputStream = 0 ))
     (( l_inputStream = 0 ))
     while true; do
@@ -179,11 +179,11 @@ BasicTransformer__m_setEncryptedTemplateAsInputStream_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_outputStream = jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384)) ))
+        (( l_outputStream = jm_get_3__hOOA__xByteArrayInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_abCrypt = AbCrypt__new_2(KeySpecFactory__sget_DESEDE(), jm_getKey_2__hOS(AbKeys__s_getInstance_0(), BasicTransformer__uget_abeClientInformation(this), jm_getName_0(jm_getTransformInfoInterface_0(this)))) ))
+        (( l_abCrypt = AbCrypt__new_2(KeySpecFactory__sget_DESEDE(), jm_getKey_2__hOS__x0_String(AbKeys__s_getInstance_0(), BasicTransformer__uget_abeClientInformation(this), jm_getName_0(jm_getTransformInfoInterface_0(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -192,16 +192,16 @@ BasicTransformer__m_setEncryptedTemplateAsInputStream_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1bbea8acce18f6c0)), jm_toString_0(l_decrypted)), this, jr_str(jr_lit(jls_6125d77464ccc7d8))) ))
+            (( jm_putF_3__hSOS__xString_0_String(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1bbea8acce18f6c0)), jm_toString_0(l_decrypted)), this, jr_str(jr_lit(jls_6125d77464ccc7d8))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( jm_setInputStream_1__hO(this, ByteArrayInputStream__new_1(l_decrypted)) ))
+        (( jm_setInputStream_1__hO__xInputStream(this, ByteArrayInputStream__new_1(l_decrypted)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setURIResolver_1__hO(this, BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()))) ))
+        (( jm_setURIResolver_1__hO__xURIResolver(this, BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -211,7 +211,7 @@ BasicTransformer__m_setEncryptedTemplateAsInputStream_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ed37eee98ee6a1bb)), jr_strOf(jm_getTemplateFilePath_0(jm_getTransformInfoInterface_0(this)))), this, jr_str(jr_lit(jls_3834e01ae76122e2)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ed37eee98ee6a1bb)), jr_strOf(jm_getTemplateFilePath_0(jm_getTransformInfoInterface_0(this)))), this, jr_str(jr_lit(jls_3834e01ae76122e2)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -221,18 +221,18 @@ BasicTransformer__m_setEncryptedTemplateAsInputStream_0() {
             (( 0 )); return
         fi
     fi
-    (( jsave_N74571 = jexc ))
+    (( jsave_N74708 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(BasicTransformer__uget_streamUtil(this), l_outputStream) ))
+    (( jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_close_1__hO(BasicTransformer__uget_streamUtil(this), l_inputStream) ))
+    (( jm_close_1__hO__xByteArrayInputStream(BasicTransformer__uget_streamUtil(this), l_inputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N74571 ))
+        (( jexc = jsave_N74708 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -242,12 +242,12 @@ BasicTransformer__m_setEncryptedTemplateAsInputStream_0() {
 functions -M BasicTransformer__m_setEncryptedTemplateAsInputStream_0 1 1
 BasicTransformer__m_setTemplateAsInputStream_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_inputStream=0 l_outputStream=0 l_transformInfoTemplateData=0 l_pathUtil=0 l_extension=0 l_filePath=0 l_stringBuffer=0 l_encFile=0 l_file=0 l_e=0 jsave_N75535=0
+    local -i l_inputStream=0 l_outputStream=0 l_transformInfoTemplateData=0 l_pathUtil=0 l_extension=0 l_filePath=0 l_stringBuffer=0 l_encFile=0 l_file=0 l_e=0 jsave_N75672=0
     (( l_inputStream = 0 ))
     (( l_outputStream = 0 ))
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str(jr_lit(jls_da2d1810c9324258))) ))
+            (( jm_putF_3__hSOS__xString_0_String(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str(jr_lit(jls_da2d1810c9324258))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -270,7 +270,7 @@ BasicTransformer__m_setTemplateAsInputStream_0() {
                 break
             fi
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str(jr_lit(jls_da2d1810c9324258))) ))
+                (( jm_putF_3__hSOS__xString_0_String(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str(jr_lit(jls_da2d1810c9324258))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -297,7 +297,7 @@ BasicTransformer__m_setTemplateAsInputStream_0() {
                     break
                 fi
                 if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                    (( jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str(jr_lit(jls_da2d1810c9324258))) ))
+                    (( jm_putF_3__hSOS__xString_0_String(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str(jr_lit(jls_da2d1810c9324258))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -323,13 +323,13 @@ BasicTransformer__m_setTemplateAsInputStream_0() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_da2d1810c9324258))) ))
+                    (( jm_putF_3__hSOS__xString_0_String(BasicTransformer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_da2d1810c9324258))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 fi
                 if (( jt(jm_isFile_0(l_encFile)) )); then
-                    (( jm_setEncryptedTemplateFileAsInputStream_1__hO(this, l_encFile) ))
+                    (( jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile(this, l_encFile) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -340,19 +340,19 @@ BasicTransformer__m_setTemplateAsInputStream_0() {
                         break
                     fi
                     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                        (( jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str(jr_lit(jls_da2d1810c9324258))) ))
+                        (( jm_putF_3__hSOS__xString_0_String(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str(jr_lit(jls_da2d1810c9324258))) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                     fi
                     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                        (( jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9b975e8148b1f3cd)), jr_strOfBool(jm_isFile_0(l_file))), this, jr_str(jr_lit(jls_da2d1810c9324258))) ))
+                        (( jm_putF_3__hSOS__xString_0_String(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9b975e8148b1f3cd)), jr_strOfBool(jm_isFile_0(l_file))), this, jr_str(jr_lit(jls_da2d1810c9324258))) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                     fi
                     if (( jt(jm_isFile_0(l_file)) )); then
-                        (( l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file) ))
+                        (( l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
@@ -360,21 +360,21 @@ BasicTransformer__m_setTemplateAsInputStream_0() {
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        (( l_outputStream = jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384)) ))
+                        (( l_outputStream = jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                            (( jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7574fd998cc28f6f)), jm_toString_0(l_outputStream)), this, jr_str(jr_lit(jls_b5fedc6b08efed93))) ))
+                            (( jm_putF_3__hSOS__xString_0_String(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7574fd998cc28f6f)), jm_toString_0(l_outputStream)), this, jr_str(jr_lit(jls_b5fedc6b08efed93))) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
                         fi
-                        (( jm_setInputStream_1__hO(this, ByteArrayInputStream__new_1(jm_toByteArray_0(l_outputStream))) ))
+                        (( jm_setInputStream_1__hO__xInputStream(this, ByteArrayInputStream__new_1(jm_toByteArray_0(l_outputStream))) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        (( jm_setURIResolver_1__hO(this, BasicUriResolver__new_1(jgetf_UNCRYPTED_EXTENSION(l_transformInfoTemplateData))) ))
+                        (( jm_setURIResolver_1__hO__xURIResolver(this, BasicUriResolver__new_1(jgetf_UNCRYPTED_EXTENSION(l_transformInfoTemplateData))) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
@@ -403,7 +403,7 @@ BasicTransformer__m_setTemplateAsInputStream_0() {
                     break
                 fi
                 if (( jt(jm_isFile_0(l_file)) )); then
-                    (( jm_setEncryptedTemplateFileAsInputStream_1__hO(this, l_file) ))
+                    (( jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile(this, l_file) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -426,7 +426,7 @@ BasicTransformer__m_setTemplateAsInputStream_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicTransformer__uget_logUtil(this), jr_str(jr_lit(jls_b2ae8abc1381b00f)), this, jr_str(jr_lit(jls_da2d1810c9324258)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicTransformer__uget_logUtil(this), jr_str(jr_lit(jls_b2ae8abc1381b00f)), this, jr_str(jr_lit(jls_da2d1810c9324258)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -436,18 +436,18 @@ BasicTransformer__m_setTemplateAsInputStream_0() {
             (( 0 )); return
         fi
     fi
-    (( jsave_N75535 = jexc ))
+    (( jsave_N75672 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(BasicTransformer__uget_streamUtil(this), l_outputStream) ))
+    (( jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_close_1__hO(BasicTransformer__uget_streamUtil(this), l_inputStream) ))
+    (( jm_close_1__hO__xAbFileInputStream(BasicTransformer__uget_streamUtil(this), l_inputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N75535 ))
+        (( jexc = jsave_N75672 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

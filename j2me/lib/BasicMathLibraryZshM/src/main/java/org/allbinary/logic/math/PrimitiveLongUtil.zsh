@@ -57,7 +57,7 @@ PrimitiveLongUtil__s_createPowerOfTen_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str(jr_lit(jls_5562642738f2d11f)))) ))
+        (( jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str(jr_lit(jls_5562642738f2d11f)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

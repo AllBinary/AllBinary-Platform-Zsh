@@ -221,7 +221,7 @@ ProfileActionScriptItem__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5d91f11b4810c55f)), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5d91f11b4810c55f)), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -253,7 +253,7 @@ ProfileActionScriptItem__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5d91f11b4810c55f)), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5d91f11b4810c55f)), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -275,7 +275,7 @@ functions -M ProfileActionScriptItem__new_1 1 1
 ProfileActionScriptItem__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_jMenuItemEdit=0 l_jMenuItemDelete=0
-    (( jm_setJPopupMenu_1__hO(this, JPopupMenu__new_0()) ))
+    (( jm_setJPopupMenu_1__hO__xJPopupMenu(this, JPopupMenu__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -295,18 +295,18 @@ ProfileActionScriptItem__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(jm_getJPopupMenu_0(this), l_jMenuItemEdit) ))
+    (( jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this), l_jMenuItemEdit) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(jm_getJPopupMenu_0(this), l_jMenuItemDelete) ))
+    (( jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this), l_jMenuItemDelete) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M ProfileActionScriptItem__m_init_0 1 1
-ProfileActionScriptItem__m_process_1__pO() {
+ProfileActionScriptItem__m_process_1__pO__xLong() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
     (( l_frame = p_frame ))
@@ -316,7 +316,7 @@ ProfileActionScriptItem__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ProfileActionScriptItem__m_process_1__pO 2 2
+functions -M ProfileActionScriptItem__m_process_1__pO__xLong 2 2
 ProfileActionScriptItem__m_getJPopupMenu_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ProfileActionScriptItem__uget_jPopupMenu(this) )); return
@@ -332,7 +332,7 @@ ProfileActionScriptItem__m_showDialog_0() {
     (( 0 )); return
 }
 functions -M ProfileActionScriptItem__m_showDialog_0 1 1
-ProfileActionScriptItem__m_actionPerformed_1__pO() {
+ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_actionEvent=${2/#$jMIN/$jMINX}
     local -i l_actionEvent=0
     (( l_actionEvent = p_actionEvent ))
@@ -344,15 +344,15 @@ ProfileActionScriptItem__m_actionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ProfileActionScriptItem__m_actionPerformed_1__pO 2 2
-ProfileActionScriptItem__m_setJPopupMenu_1__pO() {
+functions -M ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent 2 2
+ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu() {
     local -i this=${1/#$jMIN/$jMINX} p_jPopupMenu=${2/#$jMIN/$jMINX}
     local -i l_jPopupMenu=0
     (( l_jPopupMenu = p_jPopupMenu ))
     (( ProfileActionScriptItem__uset_jPopupMenu(this, l_jPopupMenu) ))
     (( 0 )); return
 }
-functions -M ProfileActionScriptItem__m_setJPopupMenu_1__pO 2 2
+functions -M ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_f525d889371896f4=(69 100 105 116)
 typeset -ga jls_c4e50c49ffe8a0da=(68 101 108 101 116 101)

@@ -102,7 +102,7 @@ BasicAI__new_2() {
     (( this )); return
 }
 functions -M BasicAI__new_2 2 2
-BasicAI__m_processAI_1__pO() {
+BasicAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -112,13 +112,13 @@ BasicAI__m_processAI_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicAI__m_processAI_1__pO 2 2
+functions -M BasicAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 BasicAI__m_processKeyAI_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
     if (( jt(jb((l_key != ((-1))))) )); then
-        (( jm_add_1__hU(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this), this, l_key)) ))
+        (( jm_add_1__hU(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI__x0_int(BasicAI__uget_gameKeyEventFactory(this), this, l_key)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

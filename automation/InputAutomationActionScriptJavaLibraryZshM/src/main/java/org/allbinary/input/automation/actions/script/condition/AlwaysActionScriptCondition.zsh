@@ -51,14 +51,14 @@ AlwaysActionScriptCondition__initFields() {
 functions -M AlwaysActionScriptCondition__initFields 1 1
 AlwaysActionScriptCondition__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N70228=0 l_childNode=0 l_booleanString=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N71526=0 l_childNode=0 l_booleanString=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptCondition__init_2(this, AlwaysActionScriptCondition__sget_NAME(), l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( AlwaysActionScriptCondition__initFields(this) ))
-    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU(AlwaysActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
+    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU__xString_0(AlwaysActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -68,12 +68,12 @@ AlwaysActionScriptCondition__init_1() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N70228 = 1 ))
+        (( jfirst_N71526 = 1 ))
         while true; do
-            if (( (!jfirst_N70228) )); then
+            if (( (!jfirst_N71526) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70228 = 0 ))
+            (( jfirst_N71526 = 0 ))
             if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
                 break
             fi
@@ -82,7 +82,7 @@ AlwaysActionScriptCondition__init_1() {
                 break
             fi
             if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), AlwaysActionScriptConditionData__sget_IS_ON()) == 0))) )); then
-                (( l_booleanString = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_booleanString = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -193,7 +193,7 @@ AlwaysActionScriptCondition__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(AlwaysActionScriptCondition__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
+    (( jm_putF_3__hSOS__xString_0_String(AlwaysActionScriptCondition__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -201,36 +201,36 @@ AlwaysActionScriptCondition__m_toHashMap_0() {
     (( 0 )); return
 }
 functions -M AlwaysActionScriptCondition__m_toHashMap_0 1 1
-AlwaysActionScriptCondition__m_toXmlNode_1__pO() {
+AlwaysActionScriptCondition__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
     (( l_document = p_document ))
-    (( l_node = BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this, l_document) ))
+    (( l_node = BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this, l_document) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, AlwaysActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this))) ))
+    (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_0(l_document, AlwaysActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M AlwaysActionScriptCondition__m_toXmlNode_1__pO 2 2
-AlwaysActionScriptCondition__m_shouldProcess_1__pO() {
+functions -M AlwaysActionScriptCondition__m_toXmlNode_1__pO__xDocument 2 2
+AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
     (( l_frame = p_frame ))
     if (( jt(jm_isIsOn_0(this)) )); then
-        (( BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this, l_frame) )); return
+        (( BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong(this, l_frame) )); return
     fi
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AlwaysActionScriptCondition__m_shouldProcess_1__pO 2 2
+functions -M AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong 2 2
 AlwaysActionScriptCondition__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS(AlwaysActionScriptCondition__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b8ac2cde809e9d59)), jr_strOfBool(jm_isIsOn_0(this))), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
+    (( jm_putF_3__hSOS__xString_0_String(AlwaysActionScriptCondition__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b8ac2cde809e9d59)), jr_strOfBool(jm_isIsOn_0(this))), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

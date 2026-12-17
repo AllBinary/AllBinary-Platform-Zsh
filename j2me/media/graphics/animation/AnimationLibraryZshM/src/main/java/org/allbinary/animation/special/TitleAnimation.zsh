@@ -142,13 +142,13 @@ TitleAnimation__m_isComplete_0() {
     (( 0 )); return
 }
 functions -M TitleAnimation__m_isComplete_0 1 1
-TitleAnimation__m_setSequence_1__pA() {
+TitleAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
     local -i l_sequence=0
     (( l_sequence = p_sequence ))
     (( 0 )); return
 }
-functions -M TitleAnimation__m_setSequence_1__pA 2 2
+functions -M TitleAnimation__m_setSequence_1__pA__xintA 2 2
 TitleAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PrimitiveIntUtil__s_getArrayInstance_0() )); return
@@ -243,7 +243,7 @@ TitleAnimation__m_previousFrame_0() {
     (( 0 )); return
 }
 functions -M TitleAnimation__m_previousFrame_0 1 1
-TitleAnimation__m_paintFrameXY_4__pOIII() {
+TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_frame=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_frame=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -254,14 +254,14 @@ TitleAnimation__m_paintFrameXY_4__pOIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOII(this, l_graphics, l_x, l_y) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TitleAnimation__m_paintFrameXY_4__pOIII 5 5
-TitleAnimation__m_paintXY_3__pOII() {
+functions -M TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int 5 5
+TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_ax=${3/#$jMIN/$jMINX} p_ay=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_ax=0 l_ay=0 l_x=0 l_deltaX=0 l_deltaY=0 l_index=0 jfirst_N72338=0
     (( l_graphics = p_graphics ))
@@ -295,12 +295,12 @@ TitleAnimation__m_paintXY_3__pOII() {
             break
         fi
         if (( jt(jb((jr_aget(TitleAnimation__uget_basicColorArray(this), l_index) != TitleAnimation__uget_CLEAR_COLOR(this)))) )); then
-            (( jm_setBasicColorP_2__hOO(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index)) ))
+            (( jm_setBasicColorP_2__hOO__xGraphics_0(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( jm_paintXY_3__hOII(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY) ))
+        (( jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -310,5 +310,5 @@ TitleAnimation__m_paintXY_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M TitleAnimation__m_paintXY_3__pOII 4 4
+functions -M TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

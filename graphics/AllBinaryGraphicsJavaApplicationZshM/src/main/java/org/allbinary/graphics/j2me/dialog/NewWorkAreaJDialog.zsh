@@ -66,7 +66,7 @@ NewWorkAreaJDialog__init_4() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addActionListener_1__hO(l_submitButton, NewWorkAreaJDialog_1__new_1(this)) ))
+        (( jm_addActionListener_1__hO__xActionListener(l_submitButton, NewWorkAreaJDialog_1__new_1(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -74,19 +74,19 @@ NewWorkAreaJDialog__init_4() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setLayout_1__hO(jm_getContentPane_0(this), GridLayout__new_2(5, 2)) ))
+        (( jm_setLayout_1__hO__xGridLayout(jm_getContentPane_0(this), GridLayout__new_2(5, 2)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit(jls_8e61fe090df5fb3c)))) ))
+        (( jm_add_1__hO__xJLabel(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit(jls_8e61fe090df5fb3c)))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit(jls_4fd2605ab4febfae)))) ))
+        (( jm_add_1__hO__xJLabel(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit(jls_4fd2605ab4febfae)))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit(jls_d9aceb7d02a14b61)))) ))
+        (( jm_add_1__hO__xJLabel(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit(jls_d9aceb7d02a14b61)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -94,7 +94,7 @@ NewWorkAreaJDialog__init_4() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit(jls_48e1207d20ba9317)))) ))
+        (( jm_add_1__hO__xJLabel(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit(jls_48e1207d20ba9317)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -102,7 +102,7 @@ NewWorkAreaJDialog__init_4() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit(jls_dd5a19c51bdd02fd)))) ))
+        (( jm_add_1__hO__xJLabel(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit(jls_dd5a19c51bdd02fd)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -110,7 +110,7 @@ NewWorkAreaJDialog__init_4() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(jm_getContentPane_0(this), l_submitButton) ))
+        (( jm_add_1__hO__xJButton(jm_getContentPane_0(this), l_submitButton) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -172,11 +172,11 @@ NewWorkAreaJDialog__m_disposeNewDialog_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setLayout_1__hO(l_workAreaJPanel, GridLayout__new_2(1, 1)) ))
+        (( jm_setLayout_1__hO__xGridLayout(l_workAreaJPanel, GridLayout__new_2(1, 1)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(NewWorkAreaJDialog__uget_parent(this), l_workAreaJPanel) ))
+        (( jm_add_1__hO__xWorkAreaJPanelInterface(NewWorkAreaJDialog__uget_parent(this), l_workAreaJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -202,7 +202,7 @@ NewWorkAreaJDialog__m_disposeNewDialog_0() {
 functions -M NewWorkAreaJDialog__m_disposeNewDialog_0 1 1
 NewWorkAreaJDialog__m_initComponents_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( NewWorkAreaJDialog__u_addWindowListener_1__hO(this, NewWorkAreaJDialog_2__new_1(this)) ))
+    (( NewWorkAreaJDialog__u_addWindowListener_1__hO__xWindowAdapter(this, NewWorkAreaJDialog_2__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -213,7 +213,7 @@ NewWorkAreaJDialog__m_initComponents_0() {
     (( 0 )); return
 }
 functions -M NewWorkAreaJDialog__m_initComponents_0 1 1
-NewWorkAreaJDialog__m_closeDialog_1__pO() {
+NewWorkAreaJDialog__m_closeDialog_1__pO__xAwtWindowEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -227,7 +227,7 @@ NewWorkAreaJDialog__m_closeDialog_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NewWorkAreaJDialog__m_closeDialog_1__pO 2 2
+functions -M NewWorkAreaJDialog__m_closeDialog_1__pO__xAwtWindowEvent 2 2
 NewWorkAreaJDialog__s_main_1__pA() {
     local -i p_args=${1/#$jMIN/$jMINX}
     local -i l_args=0 l_e=0
@@ -278,7 +278,7 @@ NewWorkAreaJDialog_1__new_1() {
     (( this )); return
 }
 functions -M NewWorkAreaJDialog_1__new_1 1 1
-NewWorkAreaJDialog_1__m_actionPerformed_1__pO() {
+NewWorkAreaJDialog_1__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_e=0
     (( l_evt = p_evt ))
@@ -298,7 +298,7 @@ NewWorkAreaJDialog_1__m_actionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NewWorkAreaJDialog_1__m_actionPerformed_1__pO 2 2
+functions -M NewWorkAreaJDialog_1__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass NewWorkAreaJDialog_2 extends WindowAdapter
 # jfield NewWorkAreaJDialog_2 jouter
 # jouter NewWorkAreaJDialog_2 NewWorkAreaJDialog
@@ -327,17 +327,17 @@ NewWorkAreaJDialog_2__new_1() {
     (( this )); return
 }
 functions -M NewWorkAreaJDialog_2__new_1 1 1
-NewWorkAreaJDialog_2__m_windowClosing_1__pO() {
+NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( NewWorkAreaJDialog_2__u_closeDialog_1__hU(this, l_evt) ))
+    (( NewWorkAreaJDialog_2__u_closeDialog_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M NewWorkAreaJDialog_2__m_windowClosing_1__pO 2 2
+functions -M NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_7459b7f2198c9982=(49 50)
 typeset -ga jls_a36a293235e44e22=(79 107)

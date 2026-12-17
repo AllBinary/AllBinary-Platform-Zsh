@@ -76,7 +76,7 @@ TransformInfoObjectFactory__new_0() {
     (( this )); return
 }
 functions -M TransformInfoObjectFactory__new_0 0 0
-TransformInfoObjectFactory__m_getInstance_2__pOO() {
+TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_commonStrings=0 l_params=0 l_classes=0 l_anyType=0 l_stringBuffer=0 l_e=0 l_error=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -87,7 +87,7 @@ TransformInfoObjectFactory__m_getInstance_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(TransformInfoObjectFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6a2594fd2c79e580)), jm_getName_0(l_transformInfoInterface)), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+            (( jm_putF_3__hSOS__xString_0_String(TransformInfoObjectFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6a2594fd2c79e580)), jm_getName_0(l_transformInfoInterface)), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -108,7 +108,7 @@ TransformInfoObjectFactory__m_getInstance_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_anyType = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params) ))
+        (( l_anyType = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -163,7 +163,7 @@ TransformInfoObjectFactory__m_getInstance_2__pOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(TransformInfoObjectFactory__uget_logUtil(this), l_error, this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TransformInfoObjectFactory__uget_logUtil(this), l_error, this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -187,7 +187,7 @@ TransformInfoObjectFactory__m_getInstance_2__pOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(TransformInfoObjectFactory__uget_logUtil(this), l_error, this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TransformInfoObjectFactory__uget_logUtil(this), l_error, this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -202,7 +202,7 @@ TransformInfoObjectFactory__m_getInstance_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M TransformInfoObjectFactory__m_getInstance_2__pOO 3 3
+functions -M TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_6a2594fd2c79e580=(67 114 101 97 116 105 110 103 32 86 105 101 119 58 32)
 typeset -ga jls_08d31f9eeb86d56d=(84 114 97 110 115 102 111 114 109 73 110 102 111 73 110 116 101 114 102 97 99 101)

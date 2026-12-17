@@ -76,7 +76,7 @@ HardwareFactory__new_0() {
     (( this )); return
 }
 functions -M HardwareFactory__new_0 0 0
-HardwareFactory__m_getInstance_1__pO() {
+HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_os=${2/#$jMIN/$jMINX}
     local -i l_os=0 l_e=0
     (( l_os = p_os ))
@@ -97,5 +97,5 @@ HardwareFactory__m_getInstance_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HardwareFactory__m_getInstance_1__pO 2 2
+functions -M HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface 2 2
 

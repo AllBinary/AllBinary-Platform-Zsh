@@ -61,7 +61,7 @@ LimitCommandsVisitor__new_0() {
     (( this )); return
 }
 functions -M LimitCommandsVisitor__new_0 0 0
-LimitCommandsVisitor__m_visit_1__pO() {
+LimitCommandsVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0 l_command=0 l_booleanFactory=0
     (( l_anyType = p_anyType ))
@@ -77,5 +77,5 @@ LimitCommandsVisitor__m_visit_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M LimitCommandsVisitor__m_visit_1__pO 2 2
+functions -M LimitCommandsVisitor__m_visit_1__pO__xAny 2 2
 

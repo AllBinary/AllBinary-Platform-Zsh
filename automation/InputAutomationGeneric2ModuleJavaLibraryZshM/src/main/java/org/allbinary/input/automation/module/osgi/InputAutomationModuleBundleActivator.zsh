@@ -73,7 +73,7 @@ InputAutomationModuleBundleActivator__m_init_0() {
     (( 0 )); return
 }
 functions -M InputAutomationModuleBundleActivator__m_init_0 1 1
-InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO() {
+InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
     local -i l_context=0 l_serviceReference=0 l_inputAutomationConfigurationModuleChangeListener=0
     (( l_context = p_context ))
@@ -82,7 +82,7 @@ InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleCha
         (( 0 )); return
     fi
     if (( jt(jb((l_serviceReference != 0))) )); then
-        (( l_inputAutomationConfigurationModuleChangeListener = jm_getService_1__hO(l_context, l_serviceReference) ))
+        (( l_inputAutomationConfigurationModuleChangeListener = jm_getService_1__hO__xServiceReference(l_context, l_serviceReference) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -94,7 +94,7 @@ InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleCha
         fi
         (( l_inputAutomationConfigurationModuleChangeListener )); return
     else
-        (( jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ac14788457979a8a)), jm_getName_0(jr_str(jr_lit(jls_1b3f3ee11f1066eb)))), this, jr_str(jr_lit(jls_50cd1bddc3a704b6))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleBundleActivator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ac14788457979a8a)), jm_getName_0(jr_str(jr_lit(jls_1b3f3ee11f1066eb)))), this, jr_str(jr_lit(jls_50cd1bddc3a704b6))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -102,17 +102,17 @@ InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleCha
     fi
     (( 0 )); return
 }
-functions -M InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO 2 2
-InputAutomationModuleBundleActivator__m_addModules_1__pO() {
+functions -M InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO__xBundleContext 2 2
+InputAutomationModuleBundleActivator__m_addModules_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
     local -i l_context=0 l_inputAutomationConfigurationModuleChangeListener=0 l_index=0 jfirst_N68921=0 l_inputAutomationConfigurationModuleChangeEvent=0 l_e=0
     (( l_context = p_context ))
     while true; do
-        (( jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_50cd1bddc3a704b6))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_50cd1bddc3a704b6))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_inputAutomationConfigurationModuleChangeListener = jm_getInputAutomationConfigurationModuleChangeListener_1__hO(this, l_context) ))
+        (( l_inputAutomationConfigurationModuleChangeListener = jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext(this, l_context) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -131,7 +131,7 @@ InputAutomationModuleBundleActivator__m_addModules_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_onAdd_1__hO(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent) ))
+                (( jm_onAdd_1__hO__xInputAutomationConfigurationModuleChangeEvent(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -145,7 +145,7 @@ InputAutomationModuleBundleActivator__m_addModules_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationModuleBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_50cd1bddc3a704b6))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleBundleActivator__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationModuleBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_50cd1bddc3a704b6))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -155,28 +155,28 @@ InputAutomationModuleBundleActivator__m_addModules_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationModuleBundleActivator__m_addModules_1__pO 2 2
-InputAutomationModuleBundleActivator__m_registerAsService_1__pO() {
+functions -M InputAutomationModuleBundleActivator__m_addModules_1__pO__xBundleContext 2 2
+InputAutomationModuleBundleActivator__m_registerAsService_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_bundleContext=${2/#$jMIN/$jMINX}
     local -i l_bundleContext=0
     (( l_bundleContext = p_bundleContext ))
-    (( OSGIActivatorUtil__s_registerAsService_3__hOOS(l_bundleContext, InputAutomationModuleBundleActivator__u_getServiceFactory_0(this), jm_getName_0(jr_str(jr_lit(jls_19a3e0313bafdc4f)))) ))
+    (( OSGIActivatorUtil__s_registerAsService_3__hOOS__xBundleContext_0_String(l_bundleContext, InputAutomationModuleBundleActivator__u_getServiceFactory_0(this), jm_getName_0(jr_str(jr_lit(jls_19a3e0313bafdc4f)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationModuleBundleActivator__m_registerAsService_1__pO 2 2
-InputAutomationModuleBundleActivator__m_removeModules_1__pO() {
+functions -M InputAutomationModuleBundleActivator__m_registerAsService_1__pO__xBundleContext 2 2
+InputAutomationModuleBundleActivator__m_removeModules_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
     local -i l_context=0 l_inputAutomationConfigurationModuleChangeListener=0 l_index=0 jfirst_N69488=0 l_inputAutomationConfigurationModuleChangeEvent=0 l_e=0
     (( l_context = p_context ))
     while true; do
-        (( jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e05b0ca995c9f522))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e05b0ca995c9f522))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_inputAutomationConfigurationModuleChangeListener = jm_getInputAutomationConfigurationModuleChangeListener_1__hO(this, l_context) ))
+        (( l_inputAutomationConfigurationModuleChangeListener = jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext(this, l_context) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -195,7 +195,7 @@ InputAutomationModuleBundleActivator__m_removeModules_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_onRemove_1__hO(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent) ))
+                (( jm_onRemove_1__hO__xInputAutomationConfigurationModuleChangeEvent(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -209,7 +209,7 @@ InputAutomationModuleBundleActivator__m_removeModules_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationModuleBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e05b0ca995c9f522))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleBundleActivator__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationModuleBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e05b0ca995c9f522))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -219,69 +219,69 @@ InputAutomationModuleBundleActivator__m_removeModules_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationModuleBundleActivator__m_removeModules_1__pO 2 2
-InputAutomationModuleBundleActivator__m_start_1__pO() {
+functions -M InputAutomationModuleBundleActivator__m_removeModules_1__pO__xBundleContext 2 2
+InputAutomationModuleBundleActivator__m_start_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
     local -i l_context=0
     (( l_context = p_context ))
-    (( jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this)), this, jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this)), this, jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addModules_1__hO(this, l_context) ))
+    (( jm_addModules_1__hO__xBundleContext(this, l_context) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_registerAsService_1__hO(this, l_context) ))
+    (( jm_registerAsService_1__hO__xBundleContext(this, l_context) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationModuleBundleActivator__m_start_1__pO 2 2
-InputAutomationModuleBundleActivator__m_stop_1__pO() {
+functions -M InputAutomationModuleBundleActivator__m_start_1__pO__xBundleContext 2 2
+InputAutomationModuleBundleActivator__m_stop_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
     local -i l_context=0
     (( l_context = p_context ))
-    (( jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b907083bd5ad1fd2))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b907083bd5ad1fd2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_removeModules_1__hO(this, l_context) ))
+    (( jm_removeModules_1__hO__xBundleContext(this, l_context) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationModuleBundleActivator__m_stop_1__pO 2 2
+functions -M InputAutomationModuleBundleActivator__m_stop_1__pO__xBundleContext 2 2
 InputAutomationModuleBundleActivator__m_getInputAutomationModuleInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( InputAutomationModuleBundleActivator__uget_inputAutomationModuleInterface(this) )); return
     (( 0 )); return
 }
 functions -M InputAutomationModuleBundleActivator__m_getInputAutomationModuleInterface_0 1 1
-InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA() {
+InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA__xInputAutomationModuleFactoryInterfaceA() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationModuleInterface=${2/#$jMIN/$jMINX}
     local -i l_inputAutomationModuleInterface=0
     (( l_inputAutomationModuleInterface = p_inputAutomationModuleInterface ))
     (( InputAutomationModuleBundleActivator__uset_inputAutomationModuleInterface(this, l_inputAutomationModuleInterface) ))
     (( 0 )); return
 }
-functions -M InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA 2 2
+functions -M InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA__xInputAutomationModuleFactoryInterfaceA 2 2
 InputAutomationModuleBundleActivator__m_getServiceFactory_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( InputAutomationModuleBundleActivator__uget_serviceFactory(this) )); return
     (( 0 )); return
 }
 functions -M InputAutomationModuleBundleActivator__m_getServiceFactory_0 1 1
-InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO() {
+InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO__xServiceFactory() {
     local -i this=${1/#$jMIN/$jMINX} p_serviceObject=${2/#$jMIN/$jMINX}
     local -i l_serviceObject=0
     (( l_serviceObject = p_serviceObject ))
     (( InputAutomationModuleBundleActivator__uset_serviceFactory(this, l_serviceObject) ))
     (( 0 )); return
 }
-functions -M InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO 2 2
+functions -M InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO__xServiceFactory 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_1b3f3ee11f1066eb=(73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 67 111 110 102 105 103 117 114 97 116 105 111 110 77 111 100 117 108 101 67 104 97 110 103 101 76 105 115 116 101 110 101 114)
 typeset -ga jls_34634decd1a9b62e=(78 111 32 83 101 114 118 105 99 101 32 70 111 114 32 83 101 114 118 105 99 101 82 101 102 101 114 101 110 99 101)

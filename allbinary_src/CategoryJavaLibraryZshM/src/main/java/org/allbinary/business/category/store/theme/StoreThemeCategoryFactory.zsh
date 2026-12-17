@@ -49,7 +49,7 @@ StoreThemeCategoryFactory__init_1() {
     fi
     (( StoreThemeCategoryFactory__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_START(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_eb3fb5d6b5477731))) ))
+        (( jm_putF_3__hSOS__xString_0_String(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_START(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_eb3fb5d6b5477731))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -85,7 +85,7 @@ StoreThemeCategoryFactory__m_getRootInstance_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6a5961e63a825dc5)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6a5961e63a825dc5)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -98,12 +98,12 @@ StoreThemeCategoryFactory__m_getRootInstance_0() {
     (( 0 )); return
 }
 functions -M StoreThemeCategoryFactory__m_getRootInstance_0 1 1
-StoreThemeCategoryFactory__m_getRootInstance_1__pO() {
+StoreThemeCategoryFactory__m_getRootInstance_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryAbPath=${2/#$jMIN/$jMINX}
     local -i l_categoryAbPath=0 l_level=0 l_categoryPropertiesFactoryInterface=0 l_e=0
     (( l_categoryAbPath = p_categoryAbPath ))
     while true; do
-        (( l_level = CategoryUtil__s_getPathLevel_1__hO(l_categoryAbPath) ))
+        (( l_level = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryAbPath) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -118,7 +118,7 @@ StoreThemeCategoryFactory__m_getRootInstance_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_18db91c9a3015aad)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_18db91c9a3015aad)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -130,8 +130,8 @@ StoreThemeCategoryFactory__m_getRootInstance_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M StoreThemeCategoryFactory__m_getRootInstance_1__pO 2 2
-StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO() {
+functions -M StoreThemeCategoryFactory__m_getRootInstance_1__pO__xAbPath 2 2
+StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
     local -i l_node=0 l_categoryPropertiesFactoryInterface=0 l_categoryPath=0 l_level=0 l_e=0
     (( l_node = p_node ))
@@ -140,11 +140,11 @@ StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_categoryPath = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
+        (( l_categoryPath = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_level = CategoryUtil__s_getPathLevel_1__hO(l_categoryPath) ))
+        (( l_level = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -155,7 +155,7 @@ StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_792bfa640fe11b99)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_792bfa640fe11b99)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -167,7 +167,7 @@ StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO 2 2
+functions -M StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode 2 2
 StoreThemeCategoryFactory__m_getInstance_2__pSI() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryPath=${2/#$jMIN/$jMINX} p_level=${3/#$jMIN/$jMINX}
     local -i l_categoryPath=0 l_level=0 l_categoryPropertiesFactoryInterface=0 l_e=0
@@ -185,7 +185,7 @@ StoreThemeCategoryFactory__m_getInstance_2__pSI() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_88d3573b647a24f3)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_88d3573b647a24f3)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -198,7 +198,7 @@ StoreThemeCategoryFactory__m_getInstance_2__pSI() {
     (( 0 )); return
 }
 functions -M StoreThemeCategoryFactory__m_getInstance_2__pSI 3 3
-StoreThemeCategoryFactory__m_getInstance_3__pOOS() {
+StoreThemeCategoryFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String() {
     local -i this=${1/#$jMIN/$jMINX} p_rootCategoryInterface=${2/#$jMIN/$jMINX} p_parentCategoryInterface=${3/#$jMIN/$jMINX} p_categoryPath=${4/#$jMIN/$jMINX}
     local -i l_rootCategoryInterface=0 l_parentCategoryInterface=0 l_categoryPath=0 l_categoryPropertiesFactoryInterface=0 l_e=0
     (( l_rootCategoryInterface = p_rootCategoryInterface ))
@@ -216,7 +216,7 @@ StoreThemeCategoryFactory__m_getInstance_3__pOOS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9afddf4e586a3b1b)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9afddf4e586a3b1b)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -228,8 +228,8 @@ StoreThemeCategoryFactory__m_getInstance_3__pOOS() {
     fi
     (( 0 )); return
 }
-functions -M StoreThemeCategoryFactory__m_getInstance_3__pOOS 4 4
-StoreThemeCategoryFactory__m_getInstance_2__pOI() {
+functions -M StoreThemeCategoryFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String 4 4
+StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX} p_level=${3/#$jMIN/$jMINX}
     local -i l_node=0 l_level=0 l_categoryPropertiesFactoryInterface=0 l_e=0
     (( l_node = p_node ))
@@ -246,7 +246,7 @@ StoreThemeCategoryFactory__m_getInstance_2__pOI() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4de9d0474640deef)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4de9d0474640deef)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -258,8 +258,8 @@ StoreThemeCategoryFactory__m_getInstance_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M StoreThemeCategoryFactory__m_getInstance_2__pOI 3 3
-StoreThemeCategoryFactory__m_getInstance_3__pOOO() {
+functions -M StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int 3 3
+StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node() {
     local -i this=${1/#$jMIN/$jMINX} p_rootCategoryInterface=${2/#$jMIN/$jMINX} p_parentCategoryInterface=${3/#$jMIN/$jMINX} p_node=${4/#$jMIN/$jMINX}
     local -i l_rootCategoryInterface=0 l_parentCategoryInterface=0 l_node=0 l_categoryPropertiesFactoryInterface=0 l_e=0
     (( l_rootCategoryInterface = p_rootCategoryInterface ))
@@ -277,7 +277,7 @@ StoreThemeCategoryFactory__m_getInstance_3__pOOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d49eb6a03f9c7925)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d49eb6a03f9c7925)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -289,8 +289,8 @@ StoreThemeCategoryFactory__m_getInstance_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M StoreThemeCategoryFactory__m_getInstance_3__pOOO 4 4
-StoreThemeCategoryFactory__m_getInstance_2__pOI() {
+functions -M StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node 4 4
+StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryPropertiesHashMap=${2/#$jMIN/$jMINX} p_level=${3/#$jMIN/$jMINX}
     local -i l_categoryPropertiesHashMap=0 l_level=0 l_categoryPropertiesFactoryInterface=0 l_e=0
     (( l_categoryPropertiesHashMap = p_categoryPropertiesHashMap ))
@@ -307,7 +307,7 @@ StoreThemeCategoryFactory__m_getInstance_2__pOI() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b3129053d04de288)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b3129053d04de288)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -319,8 +319,8 @@ StoreThemeCategoryFactory__m_getInstance_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M StoreThemeCategoryFactory__m_getInstance_2__pOI 3 3
-StoreThemeCategoryFactory__m_getInstance_3__pOOO() {
+functions -M StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int 3 3
+StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_rootCategoryInterface=${2/#$jMIN/$jMINX} p_parentCategoryInterface=${3/#$jMIN/$jMINX} p_categoryPropertiesHashMap=${4/#$jMIN/$jMINX}
     local -i l_rootCategoryInterface=0 l_parentCategoryInterface=0 l_categoryPropertiesHashMap=0 l_categoryPropertiesFactoryInterface=0 l_e=0
     (( l_rootCategoryInterface = p_rootCategoryInterface ))
@@ -338,7 +338,7 @@ StoreThemeCategoryFactory__m_getInstance_3__pOOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_33bda21a06dc4263)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_33bda21a06dc4263)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -350,7 +350,7 @@ StoreThemeCategoryFactory__m_getInstance_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M StoreThemeCategoryFactory__m_getInstance_3__pOOO 4 4
+functions -M StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_eb3fb5d6b5477731=(83 116 111 114 101 67 97 116 101 103 111 114 121 70 97 99 116 111 114 121 40 84 114 97 110 115 102 111 114 109 73 110 102 111 73 110 116 101 114 102 97 99 101 32 116 114 97 110 115 102 111 114 109 73 110 102 111 73 110 116 101 114 102 97 99 101 41)
 typeset -ga jls_6a5961e63a825dc5=(103 101 116 82 111 111 116 73 110 115 116 97 110 99 101 40 41)

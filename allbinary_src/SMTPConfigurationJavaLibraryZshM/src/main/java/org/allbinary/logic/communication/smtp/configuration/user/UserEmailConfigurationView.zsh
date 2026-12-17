@@ -49,7 +49,7 @@ UserEmailConfigurationView__init_1() {
     fi
     (( UserEmailConfigurationView__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(UserEmailConfigurationView__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailConfigurationView__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailConfigurationView__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(UserEmailConfigurationView__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailConfigurationView__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailConfigurationView__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -62,7 +62,7 @@ UserEmailConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_userEmailEventsConfigurationNode = DomSearchHelper__s_getNodeNoThrow_2__hSO(UserEmailEventsConfigurationData__sget_NAME(), l_childNodeList) ))
+    (( l_userEmailEventsConfigurationNode = DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList(UserEmailEventsConfigurationData__sget_NAME(), l_childNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -120,7 +120,7 @@ UserEmailConfigurationView__m_getEmailConfigurationInterface_0() {
     (( 0 )); return
 }
 functions -M UserEmailConfigurationView__m_getEmailConfigurationInterface_0 1 1
-UserEmailConfigurationView__m_toXmlNode_1__pO() {
+UserEmailConfigurationView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_emailConfigurationMapping=0 l_hashMap=0 l_node=0 l_userEmailConfigurationInterface=0 l_userEmailEventsConfigurationInterface=0 l_userEmailEventsConfigurationView=0
     (( l_document = p_document ))
@@ -132,7 +132,7 @@ UserEmailConfigurationView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserEmailConfigurationData__sget_NAME(), l_hashMap) ))
+    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UserEmailConfigurationData__sget_NAME(), l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -148,12 +148,12 @@ UserEmailConfigurationView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailEventsConfigurationView, l_document)) ))
+    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailEventsConfigurationView, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M UserEmailConfigurationView__m_toXmlNode_1__pO 2 2
+functions -M UserEmailConfigurationView__m_toXmlNode_1__pO__xDocument 2 2
 

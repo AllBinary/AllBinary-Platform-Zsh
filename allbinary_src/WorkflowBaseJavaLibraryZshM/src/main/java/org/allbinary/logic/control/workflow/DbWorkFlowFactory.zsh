@@ -76,7 +76,7 @@ DbWorkFlowFactory__new_0() {
     (( this )); return
 }
 functions -M DbWorkFlowFactory__new_0 0 0
-DbWorkFlowFactory__m_getInstance_2__pOO() {
+DbWorkFlowFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_hashMap=${3/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_hashMap=0 l_className=0 l_params=0 l_classes=0 l_anyType=0 l_e=0 l_commonStrings=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -102,7 +102,7 @@ DbWorkFlowFactory__m_getInstance_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_anyType = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params) ))
+        (( l_anyType = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -117,7 +117,7 @@ DbWorkFlowFactory__m_getInstance_2__pOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(DbWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_b3129053d04de288)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DbWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_b3129053d04de288)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -134,7 +134,7 @@ DbWorkFlowFactory__m_getInstance_2__pOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(DbWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_b3129053d04de288)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DbWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_b3129053d04de288)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -149,7 +149,7 @@ DbWorkFlowFactory__m_getInstance_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M DbWorkFlowFactory__m_getInstance_2__pOO 3 3
+functions -M DbWorkFlowFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_HashMap 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_b3129053d04de288=(103 101 116 73 110 115 116 97 110 99 101 40 72 97 115 104 77 97 112 41)
 

@@ -73,12 +73,12 @@ NullParcelable__m_describeContents_0() {
     (( 0 )); return
 }
 functions -M NullParcelable__m_describeContents_0 1 1
-NullParcelable__m_writeToParcel_2__pOI() {
+NullParcelable__m_writeToParcel_2__pOI__xParcel_int() {
     local -i this=${1/#$jMIN/$jMINX} p_dest=${2/#$jMIN/$jMINX} p_flags=${3/#$jMIN/$jMINX}
     local -i l_dest=0 l_flags=0
     (( l_dest = p_dest ))
     (( l_flags = p_flags ))
     (( 0 )); return
 }
-functions -M NullParcelable__m_writeToParcel_2__pOI 3 3
+functions -M NullParcelable__m_writeToParcel_2__pOI__xParcel_int 3 3
 

@@ -71,7 +71,7 @@ VertexAttributePointerOpenGLProcessor__new_0() {
     (( this )); return
 }
 functions -M VertexAttributePointerOpenGLProcessor__new_0 0 0
-VertexAttributePointerOpenGLProcessor__m_process_2__pOO() {
+VertexAttributePointerOpenGLProcessor__m_process_2__pOO__xGL10_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_anyType=${3/#$jMIN/$jMINX}
     local -i l_gl=0 l_anyType=0
     (( l_gl = p_gl ))
@@ -82,5 +82,5 @@ VertexAttributePointerOpenGLProcessor__m_process_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M VertexAttributePointerOpenGLProcessor__m_process_2__pOO 3 3
+functions -M VertexAttributePointerOpenGLProcessor__m_process_2__pOO__xGL10_Any 3 3
 

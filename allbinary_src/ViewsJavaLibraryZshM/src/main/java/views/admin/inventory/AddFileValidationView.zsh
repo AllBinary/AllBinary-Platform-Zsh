@@ -129,7 +129,7 @@ AddFileValidationView__m_isValid_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(AddFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -142,7 +142,7 @@ AddFileValidationView__m_isValid_0() {
         fi
         if (( jt(jb((jm_isValid_0(l_basicItemValidation) == 0))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hUOS(AddFileValidationView__uget_logUtil(this), jm_validationInfo_0(l_basicItemValidation), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this))) ))
+                (( jm_putF_3__hUOS__x0_0_String(AddFileValidationView__uget_logUtil(this), jm_validationInfo_0(l_basicItemValidation), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -167,7 +167,7 @@ AddFileValidationView__m_isValid_0() {
         fi
         if (( jt(jnot(jm_isDirectory_0(l_categoryFile))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_def6d637392eba7b)), l_fullCategory), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(AddFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_def6d637392eba7b)), l_fullCategory), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -176,7 +176,7 @@ AddFileValidationView__m_isValid_0() {
         fi
         if (( jt(jb((jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), jm_getId_0(AddFileValidationView__uget_itemInterface(this))) != 0))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_c42c6117394f779a)), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_c42c6117394f779a)), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -187,7 +187,7 @@ AddFileValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject)) )); then
+        if (( jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject)) )); then
             (( l_fileItem = l_imageFileItemObject ))
             (( l_fileName = jm_getName_0(l_fileItem) ))
             if (( (jexc != 0) )); then
@@ -197,7 +197,7 @@ AddFileValidationView__m_isValid_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( HttpFileUploadUtil__s_log_1__hO(l_fileItem) ))
+            (( HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -212,7 +212,7 @@ AddFileValidationView__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_ba9b3206e42a927e)), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_ba9b3206e42a927e)), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -231,14 +231,14 @@ AddFileValidationView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M AddFileValidationView__m_toValidationInfoDoc_0 1 1
-AddFileValidationView__m_toValidationInfoNode_1__pO() {
+AddFileValidationView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AddFileValidationView__m_toValidationInfoNode_1__pO 2 2
+functions -M AddFileValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 AddFileValidationView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0 l_command=0 l_basicItemValidation=0 l_storeFrontInterface=0 l_fullCategory=0 l_categoryFile=0 l_e=0 l_anyType=0 l_fileItem=0 l_fileName=0 l_fileItemFieldName=0 l_size=0
@@ -277,7 +277,7 @@ AddFileValidationView__m_validationInfo_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a987c58cffda1a84)), l_fullCategory), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
+            (( jm_putF_3__hSOS__xString_0_String(AddFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a987c58cffda1a84)), l_fullCategory), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -313,7 +313,7 @@ AddFileValidationView__m_validationInfo_0() {
             (( l_e = jexc ))
             (( jexc = 0 ))
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_1cecf3d7c89b5b37)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
+                (( jm_putF_3__hSOS__xString_0_String(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_1cecf3d7c89b5b37)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -326,7 +326,7 @@ AddFileValidationView__m_validationInfo_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_anyType)) )); then
+        if (( jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_anyType)) )); then
             (( l_fileItem = l_anyType ))
             (( l_fileName = jm_getName_0(l_fileItem) ))
             if (( (jexc != 0) )); then
@@ -340,7 +340,7 @@ AddFileValidationView__m_validationInfo_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_validationInfo_4__hOSSL(this, l_stringBuffer, l_fileName, l_fileItemFieldName, l_size) ))
+            (( jm_validationInfo_4__hOSSL__xStringMaker_String_String_long(this, l_stringBuffer, l_fileName, l_fileItemFieldName, l_size) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -352,7 +352,7 @@ AddFileValidationView__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -417,7 +417,7 @@ AddFileValidationView__m_isValid_2__pSL() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(AddFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -450,7 +450,7 @@ AddFileValidationView__m_isValid_2__pSL() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(AddFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -461,7 +461,7 @@ AddFileValidationView__m_isValid_2__pSL() {
     (( 0 )); return
 }
 functions -M AddFileValidationView__m_isValid_2__pSL 3 3
-AddFileValidationView__m_validationInfo_4__pOSSL() {
+AddFileValidationView__m_validationInfo_4__pOSSL__xStringMaker_String_String_long() {
     local -i this=${1/#$jMIN/$jMINX} p_stringBuffer=${2/#$jMIN/$jMINX} p_fileName=${3/#$jMIN/$jMINX} p_fileItemFieldName=${4/#$jMIN/$jMINX} p_size=${5/#$jMIN/$jMINX}
     local -i l_stringBuffer=0 l_fileName=0 l_fileItemFieldName=0 l_size=0 l_fileData=0 l_pathData=0 l_extension=0 l_uploadMedia=0
     (( l_stringBuffer = p_stringBuffer ))
@@ -571,7 +571,7 @@ AddFileValidationView__m_validationInfo_4__pOSSL() {
     fi
     (( 0 )); return
 }
-functions -M AddFileValidationView__m_validationInfo_4__pOSSL 5 5
+functions -M AddFileValidationView__m_validationInfo_4__pOSSL__xStringMaker_String_String_long 5 5
 AddFileValidationView__m_getTransformInfoInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( InventoryItemView__m_getTransformInfoInterface_0(this) )); return

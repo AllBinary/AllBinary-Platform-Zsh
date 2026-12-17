@@ -56,7 +56,7 @@ TenderType__new_1() {
     (( this )); return
 }
 functions -M TenderType__new_1 1 1
-TenderType__m_isEqual_1__pO() {
+TenderType__m_isEqual_1__pO__xTenderType() {
     local -i this=${1/#$jMIN/$jMINX} p_tenderType=${2/#$jMIN/$jMINX}
     local -i l_tenderType=0
     (( l_tenderType = p_tenderType ))
@@ -67,7 +67,7 @@ TenderType__m_isEqual_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TenderType__m_isEqual_1__pO 2 2
+functions -M TenderType__m_isEqual_1__pO__xTenderType 2 2
 TenderType__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TenderType__uget_name(this) )); return

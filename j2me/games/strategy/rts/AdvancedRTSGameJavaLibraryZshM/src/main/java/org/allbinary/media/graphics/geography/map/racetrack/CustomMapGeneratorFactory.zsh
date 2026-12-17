@@ -50,12 +50,12 @@ CustomMapGeneratorFactory__new_0() {
     (( this )); return
 }
 functions -M CustomMapGeneratorFactory__new_0 0 0
-CustomMapGeneratorFactory__m_create_1__pO() {
+CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_raceTrackGeographicMap=${2/#$jMIN/$jMINX}
     local -i l_raceTrackGeographicMap=0
     (( l_raceTrackGeographicMap = p_raceTrackGeographicMap ))
     (( CustomMapGenerator__new_1(l_raceTrackGeographicMap) )); return
     (( 0 )); return
 }
-functions -M CustomMapGeneratorFactory__m_create_1__pO 2 2
+functions -M CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap 2 2
 

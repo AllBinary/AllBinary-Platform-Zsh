@@ -93,7 +93,7 @@ TechnologyRTSInterfaceImageItem__new_6() {
     (( this )); return
 }
 functions -M TechnologyRTSInterfaceImageItem__new_6 6 6
-TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO() {
+TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0 l_fontHeight=0 l_imageHeight=0 l_image=0
     (( l_graphics = p_graphics ))
@@ -133,7 +133,7 @@ TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO 2 2
+functions -M TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO__xGraphics 2 2
 TechnologyRTSInterfaceImageItem__m_getRtsInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TechnologyRTSInterfaceImageItem__uget_rtsInterface(this) )); return
@@ -153,17 +153,17 @@ TechnologyRTSInterfaceImageItem__m_update_0() {
     (( 0 )); return
 }
 functions -M TechnologyRTSInterfaceImageItem__m_update_0 1 1
-TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII() {
+TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_xa=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_process_1__hO(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y) ))
+    (( ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -176,7 +176,7 @@ TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawChars_6__hAIIIII(l_graphics, TechnologyRTSInterfaceImageItem__uget_costString(this), 0, TechnologyRTSInterfaceImageItem__uget_costLength(this), ji((l_x + TechnologyRTSInterfaceImageItem__uget_adjustedCostX(this))), ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostY(this))), 0) ))
+    (( jm_drawChars_6__hAIIIII__x0_int_int_int_int_int(l_graphics, TechnologyRTSInterfaceImageItem__uget_costString(this), 0, TechnologyRTSInterfaceImageItem__uget_costLength(this), ji((l_x + TechnologyRTSInterfaceImageItem__uget_adjustedCostX(this))), ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostY(this))), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -184,13 +184,13 @@ TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawChars_6__hAIIIII(l_graphics, TechnologyRTSInterfaceImageItem__uget_levelString(this), 0, TechnologyRTSInterfaceImageItem__uget_levelLength(this), ji((l_x + TechnologyRTSInterfaceImageItem__uget_adjustedLevelX(this))), ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedLevelY(this))), 0) ))
+    (( jm_drawChars_6__hAIIIII__x0_int_int_int_int_int(l_graphics, TechnologyRTSInterfaceImageItem__uget_levelString(this), 0, TechnologyRTSInterfaceImageItem__uget_levelLength(this), ji((l_x + TechnologyRTSInterfaceImageItem__uget_adjustedLevelX(this))), ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedLevelY(this))), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII 4 4
+functions -M TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII__xGraphics_int_int 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_4744d174badb9d9e=(76 101 118 101 108)
 typeset -ga jls_0ad0c9a28e2afaaf=(67 111 115 116)

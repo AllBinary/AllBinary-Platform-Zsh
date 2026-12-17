@@ -98,7 +98,7 @@ CompositeShaderUpdater__new_4() {
     (( this )); return
 }
 functions -M CompositeShaderUpdater__new_4 4 4
-CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI() {
+CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_eglConfig=${3/#$jMIN/$jMINX} p_programHandle=${4/#$jMIN/$jMINX}
     local -i l_gl=0 l_eglConfig=0 l_programHandle=0
     (( l_gl = p_gl ))
@@ -106,12 +106,12 @@ CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI() {
     (( l_programHandle = p_programHandle ))
     (( 0 )); return
 }
-functions -M CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI 4 4
-CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO() {
+functions -M CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int 4 4
+CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
     (( 0 )); return
 }
-functions -M CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO 2 2
+functions -M CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 2 2
 

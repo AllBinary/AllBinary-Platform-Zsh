@@ -68,7 +68,7 @@ AboutPaintableFactory__init_0() {
         (( 0 )); return
     fi
     (( l_DEVELOPERS = jr_arrayOfN(2, jr_str(jr_lit(jls_abe8ae2389e1b860)), jr_str(jr_lit(jls_e70c855a557ce186))) ))
-    (( AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS))) ))
+    (( AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA__xStringA_StringA(l_INFO, l_DEVELOPERS))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

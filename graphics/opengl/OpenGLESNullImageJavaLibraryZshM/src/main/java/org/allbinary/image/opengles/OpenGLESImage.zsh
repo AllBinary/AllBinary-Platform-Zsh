@@ -100,7 +100,7 @@ OpenGLESImage__init_3() {
         (( 0 )); return
     fi
     (( OpenGLESImage__initFields(this) ))
-    (( OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image)) ))
+    (( OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -120,7 +120,7 @@ OpenGLESImage__new_3() {
     (( this )); return
 }
 functions -M OpenGLESImage__new_3 3 3
-OpenGLESImage__m_set_1__pO() {
+OpenGLESImage__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
@@ -130,16 +130,16 @@ OpenGLESImage__m_set_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESImage__m_set_1__pO 2 2
-OpenGLESImage__m_initTexture_1__pO() {
+functions -M OpenGLESImage__m_set_1__pO__xGL 2 2
+OpenGLESImage__m_initTexture_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M OpenGLESImage__m_initTexture_1__pO 2 2
-OpenGLESImage__m_drawRegion_9__pOIDDDDIII() {
+functions -M OpenGLESImage__m_initTexture_1__pO__xGL10 2 2
+OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_viewHeight=${3/#$jMIN/$jMINX} p_x_src=${4/#$jMIN/$jMINX} p_y_src=${5/#$jMIN/$jMINX} p_width=${6/#$jMIN/$jMINX} p_height=${7/#$jMIN/$jMINX} p_x=${8/#$jMIN/$jMINX} p_y=${9/#$jMIN/$jMINX} p_z=${10/#$jMIN/$jMINX}
     local -i l_gl=0 l_viewHeight=0 l_x_src=0 l_y_src=0 l_width=0 l_height=0 l_x=0 l_y=0 l_z=0
     (( l_gl = p_gl ))
@@ -153,8 +153,8 @@ OpenGLESImage__m_drawRegion_9__pOIDDDDIII() {
     (( l_z = p_z ))
     (( 0 )); return
 }
-functions -M OpenGLESImage__m_drawRegion_9__pOIDDDDIII 10 10
-OpenGLESImage__m_draw_4__pOIII() {
+functions -M OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int 10 10
+OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_x=0 l_y=0 l_z=0
     (( l_gl = p_gl ))
@@ -163,7 +163,7 @@ OpenGLESImage__m_draw_4__pOIII() {
     (( l_z = p_z ))
     (( 0 )); return
 }
-functions -M OpenGLESImage__m_draw_4__pOIII 5 5
+functions -M OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int 5 5
 OpenGLESImage__m_getType_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( OpenGLESImage__sget_TYPE() )); return

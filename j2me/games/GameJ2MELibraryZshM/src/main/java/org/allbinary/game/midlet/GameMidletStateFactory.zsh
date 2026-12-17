@@ -72,18 +72,18 @@ GameMidletStateFactory__m_getCurrentGameState_0() {
     (( 0 )); return
 }
 functions -M GameMidletStateFactory__m_getCurrentGameState_0 1 1
-GameMidletStateFactory__m_setCurrentGameState_1__pO() {
+GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState() {
     local -i this=${1/#$jMIN/$jMINX} p_currentGameState=${2/#$jMIN/$jMINX}
     local -i l_currentGameState=0
     (( l_currentGameState = p_currentGameState ))
-    (( jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jr_lit(jls_66492a62e57b884a))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_str(jr_lit(jls_d8b0b105055045b7))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jr_lit(jls_66492a62e57b884a))), jm_toString_1__hO__xGameState(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_str(jr_lit(jls_d8b0b105055045b7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( GameMidletStateFactory__uset_currentGameState(this, l_currentGameState) ))
     (( 0 )); return
 }
-functions -M GameMidletStateFactory__m_setCurrentGameState_1__pO 2 2
+functions -M GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_66492a62e57b884a=(32 71 97 109 101 83 116 97 116 101 58 32)
 typeset -ga jls_d8b0b105055045b7=(115 101 116 67 117 114 114 101 110 116 71 97 109 101 83 116 97 116 101)

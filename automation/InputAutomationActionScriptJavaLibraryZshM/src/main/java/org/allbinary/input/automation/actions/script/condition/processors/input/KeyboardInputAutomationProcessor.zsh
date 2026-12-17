@@ -53,7 +53,7 @@ KeyboardInputAutomationProcessor__new_0() {
 functions -M KeyboardInputAutomationProcessor__new_0 0 0
 KeyboardInputAutomationProcessor__s_process_1__pO() {
     local -i p_keyActionScriptInputInterface=${1/#$jMIN/$jMINX}
-    local -i l_keyActionScriptInputInterface=0 l_logUtil=0 l_commonStrings=0 l_inputRobotInterface=0 l_integer=0 l_index=0 jfirst_N70549=0 jfirst_N70748=0 jfirst_N70090=0 l_timeHelper=0 l_toLong=0
+    local -i l_keyActionScriptInputInterface=0 l_logUtil=0 l_commonStrings=0 l_inputRobotInterface=0 l_integer=0 l_index=0 jfirst_N70651=0 jfirst_N70850=0 jfirst_N70192=0 l_timeHelper=0 l_toLong=0
     (( KeyboardInputAutomationProcessor__clinit() ))
     (( l_keyActionScriptInputInterface = p_keyActionScriptInputInterface ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
@@ -78,12 +78,12 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
     fi
     if (( jt(jb((jm_getDelayBetweenKeys_0(l_keyActionScriptInputInterface) == 0))) )); then
         (( l_index = 0 ))
-        (( jfirst_N70549 = 1 ))
+        (( jfirst_N70651 = 1 ))
         while true; do
-            if (( (!jfirst_N70549) )); then
+            if (( (!jfirst_N70651) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70549 = 0 ))
+            (( jfirst_N70651 = 0 ))
             if (( (!jt(jb((l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))))) )); then
                 break
             fi
@@ -102,12 +102,12 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
             (( 0 )); return
         fi
         (( l_index = ji((jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)) - 1)) ))
-        (( jfirst_N70748 = 1 ))
+        (( jfirst_N70850 = 1 ))
         while true; do
-            if (( (!jfirst_N70748) )); then
+            if (( (!jfirst_N70850) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N70748 = 0 ))
+            (( jfirst_N70850 = 0 ))
             if (( (!jt(jb((l_index >= 0)))) )); then
                 break
             fi
@@ -123,12 +123,12 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
         fi
     else
         (( l_index = 0 ))
-        (( jfirst_N70090 = 1 ))
+        (( jfirst_N70192 = 1 ))
         while true; do
-            if (( (!jfirst_N70090) )); then
+            if (( (!jfirst_N70192) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70090 = 0 ))
+            (( jfirst_N70192 = 0 ))
             if (( (!jt(jb((l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))))) )); then
                 break
             fi

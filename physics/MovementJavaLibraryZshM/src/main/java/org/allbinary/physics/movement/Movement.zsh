@@ -51,7 +51,7 @@ Movement__new_0() {
     (( this )); return
 }
 functions -M Movement__new_0 0 0
-Movement__m_init_3__pOII() {
+Movement__m_init_3__pOII__xBasicDecimal_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_speedBasicDecimal=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX}
     local -i l_speedBasicDecimal=0 l_angle=0 l_otherAngle=0
     (( l_speedBasicDecimal = p_speedBasicDecimal ))
@@ -59,14 +59,14 @@ Movement__m_init_3__pOII() {
     (( l_otherAngle = p_otherAngle ))
     (( 0 )); return
 }
-functions -M Movement__m_init_3__pOII 4 4
-Movement__m_process_1__pO() {
+functions -M Movement__m_init_3__pOII__xBasicDecimal_int_int 4 4
+Movement__m_process_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX}
     local -i l_layer=0
     (( l_layer = p_layer ))
     (( 0 )); return
 }
-functions -M Movement__m_process_1__pO 2 2
+functions -M Movement__m_process_1__pO__xAllBinaryGameLayer 2 2
 Movement__m_stop_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

@@ -94,7 +94,7 @@ AllBinaryJ2SEImageRotationAnimationFactory__m_getCanvasImage_0() {
         (( 0 )); return
     fi
     if (( jt(jb((jt(AllBinaryJ2SEImageRotationAnimationFactory__uget_resizeCanvasForRotation(this)) && jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))))))) )); then
-        (( jm_createImageScale_3__hUDZ(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this), jd(1.44), 0) )); return
+        (( jm_createImageScale_3__hUDZ__x0_float_boolean(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this), jd(1.44), 0) )); return
     else
         (( jm_getImage_0(this) )); return
     fi
@@ -113,7 +113,7 @@ AllBinaryJ2SEImageRotationAnimationFactory__m_getInstance_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_scaledImage = jm_createImage_5__hOIIII(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_canvasImage, jgetf_width(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this))) ))
+    (( l_scaledImage = jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_canvasImage, jgetf_width(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -121,11 +121,11 @@ AllBinaryJ2SEImageRotationAnimationFactory__m_getInstance_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_scaledImage = jm_addImage_1__hO(l_openGLUtil, l_scaledImage) ))
+    (( l_scaledImage = jm_addImage_1__hO__xImage(l_openGLUtil, l_scaledImage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_copyOfScaledImage = jm_createImageForRotation_1__hO(l_imageCopyUtil, l_scaledImage) ))
+    (( l_copyOfScaledImage = jm_createImageForRotation_1__hO__xImage(l_imageCopyUtil, l_scaledImage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

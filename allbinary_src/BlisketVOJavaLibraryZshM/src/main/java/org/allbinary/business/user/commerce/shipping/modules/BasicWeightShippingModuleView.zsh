@@ -68,21 +68,21 @@ BasicWeightShippingModuleView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M BasicWeightShippingModuleView__m_toValidationInfoDoc_0 1 1
-BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO() {
+BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO 2 2
+functions -M BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO__xDocument 2 2
 BasicWeightShippingModuleView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
     (( 0 )); return
 }
 functions -M BasicWeightShippingModuleView__m_validationInfo_0 1 1
-BasicWeightShippingModuleView__m_toXmlNode_1__pO() {
+BasicWeightShippingModuleView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_shippingMethodNode=0 l_e=0
     (( l_document = p_document ))
@@ -91,11 +91,11 @@ BasicWeightShippingModuleView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this))) ))
+        (( jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this))) ))
+        (( jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSU__xDocument_String_0(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -106,7 +106,7 @@ BasicWeightShippingModuleView__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicWeightShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(BasicWeightShippingModuleView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicWeightShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(BasicWeightShippingModuleView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -118,7 +118,7 @@ BasicWeightShippingModuleView__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicWeightShippingModuleView__m_toXmlNode_1__pO 2 2
+functions -M BasicWeightShippingModuleView__m_toXmlNode_1__pO__xDocument 2 2
 BasicWeightShippingModuleView__m_toXmlDoc_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_document=0 l_e=0
@@ -134,7 +134,7 @@ BasicWeightShippingModuleView__m_toXmlDoc_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicWeightShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(BasicWeightShippingModuleView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f0a1106c3a06ca83)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicWeightShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(BasicWeightShippingModuleView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f0a1106c3a06ca83)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -158,7 +158,7 @@ BasicWeightShippingModuleView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicWeightShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(BasicWeightShippingModuleView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ff60c592e56c3339)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicWeightShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(BasicWeightShippingModuleView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ff60c592e56c3339)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

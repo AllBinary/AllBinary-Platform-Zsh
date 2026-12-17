@@ -62,7 +62,7 @@ MediaUtil__new_0() {
     (( this )); return
 }
 functions -M MediaUtil__new_0 0 0
-MediaUtil__m_saveImageFile_6__pOSSOII() {
+MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImageFile=${2/#$jMIN/$jMINX} p_newImageFileName=${3/#$jMIN/$jMINX} p_category=${4/#$jMIN/$jMINX} p_mediaData=${5/#$jMIN/$jMINX} p_newWidth=${6/#$jMIN/$jMINX} p_newHeight=${7/#$jMIN/$jMINX}
     local -i l_originalImageFile=0 l_newImageFileName=0 l_category=0 l_mediaData=0 l_newWidth=0 l_newHeight=0 l_bufferedImage=0 l_hashMap=0 l_imageFile=0 l_imageUtil=0 l_newBufferedImage=0 l_isWritten=0 l_commonLabels=0 l_stringBuffer=0
     (( l_originalImageFile = p_originalImageFile ))
@@ -77,7 +77,7 @@ MediaUtil__m_saveImageFile_6__pOSSOII() {
             (( 0 )); return
         fi
     fi
-    (( l_bufferedImage = ImageIOUtil__s_read_1__hO(l_originalImageFile) ))
+    (( l_bufferedImage = ImageIOUtil__s_read_1__hO__xAbFile(l_originalImageFile) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,11 +88,11 @@ MediaUtil__m_saveImageFile_6__pOSSOII() {
         fi
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( l_hashMap = jm_getImageBufferPropertyHashMap_1__hO(this, l_bufferedImage) ))
+        (( l_hashMap = jm_getImageBufferPropertyHashMap_1__hO__xBufferedImage(this, l_bufferedImage) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(MediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3c67b031b5c09b9b)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_279110aa7d2b9eca))) ))
+        (( jm_putF_3__hSOS__xString_0_String(MediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3c67b031b5c09b9b)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_279110aa7d2b9eca))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -109,11 +109,11 @@ MediaUtil__m_saveImageFile_6__pOSSOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_newBufferedImage = jm_createBufferedImageForSave_3__hOII(l_imageUtil, l_bufferedImage, l_newWidth, l_newHeight) ))
+    (( l_newBufferedImage = jm_createBufferedImageForSave_3__hOII__xBufferedImage_int_int(l_imageUtil, l_bufferedImage, l_newWidth, l_newHeight) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_isWritten = ImageIOUtil__s_write_3__hOSO(l_newBufferedImage, jm_getName_0(l_mediaData), l_imageFile) ))
+    (( l_isWritten = ImageIOUtil__s_write_3__hOSO__xRenderedImage_String_AbFile(l_newBufferedImage, jm_getName_0(l_mediaData), l_imageFile) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -196,14 +196,14 @@ MediaUtil__m_saveImageFile_6__pOSSOII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(MediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_279110aa7d2b9eca))) ))
+        (( jm_putF_3__hSOS__xString_0_String(MediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_279110aa7d2b9eca))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M MediaUtil__m_saveImageFile_6__pOSSOII 7 7
+functions -M MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int 7 7
 MediaUtil__s_getImageBufferPropertyHashMap_1__pO() {
     local -i p_bufferedImage=${1/#$jMIN/$jMINX}
     local -i l_bufferedImage=0 l_hashMap=0 l_propertyStringArray=0 l_index=0 jfirst_N73765=0 l_propertyObject=0

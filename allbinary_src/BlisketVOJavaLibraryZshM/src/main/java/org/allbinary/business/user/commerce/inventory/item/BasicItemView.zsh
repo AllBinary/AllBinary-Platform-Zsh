@@ -70,12 +70,12 @@ BasicItemView__new_2() {
     (( this )); return
 }
 functions -M BasicItemView__new_2 2 2
-BasicItemView__m_toXmlNode_1__pO() {
+BasicItemView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_EMPTY_STRING=0 l_stringUtil=0 l_keySet=0 l_node=0 l_nameArray=0 l_size2=0 l_index=0 jfirst_N70931=0 l_name=0 l_value=0 l_totalNode=0 l_size=0 jfirst_N71420=0 l_domNodeInterface=0 l_customNode=0
+    local -i l_document=0 l_hashMap=0 l_EMPTY_STRING=0 l_stringUtil=0 l_keySet=0 l_node=0 l_nameArray=0 l_size2=0 l_index=0 jfirst_N72059=0 l_name=0 l_value=0 l_totalNode=0 l_size=0 jfirst_N72548=0 l_domNodeInterface=0 l_customNode=0
     (( l_document = p_document ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(BasicItemView__uget_logUtil(this), jgetf_START(BasicItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
+        (( jm_putF_3__hSOS__xString_0_String(BasicItemView__uget_logUtil(this), jgetf_START(BasicItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -110,12 +110,12 @@ BasicItemView__m_toXmlNode_1__pO() {
     fi
     (( l_size2 = jr_alen(l_nameArray) ))
     (( l_index = 0 ))
-    (( jfirst_N70931 = 1 ))
+    (( jfirst_N72059 = 1 ))
     while true; do
-        if (( (!jfirst_N70931) )); then
+        if (( (!jfirst_N72059) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70931 = 0 ))
+        (( jfirst_N72059 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
@@ -131,7 +131,7 @@ BasicItemView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value)) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -139,11 +139,11 @@ BasicItemView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_totalNode = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_TOTAL(BasicItemView__uget_basicItemData(this)), jm_toString_0(jm_getTotal_0(BasicItemView__uget_itemInterface(this)))) ))
+    (( l_totalNode = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_TOTAL(BasicItemView__uget_basicItemData(this)), jm_toString_0(jm_getTotal_0(BasicItemView__uget_itemInterface(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_node, l_totalNode) ))
+    (( jm_appendChild_1__hO__xNode(l_node, l_totalNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -152,12 +152,12 @@ BasicItemView__m_toXmlNode_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71420 = 1 ))
+    (( jfirst_N72548 = 1 ))
     while true; do
-        if (( (!jfirst_N71420) )); then
+        if (( (!jfirst_N72548) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71420 = 0 ))
+        (( jfirst_N72548 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -165,11 +165,11 @@ BasicItemView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_customNode = jm_toXmlNode_1__hO(l_domNodeInterface, l_document) ))
+        (( l_customNode = jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_node, l_customNode) ))
+        (( jm_appendChild_1__hO__xNode(l_node, l_customNode) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -180,7 +180,7 @@ BasicItemView__m_toXmlNode_1__pO() {
     (( l_node )); return
     (( 0 )); return
 }
-functions -M BasicItemView__m_toXmlNode_1__pO 2 2
+functions -M BasicItemView__m_toXmlNode_1__pO__xDocument 2 2
 BasicItemView__m_toXmlDoc_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

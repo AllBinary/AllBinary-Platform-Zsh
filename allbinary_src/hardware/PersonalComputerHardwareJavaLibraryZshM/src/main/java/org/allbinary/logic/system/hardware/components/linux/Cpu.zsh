@@ -102,7 +102,7 @@ Cpu__m_init_1__pS() {
     (( l_filePath = p_filePath ))
     (( l_lineNumberReader = 0 ))
     while true; do
-        (( jm_init_2__hOS(this, l_lineNumberReader, l_filePath) ))
+        (( jm_init_2__hOS__xLineNumberReader_String(this, l_lineNumberReader, l_filePath) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -112,7 +112,7 @@ Cpu__m_init_1__pS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(Cpu__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_bb271b7c43675967))), jm_toString_0(this))), this, jgetf_CONSTRUCTOR(Cpu__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(Cpu__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_bb271b7c43675967))), jm_toString_0(this))), this, jgetf_CONSTRUCTOR(Cpu__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -128,9 +128,9 @@ Cpu__m_init_1__pS() {
     (( 0 )); return
 }
 functions -M Cpu__m_init_1__pS 2 2
-Cpu__m_init_2__pOS() {
+Cpu__m_init_2__pOS__xLineNumberReader_String() {
     local -i this=${1/#$jMIN/$jMINX} p_lineNumberReader=${2/#$jMIN/$jMINX} p_filePath=${3/#$jMIN/$jMINX}
-    local -i l_lineNumberReader=0 l_filePath=0 l_fileReader=0 l_fileVector=0 l_file=0 l_nextLine=0 l_index=0 l_key=0 l_valueIndex=0 l_value=0 jsave_N89439=0
+    local -i l_lineNumberReader=0 l_filePath=0 l_fileReader=0 l_fileVector=0 l_file=0 l_nextLine=0 l_index=0 l_key=0 l_valueIndex=0 l_value=0 jsave_N89445=0
     (( l_lineNumberReader = p_lineNumberReader ))
     (( l_filePath = p_filePath ))
     while true; do
@@ -147,12 +147,12 @@ Cpu__m_init_2__pOS() {
             break
         fi
         if (( jt(jb((l_lineNumberReader == 0))) )); then
-            (( l_fileVector = jm_search_2__hSU(SubDirectory__s_getInstance_0(), l_filePath, AbFile__s_createAbFile_1__hS(jgetf_PATH_START(FilePathData__s_getInstance_0()))) ))
+            (( l_fileVector = jm_search_2__hSU__xString_0(SubDirectory__s_getInstance_0(), l_filePath, AbFile__s_createAbFile_1__hS(jgetf_PATH_START(FilePathData__s_getInstance_0()))) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(Cpu__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_f29cf8677178230d))), jm_size_0(l_fileVector))), this, jgetf_CONSTRUCTOR(Cpu__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(Cpu__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_f29cf8677178230d))), jm_size_0(l_fileVector))), this, jgetf_CONSTRUCTOR(Cpu__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -189,49 +189,49 @@ Cpu__m_init_2__pOS() {
                         break
                     fi
                     if (( jt(jb((jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_PROCESSOR())) >= 0))) )); then
-                        (( jm_put_2__hUS(Cpu__uget_cpuHashMap(this), CpuInfo__sget_PROCESSOR(), l_value) ))
+                        (( jm_put_2__hUS__x0_String(Cpu__uget_cpuHashMap(this), CpuInfo__sget_PROCESSOR(), l_value) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                     fi
                     if (( jt(jb((jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_VENDORID())) >= 0))) )); then
-                        (( jm_put_2__hUS(Cpu__uget_cpuHashMap(this), CpuInfo__sget_VENDORID(), l_value) ))
+                        (( jm_put_2__hUS__x0_String(Cpu__uget_cpuHashMap(this), CpuInfo__sget_VENDORID(), l_value) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                     fi
                     if (( jt(jb((jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_CPUFAMILY())) >= 0))) )); then
-                        (( jm_put_2__hUS(Cpu__uget_cpuHashMap(this), CpuInfo__sget_CPUFAMILY(), l_value) ))
+                        (( jm_put_2__hUS__x0_String(Cpu__uget_cpuHashMap(this), CpuInfo__sget_CPUFAMILY(), l_value) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                     fi
                     if (( jt(jb((jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_MODEL())) >= 0))) )); then
-                        (( jm_put_2__hUS(Cpu__uget_cpuHashMap(this), CpuInfo__sget_MODEL(), l_value) ))
+                        (( jm_put_2__hUS__x0_String(Cpu__uget_cpuHashMap(this), CpuInfo__sget_MODEL(), l_value) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                     fi
                     if (( jt(jb((jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_MODELNAME())) >= 0))) )); then
-                        (( jm_put_2__hUS(Cpu__uget_cpuHashMap(this), CpuInfo__sget_MODELNAME(), l_value) ))
+                        (( jm_put_2__hUS__x0_String(Cpu__uget_cpuHashMap(this), CpuInfo__sget_MODELNAME(), l_value) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                     fi
                     if (( jt(jb((jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_STEPPING())) >= 0))) )); then
-                        (( jm_put_2__hUS(Cpu__uget_cpuHashMap(this), CpuInfo__sget_STEPPING(), l_value) ))
+                        (( jm_put_2__hUS__x0_String(Cpu__uget_cpuHashMap(this), CpuInfo__sget_STEPPING(), l_value) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                     fi
                     if (( jt(jb((jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_CPUMHZ())) >= 0))) )); then
-                        (( jm_put_2__hUS(Cpu__uget_cpuHashMap(this), CpuInfo__sget_CPUMHZ(), l_value) ))
+                        (( jm_put_2__hUS__x0_String(Cpu__uget_cpuHashMap(this), CpuInfo__sget_CPUMHZ(), l_value) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                     fi
                     if (( jt(jb((jm_indexOf_1__hS(l_key, jm_toString_0(CpuInfo__sget_CACHESIZE())) >= 0))) )); then
-                        (( jm_put_2__hUS(Cpu__uget_cpuHashMap(this), CpuInfo__sget_CACHESIZE(), l_value) ))
+                        (( jm_put_2__hUS__x0_String(Cpu__uget_cpuHashMap(this), CpuInfo__sget_CACHESIZE(), l_value) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
@@ -248,7 +248,7 @@ Cpu__m_init_2__pOS() {
         fi
         break
     done
-    (( jsave_N89439 = jexc ))
+    (( jsave_N89445 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_lineNumberReader != 0))) )); then
         (( jm_close_0(l_lineNumberReader) ))
@@ -257,14 +257,14 @@ Cpu__m_init_2__pOS() {
         fi
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N89439 ))
+        (( jexc = jsave_N89445 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M Cpu__m_init_2__pOS 3 3
+functions -M Cpu__m_init_2__pOS__xLineNumberReader_String 3 3
 Cpu__m_getProcessor_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_get_1__hU(Cpu__uget_cpuHashMap(this), CpuInfo__sget_PROCESSOR()) )); return
@@ -313,22 +313,22 @@ Cpu__m_getCacheSize_0() {
     (( 0 )); return
 }
 functions -M Cpu__m_getCacheSize_0 1 1
-Cpu__m_compareTo_1__pO() {
+Cpu__m_compareTo_1__pO__xCpuInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_cpuInterface=${2/#$jMIN/$jMINX}
     local -i l_cpuInterface=0
     (( l_cpuInterface = p_cpuInterface ))
     (( 1 )); return
     (( 0 )); return
 }
-functions -M Cpu__m_compareTo_1__pO 2 2
-Cpu__m_compareTo_1__pO() {
+functions -M Cpu__m_compareTo_1__pO__xCpuInterface 2 2
+Cpu__m_compareTo_1__pO__xHardwareComponentInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_componentInterface=${2/#$jMIN/$jMINX}
     local -i l_componentInterface=0
     (( l_componentInterface = p_componentInterface ))
     (( 1 )); return
     (( 0 )); return
 }
-functions -M Cpu__m_compareTo_1__pO 2 2
+functions -M Cpu__m_compareTo_1__pO__xHardwareComponentInterface 2 2
 Cpu__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_commonLabels=0 l_commonSeps=0 l_stringMaker=0

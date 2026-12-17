@@ -144,7 +144,7 @@ InitInfo__m_set_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -156,7 +156,7 @@ InitInfo__m_set_0() {
     (( 0 )); return
 }
 functions -M InitInfo__m_set_0 1 1
-InitInfo__m_set_1__pO() {
+InitInfo__m_set_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_e=0
     (( l_hashMap = p_hashMap ))
@@ -179,7 +179,7 @@ InitInfo__m_set_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -190,7 +190,7 @@ InitInfo__m_set_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InitInfo__m_set_1__pO 2 2
+functions -M InitInfo__m_set_1__pO__xHashMap 2 2
 InitInfo__m_get_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_initInfoEntity=0 l_e=0
@@ -212,7 +212,7 @@ InitInfo__m_get_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -250,7 +250,7 @@ InitInfo__m_updateIfNeeded_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_bb423ea020dd4bd5)), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_bb423ea020dd4bd5)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -278,7 +278,7 @@ InitInfo__m_isTesting_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_bb423ea020dd4bd5)), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_bb423ea020dd4bd5)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -337,38 +337,38 @@ InitInfo__m_setTesting_1__pS() {
     (( 0 )); return
 }
 functions -M InitInfo__m_setTesting_1__pS 2 2
-InitInfo__m_setTestHtmlPath_1__pO() {
+InitInfo__m_setTestHtmlPath_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
     (( InitInfo__uset_testHtmlPath(this, l_value) ))
     (( 0 )); return
 }
-functions -M InitInfo__m_setTestHtmlPath_1__pO 2 2
-InitInfo__m_setMainPath_1__pO() {
+functions -M InitInfo__m_setTestHtmlPath_1__pO__xAbPath 2 2
+InitInfo__m_setMainPath_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
     (( InitInfo__uset_mainPath(this, l_value) ))
     (( 0 )); return
 }
-functions -M InitInfo__m_setMainPath_1__pO 2 2
-InitInfo__m_isMainPathValid_1__pO() {
+functions -M InitInfo__m_setMainPath_1__pO__xAbPath 2 2
+InitInfo__m_isMainPathValid_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_abPath=${2/#$jMIN/$jMINX}
     local -i l_abPath=0
     (( l_abPath = p_abPath ))
     (( 1 )); return
     (( 0 )); return
 }
-functions -M InitInfo__m_isMainPathValid_1__pO 2 2
-InitInfo__m_isTestHtmlPathValid_1__pO() {
+functions -M InitInfo__m_isMainPathValid_1__pO__xAbPath 2 2
+InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_abPath=${2/#$jMIN/$jMINX}
     local -i l_abPath=0
     (( l_abPath = p_abPath ))
     (( 1 )); return
     (( 0 )); return
 }
-functions -M InitInfo__m_isTestHtmlPathValid_1__pO 2 2
+functions -M InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath 2 2
 InitInfo__m_isTestingValid_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_testing=${2/#$jMIN/$jMINX}
     local -i l_testing=0
@@ -384,15 +384,15 @@ InitInfo__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_hashMap, InitInfo__uget_TESTING(this), jm_getTesting_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_hashMap, InitInfo__uget_TESTING(this), jm_getTesting_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_hashMap, InitInfo__uget_MAINPATH(this), jm_getMainPath_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_hashMap, InitInfo__uget_MAINPATH(this), jm_getMainPath_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_hashMap, InitInfo__uget_TESTHTMLPATH(this), jm_getTestHtmlPath_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_hashMap, InitInfo__uget_TESTHTMLPATH(this), jm_getTestHtmlPath_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

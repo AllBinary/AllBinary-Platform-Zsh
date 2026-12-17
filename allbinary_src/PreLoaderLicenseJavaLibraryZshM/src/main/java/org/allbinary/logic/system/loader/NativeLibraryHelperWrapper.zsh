@@ -86,11 +86,11 @@ NativeLibraryHelperWrapper__m_load_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_constructor = jm_getConstructor_1__hA(l_myClass, l_classes) ))
+    (( l_constructor = jm_getConstructor_1__hA__xClassA(l_myClass, l_classes) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NativeLibraryHelperWrapper__uset_anyType(this, jm_newInstance_1__hA(l_constructor, l_params)) ))
+    (( NativeLibraryHelperWrapper__uset_anyType(this, jm_newInstance_1__hA__xAnyA(l_constructor, l_params)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

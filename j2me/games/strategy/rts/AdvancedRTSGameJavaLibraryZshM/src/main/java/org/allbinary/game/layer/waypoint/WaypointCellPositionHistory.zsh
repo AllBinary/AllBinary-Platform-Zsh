@@ -79,38 +79,38 @@ WaypointCellPositionHistory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M WaypointCellPositionHistory__s_getInstance_0 0 0
-WaypointCellPositionHistory__m_add_2__pOO() {
+WaypointCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_cellPosition=${2/#$jMIN/$jMINX} p_layerInterface=${3/#$jMIN/$jMINX}
     local -i l_cellPosition=0 l_layerInterface=0
     (( l_cellPosition = p_cellPosition ))
     (( l_layerInterface = p_layerInterface ))
-    (( jm_add_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition) ))
+    (( jm_add_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface) ))
+    (( jm_add_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WaypointCellPositionHistory__m_add_2__pOO 3 3
-WaypointCellPositionHistory__m_addList_2__pOO() {
+functions -M WaypointCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer 3 3
+WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_layerInterface=${3/#$jMIN/$jMINX}
-    local -i l_list=0 l_layerInterface=0 l_index=0 jfirst_N68961=0
+    local -i l_list=0 l_layerInterface=0 l_index=0 jfirst_N68976=0
     (( l_list = p_list ))
     (( l_layerInterface = p_layerInterface ))
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
-    (( jfirst_N68961 = 1 ))
+    (( jfirst_N68976 = 1 ))
     while true; do
-        if (( (!jfirst_N68961) )); then
+        if (( (!jfirst_N68976) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N68961 = 0 ))
+        (( jfirst_N68976 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        (( jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface) ))
+        (( jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -120,12 +120,12 @@ WaypointCellPositionHistory__m_addList_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M WaypointCellPositionHistory__m_addList_2__pOO 3 3
-WaypointCellPositionHistory__m_remove_1__pO() {
+functions -M WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer 3 3
+WaypointCellPositionHistory__m_remove_1__pO__xCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_cellPosition=${2/#$jMIN/$jMINX}
     local -i l_cellPosition=0 l_index=0
     (( l_cellPosition = p_cellPosition ))
-    (( l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition) ))
+    (( l_index = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,14 +141,14 @@ WaypointCellPositionHistory__m_remove_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WaypointCellPositionHistory__m_remove_1__pO 2 2
-WaypointCellPositionHistory__m_removeLayer_1__pO() {
+functions -M WaypointCellPositionHistory__m_remove_1__pO__xCellPosition 2 2
+WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0 l_index=0
     (( l_layerInterface = p_layerInterface ))
     (( l_index = 0 ))
     while (( jt(jb((l_index != ((-1))))) )); do
-        (( l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface) ))
+        (( l_index = jm_indexOf_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(this), l_layerInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -168,7 +168,7 @@ WaypointCellPositionHistory__m_removeLayer_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WaypointCellPositionHistory__m_removeLayer_1__pO 2 2
+functions -M WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer 2 2
 WaypointCellPositionHistory__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_clear_0(WaypointCellPositionHistory__uget_positionList(this)) ))
@@ -182,29 +182,29 @@ WaypointCellPositionHistory__m_clear_0() {
     (( 0 )); return
 }
 functions -M WaypointCellPositionHistory__m_clear_0 1 1
-WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO() {
+WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_cellPosition=${2/#$jMIN/$jMINX}
     local -i l_cellPosition=0
     (( l_cellPosition = p_cellPosition ))
-    (( jm_contains_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition) )); return
+    (( jm_contains_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition) )); return
     (( 0 )); return
 }
-functions -M WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO 2 2
-WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO() {
+functions -M WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition 2 2
+WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_index=0 jfirst_N69772=0
+    local -i l_list=0 l_index=0 jfirst_N69787=0
     (( l_list = p_list ))
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
-    (( jfirst_N69772 = 1 ))
+    (( jfirst_N69787 = 1 ))
     while true; do
-        if (( (!jfirst_N69772) )); then
+        if (( (!jfirst_N69787) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N69772 = 0 ))
+        (( jfirst_N69787 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        if (( jt(jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index))) )); then
+        if (( jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index))) )); then
             (( 1 )); return
         fi
     done
@@ -214,12 +214,12 @@ WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO 2 2
-WaypointCellPositionHistory__m_getLayerInterface_1__pO() {
+functions -M WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList 2 2
+WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_cellPosition=${2/#$jMIN/$jMINX}
     local -i l_cellPosition=0 l_index=0
     (( l_cellPosition = p_cellPosition ))
-    (( l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition) ))
+    (( l_index = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -230,5 +230,5 @@ WaypointCellPositionHistory__m_getLayerInterface_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WaypointCellPositionHistory__m_getLayerInterface_1__pO 2 2
+functions -M WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition 2 2
 

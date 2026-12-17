@@ -92,12 +92,12 @@ RaceTrackRandomDropCellPositionGenerator__new_0() {
     (( this )); return
 }
 functions -M RaceTrackRandomDropCellPositionGenerator__new_0 0 0
-RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO() {
+RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX} p_geographicMapInterface=${3/#$jMIN/$jMINX}
     local -i l_allBinaryGameLayerManager=0 l_geographicMapInterface=0 l_tiledLayer=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
     (( l_geographicMapInterface = p_geographicMapInterface ))
-    (( RaceTrackDropCellPositionGenerator__m_update_2__hOO(this, l_allBinaryGameLayerManager, l_geographicMapInterface) ))
+    (( RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, l_allBinaryGameLayerManager, l_geographicMapInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,8 +115,8 @@ RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO 3 3
-RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI() {
+functions -M RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3 3
+RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_index=0 l_geographicMapCellPosition=0 l_point=0 l_randomCell=0 l_row=0 l_column=0 l_x=0 l_y=0 l_pickedUpLayerInterfaceFactory=0 l_tiledLayer=0 l_pickupLayer=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -157,11 +157,11 @@ RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_pickupLayer = jm_getInstanceXYZ_4__hOIII(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, ji((jm_getZP_0(l_tiledLayer) + 3))) ))
+    (( l_pickupLayer = jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, ji((jm_getZP_0(l_tiledLayer) + 3))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTiledLayer_1__hO(l_pickupLayer, l_tiledLayer) ))
+    (( jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_pickupLayer, l_tiledLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -171,5 +171,5 @@ RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI 3 3
+functions -M RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int 3 3
 

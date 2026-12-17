@@ -79,13 +79,13 @@ InventoryColumnUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M InventoryColumnUtil__s_getInstance_0 0 0
-InventoryColumnUtil__m_getColumnWhereLike_3__pOSS() {
+InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String() {
     local -i this=${1/#$jMIN/$jMINX} p_inventoryEntity=${2/#$jMIN/$jMINX} p_category=${3/#$jMIN/$jMINX} p_column=${4/#$jMIN/$jMINX}
     local -i l_inventoryEntity=0 l_category=0 l_column=0 l_keywords=0 l_vectorOfHashMaps=0 l_size=0 l_index=0 jfirst_N71716=0 l_hashMap=0 l_categoryName=0
     (( l_inventoryEntity = p_inventoryEntity ))
     (( l_category = p_category ))
     (( l_column = p_column ))
-    (( jm_putF_3__hSOS(InventoryColumnUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ea1d2fa6552b171e)), l_category), this, jr_str(jr_lit(jls_b1d13cd5d90ef3da))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InventoryColumnUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ea1d2fa6552b171e)), l_category), this, jr_str(jr_lit(jls_b1d13cd5d90ef3da))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,7 +132,7 @@ InventoryColumnUtil__m_getColumnWhereLike_3__pOSS() {
     (( l_keywords )); return
     (( 0 )); return
 }
-functions -M InventoryColumnUtil__m_getColumnWhereLike_3__pOSS 4 4
+functions -M InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_ea1d2fa6552b171e=(83 116 97 114 116 32 67 97 116 101 103 111 114 121 58 32)
 typeset -ga jls_b1d13cd5d90ef3da=(103 101 116 75 101 121 119 111 114 100 115)

@@ -83,7 +83,7 @@ CategoryProperties__init_b_1() {
         (( 0 )); return
     fi
     (( CategoryProperties__initFields(this) ))
-    (( CategoryProperties__uset_category(this, CategoryUtil__s_getNameFromNode_1__hO(l_node)) ))
+    (( CategoryProperties__uset_category(this, CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -154,9 +154,9 @@ CategoryProperties__m_getValue_0() {
     (( 0 )); return
 }
 functions -M CategoryProperties__m_getValue_0 1 1
-CategoryProperties__m_getPath_1__pO() {
+CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryHierarchyInterface=${2/#$jMIN/$jMINX}
-    local -i l_categoryHierarchyInterface=0 l_abPathData=0 l_pathStringBuffer=0 l_list=0 l_nextParentCategoryInterface=0 l_depthIndex=0 l_size=0 l_index=0 jfirst_N72457=0
+    local -i l_categoryHierarchyInterface=0 l_abPathData=0 l_pathStringBuffer=0 l_list=0 l_nextParentCategoryInterface=0 l_depthIndex=0 l_size=0 l_index=0 jfirst_N73755=0
     (( l_categoryHierarchyInterface = p_categoryHierarchyInterface ))
     (( l_abPathData = AbPathData__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -227,12 +227,12 @@ CategoryProperties__m_getPath_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72457 = 1 ))
+    (( jfirst_N73755 = 1 ))
     while true; do
-        if (( (!jfirst_N72457) )); then
+        if (( (!jfirst_N73755) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72457 = 0 ))
+        (( jfirst_N73755 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -249,7 +249,7 @@ CategoryProperties__m_getPath_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(CategoryProperties__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_60dc505490f73d50)), jm_toString_0(l_pathStringBuffer)), this, jr_str(jr_lit(jls_04a3d78cfe089f9d))) ))
+        (( jm_putF_3__hSOS__xString_0_String(CategoryProperties__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_60dc505490f73d50)), jm_toString_0(l_pathStringBuffer)), this, jr_str(jr_lit(jls_04a3d78cfe089f9d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -257,7 +257,7 @@ CategoryProperties__m_getPath_1__pO() {
     (( AbPath__new_2(jm_toString_0(l_pathStringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) )); return
     (( 0 )); return
 }
-functions -M CategoryProperties__m_getPath_1__pO 2 2
+functions -M CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface 2 2
 CategoryProperties__m_getFileName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jr_concat(jr_concat(jr_strOf(jm_getValue_0(this)), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0())) )); return
@@ -328,14 +328,14 @@ CategoryProperties__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M CategoryProperties__m_toValidationInfoDoc_0 1 1
-CategoryProperties__m_toValidationInfoNode_1__pO() {
+CategoryProperties__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M CategoryProperties__m_toValidationInfoNode_1__pO 2 2
+functions -M CategoryProperties__m_toValidationInfoNode_1__pO__xDocument 2 2
 CategoryProperties__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

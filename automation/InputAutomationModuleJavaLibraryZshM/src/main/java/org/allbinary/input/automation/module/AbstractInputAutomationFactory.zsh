@@ -76,7 +76,7 @@ AbstractInputAutomationFactory__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AbstractInputAutomationFactory__uset_helpSet(this, jm_getHelpSet_1__hO(JavaHelpUtil__s_getInstance_0(), l_url)) ))
+    (( AbstractInputAutomationFactory__uset_helpSet(this, jm_getHelpSet_1__hO__xURL(JavaHelpUtil__s_getInstance_0(), l_url)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

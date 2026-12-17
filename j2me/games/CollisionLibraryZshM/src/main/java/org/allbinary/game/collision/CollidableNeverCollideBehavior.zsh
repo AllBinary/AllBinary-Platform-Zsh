@@ -54,7 +54,7 @@ CollidableNeverCollideBehavior__new_1() {
     (( this )); return
 }
 functions -M CollidableNeverCollideBehavior__new_1 1 1
-CollidableNeverCollideBehavior__m_isCollision_2__pOO() {
+CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_allbinaryCollidableLayer=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_allbinaryCollidableLayer=0
     (( l_ownerLayer = p_ownerLayer ))
@@ -62,24 +62,24 @@ CollidableNeverCollideBehavior__m_isCollision_2__pOO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M CollidableNeverCollideBehavior__m_isCollision_2__pOO 3 3
-CollidableNeverCollideBehavior__m_collide_2__pOO() {
+functions -M CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3 3
+CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_allbinaryCollidableLayer=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_allbinaryCollidableLayer=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_allbinaryCollidableLayer = p_allbinaryCollidableLayer ))
     (( 0 )); return
 }
-functions -M CollidableNeverCollideBehavior__m_collide_2__pOO 3 3
-CollidableNeverCollideBehavior__m_collideInterface_2__pOO() {
+functions -M CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3 3
+CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
     (( 0 )); return
 }
-functions -M CollidableNeverCollideBehavior__m_collideInterface_2__pOO 3 3
-CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO() {
+functions -M CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3 3
+CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0
     (( l_ownerLayer = p_ownerLayer ))
@@ -87,5 +87,5 @@ CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO 3 3
+functions -M CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3 3
 

@@ -51,15 +51,15 @@ DirectoryFileVisitor__new_0() {
     (( this )); return
 }
 functions -M DirectoryFileVisitor__new_0 0 0
-DirectoryFileVisitor__m_accept_1__pO() {
+DirectoryFileVisitor__m_accept_1__pO__xFile() {
     local -i this=${1/#$jMIN/$jMINX} p_arg0=${2/#$jMIN/$jMINX}
     local -i l_arg0=0
     (( l_arg0 = p_arg0 ))
-    (( jm_booleanValue_0((jm_visit_1__hO(this, l_arg0))) )); return
+    (( jm_booleanValue_0((jm_visit_1__hO__xAny(this, l_arg0))) )); return
     (( 0 )); return
 }
-functions -M DirectoryFileVisitor__m_accept_1__pO 2 2
-DirectoryFileVisitor__m_visit_1__pO() {
+functions -M DirectoryFileVisitor__m_accept_1__pO__xFile 2 2
+DirectoryFileVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0 l_file=0 l_index=0 l_aFile=0
     (( l_anyType = p_anyType ))
@@ -81,5 +81,5 @@ DirectoryFileVisitor__m_visit_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M DirectoryFileVisitor__m_visit_1__pO 2 2
+functions -M DirectoryFileVisitor__m_visit_1__pO__xAny 2 2
 

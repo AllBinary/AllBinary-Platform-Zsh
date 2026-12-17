@@ -92,7 +92,7 @@ LayerInterfaceFactory__m_init_0() {
     (( 0 )); return
 }
 functions -M LayerInterfaceFactory__m_init_0 1 1
-LayerInterfaceFactory__m_getNexInstance_4__pOIII() {
+LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_x=0 l_y=0 l_z=0 l_commonStrings=0 l_typeInteger=0 l_layerInterfaceFactoryInterface=0
     (( l_hashtable = p_hashtable ))
@@ -103,11 +103,11 @@ LayerInterfaceFactory__m_getNexInstance_4__pOIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(LayerInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this)), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_typeInteger = jm_get_1__hO(l_hashtable, Layer__sget_ID()) ))
+    (( l_typeInteger = jm_get_1__hO__xAny(l_hashtable, Layer__sget_ID()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,21 +115,21 @@ LayerInterfaceFactory__m_getNexInstance_4__pOIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getNextInstance_4__hOIII(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z) )); return
+    (( jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z) )); return
     (( 0 )); return
 }
-functions -M LayerInterfaceFactory__m_getNexInstance_4__pOIII 5 5
-LayerInterfaceFactory__m_add_1__pO() {
+functions -M LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int 5 5
+LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterfaceFactoryInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterfaceFactoryInterface=0
     (( l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface ))
-    (( jm_add_1__hO(LayerInterfaceFactory__uget_list(this), l_layerInterfaceFactoryInterface) ))
+    (( jm_add_1__hO__xLayerInterfaceFactoryInterface(LayerInterfaceFactory__uget_list(this), l_layerInterfaceFactoryInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LayerInterfaceFactory__m_add_1__pO 2 2
+functions -M LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_cc449fb4d092f038=(72 97 115 104 116 97 98 108 101 58 32)
 

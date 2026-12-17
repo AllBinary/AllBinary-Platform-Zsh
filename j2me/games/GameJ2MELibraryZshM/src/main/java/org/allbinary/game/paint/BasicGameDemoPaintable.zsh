@@ -91,31 +91,31 @@ BasicGameDemoPaintable__m_setState_1__pI() {
     (( 0 )); return
 }
 functions -M BasicGameDemoPaintable__m_setState_1__pI 2 2
-BasicGameDemoPaintable__m_paint_1__pO() {
+BasicGameDemoPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paint_1__hO(jm_getCurrentStatePaintable_0(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicGameDemoPaintable__m_paint_1__pO 2 2
+functions -M BasicGameDemoPaintable__m_paint_1__pO__xGraphics 2 2
 BasicGameDemoPaintable__m_getHelpPaintableInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicGameDemoPaintable__uget_helpPaintableInterface(this) )); return
     (( 0 )); return
 }
 functions -M BasicGameDemoPaintable__m_getHelpPaintableInterface_0 1 1
-BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO() {
+BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable() {
     local -i this=${1/#$jMIN/$jMINX} p_currentStatePaintable=${2/#$jMIN/$jMINX}
     local -i l_currentStatePaintable=0
     (( l_currentStatePaintable = p_currentStatePaintable ))
     (( BasicGameDemoPaintable__uset_currentStatePaintable(this, l_currentStatePaintable) ))
     (( 0 )); return
 }
-functions -M BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO 2 2
+functions -M BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable 2 2
 BasicGameDemoPaintable__m_getCurrentStatePaintable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicGameDemoPaintable__uget_currentStatePaintable(this) )); return

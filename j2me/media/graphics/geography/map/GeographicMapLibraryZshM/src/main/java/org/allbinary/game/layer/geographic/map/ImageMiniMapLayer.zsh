@@ -75,26 +75,26 @@ ImageMiniMapLayer__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ImageMiniMapLayer__uset_image(this, PaintableToImageUtil__s_getImage_3__hUII(ImageMiniMapLayer__uget_allBinaryTiledLayer(this), l_aWidth, l_aHeight)) ))
+    (( ImageMiniMapLayer__uset_image(this, PaintableToImageUtil__s_getImage_3__hUII__x0_int_int(ImageMiniMapLayer__uget_allBinaryTiledLayer(this), l_aWidth, l_aHeight)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M ImageMiniMapLayer__m_init_0 1 1
-ImageMiniMapLayer__m_paint_1__pO() {
+ImageMiniMapLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_drawImage_4__hOUUI(l_graphics, ImageMiniMapLayer__uget_image(this), ImageMiniMapLayer__uget_x(this), ImageMiniMapLayer__uget_y(this), ImageMiniMapLayer__uget_anchor(this)) ))
+    (( jm_drawImage_4__hOUUI__x0_0_0_int(l_graphics, ImageMiniMapLayer__uget_image(this), ImageMiniMapLayer__uget_x(this), ImageMiniMapLayer__uget_y(this), ImageMiniMapLayer__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintDots_1__hO(this, l_graphics) ))
+    (( jm_paintDots_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageMiniMapLayer__m_paint_1__pO 2 2
+functions -M ImageMiniMapLayer__m_paint_1__pO__xGraphics 2 2
 

@@ -70,19 +70,19 @@ BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFac
     (( 0 )); return
 }
 functions -M BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 1 1
-BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA() {
+BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA() {
     local -i this=${1/#$jMIN/$jMINX} p_basicAnimationInterfaceFactoryInterfaceArray=${2/#$jMIN/$jMINX}
     local -i l_basicAnimationInterfaceFactoryInterfaceArray=0
     (( l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray ))
     (( BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray) ))
     (( 0 )); return
 }
-functions -M BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA 2 2
-BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO() {
+functions -M BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA 2 2
+BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
     (( 0 )); return
 }
-functions -M BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO 2 2
+functions -M BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties 2 2
 

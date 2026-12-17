@@ -60,7 +60,7 @@ StatesView__new_0() {
     (( this )); return
 }
 functions -M StatesView__new_0 0 0
-StatesView__m_toXmlNode_1__pO() {
+StatesView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0 l_statesFile=0 l_lineReader=0 l_option=0 l_e=0
     (( l_document = p_document ))
@@ -82,7 +82,7 @@ StatesView__m_toXmlNode_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, StreetAddressData__sget_STATE(), l_option)) ))
+            (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_STATE(), l_option)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -97,7 +97,7 @@ StatesView__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StatesView__uget_logUtil(this), jgetf_FAILURE(StatesView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StatesView__uget_logUtil(this), jgetf_FAILURE(StatesView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -109,7 +109,7 @@ StatesView__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M StatesView__m_toXmlNode_1__pO 2 2
+functions -M StatesView__m_toXmlNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_bf296107bbb32ab0=(115 116 97 116 101 115 46 116 120 116)
 typeset -ga jls_54c2c814e0bd60a8=(116 111 88 109 108 78 111 100 101)

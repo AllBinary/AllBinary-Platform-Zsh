@@ -107,7 +107,7 @@ CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0 0 0
-CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO() {
+CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput() {
     local -i this=${1/#$jMIN/$jMINX} p_append=${2/#$jMIN/$jMINX} p_touchButtonInput=${3/#$jMIN/$jMINX}
     local -i l_append=0 l_touchButtonInput=0 l_stringBuffer=0
     (( l_append = p_append ))
@@ -138,7 +138,7 @@ CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO() {
     fi
     (( 0 )); return
 }
-functions -M CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO 3 3
+functions -M CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput 3 3
 CurrentlyPressedTouchButtonSingletonDebug__m_append_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_append=${2/#$jMIN/$jMINX}
     local -i l_append=0
@@ -179,61 +179,61 @@ CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0() {
     (( 0 )); return
 }
 functions -M CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0 1 1
-CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO() {
+CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0
     (( l_touchButtonInput = p_touchButtonInput ))
-    (( jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput) ))
+    (( jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO 2 2
-CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO() {
+functions -M CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput 2 2
+CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0
     (( l_touchButtonInput = p_touchButtonInput ))
-    (( jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput) ))
+    (( jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO 2 2
-CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO() {
+functions -M CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput 2 2
+CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0
     (( l_touchButtonInput = p_touchButtonInput ))
-    (( jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput) ))
+    (( jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO 2 2
-CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO() {
+functions -M CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput 2 2
+CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0
     (( l_touchButtonInput = p_touchButtonInput ))
-    (( jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput) ))
+    (( jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO 2 2
-CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO() {
+functions -M CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput 2 2
+CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0
     (( l_touchButtonInput = p_touchButtonInput ))
-    (( jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput) ))
+    (( jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO 2 2
+functions -M CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput 2 2
 CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0 l_touchButtonInput=0
@@ -254,11 +254,11 @@ CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI() {
     (( 0 )); return
 }
 functions -M CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI 2 2
-CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO() {
+CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0 l_isRemoved=0
     (( l_touchButtonInput = p_touchButtonInput ))
-    (( l_isRemoved = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(this, l_touchButtonInput) ))
+    (( l_isRemoved = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(this, l_touchButtonInput) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -273,12 +273,12 @@ CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO() {
     (( l_isRemoved )); return
     (( 0 )); return
 }
-functions -M CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO 2 2
-CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO() {
+functions -M CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput 2 2
+CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0
     (( l_touchButtonInput = p_touchButtonInput ))
-    (( CurrentlyPressedTouchButtonSingleton__m_add_1__hO(this, l_touchButtonInput) ))
+    (( CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(this, l_touchButtonInput) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -292,7 +292,7 @@ CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO 2 2
+functions -M CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput 2 2
 CurrentlyPressedTouchButtonSingletonDebug__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CurrentlyPressedTouchButtonSingletonDebug__uget_string(this) )); return

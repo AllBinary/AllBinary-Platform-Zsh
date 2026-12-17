@@ -98,7 +98,7 @@ TrueTypeFontUtil__m_getCellSize_1__pI() {
     (( 0 )); return
 }
 functions -M TrueTypeFontUtil__m_getCellSize_1__pI 2 2
-TrueTypeFontUtil__m_getFontBitmap_4__pSIIO() {
+TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_filename=${2/#$jMIN/$jMINX} p_fontSize=${3/#$jMIN/$jMINX} p_cellSize=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX}
     local -i l_filename=0 l_fontSize=0 l_cellSize=0 l_basicColor=0
     (( l_filename = p_filename ))
@@ -111,13 +111,13 @@ TrueTypeFontUtil__m_getFontBitmap_4__pSIIO() {
     fi
     (( 0 )); return
 }
-functions -M TrueTypeFontUtil__m_getFontBitmap_4__pSIIO 5 5
+functions -M TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor 5 5
 TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
 }
 functions -M TrueTypeFontUtil__m_saveFontAtlasAsFile_0 1 1
-TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO() {
+TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_filename=${3/#$jMIN/$jMINX} p_cellSize=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_filename=0 l_cellSize=0 l_basicColor=0
     (( l_gl = p_gl ))
@@ -130,7 +130,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO() {
     fi
     (( 0 )); return
 }
-functions -M TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO 5 5
+functions -M TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor 5 5
 TrueTypeFontUtil__m_getFontWidths_2__pSI() {
     local -i this=${1/#$jMIN/$jMINX} p_filename=${2/#$jMIN/$jMINX} p_fontSize=${3/#$jMIN/$jMINX}
     local -i l_filename=0 l_fontSize=0

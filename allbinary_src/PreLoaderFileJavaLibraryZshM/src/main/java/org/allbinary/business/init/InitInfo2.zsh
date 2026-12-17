@@ -75,20 +75,20 @@ InitInfo2__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M InitInfo2__s_getInstance_0 0 0
-InitInfo2__m_isTestHtmlPathValid_1__pO() {
+InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( jm_create_1__hO(InitInfo2__uget_directory(this), l_value) )); return
+    (( jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this), l_value) )); return
     (( 0 )); return
 }
-functions -M InitInfo2__m_isTestHtmlPathValid_1__pO 2 2
-InitInfo2__m_isMainPathValid_1__pO() {
+functions -M InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath 2 2
+InitInfo2__m_isMainPathValid_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( jm_create_1__hO(InitInfo2__uget_directory(this), l_value) )); return
+    (( jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this), l_value) )); return
     (( 0 )); return
 }
-functions -M InitInfo2__m_isMainPathValid_1__pO 2 2
+functions -M InitInfo2__m_isMainPathValid_1__pO__xAbPath 2 2
 

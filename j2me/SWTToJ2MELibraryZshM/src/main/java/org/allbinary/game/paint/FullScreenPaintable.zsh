@@ -74,7 +74,7 @@ FullScreenPaintable__new_0() {
     (( this )); return
 }
 functions -M FullScreenPaintable__new_0 0 0
-FullScreenPaintable__m_updateMeasurement_1__pO() {
+FullScreenPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -96,12 +96,12 @@ FullScreenPaintable__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FullScreenPaintable__m_updateMeasurement_1__pO 2 2
-FullScreenPaintable__m_paint_1__pO() {
+functions -M FullScreenPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
+FullScreenPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_halfWidth=0 l_height=0
     (( l_graphics = p_graphics ))
-    (( jm_process_1__hO(FullScreenPaintable__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(FullScreenPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -119,7 +119,7 @@ FullScreenPaintable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FullScreenPaintable__m_paint_1__pO 2 2
+functions -M FullScreenPaintable__m_paint_1__pO__xGraphics 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_a578a92350658d41=(70 49 49 32 45 32 84 111 103 103 108 101 32 70 117 108 108 115 99 114 101 101 110)
 

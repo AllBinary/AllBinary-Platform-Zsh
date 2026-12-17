@@ -79,7 +79,7 @@ TouchScreenFactory__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(TouchScreenFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), TouchScreenFactory__sget_SINGLETON(), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(TouchScreenFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), TouchScreenFactory__sget_SINGLETON(), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -149,14 +149,14 @@ TouchScreenFactory__m_isMultiTouchDistinct_0() {
     (( 0 )); return
 }
 functions -M TouchScreenFactory__m_isMultiTouchDistinct_0 1 1
-TouchScreenFactory__m_setTouchScreenType_1__pO() {
+TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType() {
     local -i this=${1/#$jMIN/$jMINX} p_touchScreenType=${2/#$jMIN/$jMINX}
     local -i l_touchScreenType=0
     (( l_touchScreenType = p_touchScreenType ))
     (( TouchScreenFactory__uset_touchScreenType(this, l_touchScreenType) ))
     (( 0 )); return
 }
-functions -M TouchScreenFactory__m_setTouchScreenType_1__pO 2 2
+functions -M TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType 2 2
 TouchScreenFactory__m_getTouchScreenType_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TouchScreenFactory__uget_touchScreenType(this) )); return

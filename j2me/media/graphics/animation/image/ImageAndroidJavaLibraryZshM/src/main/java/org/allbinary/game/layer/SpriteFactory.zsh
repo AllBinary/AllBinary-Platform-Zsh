@@ -75,7 +75,7 @@ SpriteFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M SpriteFactory__s_getInstance_0 0 0
-SpriteFactory__m_createSprite_3__pOII() {
+SpriteFactory__m_createSprite_3__pOII__xImage_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_frameWidth=${3/#$jMIN/$jMINX} p_frameHeight=${4/#$jMIN/$jMINX}
     local -i l_image=0 l_frameWidth=0 l_frameHeight=0
     (( l_image = p_image ))
@@ -84,5 +84,5 @@ SpriteFactory__m_createSprite_3__pOII() {
     (( Sprite__new_5(l_image, l_frameWidth, l_frameHeight, jidiv(jm_getWidth_0(l_image), l_frameWidth), jidiv(jm_getHeight_0(l_image), l_frameHeight)) )); return
     (( 0 )); return
 }
-functions -M SpriteFactory__m_createSprite_3__pOII 4 4
+functions -M SpriteFactory__m_createSprite_3__pOII__xImage_int_int 4 4
 

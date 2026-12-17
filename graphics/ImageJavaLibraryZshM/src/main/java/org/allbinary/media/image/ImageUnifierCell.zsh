@@ -41,11 +41,11 @@ ImageUnifierCell__init_2() {
         (( 0 )); return
     fi
     (( ImageUnifierCell__initFields(this) ))
-    (( jm_setWidth_1__hO(this, l_width) ))
+    (( jm_setWidth_1__hO__xInteger(this, l_width) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHeight_1__hO(this, l_height) ))
+    (( jm_setHeight_1__hO__xInteger(this, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -70,26 +70,26 @@ ImageUnifierCell__m_getWidth_0() {
     (( 0 )); return
 }
 functions -M ImageUnifierCell__m_getWidth_0 1 1
-ImageUnifierCell__m_setWidth_1__pO() {
+ImageUnifierCell__m_setWidth_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX}
     local -i l_width=0
     (( l_width = p_width ))
     (( ImageUnifierCell__uset_width(this, l_width) ))
     (( 0 )); return
 }
-functions -M ImageUnifierCell__m_setWidth_1__pO 2 2
+functions -M ImageUnifierCell__m_setWidth_1__pO__xInteger 2 2
 ImageUnifierCell__m_getHeight_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageUnifierCell__uget_height(this) )); return
     (( 0 )); return
 }
 functions -M ImageUnifierCell__m_getHeight_0 1 1
-ImageUnifierCell__m_setHeight_1__pO() {
+ImageUnifierCell__m_setHeight_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_height=${2/#$jMIN/$jMINX}
     local -i l_height=0
     (( l_height = p_height ))
     (( ImageUnifierCell__uset_height(this, l_height) ))
     (( 0 )); return
 }
-functions -M ImageUnifierCell__m_setHeight_1__pO 2 2
+functions -M ImageUnifierCell__m_setHeight_1__pO__xInteger 2 2
 

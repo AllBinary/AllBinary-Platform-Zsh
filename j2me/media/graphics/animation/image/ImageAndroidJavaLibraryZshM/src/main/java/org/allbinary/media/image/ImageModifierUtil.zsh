@@ -61,35 +61,35 @@ ImageModifierUtil__s_getInstanceOrCreate_0() {
     (( 0 )); return
 }
 functions -M ImageModifierUtil__s_getInstanceOrCreate_0 0 0
-ImageModifierUtil__m_setColor_4__pOOIO() {
+ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_unusedOriginalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_imageIndex=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX}
     local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_basicColor=0
     (( l_unusedOriginalImage = p_unusedOriginalImage ))
     (( l_image = p_image ))
     (( l_imageIndex = p_imageIndex ))
     (( l_basicColor = p_basicColor ))
-    (( jm_setColorFilter_1__hO(ImageModifierUtil__uget_paint(this), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode()))) ))
+    (( jm_setColorFilter_1__hO__xPorterDuffColorFilter(ImageModifierUtil__uget_paint(this), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_setColor_4__pOOIO 5 5
-ImageModifierUtil__m_changeColor_4__pOOIO() {
+functions -M ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor 5 5
+ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_unusedOriginalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_imageIndex=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX}
     local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_basicColor=0
     (( l_unusedOriginalImage = p_unusedOriginalImage ))
     (( l_image = p_image ))
     (( l_imageIndex = p_imageIndex ))
     (( l_basicColor = p_basicColor ))
-    (( jm_setColorFilter_1__hO(ImageModifierUtil__uget_paint(this), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode()))) ))
+    (( jm_setColorFilter_1__hO__xPorterDuffColorFilter(ImageModifierUtil__uget_paint(this), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_changeColor_4__pOOIO 5 5
-ImageModifierUtil__m_setAlpha_4__pOOII() {
+functions -M ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor 5 5
+ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_imageIndex=${4/#$jMIN/$jMINX} p_alphaInt=${5/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0 l_imageIndex=0 l_alphaInt=0
     (( l_originalImage = p_originalImage ))
@@ -104,16 +104,16 @@ ImageModifierUtil__m_setAlpha_4__pOOII() {
     fi
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_setAlpha_4__pOOII 5 5
-ImageModifierUtil__m_getImageArray_1__pA() {
+functions -M ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int 5 5
+ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImageArray=${2/#$jMIN/$jMINX}
     local -i l_originalImageArray=0
     (( l_originalImageArray = p_originalImageArray ))
     (( l_originalImageArray )); return
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_getImageArray_1__pA 2 2
-ImageModifierUtil__m_handleImage_3__pAIO() {
+functions -M ImageModifierUtil__m_getImageArray_1__pA__xImageA 2 2
+ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image() {
     local -i this=${1/#$jMIN/$jMINX} p_imageArray=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX} p_image=${4/#$jMIN/$jMINX}
     local -i l_imageArray=0 l_index=0 l_image=0
     (( l_imageArray = p_imageArray ))
@@ -121,7 +121,7 @@ ImageModifierUtil__m_handleImage_3__pAIO() {
     (( l_image = p_image ))
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_handleImage_3__pAIO 4 4
+functions -M ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image 4 4
 ImageModifierUtil__m_reset_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

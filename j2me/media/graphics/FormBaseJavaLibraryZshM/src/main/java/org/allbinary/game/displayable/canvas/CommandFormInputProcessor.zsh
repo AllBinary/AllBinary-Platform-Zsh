@@ -128,7 +128,7 @@ CommandFormInputProcessor__m_processCommand_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(CommandFormInputProcessor__uget_logUtil(this), jm_toString_0(l_command), this, CommandFormInputProcessor__uget_PROCESS_COMMAND(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(CommandFormInputProcessor__uget_logUtil(this), jm_toString_0(l_command), this, CommandFormInputProcessor__uget_PROCESS_COMMAND(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -146,7 +146,7 @@ CommandFormInputProcessor__m_processCommand_0() {
             (( 0 )); return
         fi
     else
-        (( jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command)) ))
+        (( jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -161,7 +161,7 @@ CommandFormInputProcessor__m_processCommand_0() {
 functions -M CommandFormInputProcessor__m_processCommand_0 1 1
 CommandFormInputProcessor__m_processInputList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_motionInputsIndex=0 l_list=0 l_size=0 l_key=0 l_gameKeyEvent=0 l_index=0 jfirst_N83522=0 l_e=0
+    local -i l_motionInputsIndex=0 l_list=0 l_size=0 l_key=0 l_gameKeyEvent=0 l_index=0 jfirst_N83635=0 l_e=0
     while true; do
         (( l_motionInputsIndex = jm_processMotionInputs_0(this) ))
         if (( (jexc != 0) )); then
@@ -178,12 +178,12 @@ CommandFormInputProcessor__m_processInputList_0() {
         (( l_key = 0 ))
         (( l_gameKeyEvent = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N83522 = 1 ))
+        (( jfirst_N83635 = 1 ))
         while true; do
-            if (( (!jfirst_N83522) )); then
+            if (( (!jfirst_N83635) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N83522 = 0 ))
+            (( jfirst_N83635 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -218,7 +218,7 @@ CommandFormInputProcessor__m_processInputList_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(CommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(CommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(CommandFormInputProcessor__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(CommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(CommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(CommandFormInputProcessor__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -242,7 +242,7 @@ CommandFormInputProcessor__m_processMotionInputs_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_processMotionInput_1__hO(this, l_motionGestureEvent) ))
+        (( jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -255,7 +255,7 @@ CommandFormInputProcessor__m_processMotionInputs_0() {
     (( 0 )); return
 }
 functions -M CommandFormInputProcessor__m_processMotionInputs_0 1 1
-CommandFormInputProcessor__m_processMotionInput_1__pO() {
+CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGestureEvent=${2/#$jMIN/$jMINX}
     local -i l_motionGestureEvent=0 l_touchMotionGestureFactory=0 l_motionGestureInput=0 l_point=0 l_index=0
     (( l_motionGestureEvent = p_motionGestureEvent ))
@@ -272,8 +272,8 @@ CommandFormInputProcessor__m_processMotionInput_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this), l_point)) )); then
-            (( l_index = jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this), l_point) ))
+        if (( jt(jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)) )); then
+            (( l_index = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -301,7 +301,7 @@ CommandFormInputProcessor__m_processMotionInput_1__pO() {
         fi
         if (( jt(CommandFormInputProcessor__uget_hasPressed(this)) )); then
             if (( jt(jnot(jm_isTimeTNT_0(CommandFormInputProcessor__uget_doubleClickTimeHelper(this)))) )); then
-                (( jm_putF_3__hSOS(CommandFormInputProcessor__uget_logUtil(this), jr_str(jr_lit(jls_df8ab06db961d2aa)), this, jgetf_PROCESS_MOTION_INPUT(CommandFormInputProcessor__uget_gameInputStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(CommandFormInputProcessor__uget_logUtil(this), jr_str(jr_lit(jls_df8ab06db961d2aa)), this, jgetf_PROCESS_MOTION_INPUT(CommandFormInputProcessor__uget_gameInputStrings(this))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -323,7 +323,7 @@ CommandFormInputProcessor__m_processMotionInput_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CommandFormInputProcessor__m_processMotionInput_1__pO 2 2
+functions -M CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent 2 2
 CommandFormInputProcessor__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BasicMenuInputProcessor__m_toString_0(this)), CommandFormInputProcessor__uget_NAME_LABEL(this)), jm_toString_0(CommandFormInputProcessor__uget_form(this)))) )); return

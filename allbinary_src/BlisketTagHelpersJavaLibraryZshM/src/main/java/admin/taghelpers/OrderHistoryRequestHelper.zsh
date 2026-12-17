@@ -106,7 +106,7 @@ OrderHistoryRequestHelper__m_setOrderStatus_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(OrderHistoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_fe881e824fb99ad9)), this, jr_str(jr_lit(jls_7e21d2c19b0a4f96))) ))
+            (( jm_putF_3__hSOS__xString_0_String(OrderHistoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_fe881e824fb99ad9)), this, jr_str(jr_lit(jls_7e21d2c19b0a4f96))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -119,7 +119,7 @@ OrderHistoryRequestHelper__m_setOrderStatus_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_5ca548b63034aa72)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(OrderHistoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7e21d2c19b0a4f96)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7e21d2c19b0a4f96)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -154,7 +154,7 @@ OrderHistoryRequestHelper__m_setOrderStatus_1__pS() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(OrderHistoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_fe881e824fb99ad9)), this, jr_str(jr_lit(jls_7e21d2c19b0a4f96))) ))
+            (( jm_putF_3__hSOS__xString_0_String(OrderHistoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_fe881e824fb99ad9)), this, jr_str(jr_lit(jls_7e21d2c19b0a4f96))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -167,7 +167,7 @@ OrderHistoryRequestHelper__m_setOrderStatus_1__pS() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_56518ba6a7c533dd)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(OrderHistoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_305af53742f51766)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_305af53742f51766)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

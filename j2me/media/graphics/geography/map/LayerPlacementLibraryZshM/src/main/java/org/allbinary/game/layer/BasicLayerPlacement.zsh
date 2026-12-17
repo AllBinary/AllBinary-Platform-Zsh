@@ -78,12 +78,12 @@ BasicLayerPlacement__m_getLayerType_0() {
     (( 0 )); return
 }
 functions -M BasicLayerPlacement__m_getLayerType_0 1 1
-BasicLayerPlacement__m_setLayerType_1__pO() {
+BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType() {
     local -i this=${1/#$jMIN/$jMINX} p_layerType=${2/#$jMIN/$jMINX}
     local -i l_layerType=0
     (( l_layerType = p_layerType ))
     (( BasicLayerPlacement__uset_layerType(this, l_layerType) ))
     (( 0 )); return
 }
-functions -M BasicLayerPlacement__m_setLayerType_1__pO 2 2
+functions -M BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType 2 2
 

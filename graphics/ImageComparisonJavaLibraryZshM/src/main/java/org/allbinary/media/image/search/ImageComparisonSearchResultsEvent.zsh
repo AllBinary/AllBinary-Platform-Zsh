@@ -41,7 +41,7 @@ ImageComparisonSearchResultsEvent__init_2() {
         (( 0 )); return
     fi
     (( ImageComparisonSearchResultsEvent__initFields(this) ))
-    (( jm_setImageComparisonSearch_1__hO(this, l_imageComparisonSearch) ))
+    (( jm_setImageComparisonSearch_1__hO__xImageComparisonSearch(this, l_imageComparisonSearch) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -66,12 +66,12 @@ ImageComparisonSearchResultsEvent__m_getImageComparisonSearch_0() {
     (( 0 )); return
 }
 functions -M ImageComparisonSearchResultsEvent__m_getImageComparisonSearch_0 1 1
-ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO() {
+ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO__xImageComparisonSearch() {
     local -i this=${1/#$jMIN/$jMINX} p_imageComparisonSearch=${2/#$jMIN/$jMINX}
     local -i l_imageComparisonSearch=0
     (( l_imageComparisonSearch = p_imageComparisonSearch ))
     (( ImageComparisonSearchResultsEvent__uset_imageComparisonSearch(this, l_imageComparisonSearch) ))
     (( 0 )); return
 }
-functions -M ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO 2 2
+functions -M ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO__xImageComparisonSearch 2 2
 

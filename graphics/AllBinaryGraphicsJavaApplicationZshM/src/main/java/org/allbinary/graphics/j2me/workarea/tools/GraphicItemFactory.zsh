@@ -66,7 +66,7 @@ GraphicItemFactory__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(GraphicItemFactory__uget_graphicItems(this), LinesGraphicItem__s_getStaticName_0(), LinesGraphicItemFactory__new_0()) ))
+    (( jm_put_2__hSO__xString_LinesGraphicItemFactory(GraphicItemFactory__uget_graphicItems(this), LinesGraphicItem__s_getStaticName_0(), LinesGraphicItemFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -99,9 +99,9 @@ GraphicItemFactory__m_getInstance_1__pS() {
     (( 0 )); return
 }
 functions -M GraphicItemFactory__m_getInstance_1__pS 2 2
-GraphicItemFactory__m_getInstance_1__pO() {
+GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_graphicItemNodeList=${2/#$jMIN/$jMINX}
-    local -i l_graphicItemNodeList=0 l_numberOfItems=0 l_graphicItemHashMap=0 l_index=0 jfirst_N69971=0 l_graphicItem=0
+    local -i l_graphicItemNodeList=0 l_numberOfItems=0 l_graphicItemHashMap=0 l_index=0 jfirst_N71269=0 l_graphicItem=0
     (( l_graphicItemNodeList = p_graphicItemNodeList ))
     (( l_numberOfItems = jm_size_0(l_graphicItemNodeList) ))
     if (( (jexc != 0) )); then
@@ -115,20 +115,20 @@ GraphicItemFactory__m_getInstance_1__pO() {
         :
     fi
     (( l_index = 0 ))
-    (( jfirst_N69971 = 1 ))
+    (( jfirst_N71269 = 1 ))
     while true; do
-        if (( (!jfirst_N69971) )); then
+        if (( (!jfirst_N71269) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69971 = 0 ))
+        (( jfirst_N71269 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfItems)))) )); then
             break
         fi
-        (( l_graphicItem = GraphicItemBuilder__s_getInstance_1__hO(jm_get_1__hI(l_graphicItemNodeList, l_index)) ))
+        (( l_graphicItem = GraphicItemBuilder__s_getInstance_1__hO__xNode(jm_get_1__hI(l_graphicItemNodeList, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_2__hUO(l_graphicItemHashMap, jm_getTreeNode_0(l_graphicItem), l_graphicItem) ))
+        (( jm_put_2__hUO__x0_GraphicItemInterface(l_graphicItemHashMap, jm_getTreeNode_0(l_graphicItem), l_graphicItem) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -139,5 +139,5 @@ GraphicItemFactory__m_getInstance_1__pO() {
     (( l_graphicItemHashMap )); return
     (( 0 )); return
 }
-functions -M GraphicItemFactory__m_getInstance_1__pO 2 2
+functions -M GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList 2 2
 

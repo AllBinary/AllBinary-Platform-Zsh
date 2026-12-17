@@ -64,13 +64,13 @@ NullProgressActivity__new_0() {
     (( this )); return
 }
 functions -M NullProgressActivity__new_0 0 0
-NullProgressActivity__m_runOnUiThread_1__pO() {
+NullProgressActivity__m_runOnUiThread_1__pO__xRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_action=${2/#$jMIN/$jMINX}
     local -i l_action=0
     (( l_action = p_action ))
     (( 0 )); return
 }
-functions -M NullProgressActivity__m_runOnUiThread_1__pO 2 2
+functions -M NullProgressActivity__m_runOnUiThread_1__pO__xRunnable 2 2
 NullProgressActivity__m_onDismissTitleProgressBar_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

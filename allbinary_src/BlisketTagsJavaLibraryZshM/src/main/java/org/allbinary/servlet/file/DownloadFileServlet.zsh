@@ -67,14 +67,14 @@ DownloadFileServlet__new_0() {
     (( this )); return
 }
 functions -M DownloadFileServlet__new_0 0 0
-DownloadFileServlet__m_processRequest_2__pOO() {
+DownloadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX} p_response=${3/#$jMIN/$jMINX}
     local -i l_request=0 l_response=0 l_inputStream=0 l_requestPath=0 l_beginIndex=0 l_filePath=0 l_file=0 l_hashMap=0 l_authenticationHelper=0 l_contentType=0 l_stringBuffer=0 l_e=0 jsave_N72801=0
     (( l_request = p_request ))
     (( l_response = p_response ))
     (( l_inputStream = 0 ))
     while true; do
-        (( jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request) ))
+        (( jm_init_1__hO__xHttpServletRequest(BlisketServletUtil__s_getInstance_0(), l_request) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -123,13 +123,13 @@ DownloadFileServlet__m_processRequest_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_authenticationHelper = jm_getInstance_2__hOO(AuthenticationHelperFactory__new_0(), l_hashMap, l_request) ))
+        (( l_authenticationHelper = jm_getInstance_2__hOO__xHashMap_HttpServletRequest(AuthenticationHelperFactory__new_0(), l_hashMap, l_request) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_isAuthenticated_0(l_authenticationHelper)) )); then
-            if (( jt(jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath)) )); then
-                (( l_inputStream = jm_getFile_1__hO(CloudStreamUtil__s_getInstance_0(), l_file) ))
+            if (( jt(jm_isAuthorized_2__hOS__xAuthenticationHelper_String(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath)) )); then
+                (( l_inputStream = jm_getFile_1__hO__xAbFile(CloudStreamUtil__s_getInstance_0(), l_file) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -176,18 +176,18 @@ DownloadFileServlet__m_processRequest_2__pOO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_get_3__hOUA(StreamUtil__s_getInstance_0(), l_inputStream, jm_getOutputStream_0(l_response), jr_newArray(16348)) ))
+                (( jm_get_3__hOUA__xInputStream_0_byteA(StreamUtil__s_getInstance_0(), l_inputStream, jm_getOutputStream_0(l_response), jr_newArray(16348)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             else
-                (( jm_sendError_2__hUS(l_response, HttpServletResponse__sget_SC_UNAUTHORIZED(), jr_str(jr_lit(jls_d7cdbbdaf0295bc1))) ))
+                (( jm_sendError_2__hUS__x0_String(l_response, HttpServletResponse__sget_SC_UNAUTHORIZED(), jr_str(jr_lit(jls_d7cdbbdaf0295bc1))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
         else
-            (( jm_sendError_2__hUS(l_response, HttpServletResponse__sget_SC_UNAUTHORIZED(), jr_str(jr_lit(jls_43edb54059d1bac8))) ))
+            (( jm_sendError_2__hUS__x0_String(l_response, HttpServletResponse__sget_SC_UNAUTHORIZED(), jr_str(jr_lit(jls_43edb54059d1bac8))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -198,7 +198,7 @@ DownloadFileServlet__m_processRequest_2__pOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(DownloadFileServlet__uget_logUtil(this), jgetf_EXCEPTION(DownloadFileServlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DownloadFileServlet__uget_logUtil(this), jgetf_EXCEPTION(DownloadFileServlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -214,7 +214,7 @@ DownloadFileServlet__m_processRequest_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream))) )); then
+    if (( jt(jnot(jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream))) )); then
         :
     fi
     if (( (jexc == 0) )); then
@@ -225,31 +225,31 @@ DownloadFileServlet__m_processRequest_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M DownloadFileServlet__m_processRequest_2__pOO 3 3
-DownloadFileServlet__m_doGet_2__pOO() {
+functions -M DownloadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse 3 3
+DownloadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX} p_response=${3/#$jMIN/$jMINX}
     local -i l_request=0 l_response=0
     (( l_request = p_request ))
     (( l_response = p_response ))
-    (( jm_processRequest_2__hOO(this, l_request, l_response) ))
+    (( jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DownloadFileServlet__m_doGet_2__pOO 3 3
-DownloadFileServlet__m_doPost_2__pOO() {
+functions -M DownloadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse 3 3
+DownloadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX} p_response=${3/#$jMIN/$jMINX}
     local -i l_request=0 l_response=0
     (( l_request = p_request ))
     (( l_response = p_response ))
-    (( jm_processRequest_2__hOO(this, l_request, l_response) ))
+    (( jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this, l_request, l_response) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DownloadFileServlet__m_doPost_2__pOO 3 3
+functions -M DownloadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse 3 3
 DownloadFileServlet__m_getServletInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jr_str(jr_lit(jls_b2a745a1bffd534d)) )); return

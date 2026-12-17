@@ -118,16 +118,16 @@ NoTemplateTransformInfoObjectConfig__new_3() {
     (( this )); return
 }
 functions -M NoTemplateTransformInfoObjectConfig__new_3 3 3
-NoTemplateTransformInfoObjectConfig__m_generate_1__pO() {
+NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_objectConfigDocument=${2/#$jMIN/$jMINX}
     local -i l_objectConfigDocument=0 l_docString=0 l_storeName=0 l_viewName=0 l_hashMap=0 l_VARKEY=0 l_pageName=0 l_replace=0 l_newObjectConfigDocument=0
     (( l_objectConfigDocument = p_objectConfigDocument ))
-    (( l_docString = XmlDocumentHelper__s_toString_1__hO(l_objectConfigDocument) ))
+    (( l_docString = XmlDocumentHelper__s_toString_1__hO__xDocument(l_objectConfigDocument) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_cb8e3d315b272f2c)), l_docString), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
+        (( jm_putF_3__hSOS__xString_0_String(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_cb8e3d315b272f2c)), l_docString), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -173,7 +173,7 @@ NoTemplateTransformInfoObjectConfig__m_generate_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4f4b33a74005914e)), XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument)), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
+        (( jm_putF_3__hSOS__xString_0_String(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4f4b33a74005914e)), XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument)), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -181,7 +181,7 @@ NoTemplateTransformInfoObjectConfig__m_generate_1__pO() {
     (( l_newObjectConfigDocument )); return
     (( 0 )); return
 }
-functions -M NoTemplateTransformInfoObjectConfig__m_generate_1__pO 2 2
+functions -M NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_cb8e3d315b272f2c=(73 110 105 116 105 97 108 32 79 98 106 101 99 116 67 111 110 102 105 103 58 32)
 typeset -ga jls_9589b49b5825ffb9=(103 101 110 101 114 97 116 101 40 41)

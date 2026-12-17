@@ -47,7 +47,7 @@ GameOptionsForm__init_4() {
         (( 0 )); return
     fi
     (( GameOptionsForm__initFields(this) ))
-    (( jm_putF_3__hSOS(GameOptionsForm__uget_logUtil(this), jgetf_START(GameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameOptionsForm__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameOptionsForm__uget_logUtil(this), jgetf_START(GameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameOptionsForm__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -59,19 +59,19 @@ GameOptionsForm__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE()) ))
+    (( jm_addChoiceGroup_3__hOUI__x0_0_int(l_gameFeatureFormUtil, this, jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(GameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE()) ))
+    (( jm_addChoiceGroup_3__hOUI__x0_0_int(l_gameFeatureFormUtil, this, jm_get_0(GameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initCommands_1__hO(this, l_commandListener) ))
+    (( jm_initCommands_1__hO__xCommandListener(this, l_commandListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setItemStateListener_1__hO(this, GameFeatureItemStateListener__new_1(this)) ))
+    (( jm_setItemStateListener_1__hO__xGameFeatureItemStateListener(this, GameFeatureItemStateListener__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -94,7 +94,7 @@ GameOptionsForm__new_4() {
     (( this )); return
 }
 functions -M GameOptionsForm__new_4 4 4
-GameOptionsForm__m_closeClientInformation_1__pO() {
+GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -102,13 +102,13 @@ GameOptionsForm__m_closeClientInformation_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_save_1__hO(this, l_abeClientInformation) ))
+    (( jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameOptionsForm__m_closeClientInformation_1__pO 2 2
+functions -M GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface 2 2
 GameOptionsForm__m_addTextFieldsIfSimulated_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_key=0 l_hashtable=0 l_listCanBeNull=0 l_list=0
@@ -140,7 +140,7 @@ GameOptionsForm__m_addTextFieldsIfSimulated_0() {
 functions -M GameOptionsForm__m_addTextFieldsIfSimulated_0 1 1
 GameOptionsForm__m_addTextFields_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_size=0 l_objectArray=0 l_gameConfigurationTextInput=0 l_textField=0 l_index=0 jfirst_N82421=0
+    local -i l_hashtable=0 l_size=0 l_objectArray=0 l_gameConfigurationTextInput=0 l_textField=0 l_index=0 jfirst_N83157=0
     (( l_hashtable = GameConfigurationTextInput__s_getHashtable_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -149,23 +149,23 @@ GameOptionsForm__m_addTextFields_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable) ))
+    (( l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_gameConfigurationTextInput = 0 ))
     (( l_textField = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N82421 = 1 ))
+    (( jfirst_N83157 = 1 ))
     while true; do
-        if (( (!jfirst_N82421) )); then
+        if (( (!jfirst_N83157) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N82421 = 0 ))
+        (( jfirst_N83157 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_gameConfigurationTextInput = jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)) ))
+        (( l_gameConfigurationTextInput = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -173,7 +173,7 @@ GameOptionsForm__m_addTextFields_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendItem_2__hOO(GameOptionsForm__uget_meUtil(this), this, l_textField) ))
+        (( jm_appendItem_2__hOO__x0_TextField(GameOptionsForm__uget_meUtil(this), this, l_textField) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -186,7 +186,7 @@ GameOptionsForm__m_addTextFields_0() {
 functions -M GameOptionsForm__m_addTextFields_0 1 1
 GameOptionsForm__m_addConfiguration_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_METHOD_NAME=0 l_NAME=0 l_list=0 l_GAUGE_CHANGE=0 l_stringMaker=0 l_size=0 l_gameConfiguration=0 l_gauge=0 l_index=0 jfirst_N83059=0
+    local -i l_METHOD_NAME=0 l_NAME=0 l_list=0 l_GAUGE_CHANGE=0 l_stringMaker=0 l_size=0 l_gameConfiguration=0 l_gauge=0 l_index=0 jfirst_N83795=0
     (( l_METHOD_NAME = jr_str(jr_lit(jls_8ee8583bf83f6331)) ))
     (( l_NAME = jr_str(jr_lit(jls_5e76f9640107b2bb)) ))
     (( l_list = jm_getOptionsBasicArrayList_0(GameConfigurationSingleton__s_getInstance_0()) ))
@@ -208,12 +208,12 @@ GameOptionsForm__m_addConfiguration_0() {
     (( l_gameConfiguration = 0 ))
     (( l_gauge = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N83059 = 1 ))
+    (( jfirst_N83795 = 1 ))
     while true; do
-        if (( (!jfirst_N83059) )); then
+        if (( (!jfirst_N83795) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N83059 = 0 ))
+        (( jfirst_N83795 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -225,7 +225,7 @@ GameOptionsForm__m_addConfiguration_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(GameOptionsForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_NAME), jm_toString_0(l_gameConfiguration))), this, l_METHOD_NAME) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameOptionsForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_NAME), jm_toString_0(l_gameConfiguration))), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -233,15 +233,15 @@ GameOptionsForm__m_addConfiguration_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setDefaultCommand_1__hO(l_gauge, l_GAUGE_CHANGE) ))
+        (( jm_setDefaultCommand_1__hO__xCommand(l_gauge, l_GAUGE_CHANGE) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setItemCommandListener_1__hO(l_gauge, GameFeatureItemCommandListener__new_1(this)) ))
+        (( jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener(l_gauge, GameFeatureItemCommandListener__new_1(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendItem_2__hOO(GameOptionsForm__uget_meUtil(this), this, l_gauge) ))
+        (( jm_appendItem_2__hOO__x0_GameConfigurationGauge(GameOptionsForm__uget_meUtil(this), this, l_gauge) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -252,7 +252,7 @@ GameOptionsForm__m_addConfiguration_0() {
     (( 0 )); return
 }
 functions -M GameOptionsForm__m_addConfiguration_0 1 1
-GameOptionsForm__m_initCommands_1__pO() {
+GameOptionsForm__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
     local -i l_cmdListener=0 l_gameCommandsFactory=0
     (( l_cmdListener = p_cmdListener ))
@@ -272,16 +272,16 @@ GameOptionsForm__m_initCommands_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCommandListener_1__hO(this, l_cmdListener) ))
+    (( jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameOptionsForm__m_initCommands_1__pO 2 2
-GameOptionsForm__m_save_1__pO() {
+functions -M GameOptionsForm__m_initCommands_1__pO__xCommandListener 2 2
+GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_size=0 l_item=0 l_index=0 jfirst_N83800=0 l_hashtable=0 l_SCALE=0 l_keyValuePersistance=0 l_list=0 l_size2=0 l_integer=0 jfirst_N84577=0
+    local -i l_abeClientInformation=0 l_size=0 l_item=0 l_index=0 jfirst_N84536=0 l_hashtable=0 l_SCALE=0 l_keyValuePersistance=0 l_list=0 l_size2=0 l_integer=0 jfirst_N85313=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_size = jm_size_0(this) ))
     if (( (jexc != 0) )); then
@@ -289,12 +289,12 @@ GameOptionsForm__m_save_1__pO() {
     fi
     (( l_item = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N83800 = 1 ))
+    (( jfirst_N84536 = 1 ))
     while true; do
-        if (( (!jfirst_N83800) )); then
+        if (( (!jfirst_N84536) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N83800 = 0 ))
+        (( jfirst_N84536 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -303,12 +303,12 @@ GameOptionsForm__m_save_1__pO() {
             break
         fi
         if (( jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) )); then
-            (( jm_update_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item) ))
+            (( jm_update_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb(jisa(jclass(l_item), jcid_TextField))) )); then
-            (( GameConfigurationTextInput__s_update_1__hO(l_item) ))
+            (( GameConfigurationTextInput__s_update_1__hO__xTextField(l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -341,7 +341,7 @@ GameOptionsForm__m_save_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation) ))
+    (( jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -349,7 +349,7 @@ GameOptionsForm__m_save_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_save_2__hOO(l_keyValuePersistance, l_abeClientInformation, l_hashtable) ))
+    (( jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable(l_keyValuePersistance, l_abeClientInformation, l_hashtable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -359,12 +359,12 @@ GameOptionsForm__m_save_1__pO() {
     fi
     (( l_integer = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N84577 = 1 ))
+    (( jfirst_N85313 = 1 ))
     while true; do
-        if (( (!jfirst_N84577) )); then
+        if (( (!jfirst_N85313) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N84577 = 0 ))
+        (( jfirst_N85313 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
@@ -372,7 +372,7 @@ GameOptionsForm__m_save_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_delete_2__hOI(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer)) ))
+        (( jm_delete_2__hOI__xAbeClientInformationInterface_int(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -382,7 +382,7 @@ GameOptionsForm__m_save_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GameOptionsForm__m_save_1__pO 2 2
+functions -M GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_8ee8583bf83f6331=(97 100 100 67 111 110 102 105 103 117 114 97 116 105 111 110)
 typeset -ga jls_5e76f9640107b2bb=(78 97 109 101 58 32)

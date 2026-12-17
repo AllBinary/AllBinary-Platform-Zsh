@@ -53,7 +53,7 @@ GameInputMapping__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hO(this, l_gameKey) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, l_gameKey) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -72,14 +72,14 @@ GameInputMapping__new_2() {
     (( this )); return
 }
 functions -M GameInputMapping__new_2 2 2
-GameInputMapping__m_setGameKey_1__pO() {
+GameInputMapping__m_setGameKey_1__pO__xGameKey() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKey=${2/#$jMIN/$jMINX}
     local -i l_gameKey=0
     (( l_gameKey = p_gameKey ))
     (( GameInputMapping__uset_gameKey(this, l_gameKey) ))
     (( 0 )); return
 }
-functions -M GameInputMapping__m_setGameKey_1__pO 2 2
+functions -M GameInputMapping__m_setGameKey_1__pO__xGameKey 2 2
 GameInputMapping__m_getGameKey_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GameInputMapping__uget_gameKey(this) )); return

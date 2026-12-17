@@ -66,7 +66,7 @@ ScoreComparator__m_getBestScore_0() {
     (( 0 )); return
 }
 functions -M ScoreComparator__m_getBestScore_0 1 1
-ScoreComparator__m_compare_2__pAA() {
+ScoreComparator__m_compare_2__pAA__xbyteA_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_recordOne=${2/#$jMIN/$jMINX} p_recordTwo=${3/#$jMIN/$jMINX}
     local -i l_recordOne=0 l_recordTwo=0 l_byteArrayInputStreamOne=0 l_inputStreamOne=0 l_byteArrayInputStreamTwo=0 l_inputStreamTwo=0 l_scoreOne=0 l_scoreTwo=0 l_e=0 l_commonStrings=0
     (( l_recordOne = p_recordOne ))
@@ -115,7 +115,7 @@ ScoreComparator__m_compare_2__pAA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9d95c2d7b3a21700)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9d95c2d7b3a21700)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -126,7 +126,7 @@ ScoreComparator__m_compare_2__pAA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9d95c2d7b3a21700)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9d95c2d7b3a21700)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -137,7 +137,7 @@ ScoreComparator__m_compare_2__pAA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9d95c2d7b3a21700)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9d95c2d7b3a21700)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -152,7 +152,7 @@ ScoreComparator__m_compare_2__pAA() {
     fi
     (( 0 )); return
 }
-functions -M ScoreComparator__m_compare_2__pAA 3 3
+functions -M ScoreComparator__m_compare_2__pAA__xbyteA_byteA 3 3
 ScoreComparator__m_getHighTooLow_2__pLL() {
     local -i this=${1/#$jMIN/$jMINX} p_scoreOne=${2/#$jMIN/$jMINX} p_scoreTwo=${3/#$jMIN/$jMINX}
     local -i l_scoreOne=0 l_scoreTwo=0

@@ -70,7 +70,7 @@ LinePathAnimation__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M LinePathAnimation__s_getInstance_0 0 0
-LinePathAnimation__m_paint_4__pOOOO() {
+LinePathAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_point=${3/#$jMIN/$jMINX} p_nextPoint=${4/#$jMIN/$jMINX} p_tiledLayer=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_point=0 l_nextPoint=0 l_tiledLayer=0
     (( l_graphics = p_graphics ))
@@ -83,5 +83,5 @@ LinePathAnimation__m_paint_4__pOOOO() {
     fi
     (( 0 )); return
 }
-functions -M LinePathAnimation__m_paint_4__pOOOO 5 5
+functions -M LinePathAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer 5 5
 

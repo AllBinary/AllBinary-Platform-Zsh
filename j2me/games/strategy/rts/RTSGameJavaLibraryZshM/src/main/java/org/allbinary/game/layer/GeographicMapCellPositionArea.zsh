@@ -88,15 +88,15 @@ GeographicMapCellPositionArea__new_1() {
     (( this )); return
 }
 functions -M GeographicMapCellPositionArea__new_1 1 1
-GeographicMapCellPositionArea__m_update_1__pO() {
+GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
-    (( GeographicMapCellPositionArea__uset_occupyingGeographicMapCellPositionList(this, jm_getAllXY_5__hOOIIO(GeographicMapCellPositionArea__uget_layerCoveringCellPositionsUtil(this), l_geographicMapInterface, GeographicMapCellPositionArea__uget_layerInterface(this), jm_getXP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), jm_getYP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), GeographicMapCellPositionArea__uget_reusableOccupyingGeographicMapCellPositionList(this))) ))
+    (( GeographicMapCellPositionArea__uset_occupyingGeographicMapCellPositionList(this, jm_getAllXY_5__hOOIIO__xBasicGeographicMap_0_int_int_0(GeographicMapCellPositionArea__uget_layerCoveringCellPositionsUtil(this), l_geographicMapInterface, GeographicMapCellPositionArea__uget_layerInterface(this), jm_getXP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), jm_getYP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), GeographicMapCellPositionArea__uget_reusableOccupyingGeographicMapCellPositionList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GeographicMapCellPositionArea__uset_surroundingGeographicMapCellPositionList(this, jm_getAllSurrounding_3__hOOO(GeographicMapCellPositionArea__uget_cellPositionsUtil(this), l_geographicMapInterface, GeographicMapCellPositionArea__uget_occupyingGeographicMapCellPositionList(this), GeographicMapCellPositionArea__uget_reusableSurroundingGeographicMapCellPositionList(this))) ))
+    (( GeographicMapCellPositionArea__uset_surroundingGeographicMapCellPositionList(this, jm_getAllSurrounding_3__hOOO__xBasicGeographicMap_0_0(GeographicMapCellPositionArea__uget_cellPositionsUtil(this), l_geographicMapInterface, GeographicMapCellPositionArea__uget_occupyingGeographicMapCellPositionList(this), GeographicMapCellPositionArea__uget_reusableSurroundingGeographicMapCellPositionList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,7 +106,7 @@ GeographicMapCellPositionArea__m_update_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GeographicMapCellPositionArea__m_update_1__pO 2 2
+functions -M GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap 2 2
 GeographicMapCellPositionArea__m_getOccupyingGeographicMapCellPositionList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GeographicMapCellPositionArea__uget_occupyingGeographicMapCellPositionList(this) )); return

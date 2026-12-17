@@ -73,11 +73,11 @@ LivesHudWidget__new_4() {
     (( this )); return
 }
 functions -M LivesHudWidget__new_4 4 4
-LivesHudWidget__m_updateMeasurement_1__pO() {
+LivesHudWidget__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_maxLives=0 l_index=0 jfirst_N69809=0
     (( l_graphics = p_graphics ))
-    (( BasicHud__m_updateMeasurement_1__hO(this, l_graphics) ))
+    (( BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -105,19 +105,19 @@ LivesHudWidget__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M LivesHudWidget__m_updateMeasurement_1__pO 2 2
-LivesHudWidget__m_onDisplayChangeEvent_1__pO() {
+functions -M LivesHudWidget__m_updateMeasurement_1__pO__xGraphics 2 2
+LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_displayChangeEvent=${2/#$jMIN/$jMINX}
     local -i l_displayChangeEvent=0
     (( l_displayChangeEvent = p_displayChangeEvent ))
-    (( BasicHud__m_onDisplayChangeEvent_1__hO(this, l_displayChangeEvent) ))
+    (( BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( LivesHudWidget__uset_myFontProcessor(this, LivesHudWidget__uget_updateMyFontProcessor(this)) ))
     (( 0 )); return
 }
-functions -M LivesHudWidget__m_onDisplayChangeEvent_1__pO 2 2
+functions -M LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2 2
 LivesHudWidget__m_setX_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX}
     local -i l_x=0
@@ -130,11 +130,11 @@ LivesHudWidget__m_setX_1__pI() {
     (( 0 )); return
 }
 functions -M LivesHudWidget__m_setX_1__pI 2 2
-LivesHudWidget__m_paint_1__pO() {
+LivesHudWidget__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_index=0 jfirst_N70275=0
     (( l_graphics = p_graphics ))
-    (( jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -145,7 +145,7 @@ LivesHudWidget__m_paint_1__pO() {
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this)) ))
+        (( jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -155,14 +155,14 @@ LivesHudWidget__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M LivesHudWidget__m_paint_1__pO 2 2
-LivesHudWidget__m_paintThreed_1__pO() {
+functions -M LivesHudWidget__m_paint_1__pO__xGraphics 2 2
+LivesHudWidget__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M LivesHudWidget__m_paintThreed_1__pO 2 2
+functions -M LivesHudWidget__m_paintThreed_1__pO__xGraphics 2 2
 LivesHudWidget__m_getLifeInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( LivesHudWidget__uget_lifeInterface(this) )); return

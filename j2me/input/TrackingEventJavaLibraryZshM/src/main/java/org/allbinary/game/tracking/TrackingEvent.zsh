@@ -45,7 +45,7 @@ TrackingEvent__init_1() {
     fi
     (( TrackingEvent__initFields(this) ))
     if (( jt(jb((l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0()))) )); then
-        (( jm_setLayerInterface_1__hO(this, l_allBinaryLayerInterface) ))
+        (( jm_setLayerInterface_1__hO__xAllBinaryLayer(this, l_allBinaryLayerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -65,39 +65,39 @@ TrackingEvent__new_1() {
     (( this )); return
 }
 functions -M TrackingEvent__new_1 1 1
-TrackingEvent__m_init_1__pO() {
+TrackingEvent__m_init_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( jm_setSource_1__hO(this, l_anyType) ))
+    (( jm_setSource_1__hO__xAny(this, l_anyType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TrackingEvent__m_init_1__pO 2 2
+functions -M TrackingEvent__m_init_1__pO__xAny 2 2
 TrackingEvent__m_getLayerInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TrackingEvent__uget_layerInterface(this) )); return
     (( 0 )); return
 }
 functions -M TrackingEvent__m_getLayerInterface_0 1 1
-TrackingEvent__m_setLayerInterface_1__pO() {
+TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
     (( TrackingEvent__uset_layerInterface(this, l_layerInterface) ))
     (( 0 )); return
 }
-functions -M TrackingEvent__m_setLayerInterface_1__pO 2 2
-TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO() {
+functions -M TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer 2 2
+TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
     (( TrackingEvent__uset_layerInterface(this, l_layerInterface) ))
     (( 0 )); return
 }
-functions -M TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO 2 2
+functions -M TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer 2 2
 TrackingEvent__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0

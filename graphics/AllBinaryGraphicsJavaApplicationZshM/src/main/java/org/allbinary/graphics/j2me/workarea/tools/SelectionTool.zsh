@@ -94,13 +94,13 @@ SelectionTool__new_1() {
     (( this )); return
 }
 functions -M SelectionTool__new_1 1 1
-SelectionTool__m_setColor_1__pO() {
+SelectionTool__m_setColor_1__pO__xColor() {
     local -i this=${1/#$jMIN/$jMINX} p_color=${2/#$jMIN/$jMINX}
     local -i l_color=0
     (( l_color = p_color ))
     (( 0 )); return
 }
-functions -M SelectionTool__m_setColor_1__pO 2 2
+functions -M SelectionTool__m_setColor_1__pO__xColor 2 2
 SelectionTool__m_getTreeNode_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -113,13 +113,13 @@ SelectionTool__m_getPointsInterface_0() {
     (( 0 )); return
 }
 functions -M SelectionTool__m_getPointsInterface_0 1 1
-SelectionTool__m_setPointsInterface_1__pO() {
+SelectionTool__m_setPointsInterface_1__pO__xPoints() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX}
     local -i l_points=0
     (( l_points = p_points ))
     (( 0 )); return
 }
-functions -M SelectionTool__m_setPointsInterface_1__pO 2 2
+functions -M SelectionTool__m_setPointsInterface_1__pO__xPoints 2 2
 SelectionTool__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 1 )); return
@@ -142,13 +142,13 @@ SelectionTool__m_activate_0() {
     (( 0 )); return
 }
 functions -M SelectionTool__m_activate_0 1 1
-SelectionTool__m_setFulcrumPoint_1__pO() {
+SelectionTool__m_setFulcrumPoint_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_point=0
     (( l_point = p_point ))
     (( 0 )); return
 }
-functions -M SelectionTool__m_setFulcrumPoint_1__pO 2 2
+functions -M SelectionTool__m_setFulcrumPoint_1__pO__xGPoint 2 2
 SelectionTool__m_translate_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
     local -i l_x=0 l_y=0
@@ -193,7 +193,7 @@ SelectionTool__m_getAngle_0() {
 functions -M SelectionTool__m_getAngle_0 1 1
 SelectionTool__m_makeSelection_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_xRect=0 l_xRect2=0 l_yRect=0 l_yRect2=0 l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N77172=0 l_item=0
+    local -i l_xRect=0 l_xRect2=0 l_yRect=0 l_yRect2=0 l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N78300=0 l_item=0
     (( l_xRect = jm_getXRect_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -220,12 +220,12 @@ SelectionTool__m_makeSelection_0() {
     fi
     (( l_size = jr_alen(l_graphicItemArray) ))
     (( l_index = 0 ))
-    (( jfirst_N77172 = 1 ))
+    (( jfirst_N78300 = 1 ))
     while true; do
-        if (( (!jfirst_N77172) )); then
+        if (( (!jfirst_N78300) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77172 = 0 ))
+        (( jfirst_N78300 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -234,7 +234,7 @@ SelectionTool__m_makeSelection_0() {
             break
         fi
         if (( jt(jb((jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0()))) )); then
-            if (( jt(RectangleCollisionPointUtil__s_allPointsInsideCell_7__hIIIIUII(l_xRect, l_yRect, l_xRect2, l_yRect2, jm_getPoints_0(jm_getPointsInterface_0(l_item)), jm_getXPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)), jm_getYPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)))) )); then
+            if (( jt(RectangleCollisionPointUtil__s_allPointsInsideCell_7__hIIIIUII__xint_int_int_int_0_int_int(l_xRect, l_yRect, l_xRect2, l_yRect2, jm_getPoints_0(jm_getPointsInterface_0(l_item)), jm_getXPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)), jm_getYPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)))) )); then
                 (( jm_setColor_1__hU(l_item, Color__sget_YELLOW()) ))
                 if (( (jexc != 0) )); then
                     break
@@ -303,7 +303,7 @@ SelectionTool__m_getYRect_0() {
     (( 0 )); return
 }
 functions -M SelectionTool__m_getYRect_0 1 1
-SelectionTool__m_paint_5__pOOOII() {
+SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_g=${2/#$jMIN/$jMINX} p_canvasAngle=${3/#$jMIN/$jMINX} p_dimension=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX}
     local -i l_g=0 l_canvasAngle=0 l_dimension=0 l_x=0 l_y=0 l_xRect=0 l_width=0 l_yRect=0 l_height=0
     (( l_g = p_g ))
@@ -337,28 +337,28 @@ SelectionTool__m_paint_5__pOOOII() {
     fi
     (( 0 )); return
 }
-functions -M SelectionTool__m_paint_5__pOOOII 6 6
-SelectionTool__m_toDom_1__pO() {
+functions -M SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int 6 6
+SelectionTool__m_toDom_1__pO__xCanvasDom() {
     local -i this=${1/#$jMIN/$jMINX} p_canvasDom=${2/#$jMIN/$jMINX}
     local -i l_canvasDom=0
     (( l_canvasDom = p_canvasDom ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M SelectionTool__m_toDom_1__pO 2 2
+functions -M SelectionTool__m_toDom_1__pO__xCanvasDom 2 2
 SelectionTool__m_removePoint_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
     (( 0 )); return
 }
 functions -M SelectionTool__m_removePoint_0 1 1
-SelectionTool__m_addPoint_1__pO() {
+SelectionTool__m_addPoint_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_point=0
     (( l_point = p_point ))
     (( 0 )); return
 }
-functions -M SelectionTool__m_addPoint_1__pO 2 2
+functions -M SelectionTool__m_addPoint_1__pO__xGPoint 2 2
 SelectionTool__m_getName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( SelectionTool__sget_NAME() )); return
@@ -371,7 +371,7 @@ SelectionTool__s_getStaticName_0() {
     (( 0 )); return
 }
 functions -M SelectionTool__s_getStaticName_0 0 0
-SelectionTool__m_mouseClicked_3__pOII() {
+SelectionTool__m_mouseClicked_3__pOII__xMouseEvent_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX} p_xPixelsPerCell=${3/#$jMIN/$jMINX} p_yPixelsPerCell=${4/#$jMIN/$jMINX}
     local -i l_mouseEvent=0 l_xPixelsPerCell=0 l_yPixelsPerCell=0
     (( l_mouseEvent = p_mouseEvent ))
@@ -379,8 +379,8 @@ SelectionTool__m_mouseClicked_3__pOII() {
     (( l_yPixelsPerCell = p_yPixelsPerCell ))
     (( 0 )); return
 }
-functions -M SelectionTool__m_mouseClicked_3__pOII 4 4
-SelectionTool__m_mouseMoved_3__pOII() {
+functions -M SelectionTool__m_mouseClicked_3__pOII__xMouseEvent_int_int 4 4
+SelectionTool__m_mouseMoved_3__pOII__xMouseEvent_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX} p_xPixelsPerCell=${3/#$jMIN/$jMINX} p_yPixelsPerCell=${4/#$jMIN/$jMINX}
     local -i l_mouseEvent=0 l_xPixelsPerCell=0 l_yPixelsPerCell=0
     (( l_mouseEvent = p_mouseEvent ))
@@ -388,28 +388,28 @@ SelectionTool__m_mouseMoved_3__pOII() {
     (( l_yPixelsPerCell = p_yPixelsPerCell ))
     (( 0 )); return
 }
-functions -M SelectionTool__m_mouseMoved_3__pOII 4 4
-SelectionTool__m_mouseEntered_1__pO() {
+functions -M SelectionTool__m_mouseMoved_3__pOII__xMouseEvent_int_int 4 4
+SelectionTool__m_mouseEntered_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX}
     local -i l_mouseEvent=0
     (( l_mouseEvent = p_mouseEvent ))
     (( 0 )); return
 }
-functions -M SelectionTool__m_mouseEntered_1__pO 2 2
-SelectionTool__m_mouseExited_1__pO() {
+functions -M SelectionTool__m_mouseEntered_1__pO__xMouseEvent 2 2
+SelectionTool__m_mouseExited_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX}
     local -i l_mouseEvent=0
     (( l_mouseEvent = p_mouseEvent ))
     (( 0 )); return
 }
-functions -M SelectionTool__m_mouseExited_1__pO 2 2
-SelectionTool__m_mousePressed_3__pOII() {
+functions -M SelectionTool__m_mouseExited_1__pO__xMouseEvent 2 2
+SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX} p_xPixelsPerCell=${3/#$jMIN/$jMINX} p_yPixelsPerCell=${4/#$jMIN/$jMINX}
     local -i l_mouseEvent=0 l_xPixelsPerCell=0 l_yPixelsPerCell=0
     (( l_mouseEvent = p_mouseEvent ))
     (( l_xPixelsPerCell = p_xPixelsPerCell ))
     (( l_yPixelsPerCell = p_yPixelsPerCell ))
-    (( jm_putF_3__hSOS(SelectionTool__uget_logUtil(this), jgetf_START(SelectionTool__uget_commonStrings(this)), this, jgetf_MOUSE_PRESSED(MouseStrings__s_getInstance_0())) ))
+    (( jm_putF_3__hSOS__xString_0_String(SelectionTool__uget_logUtil(this), jgetf_START(SelectionTool__uget_commonStrings(this)), this, jgetf_MOUSE_PRESSED(MouseStrings__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -420,14 +420,14 @@ SelectionTool__m_mousePressed_3__pOII() {
     (( SelectionTool__uset_endPoint(this, SelectionTool__uget_startPoint(this)) ))
     (( 0 )); return
 }
-functions -M SelectionTool__m_mousePressed_3__pOII 4 4
-SelectionTool__m_mouseReleased_3__pOII() {
+functions -M SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int 4 4
+SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX} p_xPixelsPerCell=${3/#$jMIN/$jMINX} p_yPixelsPerCell=${4/#$jMIN/$jMINX}
     local -i l_mouseEvent=0 l_xPixelsPerCell=0 l_yPixelsPerCell=0
     (( l_mouseEvent = p_mouseEvent ))
     (( l_xPixelsPerCell = p_xPixelsPerCell ))
     (( l_yPixelsPerCell = p_yPixelsPerCell ))
-    (( jm_putF_3__hSOS(SelectionTool__uget_logUtil(this), jgetf_START(SelectionTool__uget_commonStrings(this)), this, jgetf_MOUSE_RELEASED(MouseStrings__s_getInstance_0())) ))
+    (( jm_putF_3__hSOS__xString_0_String(SelectionTool__uget_logUtil(this), jgetf_START(SelectionTool__uget_commonStrings(this)), this, jgetf_MOUSE_RELEASED(MouseStrings__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -442,8 +442,8 @@ SelectionTool__m_mouseReleased_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M SelectionTool__m_mouseReleased_3__pOII 4 4
-SelectionTool__m_mouseDragged_3__pOII() {
+functions -M SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int 4 4
+SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX} p_xPixelsPerCell=${3/#$jMIN/$jMINX} p_yPixelsPerCell=${4/#$jMIN/$jMINX}
     local -i l_mouseEvent=0 l_xPixelsPerCell=0 l_yPixelsPerCell=0
     (( l_mouseEvent = p_mouseEvent ))
@@ -455,8 +455,8 @@ SelectionTool__m_mouseDragged_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M SelectionTool__m_mouseDragged_3__pOII 4 4
-SelectionTool__m_keyPressed_1__pO() {
+functions -M SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int 4 4
+SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_keyEvent=${2/#$jMIN/$jMINX}
     local -i l_keyEvent=0
     (( l_keyEvent = p_keyEvent ))
@@ -465,8 +465,8 @@ SelectionTool__m_keyPressed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M SelectionTool__m_keyPressed_1__pO 2 2
-SelectionTool__m_keyReleased_1__pO() {
+functions -M SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent 2 2
+SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_keyEvent=${2/#$jMIN/$jMINX}
     local -i l_keyEvent=0
     (( l_keyEvent = p_keyEvent ))
@@ -475,14 +475,14 @@ SelectionTool__m_keyReleased_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M SelectionTool__m_keyReleased_1__pO 2 2
-SelectionTool__m_keyTyped_1__pO() {
+functions -M SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent 2 2
+SelectionTool__m_keyTyped_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_keyEvent=${2/#$jMIN/$jMINX}
     local -i l_keyEvent=0
     (( l_keyEvent = p_keyEvent ))
     (( 0 )); return
 }
-functions -M SelectionTool__m_keyTyped_1__pO 2 2
+functions -M SelectionTool__m_keyTyped_1__pO__xAwtKeyEvent 2 2
 SelectionTool__m_duplicate_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

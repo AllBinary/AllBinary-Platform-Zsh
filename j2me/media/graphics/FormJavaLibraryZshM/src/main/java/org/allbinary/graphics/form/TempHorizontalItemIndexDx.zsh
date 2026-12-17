@@ -56,15 +56,15 @@ TempHorizontalItemIndexDx__new_1() {
     (( this )); return
 }
 functions -M TempHorizontalItemIndexDx__new_1 1 1
-TempHorizontalItemIndexDx__m_getDx_4__pIOII() {
+TempHorizontalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX} p_dx=${4/#$jMIN/$jMINX} p_dy=${5/#$jMIN/$jMINX}
     local -i l_index=0 l_item=0 l_dx=0 l_dy=0
     (( l_index = p_index ))
     (( l_item = p_item ))
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
-    (( jm_getXTempHorizontalForm_4__hIOII(TempHorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy) )); return
+    (( jm_getXTempHorizontalForm_4__hIOII__xint_ABCustomItem_int_int(TempHorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this), l_index, l_item, l_dx, l_dy) )); return
     (( 0 )); return
 }
-functions -M TempHorizontalItemIndexDx__m_getDx_4__pIOII 5 5
+functions -M TempHorizontalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int 5 5
 

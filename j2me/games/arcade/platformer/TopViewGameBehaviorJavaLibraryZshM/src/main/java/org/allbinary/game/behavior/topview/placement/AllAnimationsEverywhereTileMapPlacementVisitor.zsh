@@ -50,9 +50,9 @@ AllAnimationsEverywhereTileMapPlacementVisitor__new_0() {
     (( this )); return
 }
 functions -M AllAnimationsEverywhereTileMapPlacementVisitor__new_0 0 0
-AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA() {
+AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA() {
     local -i this=${1/#$jMIN/$jMINX} p_lastMap=${2/#$jMIN/$jMINX} p_mapData=${3/#$jMIN/$jMINX}
-    local -i l_lastMap=0 l_mapData=0 l_size=0 l_size2=0 l_index=0 jfirst_N67621=0 l_index2=0 jfirst_N67629=0
+    local -i l_lastMap=0 l_mapData=0 l_size=0 l_size2=0 l_index=0 jfirst_N67648=0 l_index2=0 jfirst_N67656=0
     (( l_lastMap = p_lastMap ))
     (( l_mapData = p_mapData ))
     (( l_size = jr_alen(l_mapData) ))
@@ -61,22 +61,22 @@ AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67621 = 1 ))
+    (( jfirst_N67648 = 1 ))
     while true; do
-        if (( (!jfirst_N67621) )); then
+        if (( (!jfirst_N67648) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67621 = 0 ))
+        (( jfirst_N67648 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
         (( l_index2 = 0 ))
-        (( jfirst_N67629 = 1 ))
+        (( jfirst_N67656 = 1 ))
         while true; do
-            if (( (!jfirst_N67629) )); then
+            if (( (!jfirst_N67656) )); then
                 (( l_index2 = ji((l_index2 + 7)) ))
             fi
-            (( jfirst_N67629 = 0 ))
+            (( jfirst_N67656 = 0 ))
             if (( (!jt(jb((l_index2 < l_size2)))) )); then
                 break
             fi
@@ -118,5 +118,5 @@ AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA() {
     fi
     (( 0 )); return
 }
-functions -M AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA 3 3
+functions -M AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA 3 3
 

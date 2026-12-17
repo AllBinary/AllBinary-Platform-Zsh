@@ -75,7 +75,7 @@ BasicGeographicMapUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M BasicGeographicMapUtil__s_getInstance_0 0 0
-BasicGeographicMapUtil__m_getBorderingRow_2__pIO() {
+BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX} p_oldGeographicMapCellPosition=${3/#$jMIN/$jMINX}
     local -i l_direction=0 l_oldGeographicMapCellPosition=0 l_LOCATION_CHANGE=0 jcont_N69721=0 jswitch_N69721=0
     (( l_direction = p_direction ))
@@ -105,8 +105,8 @@ BasicGeographicMapUtil__m_getBorderingRow_2__pIO() {
     fi
     (( 0 )); return
 }
-functions -M BasicGeographicMapUtil__m_getBorderingRow_2__pIO 3 3
-BasicGeographicMapUtil__m_getBorderingColumn_2__pIO() {
+functions -M BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition 3 3
+BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX} p_oldGeographicMapCellPosition=${3/#$jMIN/$jMINX}
     local -i l_direction=0 l_oldGeographicMapCellPosition=0 l_LOCATION_CHANGE=0 jcont_N70056=0 jswitch_N70056=0
     (( l_direction = p_direction ))
@@ -136,8 +136,8 @@ BasicGeographicMapUtil__m_getBorderingColumn_2__pIO() {
     fi
     (( 0 )); return
 }
-functions -M BasicGeographicMapUtil__m_getBorderingColumn_2__pIO 3 3
-BasicGeographicMapUtil__m_isSameCellPosition_2__pOO() {
+functions -M BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition 3 3
+BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_fromGeographicMapCellPosition=${2/#$jMIN/$jMINX} p_toGeographicMapCellPosition=${3/#$jMIN/$jMINX}
     local -i l_fromGeographicMapCellPosition=0 l_toGeographicMapCellPosition=0 l_fromColumn=0 l_fromRow=0 l_goColumn=0 l_goRow=0
     (( l_fromGeographicMapCellPosition = p_fromGeographicMapCellPosition ))
@@ -165,8 +165,8 @@ BasicGeographicMapUtil__m_isSameCellPosition_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M BasicGeographicMapUtil__m_isSameCellPosition_2__pOO 3 3
-BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA() {
+functions -M BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3 3
+BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX}
     local -i l_geographicMapInterfaceArray=0 l_tiledLayerArray=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
@@ -174,11 +174,11 @@ BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getAllBinaryTiledLayerArray_3__hAAI(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0) )); return
+    (( jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0) )); return
     (( 0 )); return
 }
-functions -M BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA 2 2
-BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI() {
+functions -M BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA 2 2
+BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_tiledLayerArray=${3/#$jMIN/$jMINX} p_startIndex=${4/#$jMIN/$jMINX}
     local -i l_geographicMapInterfaceArray=0 l_tiledLayerArray=0 l_startIndex=0 l_geographicMapInterface=0 l_size=0 l_count=0 l_index=0 jfirst_N70989=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
@@ -209,8 +209,8 @@ BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI() {
     (( l_tiledLayerArray )); return
     (( 0 )); return
 }
-functions -M BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI 4 4
-BasicGeographicMapUtil__m_move_3__pAII() {
+functions -M BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int 4 4
+BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_dx=${3/#$jMIN/$jMINX} p_dy=${4/#$jMIN/$jMINX}
     local -i l_geographicMapInterfaceArray=0 l_dx=0 l_dy=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N71357=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
@@ -239,8 +239,8 @@ BasicGeographicMapUtil__m_move_3__pAII() {
     fi
     (( 0 )); return
 }
-functions -M BasicGeographicMapUtil__m_move_3__pAII 4 4
-BasicGeographicMapUtil__m_setPosition_3__pAII() {
+functions -M BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int 4 4
+BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_geographicMapInterfaceArray=0 l_x=0 l_y=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N71678=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
@@ -269,7 +269,7 @@ BasicGeographicMapUtil__m_setPosition_3__pAII() {
     fi
     (( 0 )); return
 }
-functions -M BasicGeographicMapUtil__m_setPosition_3__pAII 4 4
+functions -M BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_c08d11e4adc70592=(79 110 108 121 32 70 111 117 114 32 68 105 114 101 99 116 105 111 110 115)
 

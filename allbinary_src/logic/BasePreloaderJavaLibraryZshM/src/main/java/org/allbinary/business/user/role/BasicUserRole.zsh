@@ -115,7 +115,7 @@ BasicUserRole__m_getSessionInactivityTimeout_0() {
     (( 0 )); return
 }
 functions -M BasicUserRole__m_getSessionInactivityTimeout_0 1 1
-BasicUserRole__m_equals_1__pO() {
+BasicUserRole__m_equals_1__pO__xBasicUserRole() {
     local -i this=${1/#$jMIN/$jMINX} p_basicUserRole=${2/#$jMIN/$jMINX}
     local -i l_basicUserRole=0
     (( l_basicUserRole = p_basicUserRole ))
@@ -125,7 +125,7 @@ BasicUserRole__m_equals_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M BasicUserRole__m_equals_1__pO 2 2
+functions -M BasicUserRole__m_equals_1__pO__xBasicUserRole 2 2
 BasicUserRole__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_getRole_0(this) )); return

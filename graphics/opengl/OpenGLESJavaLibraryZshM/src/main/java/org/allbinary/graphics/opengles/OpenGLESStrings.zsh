@@ -50,7 +50,7 @@ OpenGLESStrings__new_0() {
     (( this )); return
 }
 functions -M OpenGLESStrings__new_0 0 0
-OpenGLESStrings__m_set_1__pO() {
+OpenGLESStrings__m_set_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
@@ -60,8 +60,8 @@ OpenGLESStrings__m_set_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESStrings__m_set_1__pO 2 2
-OpenGLESStrings__m_initFont_3__pOII() {
+functions -M OpenGLESStrings__m_set_1__pO__xGL10 2 2
+OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
     local -i l_gl=0 l_width=0 l_height=0
     (( l_gl = p_gl ))
@@ -73,8 +73,8 @@ OpenGLESStrings__m_initFont_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESStrings__m_initFont_3__pOII 4 4
-OpenGLESStrings__m_update_3__pOII() {
+functions -M OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int 4 4
+OpenGLESStrings__m_update_3__pOII__xGL10_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
     local -i l_gl=0 l_width=0 l_height=0
     (( l_gl = p_gl ))
@@ -86,8 +86,8 @@ OpenGLESStrings__m_update_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESStrings__m_update_3__pOII 4 4
-OpenGLESStrings__m_drawChar_6__pOOCIII() {
+functions -M OpenGLESStrings__m_update_3__pOII__xGL10_int_int 4 4
+OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_graphics=${3/#$jMIN/$jMINX} p_character=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX} p_anchor=${7/#$jMIN/$jMINX}
     local -i l_gl=0 l_graphics=0 l_character=0 l_x=0 l_y=0 l_anchor=0
     (( l_gl = p_gl ))
@@ -102,8 +102,8 @@ OpenGLESStrings__m_drawChar_6__pOOCIII() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESStrings__m_drawChar_6__pOOCIII 7 7
-OpenGLESStrings__m_drawChars_8__pOOAIIIII() {
+functions -M OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int 7 7
+OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_graphics=${3/#$jMIN/$jMINX} p_data=${4/#$jMIN/$jMINX} p_offset=${5/#$jMIN/$jMINX} p_length=${6/#$jMIN/$jMINX} p_x=${7/#$jMIN/$jMINX} p_y=${8/#$jMIN/$jMINX} p_anchor=${9/#$jMIN/$jMINX}
     local -i l_gl=0 l_graphics=0 l_data=0 l_offset=0 l_length=0 l_x=0 l_y=0 l_anchor=0
     (( l_gl = p_gl ))
@@ -120,8 +120,8 @@ OpenGLESStrings__m_drawChars_8__pOOAIIIII() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESStrings__m_drawChars_8__pOOAIIIII 9 9
-OpenGLESStrings__m_drawString_6__pOOSIII() {
+functions -M OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int 9 9
+OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_graphics=${3/#$jMIN/$jMINX} p_string=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX} p_anchor=${7/#$jMIN/$jMINX}
     local -i l_gl=0 l_graphics=0 l_string=0 l_x=0 l_y=0 l_anchor=0
     (( l_gl = p_gl ))
@@ -136,8 +136,8 @@ OpenGLESStrings__m_drawString_6__pOOSIII() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESStrings__m_drawString_6__pOOSIII 7 7
-OpenGLESStrings__m_drawSubstring_8__pOOSIIIII() {
+functions -M OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int 7 7
+OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_graphics=${3/#$jMIN/$jMINX} p_string=${4/#$jMIN/$jMINX} p_offset=${5/#$jMIN/$jMINX} p_len=${6/#$jMIN/$jMINX} p_x=${7/#$jMIN/$jMINX} p_y=${8/#$jMIN/$jMINX} p_anchor=${9/#$jMIN/$jMINX}
     local -i l_gl=0 l_graphics=0 l_string=0 l_offset=0 l_len=0 l_x=0 l_y=0 l_anchor=0
     (( l_gl = p_gl ))
@@ -154,7 +154,7 @@ OpenGLESStrings__m_drawSubstring_8__pOOSIIIII() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESStrings__m_drawSubstring_8__pOOSIIIII 9 9
+functions -M OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int 9 9
 OpenGLESStrings__m_charWidth_1__pC() {
     local -i this=${1/#$jMIN/$jMINX} p_ch=${2/#$jMIN/$jMINX}
     local -i l_ch=0
@@ -166,7 +166,7 @@ OpenGLESStrings__m_charWidth_1__pC() {
     (( 0 )); return
 }
 functions -M OpenGLESStrings__m_charWidth_1__pC 2 2
-OpenGLESStrings__m_charsWidth_3__pAII() {
+OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_ch=${2/#$jMIN/$jMINX} p_offset=${3/#$jMIN/$jMINX} p_length=${4/#$jMIN/$jMINX}
     local -i l_ch=0 l_offset=0 l_length=0
     (( l_ch = p_ch ))
@@ -178,7 +178,7 @@ OpenGLESStrings__m_charsWidth_3__pAII() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESStrings__m_charsWidth_3__pAII 4 4
+functions -M OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int 4 4
 OpenGLESStrings__m_stringWidth_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX}
     local -i l_string=0

@@ -69,7 +69,7 @@ BasicWeaponPartCircularPool__new_0() {
     (( this )); return
 }
 functions -M BasicWeaponPartCircularPool__new_0 0 0
-BasicWeaponPartCircularPool__m_init_1__pO() {
+BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_basicWeaponPartFactoryInterface=${2/#$jMIN/$jMINX}
     local -i l_basicWeaponPartFactoryInterface=0
     (( l_basicWeaponPartFactoryInterface = p_basicWeaponPartFactoryInterface ))
@@ -79,20 +79,20 @@ BasicWeaponPartCircularPool__m_init_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicWeaponPartCircularPool__m_init_1__pO 2 2
-BasicWeaponPartCircularPool__m_getInstance_4__pOOOO() {
+functions -M BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface 2 2
+BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX} p_weaponProperties=${3/#$jMIN/$jMINX} p_scoreableInterface=${4/#$jMIN/$jMINX} p_relativeRelationship=${5/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0 l_weaponProperties=0 l_scoreableInterface=0 l_relativeRelationship=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
     (( l_weaponProperties = p_weaponProperties ))
     (( l_scoreableInterface = p_scoreableInterface ))
     (( l_relativeRelationship = p_relativeRelationship ))
-    (( jm_init_4__hOOOO(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship) ))
+    (( jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( BasicWeaponPartCircularPool__uget_basicWeaponPart(this) )); return
     (( 0 )); return
 }
-functions -M BasicWeaponPartCircularPool__m_getInstance_4__pOOOO 5 5
+functions -M BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship 5 5
 

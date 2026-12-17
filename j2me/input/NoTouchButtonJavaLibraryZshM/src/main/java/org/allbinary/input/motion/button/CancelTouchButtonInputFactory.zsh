@@ -121,12 +121,12 @@ CancelTouchButtonInputFactory__new_0() {
     (( this )); return
 }
 functions -M CancelTouchButtonInputFactory__new_0 0 0
-CancelTouchButtonInputFactory__m_getCancel_1__pO() {
+CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0
     (( l_touchButtonInput = p_touchButtonInput ))
     (( jr_aget(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getId_0(l_touchButtonInput)) )); return
     (( 0 )); return
 }
-functions -M CancelTouchButtonInputFactory__m_getCancel_1__pO 2 2
+functions -M CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput 2 2
 

@@ -219,7 +219,7 @@ CanvasDom__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_angleNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), CanvasDom__uget_ROTATE(this), jm_getChildNodes_0(l_canvasNode)) ))
+        (( l_angleNode = jm_searchNodeList_2__hSU__xString_0(DomHelper__s_getInstance_0(), CanvasDom__uget_ROTATE(this), jm_getChildNodes_0(l_canvasNode)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -235,11 +235,11 @@ CanvasDom__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_sizeNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), CanvasDom__uget_SIZE(this), jm_getChildNodes_0(l_canvasNode)) ))
+        (( l_sizeNode = jm_searchNodeList_2__hSU__xString_0(DomHelper__s_getInstance_0(), CanvasDom__uget_SIZE(this), jm_getChildNodes_0(l_canvasNode)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_xNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), CanvasDom__uget_X(this), jm_getChildNodes_0(l_sizeNode)) ))
+        (( l_xNode = jm_searchNodeList_2__hSU__xString_0(DomHelper__s_getInstance_0(), CanvasDom__uget_X(this), jm_getChildNodes_0(l_sizeNode)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -251,7 +251,7 @@ CanvasDom__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_yNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), CanvasDom__uget_Y(this), jm_getChildNodes_0(l_sizeNode)) ))
+        (( l_yNode = jm_searchNodeList_2__hSU__xString_0(DomHelper__s_getInstance_0(), CanvasDom__uget_Y(this), jm_getChildNodes_0(l_sizeNode)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -267,7 +267,7 @@ CanvasDom__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_zoomNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), CanvasDom__uget_ZOOM(this), jm_getChildNodes_0(l_canvasNode)) ))
+        (( l_zoomNode = jm_searchNodeList_2__hSU__xString_0(DomHelper__s_getInstance_0(), CanvasDom__uget_ZOOM(this), jm_getChildNodes_0(l_canvasNode)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -279,15 +279,15 @@ CanvasDom__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_gridNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), CanvasDom__uget_GRID(this), jm_getChildNodes_0(l_canvasNode)) ))
+        (( l_gridNode = jm_searchNodeList_2__hSU__xString_0(DomHelper__s_getInstance_0(), CanvasDom__uget_GRID(this), jm_getChildNodes_0(l_canvasNode)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_gridSizeNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), CanvasDom__uget_SIZE(this), jm_getChildNodes_0(l_gridNode)) ))
+        (( l_gridSizeNode = jm_searchNodeList_2__hSU__xString_0(DomHelper__s_getInstance_0(), CanvasDom__uget_SIZE(this), jm_getChildNodes_0(l_gridNode)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_gridXNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), CanvasDom__uget_X(this), jm_getChildNodes_0(l_gridSizeNode)) ))
+        (( l_gridXNode = jm_searchNodeList_2__hSU__xString_0(DomHelper__s_getInstance_0(), CanvasDom__uget_X(this), jm_getChildNodes_0(l_gridSizeNode)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -299,7 +299,7 @@ CanvasDom__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_gridYNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), CanvasDom__uget_Y(this), jm_getChildNodes_0(l_gridSizeNode)) ))
+        (( l_gridYNode = jm_searchNodeList_2__hSU__xString_0(DomHelper__s_getInstance_0(), CanvasDom__uget_Y(this), jm_getChildNodes_0(l_gridSizeNode)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -315,7 +315,7 @@ CanvasDom__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_enableNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), CanvasDom__uget_ENABLED(this), jm_getChildNodes_0(l_gridNode)) ))
+        (( l_enableNode = jm_searchNodeList_2__hSU__xString_0(DomHelper__s_getInstance_0(), CanvasDom__uget_ENABLED(this), jm_getChildNodes_0(l_gridNode)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -327,7 +327,7 @@ CanvasDom__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_possibleNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), CanvasDom__uget_POSSIBLE(this), jm_getChildNodes_0(l_gridNode)) ))
+        (( l_possibleNode = jm_searchNodeList_2__hSU__xString_0(DomHelper__s_getInstance_0(), CanvasDom__uget_POSSIBLE(this), jm_getChildNodes_0(l_gridNode)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -339,12 +339,12 @@ CanvasDom__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_graphicItemNodeList = jm_getChildrenWithoutTextNodes_2__hSU(DomHelper__s_getInstance_0(), CanvasDom__uget_GRAPHICITEMS(this), jm_getChildNodes_0(l_canvasNode)) ))
+        (( l_graphicItemNodeList = jm_getChildrenWithoutTextNodes_2__hSU__xString_0(DomHelper__s_getInstance_0(), CanvasDom__uget_GRAPHICITEMS(this), jm_getChildNodes_0(l_canvasNode)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((l_graphicItemNodeList != 0))) )); then
-            (( CanvasDom__uset_graphicItemHashMap(this, jm_getInstance_1__hO(GraphicItemFactory__s_getInstance_0(), l_graphicItemNodeList)) ))
+            (( CanvasDom__uset_graphicItemHashMap(this, jm_getInstance_1__hO__xBasicArrayList(GraphicItemFactory__s_getInstance_0(), l_graphicItemNodeList)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -439,7 +439,7 @@ CanvasDom__m_setWorkArea_2__pII() {
     local -i l_x=0 l_y=0
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setDimension_1__hO(this, IntegerDimension__new_2(l_x, l_y)) ))
+    (( jm_setDimension_1__hO__xIntegerDimension(this, IntegerDimension__new_2(l_x, l_y)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -458,7 +458,7 @@ CanvasDom__m_setGrid_2__pII() {
     (( 0 )); return
 }
 functions -M CanvasDom__m_setGrid_2__pII 3 3
-CanvasDom__m_getPointNode_2__pOS() {
+CanvasDom__m_getPointNode_2__pOS__xGPoint_String() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX} p_pointName=${3/#$jMIN/$jMINX}
     local -i l_point=0 l_pointName=0 l_document=0 l_pointNode=0 l_xNode=0 l_xTextNode=0 l_yNode=0 l_yTextNode=0
     (( l_point = p_point ))
@@ -479,7 +479,7 @@ CanvasDom__m_getPointNode_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_xNode, l_xTextNode) ))
+    (( jm_appendChild_1__hO__xNode(l_xNode, l_xTextNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -491,25 +491,25 @@ CanvasDom__m_getPointNode_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_yNode, l_yTextNode) ))
+    (( jm_appendChild_1__hO__xNode(l_yNode, l_yTextNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_pointNode, l_xNode) ))
+    (( jm_appendChild_1__hO__xNode(l_pointNode, l_xNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_pointNode, l_yNode) ))
+    (( jm_appendChild_1__hO__xNode(l_pointNode, l_yNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_pointNode )); return
     (( 0 )); return
 }
-functions -M CanvasDom__m_getPointNode_2__pOS 3 3
+functions -M CanvasDom__m_getPointNode_2__pOS__xGPoint_String 3 3
 CanvasDom__m_toDom_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_document=0 l_frameNode=0 l_angleNode=0 l_angleTextNode=0 l_sizeNode=0 l_zoomNode=0 l_zoomTextNode=0 l_gridNode=0 l_gridSizeNode=0 l_enableNode=0 l_enableTextNode=0 l_possibleNode=0 l_possibleTextNode=0 l_realSizeNode=0 l_vectorCenterGenerator=0 l_widthNode=0 l_widthTextNode=0 l_heightNode=0 l_heightTextNode=0 l_graphicItemNode=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N78430=0 l_item=0
+    local -i l_document=0 l_frameNode=0 l_angleNode=0 l_angleTextNode=0 l_sizeNode=0 l_zoomNode=0 l_zoomTextNode=0 l_gridNode=0 l_gridSizeNode=0 l_enableNode=0 l_enableTextNode=0 l_possibleNode=0 l_possibleTextNode=0 l_realSizeNode=0 l_vectorCenterGenerator=0 l_widthNode=0 l_widthTextNode=0 l_heightNode=0 l_heightTextNode=0 l_graphicItemNode=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N79764=0 l_item=0
     (( l_document = WorkAreaJPanel__s_getDocument_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -526,11 +526,11 @@ CanvasDom__m_toDom_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_angleNode, l_angleTextNode) ))
+    (( jm_appendChild_1__hO__xNode(l_angleNode, l_angleTextNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_sizeNode = jm_getPointNode_2__hUS(this, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(this)), jm_getHeight_0(jm_getDimension_0(this))), CanvasDom__uget_SIZE(this)) ))
+    (( l_sizeNode = jm_getPointNode_2__hUS__x0_String(this, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(this)), jm_getHeight_0(jm_getDimension_0(this))), CanvasDom__uget_SIZE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -542,7 +542,7 @@ CanvasDom__m_toDom_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_zoomNode, l_zoomTextNode) ))
+    (( jm_appendChild_1__hO__xNode(l_zoomNode, l_zoomTextNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -550,11 +550,11 @@ CanvasDom__m_toDom_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_gridSizeNode = jm_getPointNode_2__hUS(this, jgetf_grid(jm_getGrid_0(this)), CanvasDom__uget_SIZE(this)) ))
+    (( l_gridSizeNode = jm_getPointNode_2__hUS__x0_String(this, jgetf_grid(jm_getGrid_0(this)), CanvasDom__uget_SIZE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_gridNode, l_gridSizeNode) ))
+    (( jm_appendChild_1__hO__xNode(l_gridNode, l_gridSizeNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -566,11 +566,11 @@ CanvasDom__m_toDom_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_enableNode, l_enableTextNode) ))
+    (( jm_appendChild_1__hO__xNode(l_enableNode, l_enableTextNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_gridNode, l_enableNode) ))
+    (( jm_appendChild_1__hO__xNode(l_gridNode, l_enableNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -582,11 +582,11 @@ CanvasDom__m_toDom_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_possibleNode, l_possibleTextNode) ))
+    (( jm_appendChild_1__hO__xNode(l_possibleNode, l_possibleTextNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_gridNode, l_possibleNode) ))
+    (( jm_appendChild_1__hO__xNode(l_gridNode, l_possibleNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -610,11 +610,11 @@ CanvasDom__m_toDom_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_widthNode, l_widthTextNode) ))
+    (( jm_appendChild_1__hO__xNode(l_widthNode, l_widthTextNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_realSizeNode, l_widthNode) ))
+    (( jm_appendChild_1__hO__xNode(l_realSizeNode, l_widthNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -626,31 +626,31 @@ CanvasDom__m_toDom_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_heightNode, l_heightTextNode) ))
+    (( jm_appendChild_1__hO__xNode(l_heightNode, l_heightTextNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_realSizeNode, l_heightNode) ))
+    (( jm_appendChild_1__hO__xNode(l_realSizeNode, l_heightNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_frameNode, l_angleNode) ))
+    (( jm_appendChild_1__hO__xNode(l_frameNode, l_angleNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_frameNode, l_sizeNode) ))
+    (( jm_appendChild_1__hO__xNode(l_frameNode, l_sizeNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_frameNode, l_zoomNode) ))
+    (( jm_appendChild_1__hO__xNode(l_frameNode, l_zoomNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_frameNode, l_gridNode) ))
+    (( jm_appendChild_1__hO__xNode(l_frameNode, l_gridNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_frameNode, l_realSizeNode) ))
+    (( jm_appendChild_1__hO__xNode(l_frameNode, l_realSizeNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -664,12 +664,12 @@ CanvasDom__m_toDom_0() {
     fi
     (( l_size = jr_alen(l_graphicItemArray) ))
     (( l_index = 0 ))
-    (( jfirst_N78430 = 1 ))
+    (( jfirst_N79764 = 1 ))
     while true; do
-        if (( (!jfirst_N78430) )); then
+        if (( (!jfirst_N79764) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78430 = 0 ))
+        (( jfirst_N79764 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -689,7 +689,7 @@ CanvasDom__m_toDom_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_frameNode, l_graphicItemNode) ))
+    (( jm_appendChild_1__hO__xNode(l_frameNode, l_graphicItemNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -703,14 +703,14 @@ CanvasDom__m_getDimension_0() {
     (( 0 )); return
 }
 functions -M CanvasDom__m_getDimension_0 1 1
-CanvasDom__m_setDimension_1__pO() {
+CanvasDom__m_setDimension_1__pO__xIntegerDimension() {
     local -i this=${1/#$jMIN/$jMINX} p_dimension=${2/#$jMIN/$jMINX}
     local -i l_dimension=0
     (( l_dimension = p_dimension ))
     (( CanvasDom__uset_dimension(this, l_dimension) ))
     (( 0 )); return
 }
-functions -M CanvasDom__m_setDimension_1__pO 2 2
+functions -M CanvasDom__m_setDimension_1__pO__xIntegerDimension 2 2
 CanvasDom__m_getGrid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CanvasDom__uget_grid(this) )); return

@@ -96,14 +96,14 @@ AbEmail__m_toHashMap_0() {
     (( 0 )); return
 }
 functions -M AbEmail__m_toHashMap_0 1 1
-AbEmail__m_toXmlNode_1__pO() {
+AbEmail__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
-    (( jm_toXmlNode_1__hO(AbEmail__uget_email(this), l_document) )); return
+    (( jm_toXmlNode_1__hO__xDocument(AbEmail__uget_email(this), l_document) )); return
     (( 0 )); return
 }
-functions -M AbEmail__m_toXmlNode_1__pO 2 2
+functions -M AbEmail__m_toXmlNode_1__pO__xDocument 2 2
 AbEmail__m_getEmail_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AbEmail__uget_email(this) )); return

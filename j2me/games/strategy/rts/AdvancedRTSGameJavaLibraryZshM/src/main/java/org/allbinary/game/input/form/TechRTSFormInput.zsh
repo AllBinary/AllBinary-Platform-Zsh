@@ -67,11 +67,11 @@ TechRTSFormInput__new_1() {
     (( this )); return
 }
 functions -M TechRTSFormInput__new_1 1 1
-TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO() {
+TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameLayerManager=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
-    (( RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager) ))
+    (( RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -86,8 +86,8 @@ TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO 2 2
-TechRTSFormInput__m_processGameSpecific_5__pOOOOI() {
+functions -M TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2 2
+TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int() {
     local -i this=${1/#$jMIN/$jMINX} p_associatedRtsLayer=${2/#$jMIN/$jMINX} p_rtsPlayerLayerInterface=${3/#$jMIN/$jMINX} p_layerManager=${4/#$jMIN/$jMINX} p_item=${5/#$jMIN/$jMINX} p_itemIndex=${6/#$jMIN/$jMINX}
     local -i l_associatedRtsLayer=0 l_rtsPlayerLayerInterface=0 l_layerManager=0 l_item=0 l_itemIndex=0 l_commonStrings=0 l_stringMaker=0 l_technologyRTSInterfaceImageItem=0 l_rtsInterface=0 l_cost=0 l_capital=0
     (( l_associatedRtsLayer = p_associatedRtsLayer ))
@@ -95,7 +95,7 @@ TechRTSFormInput__m_processGameSpecific_5__pOOOOI() {
     (( l_layerManager = p_layerManager ))
     (( l_item = p_item ))
     (( l_itemIndex = p_itemIndex ))
-    (( RTSFormInput__m_process_1__hO(this, l_layerManager) ))
+    (( RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -112,7 +112,7 @@ TechRTSFormInput__m_processGameSpecific_5__pOOOOI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_b334ad0eebfd9d3d))), jm_isUpgradeable_0(l_rtsInterface))), this, jgetf_PROCESS(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_b334ad0eebfd9d3d))), jm_isUpgradeable_0(l_rtsInterface))), this, jgetf_PROCESS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -129,7 +129,7 @@ TechRTSFormInput__m_processGameSpecific_5__pOOOOI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_cost), jr_str(jr_lit(jls_652b9d9a570db8bf))), jm_getTotalMoney_0(l_capital))), this, jgetf_PROCESS(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_cost), jr_str(jr_lit(jls_652b9d9a570db8bf))), jm_getTotalMoney_0(l_capital))), this, jgetf_PROCESS(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -169,7 +169,7 @@ TechRTSFormInput__m_processGameSpecific_5__pOOOOI() {
     fi
     (( 0 )); return
 }
-functions -M TechRTSFormInput__m_processGameSpecific_5__pOOOOI 6 6
+functions -M TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int 6 6
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_b334ad0eebfd9d3d=(105 115 85 112 103 114 97 100 101 97 98 108 101 58 32)
 typeset -ga jls_652b9d9a570db8bf=(60 61)

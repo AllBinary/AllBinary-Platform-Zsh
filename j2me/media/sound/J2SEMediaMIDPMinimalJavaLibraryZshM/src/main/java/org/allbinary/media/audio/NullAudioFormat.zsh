@@ -35,7 +35,7 @@ NullAudioFormat__clinit() {
     fi
     (( NullAudioFormat__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullAudioFormat__sv_NULL_AUDIO_FORMAT = AudioFormat__new_7(jgetf_PCM_UNSIGNED(AudioFormat__sget_Encoding()), jd(0.0), 0, 0, 0, jd(0.0), 0) ))
+    (( NullAudioFormat__sv_NULL_AUDIO_FORMAT = AudioFormat__new_7(AudioFormat_Encoding__sget_PCM_UNSIGNED(), jd(0.0), 0, 0, 0, jd(0.0), 0) ))
     (( 0 )); return
 }
 functions -M NullAudioFormat__clinit 0 0

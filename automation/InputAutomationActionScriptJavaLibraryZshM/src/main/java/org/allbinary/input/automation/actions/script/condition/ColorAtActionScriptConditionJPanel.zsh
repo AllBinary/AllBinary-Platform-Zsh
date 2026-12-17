@@ -48,7 +48,7 @@ ColorAtActionScriptConditionJPanel__init_1() {
         (( 0 )); return
     fi
     (( ColorAtActionScriptConditionJPanel__initFields(this) ))
-    (( jm_putF_3__hSOS(ColorAtActionScriptConditionJPanel__uget_logUtil(this), jgetf_START(ColorAtActionScriptConditionJPanel__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ColorAtActionScriptConditionJPanel__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ColorAtActionScriptConditionJPanel__uget_logUtil(this), jgetf_START(ColorAtActionScriptConditionJPanel__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ColorAtActionScriptConditionJPanel__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -186,140 +186,140 @@ ColorAtActionScriptConditionJPanel__m_getColorAtXJTextField_0() {
     (( 0 )); return
 }
 functions -M ColorAtActionScriptConditionJPanel__m_getColorAtXJTextField_0 1 1
-ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO() {
+ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_colorAtXJTextField=${2/#$jMIN/$jMINX}
     local -i l_colorAtXJTextField=0
     (( l_colorAtXJTextField = p_colorAtXJTextField ))
     (( ColorAtActionScriptConditionJPanel__uset_colorAtXJTextField(this, l_colorAtXJTextField) ))
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO__xJTextField 2 2
 ColorAtActionScriptConditionJPanel__m_getColorAtYJTextField_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField(this) )); return
     (( 0 )); return
 }
 functions -M ColorAtActionScriptConditionJPanel__m_getColorAtYJTextField_0 1 1
-ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO() {
+ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_colorAtYJTextField=${2/#$jMIN/$jMINX}
     local -i l_colorAtYJTextField=0
     (( l_colorAtYJTextField = p_colorAtYJTextField ))
     (( ColorAtActionScriptConditionJPanel__uset_colorAtYJTextField(this, l_colorAtYJTextField) ))
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO__xJTextField 2 2
 ColorAtActionScriptConditionJPanel__m_getMaxBlueJTextField_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField(this) )); return
     (( 0 )); return
 }
 functions -M ColorAtActionScriptConditionJPanel__m_getMaxBlueJTextField_0 1 1
-ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO() {
+ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_maxBlueJTextField=${2/#$jMIN/$jMINX}
     local -i l_maxBlueJTextField=0
     (( l_maxBlueJTextField = p_maxBlueJTextField ))
     (( ColorAtActionScriptConditionJPanel__uset_maxBlueJTextField(this, l_maxBlueJTextField) ))
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO__xJTextField 2 2
 ColorAtActionScriptConditionJPanel__m_getMaxGreenJTextField_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField(this) )); return
     (( 0 )); return
 }
 functions -M ColorAtActionScriptConditionJPanel__m_getMaxGreenJTextField_0 1 1
-ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO() {
+ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_maxGreenJTextField=${2/#$jMIN/$jMINX}
     local -i l_maxGreenJTextField=0
     (( l_maxGreenJTextField = p_maxGreenJTextField ))
     (( ColorAtActionScriptConditionJPanel__uset_maxGreenJTextField(this, l_maxGreenJTextField) ))
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO__xJTextField 2 2
 ColorAtActionScriptConditionJPanel__m_getMaxRedJTextField_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionJPanel__uget_maxRedJTextField(this) )); return
     (( 0 )); return
 }
 functions -M ColorAtActionScriptConditionJPanel__m_getMaxRedJTextField_0 1 1
-ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO() {
+ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_maxRedJTextField=${2/#$jMIN/$jMINX}
     local -i l_maxRedJTextField=0
     (( l_maxRedJTextField = p_maxRedJTextField ))
     (( ColorAtActionScriptConditionJPanel__uset_maxRedJTextField(this, l_maxRedJTextField) ))
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO__xJTextField 2 2
 ColorAtActionScriptConditionJPanel__m_getMinBlueJTextField_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionJPanel__uget_minBlueJTextField(this) )); return
     (( 0 )); return
 }
 functions -M ColorAtActionScriptConditionJPanel__m_getMinBlueJTextField_0 1 1
-ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO() {
+ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_minBlueJTextField=${2/#$jMIN/$jMINX}
     local -i l_minBlueJTextField=0
     (( l_minBlueJTextField = p_minBlueJTextField ))
     (( ColorAtActionScriptConditionJPanel__uset_minBlueJTextField(this, l_minBlueJTextField) ))
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO__xJTextField 2 2
 ColorAtActionScriptConditionJPanel__m_getMinGreenJTextField_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionJPanel__uget_minGreenJTextField(this) )); return
     (( 0 )); return
 }
 functions -M ColorAtActionScriptConditionJPanel__m_getMinGreenJTextField_0 1 1
-ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO() {
+ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_minGreenJTextField=${2/#$jMIN/$jMINX}
     local -i l_minGreenJTextField=0
     (( l_minGreenJTextField = p_minGreenJTextField ))
     (( ColorAtActionScriptConditionJPanel__uset_minGreenJTextField(this, l_minGreenJTextField) ))
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO__xJTextField 2 2
 ColorAtActionScriptConditionJPanel__m_getMinRedJTextField_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionJPanel__uget_minRedJTextField(this) )); return
     (( 0 )); return
 }
 functions -M ColorAtActionScriptConditionJPanel__m_getMinRedJTextField_0 1 1
-ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO() {
+ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO__xJTextField() {
     local -i this=${1/#$jMIN/$jMINX} p_minRedJTextField=${2/#$jMIN/$jMINX}
     local -i l_minRedJTextField=0
     (( l_minRedJTextField = p_minRedJTextField ))
     (( ColorAtActionScriptConditionJPanel__uset_minRedJTextField(this, l_minRedJTextField) ))
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO__xJTextField 2 2
 ColorAtActionScriptConditionJPanel__m_getYJLabel_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionJPanel__uget_yJLabel(this) )); return
     (( 0 )); return
 }
 functions -M ColorAtActionScriptConditionJPanel__m_getYJLabel_0 1 1
-ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO() {
+ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO__xJLabel() {
     local -i this=${1/#$jMIN/$jMINX} p_yJLabel=${2/#$jMIN/$jMINX}
     local -i l_yJLabel=0
     (( l_yJLabel = p_yJLabel ))
     (( ColorAtActionScriptConditionJPanel__uset_yJLabel(this, l_yJLabel) ))
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO__xJLabel 2 2
 ColorAtActionScriptConditionJPanel__m_getColorAtActionJDialog_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog(this) )); return
     (( 0 )); return
 }
 functions -M ColorAtActionScriptConditionJPanel__m_getColorAtActionJDialog_0 1 1
-ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO() {
+ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO__xJDialog() {
     local -i this=${1/#$jMIN/$jMINX} p_colorAtActionJDialog=${2/#$jMIN/$jMINX}
     local -i l_colorAtActionJDialog=0
     (( l_colorAtActionJDialog = p_colorAtActionJDialog ))
     (( ColorAtActionScriptConditionJPanel__uset_colorAtActionJDialog(this, l_colorAtActionJDialog) ))
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO__xJDialog 2 2
 ColorAtActionScriptConditionJPanel__m_initComponents_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_colorAtActionJDialogLayout=0 l_layout=0
@@ -411,7 +411,7 @@ ColorAtActionScriptConditionJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMinimumSize_1__hO(ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog(this), Dimension__new_2(350, 250)) ))
+    (( jm_setMinimumSize_1__hO__xDimension(ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog(this), Dimension__new_2(350, 250)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -459,7 +459,7 @@ ColorAtActionScriptConditionJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ColorAtActionScriptConditionJPanel__uget_okJButton(this), ColorAtActionScriptConditionJPanel_1__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ColorAtActionScriptConditionJPanel__uget_okJButton(this), ColorAtActionScriptConditionJPanel_1__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -467,19 +467,19 @@ ColorAtActionScriptConditionJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(jm_getContentPane_0(ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog(this)), l_colorAtActionJDialogLayout) ))
+    (( jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog(this)), l_colorAtActionJDialogLayout) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHorizontalGroup_1__hU(l_colorAtActionJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout)), jm_addGroup_2__hUU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addGroup_1__hU(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), jm_addGroup_1__hU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_TRAILING(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_okJButton(this)), jm_addGap_3__hIII(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), jm_addGroup_2__hUU(jm_addGroup_1__hU(jm_createParallelGroup_2__hUZ(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment()), 0), jm_addGap_3__hIII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_blueJLabel(this)), ColorAtActionScriptConditionJPanel__uget_greenJLabel(this)), ColorAtActionScriptConditionJPanel__uget_redJLabel(this)), ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel(this))), 29, 29, 29)), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addPreferredGap_3__hUUI(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), ColorAtActionScriptConditionJPanel__uget_locationJLabel(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_xJLabel(this)), 18, 18, 18))), jm_addComponent_4__hOUII(jm_addComponent_4__hOUII(jm_addComponent_5__hOUUUI(jm_addComponent_4__hOUII(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_minBlueJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 40, Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_minGreenJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 40, Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_minJLabel(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_minRedJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 40, Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 40, Short__sget_MAX_VALUE())), 16, 16, 16))), 6, 6, 6), ColorAtActionScriptConditionJPanel__uget_yJLabel(this)), 24, 24, 24), jm_addComponent_5__hOUUII(jm_addGroup_2__hUU(jm_addComponent_5__hOUUUI(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_TRAILING(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_maxJLabel(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addGroup_1__hU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), 1, 1, 1), jm_addComponent_5__hOUUIU(jm_addComponent_5__hOUUII(jm_addComponent_2__hOU(jm_createParallelGroup_2__hUZ(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment()), 0), ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField(this), jgetf_TRAILING(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_maxRedJTextField(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 43, Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_PREFERRED_SIZE(), 43, GroupLayout__sget_PREFERRED_SIZE()))), ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 44, Short__sget_MAX_VALUE())), 22, 22, 22)), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), ColorAtActionScriptConditionJPanel__uget_titleJLabel(this)), 33, 33, 33))))) ))
+    (( jm_setHorizontalGroup_1__hU(l_colorAtActionJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout)), jm_addGroup_2__hUU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addGroup_1__hU(jm_addGap_3__hIII(jm_addComponent_1__hO__xJLabel(jm_addGap_3__hIII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), jm_addGroup_1__hU(jm_addComponent_1__hO__xJButton(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_TRAILING(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_okJButton(this)), jm_addGap_3__hIII(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), jm_addGroup_2__hUU(jm_addGroup_1__hU(jm_createParallelGroup_2__hUZ__x0_boolean(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment()), 0), jm_addGap_3__hIII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_blueJLabel(this)), ColorAtActionScriptConditionJPanel__uget_greenJLabel(this)), ColorAtActionScriptConditionJPanel__uget_redJLabel(this)), ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel(this))), 29, 29, 29)), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addGap_3__hIII(jm_addComponent_1__hO__xJLabel(jm_addPreferredGap_3__hUUI__x0_0_short(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), ColorAtActionScriptConditionJPanel__uget_locationJLabel(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_xJLabel(this)), 18, 18, 18))), jm_addComponent_4__hOUII__xJTextField_0_int_short(jm_addComponent_4__hOUII__xJTextField_0_int_short(jm_addComponent_5__hOUUUI__xJLabel_0_0_0_short(jm_addComponent_4__hOUII__xJTextField_0_int_short(jm_addComponent_4__hOUII__xJTextField_0_int_short(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_minBlueJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 40, Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_minGreenJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 40, Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_minJLabel(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_minRedJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 40, Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 40, Short__sget_MAX_VALUE())), 16, 16, 16))), 6, 6, 6), ColorAtActionScriptConditionJPanel__uget_yJLabel(this)), 24, 24, 24), jm_addComponent_5__hOUUII__xJTextField_0_0_int_short(jm_addGroup_2__hUU(jm_addComponent_5__hOUUUI__xJLabel_0_0_0_short(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_TRAILING(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_maxJLabel(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), jgetf_LEADING(GroupLayout__sget_Alignment()), jm_addGroup_1__hU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), 1, 1, 1), jm_addComponent_5__hOUUIU__xJTextField_0_0_int_0(jm_addComponent_5__hOUUII__xJTextField_0_0_int_short(jm_addComponent_2__hOU__xJTextField_0(jm_createParallelGroup_2__hUZ__x0_boolean(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment()), 0), ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField(this), jgetf_TRAILING(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_maxRedJTextField(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 43, Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_PREFERRED_SIZE(), 43, GroupLayout__sget_PREFERRED_SIZE()))), ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField(this), jgetf_LEADING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 44, Short__sget_MAX_VALUE())), 22, 22, 22)), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addGap_3__hIII(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), ColorAtActionScriptConditionJPanel__uget_titleJLabel(this)), 33, 33, 33))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVerticalGroup_1__hU(l_colorAtActionJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout)), ColorAtActionScriptConditionJPanel__uget_titleJLabel(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_3__hUII(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), 15, 15, 15), jm_addComponent_1__hO(jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_xJLabel(this)), ColorAtActionScriptConditionJPanel__uget_locationJLabel(this)), ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ColorAtActionScriptConditionJPanel__uget_yJLabel(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_minJLabel(this)), ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_4__hOUUU(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_minRedJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ColorAtActionScriptConditionJPanel__uget_redJLabel(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_greenJLabel(this)), ColorAtActionScriptConditionJPanel__uget_minGreenJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_blueJLabel(this)), ColorAtActionScriptConditionJPanel__uget_minBlueJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 17, Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_okJButton(this))), jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), 14, 14, 14), ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ColorAtActionScriptConditionJPanel__uget_maxJLabel(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ColorAtActionScriptConditionJPanel__uget_maxRedJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())))))) ))
+    (( jm_setVerticalGroup_1__hU(l_colorAtActionJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_addContainerGap_0(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout)), ColorAtActionScriptConditionJPanel__uget_titleJLabel(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addPreferredGap_3__hUII__x0_int_short(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), 15, 15, 15), jm_addComponent_1__hO__xJLabel(jm_addComponent_4__hOUUU__xJTextField_0_0_0(jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_xJLabel(this)), ColorAtActionScriptConditionJPanel__uget_locationJLabel(this)), ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ColorAtActionScriptConditionJPanel__uget_yJLabel(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_minJLabel(this)), ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJLabel(jm_addComponent_4__hOUUU__xJTextField_0_0_0(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_minRedJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ColorAtActionScriptConditionJPanel__uget_redJLabel(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUUU__xJTextField_0_0_0(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_greenJLabel(this)), ColorAtActionScriptConditionJPanel__uget_minGreenJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUUU__xJTextField_0_0_0(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_colorAtActionJDialogLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_blueJLabel(this)), ColorAtActionScriptConditionJPanel__uget_minBlueJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 17, Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_okJButton(this))), jm_addComponent_4__hOUUU__xJTextField_0_0_0(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU__xJTextField_0_0_0(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU__xJTextField_0_0_0(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU__xJTextField_0_0_0(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_colorAtActionJDialogLayout), 14, 14, 14), ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ColorAtActionScriptConditionJPanel__uget_maxJLabel(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ColorAtActionScriptConditionJPanel__uget_maxRedJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ColorAtActionScriptConditionJPanel__u_setPreferredSize_1__hO(this, Dimension__new_2(100, 0)) ))
+    (( ColorAtActionScriptConditionJPanel__u_setPreferredSize_1__hO__xDimension(this, Dimension__new_2(100, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -487,7 +487,7 @@ ColorAtActionScriptConditionJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton(this), ColorAtActionScriptConditionJPanel_2__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton(this), ColorAtActionScriptConditionJPanel_2__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -499,22 +499,22 @@ ColorAtActionScriptConditionJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(this, l_layout) ))
+    (( jm_setLayout_1__hO__xGroupLayout(this, l_layout) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_3__hUII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), ColorAtActionScriptConditionJPanel__uget_jLabel1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 15, Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton(this)))) ))
+    (( jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addPreferredGap_3__hUII__x0_int_short(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_layout), ColorAtActionScriptConditionJPanel__uget_jLabel1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), 15, Short__sget_MAX_VALUE()), ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_jLabel1(this)), ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton(this)))) ))
+    (( jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ColorAtActionScriptConditionJPanel__uget_jLabel1(this)), ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M ColorAtActionScriptConditionJPanel__m_initComponents_0 1 1
-ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO() {
+ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -528,8 +528,8 @@ ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO 2 2
-ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO() {
+functions -M ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent 2 2
+ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -539,7 +539,7 @@ ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO(
     fi
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO__xActionEvent 2 2
 # jclass ColorAtActionScriptConditionJPanel_1 extends ActionListener
 # jfield ColorAtActionScriptConditionJPanel_1 jouter
 # jouter ColorAtActionScriptConditionJPanel_1 ColorAtActionScriptConditionJPanel
@@ -568,17 +568,17 @@ ColorAtActionScriptConditionJPanel_1__new_1() {
     (( this )); return
 }
 functions -M ColorAtActionScriptConditionJPanel_1__new_1 1 1
-ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO() {
+ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ColorAtActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU(this, l_evt) ))
+    (( ColorAtActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass ColorAtActionScriptConditionJPanel_2 extends ActionListener
 # jfield ColorAtActionScriptConditionJPanel_2 jouter
 # jouter ColorAtActionScriptConditionJPanel_2 ColorAtActionScriptConditionJPanel
@@ -607,17 +607,17 @@ ColorAtActionScriptConditionJPanel_2__new_1() {
     (( this )); return
 }
 functions -M ColorAtActionScriptConditionJPanel_2__new_1 1 1
-ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO() {
+ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ColorAtActionScriptConditionJPanel_2__u_colorAtActionJButtonActionPerformed_1__hU(this, l_evt) ))
+    (( ColorAtActionScriptConditionJPanel_2__u_colorAtActionJButtonActionPerformed_1__hU__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO 2 2
+functions -M ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO__xActionEvent 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_533e66e54fb467da=(32 32 32 32 32 32 32 32 32 32 32 32 32 32 67 111 108 111 114 32 65 116 32 65 99 116 105 111 110 32 79 112 116 105 111 110 115 32 32 32 32 32 32 32 32 32 32 32 32)
 typeset -ga jls_d63a56e794db5ba8=(76 111 99 97 116 105 111 110 58)

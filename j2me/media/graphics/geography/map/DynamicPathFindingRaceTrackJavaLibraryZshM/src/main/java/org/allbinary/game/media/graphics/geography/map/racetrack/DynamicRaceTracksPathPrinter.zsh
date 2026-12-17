@@ -55,7 +55,7 @@ DynamicRaceTracksPathPrinter__new_0() {
     (( this )); return
 }
 functions -M DynamicRaceTracksPathPrinter__new_0 0 0
-DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI() {
+DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int() {
     local -i this=${1/#$jMIN/$jMINX} p_raceTrackGeographicMapInterfaceFactoryInterface=${2/#$jMIN/$jMINX} p_pathFindingInfo=${3/#$jMIN/$jMINX} p_size=${4/#$jMIN/$jMINX}
     local -i l_raceTrackGeographicMapInterfaceFactoryInterface=0 l_pathFindingInfo=0 l_size=0 l_index=0 jfirst_N70585=0 l_geographicMapInterface=0 l_list=0 l_e=0 l_commonStrings=0
     (( l_raceTrackGeographicMapInterfaceFactoryInterface = p_raceTrackGeographicMapInterfaceFactoryInterface ))
@@ -76,7 +76,7 @@ DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_list = jm_createList_4__hOUOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_pathFindingInfo, 10) ))
+            (( l_list = jm_createList_4__hOUOI__xBasicGeographicMap_0_PathFindingInfo_int(PathGenerator__s_getInstance_0(), l_geographicMapInterface, RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_pathFindingInfo, 10) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -84,7 +84,7 @@ DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_printPaths_1__hO(this, l_list) ))
+            (( jm_printPaths_1__hO__xBasicArrayList(this, l_list) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -101,7 +101,7 @@ DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(DynamicRaceTracksPathPrinter__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(DynamicRaceTracksPathPrinter__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -111,7 +111,7 @@ DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI() {
     fi
     (( 0 )); return
 }
-functions -M DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI 4 4
+functions -M DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_616355c730ec79db=(84 114 97 99 107 32)
 

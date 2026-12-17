@@ -71,11 +71,11 @@ NullLayer__new_0() {
     (( this )); return
 }
 functions -M NullLayer__new_0 0 0
-NullLayer__m_paint_1__pO() {
+NullLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M NullLayer__m_paint_1__pO 2 2
+functions -M NullLayer__m_paint_1__pO__xGraphics 2 2
 

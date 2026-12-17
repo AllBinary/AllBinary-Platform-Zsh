@@ -56,17 +56,17 @@ AdvertisementCampaigns__new_1() {
     (( this )); return
 }
 functions -M AdvertisementCampaigns__new_1 1 1
-AdvertisementCampaigns__m_add_1__pO() {
+AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_advertisementInterface=${2/#$jMIN/$jMINX}
     local -i l_advertisementInterface=0
     (( l_advertisementInterface = p_advertisementInterface ))
-    (( jm_add_1__hO(AdvertisementCampaigns__uget_advertisementsVector(this), l_advertisementInterface) ))
+    (( jm_add_1__hO__xAdvertisementInterface(AdvertisementCampaigns__uget_advertisementsVector(this), l_advertisementInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AdvertisementCampaigns__m_add_1__pO 2 2
+functions -M AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface 2 2
 AdvertisementCampaigns__m_get_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
@@ -87,12 +87,12 @@ AdvertisementCampaigns__m_isEnabled_0() {
     (( 0 )); return
 }
 functions -M AdvertisementCampaigns__m_isEnabled_0 1 1
-AdvertisementCampaigns__m_search_1__pO() {
+AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_advertisementSearchInterface=${2/#$jMIN/$jMINX}
     local -i l_advertisementSearchInterface=0
     (( l_advertisementSearchInterface = p_advertisementSearchInterface ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AdvertisementCampaigns__m_search_1__pO 2 2
+functions -M AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface 2 2
 

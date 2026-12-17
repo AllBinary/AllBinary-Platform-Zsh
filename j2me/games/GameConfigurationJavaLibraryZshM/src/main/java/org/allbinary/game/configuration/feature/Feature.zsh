@@ -55,7 +55,7 @@ Feature__init_1() {
     fi
     (( Feature__initFields(this) ))
     (( Feature__uset_name(this, l_name) ))
-    (( Feature__s_add_2__hSO(l_name, this) ))
+    (( Feature__s_add_2__hSO__xString_0(l_name, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -93,7 +93,7 @@ Feature__s_add_2__pSO() {
     (( Feature__clinit() ))
     (( l_name = p_name ))
     (( l_gameFeature = p_gameFeature ))
-    (( jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature) ))
+    (( jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), l_name, l_gameFeature) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -47,7 +47,7 @@ LoadGameForm__init_4() {
         (( 0 )); return
     fi
     (( LoadGameForm__initFields(this) ))
-    (( jm_putF_3__hSOS(LoadGameForm__uget_logUtil(this), jgetf_START(LoadGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LoadGameForm__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(LoadGameForm__uget_logUtil(this), jgetf_START(LoadGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LoadGameForm__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -55,7 +55,7 @@ LoadGameForm__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initCommands_1__hO(this, l_commandListener) ))
+    (( jm_initCommands_1__hO__xCommandListener(this, l_commandListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -74,7 +74,7 @@ LoadGameForm__new_4() {
     (( this )); return
 }
 functions -M LoadGameForm__new_4 4 4
-LoadGameForm__m_initCommands_1__pO() {
+LoadGameForm__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
     local -i l_cmdListener=0 l_gameCommandsFactory=0
     (( l_cmdListener = p_cmdListener ))
@@ -98,13 +98,13 @@ LoadGameForm__m_initCommands_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCommandListener_1__hO(this, l_cmdListener) ))
+    (( jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LoadGameForm__m_initCommands_1__pO 2 2
+functions -M LoadGameForm__m_initCommands_1__pO__xCommandListener 2 2
 LoadGameForm__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_list=0
@@ -117,13 +117,13 @@ LoadGameForm__m_update_0() {
         (( 0 )); return
     fi
     if (( jt(jb((jm_size_0(l_list) > 0))) )); then
-        (( jm_add_3__hOSI(this, l_list, jr_str(jr_lit(jls_42f6c435eac3d83b)), Choice__sget_EXCLUSIVE()) ))
+        (( jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str(jr_lit(jls_42f6c435eac3d83b)), Choice__sget_EXCLUSIVE()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( LoadGameForm__uset_areChoices(this, 1) ))
     else
-        (( jm_appendItem_2__hOO(LoadGameForm__uget_meUtil(this), this, StringItem__new_3(jr_str(jr_lit(jls_a009317d0f116041)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), LcduiItem__sget_PLAIN())) ))
+        (( jm_appendItem_2__hOO__x0_StringItem(LoadGameForm__uget_meUtil(this), this, StringItem__new_3(jr_str(jr_lit(jls_a009317d0f116041)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), LcduiItem__sget_PLAIN())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -136,13 +136,13 @@ LoadGameForm__m_update_0() {
     (( 0 )); return
 }
 functions -M LoadGameForm__m_update_0 1 1
-LoadGameForm__m_add_3__pOSI() {
+LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
     local -i l_list=0 l_name=0 l_option=0 l_choiceGroup=0
     (( l_list = p_list ))
     (( l_name = p_name ))
     (( l_option = p_option ))
-    (( l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option) ))
+    (( l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -152,16 +152,16 @@ LoadGameForm__m_add_3__pOSI() {
             (( 0 )); return
         fi
     fi
-    (( jm_appendItem_2__hOO(LoadGameForm__uget_meUtil(this), this, l_choiceGroup) ))
+    (( jm_appendItem_2__hOO__x0_ChoiceGroup(LoadGameForm__uget_meUtil(this), this, l_choiceGroup) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LoadGameForm__m_add_3__pOSI 4 4
-LoadGameForm__m_getChoiceGroup_3__pOSI() {
+functions -M LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int 4 4
+LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_ADDING_CHOICE=0 l_choiceGroup=0 l_size=0 l_index=0 jfirst_N80747=0 l_anyType=0
+    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_ADDING_CHOICE=0 l_choiceGroup=0 l_size=0 l_index=0 jfirst_N80856=0 l_anyType=0
     (( l_list = p_list ))
     (( l_name = p_name ))
     (( l_option = p_option ))
@@ -176,12 +176,12 @@ LoadGameForm__m_getChoiceGroup_3__pOSI() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80747 = 1 ))
+    (( jfirst_N80856 = 1 ))
     while true; do
-        if (( (!jfirst_N80747) )); then
+        if (( (!jfirst_N80856) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80747 = 0 ))
+        (( jfirst_N80856 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -189,11 +189,11 @@ LoadGameForm__m_getChoiceGroup_3__pOSI() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(LoadGameForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_ADDING_CHOICE), jm_toString_0(l_anyType))), this, l_METHOD_NAME) ))
+        (( jm_putF_3__hSOS__xString_0_String(LoadGameForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_ADDING_CHOICE), jm_toString_0(l_anyType))), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE()) ))
+        (( jm_append_2__hSU__xString_0(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -204,7 +204,7 @@ LoadGameForm__m_getChoiceGroup_3__pOSI() {
     (( l_choiceGroup )); return
     (( 0 )); return
 }
-functions -M LoadGameForm__m_getChoiceGroup_3__pOSI 4 4
+functions -M LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int 4 4
 LoadGameForm__m_getSelectedId_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_choiceGroup=0

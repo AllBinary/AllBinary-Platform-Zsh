@@ -86,29 +86,29 @@ PathCacheFactory__m_getSize_0() {
     (( 0 )); return
 }
 functions -M PathCacheFactory__m_getSize_0 1 1
-PathCacheFactory__m_add_2__pOO() {
+PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_pathId=${2/#$jMIN/$jMINX} p_list=${3/#$jMIN/$jMINX}
     local -i l_pathId=0 l_list=0
     (( l_pathId = p_pathId ))
     (( l_list = p_list ))
-    (( jm_put_2__hOO(PathCacheFactory__uget_hashtable(this), l_pathId, l_list) ))
+    (( jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(this), l_pathId, l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PathCacheFactory__m_add_2__pOO 3 3
-PathCacheFactory__m_remove_1__pO() {
+functions -M PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList 3 3
+PathCacheFactory__m_remove_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_pathId=${2/#$jMIN/$jMINX}
     local -i l_pathId=0
     (( l_pathId = p_pathId ))
-    (( jm_remove_1__hO(PathCacheFactory__uget_hashtable(this), l_pathId) ))
+    (( jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathId) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PathCacheFactory__m_remove_1__pO 2 2
+functions -M PathCacheFactory__m_remove_1__pO__xInteger 2 2
 PathCacheFactory__m_removeAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_clear_0(PathCacheFactory__uget_hashtable(this)) ))
@@ -124,11 +124,11 @@ PathCacheFactory__m_removeAll_0() {
     (( 0 )); return
 }
 functions -M PathCacheFactory__m_removeAll_0 1 1
-PathCacheFactory__m_getOrCreate_1__pO() {
+PathCacheFactory__m_getOrCreate_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_pathIdInteger=${2/#$jMIN/$jMINX}
     local -i l_pathIdInteger=0 l_listCanBeNull=0
     (( l_pathIdInteger = p_pathIdInteger ))
-    (( l_listCanBeNull = jm_get_1__hO(PathCacheFactory__uget_hashtable(this), l_pathIdInteger) ))
+    (( l_listCanBeNull = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathIdInteger) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,7 +141,7 @@ PathCacheFactory__m_getOrCreate_1__pO() {
     (( l_listCanBeNull )); return
     (( 0 )); return
 }
-functions -M PathCacheFactory__m_getOrCreate_1__pO 2 2
+functions -M PathCacheFactory__m_getOrCreate_1__pO__xInteger 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_2303bf35c89679c5=(68 105 100 32 110 111 116 32 99 108 101 97 114)
 

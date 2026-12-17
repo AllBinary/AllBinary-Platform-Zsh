@@ -79,7 +79,7 @@ NewUserFactory__s_getInstance_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CreateUserFactory__s_getInstance_1__hO(l_hashMap) )); return
+    (( CreateUserFactory__s_getInstance_1__hO__xHashMap(l_hashMap) )); return
     (( 0 )); return
 }
 functions -M NewUserFactory__s_getInstance_1__pO 1 1
@@ -102,7 +102,7 @@ NewUserFactory__s_getInstance_2__pOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( CreateUserFactory__s_getInstance_1__hO(l_requestHashMap) )); return
+        (( CreateUserFactory__s_getInstance_1__hO__xHashMap(l_requestHashMap) )); return
     else
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_4fade63a3607dc77)))) ))
         if (( (jexc != 0) )); then

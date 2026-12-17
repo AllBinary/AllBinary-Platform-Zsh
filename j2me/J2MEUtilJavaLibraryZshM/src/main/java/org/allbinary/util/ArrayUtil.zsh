@@ -61,16 +61,16 @@ ArrayUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ArrayUtil__s_getInstance_0 0 0
-ArrayUtil__m_copyOf_2__pAI() {
+ArrayUtil__m_copyOf_2__pAI__xAnyA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_original=${2/#$jMIN/$jMINX} p_newLength=${3/#$jMIN/$jMINX}
     local -i l_original=0 l_newLength=0
     (( l_original = p_original ))
     (( l_newLength = p_newLength ))
-    (( jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original)) )); return
+    (( jm_copyOfType_3__hAIU__xAnyA_int_0(this, l_original, l_newLength, jr_classNameOf(l_original)) )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_copyOf_2__pAI 3 3
-ArrayUtil__m_copyOfType_3__pAIO() {
+functions -M ArrayUtil__m_copyOf_2__pAI__xAnyA_int 3 3
+ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class() {
     local -i this=${1/#$jMIN/$jMINX} p_original=${2/#$jMIN/$jMINX} p_newLength=${3/#$jMIN/$jMINX} p_newType=${4/#$jMIN/$jMINX}
     local -i l_original=0 l_newLength=0 l_newType=0 l_copy=0
     (( l_original = p_original ))
@@ -87,8 +87,8 @@ ArrayUtil__m_copyOfType_3__pAIO() {
     (( l_copy )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_copyOfType_3__pAIO 4 4
-ArrayUtil__m_copyOfbyte_2__pAI() {
+functions -M ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class 4 4
+ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_original=${2/#$jMIN/$jMINX} p_newLength=${3/#$jMIN/$jMINX}
     local -i l_original=0 l_newLength=0 l_copy=0
     (( l_original = p_original ))
@@ -104,8 +104,8 @@ ArrayUtil__m_copyOfbyte_2__pAI() {
     (( l_copy )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_copyOfbyte_2__pAI 3 3
-ArrayUtil__m_copyOfshort_2__pAI() {
+functions -M ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int 3 3
+ArrayUtil__m_copyOfshort_2__pAI__xshortA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_original=${2/#$jMIN/$jMINX} p_newLength=${3/#$jMIN/$jMINX}
     local -i l_original=0 l_newLength=0 l_copy=0
     (( l_original = p_original ))
@@ -121,8 +121,8 @@ ArrayUtil__m_copyOfshort_2__pAI() {
     (( l_copy )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_copyOfshort_2__pAI 3 3
-ArrayUtil__m_copyOfint_2__pAI() {
+functions -M ArrayUtil__m_copyOfshort_2__pAI__xshortA_int 3 3
+ArrayUtil__m_copyOfint_2__pAI__xintA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_original=${2/#$jMIN/$jMINX} p_newLength=${3/#$jMIN/$jMINX}
     local -i l_original=0 l_newLength=0 l_copy=0
     (( l_original = p_original ))
@@ -138,8 +138,8 @@ ArrayUtil__m_copyOfint_2__pAI() {
     (( l_copy )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_copyOfint_2__pAI 3 3
-ArrayUtil__m_copyOflong_2__pAI() {
+functions -M ArrayUtil__m_copyOfint_2__pAI__xintA_int 3 3
+ArrayUtil__m_copyOflong_2__pAI__xlongA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_original=${2/#$jMIN/$jMINX} p_newLength=${3/#$jMIN/$jMINX}
     local -i l_original=0 l_newLength=0 l_copy=0
     (( l_original = p_original ))
@@ -155,8 +155,8 @@ ArrayUtil__m_copyOflong_2__pAI() {
     (( l_copy )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_copyOflong_2__pAI 3 3
-ArrayUtil__m_copyOfchar_2__pAI() {
+functions -M ArrayUtil__m_copyOflong_2__pAI__xlongA_int 3 3
+ArrayUtil__m_copyOfchar_2__pAI__xcharA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_original=${2/#$jMIN/$jMINX} p_newLength=${3/#$jMIN/$jMINX}
     local -i l_original=0 l_newLength=0 l_copy=0
     (( l_original = p_original ))
@@ -172,8 +172,8 @@ ArrayUtil__m_copyOfchar_2__pAI() {
     (( l_copy )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_copyOfchar_2__pAI 3 3
-ArrayUtil__m_copyOffloat_2__pAI() {
+functions -M ArrayUtil__m_copyOfchar_2__pAI__xcharA_int 3 3
+ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_original=${2/#$jMIN/$jMINX} p_newLength=${3/#$jMIN/$jMINX}
     local -i l_original=0 l_newLength=0 l_copy=0
     (( l_original = p_original ))
@@ -189,8 +189,8 @@ ArrayUtil__m_copyOffloat_2__pAI() {
     (( l_copy )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_copyOffloat_2__pAI 3 3
-ArrayUtil__m_copyOfdouble_2__pAI() {
+functions -M ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int 3 3
+ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_original=${2/#$jMIN/$jMINX} p_newLength=${3/#$jMIN/$jMINX}
     local -i l_original=0 l_newLength=0 l_copy=0
     (( l_original = p_original ))
@@ -206,8 +206,8 @@ ArrayUtil__m_copyOfdouble_2__pAI() {
     (( l_copy )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_copyOfdouble_2__pAI 3 3
-ArrayUtil__m_copyOfboolean_2__pAI() {
+functions -M ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int 3 3
+ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_original=${2/#$jMIN/$jMINX} p_newLength=${3/#$jMIN/$jMINX}
     local -i l_original=0 l_newLength=0 l_copy=0
     (( l_original = p_original ))
@@ -223,8 +223,8 @@ ArrayUtil__m_copyOfboolean_2__pAI() {
     (( l_copy )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_copyOfboolean_2__pAI 3 3
-ArrayUtil__m_reverse_1__pA() {
+functions -M ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int 3 3
+ArrayUtil__m_reverse_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_intArray=${2/#$jMIN/$jMINX}
     local -i l_intArray=0 l_length=0 l_temp=0 l_size=0 l_index=0 jfirst_N70021=0
     (( l_intArray = p_intArray ))
@@ -259,8 +259,8 @@ ArrayUtil__m_reverse_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M ArrayUtil__m_reverse_1__pA 2 2
-ArrayUtil__m_flip_3__pAII() {
+functions -M ArrayUtil__m_reverse_1__pA__xintA 2 2
+ArrayUtil__m_flip_3__pAII__xintA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_intArray=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
     local -i l_intArray=0 l_width=0 l_height=0 l_length=0 l_temp=0 l_index=0 l_rowIndex=0 l_y=0 jfirst_N70424=0 l_x=0 jfirst_N70432=0
     (( l_intArray = p_intArray ))
@@ -314,8 +314,8 @@ ArrayUtil__m_flip_3__pAII() {
     fi
     (( 0 )); return
 }
-functions -M ArrayUtil__m_flip_3__pAII 4 4
-ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA() {
+functions -M ArrayUtil__m_flip_3__pAII__xintA_int_int 4 4
+ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA() {
     local -i this=${1/#$jMIN/$jMINX} p_twoDimensionalIntArray=${2/#$jMIN/$jMINX}
     local -i l_twoDimensionalIntArray=0 l_stringBuffer=0 l_commonSeps=0 l_endIndex=0 l_endIndex2=0 l_index=0 jfirst_N71144=0 l_index2=0 jfirst_N71191=0
     (( l_twoDimensionalIntArray = p_twoDimensionalIntArray ))
@@ -383,8 +383,8 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA() {
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA 2 2
-ArrayUtil__m_toStringFromObjectArray_1__pA() {
+functions -M ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA 2 2
+ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA() {
     local -i this=${1/#$jMIN/$jMINX} p_objectArray=${2/#$jMIN/$jMINX}
     local -i l_objectArray=0 l_stringBuffer=0 l_commonSeps=0 l_index=0 jfirst_N71693=0
     (( l_objectArray = p_objectArray ))
@@ -421,8 +421,8 @@ ArrayUtil__m_toStringFromObjectArray_1__pA() {
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_toStringFromObjectArray_1__pA 2 2
-ArrayUtil__m_toStringFromByteArray_1__pA() {
+functions -M ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA 2 2
+ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_byteArray=${2/#$jMIN/$jMINX}
     local -i l_byteArray=0 l_stringBuffer=0 l_commonSeps=0 l_index=0 jfirst_N72073=0
     (( l_byteArray = p_byteArray ))
@@ -459,5 +459,5 @@ ArrayUtil__m_toStringFromByteArray_1__pA() {
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
 }
-functions -M ArrayUtil__m_toStringFromByteArray_1__pA 2 2
+functions -M ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA 2 2
 

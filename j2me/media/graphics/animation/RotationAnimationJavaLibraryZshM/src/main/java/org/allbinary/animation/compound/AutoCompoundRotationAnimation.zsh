@@ -134,46 +134,46 @@ AutoCompoundRotationAnimation__m_nextRotation_0() {
     (( 0 )); return
 }
 functions -M AutoCompoundRotationAnimation__m_nextRotation_0 1 1
-AutoCompoundRotationAnimation__m_setSequence_1__pA() {
+AutoCompoundRotationAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
     local -i l_sequence=0
     (( l_sequence = p_sequence ))
     (( 0 )); return
 }
-functions -M AutoCompoundRotationAnimation__m_setSequence_1__pA 2 2
+functions -M AutoCompoundRotationAnimation__m_setSequence_1__pA__xintA 2 2
 AutoCompoundRotationAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PrimitiveIntUtil__s_getArrayInstance_0() )); return
     (( 0 )); return
 }
 functions -M AutoCompoundRotationAnimation__m_getSequence_0 1 1
-AutoCompoundRotationAnimation__m_paintXY_3__pOII() {
+AutoCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_paintXY_3__hOII(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AutoCompoundRotationAnimation__m_paintXY_3__pOII 4 4
-AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII() {
+functions -M AutoCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
+AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_z=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_z = p_z ))
-    (( jm_paintThreedXYZ_4__hOIII(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z) ))
+    (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII 5 5
+functions -M AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5 5
 AutoCompoundRotationAnimation__m_getCurrentAnimation_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))) )); return
@@ -235,29 +235,29 @@ AutoCompoundRotationAnimation__m_setAnimation_1__pI() {
     (( 0 )); return
 }
 functions -M AutoCompoundRotationAnimation__m_setAnimation_1__pI 2 2
-AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO() {
+AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection() {
     local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX}
     local -i l_direction=0
     (( l_direction = p_direction ))
-    (( jm_setFrameByDirection_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_direction) ))
+    (( jm_setFrameByDirection_1__hO__xDirection(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_direction) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO 2 2
-AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO() {
+functions -M AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection 2 2
+AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
     (( l_angle = p_angle ))
-    (( jm_setFrameToAngle_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle) ))
+    (( jm_setFrameToAngle_1__hO__xAngle(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO 2 2
-AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO() {
+functions -M AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle 2 2
+AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_newAngle=${2/#$jMIN/$jMINX}
     local -i l_newAngle=0
     (( l_newAngle = p_newAngle ))
@@ -267,7 +267,7 @@ AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO 2 2
+functions -M AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle 2 2
 AutoCompoundRotationAnimation__m_adjustFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
@@ -291,15 +291,15 @@ AutoCompoundRotationAnimation__m_getAnimationInterfaceArray_0() {
     (( 0 )); return
 }
 functions -M AutoCompoundRotationAnimation__m_getAnimationInterfaceArray_0 1 1
-AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA() {
+AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterfaceArray=${2/#$jMIN/$jMINX}
     local -i l_animationInterfaceArray=0
     (( l_animationInterfaceArray = p_animationInterfaceArray ))
     (( AutoCompoundRotationAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
     (( 0 )); return
 }
-functions -M AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA 2 2
-AutoCompoundRotationAnimation__m_set_1__pO() {
+functions -M AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA 2 2
+AutoCompoundRotationAnimation__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0 l_index=0 jfirst_N71643=0
     (( l_gl = p_gl ))
@@ -310,7 +310,7 @@ AutoCompoundRotationAnimation__m_set_1__pO() {
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( jm_set_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl) ))
+        (( jm_set_1__hO__xGL(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -320,5 +320,5 @@ AutoCompoundRotationAnimation__m_set_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AutoCompoundRotationAnimation__m_set_1__pO 2 2
+functions -M AutoCompoundRotationAnimation__m_set_1__pO__xGL 2 2
 

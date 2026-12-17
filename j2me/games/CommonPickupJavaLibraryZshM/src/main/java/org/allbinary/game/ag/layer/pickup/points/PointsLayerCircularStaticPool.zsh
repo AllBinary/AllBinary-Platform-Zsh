@@ -40,7 +40,7 @@ PointsLayerCircularStaticPool__init_2() {
         (( 0 )); return
     fi
     (( PointsLayerCircularStaticPool__initFields(this) ))
-    (( AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total) ))
+    (( AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -59,7 +59,7 @@ PointsLayerCircularStaticPool__new_2() {
     (( this )); return
 }
 functions -M PointsLayerCircularStaticPool__new_2 2 2
-PointsLayerCircularStaticPool__m_visit_1__pO() {
+PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0 l_pointsLayer=0 l_scoreableInterface=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
@@ -68,11 +68,11 @@ PointsLayerCircularStaticPool__m_visit_1__pO() {
         (( 0 )); return
     fi
     (( l_scoreableInterface = l_sourceLayerInterface ))
-    (( jm_visit_1__hO(l_pointsLayer, l_scoreableInterface) ))
+    (( jm_visit_1__hO__xScoreableInterface(l_pointsLayer, l_scoreableInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PointsLayerCircularStaticPool__m_visit_1__pO 2 2
+functions -M PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer 2 2
 

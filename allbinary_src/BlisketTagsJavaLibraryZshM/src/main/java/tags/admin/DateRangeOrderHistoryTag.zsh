@@ -69,7 +69,7 @@ DateRangeOrderHistoryTag__m_doStartTag_0() {
     local -i l_e=0
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(DateRangeOrderHistoryTag__uget_logUtil(this), jr_str(jr_lit(jls_4992944a87aed862)), this, jgetf_DO_START_TAG(DateRangeOrderHistoryTag__uget_tagStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(DateRangeOrderHistoryTag__uget_logUtil(this), jr_str(jr_lit(jls_4992944a87aed862)), this, jgetf_DO_START_TAG(DateRangeOrderHistoryTag__uget_tagStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi

@@ -52,11 +52,11 @@ AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2() {
             (( 0 )); return
         fi
     fi
-    (( l_scale = jm_getScaleImage_1__hO(ScreenRelationalUtil__s_getInstance_0(), l_image) ))
+    (( l_scale = jm_getScaleImage_1__hO__xImage(ScreenRelationalUtil__s_getInstance_0(), l_image) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage(this, jm_createImage_5__hUUDDZ(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), jm_getImage_0(this), l_scale, l_scale, 0)) ))
+    (( AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage(this, jm_createImage_5__hUUDDZ__x0_0_float_float_boolean(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), jm_getImage_0(this), l_scale, l_scale, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

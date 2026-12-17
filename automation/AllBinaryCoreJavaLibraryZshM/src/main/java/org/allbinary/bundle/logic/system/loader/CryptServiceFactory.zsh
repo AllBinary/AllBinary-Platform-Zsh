@@ -64,20 +64,20 @@ CryptServiceFactory__new_0() {
     (( this )); return
 }
 functions -M CryptServiceFactory__new_0 0 0
-CryptServiceFactory__m_getService_2__pOO() {
+CryptServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration() {
     local -i this=${1/#$jMIN/$jMINX} p_bundle=${2/#$jMIN/$jMINX} p_registration=${3/#$jMIN/$jMINX}
     local -i l_bundle=0 l_registration=0
     (( l_bundle = p_bundle ))
     (( l_registration = p_registration ))
-    (( jm_putF_3__hSOS(CryptServiceFactory__uget_logUtil(this), jgetf_START(CryptServiceFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b2fafe0bcd56c223))) ))
+    (( jm_putF_3__hSOS__xString_0_String(CryptServiceFactory__uget_logUtil(this), jgetf_START(CryptServiceFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b2fafe0bcd56c223))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( CryptServiceFactory__uget_cryptService(this) )); return
     (( 0 )); return
 }
-functions -M CryptServiceFactory__m_getService_2__pOO 3 3
-CryptServiceFactory__m_ungetService_3__pOOO() {
+functions -M CryptServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration 3 3
+CryptServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_bundle=${2/#$jMIN/$jMINX} p_registration=${3/#$jMIN/$jMINX} p_service=${4/#$jMIN/$jMINX}
     local -i l_bundle=0 l_registration=0 l_service=0
     (( l_bundle = p_bundle ))
@@ -85,7 +85,7 @@ CryptServiceFactory__m_ungetService_3__pOOO() {
     (( l_service = p_service ))
     (( 0 )); return
 }
-functions -M CryptServiceFactory__m_ungetService_3__pOOO 4 4
+functions -M CryptServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_b2fafe0bcd56c223=(103 101 116 83 101 114 118 105 99 101)
 

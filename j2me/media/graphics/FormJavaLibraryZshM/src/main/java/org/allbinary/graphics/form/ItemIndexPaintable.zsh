@@ -70,7 +70,7 @@ ItemIndexPaintable__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ItemIndexPaintable__s_getInstance_0 0 0
-ItemIndexPaintable__m_paint_5__pOIOII() {
+ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX} p_item=${4/#$jMIN/$jMINX} p_dx=${5/#$jMIN/$jMINX} p_dy=${6/#$jMIN/$jMINX}
     local -i l_graphics=0 l_index=0 l_item=0 l_dx=0 l_dy=0
     (( l_graphics = p_graphics ))
@@ -81,5 +81,5 @@ ItemIndexPaintable__m_paint_5__pOIOII() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ItemIndexPaintable__m_paint_5__pOIOII 6 6
+functions -M ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6 6
 

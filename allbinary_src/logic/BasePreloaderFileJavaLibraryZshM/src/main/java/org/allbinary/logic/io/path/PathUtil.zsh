@@ -80,38 +80,38 @@ PathUtil__new_0() {
     (( this )); return
 }
 functions -M PathUtil__new_0 0 0
-PathUtil__m_getExtensionWithAbFilePath_1__pO() {
+PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath() {
     local -i this=${1/#$jMIN/$jMINX} p_abFilePath=${2/#$jMIN/$jMINX}
     local -i l_abFilePath=0
     (( l_abFilePath = p_abFilePath ))
     (( jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abFilePath)) )); return
     (( 0 )); return
 }
-functions -M PathUtil__m_getExtensionWithAbFilePath_1__pO 2 2
-PathUtil__m_getExtensionWithAbPath_1__pO() {
+functions -M PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath 2 2
+PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_abPath=${2/#$jMIN/$jMINX}
     local -i l_abPath=0
     (( l_abPath = p_abPath ))
     (( jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abPath)) )); return
     (( 0 )); return
 }
-functions -M PathUtil__m_getExtensionWithAbPath_1__pO 2 2
-PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO() {
+functions -M PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath 2 2
+PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath() {
     local -i this=${1/#$jMIN/$jMINX} p_abFilePath=${2/#$jMIN/$jMINX}
     local -i l_abFilePath=0
     (( l_abFilePath = p_abFilePath ))
     (( jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath)) )); return
     (( 0 )); return
 }
-functions -M PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO 2 2
-PathUtil__m_getWithoutExtensionWithAbPath_1__pO() {
+functions -M PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath 2 2
+PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_abPath=${2/#$jMIN/$jMINX}
     local -i l_abPath=0
     (( l_abPath = p_abPath ))
     (( jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath)) )); return
     (( 0 )); return
 }
-functions -M PathUtil__m_getWithoutExtensionWithAbPath_1__pO 2 2
+functions -M PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath 2 2
 PathUtil__m_getWithoutExtension_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX}
     local -i l_filePath=0 l_indexOfFileExtensionDelmiter=0 l_pathWithoutExtension=0

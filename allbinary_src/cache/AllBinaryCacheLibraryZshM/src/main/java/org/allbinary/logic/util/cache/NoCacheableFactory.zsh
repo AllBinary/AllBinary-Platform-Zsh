@@ -51,7 +51,7 @@ NoCacheableFactory__new_0() {
     (( this )); return
 }
 functions -M NoCacheableFactory__new_0 0 0
-NoCacheableFactory__m_getInstance_1__pO() {
+NoCacheableFactory__m_getInstance_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
@@ -61,7 +61,7 @@ NoCacheableFactory__m_getInstance_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NoCacheableFactory__m_getInstance_1__pO 2 2
+functions -M NoCacheableFactory__m_getInstance_1__pO__xAny 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_f9f5b0c7570a42cd=(84 104 105 115 32 70 97 99 116 111 114 121 32 68 111 101 115 32 78 111 116)
 

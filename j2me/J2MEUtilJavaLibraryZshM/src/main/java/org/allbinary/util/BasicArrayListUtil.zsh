@@ -83,27 +83,27 @@ BasicArrayListUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M BasicArrayListUtil__s_getInstance_0 0 0
-BasicArrayListUtil__m_getRandom_1__pO() {
+BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0 l_i_random=0
     (( l_list = p_list ))
-    (( l_i_random = jm_getRandomIndex_1__hO(this, l_list) ))
+    (( l_i_random = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( jr_aget(jgetf_objectArray(l_list), l_i_random) )); return
     (( 0 )); return
 }
-functions -M BasicArrayListUtil__m_getRandom_1__pO 2 2
-BasicArrayListUtil__m_getRandomIndex_1__pO() {
+functions -M BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList 2 2
+BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0
     (( l_list = p_list ))
     (( jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(this), jm_size_0(l_list)) )); return
     (( 0 )); return
 }
-functions -M BasicArrayListUtil__m_getRandomIndex_1__pO 2 2
-BasicArrayListUtil__m_reverse_1__pO() {
+functions -M BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList 2 2
+BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0 l_lastMinusOneIndex=0 l_temp=0 l_size=0 l_secondSwapIndex=0 l_index=0 jfirst_N68114=0
     (( l_list = p_list ))
@@ -129,11 +129,11 @@ BasicArrayListUtil__m_reverse_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addAt_2__hIU(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex)) ))
+        (( jm_addAt_2__hIU__xint_0(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addAt_2__hIO(l_list, ji((l_secondSwapIndex + 1)), l_temp) ))
+        (( jm_addAt_2__hIO__xint_Any(l_list, ji((l_secondSwapIndex + 1)), l_temp) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -143,8 +143,8 @@ BasicArrayListUtil__m_reverse_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicArrayListUtil__m_reverse_1__pO 2 2
-BasicArrayListUtil__m_log_1__pO() {
+functions -M BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList 2 2
+BasicArrayListUtil__m_log_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0 l_S_LABEL=0 l_size=0 l_stringBuffer=0 l_index=0 jfirst_N68640=0 l_usedList=0
     (( l_list = p_list ))
@@ -194,7 +194,7 @@ BasicArrayListUtil__m_log_1__pO() {
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
 }
-functions -M BasicArrayListUtil__m_log_1__pO 2 2
+functions -M BasicArrayListUtil__m_log_1__pO__xBasicArrayList 2 2
 BasicArrayListUtil__m_getImmutableInstance_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicArrayListUtil__uget_immutableInstance(this) )); return
@@ -250,7 +250,7 @@ BasicArrayListUtil__s_main_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list) ))
+    (( jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -77,20 +77,20 @@ Animation__m_nextFrame_0() {
     (( 0 )); return
 }
 functions -M Animation__m_nextFrame_0 1 1
-Animation__m_paintXY_3__pOII() {
+Animation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setBasicColorP3_3__hOOI(Animation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
+    (( jm_setBasicColorP3_3__hOOI__xGraphics_0_int(Animation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M Animation__m_paintXY_3__pOII 4 4
-Animation__m_paintThreedXYZ_4__pOIII() {
+functions -M Animation__m_paintXY_3__pOII__xGraphics_int_int 4 4
+Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_z=0
     (( l_graphics = p_graphics ))
@@ -99,7 +99,7 @@ Animation__m_paintThreedXYZ_4__pOIII() {
     (( l_z = p_z ))
     (( 0 )); return
 }
-functions -M Animation__m_paintThreedXYZ_4__pOIII 5 5
+functions -M Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5 5
 Animation__m_isThreed_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -112,7 +112,7 @@ Animation__m_getBasicColorP_0() {
     (( 0 )); return
 }
 functions -M Animation__m_getBasicColorP_0 1 1
-Animation__m_setBasicColorP_1__pO() {
+Animation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
@@ -123,21 +123,21 @@ Animation__m_setBasicColorP_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M Animation__m_setBasicColorP_1__pO 2 2
-Animation__m_setBackgroundBasicColorP_1__pO() {
+functions -M Animation__m_setBasicColorP_1__pO__xBasicColor 2 2
+Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
     (( 0 )); return
 }
-functions -M Animation__m_setBackgroundBasicColorP_1__pO 2 2
+functions -M Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor 2 2
 Animation__m_getChangeBasicColor_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Animation__uget_changeBasicColorP(this) )); return
     (( 0 )); return
 }
 functions -M Animation__m_getChangeBasicColor_0 1 1
-Animation__m_changeBasicColor_1__pO() {
+Animation__m_changeBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
@@ -148,7 +148,7 @@ Animation__m_changeBasicColor_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M Animation__m_changeBasicColor_1__pO 2 2
+functions -M Animation__m_changeBasicColor_1__pO__xBasicColor 2 2
 Animation__m_getChangeColor_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Animation__uget_changeColorP(this) )); return
@@ -177,13 +177,13 @@ Animation__m_setMaxScale_2__pDD() {
     (( 0 )); return
 }
 functions -M Animation__m_setMaxScale_2__pDD 3 3
-Animation__m_set_1__pO() {
+Animation__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
     (( 0 )); return
 }
-functions -M Animation__m_set_1__pO 2 2
+functions -M Animation__m_set_1__pO__xGL 2 2
 Animation__m_setDx_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_dx=${2/#$jMIN/$jMINX}
     local -i l_dx=0

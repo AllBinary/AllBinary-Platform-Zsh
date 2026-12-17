@@ -50,12 +50,12 @@ SelectionToolFactory__new_0() {
     (( this )); return
 }
 functions -M SelectionToolFactory__new_0 0 0
-SelectionToolFactory__m_getInstance_1__pO() {
+SelectionToolFactory__m_getInstance_1__pO__xCanvasJPanel() {
     local -i this=${1/#$jMIN/$jMINX} p_canvasJPanel=${2/#$jMIN/$jMINX}
     local -i l_canvasJPanel=0
     (( l_canvasJPanel = p_canvasJPanel ))
     (( SelectionTool__new_1(l_canvasJPanel) )); return
     (( 0 )); return
 }
-functions -M SelectionToolFactory__m_getInstance_1__pO 2 2
+functions -M SelectionToolFactory__m_getInstance_1__pO__xCanvasJPanel 2 2
 

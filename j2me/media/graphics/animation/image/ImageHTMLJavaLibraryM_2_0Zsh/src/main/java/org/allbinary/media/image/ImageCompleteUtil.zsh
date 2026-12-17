@@ -79,15 +79,15 @@ ImageCompleteUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ImageCompleteUtil__s_getInstance_0 0 0
-ImageCompleteUtil__m_waitForImage_2__pOS() {
+ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX}
     local -i l_image=0 l_name=0
     (( l_image = p_image ))
     (( l_name = p_name ))
     (( 0 )); return
 }
-functions -M ImageCompleteUtil__m_waitForImage_2__pOS 3 3
-ImageCompleteUtil__m_isReady_3__pOSO() {
+functions -M ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String 3 3
+ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_timeDelayHelper=${4/#$jMIN/$jMINX}
     local -i l_image=0 l_name=0 l_timeDelayHelper=0 l_playnImage=0 l_playnCoreImage=0 l_commonStrings=0
     (( l_image = p_image ))
@@ -111,7 +111,7 @@ ImageCompleteUtil__m_isReady_3__pOSO() {
             (( 0 )); return
         fi
         if (( jt(jnot(jm_isReady_0(l_image))) )); then
-            (( PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit(jls_ce94157c2954803a)), jm_getName_0(l_image)), this, ImageCompleteUtil__uget_ISREADY(this)) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_ce94157c2954803a)), jm_getName_0(l_image)), this, ImageCompleteUtil__uget_ISREADY(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -121,14 +121,14 @@ ImageCompleteUtil__m_isReady_3__pOSO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS(jr_concat(ImageCompleteUtil__uget_COMPLETE(this), jm_getName_0(l_image)), this, jgetf_SUCCESS(l_commonStrings)) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(ImageCompleteUtil__uget_COMPLETE(this), jm_getName_0(l_image)), this, jgetf_SUCCESS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return
     (( 0 )); return
 }
-functions -M ImageCompleteUtil__m_isReady_3__pOSO 4 4
+functions -M ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper 4 4
 ImageCompleteUtil__m_handleTimeout_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
     local -i l_name=0

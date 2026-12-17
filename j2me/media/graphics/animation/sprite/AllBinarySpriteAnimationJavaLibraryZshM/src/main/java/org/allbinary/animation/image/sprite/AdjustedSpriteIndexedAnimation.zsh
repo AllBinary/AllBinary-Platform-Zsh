@@ -62,7 +62,7 @@ AdjustedSpriteIndexedAnimation__new_6() {
     (( this )); return
 }
 functions -M AdjustedSpriteIndexedAnimation__new_6 6 6
-AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII() {
+AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_frame=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_frame=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -77,14 +77,14 @@ AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics) ))
+    (( SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII 5 5
-AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII() {
+functions -M AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int 5 5
+AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_g=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_g=0 l_x=0 l_y=0
     (( l_g = p_g ))
@@ -94,14 +94,14 @@ AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( SpriteIndexedAnimation__m_paint_1__hO(this, l_g) ))
+    (( SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII 4 4
-AdjustedSpriteIndexedAnimation__m_paint_1__pO() {
+functions -M AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
+AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_g=${2/#$jMIN/$jMINX}
     local -i l_g=0
     (( l_g = p_g ))
@@ -109,11 +109,11 @@ AdjustedSpriteIndexedAnimation__m_paint_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( SpriteIndexedAnimation__m_paint_1__hO(this, l_g) ))
+    (( SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AdjustedSpriteIndexedAnimation__m_paint_1__pO 2 2
+functions -M AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics 2 2
 

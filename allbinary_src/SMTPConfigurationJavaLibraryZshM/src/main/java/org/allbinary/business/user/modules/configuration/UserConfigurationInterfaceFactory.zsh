@@ -65,20 +65,20 @@ UserConfigurationInterfaceFactory__new_0() {
     (( this )); return
 }
 functions -M UserConfigurationInterfaceFactory__new_0 0 0
-UserConfigurationInterfaceFactory__s_getInstance_1__pO() {
+UserConfigurationInterfaceFactory__s_getInstance_1__pO__xDocument() {
     local -i p_document=${1/#$jMIN/$jMINX}
     local -i l_document=0 l_configurationNode=0
     (( UserConfigurationInterfaceFactory__clinit() ))
     (( l_document = p_document ))
-    (( l_configurationNode = DomSearchHelper__s_getNode_2__hSU(UserConfigurationData__sget_NAME(), jm_getChildNodes_0(l_document)) ))
+    (( l_configurationNode = DomSearchHelper__s_getNode_2__hSU__xString_0(UserConfigurationData__sget_NAME(), jm_getChildNodes_0(l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( jm_getUserConfigurationInterface_0(UserConfigurationView__new_1(l_configurationNode)) )); return
     (( 0 )); return
 }
-functions -M UserConfigurationInterfaceFactory__s_getInstance_1__pO 1 1
-UserConfigurationInterfaceFactory__s_getInstance_1__pO() {
+functions -M UserConfigurationInterfaceFactory__s_getInstance_1__pO__xDocument 1 1
+UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole() {
     local -i p_userRole=${1/#$jMIN/$jMINX}
     local -i l_userRole=0 l_abPath=0 l_documentString=0 l_document=0
     (( UserConfigurationInterfaceFactory__clinit() ))
@@ -87,7 +87,7 @@ UserConfigurationInterfaceFactory__s_getInstance_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_documentString = jm_get_1__hO(CryptFileReader__new_2(UserConfigurationData__sget_UNCRYPTED_EXTENSION(), UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath) ))
+    (( l_documentString = jm_get_1__hO__xAbPath(CryptFileReader__new_2(UserConfigurationData__sget_UNCRYPTED_EXTENSION(), UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -95,10 +95,10 @@ UserConfigurationInterfaceFactory__s_getInstance_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( UserConfigurationInterfaceFactory__s_getInstance_1__hO(l_document) )); return
+    (( UserConfigurationInterfaceFactory__s_getInstance_1__hO__xDocument(l_document) )); return
     (( 0 )); return
 }
-functions -M UserConfigurationInterfaceFactory__s_getInstance_1__pO 1 1
+functions -M UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole 1 1
 UserConfigurationInterfaceFactory__s_getInstance_0() {
     (( UserConfigurationInterfaceFactory__clinit() ))
     (( UserConfiguration__new_0() )); return

@@ -65,7 +65,7 @@ Replace__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hAA(Replace__uget_hashMap(this), jr_arrayOfN(1, l_key), jr_arrayOfN(1, l_value)) ))
+    (( jm_put_2__hAA__xStringA_StringA(Replace__uget_hashMap(this), jr_arrayOfN(1, l_key), jr_arrayOfN(1, l_value)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -98,7 +98,7 @@ Replace__init_b_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hAA(Replace__uget_hashMap(this), l_keys, l_values) ))
+    (( jm_put_2__hAA__xStringA_StringA(Replace__uget_hashMap(this), l_keys, l_values) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -181,7 +181,7 @@ Replace__m_upTo_2__pSI() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_values = jm_get_1__hA(Replace__uget_hashMap(this), l_keys) ))
+        (( l_values = jm_get_1__hA__xStringA(Replace__uget_hashMap(this), l_keys) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -293,7 +293,7 @@ Replace__m_upTo_2__pSI() {
     fi
     if (( jt(jb((l_totalNumberOfReplaces > 0))) )); then
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(Replace__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_19e3779fc58e8bdd)), jr_strOfLong(l_totalNumberOfReplaces)), this, Replace__uget_ALL(this)) ))
+            (( jm_putF_3__hSOS__xString_0_String(Replace__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_19e3779fc58e8bdd)), jr_strOfLong(l_totalNumberOfReplaces)), this, Replace__uget_ALL(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -387,7 +387,7 @@ Replace__m_line_1__pS() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(Replace__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_19e3779fc58e8bdd)), jr_strOfLong(l_totalNumberOfReplaces)), this, Replace__uget_ALL(this)) ))
+        (( jm_putF_3__hSOS__xString_0_String(Replace__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_19e3779fc58e8bdd)), jr_strOfLong(l_totalNumberOfReplaces)), this, Replace__uget_ALL(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -414,7 +414,7 @@ Replace__s_main_1__pA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( URLGLOBALS__s_init_1__hO(l_appUrlGlobals) ))
+        (( URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals) ))
         if (( (jexc != 0) )); then
             break
         fi

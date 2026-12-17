@@ -64,7 +64,7 @@ BasicWeightShippingModule__new_0() {
     (( this )); return
 }
 functions -M BasicWeightShippingModule__new_0 0 0
-BasicWeightShippingModule__m_getCost_1__pO() {
+BasicWeightShippingModule__m_getCost_1__pO__xOrderInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_order=${2/#$jMIN/$jMINX}
     local -i l_order=0 l_basket=0 l_money=0
     (( l_order = p_order ))
@@ -91,7 +91,7 @@ BasicWeightShippingModule__m_getCost_1__pO() {
     (( l_money )); return
     (( 0 )); return
 }
-functions -M BasicWeightShippingModule__m_getCost_1__pO 2 2
+functions -M BasicWeightShippingModule__m_getCost_1__pO__xOrderInterface 2 2
 BasicWeightShippingModule__m_getDescription_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicWeightShippingModule__uget_description(this) )); return

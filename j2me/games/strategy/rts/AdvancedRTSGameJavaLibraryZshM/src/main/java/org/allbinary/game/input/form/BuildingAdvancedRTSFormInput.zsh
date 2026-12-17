@@ -67,11 +67,11 @@ BuildingAdvancedRTSFormInput__new_2() {
     (( this )); return
 }
 functions -M BuildingAdvancedRTSFormInput__new_2 2 2
-BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO() {
+BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameLayerManager=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
-    (( BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager) ))
+    (( BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -86,7 +86,7 @@ BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO 2 2
+functions -M BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2 2
 BuildingAdvancedRTSFormInput__m_isPositionBlocked_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((jt(jm_isCellPositionWithDrop_1__hU(DropCellPositionHistory__s_getInstance_0(), jm_getSelectedGeographicCellPosition_0(this))) || jt(jm_isCellPositionWithDrop_1__hU(WaypointCellPositionHistory__s_getInstance_0(), jm_getSelectedGeographicCellPosition_0(this)))))) )); then
@@ -97,7 +97,7 @@ BuildingAdvancedRTSFormInput__m_isPositionBlocked_0() {
     (( 0 )); return
 }
 functions -M BuildingAdvancedRTSFormInput__m_isPositionBlocked_0 1 1
-BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO() {
+BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsPlayerLayerInterface=${2/#$jMIN/$jMINX} p_layerInterface=${3/#$jMIN/$jMINX}
     local -i l_rtsPlayerLayerInterface=0 l_layerInterface=0 l_advancedRTSPlayerLayerInterface=0 l_advancedPlayerOwnedRTSLayers=0 l_totalHouses=0
     (( l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface ))
@@ -124,17 +124,17 @@ BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO() {
         fi
         (( 0 )); return
     fi
-    (( BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(this, l_rtsPlayerLayerInterface, l_layerInterface) )); return
+    (( BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerInterface) )); return
     (( 0 )); return
 }
-functions -M BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO 3 3
-BuildingAdvancedRTSFormInput__m_add_3__pOOO() {
+functions -M BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer 3 3
+BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsPlayerLayerInterface=${2/#$jMIN/$jMINX} p_layerManager=${3/#$jMIN/$jMINX} p_layerInterface=${4/#$jMIN/$jMINX}
     local -i l_rtsPlayerLayerInterface=0 l_layerManager=0 l_layerInterface=0
     (( l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface ))
     (( l_layerManager = p_layerManager ))
     (( l_layerInterface = p_layerInterface ))
-    (( jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface) ))
+    (( jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -148,13 +148,13 @@ BuildingAdvancedRTSFormInput__m_add_3__pOOO() {
             (( 0 )); return
         fi
     fi
-    (( BuildingRTSFormInput__m_add_3__hOOO(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface) ))
+    (( BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BuildingAdvancedRTSFormInput__m_add_3__pOOO 4 4
+functions -M BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_537cb83aba3ecbb0=(66 117 105 108 100 32 65 116 32 76 101 97 115 116 32 79 110 101 32 72 111 117 115 101 32 70 105 114 115 116)
 typeset -ga jls_a98903ce33b8975e=(32 72 111 117 115 101)

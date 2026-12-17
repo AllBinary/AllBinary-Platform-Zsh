@@ -94,13 +94,13 @@ ResourceUtil__m_setLoadingPaths_2__pSS() {
     (( 0 )); return
 }
 functions -M ResourceUtil__m_setLoadingPaths_2__pSS 3 3
-ResourceUtil__m_setClassLoader_1__pO() {
+ResourceUtil__m_setClassLoader_1__pO__xClassLoader() {
     local -i this=${1/#$jMIN/$jMINX} p_classLoader=${2/#$jMIN/$jMINX}
     local -i l_classLoader=0
     (( l_classLoader = p_classLoader ))
     (( 0 )); return
 }
-functions -M ResourceUtil__m_setClassLoader_1__pO 2 2
+functions -M ResourceUtil__m_setClassLoader_1__pO__xClassLoader 2 2
 ResourceUtil__m_getResourceAsStream_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0 l_inputStream=0
@@ -139,7 +139,7 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray) ))
+        (( jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -149,14 +149,14 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI() {
     (( 0 )); return
 }
 functions -M ResourceUtil__m_getResourceAsStreamAtStart_2__pSI 3 3
-ResourceUtil__m_addResource_2__pSO() {
+ResourceUtil__m_addResource_2__pSO__xString_Integer() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX}
     local -i l_resource=0 l_value=0
     (( l_resource = p_resource ))
     (( l_value = p_value ))
     (( 0 )); return
 }
-functions -M ResourceUtil__m_addResource_2__pSO 3 3
+functions -M ResourceUtil__m_addResource_2__pSO__xString_Integer 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_b667dc9f8bec306d=(85 110 97 98 108 101 32 116 111 32 111 98 116 97 105 110 58 32)
 

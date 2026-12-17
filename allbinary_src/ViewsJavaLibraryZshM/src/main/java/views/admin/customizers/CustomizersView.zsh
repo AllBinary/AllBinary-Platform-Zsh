@@ -67,9 +67,9 @@ CustomizersView__new_1() {
     (( this )); return
 }
 functions -M CustomizersView__new_1 1 1
-CustomizersView__m_toXmlNode_1__pO() {
+CustomizersView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_unsortedCustomizerViewVector=0 l_size=0 l_index=0 jfirst_N73153=0 l_viewName=0 l_objectArray=0 jfirst_N73675=0 l_viewNameNode=0 l_e=0
+    local -i l_document=0 l_node=0 l_unsortedCustomizerViewVector=0 l_size=0 l_index=0 jfirst_N74451=0 l_viewName=0 l_objectArray=0 jfirst_N74973=0 l_viewNameNode=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_node = jm_createElement_1__hS(l_document, TransformTemplateCustomizersData__sget_NAME()) ))
@@ -85,12 +85,12 @@ CustomizersView__m_toXmlNode_1__pO() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N73153 = 1 ))
+        (( jfirst_N74451 = 1 ))
         while true; do
-            if (( (!jfirst_N73153) )); then
+            if (( (!jfirst_N74451) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73153 = 0 ))
+            (( jfirst_N74451 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -112,17 +112,17 @@ CustomizersView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( Arrays__s_sort_2__hAO(l_objectArray, StringComparator__new_0()) ))
+        (( Arrays__s_sort_2__hAO__xAnyA_StringComparator(l_objectArray, StringComparator__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N73675 = 1 ))
+        (( jfirst_N74973 = 1 ))
         while true; do
-            if (( (!jfirst_N73675) )); then
+            if (( (!jfirst_N74973) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73675 = 0 ))
+            (( jfirst_N74973 = 0 ))
             if (( (!jt(jb((l_index < jr_alen(l_objectArray))))) )); then
                 break
             fi
@@ -130,11 +130,11 @@ CustomizersView__m_toXmlNode_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_viewNameNode = ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this)))) ))
+            (( l_viewNameNode = ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendChild_1__hO(l_node, l_viewNameNode) ))
+            (( jm_appendChild_1__hO__xNode(l_node, l_viewNameNode) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -149,7 +149,7 @@ CustomizersView__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CustomizersView__uget_logUtil(this), jgetf_FAILURE(CustomizersView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CustomizersView__uget_logUtil(this), jgetf_FAILURE(CustomizersView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -161,10 +161,10 @@ CustomizersView__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CustomizersView__m_toXmlNode_1__pO 2 2
+functions -M CustomizersView__m_toXmlNode_1__pO__xDocument 2 2
 CustomizersView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addDomNodeInterface_1__hO(this, this) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -186,7 +186,7 @@ CustomizersView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CustomizersView__uget_logUtil(this), jgetf_EXCEPTION(CustomizersView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CustomizersView__uget_logUtil(this), jgetf_EXCEPTION(CustomizersView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

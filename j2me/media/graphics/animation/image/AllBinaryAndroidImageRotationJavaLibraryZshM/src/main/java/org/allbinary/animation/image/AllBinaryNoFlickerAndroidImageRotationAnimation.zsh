@@ -78,7 +78,7 @@ AllBinaryNoFlickerAndroidImageRotationAnimation__init_5() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages(this), 1, jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), l_image)) ))
+    (( jr_aset(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages(this), 1, jm_createImage_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), l_image)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,19 +97,19 @@ AllBinaryNoFlickerAndroidImageRotationAnimation__new_5() {
     (( this )); return
 }
 functions -M AllBinaryNoFlickerAndroidImageRotationAnimation__new_5 5 5
-AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO() {
+AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0 l_changed=0
     (( l_basicColor = p_basicColor ))
     (( l_changed = 0 ))
     if (( jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))))))) )); then
-        (( jm_setColor_4__hOOIO(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageToShow(this), 0, l_basicColor) ))
+        (( jm_setColor_4__hOOIO__x0_0_int_BasicColor(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageToShow(this), 0, l_basicColor) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_changed = 1 ))
     fi
-    (( ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -125,18 +125,18 @@ AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO 2 2
-AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO() {
+functions -M AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor 2 2
+AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
-    (( jm_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO 2 2
+functions -M AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor 2 2
 AllBinaryNoFlickerAndroidImageRotationAnimation__m_setAlpha_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_alpha=${2/#$jMIN/$jMINX}
     local -i l_alpha=0 l_changed=0
@@ -149,7 +149,7 @@ AllBinaryNoFlickerAndroidImageRotationAnimation__m_setAlpha_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAlpha_4__hOOIU(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageToShow(this), 0, AllBinaryNoFlickerAndroidImageRotationAnimation__uget_alphaP(this)) ))
+    (( jm_setAlpha_4__hOOIU__x0_0_int_0(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageToShow(this), 0, AllBinaryNoFlickerAndroidImageRotationAnimation__uget_alphaP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -202,7 +202,7 @@ AllBinaryNoFlickerAndroidImageRotationAnimation__m_previousRotation_0() {
 functions -M AllBinaryNoFlickerAndroidImageRotationAnimation__m_previousRotation_0 1 1
 AllBinaryNoFlickerAndroidImageRotationAnimation__m_updateImage_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_rotate_4__hOOOU(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_androidImageUtil(this), jr_aget(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_bufferedImageIndex(this)), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_matrix(this), jgetf_paint(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this))) ))
+    (( jm_rotate_4__hOOOU__x0_Image_Matrix_0(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_androidImageUtil(this), jr_aget(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_twoImages(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_bufferedImageIndex(this)), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryNoFlickerAndroidImageRotationAnimation__uget_matrix(this), jgetf_paint(AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -258,17 +258,17 @@ AllBinaryNoFlickerAndroidImageRotationAnimation__m_swap_0() {
     (( 0 )); return
 }
 functions -M AllBinaryNoFlickerAndroidImageRotationAnimation__m_swap_0 1 1
-AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII() {
+AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_drawImage_4__hOIIU(l_graphics, AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageToShow(this), l_x, l_y, AllBinaryNoFlickerAndroidImageRotationAnimation__uget_anchor(this)) ))
+    (( jm_drawImage_4__hOIIU__x0_int_int_0(l_graphics, AllBinaryNoFlickerAndroidImageRotationAnimation__uget_imageToShow(this), l_x, l_y, AllBinaryNoFlickerAndroidImageRotationAnimation__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII 4 4
+functions -M AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

@@ -61,11 +61,11 @@ InterfaceCastProxy__s_newInstance_1__pO() {
     local -i l_anyType=0
     (( InterfaceCastProxy__clinit() ))
     (( l_anyType = p_anyType ))
-    (( Proxy__s_newProxyInstance_3__hUUO(jm_getClassLoader_0(jr_classNameOf(l_anyType)), jm_getInterfaces_0(jr_classNameOf(l_anyType)), InterfaceCastProxy__new_1(l_anyType)) )); return
+    (( Proxy__s_newProxyInstance_3__hUUO__x0_0_InterfaceCastProxy(jm_getClassLoader_0(jr_classNameOf(l_anyType)), jm_getInterfaces_0(jr_classNameOf(l_anyType)), InterfaceCastProxy__new_1(l_anyType)) )); return
     (( 0 )); return
 }
 functions -M InterfaceCastProxy__s_newInstance_1__pO 1 1
-InterfaceCastProxy__m_invoke_3__pOOA() {
+InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA() {
     local -i this=${1/#$jMIN/$jMINX} p_proxyObject=${2/#$jMIN/$jMINX} p_proxyMethod=${3/#$jMIN/$jMINX} p_proxyArgs=${4/#$jMIN/$jMINX}
     local -i l_proxyObject=0 l_proxyMethod=0 l_proxyArgs=0 l_methodName=0 l_realMethod=0
     (( l_proxyObject = p_proxyObject ))
@@ -75,7 +75,7 @@ InterfaceCastProxy__m_invoke_3__pOOA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_realMethod = jm_getMethod_2__hSU(jr_classNameOf(InterfaceCastProxy__uget_anyType(this)), l_methodName, jm_getParameterTypes_0(l_proxyMethod)) ))
+    (( l_realMethod = jm_getMethod_2__hSU__xString_0(jr_classNameOf(InterfaceCastProxy__uget_anyType(this)), l_methodName, jm_getParameterTypes_0(l_proxyMethod)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,8 +85,8 @@ InterfaceCastProxy__m_invoke_3__pOOA() {
             (( 0 )); return
         fi
     fi
-    (( jm_invoke_2__hOA(l_proxyMethod, InterfaceCastProxy__uget_anyType(this), l_proxyArgs) )); return
+    (( jm_invoke_2__hOA__x0_AnyA(l_proxyMethod, InterfaceCastProxy__uget_anyType(this), l_proxyArgs) )); return
     (( 0 )); return
 }
-functions -M InterfaceCastProxy__m_invoke_3__pOOA 4 4
+functions -M InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA 4 4
 

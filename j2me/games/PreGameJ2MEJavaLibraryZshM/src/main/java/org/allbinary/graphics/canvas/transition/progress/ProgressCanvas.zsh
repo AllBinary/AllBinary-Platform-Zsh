@@ -130,7 +130,7 @@ ProgressCanvas__new_3() {
     (( this )); return
 }
 functions -M ProgressCanvas__new_3 3 3
-ProgressCanvas__m_updateMeasurement_1__pO() {
+ProgressCanvas__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -148,29 +148,29 @@ ProgressCanvas__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ProgressCanvas__m_updateMeasurement_1__pO 2 2
-ProgressCanvas__m_init_1__pO() {
+functions -M ProgressCanvas__m_updateMeasurement_1__pO__xGraphics 2 2
+ProgressCanvas__m_init_1__pO__xAllBinaryMidlet() {
     local -i this=${1/#$jMIN/$jMINX} p_gameMidlet=${2/#$jMIN/$jMINX}
     local -i l_gameMidlet=0
     (( l_gameMidlet = p_gameMidlet ))
     (( ProgressCanvas__uset_allbinaryMidlet(this, l_gameMidlet) ))
     (( 0 )); return
 }
-functions -M ProgressCanvas__m_init_1__pO 2 2
-ProgressCanvas__m_update_1__pO() {
+functions -M ProgressCanvas__m_init_1__pO__xAllBinaryMidlet 2 2
+ProgressCanvas__m_update_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M ProgressCanvas__m_update_1__pO 2 2
-ProgressCanvas__m_initCommands_1__pO() {
+functions -M ProgressCanvas__m_update_1__pO__xGraphics 2 2
+ProgressCanvas__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
     local -i l_cmdListener=0
     (( l_cmdListener = p_cmdListener ))
     (( 0 )); return
 }
-functions -M ProgressCanvas__m_initCommands_1__pO 2 2
+functions -M ProgressCanvas__m_initCommands_1__pO__xCommandListener 2 2
 ProgressCanvas__m_getMaxValue_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ProgressCanvas__uget_maxValue(this) )); return
@@ -179,7 +179,7 @@ ProgressCanvas__m_getMaxValue_0() {
 functions -M ProgressCanvas__m_getMaxValue_0 1 1
 ProgressCanvas__m_start_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(ProgressCanvas__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(ProgressCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -216,7 +216,7 @@ ProgressCanvas__m_startBackground_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_background=${2/#$jMIN/$jMINX}
     local -i l_background=0
     (( l_background = p_background ))
-    (( jm_putF_3__hSOS(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, ProgressCanvas__uget_START_BACKGROUND(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, ProgressCanvas__uget_START_BACKGROUND(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -271,7 +271,7 @@ ProgressCanvas__m_inGame_0() {
 functions -M ProgressCanvas__m_inGame_0 1 1
 ProgressCanvas__m_end_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(ProgressCanvas__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(ProgressCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -345,7 +345,7 @@ ProgressCanvas__m_addPortion_3__pISI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS(ProgressCanvas__uget_text(this), this, ProgressCanvas__uget_ADD_PORTION(this)) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(ProgressCanvas__uget_text(this), this, ProgressCanvas__uget_ADD_PORTION(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -362,7 +362,7 @@ ProgressCanvas__m_addNormalPortion_2__pIS() {
     (( l_value = p_value ))
     (( l_text = p_text ))
     if (( jt(jb((ProgressCanvas__uget_text(this) != l_text))) )); then
-        (( PreLogUtil__s_put_3__hSOS(l_text, this, ProgressCanvas__uget_ADD_PORTION(this)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(l_text, this, ProgressCanvas__uget_ADD_PORTION(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -390,22 +390,22 @@ ProgressCanvas__m_setValue_1__pI() {
     (( 0 )); return
 }
 functions -M ProgressCanvas__m_setValue_1__pI 2 2
-ProgressCanvas__m_paint_1__pO() {
+ProgressCanvas__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paint_1__hO(ProgressCanvas__uget_paintable(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ProgressCanvas__m_paint_1__pO 2 2
-ProgressCanvas__m_paint2_1__pO() {
+functions -M ProgressCanvas__m_paint_1__pO__xGraphics 2 2
+ProgressCanvas__m_paint2_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_process_1__hO(ProgressCanvas__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -417,21 +417,21 @@ ProgressCanvas__m_paint2_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOII(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( ProgressCanvas__uset_hasPainted(this, 1) ))
     (( 0 )); return
 }
-functions -M ProgressCanvas__m_paint2_1__pO 2 2
-ProgressCanvas__m_paintThreed_1__pO() {
+functions -M ProgressCanvas__m_paint2_1__pO__xGraphics 2 2
+ProgressCanvas__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M ProgressCanvas__m_paintThreed_1__pO 2 2
+functions -M ProgressCanvas__m_paintThreed_1__pO__xGraphics 2 2
 ProgressCanvas__m_getValue_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ProgressCanvas__uget_value(this) )); return

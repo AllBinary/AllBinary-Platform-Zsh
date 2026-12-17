@@ -53,7 +53,7 @@ DatabaseEncoder__new_0() {
 functions -M DatabaseEncoder__new_0 0 0
 DatabaseEncoder__s_encode_1__pA() {
     local -i p_value=${1/#$jMIN/$jMINX}
-    local -i l_value=0 l_array=0 l_stringBuffer=0 l_index=0 jfirst_N67942=0 l_e=0 l_commonStrings=0
+    local -i l_value=0 l_array=0 l_stringBuffer=0 l_index=0 jfirst_N69125=0 l_e=0 l_commonStrings=0
     (( DatabaseEncoder__clinit() ))
     (( l_value = p_value ))
     while true; do
@@ -63,12 +63,12 @@ DatabaseEncoder__s_encode_1__pA() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N67942 = 1 ))
+        (( jfirst_N69125 = 1 ))
         while true; do
-            if (( (!jfirst_N67942) )); then
+            if (( (!jfirst_N69125) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N67942 = 0 ))
+            (( jfirst_N69125 = 0 ))
             if (( (!jt(jb((l_index < jr_alen(l_array))))) )); then
                 break
             fi
@@ -96,7 +96,7 @@ DatabaseEncoder__s_encode_1__pA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_4a7a675b7ea7590e)), jr_str(jr_lit(jls_229bb95704db0670)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_4a7a675b7ea7590e)), jr_str(jr_lit(jls_229bb95704db0670)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -110,7 +110,7 @@ DatabaseEncoder__s_encode_1__pA() {
 functions -M DatabaseEncoder__s_encode_1__pA 1 1
 DatabaseEncoder__s_decode_1__pS() {
     local -i p_value=${1/#$jMIN/$jMINX}
-    local -i l_value=0 l_tokenizer=0 l_vector=0 l_size=0 l_decode=0 l_byteOfData=0 l_index=0 jfirst_N68725=0 l_e=0 l_commonStrings=0
+    local -i l_value=0 l_tokenizer=0 l_vector=0 l_size=0 l_decode=0 l_byteOfData=0 l_index=0 jfirst_N69908=0 l_e=0 l_commonStrings=0
     (( DatabaseEncoder__clinit() ))
     (( l_value = p_value ))
     while true; do
@@ -118,7 +118,7 @@ DatabaseEncoder__s_decode_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_vector = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0()) ))
+        (( l_vector = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_value, BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -132,12 +132,12 @@ DatabaseEncoder__s_decode_1__pS() {
         fi
         (( l_byteOfData = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N68725 = 1 ))
+        (( jfirst_N69908 = 1 ))
         while true; do
-            if (( (!jfirst_N68725) )); then
+            if (( (!jfirst_N69908) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N68725 = 0 ))
+            (( jfirst_N69908 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -163,7 +163,7 @@ DatabaseEncoder__s_decode_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_putSE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_4a7a675b7ea7590e)), jr_str(jr_lit(jls_229bb95704db0670)), l_e) ))
+        (( PreLogUtil__s_putSE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_4a7a675b7ea7590e)), jr_str(jr_lit(jls_229bb95704db0670)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

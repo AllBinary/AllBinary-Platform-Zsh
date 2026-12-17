@@ -45,7 +45,7 @@ RootContextView__init_1() {
     fi
     (( RootContextView__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_a5f3c41a111fac6d))) ))
+        (( jm_putF_3__hSOS__xString_0_String(RootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_a5f3c41a111fac6d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -70,7 +70,7 @@ RootContextView__m_view_0() {
     local -i l_viewName=0 l_componentInterface=0 l_e=0
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(jm_getTransformInfoInterface_0(this))), this, jr_str(jr_lit(jls_6080306ba09febb0))) ))
+            (( jm_putF_3__hSOS__xString_0_String(RootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(jm_getTransformInfoInterface_0(this))), this, jr_str(jr_lit(jls_6080306ba09febb0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -79,7 +79,7 @@ RootContextView__m_view_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_componentInterface = jm_getInstance_3__hUSU(TransformFactory__s_getInstance_0(), RootContextView__uget_abeClientInformation(this), l_viewName, jm_getTransformInfoInterface_0(this)) ))
+        (( l_componentInterface = jm_getInstance_3__hUSU__x0_String_0(TransformFactory__s_getInstance_0(), RootContextView__uget_abeClientInformation(this), l_viewName, jm_getTransformInfoInterface_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -90,7 +90,7 @@ RootContextView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(RootContextView__uget_logUtil(this), jgetf_EXCEPTION(RootContextView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(RootContextView__uget_logUtil(this), jgetf_EXCEPTION(RootContextView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -139,7 +139,7 @@ RootContextView__m_getName_0() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_0bfdf18d8d794482)), l_viewName), this, jr_str(jr_lit(jls_837febb0fee8c468))) ))
+            (( jm_putF_3__hSOS__xString_0_String(RootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_0bfdf18d8d794482)), l_viewName), this, jr_str(jr_lit(jls_837febb0fee8c468))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -157,7 +157,7 @@ RootContextView__m_getName_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(RootContextView__uget_logUtil(this), jgetf_EXCEPTION(RootContextView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_837febb0fee8c468)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(RootContextView__uget_logUtil(this), jgetf_EXCEPTION(RootContextView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_837febb0fee8c468)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

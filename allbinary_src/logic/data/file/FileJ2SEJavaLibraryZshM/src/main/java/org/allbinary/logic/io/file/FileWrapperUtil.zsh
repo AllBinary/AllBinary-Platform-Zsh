@@ -84,7 +84,7 @@ FileWrapperUtil__s_wrapFiles_1__pA() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putSE_4__hSSSU(jr_str(jr_lit(jls_c2347ff44b71d25b)), jr_str(jr_lit(jls_3d34117a60fad45c)), jr_str(jr_lit(jls_411b19000369f497)), l_e) ))
+        (( PreLogUtil__s_putSE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_c2347ff44b71d25b)), jr_str(jr_lit(jls_3d34117a60fad45c)), jr_str(jr_lit(jls_411b19000369f497)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -108,7 +108,7 @@ FileWrapperUtil__s_wrapFile_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putSE_4__hSSSU(jr_str(jr_lit(jls_c5557e0e9ca2a75a)), jr_str(jr_lit(jls_3d34117a60fad45c)), jr_str(jr_lit(jls_c4cac1a7fb5a91fe)), l_e) ))
+        (( PreLogUtil__s_putSE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_c5557e0e9ca2a75a)), jr_str(jr_lit(jls_3d34117a60fad45c)), jr_str(jr_lit(jls_c4cac1a7fb5a91fe)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

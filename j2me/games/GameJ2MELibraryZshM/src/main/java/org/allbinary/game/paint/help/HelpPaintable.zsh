@@ -83,7 +83,7 @@ HelpPaintable__new_3() {
     (( this )); return
 }
 functions -M HelpPaintable__new_3 3 3
-HelpPaintable__m_updateMeasurement_1__pO() {
+HelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0 l_size=0 l_index=0 jfirst_N70491=0
     (( l_graphics = p_graphics ))
@@ -124,8 +124,8 @@ HelpPaintable__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HelpPaintable__m_updateMeasurement_1__pO 2 2
-HelpPaintable__m_setInputInfoP_1__pA() {
+functions -M HelpPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
+HelpPaintable__m_setInputInfoP_1__pA__xStringA() {
     local -i this=${1/#$jMIN/$jMINX} p_inputInfo=${2/#$jMIN/$jMINX}
     local -i l_inputInfo=0
     (( l_inputInfo = p_inputInfo ))
@@ -137,12 +137,12 @@ HelpPaintable__m_setInputInfoP_1__pA() {
     (( HelpPaintable__uset_myFontProcessor(this, HelpPaintable__uget_updateMyFontProcessor(this)) ))
     (( 0 )); return
 }
-functions -M HelpPaintable__m_setInputInfoP_1__pA 2 2
-HelpPaintable__m_paint_1__pO() {
+functions -M HelpPaintable__m_setInputInfoP_1__pA__xStringA 2 2
+HelpPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_halfWidth=0 l_size=0 l_index=0 jfirst_N71179=0
     (( l_graphics = p_graphics ))
-    (( jm_process_1__hO(HelpPaintable__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -179,5 +179,5 @@ HelpPaintable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HelpPaintable__m_paint_1__pO 2 2
+functions -M HelpPaintable__m_paint_1__pO__xGraphics 2 2
 

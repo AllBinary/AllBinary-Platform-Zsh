@@ -75,19 +75,19 @@ CommandUriAction__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M CommandUriAction__s_getInstance_0 0 0
-CommandUriAction__m_add_2__pOS() {
+CommandUriAction__m_add_2__pOS__xCommand_String() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX} p_url=${3/#$jMIN/$jMINX}
     local -i l_command=0 l_url=0
     (( l_command = p_command ))
     (( l_url = p_url ))
     (( 0 )); return
 }
-functions -M CommandUriAction__m_add_2__pOS 3 3
-CommandUriAction__m_process_1__pO() {
+functions -M CommandUriAction__m_add_2__pOS__xCommand_String 3 3
+CommandUriAction__m_process_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0
     (( l_command = p_command ))
     (( 0 )); return
 }
-functions -M CommandUriAction__m_process_1__pO 2 2
+functions -M CommandUriAction__m_process_1__pO__xCommand 2 2
 

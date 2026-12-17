@@ -76,26 +76,26 @@ OpenGLImageCache__new_0() {
     (( this )); return
 }
 functions -M OpenGLImageCache__new_0 0 0
-OpenGLImageCache__m_addListener_1__pO() {
+OpenGLImageCache__m_addListener_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_renderer=${2/#$jMIN/$jMINX}
     local -i l_renderer=0
     (( l_renderer = p_renderer ))
     (( OpenGLImageCache__uset_renderer(this, l_renderer) ))
     (( 0 )); return
 }
-functions -M OpenGLImageCache__m_addListener_1__pO 2 2
-OpenGLImageCache__m_update_1__pO() {
+functions -M OpenGLImageCache__m_addListener_1__pO__xAny 2 2
+OpenGLImageCache__m_update_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_index=0 jfirst_N77471=0 l_openGLESImage=0
+    local -i l_gl=0 l_index=0 jfirst_N77576=0 l_openGLESImage=0
     (( l_gl = p_gl ))
     (( OpenGLImageCache__uset_gl(this, l_gl) ))
     (( l_index = ji((jm_size_0(OpenGLImageCache__uget_list(this)) - 1)) ))
-    (( jfirst_N77471 = 1 ))
+    (( jfirst_N77576 = 1 ))
     while true; do
-        if (( (!jfirst_N77471) )); then
+        if (( (!jfirst_N77576) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N77471 = 0 ))
+        (( jfirst_N77576 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -104,7 +104,7 @@ OpenGLImageCache__m_update_1__pO() {
             break
         fi
         if (( jt(jb((l_openGLESImage != OpenGLESImage__sget_NULL_OPENGL_IMAGE()))) )); then
-            (( jm_set_1__hO(l_openGLESImage, l_gl) ))
+            (( jm_set_1__hO__xGL10(l_openGLESImage, l_gl) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -115,7 +115,7 @@ OpenGLImageCache__m_update_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLImageCache__m_update_1__pO 2 2
+functions -M OpenGLImageCache__m_update_1__pO__xGL10 2 2
 OpenGLImageCache__m_createImage_3__pSII() {
     local -i this=${1/#$jMIN/$jMINX} p_caller=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
     local -i l_caller=0 l_width=0 l_height=0 l_textureSize=0 l_image2=0 l_image=0
@@ -135,12 +135,12 @@ OpenGLImageCache__m_createImage_3__pSII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_image = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2) ))
+    (( l_image = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_image2) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_image != NullImage__sget_NULL_IMAGE()))) )); then
-        (( jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image) ))
+        (( jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -149,21 +149,21 @@ OpenGLImageCache__m_createImage_3__pSII() {
     (( 0 )); return
 }
 functions -M OpenGLImageCache__m_createImage_3__pSII 4 4
-OpenGLImageCache__m_createImageFromInputStream_2__pOO() {
+OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_inputStream=${3/#$jMIN/$jMINX}
     local -i l_key=0 l_inputStream=0 l_cachedImage=0 l_image=0
     (( l_key = p_key ))
     (( l_inputStream = p_inputStream ))
-    (( l_cachedImage = jm_getWithKey_1__hO(OpenGLImageCache__uget_imageCache(this), l_key) ))
+    (( l_cachedImage = jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_image = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage) ))
+    (( l_image = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this), l_cachedImage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_image != NullImage__sget_NULL_IMAGE()))) )); then
-        (( jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image) ))
+        (( jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -171,29 +171,29 @@ OpenGLImageCache__m_createImageFromInputStream_2__pOO() {
     (( l_image )); return
     (( 0 )); return
 }
-functions -M OpenGLImageCache__m_createImageFromInputStream_2__pOO 3 3
+functions -M OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream 3 3
 OpenGLImageCache__m_getGlP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( OpenGLImageCache__uget_gl(this) )); return
     (( 0 )); return
 }
 functions -M OpenGLImageCache__m_getGlP_0 1 1
-OpenGLImageCache__m_init_1__pO() {
+OpenGLImageCache__m_init_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0 l_e=0
     (( l_image = p_image ))
     while true; do
-        if (( jt(jm_contains_1__hO(OpenGLImageCache__uget_list(this), l_image)) )); then
+        if (( jt(jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)) )); then
             (( jthrow(RuntimeException__new_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( jm_add_1__hO(OpenGLImageCache__uget_list(this), l_image) ))
+        (( jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(OpenGLImageCache__uget_renderer(this), l_image) ))
+        (( jm_add_1__hO__xImage(OpenGLImageCache__uget_renderer(this), l_image) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -202,7 +202,7 @@ OpenGLImageCache__m_init_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(OpenGLImageCache__uget_logUtil(this), jgetf_EXCEPTION(OpenGLImageCache__uget_commonStrings(this)), this, jgetf_INIT(OpenGLImageCache__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(OpenGLImageCache__uget_logUtil(this), jgetf_EXCEPTION(OpenGLImageCache__uget_commonStrings(this)), this, jgetf_INIT(OpenGLImageCache__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -212,5 +212,5 @@ OpenGLImageCache__m_init_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLImageCache__m_init_1__pO 2 2
+functions -M OpenGLImageCache__m_init_1__pO__xImage 2 2
 

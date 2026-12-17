@@ -66,7 +66,7 @@ HackRotationSpriteIndexedAnimation__m_getAnimationSize_0() {
     (( 0 )); return
 }
 functions -M HackRotationSpriteIndexedAnimation__m_getAnimationSize_0 1 1
-HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII() {
+HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_g=${2/#$jMIN/$jMINX} p_frame=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX}
     local -i l_g=0 l_frame=0 l_x=0 l_y=0
     (( l_g = p_g ))
@@ -77,14 +77,14 @@ HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOII(this, l_g, l_x, l_y) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(this, l_g, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII 5 5
-HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII() {
+functions -M HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int 5 5
+HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_g=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_g=0 l_x=0 l_y=0
     (( l_g = p_g ))
@@ -94,24 +94,24 @@ HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(this, l_g) ))
+    (( jm_paint_1__hO__xGraphics(this, l_g) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII 4 4
-HackRotationSpriteIndexedAnimation__m_paint_1__pO() {
+functions -M HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
+HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_g=${2/#$jMIN/$jMINX}
     local -i l_g=0
     (( l_g = p_g ))
-    (( jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g) ))
+    (( jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HackRotationSpriteIndexedAnimation__m_paint_1__pO 2 2
+functions -M HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics 2 2
 HackRotationSpriteIndexedAnimation__m_nextRotation_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_nextFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this)) ))
@@ -153,13 +153,13 @@ HackRotationSpriteIndexedAnimation__m_getFrame_0() {
     (( 0 )); return
 }
 functions -M HackRotationSpriteIndexedAnimation__m_getFrame_0 1 1
-HackRotationSpriteIndexedAnimation__m_setSequence_1__pA() {
+HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
     local -i l_sequence=0
     (( l_sequence = p_sequence ))
     (( 0 )); return
 }
-functions -M HackRotationSpriteIndexedAnimation__m_setSequence_1__pA 2 2
+functions -M HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA 2 2
 HackRotationSpriteIndexedAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PrimitiveIntUtil__s_getArrayInstance_0() )); return

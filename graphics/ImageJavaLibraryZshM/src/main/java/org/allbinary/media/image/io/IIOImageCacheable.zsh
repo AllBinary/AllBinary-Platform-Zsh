@@ -62,31 +62,31 @@ IIOImageCacheable__m_getKey_0() {
     (( 0 )); return
 }
 functions -M IIOImageCacheable__m_getKey_0 1 1
-IIOImageCacheable__m_setBufferedImage_1__pO() {
+IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX}
     local -i l_bufferedImage=0
     (( l_bufferedImage = p_bufferedImage ))
-    (( jm_setIioImage_1__hO(this, IIOImage__new_3(l_bufferedImage, 0, 0)) ))
+    (( jm_setIioImage_1__hO__xIIOImage(this, IIOImage__new_3(l_bufferedImage, 0, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M IIOImageCacheable__m_setBufferedImage_1__pO 2 2
+functions -M IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage 2 2
 IIOImageCacheable__m_getIioImage_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( IIOImageCacheable__uget_iioImage(this) )); return
     (( 0 )); return
 }
 functions -M IIOImageCacheable__m_getIioImage_0 1 1
-IIOImageCacheable__m_setIioImage_1__pO() {
+IIOImageCacheable__m_setIioImage_1__pO__xIIOImage() {
     local -i this=${1/#$jMIN/$jMINX} p_iioImage=${2/#$jMIN/$jMINX}
     local -i l_iioImage=0
     (( l_iioImage = p_iioImage ))
     (( IIOImageCacheable__uset_iioImage(this, l_iioImage) ))
     (( 0 )); return
 }
-functions -M IIOImageCacheable__m_setIioImage_1__pO 2 2
+functions -M IIOImageCacheable__m_setIioImage_1__pO__xIIOImage 2 2
 IIOImageCacheable__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0

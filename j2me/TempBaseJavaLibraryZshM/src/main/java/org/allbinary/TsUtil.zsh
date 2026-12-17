@@ -86,15 +86,15 @@ TsUtil__m_intBitsToFloat_1__pI() {
     (( 0 )); return
 }
 functions -M TsUtil__m_intBitsToFloat_1__pI 2 2
-TsUtil__m_hashCode_1__pO() {
+TsUtil__m_hashCode_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
     (( jm_hashCode_0(l_anyType) )); return
     (( 0 )); return
 }
-functions -M TsUtil__m_hashCode_1__pO 2 2
-TsUtil__m_waitFor_2__pOL() {
+functions -M TsUtil__m_hashCode_1__pO__xAny 2 2
+TsUtil__m_waitFor_2__pOL__xAny_long() {
     local -i this=${1/#$jMIN/$jMINX} p_any=${2/#$jMIN/$jMINX} p_timeoutMillis=${3/#$jMIN/$jMINX}
     local -i l_any=0 l_timeoutMillis=0 l_anyType=0
     (( l_any = p_any ))
@@ -106,7 +106,7 @@ TsUtil__m_waitFor_2__pOL() {
     fi
     (( 0 )); return
 }
-functions -M TsUtil__m_waitFor_2__pOL 3 3
+functions -M TsUtil__m_waitFor_2__pOL__xAny_long 3 3
 TsUtil__m_compareTo_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_a=${2/#$jMIN/$jMINX} p_b=${3/#$jMIN/$jMINX}
     local -i l_a=0 l_b=0

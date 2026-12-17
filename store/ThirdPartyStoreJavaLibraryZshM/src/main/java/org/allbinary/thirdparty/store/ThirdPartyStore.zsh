@@ -56,13 +56,13 @@ ThirdPartyStore__new_1() {
     (( this )); return
 }
 functions -M ThirdPartyStore__new_1 1 1
-ThirdPartyStore__m_authorize_1__pO() {
+ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_clientInformationInterface=${2/#$jMIN/$jMINX}
     local -i l_clientInformationInterface=0
     (( l_clientInformationInterface = p_clientInformationInterface ))
     (( 0 )); return
 }
-functions -M ThirdPartyStore__m_authorize_1__pO 2 2
+functions -M ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface 2 2
 ThirdPartyStore__m_isAuthorized_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ThirdPartyStore__uget_authorized(this) )); return

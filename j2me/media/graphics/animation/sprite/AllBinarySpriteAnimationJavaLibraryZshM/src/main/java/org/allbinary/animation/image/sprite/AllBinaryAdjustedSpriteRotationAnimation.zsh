@@ -61,7 +61,7 @@ AllBinaryAdjustedSpriteRotationAnimation__new_5() {
     (( this )); return
 }
 functions -M AllBinaryAdjustedSpriteRotationAnimation__new_5 5 5
-AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII() {
+AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_g=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_g=0 l_x=0 l_y=0
     (( l_g = p_g ))
@@ -71,11 +71,11 @@ AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(this, l_g) ))
+    (( jm_paint_1__hO__xGraphics(this, l_g) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII 4 4
+functions -M AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

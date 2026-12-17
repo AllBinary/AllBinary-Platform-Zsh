@@ -76,7 +76,7 @@ ImageRotationUtil__new_0() {
     (( this )); return
 }
 functions -M ImageRotationUtil__new_0 0 0
-ImageRotationUtil__m_createRotatedImage_2__pOI() {
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_rotationInDegrees=${3/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_rotationInDegrees=0
     (( l_originalImage = p_originalImage ))
@@ -84,5 +84,5 @@ ImageRotationUtil__m_createRotatedImage_2__pOI() {
     (( l_originalImage )); return
     (( 0 )); return
 }
-functions -M ImageRotationUtil__m_createRotatedImage_2__pOI 3 3
+functions -M ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int 3 3
 

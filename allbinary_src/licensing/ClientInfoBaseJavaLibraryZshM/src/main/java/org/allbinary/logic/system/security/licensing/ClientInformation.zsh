@@ -171,7 +171,7 @@ ClientInformation__m_toHashtable_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_clientInfoHashtable, jgetf_LICENSEID(l_abeClientInformationData), jm_getLicenseId_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_clientInfoHashtable, jgetf_LICENSEID(l_abeClientInformationData), jm_getLicenseId_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -183,7 +183,7 @@ ClientInformation__m_toHashtable_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem)) ))
+    (( jm_put_2__hSU__xString_0(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -191,7 +191,7 @@ ClientInformation__m_toHashtable_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_hardwareInterface = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem) ))
+    (( l_hardwareInterface = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -211,7 +211,7 @@ ClientInformation__m_isSameId_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_alicenseId=${2/#$jMIN/$jMINX}
     local -i l_alicenseId=0
     (( l_alicenseId = p_alicenseId ))
-    if (( jt(jb((jm_compareTo_2__hOS(ClientInformation__uget_tsUtil(this), jm_getLicenseId_0(this), l_alicenseId) == 0))) )); then
+    if (( jt(jb((jm_compareTo_2__hOS__x0_String(ClientInformation__uget_tsUtil(this), jm_getLicenseId_0(this), l_alicenseId) == 0))) )); then
         (( 1 )); return
     else
         (( 0 )); return
@@ -219,9 +219,9 @@ ClientInformation__m_isSameId_1__pS() {
     (( 0 )); return
 }
 functions -M ClientInformation__m_isSameId_1__pS 2 2
-ClientInformation__m_isLargerOrDifferentServerList_1__pO() {
+ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_currentSize=0 l_index=0 jfirst_N89900=0 l_newServerName=0 l_index2=0 jfirst_N89982=0 l_nextOldServerName=0
+    local -i l_list=0 l_size=0 l_currentSize=0 l_index=0 jfirst_N89949=0 l_newServerName=0 l_index2=0 jfirst_N90031=0 l_nextOldServerName=0
     (( l_list = p_list ))
     (( l_size = ji((jm_size_0(l_list) - 1)) ))
     if (( (jexc != 0) )); then
@@ -235,12 +235,12 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO() {
         (( 1 )); return
     fi
     (( l_index = l_size ))
-    (( jfirst_N89900 = 1 ))
+    (( jfirst_N89949 = 1 ))
     while true; do
-        if (( (!jfirst_N89900) )); then
+        if (( (!jfirst_N89949) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N89900 = 0 ))
+        (( jfirst_N89949 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -249,12 +249,12 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO() {
             break
         fi
         (( l_index2 = l_currentSize ))
-        (( jfirst_N89982 = 1 ))
+        (( jfirst_N90031 = 1 ))
         while true; do
-            if (( (!jfirst_N89982) )); then
+            if (( (!jfirst_N90031) )); then
                 (( l_index2 = ji((l_index2 - 1)) ))
             fi
-            (( jfirst_N89982 = 0 ))
+            (( jfirst_N90031 = 0 ))
             if (( (!jt(jb((l_index2 >= 0)))) )); then
                 break
             fi
@@ -276,7 +276,7 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ClientInformation__m_isLargerOrDifferentServerList_1__pO 2 2
+functions -M ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList 2 2
 ClientInformation__m_setHardSale_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_hardSale=${2/#$jMIN/$jMINX}
     local -i l_hardSale=0
@@ -291,14 +291,14 @@ ClientInformation__m_isHardSale_0() {
     (( 0 )); return
 }
 functions -M ClientInformation__m_isHardSale_0 1 1
-ClientInformation__m_setOperatingSystemInterface_1__pO() {
+ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem() {
     local -i this=${1/#$jMIN/$jMINX} p_operatingSystemInterface=${2/#$jMIN/$jMINX}
     local -i l_operatingSystemInterface=0
     (( l_operatingSystemInterface = p_operatingSystemInterface ))
     (( ClientInformation__uset_operatingSystemInterface(this, l_operatingSystemInterface) ))
     (( 0 )); return
 }
-functions -M ClientInformation__m_setOperatingSystemInterface_1__pO 2 2
+functions -M ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem 2 2
 ClientInformation__m_setLicenseId_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_licenseId=${2/#$jMIN/$jMINX}
     local -i l_licenseId=0
@@ -307,14 +307,14 @@ ClientInformation__m_setLicenseId_1__pS() {
     (( 0 )); return
 }
 functions -M ClientInformation__m_setLicenseId_1__pS 2 2
-ClientInformation__m_setLicenseServers_1__pO() {
+ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_licenseServers=${2/#$jMIN/$jMINX}
     local -i l_licenseServers=0
     (( l_licenseServers = p_licenseServers ))
     (( ClientInformation__uset_licenseServers(this, l_licenseServers) ))
     (( 0 )); return
 }
-functions -M ClientInformation__m_setLicenseServers_1__pO 2 2
+functions -M ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList 2 2
 ClientInformation__m_toShortString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ClientInformation__uget_shortName(this) )); return

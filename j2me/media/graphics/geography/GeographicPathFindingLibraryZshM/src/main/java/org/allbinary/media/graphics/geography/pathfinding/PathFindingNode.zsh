@@ -50,7 +50,7 @@ PathFindingNode__init_2() {
     fi
     (( PathFindingNode__initFields(this) ))
     (( PathFindingNode__uset_parent(this, l_parent) ))
-    (( jm_setGeographicMapCellPositionP_1__hO(this, l_geographicMapCellPosition) ))
+    (( jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -81,14 +81,14 @@ PathFindingNode__m_getParentP_0() {
     (( 0 )); return
 }
 functions -M PathFindingNode__m_getParentP_0 1 1
-PathFindingNode__m_setGeographicMapCellPositionP_1__pO() {
+PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
     (( PathFindingNode__uset_geographicMapCellPosition(this, l_geographicMapCellPosition) ))
     (( 0 )); return
 }
-functions -M PathFindingNode__m_setGeographicMapCellPositionP_1__pO 2 2
+functions -M PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition 2 2
 PathFindingNode__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0 l_pathFindingNode=0

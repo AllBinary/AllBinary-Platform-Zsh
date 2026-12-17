@@ -85,29 +85,29 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getOrCreate_1__hA(this, l_animationInterfaceArray) )); return
+    (( jm_getOrCreate_1__hA__xIndexedAnimationA(this, l_animationInterfaceArray) )); return
     (( 0 )); return
 }
 functions -M SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI 2 2
-SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA() {
+SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterfaceArray=${2/#$jMIN/$jMINX}
     local -i l_animationInterfaceArray=0
     (( l_animationInterfaceArray = p_animationInterfaceArray ))
     (( SimultaneousCompoundIndexAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_animationBehaviorFactory(this))) )); return
     (( 0 )); return
 }
-functions -M SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA 2 2
+functions -M SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA 2 2
 SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this) )); return
     (( 0 )); return
 }
 functions -M SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfaceArray_0 1 1
-SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO() {
+SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
     (( 0 )); return
 }
-functions -M SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO 2 2
+functions -M SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties 2 2
 

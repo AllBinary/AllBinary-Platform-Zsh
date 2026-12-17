@@ -121,7 +121,7 @@ AllBinarySensor__m_getId_0() {
 functions -M AllBinarySensor__m_getId_0 1 1
 AllBinarySensor__m_shutdown_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS(AllBinarySensor__uget_logUtil(this), jgetf_START(AllBinarySensor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_aa08f4c243a0cad2))) ))
+    (( jm_putF_3__hSOS__xString_0_String(AllBinarySensor__uget_logUtil(this), jgetf_START(AllBinarySensor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_aa08f4c243a0cad2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -130,7 +130,7 @@ AllBinarySensor__m_shutdown_0() {
 functions -M AllBinarySensor__m_shutdown_0 1 1
 AllBinarySensor__m_onSensorChange_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinarySensor__uget_commonStrings(this)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(AllBinarySensor__uget_commonStrings(this)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

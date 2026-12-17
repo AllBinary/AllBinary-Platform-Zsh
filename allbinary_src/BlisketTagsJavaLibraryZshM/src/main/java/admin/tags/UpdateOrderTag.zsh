@@ -37,11 +37,11 @@ UpdateOrderTag__init_0() {
         (( 0 )); return
     fi
     (( UpdateOrderTag__initFields(this) ))
-    (( jm_setTagHelperFactory_1__hO(this, UpdateOrderHelperFactory__new_0()) ))
+    (( jm_setTagHelperFactory_1__hO__xUpdateOrderHelperFactory(this, UpdateOrderHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTagRequestHelperFactory_1__hO(this, UpdateOrderHelperFactory__new_0()) ))
+    (( jm_setTagRequestHelperFactory_1__hO__xUpdateOrderHelperFactory(this, UpdateOrderHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

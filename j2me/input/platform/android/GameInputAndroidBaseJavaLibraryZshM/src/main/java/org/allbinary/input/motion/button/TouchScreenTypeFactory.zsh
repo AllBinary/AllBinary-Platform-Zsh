@@ -70,7 +70,7 @@ TouchScreenTypeFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M TouchScreenTypeFactory__s_getInstance_0 0 0
-TouchScreenTypeFactory__m_update_1__pO() {
+TouchScreenTypeFactory__m_update_1__pO__xActivity() {
     local -i this=${1/#$jMIN/$jMINX} p_activity=${2/#$jMIN/$jMINX}
     local -i l_activity=0 l_commonStrings=0 l_touchScreenFactory=0 l_touchScreenTypesFactory=0 l_configuration=0 l_touchScreen=0
     (( l_activity = p_activity ))
@@ -97,7 +97,7 @@ TouchScreenTypeFactory__m_update_1__pO() {
             (( 0 )); return
         fi
         if (( jt(jnot(jm_isTouch_0(l_touchScreenFactory))) )); then
-            (( PreLogUtil__s_put_3__hSOS(jr_str(jr_lit(jls_d32391d80e2718f5)), this, jgetf_PROCESS(l_commonStrings)) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_d32391d80e2718f5)), this, jgetf_PROCESS(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -112,7 +112,7 @@ TouchScreenTypeFactory__m_update_1__pO() {
             (( 0 )); return
         fi
         if (( jt(jnot(jm_isTouch_0(l_touchScreenFactory))) )); then
-            (( PreLogUtil__s_put_3__hSOS(jr_str(jr_lit(jls_d32391d80e2718f5)), this, jgetf_PROCESS(l_commonStrings)) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_d32391d80e2718f5)), this, jgetf_PROCESS(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -134,7 +134,7 @@ TouchScreenTypeFactory__m_update_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TouchScreenTypeFactory__m_update_1__pO 2 2
+functions -M TouchScreenTypeFactory__m_update_1__pO__xActivity 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_d32391d80e2718f5=(78 111 116 32 82 101 97 108 108 121 32 69 120 99 101 112 116 105 111 110 58 32 84 104 105 115 32 105 110 100 105 99 97 116 101 115 32 116 104 97 116 32 97 32 116 111 117 99 104 32 115 99 114 101 101 110 32 100 111 101 115 32 101 120 105 115 116 32 98 117 116 32 105 115 32 110 111 116 32 65 80 73 56 32 115 111 32 119 101 32 119 105 108 108 32 116 114 121 32 105 116)
 

@@ -67,7 +67,7 @@ CollidableDamageWeaponBehavior__new_1() {
     (( this )); return
 }
 functions -M CollidableDamageWeaponBehavior__new_1 1 1
-CollidableDamageWeaponBehavior__m_init_1__pO() {
+CollidableDamageWeaponBehavior__m_init_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
@@ -75,49 +75,49 @@ CollidableDamageWeaponBehavior__m_init_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setOwnerLayerInterface_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_sourceLayerInterface) ))
+    (( jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_sourceLayerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CollidableDamageWeaponBehavior__m_init_1__pO 2 2
-CollidableDamageWeaponBehavior__m_isCollision_2__pOO() {
+functions -M CollidableDamageWeaponBehavior__m_init_1__pO__xAllBinaryLayer 2 2
+CollidableDamageWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collisionLayer=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collisionLayer=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collisionLayer = p_collisionLayer ))
-    if (( jt(jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collisionLayer)) )); then
+    if (( jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collisionLayer)) )); then
         if (( jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)))) )); then
-            (( CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collisionLayer) )); return
+            (( CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer) )); return
         fi
     fi
     (( 0 )); return
     (( 0 )); return
 }
-functions -M CollidableDamageWeaponBehavior__m_isCollision_2__pOO 3 3
-CollidableDamageWeaponBehavior__m_collide_2__pOO() {
+functions -M CollidableDamageWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3 3
+CollidableDamageWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collisionLayer=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collisionLayer=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collisionLayer = p_collisionLayer ))
-    (( CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collisionLayer) ))
+    (( CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( CollidableDamageWeaponBehavior__uset_collided(this, 1) ))
     (( 0 )); return
 }
-functions -M CollidableDamageWeaponBehavior__m_collide_2__pOO 3 3
-CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO() {
+functions -M CollidableDamageWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3 3
+CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0 l_layerInterface=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
-    if (( jt(jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)) )); then
+    if (( jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)) )); then
         (( l_layerInterface = l_collidableInterfaceCompositeInterface ))
         if (( jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0)))) )); then
-            if (( jt(jm_isCollision_2__hOO(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)) )); then
+            if (( jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)) )); then
                 (( 1 )); return
             fi
         fi
@@ -125,28 +125,28 @@ CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO 3 3
-CollidableDamageWeaponBehavior__m_collideInterface_2__pOO() {
+functions -M CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3 3
+CollidableDamageWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_ownerLayer=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX}
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
-    (( jm_process_2__hOO(CollidableDamageWeaponBehavior__uget_damageUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface) ))
+    (( jm_process_2__hOO__xDamageableInterface_DamageableInterface(CollidableDamageWeaponBehavior__uget_damageUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( CollidableDamageWeaponBehavior__uset_collided(this, 1) ))
     (( 0 )); return
 }
-functions -M CollidableDamageWeaponBehavior__m_collideInterface_2__pOO 3 3
-CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO() {
+functions -M CollidableDamageWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3 3
+CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
     (( jgetf_COLLISION(CollisionTypeFactory__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO 2 2
+functions -M CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer 2 2
 CollidableDamageWeaponBehavior__m_isCollided_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CollidableDamageWeaponBehavior__uget_collided(this) )); return

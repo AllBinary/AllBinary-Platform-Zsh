@@ -65,13 +65,13 @@ ShakeAnimationListener__m_onLargeShakeEvent_0() {
     (( 0 )); return
 }
 functions -M ShakeAnimationListener__m_onLargeShakeEvent_0 1 1
-ShakeAnimationListener__m_onShakeEvent_1__pO() {
+ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_shakeEvent=${2/#$jMIN/$jMINX}
     local -i l_shakeEvent=0
     (( l_shakeEvent = p_shakeEvent ))
     (( 0 )); return
 }
-functions -M ShakeAnimationListener__m_onShakeEvent_1__pO 2 2
+functions -M ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent 2 2
 ShakeAnimationListener__m_getType_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

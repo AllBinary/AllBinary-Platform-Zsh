@@ -55,7 +55,7 @@ TagHelperFactory__new_0() {
     (( this )); return
 }
 functions -M TagHelperFactory__new_0 0 0
-TagHelperFactory__m_getInstance_2__pOO() {
+TagHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0
     (( l_hashMap = p_hashMap ))
@@ -66,5 +66,5 @@ TagHelperFactory__m_getInstance_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M TagHelperFactory__m_getInstance_2__pOO 3 3
+functions -M TagHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext 3 3
 

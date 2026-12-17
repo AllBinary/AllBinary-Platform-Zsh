@@ -56,7 +56,7 @@ StringLocationPaintable__new_1() {
     (( this )); return
 }
 functions -M StringLocationPaintable__new_1 1 1
-StringLocationPaintable__m_paintXY_3__pOII() {
+StringLocationPaintable__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -68,5 +68,5 @@ StringLocationPaintable__m_paintXY_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M StringLocationPaintable__m_paintXY_3__pOII 4 4
+functions -M StringLocationPaintable__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

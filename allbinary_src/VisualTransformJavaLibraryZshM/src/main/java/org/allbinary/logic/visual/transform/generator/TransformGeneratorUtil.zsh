@@ -76,7 +76,7 @@ TransformGeneratorUtil__new_0() {
     (( this )); return
 }
 functions -M TransformGeneratorUtil__new_0 0 0
-TransformGeneratorUtil__m_generate_3__pOOO() {
+TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX} p_ownerTransformInfoInterface=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_ownerTransformInfoInterface=0 l_componentInterface=0 l_result=0 l_httpTransformInfoInterface=0 l_inputOutputTypeData=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -84,12 +84,12 @@ TransformGeneratorUtil__m_generate_3__pOOO() {
     (( l_ownerTransformInfoInterface = p_ownerTransformInfoInterface ))
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(TransformGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f13661c91bf4ef9e)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
+            (( jm_putF_3__hSOS__xString_0_String(TransformGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f13661c91bf4ef9e)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( l_componentInterface = jm_getInstance_3__hOSO(TransformFactory__s_getInstance_0(), l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface) ))
+        (( l_componentInterface = jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -126,7 +126,7 @@ TransformGeneratorUtil__m_generate_3__pOOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TransformGeneratorUtil__uget_logUtil(this), jr_str(jr_lit(jls_195212baa5fa7fe0)), this, jr_str(jr_lit(jls_9589b49b5825ffb9)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TransformGeneratorUtil__uget_logUtil(this), jr_str(jr_lit(jls_195212baa5fa7fe0)), this, jr_str(jr_lit(jls_9589b49b5825ffb9)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -141,20 +141,20 @@ TransformGeneratorUtil__m_generate_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M TransformGeneratorUtil__m_generate_3__pOOO 4 4
-TransformGeneratorUtil__m_generate_3__pOOO() {
+functions -M TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface 4 4
+TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoDomNode=${3/#$jMIN/$jMINX} p_ownerTransformInfoInterface=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_transformInfoDomNode=0 l_ownerTransformInfoInterface=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoDomNode = p_transformInfoDomNode ))
     (( l_ownerTransformInfoInterface = p_ownerTransformInfoInterface ))
-    (( jm_generate_3__hOUO(this, l_abeClientInformation, jm_getTransformInfoInterface_0(l_transformInfoDomNode), l_ownerTransformInfoInterface) ))
+    (( jm_generate_3__hOUO__xAbeClientInformationInterface_0_TransformInfoInterface(this, l_abeClientInformation, jm_getTransformInfoInterface_0(l_transformInfoDomNode), l_ownerTransformInfoInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TransformGeneratorUtil__m_generate_3__pOOO 4 4
+functions -M TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_f13661c91bf4ef9e=(71 101 110 101 114 97 116 105 110 103 32 86 105 101 119 58 32)
 typeset -ga jls_9589b49b5825ffb9=(103 101 110 101 114 97 116 101 40 41)

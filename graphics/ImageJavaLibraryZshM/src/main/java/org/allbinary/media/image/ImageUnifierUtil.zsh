@@ -95,7 +95,7 @@ ImageUnifierUtil__m_getDefaultConfiguration_0() {
     (( 0 )); return
 }
 functions -M ImageUnifierUtil__m_getDefaultConfiguration_0 1 1
-ImageUnifierUtil__m_getImage_2__pAO() {
+ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_imageUnifierProperties=${3/#$jMIN/$jMINX}
     local -i l_bufferedImageArray=0 l_imageUnifierProperties=0 l_newBufferedImage=0 l_commonLabels=0 l_g=0 l_columnIndex=0 l_rowIndex=0 l_index=0 jfirst_N69965=0 l_x=0 l_y=0 l_totalColumnsMinusOne=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
@@ -108,7 +108,7 @@ ImageUnifierUtil__m_getImage_2__pAO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ImageUnifierUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_cac51b8d429376d3)), jgetf_WIDTH_LABEL(l_commonLabels)), jr_strOf(jm_getWidth_0(l_newBufferedImage))), jgetf_HEIGHT_LABEL(l_commonLabels)), jr_strOf(jm_getHeight_0(l_newBufferedImage))), this, jr_str(jr_lit(jls_93edcb91e5cd29a7))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ImageUnifierUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_cac51b8d429376d3)), jgetf_WIDTH_LABEL(l_commonLabels)), jr_strOf(jm_getWidth_0(l_newBufferedImage))), jgetf_HEIGHT_LABEL(l_commonLabels)), jr_strOf(jm_getHeight_0(l_newBufferedImage))), this, jr_str(jr_lit(jls_93edcb91e5cd29a7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,11 +136,11 @@ ImageUnifierUtil__m_getImage_2__pAO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(ImageUnifierUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_8afa3fb91192d206)), jr_strOfLong(l_index)), jr_str(jr_lit(jls_ff8b008f3c0e274c))), jr_strOfLong(l_x)), jr_str(jr_lit(jls_cde30ef03a33059f))), jr_strOfLong(l_y)), this, jr_str(jr_lit(jls_93edcb91e5cd29a7))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageUnifierUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_8afa3fb91192d206)), jr_strOfLong(l_index)), jr_str(jr_lit(jls_ff8b008f3c0e274c))), jr_strOfLong(l_x)), jr_str(jr_lit(jls_cde30ef03a33059f))), jr_strOfLong(l_y)), this, jr_str(jr_lit(jls_93edcb91e5cd29a7))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_drawImage_6__hOIIIIN(l_g, jr_aget(l_bufferedImageArray, l_index), l_x, l_y, jm_intValue_0(jm_getWidth_0(jm_getImageUnifierCell_0(l_imageUnifierProperties))), jm_intValue_0(jm_getHeight_0(jm_getImageUnifierCell_0(l_imageUnifierProperties))), 0) ))
+        (( jm_drawImage_6__hOIIIIN__x0_int_int_int_int_0(l_g, jr_aget(l_bufferedImageArray, l_index), l_x, l_y, jm_intValue_0(jm_getWidth_0(jm_getImageUnifierCell_0(l_imageUnifierProperties))), jm_intValue_0(jm_getHeight_0(jm_getImageUnifierCell_0(l_imageUnifierProperties))), 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -163,7 +163,7 @@ ImageUnifierUtil__m_getImage_2__pAO() {
     (( l_newBufferedImage )); return
     (( 0 )); return
 }
-functions -M ImageUnifierUtil__m_getImage_2__pAO 3 3
+functions -M ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_cac51b8d429376d3=(83 101 116 116 105 110 103 32 73 109 97 103 101 32 45 32)
 typeset -ga jls_93edcb91e5cd29a7=(103 101 116 73 109 97 103 101)

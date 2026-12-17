@@ -111,7 +111,7 @@ LogConfigTypes__s_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addAllList_1__hO(LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector) ))
+        (( jm_addAllList_1__hO__xBasicArrayList(LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -124,7 +124,7 @@ LogConfigTypes__s_init_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putSE_4__hSSSU(jr_str(jr_lit(jls_28200b04d07855da)), jr_str(jr_lit(jls_b4e9cd4d76463151)), jr_str(jr_lit(jls_a089df1990628c84)), l_e) ))
+        (( PreLogUtil__s_putSE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_28200b04d07855da)), jr_str(jr_lit(jls_b4e9cd4d76463151)), jr_str(jr_lit(jls_a089df1990628c84)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -137,23 +137,23 @@ LogConfigTypes__s_init_0() {
 functions -M LogConfigTypes__s_init_0 0 0
 LogConfigTypes__s_getInstance_1__pO() {
     local -i p_node=${1/#$jMIN/$jMINX}
-    local -i l_node=0 l_nameValueNode=0 l_name=0 l_descriptionValueNode=0 l_description=0 l_availableLogConfigTypes=0 l_size=0 l_logConfigType=0 l_index=0 jfirst_N69269=0
+    local -i l_node=0 l_nameValueNode=0 l_name=0 l_descriptionValueNode=0 l_description=0 l_availableLogConfigTypes=0 l_size=0 l_logConfigType=0 l_index=0 jfirst_N70397=0
     (( LogConfigTypes__clinit() ))
     (( l_node = p_node ))
-    (( l_nameValueNode = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(LogConfigTypeData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
+    (( l_nameValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(LogConfigTypeData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_name = DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode) ))
+    (( l_name = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_descriptionValueNode = DomSearchHelper__s_getNodeNoThrow_2__hSU(jgetf_DESCRIPTION(LogConfigTypeData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
+    (( l_descriptionValueNode = DomSearchHelper__s_getNodeNoThrow_2__hSU__xString_0(jgetf_DESCRIPTION(LogConfigTypeData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_descriptionValueNode != 0))) )); then
-        (( l_description = DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode) ))
+        (( l_description = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -165,12 +165,12 @@ LogConfigTypes__s_getInstance_1__pO() {
     fi
     (( l_logConfigType = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N69269 = 1 ))
+    (( jfirst_N70397 = 1 ))
     while true; do
-        if (( (!jfirst_N69269) )); then
+        if (( (!jfirst_N70397) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69269 = 0 ))
+        (( jfirst_N70397 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

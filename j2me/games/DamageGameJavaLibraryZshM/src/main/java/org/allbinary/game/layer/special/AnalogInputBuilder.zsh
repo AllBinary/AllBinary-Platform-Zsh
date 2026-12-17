@@ -70,7 +70,7 @@ AnalogInputBuilder__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AnalogInputBuilder__s_getInstance_0 0 0
-AnalogInputBuilder__m_disable_2__pAO() {
+AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_inputProcessorArray=${2/#$jMIN/$jMINX} p_collidableDestroyableDamageableLayer=${3/#$jMIN/$jMINX}
     local -i l_inputProcessorArray=0 l_collidableDestroyableDamageableLayer=0
     (( l_inputProcessorArray = p_inputProcessorArray ))
@@ -101,8 +101,8 @@ AnalogInputBuilder__m_disable_2__pAO() {
     fi
     (( 0 )); return
 }
-functions -M AnalogInputBuilder__m_disable_2__pAO 3 3
-AnalogInputBuilder__m_enable_2__pAO() {
+functions -M AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer 3 3
+AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_inputProcessorArray=${2/#$jMIN/$jMINX} p_collidableDestroyableDamageableLayer=${3/#$jMIN/$jMINX}
     local -i l_inputProcessorArray=0 l_collidableDestroyableDamageableLayer=0
     (( l_inputProcessorArray = p_inputProcessorArray ))
@@ -133,5 +133,5 @@ AnalogInputBuilder__m_enable_2__pAO() {
     fi
     (( 0 )); return
 }
-functions -M AnalogInputBuilder__m_enable_2__pAO 3 3
+functions -M AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer 3 3
 

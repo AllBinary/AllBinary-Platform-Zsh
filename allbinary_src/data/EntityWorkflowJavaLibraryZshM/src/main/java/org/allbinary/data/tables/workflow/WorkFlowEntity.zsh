@@ -76,17 +76,17 @@ WorkFlowEntity__new_0() {
     (( this )); return
 }
 functions -M WorkFlowEntity__new_0 0 0
-WorkFlowEntity__m_insert_1__pO() {
+WorkFlowEntity__m_insert_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_values=${2/#$jMIN/$jMINX}
     local -i l_values=0 l_e=0
     (( l_values = p_values ))
     while true; do
-        (( AbSqlBean__m_insert_1__hO(this, l_values) ))
+        (( AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOU(WorkFlowEntity__uget_logUtil(this), jgetf_SUCCESS(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_INSERT(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(WorkFlowEntity__uget_logUtil(this), jgetf_SUCCESS(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_INSERT(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -97,7 +97,7 @@ WorkFlowEntity__m_insert_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOUU(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_INSERT(this), l_e) ))
+            (( jm_put_4__hSOUU__xString_0_0_0(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_INSERT(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -108,7 +108,7 @@ WorkFlowEntity__m_insert_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkFlowEntity__m_insert_1__pO 2 2
+functions -M WorkFlowEntity__m_insert_1__pO__xBasicArrayList 2 2
 WorkFlowEntity__m_delete_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX} p_storeName=${3/#$jMIN/$jMINX}
     local -i l_name=0 l_storeName=0 l_keysAndValues=0 l_e=0
@@ -127,12 +127,12 @@ WorkFlowEntity__m_delete_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( AbSqlBean__m_deleteWhere_1__hO(this, l_keysAndValues) ))
+        (( AbSqlBean__m_deleteWhere_1__hO__xHashMap(this, l_keysAndValues) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(WorkFlowEntity__uget_logUtil(this), jgetf_SUCCESS(WorkFlowEntity__uget_commonStrings(this)), this, jgetf_delete(WorkFlowEntity__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(WorkFlowEntity__uget_logUtil(this), jgetf_SUCCESS(WorkFlowEntity__uget_commonStrings(this)), this, jgetf_delete(WorkFlowEntity__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -143,7 +143,7 @@ WorkFlowEntity__m_delete_2__pSS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, jgetf_delete(WorkFlowEntity__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, jgetf_delete(WorkFlowEntity__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -173,18 +173,18 @@ WorkFlowEntity__m_get_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_hashMap = AbSqlBean__m_getRow_1__hO(this, l_keysAndValues) ))
+        (( l_hashMap = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_getInstance_2__hOO(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_hashMap) )); return
+        (( jm_getInstance_2__hOO__x0_HashMap(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_hashMap) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_GET(this), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_GET(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -197,7 +197,7 @@ WorkFlowEntity__m_get_2__pSS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_GET(this), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_GET(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -230,7 +230,7 @@ WorkFlowEntity__m_get_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_hashMapVector = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues) ))
+        (( l_hashMapVector = AbSqlBean__m_getRows_1__hO__xHashMap(this, l_keysAndValues) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -253,7 +253,7 @@ WorkFlowEntity__m_get_1__pS() {
                 break
             fi
             if (( jt(jb((l_workFlowHashMap != 0))) )); then
-                (( jm_add_1__hU(l_workFlowsVector, jm_getInstance_2__hOO(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_workFlowHashMap)) ))
+                (( jm_add_1__hU(l_workFlowsVector, jm_getInstance_2__hOO__xAbeClientInformationInterface_HashMap(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_workFlowHashMap)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -269,7 +269,7 @@ WorkFlowEntity__m_get_1__pS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_GET(this), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_GET(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -282,7 +282,7 @@ WorkFlowEntity__m_get_1__pS() {
     (( 0 )); return
 }
 functions -M WorkFlowEntity__m_get_1__pS 2 2
-WorkFlowEntity__m_update_1__pO() {
+WorkFlowEntity__m_update_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_updatedValues=${2/#$jMIN/$jMINX}
     local -i l_updatedValues=0 l_wherekeysAndValues=0 l_e=0
     (( l_updatedValues = p_updatedValues ))
@@ -291,15 +291,15 @@ WorkFlowEntity__m_update_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_2__hSO(l_wherekeysAndValues, jgetf_NAME(WorkFlowData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(WorkFlowData__s_getInstance_0()))) ))
+        (( jm_put_2__hSO__xString_String(l_wherekeysAndValues, jgetf_NAME(WorkFlowData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(WorkFlowData__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_2__hSO(l_wherekeysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(StoreFrontData__s_getInstance_0()))) ))
+        (( jm_put_2__hSO__xString_String(l_wherekeysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(StoreFrontData__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( AbSqlBean__m_updateWhere_2__hOO(this, l_wherekeysAndValues, l_updatedValues) ))
+        (( AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this, l_wherekeysAndValues, l_updatedValues) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -309,7 +309,7 @@ WorkFlowEntity__m_update_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_UPDATE(this), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_UPDATE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -320,7 +320,7 @@ WorkFlowEntity__m_update_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkFlowEntity__m_update_1__pO 2 2
+functions -M WorkFlowEntity__m_update_1__pO__xHashMap 2 2
 WorkFlowEntity__m_createTableStatement_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_workFlowData=0 l_stringBuffer=0

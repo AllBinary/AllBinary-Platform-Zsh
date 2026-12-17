@@ -70,27 +70,27 @@ SWTJOGLProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M SWTJOGLProcessor__s_getInstance_0 0 0
-SWTJOGLProcessor__m_init_2__pOO() {
+SWTJOGLProcessor__m_init_2__pOO__xAny_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_display=${2/#$jMIN/$jMINX} p_comp=${3/#$jMIN/$jMINX}
     local -i l_display=0 l_comp=0
     (( l_display = p_display ))
     (( l_comp = p_comp ))
     (( 0 )); return
 }
-functions -M SWTJOGLProcessor__m_init_2__pOO 3 3
+functions -M SWTJOGLProcessor__m_init_2__pOO__xAny_Any 3 3
 SWTJOGLProcessor__m_isHolderCreated_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 1 )); return
     (( 0 )); return
 }
 functions -M SWTJOGLProcessor__m_isHolderCreated_0 1 1
-SWTJOGLProcessor__m_setRenderer_1__pO() {
+SWTJOGLProcessor__m_setRenderer_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_renderer=${2/#$jMIN/$jMINX}
     local -i l_renderer=0
     (( l_renderer = p_renderer ))
     (( 0 )); return
 }
-functions -M SWTJOGLProcessor__m_setRenderer_1__pO 2 2
+functions -M SWTJOGLProcessor__m_setRenderer_1__pO__xAny 2 2
 SWTJOGLProcessor__m_isJOGL_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -107,13 +107,13 @@ SWTJOGLProcessor__m_onSurfaceCreated_0() {
     (( 0 )); return
 }
 functions -M SWTJOGLProcessor__m_onSurfaceCreated_0 1 1
-SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO() {
+SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_event=${2/#$jMIN/$jMINX}
     local -i l_event=0
     (( l_event = p_event ))
     (( 0 )); return
 }
-functions -M SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO 2 2
+functions -M SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny 2 2
 SWTJOGLProcessor__m_onSurfaceChanged_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -132,13 +132,13 @@ SWTJOGLProcessor__m_addListener_0() {
     (( 0 )); return
 }
 functions -M SWTJOGLProcessor__m_addListener_0 1 1
-SWTJOGLProcessor__m_addListeners_1__pO() {
+SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet() {
     local -i this=${1/#$jMIN/$jMINX} p_midlet=${2/#$jMIN/$jMINX}
     local -i l_midlet=0
     (( l_midlet = p_midlet ))
     (( 0 )); return
 }
-functions -M SWTJOGLProcessor__m_addListeners_1__pO 2 2
+functions -M SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet 2 2
 SWTJOGLProcessor__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -158,20 +158,20 @@ SWTJOGLProcessor__m_setCustom_3__pIID() {
     (( 0 )); return
 }
 functions -M SWTJOGLProcessor__m_setCustom_3__pIID 4 4
-SWTJOGLProcessor__m_setRatioProcessor_1__pO() {
+SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor() {
     local -i this=${1/#$jMIN/$jMINX} p_ratioProcessor=${2/#$jMIN/$jMINX}
     local -i l_ratioProcessor=0
     (( l_ratioProcessor = p_ratioProcessor ))
     (( 0 )); return
 }
-functions -M SWTJOGLProcessor__m_setRatioProcessor_1__pO 2 2
+functions -M SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor 2 2
 SWTJOGLProcessor__m_isPortraitRatioProcessor_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 1 )); return
     (( 0 )); return
 }
 functions -M SWTJOGLProcessor__m_isPortraitRatioProcessor_0 1 1
-SWTJOGLProcessor__m_charWidth_2__pOC() {
+SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char() {
     local -i this=${1/#$jMIN/$jMINX} p_font=${2/#$jMIN/$jMINX} p_ch=${3/#$jMIN/$jMINX}
     local -i l_font=0 l_ch=0
     (( l_font = p_font ))
@@ -182,8 +182,8 @@ SWTJOGLProcessor__m_charWidth_2__pOC() {
     fi
     (( 0 )); return
 }
-functions -M SWTJOGLProcessor__m_charWidth_2__pOC 3 3
-SWTJOGLProcessor__m_charsWidth_4__pOAII() {
+functions -M SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char 3 3
+SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_font=${2/#$jMIN/$jMINX} p_ch=${3/#$jMIN/$jMINX} p_offset=${4/#$jMIN/$jMINX} p_length=${5/#$jMIN/$jMINX}
     local -i l_font=0 l_ch=0 l_offset=0 l_length=0
     (( l_font = p_font ))
@@ -196,8 +196,8 @@ SWTJOGLProcessor__m_charsWidth_4__pOAII() {
     fi
     (( 0 )); return
 }
-functions -M SWTJOGLProcessor__m_charsWidth_4__pOAII 5 5
-SWTJOGLProcessor__m_stringWidth_2__pOS() {
+functions -M SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int 5 5
+SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String() {
     local -i this=${1/#$jMIN/$jMINX} p_font=${2/#$jMIN/$jMINX} p_str=${3/#$jMIN/$jMINX}
     local -i l_font=0 l_str=0
     (( l_font = p_font ))
@@ -208,8 +208,8 @@ SWTJOGLProcessor__m_stringWidth_2__pOS() {
     fi
     (( 0 )); return
 }
-functions -M SWTJOGLProcessor__m_stringWidth_2__pOS 3 3
-SWTJOGLProcessor__m_substringWidth_4__pOSII() {
+functions -M SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String 3 3
+SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_font=${2/#$jMIN/$jMINX} p_str=${3/#$jMIN/$jMINX} p_offset=${4/#$jMIN/$jMINX} p_len=${5/#$jMIN/$jMINX}
     local -i l_font=0 l_str=0 l_offset=0 l_len=0
     (( l_font = p_font ))
@@ -222,5 +222,5 @@ SWTJOGLProcessor__m_substringWidth_4__pOSII() {
     fi
     (( 0 )); return
 }
-functions -M SWTJOGLProcessor__m_substringWidth_4__pOSII 5 5
+functions -M SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int 5 5
 

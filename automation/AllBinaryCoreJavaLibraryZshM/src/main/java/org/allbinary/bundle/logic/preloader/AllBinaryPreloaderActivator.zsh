@@ -93,12 +93,12 @@ AllBinaryPreloaderActivator__s_getBundleContext_0() {
     (( 0 )); return
 }
 functions -M AllBinaryPreloaderActivator__s_getBundleContext_0 0 0
-AllBinaryPreloaderActivator__m_start_1__pO() {
+AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
     local -i l_context=0 l_e=0
     (( l_context = p_context ))
     while true; do
-        (( jm_putF_3__hSOS(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_76142b63055cf21a))) ))
+        (( jm_putF_3__hSOS__xString_0_String(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_76142b63055cf21a))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -112,7 +112,7 @@ AllBinaryPreloaderActivator__m_start_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_76142b63055cf21a)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_76142b63055cf21a)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -126,7 +126,7 @@ AllBinaryPreloaderActivator__m_start_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryPreloaderActivator__m_start_1__pO 2 2
+functions -M AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext 2 2
 AllBinaryPreloaderActivator__m_registerAsService_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_properties=0 l_serviceRegistration=0 l_serviceReference=0
@@ -134,7 +134,7 @@ AllBinaryPreloaderActivator__m_registerAsService_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_serviceRegistration = jm_registerService_3__hSOO(AllBinaryPreloaderActivator__sget_context(), AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME(this), CryptServiceFactory__new_0(), l_properties) ))
+    (( l_serviceRegistration = jm_registerService_3__hSOO__xString_CryptServiceFactory_ABHashtable(AllBinaryPreloaderActivator__sget_context(), AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME(this), CryptServiceFactory__new_0(), l_properties) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -155,17 +155,17 @@ AllBinaryPreloaderActivator__m_registerAsService_0() {
     (( 0 )); return
 }
 functions -M AllBinaryPreloaderActivator__m_registerAsService_0 1 1
-AllBinaryPreloaderActivator__m_stop_1__pO() {
+AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
     local -i l_context=0
     (( l_context = p_context ))
-    (( jm_putF_3__hSOS(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b907083bd5ad1fd2))) ))
+    (( jm_putF_3__hSOS__xString_0_String(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b907083bd5ad1fd2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AllBinaryPreloaderActivator__m_stop_1__pO 2 2
+functions -M AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_d35bb8ca1897195c=(98 117 110 100 108 101 46 97 98 99 115 46 108 111 103 105 99 46 115 121 115 116 101 109 46 108 111 97 100 101 114 46 67 114 121 112 116 83 101 114 118 105 99 101)
 typeset -ga jls_76142b63055cf21a=(115 116 97 114 116)

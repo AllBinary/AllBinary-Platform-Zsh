@@ -44,7 +44,7 @@ TitleBodyValidation__init_0() {
     fi
     (( TitleBodyValidation__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jgetf_START(TitleBodyValidation__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TitleBodyValidation__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TitleBodyValidation__uget_logUtil(this), jgetf_START(TitleBodyValidation__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TitleBodyValidation__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -74,7 +74,7 @@ TitleBodyValidation__new_0() {
 functions -M TitleBodyValidation__new_0 0 0
 TitleBodyValidation__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_nodeList=0 l_index=0 jfirst_N70790=0 l_aBodyNode=0 l_aBodyValueNode=0 l_titleNode=0
+    local -i l_document=0 l_nodeList=0 l_index=0 jfirst_N71918=0 l_aBodyNode=0 l_aBodyValueNode=0 l_titleNode=0
     (( l_document = p_document ))
     (( Validation__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -82,7 +82,7 @@ TitleBodyValidation__init_1() {
     fi
     (( TitleBodyValidation__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jgetf_CONSTRUCTOR(TitleBodyValidation__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8660601f177644e1))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TitleBodyValidation__uget_logUtil(this), jgetf_CONSTRUCTOR(TitleBodyValidation__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8660601f177644e1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -92,12 +92,12 @@ TitleBodyValidation__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70790 = 1 ))
+    (( jfirst_N71918 = 1 ))
     while true; do
-        if (( (!jfirst_N70790) )); then
+        if (( (!jfirst_N71918) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70790 = 0 ))
+        (( jfirst_N71918 = 0 ))
         if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
             break
         fi
@@ -105,15 +105,15 @@ TitleBodyValidation__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_aBodyValueNode = DomSearchHelper__s_getNode_2__hSU(DomData__sget_VALUE(), jm_getChildNodes_0(l_aBodyNode)) ))
+        (( l_aBodyValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(DomData__sget_VALUE(), jm_getChildNodes_0(l_aBodyNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( TitleBodyValidation__uset_body(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_aBodyValueNode)) ))
+        (( TitleBodyValidation__uset_body(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_aBodyValueNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_titleNode = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(TitleData__s_getInstance_0()), jm_getChildNodes_0(l_aBodyNode)) ))
+        (( l_titleNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(TitleData__s_getInstance_0()), jm_getChildNodes_0(l_aBodyNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -123,7 +123,7 @@ TitleBodyValidation__init_1() {
         fi
         if (( jt(jb((l_index > 1))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jr_str(jr_lit(jls_39d7a0bd5d467ed6)), this, jgetf_CONSTRUCTOR(TitleBodyValidation__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(TitleBodyValidation__uget_logUtil(this), jr_str(jr_lit(jls_39d7a0bd5d467ed6)), this, jgetf_CONSTRUCTOR(TitleBodyValidation__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -158,12 +158,12 @@ TitleBodyValidation__init_b_1() {
     fi
     (( TitleBodyValidation__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jgetf_START(TitleBodyValidation__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3a5395043b9583c8))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TitleBodyValidation__uget_logUtil(this), jgetf_START(TitleBodyValidation__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3a5395043b9583c8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_getFormData_1__hO(this, l_hashMap) ))
+    (( jm_getFormData_1__hO__xHashMap(this, l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -182,7 +182,7 @@ TitleBodyValidation__new_b_1() {
     (( this )); return
 }
 functions -M TitleBodyValidation__new_b_1 1 1
-TitleBodyValidation__m_getFormData_1__pO() {
+TitleBodyValidation__m_getFormData_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0
     (( l_hashMap = p_hashMap ))
@@ -196,14 +196,14 @@ TitleBodyValidation__m_getFormData_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TitleBodyValidation__m_getFormData_1__pO 2 2
+functions -M TitleBodyValidation__m_getFormData_1__pO__xHashMap 2 2
 TitleBodyValidation__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_isValid=0 l_e=0
     while true; do
         (( l_isValid = 1 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jr_str(jr_lit(jls_5513551a989d95fc)), this, jgetf_IS_VALID(TitleBodyValidation__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(TitleBodyValidation__uget_logUtil(this), jr_str(jr_lit(jls_5513551a989d95fc)), this, jgetf_IS_VALID(TitleBodyValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -215,7 +215,7 @@ TitleBodyValidation__m_isValid_0() {
             (( l_isValid = 0 ))
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_043c4b17e3240bff)), jr_strOf(l_isValid)), this, jgetf_IS_VALID(TitleBodyValidation__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(TitleBodyValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_043c4b17e3240bff)), jr_strOf(l_isValid)), this, jgetf_IS_VALID(TitleBodyValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -227,7 +227,7 @@ TitleBodyValidation__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TitleBodyValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(TitleBodyValidation__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TitleBodyValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(TitleBodyValidation__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -271,7 +271,7 @@ TitleBodyValidation__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TitleBodyValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TitleBodyValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -290,36 +290,36 @@ TitleBodyValidation__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M TitleBodyValidation__m_toValidationInfoDoc_0 1 1
-TitleBodyValidation__m_toValidationInfoNode_1__pO() {
+TitleBodyValidation__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M TitleBodyValidation__m_toValidationInfoNode_1__pO 2 2
-TitleBodyValidation__m_toXmlNode_1__pO() {
+functions -M TitleBodyValidation__m_toValidationInfoNode_1__pO__xDocument 2 2
+TitleBodyValidation__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
     (( l_document = p_document ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4b15cc5c73a88474)), TitleBodyValidation__uget_body(this)), this, jr_str(jr_lit(jls_030501350e24ae1b))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TitleBodyValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4b15cc5c73a88474)), TitleBodyValidation__uget_body(this)), this, jr_str(jr_lit(jls_030501350e24ae1b))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(BodyData__s_getInstance_0()), TitleBodyValidation__uget_body(this)) ))
+    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(BodyData__s_getInstance_0()), TitleBodyValidation__uget_body(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(TitleBodyValidation__uget_titleValidation(this), l_document)) ))
+    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(TitleBodyValidation__uget_titleValidation(this), l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M TitleBodyValidation__m_toXmlNode_1__pO 2 2
+functions -M TitleBodyValidation__m_toXmlNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_8660601f177644e1=(67 111 110 115 116 114 117 99 116 111 114 40 100 111 99 117 109 101 110 116 41)
 typeset -ga jls_39d7a0bd5d467ed6=(84 111 32 77 97 110 121 32 66 111 100 121 32 78 111 100 101 115)

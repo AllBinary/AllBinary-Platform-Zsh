@@ -117,15 +117,15 @@ ImageComparisonResult__init_6() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_str(jr_lit(jls_d989caefc99a66c7)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageComparisonResult__uget_logUtil(this), jr_str(jr_lit(jls_d989caefc99a66c7)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ff0b9da417c2a626)), jm_toString_1__hO(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ff0b9da417c2a626)), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ffef5143d1b0528b)), jm_toString_1__hO(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ffef5143d1b0528b)), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -154,17 +154,17 @@ ImageComparisonResult__m_getMatchingPercent_0() {
     (( 0 )); return
 }
 functions -M ImageComparisonResult__m_getMatchingPercent_0 1 1
-ImageComparisonResult__m_add_1__pO() {
+ImageComparisonResult__m_add_1__pO__xPixelDelta() {
     local -i this=${1/#$jMIN/$jMINX} p_pixel=${2/#$jMIN/$jMINX}
     local -i l_pixel=0
     (( l_pixel = p_pixel ))
-    (( jm_add_1__hO(ImageComparisonResult__uget_nonMatchingPixelVector(this), l_pixel) ))
+    (( jm_add_1__hO__xPixelDelta(ImageComparisonResult__uget_nonMatchingPixelVector(this), l_pixel) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageComparisonResult__m_add_1__pO 2 2
+functions -M ImageComparisonResult__m_add_1__pO__xPixelDelta 2 2
 ImageComparisonResult__m_getNonMatchingPixelVector_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageComparisonResult__uget_nonMatchingPixelVector(this) )); return

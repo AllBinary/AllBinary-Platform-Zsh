@@ -35,7 +35,7 @@ NullClip__clinit() {
     fi
     (( NullClip__sinit = 1 ))
     (( Object__clinit() ))
-    (( NullClip__sv_NULL_CONTROL = NullJ2SEControl__new_1(jgetf_MUTE(BooleanControl__sget_Type())) ))
+    (( NullClip__sv_NULL_CONTROL = NullJ2SEControl__new_1(BooleanControl_Type__sget_MUTE()) ))
     (( 0 )); return
 }
 functions -M NullClip__clinit 0 0
@@ -64,7 +64,7 @@ NullClip__new_0() {
     (( this )); return
 }
 functions -M NullClip__new_0 0 0
-NullClip__m_open_4__pOAII() {
+NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_format=${2/#$jMIN/$jMINX} p_data=${3/#$jMIN/$jMINX} p_offset=${4/#$jMIN/$jMINX} p_bufferSize=${5/#$jMIN/$jMINX}
     local -i l_format=0 l_data=0 l_offset=0 l_bufferSize=0
     (( l_format = p_format ))
@@ -73,14 +73,14 @@ NullClip__m_open_4__pOAII() {
     (( l_bufferSize = p_bufferSize ))
     (( 0 )); return
 }
-functions -M NullClip__m_open_4__pOAII 5 5
-NullClip__m_open_1__pO() {
+functions -M NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int 5 5
+NullClip__m_open_1__pO__xAudioInputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_stream=${2/#$jMIN/$jMINX}
     local -i l_stream=0
     (( l_stream = p_stream ))
     (( 0 )); return
 }
-functions -M NullClip__m_open_1__pO 2 2
+functions -M NullClip__m_open_1__pO__xAudioInputStream 2 2
 NullClip__m_getFrameLength_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -198,7 +198,7 @@ NullClip__m_getLevel_0() {
 functions -M NullClip__m_getLevel_0 1 1
 NullClip__m_getLineInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT()) )); return
+    (( DataLine_Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT()) )); return
     (( 0 )); return
 }
 functions -M NullClip__m_getLineInfo_0 1 1
@@ -224,34 +224,34 @@ NullClip__m_getControls_0() {
     (( 0 )); return
 }
 functions -M NullClip__m_getControls_0 1 1
-NullClip__m_isControlSupported_1__pO() {
+NullClip__m_isControlSupported_1__pO__xControl_Type() {
     local -i this=${1/#$jMIN/$jMINX} p_control=${2/#$jMIN/$jMINX}
     local -i l_control=0
     (( l_control = p_control ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M NullClip__m_isControlSupported_1__pO 2 2
-NullClip__m_getControl_1__pO() {
+functions -M NullClip__m_isControlSupported_1__pO__xControl_Type 2 2
+NullClip__m_getControl_1__pO__xControl_Type() {
     local -i this=${1/#$jMIN/$jMINX} p_control=${2/#$jMIN/$jMINX}
     local -i l_control=0
     (( l_control = p_control ))
     (( NullClip__sget_NULL_CONTROL() )); return
     (( 0 )); return
 }
-functions -M NullClip__m_getControl_1__pO 2 2
-NullClip__m_addLineListener_1__pO() {
+functions -M NullClip__m_getControl_1__pO__xControl_Type 2 2
+NullClip__m_addLineListener_1__pO__xLineListener() {
     local -i this=${1/#$jMIN/$jMINX} p_listener=${2/#$jMIN/$jMINX}
     local -i l_listener=0
     (( l_listener = p_listener ))
     (( 0 )); return
 }
-functions -M NullClip__m_addLineListener_1__pO 2 2
-NullClip__m_removeLineListener_1__pO() {
+functions -M NullClip__m_addLineListener_1__pO__xLineListener 2 2
+NullClip__m_removeLineListener_1__pO__xLineListener() {
     local -i this=${1/#$jMIN/$jMINX} p_listener=${2/#$jMIN/$jMINX}
     local -i l_listener=0
     (( l_listener = p_listener ))
     (( 0 )); return
 }
-functions -M NullClip__m_removeLineListener_1__pO 2 2
+functions -M NullClip__m_removeLineListener_1__pO__xLineListener 2 2
 

@@ -67,7 +67,7 @@ GenericProfileActions__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_1__hO(this, l_genericProfileActionsJPanel) ))
+    (( jm_init_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -105,7 +105,7 @@ GenericProfileActions__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_1__hO(this, l_genericProfileActionsJPanel) ))
+    (( jm_init_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -143,11 +143,11 @@ GenericProfileActions__init_b_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_1__hO(this, l_genericProfileActionsJPanel) ))
+    (( jm_init_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fileInit_1__hO(this, l_fileInputStream) ))
+    (( jm_fileInit_1__hO__xFileInputStream(this, l_fileInputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -166,11 +166,11 @@ GenericProfileActions__new_b_3() {
     (( this )); return
 }
 functions -M GenericProfileActions__new_b_3 3 3
-GenericProfileActions__m_init_1__pO() {
+GenericProfileActions__m_init_1__pO__xGenericProfileActionsJPanel() {
     local -i this=${1/#$jMIN/$jMINX} p_genericProfileActionsJPanel=${2/#$jMIN/$jMINX}
     local -i l_genericProfileActionsJPanel=0
     (( l_genericProfileActionsJPanel = p_genericProfileActionsJPanel ))
-    (( jm_setGenericProfileActionsJPanel_1__hO(this, l_genericProfileActionsJPanel) ))
+    (( jm_setGenericProfileActionsJPanel_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -178,13 +178,13 @@ GenericProfileActions__m_init_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHashMap_1__hO(this, HashMap__new_0()) ))
+    (( jm_setHashMap_1__hO__xHashMap(this, HashMap__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GenericProfileActions__m_init_1__pO 2 2
+functions -M GenericProfileActions__m_init_1__pO__xGenericProfileActionsJPanel 2 2
 GenericProfileActions__m_save_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_idFile=0 l_idOutData=0
@@ -224,12 +224,12 @@ GenericProfileActions__m_load_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_fileInit_1__hO(this, l_idFile) ))
+        (( jm_fileInit_1__hO__xFileInputStream(this, l_idFile) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( jm_putF_3__hSOS(GenericProfileActions__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ab93fb97eddcee6a)), jr_strOf(jm_getAbsolutePath_0(l_file))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+        (( jm_putF_3__hSOS__xString_0_String(GenericProfileActions__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ab93fb97eddcee6a)), jr_strOf(jm_getAbsolutePath_0(l_file))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -237,15 +237,15 @@ GenericProfileActions__m_load_0() {
     (( 0 )); return
 }
 functions -M GenericProfileActions__m_load_0 1 1
-GenericProfileActions__m_fileInit_1__pO() {
+GenericProfileActions__m_fileInit_1__pO__xFileInputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_fileInputStream=${2/#$jMIN/$jMINX}
-    local -i l_fileInputStream=0 l_bytes=0 l_length=0 l_data=0 l_endIndex=0 l_document=0 l_nameNodeList=0 l_index=0 jfirst_N74138=0 l_node=0 l_nodeList=0
+    local -i l_fileInputStream=0 l_bytes=0 l_length=0 l_data=0 l_endIndex=0 l_document=0 l_nameNodeList=0 l_index=0 jfirst_N75436=0 l_node=0 l_nodeList=0
     (( l_fileInputStream = p_fileInputStream ))
     (( l_bytes = jr_newArray(100000) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_length = jm_read_1__hA(l_fileInputStream, l_bytes) ))
+    (( l_length = jm_read_1__hA__xbyteA(l_fileInputStream, l_bytes) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -265,17 +265,17 @@ GenericProfileActions__m_fileInit_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(GenericProfileActions__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c9378410b9b7330b)), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GenericProfileActions__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c9378410b9b7330b)), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74138 = 1 ))
+    (( jfirst_N75436 = 1 ))
     while true; do
-        if (( (!jfirst_N74138) )); then
+        if (( (!jfirst_N75436) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74138 = 0 ))
+        (( jfirst_N75436 = 0 ))
         if (( (!jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) )); then
             break
         fi
@@ -288,7 +288,7 @@ GenericProfileActions__m_fileInit_1__pO() {
             break
         fi
         if (( jt(jb((l_nodeList != 0))) )); then
-            (( jm_initActions_1__hO(this, l_nodeList) ))
+            (( jm_initActions_1__hO__xNodeList(this, l_nodeList) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -302,7 +302,7 @@ GenericProfileActions__m_fileInit_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(GenericProfileActions__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_ee807fff3fb46ebd)), jr_strOfLong(jm_size_0(jm_getHashMap_0(this)))), jr_str(jr_lit(jls_250bb38fd397e7d0))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GenericProfileActions__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_ee807fff3fb46ebd)), jr_strOfLong(jm_size_0(jm_getHashMap_0(this)))), jr_str(jr_lit(jls_250bb38fd397e7d0))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -312,18 +312,18 @@ GenericProfileActions__m_fileInit_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GenericProfileActions__m_fileInit_1__pO 2 2
-GenericProfileActions__m_initActions_1__pO() {
+functions -M GenericProfileActions__m_fileInit_1__pO__xFileInputStream 2 2
+GenericProfileActions__m_initActions_1__pO__xNodeList() {
     local -i this=${1/#$jMIN/$jMINX} p_nodeList=${2/#$jMIN/$jMINX}
-    local -i l_nodeList=0 l_index=0 jfirst_N74570=0 l_actionNode=0 l_genericConfigurationProfileAction=0
+    local -i l_nodeList=0 l_index=0 jfirst_N75868=0 l_actionNode=0 l_genericConfigurationProfileAction=0
     (( l_nodeList = p_nodeList ))
     (( l_index = 0 ))
-    (( jfirst_N74570 = 1 ))
+    (( jfirst_N75868 = 1 ))
     while true; do
-        if (( (!jfirst_N74570) )); then
+        if (( (!jfirst_N75868) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74570 = 0 ))
+        (( jfirst_N75868 = 0 ))
         if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
             break
         fi
@@ -336,7 +336,7 @@ GenericProfileActions__m_initActions_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSO(jm_getHashMap_0(this), jm_getName_0(l_genericConfigurationProfileAction), l_genericConfigurationProfileAction) ))
+            (( jm_put_2__hSO__xString_GenericProfileAction(jm_getHashMap_0(this), jm_getName_0(l_genericConfigurationProfileAction), l_genericConfigurationProfileAction) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -356,7 +356,7 @@ GenericProfileActions__m_initActions_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GenericProfileActions__m_initActions_1__pO 2 2
+functions -M GenericProfileActions__m_initActions_1__pO__xNodeList 2 2
 GenericProfileActions__m_getDefaultListModelHelper_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GenericProfileActions__uget_actionsDefaultListModelHelper(this) )); return
@@ -379,7 +379,7 @@ GenericProfileActions__m_add_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(jm_getHashMap_0(this), jm_getName_0(l_genericProfileAction), l_genericProfileAction) ))
+    (( jm_put_2__hSO__xString_GenericProfileAction(jm_getHashMap_0(this), jm_getName_0(l_genericProfileAction), l_genericProfileAction) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -428,7 +428,7 @@ GenericProfileActions__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(GenericProfileActions__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GenericProfileActions__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -436,9 +436,9 @@ GenericProfileActions__m_toHashMap_0() {
     (( 0 )); return
 }
 functions -M GenericProfileActions__m_toHashMap_0 1 1
-GenericProfileActions__m_toXmlNode_1__pO() {
+GenericProfileActions__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_set=0 l_actionNameArray=0 l_size=0 l_index=0 jfirst_N75904=0 l_nextActionName=0 l_nextGenericProfileAction=0
+    local -i l_document=0 l_node=0 l_set=0 l_actionNameArray=0 l_size=0 l_index=0 jfirst_N77202=0 l_nextActionName=0 l_nextGenericProfileAction=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, GenericProfileActionsData__sget_NAME()) ))
     if (( (jexc != 0) )); then
@@ -454,12 +454,12 @@ GenericProfileActions__m_toXmlNode_1__pO() {
     fi
     (( l_size = jr_alen(l_actionNameArray) ))
     (( l_index = 0 ))
-    (( jfirst_N75904 = 1 ))
+    (( jfirst_N77202 = 1 ))
     while true; do
-        if (( (!jfirst_N75904) )); then
+        if (( (!jfirst_N77202) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75904 = 0 ))
+        (( jfirst_N77202 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -471,7 +471,7 @@ GenericProfileActions__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_nextGenericProfileAction, l_document)) ))
+        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_nextGenericProfileAction, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -482,7 +482,7 @@ GenericProfileActions__m_toXmlNode_1__pO() {
     (( l_node )); return
     (( 0 )); return
 }
-functions -M GenericProfileActions__m_toXmlNode_1__pO 2 2
+functions -M GenericProfileActions__m_toXmlNode_1__pO__xDocument 2 2
 GenericProfileActions__m_toXmlDoc_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
@@ -490,11 +490,11 @@ GenericProfileActions__m_toXmlDoc_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_node = jm_toXmlNode_1__hO(this, l_document) ))
+    (( l_node = jm_toXmlNode_1__hO__xDocument(this, l_document) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_document, l_node) ))
+    (( jm_appendChild_1__hO__xNode(l_document, l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -508,28 +508,28 @@ GenericProfileActions__m_getGenericProfileActionsJPanel_0() {
     (( 0 )); return
 }
 functions -M GenericProfileActions__m_getGenericProfileActionsJPanel_0 1 1
-GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO() {
+GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO__xGenericProfileActionsJPanel() {
     local -i this=${1/#$jMIN/$jMINX} p_genericProfileActionsJPanel=${2/#$jMIN/$jMINX}
     local -i l_genericProfileActionsJPanel=0
     (( l_genericProfileActionsJPanel = p_genericProfileActionsJPanel ))
     (( GenericProfileActions__uset_genericProfileActionsJPanel(this, l_genericProfileActionsJPanel) ))
     (( 0 )); return
 }
-functions -M GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO 2 2
+functions -M GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO__xGenericProfileActionsJPanel 2 2
 GenericProfileActions__m_getHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GenericProfileActions__uget_hashMap(this) )); return
     (( 0 )); return
 }
 functions -M GenericProfileActions__m_getHashMap_0 1 1
-GenericProfileActions__m_setHashMap_1__pO() {
+GenericProfileActions__m_setHashMap_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0
     (( l_hashMap = p_hashMap ))
     (( GenericProfileActions__uset_hashMap(this, l_hashMap) ))
     (( 0 )); return
 }
-functions -M GenericProfileActions__m_setHashMap_1__pO 2 2
+functions -M GenericProfileActions__m_setHashMap_1__pO__xHashMap 2 2
 GenericProfileActions__m_getName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GenericProfileActions__uget_name(this) )); return

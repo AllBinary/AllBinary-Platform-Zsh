@@ -102,14 +102,14 @@ InventoryUploadMediaUtil__new_2() {
     (( this )); return
 }
 functions -M InventoryUploadMediaUtil__new_2 2 2
-InventoryUploadMediaUtil__m_saveFiles_3__pASO() {
+InventoryUploadMediaUtil__m_saveFiles_3__pASO__xbyteA_String_MediaData() {
     local -i this=${1/#$jMIN/$jMINX} p_byteArray=${2/#$jMIN/$jMINX} p_fileName=${3/#$jMIN/$jMINX} p_mediaData=${4/#$jMIN/$jMINX}
     local -i l_byteArray=0 l_fileName=0 l_mediaData=0 l_fileUtil=0 l_stringBuffer=0 l_fullPath=0 l_imageDirectoryFile=0 l_originalImageFile=0 l_uploadMedia=0 l_isMediaSupported=0 l_defaultMediaData=0 l_isMediaResizable=0 l_isConvertable=0 l_smallImageFile=0 l_mediumImageFile=0 l_largeImageFile=0 l_commonStrings=0
     (( l_byteArray = p_byteArray ))
     (( l_fileName = p_fileName ))
     (( l_mediaData = p_mediaData ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1d4c6b0c54bfb35f)), l_fileName), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1d4c6b0c54bfb35f)), l_fileName), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -179,7 +179,7 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ce0d05e0a5d1d6ae)), jr_strOf(l_originalImageFile)), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ce0d05e0a5d1d6ae)), jr_strOf(l_originalImageFile)), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -188,7 +188,7 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_originalImageFile) ))
+    (( jm_write_2__hOO__xByteArrayInputStream_AbFile(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_originalImageFile) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -221,7 +221,7 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InventoryUploadMediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -268,32 +268,32 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
+            (( jm_putF_3__hSOS__xString_0_String(InventoryUploadMediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
         if (( jt(l_isMediaResizable) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_cf2e7a78bdfc5b27)), jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this))), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
+                (( jm_putF_3__hSOS__xString_0_String(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_cf2e7a78bdfc5b27)), jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this))), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             fi
-            (( jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_SMALLWIDTH(this), InventoryUploadMediaUtil__uget_SMALLHEIGHT(this)) ))
+            (( jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_SMALLWIDTH(this), InventoryUploadMediaUtil__uget_SMALLHEIGHT(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getMediumImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this), InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this)) ))
+            (( jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getMediumImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this), InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getLargeImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_LARGEWIDTH(this), InventoryUploadMediaUtil__uget_LARGEHEIGHT(this)) ))
+            (( jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getLargeImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_LARGEWIDTH(this), InventoryUploadMediaUtil__uget_LARGEHEIGHT(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         else
-            (( l_isConvertable = jm_isConvertableTo_1__hO(l_mediaData, l_defaultMediaData) ))
+            (( l_isConvertable = jm_isConvertableTo_1__hO__xMediaData(l_mediaData, l_defaultMediaData) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -326,27 +326,27 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
+                (( jm_putF_3__hSOS__xString_0_String(InventoryUploadMediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             fi
             if (( jt(l_isConvertable) )); then
                 if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                    (( jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_cf2e7a78bdfc5b27)), jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this))), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
+                    (( jm_putF_3__hSOS__xString_0_String(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_cf2e7a78bdfc5b27)), jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this))), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
                 fi
-                (( jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_SMALLWIDTH(this), InventoryUploadMediaUtil__uget_SMALLHEIGHT(this)) ))
+                (( jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_SMALLWIDTH(this), InventoryUploadMediaUtil__uget_SMALLHEIGHT(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getMediumImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this), InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this)) ))
+                (( jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getMediumImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this), InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getLargeImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_LARGEWIDTH(this), InventoryUploadMediaUtil__uget_LARGEHEIGHT(this)) ))
+                (( jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getLargeImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_LARGEWIDTH(this), InventoryUploadMediaUtil__uget_LARGEHEIGHT(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -359,7 +359,7 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_smallImageFile) ))
+                (( jm_write_2__hOO__xByteArrayInputStream_AbFile(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_smallImageFile) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -371,7 +371,7 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_mediumImageFile) ))
+                (( jm_write_2__hOO__xByteArrayInputStream_AbFile(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_mediumImageFile) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -383,7 +383,7 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_largeImageFile) ))
+                (( jm_write_2__hOO__xByteArrayInputStream_AbFile(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_largeImageFile) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -395,7 +395,7 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jgetf_END(l_commonStrings), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InventoryUploadMediaUtil__uget_logUtil(this), jgetf_END(l_commonStrings), this, jr_str(jr_lit(jls_fc65233d94543aa8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -403,7 +403,7 @@ InventoryUploadMediaUtil__m_saveFiles_3__pASO() {
     (( InventoryUploadMediaUtil__uget_itemInterface(this) )); return
     (( 0 )); return
 }
-functions -M InventoryUploadMediaUtil__m_saveFiles_3__pASO 4 4
+functions -M InventoryUploadMediaUtil__m_saveFiles_3__pASO__xbyteA_String_MediaData 4 4
 InventoryUploadMediaUtil__m_setFileNames_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_fileName=${2/#$jMIN/$jMINX}
     local -i l_fileName=0 l_stringBuffer=0 l_END=0 l_newImageFileName=0

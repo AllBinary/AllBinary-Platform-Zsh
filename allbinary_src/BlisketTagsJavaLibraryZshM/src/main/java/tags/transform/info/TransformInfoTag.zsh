@@ -210,7 +210,7 @@ TransformInfoTag__m_setType_1__pS() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TransformInfoTag__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4bd686d06fd30ff9)), TransformInfoTag__uget_type(this)), this, jr_str(jr_lit(jls_1ce358cc0793292d))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransformInfoTag__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4bd686d06fd30ff9)), TransformInfoTag__uget_type(this)), this, jr_str(jr_lit(jls_1ce358cc0793292d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

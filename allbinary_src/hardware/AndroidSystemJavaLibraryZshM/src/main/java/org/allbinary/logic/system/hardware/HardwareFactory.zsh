@@ -80,7 +80,7 @@ HardwareFactory__new_0() {
     (( this )); return
 }
 functions -M HardwareFactory__new_0 0 0
-HardwareFactory__m_getInstance_1__pO() {
+HardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem() {
     local -i this=${1/#$jMIN/$jMINX} p_os=${2/#$jMIN/$jMINX}
     local -i l_os=0 l_operatingSystems=0 l_e=0 l_commonStrings=0
     (( l_os = p_os ))
@@ -107,7 +107,7 @@ HardwareFactory__m_getInstance_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(HardwareFactory__uget_logUtil(this), jr_str(jr_lit(jls_794d3c4209ea3ba1)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(HardwareFactory__uget_logUtil(this), jr_str(jr_lit(jls_794d3c4209ea3ba1)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -118,7 +118,7 @@ HardwareFactory__m_getInstance_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HardwareFactory__m_getInstance_1__pO 2 2
+functions -M HardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_fb05a5cd33138504=(78 111 32 72 97 114 100 119 97 114 101 32 73 109 112 32 102 111 114 58 32)
 typeset -ga jls_794d3c4209ea3ba1=(73 103 110 111 114 105 110 103 32 69 120 99 101 112 116 105 111 110 32 82 101 116 117 114 110 105 110 103 32 78 111 72 97 114 100 119 97 114 101)

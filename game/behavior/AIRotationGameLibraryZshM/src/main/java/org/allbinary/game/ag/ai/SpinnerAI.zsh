@@ -58,7 +58,7 @@ SpinnerAI__new_3() {
     (( this )); return
 }
 functions -M SpinnerAI__new_3 3 3
-SpinnerAI__m_processAI_1__pO() {
+SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -77,5 +77,5 @@ SpinnerAI__m_processAI_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M SpinnerAI__m_processAI_1__pO 2 2
+functions -M SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 

@@ -96,7 +96,7 @@ AndroidBasicTitleProgressBar__initFields() {
 functions -M AndroidBasicTitleProgressBar__initFields 1 1
 AndroidBasicTitleProgressBar__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_title=${2/#$jMIN/$jMINX} p_backgroundBasicColor=${3/#$jMIN/$jMINX} p_foregroundBasicColor=${4/#$jMIN/$jMINX}
-    local -i l_title=0 l_backgroundBasicColor=0 l_foregroundBasicColor=0 l_size=0 l_index=0 jfirst_N86435=0
+    local -i l_title=0 l_backgroundBasicColor=0 l_foregroundBasicColor=0 l_size=0 l_index=0 jfirst_N86668=0
     (( l_title = p_title ))
     (( l_backgroundBasicColor = p_backgroundBasicColor ))
     (( l_foregroundBasicColor = p_foregroundBasicColor ))
@@ -115,12 +115,12 @@ AndroidBasicTitleProgressBar__init_3() {
     fi
     (( l_size = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this)) ))
     (( l_index = 0 ))
-    (( jfirst_N86435 = 1 ))
+    (( jfirst_N86668 = 1 ))
     while true; do
-        if (( (!jfirst_N86435) )); then
+        if (( (!jfirst_N86668) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N86435 = 0 ))
+        (( jfirst_N86668 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -152,7 +152,7 @@ AndroidBasicTitleProgressBar__m_init_0() {
     local -i l_e=0
     while true; do
         if (( jt(jb((AndroidBasicTitleProgressBar__sget_background() != 0))) )); then
-            (( jm_addResource_2__hSO(ResourceUtil__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE(), Integer__new_1(AndroidBasicTitleProgressBar__sget_background())) ))
+            (( jm_addResource_2__hSO__xString_Integer(ResourceUtil__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE(), Integer__new_1(AndroidBasicTitleProgressBar__sget_background())) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -170,7 +170,7 @@ AndroidBasicTitleProgressBar__m_init_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -181,7 +181,7 @@ AndroidBasicTitleProgressBar__m_init_0() {
     (( 0 )); return
 }
 functions -M AndroidBasicTitleProgressBar__m_init_0 1 1
-AndroidBasicTitleProgressBar__m_initActivity_1__pO() {
+AndroidBasicTitleProgressBar__m_initActivity_1__pO__xActivity() {
     local -i this=${1/#$jMIN/$jMINX} p_activity=${2/#$jMIN/$jMINX}
     local -i l_activity=0 l_e=0
     (( l_activity = p_activity ))
@@ -218,7 +218,7 @@ AndroidBasicTitleProgressBar__m_initActivity_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -228,7 +228,7 @@ AndroidBasicTitleProgressBar__m_initActivity_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AndroidBasicTitleProgressBar__m_initActivity_1__pO 2 2
+functions -M AndroidBasicTitleProgressBar__m_initActivity_1__pO__xActivity 2 2
 AndroidBasicTitleProgressBar__m_updateCurrent_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_displayInfo=0 l_currentImage=0 l_e=0
@@ -272,7 +272,7 @@ AndroidBasicTitleProgressBar__m_updateCurrent_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_UPDATE(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_UPDATE(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -283,18 +283,18 @@ AndroidBasicTitleProgressBar__m_updateCurrent_0() {
     (( 0 )); return
 }
 functions -M AndroidBasicTitleProgressBar__m_updateCurrent_0 1 1
-AndroidBasicTitleProgressBar__m_onEvent_1__pO() {
+AndroidBasicTitleProgressBar__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AndroidBasicTitleProgressBar__m_onEvent_1__pO 2 2
-AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO() {
+functions -M AndroidBasicTitleProgressBar__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_displayChangeEvent=${2/#$jMIN/$jMINX}
     local -i l_displayChangeEvent=0 l_e=0
     (( l_displayChangeEvent = p_displayChangeEvent ))
@@ -312,7 +312,7 @@ AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jr_concat(jgetf_EXCEPTION_LABEL(AndroidBasicTitleProgressBar__uget_commonStrings(this)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_ON_DISPLAY_CHANGE_EVENT(AndroidBasicTitleProgressBar__uget_canvasStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(AndroidBasicTitleProgressBar__uget_logUtil(this), jr_concat(jgetf_EXCEPTION_LABEL(AndroidBasicTitleProgressBar__uget_commonStrings(this)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_ON_DISPLAY_CHANGE_EVENT(AndroidBasicTitleProgressBar__uget_canvasStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -326,7 +326,7 @@ AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO 2 2
+functions -M AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2 2
 AndroidBasicTitleProgressBar__m_loadProgressImages_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_displayInfo=0 l_lastWidth=0 l_lastHeight=0 l_e=0
@@ -359,7 +359,7 @@ AndroidBasicTitleProgressBar__m_loadProgressImages_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_IllegalArgumentException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a0bad74557b42ea6)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jr_str(jr_lit(jls_3ad47d98370dfbb2))) ))
+        (( jm_putF_3__hSOS__xString_0_String(AndroidBasicTitleProgressBar__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a0bad74557b42ea6)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jr_str(jr_lit(jls_3ad47d98370dfbb2))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -370,7 +370,7 @@ AndroidBasicTitleProgressBar__m_loadProgressImages_0() {
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jr_concat(jgetf_EXCEPTION_LABEL(AndroidBasicTitleProgressBar__uget_commonStrings(this)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jr_str(jr_lit(jls_3ad47d98370dfbb2))) ))
+        (( jm_putF_3__hSOS__xString_0_String(AndroidBasicTitleProgressBar__uget_logUtil(this), jr_concat(jgetf_EXCEPTION_LABEL(AndroidBasicTitleProgressBar__uget_commonStrings(this)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jr_str(jr_lit(jls_3ad47d98370dfbb2))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -399,7 +399,7 @@ AndroidBasicTitleProgressBar__m_start_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        (( jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -416,7 +416,7 @@ AndroidBasicTitleProgressBar__m_start_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -431,7 +431,7 @@ AndroidBasicTitleProgressBar__m_end_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        (( jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -448,7 +448,7 @@ AndroidBasicTitleProgressBar__m_end_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -482,7 +482,7 @@ AndroidBasicTitleProgressBar__m_addEarlyPortion_3__pISI() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOUU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, AndroidBasicTitleProgressBar__uget_ADD_PORTION(this), l_e) ))
+        (( jm_put_4__hSOUU__xString_0_0_0(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, AndroidBasicTitleProgressBar__uget_ADD_PORTION(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -514,7 +514,7 @@ AndroidBasicTitleProgressBar__m_addPortion_3__pISI() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOUU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, AndroidBasicTitleProgressBar__uget_ADD_PORTION(this), l_e) ))
+        (( jm_put_4__hSOUU__xString_0_0_0(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, AndroidBasicTitleProgressBar__uget_ADD_PORTION(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -545,7 +545,7 @@ AndroidBasicTitleProgressBar__m_addNormalPortion_2__pIS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOUU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, AndroidBasicTitleProgressBar__uget_ADD_PORTION(this), l_e) ))
+        (( jm_put_4__hSOUU__xString_0_0_0(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, AndroidBasicTitleProgressBar__uget_ADD_PORTION(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -574,7 +574,7 @@ AndroidBasicTitleProgressBar__m_setValue_1__pI() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6b73774edaf01fc2)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6b73774edaf01fc2)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -600,7 +600,7 @@ AndroidBasicTitleProgressBar__m_setImages_3__pIII() {
     if (( jt(jb((l_image != NullImage__sget_NULL_IMAGE()))) )); then
         if (( jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))) )); then
             if (( jt(jb((jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) == NullImage__sget_NULL_IMAGE()))) )); then
-                (( jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_lastWidth)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jd((jf(jd2f(jl2d(l_lastHeight))) - jf(jd(20.0))))), jd2f(jl2d(jm_getHeight_0(l_image))), 0)) ))
+                (( jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, jm_createImage2_7__hUODDDDZ__x0_Image_float_float_float_float_boolean(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_lastWidth)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jd((jf(jd2f(jl2d(l_lastHeight))) - jf(jd(20.0))))), jd2f(jl2d(jm_getHeight_0(l_image))), 0)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -608,7 +608,7 @@ AndroidBasicTitleProgressBar__m_setImages_3__pIII() {
         else
             (( l_nextIndex = ji((l_index + 1)) ))
             if (( jt(jb((jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex) == NullImage__sget_NULL_IMAGE()))) )); then
-                (( jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex, jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_lastWidth)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jd((jf(jd2f(jl2d(l_lastHeight))) - jf(jd(28.0))))), jd2f(jl2d(jm_getHeight_0(l_image))), 0)) ))
+                (( jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex, jm_createImage2_7__hUODDDDZ__x0_Image_float_float_float_float_boolean(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_lastWidth)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jd((jf(jd2f(jl2d(l_lastHeight))) - jf(jd(28.0))))), jd2f(jl2d(jm_getHeight_0(l_image))), 0)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -618,11 +618,11 @@ AndroidBasicTitleProgressBar__m_setImages_3__pIII() {
     (( 0 )); return
 }
 functions -M AndroidBasicTitleProgressBar__m_setImages_3__pIII 4 4
-AndroidBasicTitleProgressBar__m_initOpenGL_1__pO() {
+AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N91761=0
+    local -i l_graphics=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N91994=0
     (( l_graphics = p_graphics ))
-    (( jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -636,12 +636,12 @@ AndroidBasicTitleProgressBar__m_initOpenGL_1__pO() {
     fi
     (( l_size = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this)) ))
     (( l_index = 0 ))
-    (( jfirst_N91761 = 1 ))
+    (( jfirst_N91994 = 1 ))
     while true; do
-        if (( (!jfirst_N91761) )); then
+        if (( (!jfirst_N91994) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N91761 = 0 ))
+        (( jfirst_N91994 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -661,16 +661,16 @@ AndroidBasicTitleProgressBar__m_initOpenGL_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AndroidBasicTitleProgressBar__m_initOpenGL_1__pO 2 2
-AndroidBasicTitleProgressBar__m_update_1__pO() {
+functions -M AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics 2 2
+AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N92276=0
+    local -i l_graphics=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N92509=0
     (( l_graphics = p_graphics ))
-    (( jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_UPDATE(AndroidBasicTitleProgressBar__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_UPDATE(AndroidBasicTitleProgressBar__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initOpenGL_1__hO(this, l_graphics) ))
+    (( jm_initOpenGL_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -684,17 +684,17 @@ AndroidBasicTitleProgressBar__m_update_1__pO() {
     fi
     (( l_size = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this)) ))
     (( l_index = 0 ))
-    (( jfirst_N92276 = 1 ))
+    (( jfirst_N92509 = 1 ))
     while true; do
-        if (( (!jfirst_N92276) )); then
+        if (( (!jfirst_N92509) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N92276 = 0 ))
+        (( jfirst_N92509 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
         if (( jt(jb((jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) != NullImage__sget_NULL_IMAGE()))) )); then
-            (( jm_update_2__hOO(l_preResourceImageUtil, l_graphics, jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index)) ))
+            (( jm_update_2__hOO__xGraphics_0(l_preResourceImageUtil, l_graphics, jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -705,7 +705,7 @@ AndroidBasicTitleProgressBar__m_update_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AndroidBasicTitleProgressBar__m_update_1__pO 2 2
+functions -M AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics 2 2
 AndroidBasicTitleProgressBar__m_getImage_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0 l_image=0
@@ -726,16 +726,16 @@ AndroidBasicTitleProgressBar__m_getImage_1__pI() {
     (( 0 )); return
 }
 functions -M AndroidBasicTitleProgressBar__m_getImage_1__pI 2 2
-AndroidBasicTitleProgressBar__m_paint2_1__pO() {
+AndroidBasicTitleProgressBar__m_paint2_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_e=0
     (( l_graphics = p_graphics ))
     while true; do
-        (( jm_paintXY_3__hOII(AndroidBasicTitleProgressBar__uget_animation(this), l_graphics, 0, 20) ))
+        (( jm_paintXY_3__hOII__xGraphics_int_int(AndroidBasicTitleProgressBar__uget_animation(this), l_graphics, 0, 20) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( ProgressCanvas__m_paint2_1__hO(this, l_graphics) ))
+        (( ProgressCanvas__m_paint2_1__hO__xGraphics(this, l_graphics) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -744,7 +744,7 @@ AndroidBasicTitleProgressBar__m_paint2_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_PAINT(AndroidBasicTitleProgressBar__uget_canvasStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_PAINT(AndroidBasicTitleProgressBar__uget_canvasStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -754,7 +754,7 @@ AndroidBasicTitleProgressBar__m_paint2_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AndroidBasicTitleProgressBar__m_paint2_1__pO 2 2
+functions -M AndroidBasicTitleProgressBar__m_paint2_1__pO__xGraphics 2 2
 AndroidBasicTitleProgressBar__s_setBackgroundResource_1__pI() {
     local -i p_background=${1/#$jMIN/$jMINX}
     local -i l_background=0

@@ -68,13 +68,13 @@ GeographicMapCellPositionTracking__new_0() {
     (( this )); return
 }
 functions -M GeographicMapCellPositionTracking__new_0 0 0
-GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO() {
+GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMap=${2/#$jMIN/$jMINX}
     local -i l_geographicMap=0 l_geographicMapCellPosition=0
     (( l_geographicMap = p_geographicMap ))
     (( l_geographicMapCellPosition = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this) ))
     if (( jt(jb((l_geographicMapCellPosition != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this)))) )); then
-        (( GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO(l_geographicMap, l_geographicMapCellPosition)) ))
+        (( GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMap, l_geographicMapCellPosition)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -82,8 +82,8 @@ GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO() {
     (( GeographicMapCellPositionTracking__uget_currentCellType(this) )); return
     (( 0 )); return
 }
-functions -M GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO 2 2
-GeographicMapCellPositionTracking__m_updateStart_2__pOO() {
+functions -M GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap 2 2
+GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_gameCanvasInterface=${2/#$jMIN/$jMINX} p_layer=${3/#$jMIN/$jMINX}
     local -i l_gameCanvasInterface=0 l_layer=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0
     (( l_gameCanvasInterface = p_gameCanvasInterface ))
@@ -109,7 +109,7 @@ GeographicMapCellPositionTracking__m_updateStart_2__pOO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M GeographicMapCellPositionTracking__m_updateStart_2__pOO 3 3
+functions -M GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer 3 3
 GeographicMapCellPositionTracking__m_updateEnd_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this) != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this)))) )); then

@@ -143,28 +143,28 @@ Advertisement__m_getListPrice_0() {
     (( 0 )); return
 }
 functions -M Advertisement__m_getListPrice_0 1 1
-Advertisement__m_setListPrice_1__pO() {
+Advertisement__m_setListPrice_1__pO__xMoney() {
     local -i this=${1/#$jMIN/$jMINX} p_listPrice=${2/#$jMIN/$jMINX}
     local -i l_listPrice=0
     (( l_listPrice = p_listPrice ))
     (( Advertisement__uset_listPrice(this, l_listPrice) ))
     (( 0 )); return
 }
-functions -M Advertisement__m_setListPrice_1__pO 2 2
+functions -M Advertisement__m_setListPrice_1__pO__xMoney 2 2
 Advertisement__m_getOurPrice_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Advertisement__uget_ourPrice(this) )); return
     (( 0 )); return
 }
 functions -M Advertisement__m_getOurPrice_0 1 1
-Advertisement__m_setOurPrice_1__pO() {
+Advertisement__m_setOurPrice_1__pO__xMoney() {
     local -i this=${1/#$jMIN/$jMINX} p_ourPrice=${2/#$jMIN/$jMINX}
     local -i l_ourPrice=0
     (( l_ourPrice = p_ourPrice ))
     (( Advertisement__uset_ourPrice(this, l_ourPrice) ))
     (( 0 )); return
 }
-functions -M Advertisement__m_setOurPrice_1__pO 2 2
+functions -M Advertisement__m_setOurPrice_1__pO__xMoney 2 2
 Advertisement__m_getRank_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Advertisement__uget_rank(this) )); return
@@ -185,42 +185,42 @@ Advertisement__m_getImage_0() {
     (( 0 )); return
 }
 functions -M Advertisement__m_getImage_0 1 1
-Advertisement__m_setImage_1__pO() {
+Advertisement__m_setImage_1__pO__xAdvertisementImageInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0
     (( l_image = p_image ))
     (( Advertisement__uset_image(this, l_image) ))
     (( 0 )); return
 }
-functions -M Advertisement__m_setImage_1__pO 2 2
+functions -M Advertisement__m_setImage_1__pO__xAdvertisementImageInterface 2 2
 Advertisement__m_getProduct_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Advertisement__uget_product(this) )); return
     (( 0 )); return
 }
 functions -M Advertisement__m_getProduct_0 1 1
-Advertisement__m_setProduct_1__pO() {
+Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_product=${2/#$jMIN/$jMINX}
     local -i l_product=0
     (( l_product = p_product ))
     (( Advertisement__uset_product(this, l_product) ))
     (( 0 )); return
 }
-functions -M Advertisement__m_setProduct_1__pO 2 2
+functions -M Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface 2 2
 Advertisement__m_getThumbnail_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Advertisement__uget_thumbnail(this) )); return
     (( 0 )); return
 }
 functions -M Advertisement__m_getThumbnail_0 1 1
-Advertisement__m_setThumbnail_1__pO() {
+Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_thumbnail=${2/#$jMIN/$jMINX}
     local -i l_thumbnail=0
     (( l_thumbnail = p_thumbnail ))
     (( Advertisement__uset_thumbnail(this, l_thumbnail) ))
     (( 0 )); return
 }
-functions -M Advertisement__m_setThumbnail_1__pO 2 2
+functions -M Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface 2 2
 Advertisement__m_getDisplayInBrowserContraintsInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Advertisement__uget_displayInBrowserContraintsInterface(this) )); return

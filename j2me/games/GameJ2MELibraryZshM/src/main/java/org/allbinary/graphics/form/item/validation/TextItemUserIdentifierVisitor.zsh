@@ -56,7 +56,7 @@ TextItemUserIdentifierVisitor__new_0() {
     (( this )); return
 }
 functions -M TextItemUserIdentifierVisitor__new_0 0 0
-TextItemUserIdentifierVisitor__m_visit_1__pO() {
+TextItemUserIdentifierVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0 l_value=0 l_charValue=0 l_stringValidationUtil=0 l_e=0 l_commonStrings=0
     (( l_anyType = p_anyType ))
@@ -89,7 +89,7 @@ TextItemUserIdentifierVisitor__m_visit_1__pO() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_put_4__hSOSU(TextItemUserIdentifierVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e) ))
+                (( jm_put_4__hSOSU__xString_0_String_0(TextItemUserIdentifierVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -104,7 +104,7 @@ TextItemUserIdentifierVisitor__m_visit_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TextItemUserIdentifierVisitor__m_visit_1__pO 2 2
+functions -M TextItemUserIdentifierVisitor__m_visit_1__pO__xAny 2 2
 TextItemUserIdentifierVisitor__m_isLetter_1__pC() {
     local -i this=${1/#$jMIN/$jMINX} p_charValue=${2/#$jMIN/$jMINX}
     local -i l_charValue=0 l_value=0

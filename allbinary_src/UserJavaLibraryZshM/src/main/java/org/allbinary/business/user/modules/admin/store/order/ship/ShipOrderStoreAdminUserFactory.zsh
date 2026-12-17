@@ -57,12 +57,12 @@ ShipOrderStoreAdminUserFactory__m_getInstance_0() {
     (( 0 )); return
 }
 functions -M ShipOrderStoreAdminUserFactory__m_getInstance_0 1 1
-ShipOrderStoreAdminUserFactory__m_getInstance_1__pO() {
+ShipOrderStoreAdminUserFactory__m_getInstance_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0
     (( l_hashMap = p_hashMap ))
     (( ShipOrderStoreAdminUser__new_1(l_hashMap) )); return
     (( 0 )); return
 }
-functions -M ShipOrderStoreAdminUserFactory__m_getInstance_1__pO 2 2
+functions -M ShipOrderStoreAdminUserFactory__m_getInstance_1__pO__xHashMap 2 2
 

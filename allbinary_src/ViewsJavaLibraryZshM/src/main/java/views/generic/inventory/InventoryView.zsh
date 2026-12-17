@@ -59,13 +59,13 @@ InventoryView__new_1() {
     (( this )); return
 }
 functions -M InventoryView__new_1 1 1
-InventoryView__m_toXmlNode_1__pO() {
+InventoryView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_inventoryEntityInterface=0 l_inventoryNode=0 l_itemVector=0 l_size=0 l_index=0 jfirst_N75994=0 l_itemInterface=0 l_node=0 l_e=0
+    local -i l_document=0 l_inventoryEntityInterface=0 l_inventoryNode=0 l_itemVector=0 l_size=0 l_index=0 jfirst_N77122=0 l_itemInterface=0 l_node=0 l_e=0
     (( l_document = p_document ))
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(InventoryView__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
+            (( jm_putF_3__hSOS__xString_0_String(InventoryView__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -82,7 +82,7 @@ InventoryView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(jm_size_0(l_itemVector))))) ))
+        (( jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(jm_size_0(l_itemVector))))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -91,12 +91,12 @@ InventoryView__m_toXmlNode_1__pO() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N75994 = 1 ))
+        (( jfirst_N77122 = 1 ))
         while true; do
-            if (( (!jfirst_N75994) )); then
+            if (( (!jfirst_N77122) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N75994 = 0 ))
+            (( jfirst_N77122 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -105,16 +105,16 @@ InventoryView__m_toXmlNode_1__pO() {
                 break
             fi
             if (( jt(jb((l_itemInterface != 0))) )); then
-                (( l_node = jm_toXmlNode_1__hO(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), l_document) ))
+                (( l_node = jm_toXmlNode_1__hO__xDocument(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), l_document) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendChild_1__hO(l_inventoryNode, l_node) ))
+                (( jm_appendChild_1__hO__xNode(l_inventoryNode, l_node) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             else
-                (( jm_putF_3__hSOS(InventoryView__uget_logUtil(this), jr_str(jr_lit(jls_28c975b7f962cb0c)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
+                (( jm_putF_3__hSOS__xString_0_String(InventoryView__uget_logUtil(this), jr_str(jr_lit(jls_28c975b7f962cb0c)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -130,7 +130,7 @@ InventoryView__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(InventoryView__uget_logUtil(this), jgetf_FAILURE(InventoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(InventoryView__uget_logUtil(this), jgetf_FAILURE(InventoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -145,10 +145,10 @@ InventoryView__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InventoryView__m_toXmlNode_1__pO 2 2
+functions -M InventoryView__m_toXmlNode_1__pO__xDocument 2 2
 InventoryView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addDomNodeInterface_1__hO(this, this) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -171,7 +171,7 @@ InventoryView__m_view_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_c0183af0e7593c1e)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(InventoryView__uget_logUtil(this), jgetf_EXCEPTION(InventoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(InventoryView__uget_logUtil(this), jgetf_EXCEPTION(InventoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

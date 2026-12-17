@@ -117,19 +117,19 @@ OrderHistory__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setUserComments_1__hO(this, jm_getUserComments_0(l_orderHistory)) ))
+    (( Order__m_setUserComments_1__hO__xString(this, jm_getUserComments_0(l_orderHistory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setUserCancelComments_1__hO(this, jm_getUserCancelComments_0(l_orderHistory)) ))
+    (( Order__m_setUserCancelComments_1__hO__xString(this, jm_getUserCancelComments_0(l_orderHistory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setStoreComments_1__hO(this, jm_getStoreComments_0(l_orderHistory)) ))
+    (( Order__m_setStoreComments_1__hO__xString(this, jm_getStoreComments_0(l_orderHistory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setStoreCancelComments_1__hO(this, jm_getStoreCancelComments_0(l_orderHistory)) ))
+    (( Order__m_setStoreCancelComments_1__hO__xString(this, jm_getStoreCancelComments_0(l_orderHistory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -210,19 +210,19 @@ OrderHistory__init_b_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setUserComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCOMMENT())) ))
+    (( Order__m_setUserComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCOMMENT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setUserCancelComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCANCELCOMMENT())) ))
+    (( Order__m_setUserCancelComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCANCELCOMMENT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setStoreComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECOMMENT())) ))
+    (( Order__m_setStoreComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECOMMENT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setStoreCancelComments_1__hO(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECANCELCOMMENT())) ))
+    (( Order__m_setStoreCancelComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECANCELCOMMENT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -249,30 +249,30 @@ OrderHistory__m_setUserName_1__pS() {
     (( 0 )); return
 }
 functions -M OrderHistory__m_setUserName_1__pS 2 2
-OrderHistory__m_setDefaultShippingAddress_1__pO() {
+OrderHistory__m_setDefaultShippingAddress_1__pO__xStreetAddress() {
     local -i this=${1/#$jMIN/$jMINX} p_shippingAddress=${2/#$jMIN/$jMINX}
     local -i l_shippingAddress=0
     (( l_shippingAddress = p_shippingAddress ))
     (( OrderHistory__uset_shippingAddress(this, l_shippingAddress) ))
     (( 0 )); return
 }
-functions -M OrderHistory__m_setDefaultShippingAddress_1__pO 2 2
-OrderHistory__m_setBillingAddress_1__pO() {
+functions -M OrderHistory__m_setDefaultShippingAddress_1__pO__xStreetAddress 2 2
+OrderHistory__m_setBillingAddress_1__pO__xStreetAddress() {
     local -i this=${1/#$jMIN/$jMINX} p_billingAddress=${2/#$jMIN/$jMINX}
     local -i l_billingAddress=0
     (( l_billingAddress = p_billingAddress ))
     (( OrderHistory__uset_billingAddress(this, l_billingAddress) ))
     (( 0 )); return
 }
-functions -M OrderHistory__m_setBillingAddress_1__pO 2 2
-OrderHistory__m_setPaymentInfo_1__pO() {
+functions -M OrderHistory__m_setBillingAddress_1__pO__xStreetAddress 2 2
+OrderHistory__m_setPaymentInfo_1__pO__xPayment() {
     local -i this=${1/#$jMIN/$jMINX} p_payment=${2/#$jMIN/$jMINX}
     local -i l_payment=0
     (( l_payment = p_payment ))
     (( OrderHistory__uset_payment(this, l_payment) ))
     (( 0 )); return
 }
-functions -M OrderHistory__m_setPaymentInfo_1__pO 2 2
+functions -M OrderHistory__m_setPaymentInfo_1__pO__xPayment 2 2
 OrderHistory__m_setShipDate_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
@@ -313,38 +313,38 @@ OrderHistory__m_setStatus_1__pS() {
     (( 0 )); return
 }
 functions -M OrderHistory__m_setStatus_1__pS 2 2
-OrderHistory__m_setSubTotal_1__pO() {
+OrderHistory__m_setSubTotal_1__pO__xMoney() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
     (( OrderHistory__uset_subTotal(this, l_value) ))
     (( 0 )); return
 }
-functions -M OrderHistory__m_setSubTotal_1__pO 2 2
-OrderHistory__m_setShippingCost_1__pO() {
+functions -M OrderHistory__m_setSubTotal_1__pO__xMoney 2 2
+OrderHistory__m_setShippingCost_1__pO__xMoney() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
     (( OrderHistory__uset_shippingCost(this, l_value) ))
     (( 0 )); return
 }
-functions -M OrderHistory__m_setShippingCost_1__pO 2 2
-OrderHistory__m_setTaxes_1__pO() {
+functions -M OrderHistory__m_setShippingCost_1__pO__xMoney 2 2
+OrderHistory__m_setTaxes_1__pO__xMoney() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
     (( OrderHistory__uset_taxes(this, l_value) ))
     (( 0 )); return
 }
-functions -M OrderHistory__m_setTaxes_1__pO 2 2
-OrderHistory__m_setTotal_1__pO() {
+functions -M OrderHistory__m_setTaxes_1__pO__xMoney 2 2
+OrderHistory__m_setTotal_1__pO__xMoney() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
     (( OrderHistory__uset_total(this, l_value) ))
     (( 0 )); return
 }
-functions -M OrderHistory__m_setTotal_1__pO 2 2
+functions -M OrderHistory__m_setTotal_1__pO__xMoney 2 2
 OrderHistory__m_getUserName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( OrderHistory__uget_userName(this) )); return
@@ -490,9 +490,9 @@ OrderHistory__m_toHashMap_0() {
     (( 0 )); return
 }
 functions -M OrderHistory__m_toHashMap_0 1 1
-OrderHistory__m_toXmlNode_1__pO() {
+OrderHistory__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_keySet=0 l_keyArray=0 l_size=0 l_node=0 l_billingAddressNode=0 l_shippingAddressNode=0 l_i=0 jfirst_N77759=0 l_name=0 l_value=0
+    local -i l_document=0 l_hashMap=0 l_keySet=0 l_keyArray=0 l_size=0 l_node=0 l_billingAddressNode=0 l_shippingAddressNode=0 l_i=0 jfirst_N79057=0 l_name=0 l_value=0
     (( l_document = p_document ))
     (( l_hashMap = jm_toHashMap_0(this) ))
     if (( (jexc != 0) )); then
@@ -511,7 +511,7 @@ OrderHistory__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, Order__m_toXmlNode_1__hO(this, l_document)) ))
+    (( jm_appendChild_1__hU(l_node, Order__m_toXmlNode_1__hO__xDocument(this, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -519,7 +519,7 @@ OrderHistory__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_billingAddressNode, jm_toXmlNode_1__hO(OrderHistory__uget_billingAddress(this), l_document)) ))
+    (( jm_appendChild_1__hU(l_billingAddressNode, jm_toXmlNode_1__hO__xDocument(OrderHistory__uget_billingAddress(this), l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -527,29 +527,29 @@ OrderHistory__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO(OrderHistory__uget_shippingAddress(this), l_document)) ))
+    (( jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO__xDocument(OrderHistory__uget_shippingAddress(this), l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_node, l_billingAddressNode) ))
+    (( jm_appendChild_1__hO__xNode(l_node, l_billingAddressNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_node, l_shippingAddressNode) ))
+    (( jm_appendChild_1__hO__xNode(l_node, l_shippingAddressNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(OrderHistory__uget_payment(this), l_document)) ))
+    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(OrderHistory__uget_payment(this), l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N77759 = 1 ))
+    (( jfirst_N79057 = 1 ))
     while true; do
-        if (( (!jfirst_N77759) )); then
+        if (( (!jfirst_N79057) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N77759 = 0 ))
+        (( jfirst_N79057 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -565,7 +565,7 @@ OrderHistory__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value)) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -576,7 +576,7 @@ OrderHistory__m_toXmlNode_1__pO() {
     (( l_node )); return
     (( 0 )); return
 }
-functions -M OrderHistory__m_toXmlNode_1__pO 2 2
+functions -M OrderHistory__m_toXmlNode_1__pO__xDocument 2 2
 OrderHistory__m_getPaymentMethod_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Order__m_getPaymentMethod_0(this) )); return

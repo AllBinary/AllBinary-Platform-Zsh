@@ -84,19 +84,19 @@ UpKeyEventHandlerBase__new_0() {
     (( this )); return
 }
 functions -M UpKeyEventHandlerBase__new_0 0 0
-UpKeyEventHandlerBase__m_addListener_1__pO() {
+UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_playerGameInput=${2/#$jMIN/$jMINX}
     local -i l_playerGameInput=0
     (( l_playerGameInput = p_playerGameInput ))
-    if (( jt(jnot(jm_contains_1__hO(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput))) )); then
-        (( jm_add_1__hO(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput) ))
+    if (( jt(jnot(jm_contains_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput))) )); then
+        (( jm_add_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M UpKeyEventHandlerBase__m_addListener_1__pO 2 2
+functions -M UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput 2 2
 UpKeyEventHandlerBase__m_removeAllListeners_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_clear_0(UpKeyEventHandlerBase__uget_list(this)) ))
@@ -110,37 +110,37 @@ UpKeyEventHandlerBase__m_removeAllListeners_0() {
     (( 0 )); return
 }
 functions -M UpKeyEventHandlerBase__m_removeAllListeners_0 1 1
-UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO() {
+UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
+    (( jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface) ))
+    (( BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO 2 2
-UpKeyEventHandlerBase__m_removeListener_1__pO() {
+functions -M UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface 2 2
+UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
+    (( jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface) ))
+    (( BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M UpKeyEventHandlerBase__m_removeListener_1__pO 2 2
-UpKeyEventHandlerBase__m_fireEventForInteger_1__pO() {
+functions -M UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface 2 2
+UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_index=0 jfirst_N68218=0 l_playerGameInput=0 l_e=0 l_eventListenerInterface=0
     (( l_eventObject = p_eventObject ))
@@ -156,7 +156,7 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_onUpKeyEvent_1__hO(l_playerGameInput, l_eventObject) ))
+            (( jm_onUpKeyEvent_1__hO__xInteger(l_playerGameInput, l_eventObject) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -165,7 +165,7 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -185,7 +185,7 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_processForInteger_2__hOO(this, l_eventObject, l_eventListenerInterface) ))
+            (( jm_processForInteger_2__hOO__xInteger_EventListenerInterface(this, l_eventObject, l_eventListenerInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -194,7 +194,7 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -209,20 +209,20 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M UpKeyEventHandlerBase__m_fireEventForInteger_1__pO 2 2
-UpKeyEventHandlerBase__m_processForInteger_2__pOO() {
+functions -M UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger 2 2
+UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX} p_eventListenerInterface=${3/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_eventListenerInterface=0 l_upKeyEventListenerInterface=0
     (( l_eventObject = p_eventObject ))
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( l_upKeyEventListenerInterface = l_eventListenerInterface ))
-    (( jm_onUpKeyEvent_1__hO(l_upKeyEventListenerInterface, l_eventObject) ))
+    (( jm_onUpKeyEvent_1__hO__xInteger(l_upKeyEventListenerInterface, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M UpKeyEventHandlerBase__m_processForInteger_2__pOO 3 3
+functions -M UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface 3 3
 UpKeyEventHandlerBase__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0 l_index=0 jfirst_N69328=0 l_eventListenerInterface=0 l_e=0
@@ -270,7 +270,7 @@ UpKeyEventHandlerBase__m_toString_0() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_TOSTRING(UpKeyEventHandlerBase__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_TOSTRING(UpKeyEventHandlerBase__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi

@@ -55,13 +55,13 @@ ABRunnable__new_0() {
     (( this )); return
 }
 functions -M ABRunnable__new_0 0 0
-ABRunnable__m_setThread_1__pO() {
+ABRunnable__m_setThread_1__pO__xThread() {
     local -i this=${1/#$jMIN/$jMINX} p_thread=${2/#$jMIN/$jMINX}
     local -i l_thread=0
     (( l_thread = p_thread ))
     (( 0 )); return
 }
-functions -M ABRunnable__m_setThread_1__pO 2 2
+functions -M ABRunnable__m_setThread_1__pO__xThread 2 2
 ABRunnable__m_isRunning_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ABRunnable__uget_running(this) )); return

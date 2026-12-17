@@ -50,11 +50,11 @@ DemoSetup__new_0() {
     (( this )); return
 }
 functions -M DemoSetup__new_0 0 0
-DemoSetup__m_init_1__pO() {
+DemoSetup__m_init_1__pO__xGameMidlet() {
     local -i this=${1/#$jMIN/$jMINX} p_gameMidlet=${2/#$jMIN/$jMINX}
     local -i l_gameMidlet=0
     (( l_gameMidlet = p_gameMidlet ))
     (( 0 )); return
 }
-functions -M DemoSetup__m_init_1__pO 2 2
+functions -M DemoSetup__m_init_1__pO__xGameMidlet 2 2
 

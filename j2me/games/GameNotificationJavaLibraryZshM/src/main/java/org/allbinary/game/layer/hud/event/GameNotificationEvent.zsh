@@ -57,7 +57,7 @@ GameNotificationEvent__init_5() {
         (( 0 )); return
     fi
     (( GameNotificationEvent__uset_seconds(this, l_seconds) ))
-    (( jm_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,12 +109,12 @@ GameNotificationEvent__m_setString_1__pS() {
     (( 0 )); return
 }
 functions -M GameNotificationEvent__m_setString_1__pS 2 2
-GameNotificationEvent__m_setBasicColorP_1__pO() {
+GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
     (( GameNotificationEvent__uset_basicColor(this, l_basicColor) ))
     (( 0 )); return
 }
-functions -M GameNotificationEvent__m_setBasicColorP_1__pO 2 2
+functions -M GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor 2 2
 

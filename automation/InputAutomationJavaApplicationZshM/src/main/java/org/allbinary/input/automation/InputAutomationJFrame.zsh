@@ -76,11 +76,11 @@ InputAutomationJFrame__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7f2fcca1f9c83867)), jr_strOf(l_url)), this, jgetf_CONSTRUCTOR(InputAutomationJFrame__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7f2fcca1f9c83867)), jr_strOf(l_url)), this, jgetf_CONSTRUCTOR(InputAutomationJFrame__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( InputAutomationJFrame__uset_helpSet(this, jm_getHelpSet_1__hO(JavaHelpUtil__s_getInstance_0(), l_url)) ))
+    (( InputAutomationJFrame__uset_helpSet(this, jm_getHelpSet_1__hO__xURL(JavaHelpUtil__s_getInstance_0(), l_url)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -114,7 +114,7 @@ InputAutomationJFrame__new_0() {
     (( this )); return
 }
 functions -M InputAutomationJFrame__new_0 0 0
-InputAutomationJFrame__m_helpSetAdded_1__pO() {
+InputAutomationJFrame__m_helpSetAdded_1__pO__xHelpSetEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_helpSetEvent=${2/#$jMIN/$jMINX}
     local -i l_helpSetEvent=0
     (( l_helpSetEvent = p_helpSetEvent ))
@@ -124,8 +124,8 @@ InputAutomationJFrame__m_helpSetAdded_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_helpSetAdded_1__pO 2 2
-InputAutomationJFrame__m_helpSetRemoved_1__pO() {
+functions -M InputAutomationJFrame__m_helpSetAdded_1__pO__xHelpSetEvent 2 2
+InputAutomationJFrame__m_helpSetRemoved_1__pO__xHelpSetEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_helpSetEvent=${2/#$jMIN/$jMINX}
     local -i l_helpSetEvent=0
     (( l_helpSetEvent = p_helpSetEvent ))
@@ -135,7 +135,7 @@ InputAutomationJFrame__m_helpSetRemoved_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_helpSetRemoved_1__pO 2 2
+functions -M InputAutomationJFrame__m_helpSetRemoved_1__pO__xHelpSetEvent 2 2
 InputAutomationJFrame__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_inputAutomationConfigurationFactory=0 l_inputAutomationModuleConfigurationList=0
@@ -257,7 +257,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), Dimension__new_2(200, 100)) ))
+    (( jm_setMinimumSize_1__hO__xDimension(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), Dimension__new_2(200, 100)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -269,15 +269,15 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(jm_getContentPane_0(InputAutomationJFrame__uget_noModuleSelectedJDialog(this)), l_noModuleSelectedJDialogLayout) ))
+    (( jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(InputAutomationJFrame__uget_noModuleSelectedJDialog(this)), l_noModuleSelectedJDialogLayout) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHorizontalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout)), InputAutomationJFrame__uget_noModuleSelectedJLabel(this)), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()))) ))
+    (( jm_setHorizontalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI__x0_short(jm_addComponent_1__hO__xJLabel(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout)), InputAutomationJFrame__uget_noModuleSelectedJLabel(this)), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVerticalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addComponent_5__hOUUII(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_noModuleSelectedJLabel(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 48, Short__sget_MAX_VALUE())) ))
+    (( jm_setVerticalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addComponent_5__hOUUII__xJLabel_0_0_int_short(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_noModuleSelectedJLabel(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 48, Short__sget_MAX_VALUE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -285,7 +285,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMinimumSize_1__hO(this, Dimension__new_2(325, 215)) ))
+    (( jm_setMinimumSize_1__hO__xDimension(this, Dimension__new_2(325, 215)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -293,23 +293,23 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( InputAutomationJFrame__u_addWindowFocusListener_1__hO(this, InputAutomationJFrame_1__new_1(this)) ))
+    (( InputAutomationJFrame__u_addWindowFocusListener_1__hO__xWindowFocusListener(this, InputAutomationJFrame_1__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( InputAutomationJFrame__u_addFocusListener_1__hO(this, InputAutomationJFrame_2__new_1(this)) ))
+    (( InputAutomationJFrame__u_addFocusListener_1__hO__xFocusAdapter(this, InputAutomationJFrame_2__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), Dimension__new_2(320, 200)) ))
+    (( jm_setMinimumSize_1__hO__xDimension(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), Dimension__new_2(320, 200)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJList(this), Dimension__new_2(200, 0)) ))
+    (( jm_setMinimumSize_1__hO__xDimension(InputAutomationJFrame__uget_inputAutomationModuleJList(this), Dimension__new_2(200, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListSelectionListener_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJList(this), InputAutomationJFrame_3__new_1(this)) ))
+    (( jm_addListSelectionListener_1__hO__xListSelectionListener(InputAutomationJFrame__uget_inputAutomationModuleJList(this), InputAutomationJFrame_3__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -321,19 +321,19 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJPanel(this), l_inputAutomationModuleJPanelLayout) ))
+    (( jm_setLayout_1__hO__xGroupLayout(InputAutomationJFrame__uget_inputAutomationModuleJPanel(this), l_inputAutomationModuleJPanelLayout) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHorizontalGroup_1__hU(l_inputAutomationModuleJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_inputAutomationModuleJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_inputAutomationModuleJPanelLayout), InputAutomationJFrame__uget_jScrollPane1(this), GroupLayout__sget_PREFERRED_SIZE(), 199, GroupLayout__sget_PREFERRED_SIZE()), 367, Short__sget_MAX_VALUE()))) ))
+    (( jm_setHorizontalGroup_1__hU(l_inputAutomationModuleJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_inputAutomationModuleJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_4__hOUIU__xJScrollPane_0_int_0(jm_createSequentialGroup_0(l_inputAutomationModuleJPanelLayout), InputAutomationJFrame__uget_jScrollPane1(this), GroupLayout__sget_PREFERRED_SIZE(), 199, GroupLayout__sget_PREFERRED_SIZE()), 367, Short__sget_MAX_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVerticalGroup_1__hU(l_inputAutomationModuleJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_inputAutomationModuleJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_inputAutomationModuleJPanelLayout), InputAutomationJFrame__uget_jScrollPane1(this), GroupLayout__sget_PREFERRED_SIZE(), 330, GroupLayout__sget_PREFERRED_SIZE()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()))) ))
+    (( jm_setVerticalGroup_1__hU(l_inputAutomationModuleJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_inputAutomationModuleJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI__x0_short(jm_addComponent_4__hOUIU__xJScrollPane_0_int_0(jm_createSequentialGroup_0(l_inputAutomationModuleJPanelLayout), InputAutomationJFrame__uget_jScrollPane1(this), GroupLayout__sget_PREFERRED_SIZE(), 330, GroupLayout__sget_PREFERRED_SIZE()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addTab_2__hSO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_str(jr_lit(jls_5a2c5f634d1becac)), InputAutomationJFrame__uget_inputAutomationModuleJPanel(this)) ))
+    (( jm_addTab_2__hSO__xString_JPanel(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_str(jr_lit(jls_5a2c5f634d1becac)), InputAutomationJFrame__uget_inputAutomationModuleJPanel(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -341,7 +341,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this), l_automationModuleConfigurationJPanelLayout) ))
+    (( jm_setLayout_1__hO__xGroupLayout(InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this), l_automationModuleConfigurationJPanelLayout) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -353,7 +353,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addTab_2__hSO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_str(jr_lit(jls_2fa2f8fae260cfef)), InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this)) ))
+    (( jm_addTab_2__hSO__xString_JPanel(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_str(jr_lit(jls_2fa2f8fae260cfef)), InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -369,7 +369,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(InputAutomationJFrame__uget_startJMenuItem(this), InputAutomationJFrame_4__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_startJMenuItem(this), InputAutomationJFrame_4__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -381,7 +381,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(InputAutomationJFrame__uget_stopJMenuItem(this), InputAutomationJFrame_5__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_stopJMenuItem(this), InputAutomationJFrame_5__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -397,7 +397,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(InputAutomationJFrame__uget_optionsJMenu(this), InputAutomationJFrame_6__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_optionsJMenu(this), InputAutomationJFrame_6__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -413,7 +413,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this), InputAutomationJFrame_7__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this), InputAutomationJFrame_7__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -433,7 +433,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(InputAutomationJFrame__uget_helpJMenuItem(this), InputAutomationJFrame_8__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_helpJMenuItem(this), InputAutomationJFrame_8__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -445,7 +445,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(InputAutomationJFrame__uget_updatesJMenuItem(this), InputAutomationJFrame_9__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_updatesJMenuItem(this), InputAutomationJFrame_9__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -457,7 +457,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(InputAutomationJFrame__uget_subscriptionJMenuItem(this), InputAutomationJFrame_10__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_subscriptionJMenuItem(this), InputAutomationJFrame_10__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -469,7 +469,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(InputAutomationJFrame__uget_modulesJMenuItem(this), InputAutomationJFrame_11__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_modulesJMenuItem(this), InputAutomationJFrame_11__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -481,7 +481,7 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(InputAutomationJFrame__uget_aboutJMenuItem(this), InputAutomationJFrame_12__new_1(this)) ))
+    (( jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_aboutJMenuItem(this), InputAutomationJFrame_12__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -501,15 +501,15 @@ InputAutomationJFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(InputAutomationJFrame__u_getContentPane_0(this), l_layout) ))
+    (( jm_setLayout_1__hO__xGroupLayout(InputAutomationJFrame__u_getContentPane_0(this), l_layout) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_5__hOUUII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 571, Short__sget_MAX_VALUE())) ))
+    (( jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_5__hOUUII__xJTabbedPane_0_0_int_short(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 571, Short__sget_MAX_VALUE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVerticalGroup_1__hU(l_layout, jm_addComponent_5__hOUUII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 359, Short__sget_MAX_VALUE())) ))
+    (( jm_setVerticalGroup_1__hU(l_layout, jm_addComponent_5__hOUUII__xJTabbedPane_0_0_int_short(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 359, Short__sget_MAX_VALUE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -520,7 +520,7 @@ InputAutomationJFrame__m_initComponents_0() {
     (( 0 )); return
 }
 functions -M InputAutomationJFrame__m_initComponents_0 1 1
-InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO() {
+InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_e=0
     (( l_evt = p_evt ))
@@ -534,7 +534,7 @@ InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f2d72b1ca1b584f7)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f2d72b1ca1b584f7)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -544,8 +544,8 @@ InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO 2 2
-InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO() {
+functions -M InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_e=0
     (( l_evt = p_evt ))
@@ -559,7 +559,7 @@ InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d0bbb5f6906e79fd)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d0bbb5f6906e79fd)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -569,8 +569,8 @@ InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO 2 2
-InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO() {
+functions -M InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_textJDialog=0
     (( l_evt = p_evt ))
@@ -588,8 +588,8 @@ InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO 2 2
-InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO() {
+functions -M InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_e=0
     (( l_evt = p_evt ))
@@ -603,7 +603,7 @@ InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e739e3eab1b5e8c2)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e739e3eab1b5e8c2)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -613,8 +613,8 @@ InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO 2 2
-InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO() {
+functions -M InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -624,38 +624,38 @@ InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO 2 2
-InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO() {
+functions -M InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO 2 2
-InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO() {
+functions -M InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO__xActionEvent 2 2
+InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO 2 2
-InputAutomationJFrame__m_formWindowLostFocus_1__pO() {
+functions -M InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO__xActionEvent 2 2
+InputAutomationJFrame__m_formWindowLostFocus_1__pO__xAwtWindowEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_fba6c37833226ffb)), this, jr_str(jr_lit(jls_215043494756e8a2))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_fba6c37833226ffb)), this, jr_str(jr_lit(jls_215043494756e8a2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_formWindowLostFocus_1__pO 2 2
-InputAutomationJFrame__m_formWindowGainedFocus_1__pO() {
+functions -M InputAutomationJFrame__m_formWindowLostFocus_1__pO__xAwtWindowEvent 2 2
+InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
     if (( jt(jm_isSelected_0(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this))) )); then
-        (( jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1c00679f284a0e68)), this, jr_str(jr_lit(jls_14e2dfbeb4b9bbb8))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1c00679f284a0e68)), this, jr_str(jr_lit(jls_14e2dfbeb4b9bbb8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -668,22 +668,22 @@ InputAutomationJFrame__m_formWindowGainedFocus_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_formWindowGainedFocus_1__pO 2 2
-InputAutomationJFrame__m_formFocusLost_1__pO() {
+functions -M InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent 2 2
+InputAutomationJFrame__m_formFocusLost_1__pO__xAwtFocusEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_formFocusLost_1__pO 2 2
-InputAutomationJFrame__m_formFocusGained_1__pO() {
+functions -M InputAutomationJFrame__m_formFocusLost_1__pO__xAwtFocusEvent 2 2
+InputAutomationJFrame__m_formFocusGained_1__pO__xAwtFocusEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_formFocusGained_1__pO 2 2
-InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO() {
+functions -M InputAutomationJFrame__m_formFocusGained_1__pO__xAwtFocusEvent 2 2
+InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO__xListSelectionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_gameAutomationRobotModuleNameString=0 l_layout=0 l_e=0
     (( l_evt = p_evt ))
@@ -717,12 +717,12 @@ InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_41904e33ca57a867)), l_gameAutomationRobotModuleNameString), jr_str(jr_lit(jls_3db2ae4ef79e2781))), this, jr_str(jr_lit(jls_358a856e4d33f9b0))) ))
+            (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_41904e33ca57a867)), l_gameAutomationRobotModuleNameString), jr_str(jr_lit(jls_3db2ae4ef79e2781))), this, jr_str(jr_lit(jls_358a856e4d33f9b0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_d9306a14e332ef9e)), this, jr_str(jr_lit(jls_358a856e4d33f9b0))) ))
+            (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_d9306a14e332ef9e)), this, jr_str(jr_lit(jls_358a856e4d33f9b0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -736,7 +736,7 @@ InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_358a856e4d33f9b0)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_358a856e4d33f9b0)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -746,8 +746,8 @@ InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO 2 2
-InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO() {
+functions -M InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO__xListSelectionEvent 2 2
+InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -768,13 +768,13 @@ InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO 2 2
-InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO() {
+functions -M InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO__xActionEvent 2 2
+InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        (( jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_aa7786ebfc537125))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_aa7786ebfc537125))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -797,7 +797,7 @@ InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO() {
                     break
                 fi
             else
-                (( jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_5d9457cc12189c20)), this, jr_str(jr_lit(jls_aa7786ebfc537125))) ))
+                (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_5d9457cc12189c20)), this, jr_str(jr_lit(jls_aa7786ebfc537125))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -811,7 +811,7 @@ InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO() {
                 fi
             fi
         else
-            (( jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_8a4baffe818afb0a)), this, jr_str(jr_lit(jls_aa7786ebfc537125))) ))
+            (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_8a4baffe818afb0a)), this, jr_str(jr_lit(jls_aa7786ebfc537125))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -829,7 +829,7 @@ InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_aa7786ebfc537125)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_aa7786ebfc537125)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -839,7 +839,7 @@ InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO 2 2
+functions -M InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO__xActionEvent 2 2
 InputAutomationJFrame__s_getInstance_0() {
     (( InputAutomationJFrame__clinit() ))
     (( InputAutomationJFrame__sget_INPUTAUTOMATION_JFRAME() )); return
@@ -872,7 +872,7 @@ InputAutomationJFrame__s_create_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( URLGLOBALS__s_init_1__hO(l_appUrlGlobals) ))
+    (( URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -880,7 +880,7 @@ InputAutomationJFrame__s_create_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( EventQueue__s_invokeLater_1__hO(InputAutomationJFrame_13__new_2(0, l_inputAutomationBundleActivatorListenerInterface)) ))
+    (( EventQueue__s_invokeLater_1__hO__xARunnable(InputAutomationJFrame_13__new_2(0, l_inputAutomationBundleActivatorListenerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -905,20 +905,20 @@ InputAutomationJFrame__m_getAutomationModuleConfigurationJPanel_0() {
     (( 0 )); return
 }
 functions -M InputAutomationJFrame__m_getAutomationModuleConfigurationJPanel_0 1 1
-InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO() {
+InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO__xJPanel() {
     local -i this=${1/#$jMIN/$jMINX} p_automationModuleConfigurationJPanel=${2/#$jMIN/$jMINX}
     local -i l_automationModuleConfigurationJPanel=0
     (( l_automationModuleConfigurationJPanel = p_automationModuleConfigurationJPanel ))
     (( InputAutomationJFrame__uset_automationModuleConfigurationJPanel(this, l_automationModuleConfigurationJPanel) ))
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO 2 2
-InputAutomationJFrame__m_onAdd_1__pO() {
+functions -M InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO__xJPanel 2 2
+InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationRobotChangeEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationRobotChangeEvent=${2/#$jMIN/$jMINX}
     local -i l_inputAutomationRobotChangeEvent=0 l_e=0
     (( l_inputAutomationRobotChangeEvent = p_inputAutomationRobotChangeEvent ))
     while true; do
-        (( jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0034690b1027c526))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0034690b1027c526))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -931,7 +931,7 @@ InputAutomationJFrame__m_onAdd_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0034690b1027c526)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0034690b1027c526)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -941,13 +941,13 @@ InputAutomationJFrame__m_onAdd_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_onAdd_1__pO 2 2
-InputAutomationJFrame__m_onRemove_1__pO() {
+functions -M InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationRobotChangeEvent 2 2
+InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationRobotChangeEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationRobotChangeEvent=${2/#$jMIN/$jMINX}
     local -i l_inputAutomationRobotChangeEvent=0 l_e=0
     (( l_inputAutomationRobotChangeEvent = p_inputAutomationRobotChangeEvent ))
     while true; do
-        (( jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_760f069f3d38bfcd))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_760f069f3d38bfcd))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -960,7 +960,7 @@ InputAutomationJFrame__m_onRemove_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_760f069f3d38bfcd)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_760f069f3d38bfcd)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -970,13 +970,13 @@ InputAutomationJFrame__m_onRemove_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_onRemove_1__pO 2 2
-InputAutomationJFrame__m_onAdd_1__pO() {
+functions -M InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationRobotChangeEvent 2 2
+InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationConfigurationModuleChangeEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationConfigurationChangeEvent=${2/#$jMIN/$jMINX}
     local -i l_inputAutomationConfigurationChangeEvent=0 l_e=0
     (( l_inputAutomationConfigurationChangeEvent = p_inputAutomationConfigurationChangeEvent ))
     while true; do
-        (( jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0034690b1027c526))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0034690b1027c526))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -993,7 +993,7 @@ InputAutomationJFrame__m_onAdd_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0034690b1027c526)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0034690b1027c526)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1003,13 +1003,13 @@ InputAutomationJFrame__m_onAdd_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_onAdd_1__pO 2 2
-InputAutomationJFrame__m_onRemove_1__pO() {
+functions -M InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationConfigurationModuleChangeEvent 2 2
+InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurationModuleChangeEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationConfigurationChangeEvent=${2/#$jMIN/$jMINX}
     local -i l_inputAutomationConfigurationChangeEvent=0 l_inputAutomationConfiguration=0 l_inputAutomationModuleConfigurationList=0 l_logUtil=0 l_commonStrings=0 l_inputAutomationModuleConfigurations=0 l_e=0
     (( l_inputAutomationConfigurationChangeEvent = p_inputAutomationConfigurationChangeEvent ))
     while true; do
-        (( jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_760f069f3d38bfcd))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_760f069f3d38bfcd))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1030,7 +1030,7 @@ InputAutomationJFrame__m_onRemove_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(l_logUtil, jr_concat(jr_str(jr_lit(jls_2c1029498604d001)), jr_strOf(l_inputAutomationModuleConfigurationList)), this, jgetf_INIT(l_commonStrings)) ))
+            (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jr_concat(jr_str(jr_lit(jls_2c1029498604d001)), jr_strOf(l_inputAutomationModuleConfigurationList)), this, jgetf_INIT(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1056,7 +1056,7 @@ InputAutomationJFrame__m_onRemove_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_760f069f3d38bfcd)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_760f069f3d38bfcd)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1066,7 +1066,7 @@ InputAutomationJFrame__m_onRemove_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame__m_onRemove_1__pO 2 2
+functions -M InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurationModuleChangeEvent 2 2
 # jclass InputAutomationJFrame_1 extends WindowFocusListener
 # jfield InputAutomationJFrame_1 jouter
 # jouter InputAutomationJFrame_1 InputAutomationJFrame
@@ -1095,28 +1095,28 @@ InputAutomationJFrame_1__new_1() {
     (( this )); return
 }
 functions -M InputAutomationJFrame_1__new_1 1 1
-InputAutomationJFrame_1__m_windowGainedFocus_1__pO() {
+InputAutomationJFrame_1__m_windowGainedFocus_1__pO__xAwtWindowEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_1__m_windowGainedFocus_1__pO 2 2
-InputAutomationJFrame_1__m_windowLostFocus_1__pO() {
+functions -M InputAutomationJFrame_1__m_windowGainedFocus_1__pO__xAwtWindowEvent 2 2
+InputAutomationJFrame_1__m_windowLostFocus_1__pO__xAwtWindowEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_1__u_formWindowLostFocus_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_1__u_formWindowLostFocus_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_1__m_windowLostFocus_1__pO 2 2
+functions -M InputAutomationJFrame_1__m_windowLostFocus_1__pO__xAwtWindowEvent 2 2
 # jclass InputAutomationJFrame_2 extends FocusAdapter
 # jfield InputAutomationJFrame_2 jouter
 # jouter InputAutomationJFrame_2 InputAutomationJFrame
@@ -1145,28 +1145,28 @@ InputAutomationJFrame_2__new_1() {
     (( this )); return
 }
 functions -M InputAutomationJFrame_2__new_1 1 1
-InputAutomationJFrame_2__m_focusGained_1__pO() {
+InputAutomationJFrame_2__m_focusGained_1__pO__xAwtFocusEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_2__u_formFocusGained_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_2__u_formFocusGained_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_2__m_focusGained_1__pO 2 2
-InputAutomationJFrame_2__m_focusLost_1__pO() {
+functions -M InputAutomationJFrame_2__m_focusGained_1__pO__xAwtFocusEvent 2 2
+InputAutomationJFrame_2__m_focusLost_1__pO__xAwtFocusEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_2__u_formFocusLost_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_2__u_formFocusLost_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_2__m_focusLost_1__pO 2 2
+functions -M InputAutomationJFrame_2__m_focusLost_1__pO__xAwtFocusEvent 2 2
 # jclass InputAutomationJFrame_3 extends ListSelectionListener
 # jfield InputAutomationJFrame_3 jouter
 # jouter InputAutomationJFrame_3 InputAutomationJFrame
@@ -1195,17 +1195,17 @@ InputAutomationJFrame_3__new_1() {
     (( this )); return
 }
 functions -M InputAutomationJFrame_3__new_1 1 1
-InputAutomationJFrame_3__m_valueChanged_1__pO() {
+InputAutomationJFrame_3__m_valueChanged_1__pO__xListSelectionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_3__m_valueChanged_1__pO 2 2
+functions -M InputAutomationJFrame_3__m_valueChanged_1__pO__xListSelectionEvent 2 2
 # jclass InputAutomationJFrame_4 extends ActionListener
 # jfield InputAutomationJFrame_4 jouter
 # jouter InputAutomationJFrame_4 InputAutomationJFrame
@@ -1234,17 +1234,17 @@ InputAutomationJFrame_4__new_1() {
     (( this )); return
 }
 functions -M InputAutomationJFrame_4__new_1 1 1
-InputAutomationJFrame_4__m_actionPerformed_1__pO() {
+InputAutomationJFrame_4__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_4__m_actionPerformed_1__pO 2 2
+functions -M InputAutomationJFrame_4__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass InputAutomationJFrame_5 extends ActionListener
 # jfield InputAutomationJFrame_5 jouter
 # jouter InputAutomationJFrame_5 InputAutomationJFrame
@@ -1273,17 +1273,17 @@ InputAutomationJFrame_5__new_1() {
     (( this )); return
 }
 functions -M InputAutomationJFrame_5__new_1 1 1
-InputAutomationJFrame_5__m_actionPerformed_1__pO() {
+InputAutomationJFrame_5__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_5__m_actionPerformed_1__pO 2 2
+functions -M InputAutomationJFrame_5__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass InputAutomationJFrame_6 extends ActionListener
 # jfield InputAutomationJFrame_6 jouter
 # jouter InputAutomationJFrame_6 InputAutomationJFrame
@@ -1312,17 +1312,17 @@ InputAutomationJFrame_6__new_1() {
     (( this )); return
 }
 functions -M InputAutomationJFrame_6__new_1 1 1
-InputAutomationJFrame_6__m_actionPerformed_1__pO() {
+InputAutomationJFrame_6__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_6__m_actionPerformed_1__pO 2 2
+functions -M InputAutomationJFrame_6__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass InputAutomationJFrame_7 extends ActionListener
 # jfield InputAutomationJFrame_7 jouter
 # jouter InputAutomationJFrame_7 InputAutomationJFrame
@@ -1351,17 +1351,17 @@ InputAutomationJFrame_7__new_1() {
     (( this )); return
 }
 functions -M InputAutomationJFrame_7__new_1 1 1
-InputAutomationJFrame_7__m_actionPerformed_1__pO() {
+InputAutomationJFrame_7__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_7__m_actionPerformed_1__pO 2 2
+functions -M InputAutomationJFrame_7__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass InputAutomationJFrame_8 extends ActionListener
 # jfield InputAutomationJFrame_8 jouter
 # jouter InputAutomationJFrame_8 InputAutomationJFrame
@@ -1390,17 +1390,17 @@ InputAutomationJFrame_8__new_1() {
     (( this )); return
 }
 functions -M InputAutomationJFrame_8__new_1 1 1
-InputAutomationJFrame_8__m_actionPerformed_1__pO() {
+InputAutomationJFrame_8__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_8__m_actionPerformed_1__pO 2 2
+functions -M InputAutomationJFrame_8__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass InputAutomationJFrame_9 extends ActionListener
 # jfield InputAutomationJFrame_9 jouter
 # jouter InputAutomationJFrame_9 InputAutomationJFrame
@@ -1429,17 +1429,17 @@ InputAutomationJFrame_9__new_1() {
     (( this )); return
 }
 functions -M InputAutomationJFrame_9__new_1 1 1
-InputAutomationJFrame_9__m_actionPerformed_1__pO() {
+InputAutomationJFrame_9__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_9__m_actionPerformed_1__pO 2 2
+functions -M InputAutomationJFrame_9__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass InputAutomationJFrame_10 extends ActionListener
 # jfield InputAutomationJFrame_10 jouter
 # jouter InputAutomationJFrame_10 InputAutomationJFrame
@@ -1468,17 +1468,17 @@ InputAutomationJFrame_10__new_1() {
     (( this )); return
 }
 functions -M InputAutomationJFrame_10__new_1 1 1
-InputAutomationJFrame_10__m_actionPerformed_1__pO() {
+InputAutomationJFrame_10__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_10__m_actionPerformed_1__pO 2 2
+functions -M InputAutomationJFrame_10__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass InputAutomationJFrame_11 extends ActionListener
 # jfield InputAutomationJFrame_11 jouter
 # jouter InputAutomationJFrame_11 InputAutomationJFrame
@@ -1507,17 +1507,17 @@ InputAutomationJFrame_11__new_1() {
     (( this )); return
 }
 functions -M InputAutomationJFrame_11__new_1 1 1
-InputAutomationJFrame_11__m_actionPerformed_1__pO() {
+InputAutomationJFrame_11__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_11__m_actionPerformed_1__pO 2 2
+functions -M InputAutomationJFrame_11__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass InputAutomationJFrame_12 extends ActionListener
 # jfield InputAutomationJFrame_12 jouter
 # jouter InputAutomationJFrame_12 InputAutomationJFrame
@@ -1546,17 +1546,17 @@ InputAutomationJFrame_12__new_1() {
     (( this )); return
 }
 functions -M InputAutomationJFrame_12__new_1 1 1
-InputAutomationJFrame_12__m_actionPerformed_1__pO() {
+InputAutomationJFrame_12__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU(this, l_evt) ))
+    (( InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InputAutomationJFrame_12__m_actionPerformed_1__pO 2 2
+functions -M InputAutomationJFrame_12__m_actionPerformed_1__pO__xActionEvent 2 2
 # jclass InputAutomationJFrame_13 extends ARunnable
 # jfield InputAutomationJFrame_13 jouter c_inputAutomationBundleActivatorListenerInterface
 # jouter InputAutomationJFrame_13 InputAutomationJFrame
@@ -1598,7 +1598,7 @@ InputAutomationJFrame_13__m_run_0() {
         (( 0 )); return
     fi
     while true; do
-        (( jm_putF_3__hSOS(l_logUtil, jr_str(jr_lit(jls_16cf09a265d02847)), this, jgetf_RUN(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jr_str(jr_lit(jls_16cf09a265d02847)), this, jgetf_RUN(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1629,7 +1629,7 @@ InputAutomationJFrame_13__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

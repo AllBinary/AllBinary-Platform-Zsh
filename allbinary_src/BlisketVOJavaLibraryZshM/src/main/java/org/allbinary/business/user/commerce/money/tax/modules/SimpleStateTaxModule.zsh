@@ -72,9 +72,9 @@ SimpleStateTaxModule__new_0() {
     (( this )); return
 }
 functions -M SimpleStateTaxModule__new_0 0 0
-SimpleStateTaxModule__m_getTaxRate_2__pOO() {
+SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_streetAddress=${2/#$jMIN/$jMINX} p_storeFrontInterface=${3/#$jMIN/$jMINX}
-    local -i l_streetAddress=0 l_storeFrontInterface=0 l_fileAbPath=0 l_data=0 l_state=0 l_country=0 l_nodeList=0 l_index=0 jfirst_N72908=0 l_node=0 l_taxNodeChildren=0 l_streetAddressNode=0 l_taxableStreetAddress=0 l_stringValidationUtil=0 l_rateNode=0 l_taxRate=0 l_taxRateFloat=0
+    local -i l_streetAddress=0 l_storeFrontInterface=0 l_fileAbPath=0 l_data=0 l_state=0 l_country=0 l_nodeList=0 l_index=0 jfirst_N74036=0 l_node=0 l_taxNodeChildren=0 l_streetAddressNode=0 l_taxableStreetAddress=0 l_stringValidationUtil=0 l_rateNode=0 l_taxRate=0 l_taxRateFloat=0
     (( l_streetAddress = p_streetAddress ))
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( SimpleStateTaxModule__uset_streetAddress(this, l_streetAddress) ))
@@ -83,7 +83,7 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_data = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath) ))
+    (( l_data = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,7 +92,7 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(SimpleStateTaxModule__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b32f0a5dab8f8032)), XmlDocumentHelper__s_toString_1__hO(SimpleStateTaxModule__uget_document(this))), this, jr_str(jr_lit(jls_4e06f77262537841))) ))
+        (( jm_putF_3__hSOS__xString_0_String(SimpleStateTaxModule__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b32f0a5dab8f8032)), XmlDocumentHelper__s_toString_1__hO(SimpleStateTaxModule__uget_document(this))), this, jr_str(jr_lit(jls_4e06f77262537841))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -114,12 +114,12 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72908 = 1 ))
+    (( jfirst_N74036 = 1 ))
     while true; do
-        if (( (!jfirst_N72908) )); then
+        if (( (!jfirst_N74036) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72908 = 0 ))
+        (( jfirst_N74036 = 0 ))
         if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
             break
         fi
@@ -131,7 +131,7 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_streetAddressNode = DomSearchHelper__s_getNode_2__hSO(StreetAddressData__sget_NAME(), l_taxNodeChildren) ))
+        (( l_streetAddressNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_NAME(), l_taxNodeChildren) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -145,11 +145,11 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO() {
         fi
         if (( jt(jb((jt(jb((jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_country))) && jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress))))))) && jt(jb((jm_compareTo_1__hS(l_country, jm_getCountry_0(l_taxableStreetAddress)) == 0)))))) )); then
             if (( jt(jb((jt(jb((jt(jb((l_state != 0))) && jt(jb((jm_getState_0(l_taxableStreetAddress) != 0)))))) && jt(jb((jm_compareTo_1__hS(l_state, jm_getState_0(l_taxableStreetAddress)) == 0)))))) )); then
-                (( l_rateNode = DomSearchHelper__s_getNode_2__hSO(TaxData__sget_RATE(), l_taxNodeChildren) ))
+                (( l_rateNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(TaxData__sget_RATE(), l_taxNodeChildren) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_taxRate = DomNodeHelper__s_getTextNodeValue_1__hO(l_rateNode) ))
+                (( l_taxRate = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_rateNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -167,10 +167,10 @@ SimpleStateTaxModule__m_getTaxRate_2__pOO() {
     (( Float__new_1(0) )); return
     (( 0 )); return
 }
-functions -M SimpleStateTaxModule__m_getTaxRate_2__pOO 3 3
-SimpleStateTaxModule__m_isValid_2__pOO() {
+functions -M SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface 3 3
+SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_streetAddress=${2/#$jMIN/$jMINX} p_storeFrontInterface=${3/#$jMIN/$jMINX}
-    local -i l_streetAddress=0 l_storeFrontInterface=0 l_fileAbPath=0 l_data=0 l_country=0 l_rootNode=0 l_nodeList=0 l_index=0 jfirst_N74525=0 l_node=0 l_taxNodeChildren=0 l_streetAddressNode=0 l_stringBuffer=0 l_taxableStreetAddress=0 l_stringValidationUtil=0 l_state=0 l_e=0
+    local -i l_streetAddress=0 l_storeFrontInterface=0 l_fileAbPath=0 l_data=0 l_country=0 l_rootNode=0 l_nodeList=0 l_index=0 jfirst_N75653=0 l_node=0 l_taxNodeChildren=0 l_streetAddressNode=0 l_stringBuffer=0 l_taxableStreetAddress=0 l_stringValidationUtil=0 l_state=0 l_e=0
     (( l_streetAddress = p_streetAddress ))
     (( l_storeFrontInterface = p_storeFrontInterface ))
     while true; do
@@ -180,7 +180,7 @@ SimpleStateTaxModule__m_isValid_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_data = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath) ))
+        (( l_data = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -189,7 +189,7 @@ SimpleStateTaxModule__m_isValid_2__pOO() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(SimpleStateTaxModule__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b32f0a5dab8f8032)), XmlDocumentHelper__s_toString_1__hO(SimpleStateTaxModule__uget_document(this))), this, jgetf_IS_VALID(SimpleStateTaxModule__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(SimpleStateTaxModule__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b32f0a5dab8f8032)), XmlDocumentHelper__s_toString_1__hO(SimpleStateTaxModule__uget_document(this))), this, jgetf_IS_VALID(SimpleStateTaxModule__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -207,12 +207,12 @@ SimpleStateTaxModule__m_isValid_2__pOO() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N74525 = 1 ))
+        (( jfirst_N75653 = 1 ))
         while true; do
-            if (( (!jfirst_N74525) )); then
+            if (( (!jfirst_N75653) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N74525 = 0 ))
+            (( jfirst_N75653 = 0 ))
             if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
                 break
             fi
@@ -224,7 +224,7 @@ SimpleStateTaxModule__m_isValid_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_streetAddressNode = DomSearchHelper__s_getNode_2__hSO(StreetAddressData__sget_NAME(), l_taxNodeChildren) ))
+            (( l_streetAddressNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_NAME(), l_taxNodeChildren) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -257,7 +257,7 @@ SimpleStateTaxModule__m_isValid_2__pOO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS(SimpleStateTaxModule__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(SimpleStateTaxModule__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_0_String(SimpleStateTaxModule__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(SimpleStateTaxModule__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -293,7 +293,7 @@ SimpleStateTaxModule__m_isValid_2__pOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(SimpleStateTaxModule__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(SimpleStateTaxModule__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(SimpleStateTaxModule__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(SimpleStateTaxModule__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -305,7 +305,7 @@ SimpleStateTaxModule__m_isValid_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M SimpleStateTaxModule__m_isValid_2__pOO 3 3
+functions -M SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_b87be7612548fa86=(47 103 101 110 101 114 105 99 47 116 97 120 101 115 47)
 typeset -ga jls_2a782f5316e943f3=(115 116 97 116 101 84 97 120 97 116 105 111 110 46 120 109 108)

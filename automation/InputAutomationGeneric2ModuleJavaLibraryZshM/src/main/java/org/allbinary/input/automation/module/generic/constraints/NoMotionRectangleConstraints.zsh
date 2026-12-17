@@ -37,7 +37,7 @@ NoMotionRectangleConstraints__init_0() {
         (( 0 )); return
     fi
     (( NoMotionRectangleConstraints__initFields(this) ))
-    (( jm_setMinDimension_1__hO(this, Dimension__new_2(0, 0)) ))
+    (( jm_setMinDimension_1__hO__xDimension(this, Dimension__new_2(0, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -45,7 +45,7 @@ NoMotionRectangleConstraints__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMaxDimension_1__hO(this, Dimension__new_2(Integer__sget_MAX_VALUE(), Integer__sget_MAX_VALUE())) ))
+    (( jm_setMaxDimension_1__hO__xDimension(this, Dimension__new_2(Integer__sget_MAX_VALUE(), Integer__sget_MAX_VALUE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -67,7 +67,7 @@ NoMotionRectangleConstraints__new_0() {
     (( this )); return
 }
 functions -M NoMotionRectangleConstraints__new_0 0 0
-NoMotionRectangleConstraints__m_isValid_3__pOOO() {
+NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX} p_bufferedImage=${3/#$jMIN/$jMINX} p_rectangle=${4/#$jMIN/$jMINX}
     local -i l_frame=0 l_bufferedImage=0 l_rectangle=0
     (( l_frame = p_frame ))
@@ -76,5 +76,5 @@ NoMotionRectangleConstraints__m_isValid_3__pOOO() {
     (( 1 )); return
     (( 0 )); return
 }
-functions -M NoMotionRectangleConstraints__m_isValid_3__pOOO 4 4
+functions -M NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle 4 4
 

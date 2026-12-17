@@ -75,7 +75,7 @@ HashtableUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M HashtableUtil__s_getInstance_0 0 0
-HashtableUtil__m_putAll_2__pOO() {
+HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_fromHashtable=${2/#$jMIN/$jMINX} p_hashtable=${3/#$jMIN/$jMINX}
     local -i l_fromHashtable=0 l_hashtable=0 l_enumeration=0 l_keyCanBeNull=0 l_valueCanBeNull=0
     (( l_fromHashtable = p_fromHashtable ))
@@ -86,19 +86,19 @@ HashtableUtil__m_putAll_2__pOO() {
     fi
     (( l_keyCanBeNull = 0 ))
     (( l_valueCanBeNull = 0 ))
-    while (( jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) )); do
-        (( l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration) ))
+    while (( jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) )); do
+        (( l_keyCanBeNull = jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull) ))
+        (( l_valueCanBeNull = jm_get_1__hO__xAny(l_hashtable, l_keyCanBeNull) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_valueCanBeNull == 0))) )); then
             :
         else
-            (( jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull) ))
+            (( jm_put_2__hOO__xAny_Any(l_hashtable, l_keyCanBeNull, l_valueCanBeNull) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -109,8 +109,8 @@ HashtableUtil__m_putAll_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M HashtableUtil__m_putAll_2__pOO 3 3
-HashtableUtil__m_getKeysAsArray_1__pO() {
+functions -M HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable 3 3
+HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_objectArray=0 l_index=0 l_enumeration=0
     (( l_hashtable = p_hashtable ))
@@ -123,8 +123,8 @@ HashtableUtil__m_getKeysAsArray_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    while (( jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) )); do
-        (( jr_aset(l_objectArray, ((l_index = ((((l_index + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_index - 1), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) ))
+    while (( jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) )); do
+        (( jr_aset(l_objectArray, ((l_index = ((((l_index + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_index - 1), jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -135,8 +135,8 @@ HashtableUtil__m_getKeysAsArray_1__pO() {
     (( l_objectArray )); return
     (( 0 )); return
 }
-functions -M HashtableUtil__m_getKeysAsArray_1__pO 2 2
-HashtableUtil__m_getKeysAsList_1__pO() {
+functions -M HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable 2 2
+HashtableUtil__m_getKeysAsList_1__pO__xABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_list=0 l_enumeration=0
     (( l_hashtable = p_hashtable ))
@@ -148,8 +148,8 @@ HashtableUtil__m_getKeysAsList_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    while (( jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) )); do
-        (( jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) ))
+    while (( jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) )); do
+        (( jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -160,5 +160,5 @@ HashtableUtil__m_getKeysAsList_1__pO() {
     (( l_list )); return
     (( 0 )); return
 }
-functions -M HashtableUtil__m_getKeysAsList_1__pO 2 2
+functions -M HashtableUtil__m_getKeysAsList_1__pO__xABHashtable 2 2
 

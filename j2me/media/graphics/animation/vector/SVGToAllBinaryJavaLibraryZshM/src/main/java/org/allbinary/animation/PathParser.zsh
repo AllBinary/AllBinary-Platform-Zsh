@@ -109,7 +109,7 @@ PathParser__s_tokenize_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_toArrayType_1__hA(l_tokens, l_res) ))
+    (( jm_toArrayType_1__hA__xStringA(l_tokens, l_res) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -261,7 +261,7 @@ PathParser__s_parsePath_4__pSAAI() {
                 (( l_x3 = ji((l_x3 + l_curX)) ))
                 (( l_y3 = ji((l_y3 + l_curY)) ))
             fi
-            (( jm_flattenCubicBezier_12__hIIIIIIIIAAAI(PGUtil__s_getInstance_0(), l_curX, l_curY, l_x1, l_y1, l_x2, l_y2, l_x3, l_y3, l_outX, l_outY, l_count, l_maxPoints) ))
+            (( jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int(PGUtil__s_getInstance_0(), l_curX, l_curY, l_x1, l_y1, l_x2, l_y2, l_x3, l_y3, l_outX, l_outY, l_count, l_maxPoints) ))
             if (( (jexc != 0) )); then
                 break
             fi

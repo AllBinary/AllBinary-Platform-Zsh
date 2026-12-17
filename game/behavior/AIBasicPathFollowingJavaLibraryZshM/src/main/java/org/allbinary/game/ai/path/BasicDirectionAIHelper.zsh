@@ -92,7 +92,7 @@ BasicDirectionAIHelper__m_turnAI_1__pI() {
     (( 0 )); return
 }
 functions -M BasicDirectionAIHelper__m_turnAI_1__pI 2 2
-BasicDirectionAIHelper__m_getAIKeyPressed_1__pO() {
+BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0 l_angle=0
     (( l_frame = p_frame ))
@@ -107,8 +107,8 @@ BasicDirectionAIHelper__m_getAIKeyPressed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicDirectionAIHelper__m_getAIKeyPressed_1__pO 2 2
-BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO() {
+functions -M BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger 2 2
+BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapDirectionData=${2/#$jMIN/$jMINX}
     local -i l_geographicMapDirectionData=0 l_keyDirection=0 l_angleIncrementInfo=0 l_directionFactory=0
     (( l_geographicMapDirectionData = p_geographicMapDirectionData ))
@@ -145,7 +145,7 @@ BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO() {
     (( l_keyDirection )); return
     (( 0 )); return
 }
-functions -M BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO 2 2
+functions -M BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection 2 2
 BasicDirectionAIHelper__m_getAngleInfoP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicDirectionAIHelper__uget_angleInfo(this) )); return

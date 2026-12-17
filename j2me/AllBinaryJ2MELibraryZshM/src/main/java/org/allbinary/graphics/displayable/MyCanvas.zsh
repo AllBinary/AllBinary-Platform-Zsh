@@ -69,11 +69,11 @@ MyCanvas__init_2() {
         (( 0 )); return
     fi
     (( MyCanvas__initFields(this) ))
-    (( jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(MyCanvas__uget_logUtil(this), jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_2__hOS(MyCanvas__uget_displayInfo(this), this, jgetf_CONSTRUCTOR(MyCanvas__uget_canvasStrings(this))) ))
+    (( jm_update_2__hOS__x0_String(MyCanvas__uget_displayInfo(this), this, jgetf_CONSTRUCTOR(MyCanvas__uget_canvasStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -118,7 +118,7 @@ MyCanvas__m_setFullScreenMode_1__pZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_2__hOS(MyCanvas__uget_displayInfo(this), this, jgetf_SET_FULL_SCREEN_MODE(MyCanvas__uget_canvasStrings(this))) ))
+    (( jm_update_2__hOS__x0_String(MyCanvas__uget_displayInfo(this), this, jgetf_SET_FULL_SCREEN_MODE(MyCanvas__uget_canvasStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -130,7 +130,7 @@ MyCanvas__m_sizeChanged_2__pII() {
     local -i l_w=0 l_h=0
     (( l_w = p_w ))
     (( l_h = p_h ))
-    (( jm_update_2__hOS(MyCanvas__uget_displayInfo(this), this, jgetf_SIZE_CHANGED(MyCanvas__uget_canvasStrings(this))) ))
+    (( jm_update_2__hOS__x0_String(MyCanvas__uget_displayInfo(this), this, jgetf_SIZE_CHANGED(MyCanvas__uget_canvasStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -143,64 +143,64 @@ MyCanvas__m_getCommandStack_0() {
     (( 0 )); return
 }
 functions -M MyCanvas__m_getCommandStack_0 1 1
-MyCanvas__m_isCommand_1__pO() {
+MyCanvas__m_isCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0
     (( l_command = p_command ))
-    (( jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command) )); return
+    (( jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command) )); return
     (( 0 )); return
 }
-functions -M MyCanvas__m_isCommand_1__pO 2 2
-MyCanvas__m_addCommand_1__pO() {
+functions -M MyCanvas__m_isCommand_1__pO__xCommand 2 2
+MyCanvas__m_addCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0
     (( l_command = p_command ))
-    if (( jt(jnot(jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command))) )); then
-        (( jm_push_1__hO(MyCanvas__uget_commandStack(this), l_command) ))
+    if (( jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command))) )); then
+        (( jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( Canvas__m_addCommand_1__hO(this, l_command) ))
+        (( Canvas__m_addCommand_1__hO__xCommand(this, l_command) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M MyCanvas__m_addCommand_1__pO 2 2
-MyCanvas__m_removeCommand_1__pO() {
+functions -M MyCanvas__m_addCommand_1__pO__xCommand 2 2
+MyCanvas__m_removeCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0
     (( l_command = p_command ))
-    (( jm_removeElement_1__hO(MyCanvas__uget_commandStack(this), l_command) ))
+    (( jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Canvas__m_removeCommand_1__hO(this, l_command) ))
+    (( Canvas__m_removeCommand_1__hO__xCommand(this, l_command) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M MyCanvas__m_removeCommand_1__pO 2 2
+functions -M MyCanvas__m_removeCommand_1__pO__xCommand 2 2
 MyCanvas__m_removeAllCommands_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N80596=0
+    local -i l_size=0 l_index=0 jfirst_N80708=0
     (( l_size = jm_size_0(MyCanvas__uget_commandStack(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80596 = 1 ))
+    (( jfirst_N80708 = 1 ))
     while true; do
-        if (( (!jfirst_N80596) )); then
+        if (( (!jfirst_N80708) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80596 = 0 ))
+        (( jfirst_N80708 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this))) ))
+        (( Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -211,18 +211,18 @@ MyCanvas__m_removeAllCommands_0() {
     (( 0 )); return
 }
 functions -M MyCanvas__m_removeAllCommands_0 1 1
-MyCanvas__m_setCommandListener_1__pO() {
+MyCanvas__m_setCommandListener_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_l=${2/#$jMIN/$jMINX}
     local -i l_l=0
     (( l_l = p_l ))
-    (( Canvas__m_setCommandListener_1__hO(this, l_l) ))
+    (( Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( MyCanvas__uset_commandListener(this, l_l) ))
     (( 0 )); return
 }
-functions -M MyCanvas__m_setCommandListener_1__pO 2 2
+functions -M MyCanvas__m_setCommandListener_1__pO__xCommandListener 2 2
 MyCanvas__m_getCustomCommandListener_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MyCanvas__uget_commandListener(this) )); return
@@ -246,7 +246,7 @@ MyCanvas__m_removePauseCommand_0() {
 functions -M MyCanvas__m_removePauseCommand_0 1 1
 MyCanvas__m_pause_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_PAUSE(MyCanvas__uget_canvasStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_PAUSE(MyCanvas__uget_canvasStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -267,7 +267,7 @@ MyCanvas__m_pause_0() {
 functions -M MyCanvas__m_pause_0 1 1
 MyCanvas__m_unPause_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_UN_PAUSE(MyCanvas__uget_canvasStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_UN_PAUSE(MyCanvas__uget_canvasStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -295,31 +295,31 @@ MyCanvas__m_process_0() {
     (( 0 )); return
 }
 functions -M MyCanvas__m_process_0 1 1
-MyCanvas__m_paint_1__pO() {
+MyCanvas__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M MyCanvas__m_paint_1__pO 2 2
-MyCanvas__m_draw_1__pO() {
+functions -M MyCanvas__m_paint_1__pO__xGraphics 2 2
+MyCanvas__m_draw_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M MyCanvas__m_draw_1__pO 2 2
-MyCanvas__m_hasChild_1__pO() {
+functions -M MyCanvas__m_draw_1__pO__xGraphics 2 2
+MyCanvas__m_hasChild_1__pO__xMyCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_displayable=${2/#$jMIN/$jMINX}
     local -i l_displayable=0
     (( l_displayable = p_displayable ))
     (( jm_contains_1__hS(MyCanvas__uget_childNameList(this), jgetf_name(l_displayable)) )); return
     (( 0 )); return
 }
-functions -M MyCanvas__m_hasChild_1__pO 2 2
+functions -M MyCanvas__m_hasChild_1__pO__xMyCanvas 2 2
 MyCanvas__m_destroy_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jr_str(jr_lit(jls_fb1249e4d232fbf1)), this, jr_str(jr_lit(jls_8aa1bb0a85ca7bab))) ))
+    (( jm_putF_3__hSOS__xString_0_String(MyCanvas__uget_logUtil(this), jr_str(jr_lit(jls_fb1249e4d232fbf1)), this, jr_str(jr_lit(jls_8aa1bb0a85ca7bab))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -394,7 +394,7 @@ MyCanvas__m_pointerReleased_2__pII() {
     (( 0 )); return
 }
 functions -M MyCanvas__m_pointerReleased_2__pII 3 3
-MyCanvas__m_nextSong_3__pOII() {
+MyCanvas__m_nextSong_3__pOII__xSound_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_nextSongSound=${2/#$jMIN/$jMINX} p_leftVolume=${3/#$jMIN/$jMINX} p_rightVolume=${4/#$jMIN/$jMINX}
     local -i l_nextSongSound=0 l_leftVolume=0 l_rightVolume=0
     (( l_nextSongSound = p_nextSongSound ))
@@ -402,7 +402,7 @@ MyCanvas__m_nextSong_3__pOII() {
     (( l_rightVolume = p_rightVolume ))
     (( 0 )); return
 }
-functions -M MyCanvas__m_nextSong_3__pOII 4 4
+functions -M MyCanvas__m_nextSong_3__pOII__xSound_int_int 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_fb1249e4d232fbf1=(68 101 115 116 114 111 121 101 100 32 77 121 67 97 110 118 97 115)
 typeset -ga jls_8aa1bb0a85ca7bab=(100 101 115 116 114 111 121)

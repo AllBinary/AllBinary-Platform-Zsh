@@ -79,28 +79,28 @@ CommandUriAction__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M CommandUriAction__s_getInstance_0 0 0
-CommandUriAction__m_add_2__pOS() {
+CommandUriAction__m_add_2__pOS__xCommand_String() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX} p_url=${3/#$jMIN/$jMINX}
     local -i l_command=0 l_url=0
     (( l_command = p_command ))
     (( l_url = p_url ))
-    (( jm_put_2__hOS(CommandUriAction__uget_hashtable(this), l_command, l_url) ))
+    (( jm_put_2__hOS__xCommand_String(CommandUriAction__uget_hashtable(this), l_command, l_url) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CommandUriAction__m_add_2__pOS 3 3
-CommandUriAction__m_process_1__pO() {
+functions -M CommandUriAction__m_add_2__pOS__xCommand_String 3 3
+CommandUriAction__m_process_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0 l_intent=0 l_e=0 l_commonStrings=0
     (( l_command = p_command ))
     while true; do
-        (( l_intent = jm_getIntent_1__hO(this, l_command) ))
+        (( l_intent = jm_getIntent_1__hO__xCommand(this, l_command) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_startActivity_1__hO(jm_getContext_0(ResourceUtil__s_getInstance_0()), l_intent) ))
+        (( jm_startActivity_1__hO__xIntent(jm_getContext_0(ResourceUtil__s_getInstance_0()), l_intent) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -113,7 +113,7 @@ CommandUriAction__m_process_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(CommandUriAction__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(CommandUriAction__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -123,12 +123,12 @@ CommandUriAction__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CommandUriAction__m_process_1__pO 2 2
-CommandUriAction__m_getIntent_1__pO() {
+functions -M CommandUriAction__m_process_1__pO__xCommand 2 2
+CommandUriAction__m_getIntent_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0 l_url=0 l_uri=0 l_intent=0
     (( l_command = p_command ))
-    (( l_url = jm_get_1__hO(CommandUriAction__uget_hashtable(this), l_command) ))
+    (( l_url = jm_get_1__hO__xCommand(CommandUriAction__uget_hashtable(this), l_command) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -143,5 +143,5 @@ CommandUriAction__m_getIntent_1__pO() {
     (( l_intent )); return
     (( 0 )); return
 }
-functions -M CommandUriAction__m_getIntent_1__pO 2 2
+functions -M CommandUriAction__m_getIntent_1__pO__xCommand 2 2
 

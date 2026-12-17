@@ -97,7 +97,7 @@ LicenseRegistrationTextBox__new_3() {
     (( this )); return
 }
 functions -M LicenseRegistrationTextBox__new_3 3 3
-LicenseRegistrationTextBox__m_initCommands_1__pO() {
+LicenseRegistrationTextBox__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
     local -i l_cmdListener=0
     (( l_cmdListener = p_cmdListener ))
@@ -113,17 +113,17 @@ LicenseRegistrationTextBox__m_initCommands_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hO(this, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this)) ))
+    (( jm_addCommand_1__hO__xCommand(this, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCommandListener_1__hO(this, l_cmdListener) ))
+    (( jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LicenseRegistrationTextBox__m_initCommands_1__pO 2 2
+functions -M LicenseRegistrationTextBox__m_initCommands_1__pO__xCommandListener 2 2
 LicenseRegistrationTextBox__m_open_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_virtualKeyboardEventHandler=0 l_e=0
@@ -141,7 +141,7 @@ LicenseRegistrationTextBox__m_open_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -181,7 +181,7 @@ LicenseRegistrationTextBox__m_close_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -201,21 +201,21 @@ LicenseRegistrationTextBox__m_close_0() {
     (( 0 )); return
 }
 functions -M LicenseRegistrationTextBox__m_close_0 1 1
-LicenseRegistrationTextBox__m_paint_1__pO() {
+LicenseRegistrationTextBox__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( CustomTextBox__m_paint_1__hO(this, l_graphics) ))
+    (( CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(LicenseRegistrationTextBox__uget_paintable(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(LicenseRegistrationTextBox__uget_paintable(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LicenseRegistrationTextBox__m_paint_1__pO 2 2
+functions -M LicenseRegistrationTextBox__m_paint_1__pO__xGraphics 2 2
 LicenseRegistrationTextBox__m_submit_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_commandListener=0
@@ -223,7 +223,7 @@ LicenseRegistrationTextBox__m_submit_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_commandAction_2__hOO(l_commandListener, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this), this) ))
+    (( jm_commandAction_2__hOO__xCommand_0(l_commandListener, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -70,7 +70,7 @@ DisposalUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M DisposalUtil__s_getInstance_0 0 0
-DisposalUtil__m_dispose_1__pO() {
+DisposalUtil__m_dispose_1__pO__xResource() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0
     (( l_resource = p_resource ))
@@ -82,5 +82,5 @@ DisposalUtil__m_dispose_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M DisposalUtil__m_dispose_1__pO 2 2
+functions -M DisposalUtil__m_dispose_1__pO__xResource 2 2
 

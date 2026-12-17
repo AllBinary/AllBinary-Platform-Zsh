@@ -62,7 +62,7 @@ OpenGLTextureFactory__new_0() {
     (( this )); return
 }
 functions -M OpenGLTextureFactory__new_0 0 0
-OpenGLTextureFactory__m_load_6__pOIIOIZ() {
+OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_target=${3/#$jMIN/$jMINX} p_level=${4/#$jMIN/$jMINX} p_image=${5/#$jMIN/$jMINX} p_border=${6/#$jMIN/$jMINX} p_flip=${7/#$jMIN/$jMINX}
     local -i l_gl=0 l_target=0 l_level=0 l_image=0 l_border=0 l_flip=0
     (( l_gl = p_gl ))
@@ -77,5 +77,5 @@ OpenGLTextureFactory__m_load_6__pOIIOIZ() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLTextureFactory__m_load_6__pOIIOIZ 7 7
+functions -M OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean 7 7
 

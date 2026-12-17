@@ -87,14 +87,14 @@ RTSLayerEvent__m_getRtsLayer_0() {
     (( 0 )); return
 }
 functions -M RTSLayerEvent__m_getRtsLayer_0 1 1
-RTSLayerEvent__m_setRtsLayer_1__pO() {
+RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
     (( RTSLayerEvent__uset_rtsLayer(this, l_rtsLayer) ))
     (( 0 )); return
 }
-functions -M RTSLayerEvent__m_setRtsLayer_1__pO 2 2
+functions -M RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_bcb48c8e50ec33a9=(82 84 83 76 97 121 101 114 69 118 101 110 116 58 32 10)
 typeset -ga jls_404205b13a55735d=(82 84 83 76 97 121 101 114 58 32)

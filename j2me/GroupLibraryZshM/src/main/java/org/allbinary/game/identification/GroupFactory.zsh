@@ -115,7 +115,7 @@ GroupFactory__m_getNextGroupByName_1__pS() {
     (( 0 )); return
 }
 functions -M GroupFactory__m_getNextGroupByName_1__pS 2 2
-GroupFactory__m_init_2__pIA() {
+GroupFactory__m_init_2__pIA__xshort_StringA() {
     local -i this=${1/#$jMIN/$jMINX} p_groups=${2/#$jMIN/$jMINX} p_nameArray=${3/#$jMIN/$jMINX}
     local -i l_groups=0 l_nameArray=0 l_stringMaker=0 l_stringUtil=0 l_TEAM=0 l_size=0 l_name=0
     (( l_groups = p_groups ))
@@ -156,7 +156,7 @@ GroupFactory__m_init_2__pIA() {
                 break
             fi
         fi
-        (( jm_add_1__hO(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3)))))) ))
+        (( jm_add_1__hO__xGroup(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3)))))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -167,7 +167,7 @@ GroupFactory__m_init_2__pIA() {
     fi
     (( 0 )); return
 }
-functions -M GroupFactory__m_init_2__pIA 3 3
+functions -M GroupFactory__m_init_2__pIA__xshort_StringA 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_c421f4ced73caa42=(84 101 97 109 32)
 

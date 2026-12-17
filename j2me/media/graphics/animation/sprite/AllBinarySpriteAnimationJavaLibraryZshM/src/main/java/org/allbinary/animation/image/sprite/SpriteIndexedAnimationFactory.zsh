@@ -133,7 +133,7 @@ SpriteIndexedAnimationFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
     local -i l_instanceId=0 l_sprite=0
     (( l_instanceId = p_instanceId ))
-    (( l_sprite = jm_createImage_5__hUIIII(SpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(SpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(SpriteIndexedAnimationFactory__uget_scaleProperties(this))) ))
+    (( l_sprite = jm_createImage_5__hUIIII__x0_int_int_int_int(SpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(SpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(SpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(SpriteIndexedAnimationFactory__uget_scaleProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -145,12 +145,12 @@ SpriteIndexedAnimationFactory__m_getInstance_1__pI() {
     (( 0 )); return
 }
 functions -M SpriteIndexedAnimationFactory__m_getInstance_1__pI 2 2
-SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO() {
+SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX}
     local -i l_animationInterface=0
     (( l_animationInterface = p_animationInterface ))
     (( jm_getInstance_1__hI(this, 0) )); return
     (( 0 )); return
 }
-functions -M SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO 2 2
+functions -M SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2 2
 

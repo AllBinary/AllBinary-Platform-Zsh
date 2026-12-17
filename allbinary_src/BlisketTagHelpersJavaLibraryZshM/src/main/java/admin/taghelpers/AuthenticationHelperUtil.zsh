@@ -75,13 +75,13 @@ AuthenticationHelperUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AuthenticationHelperUtil__s_getInstance_0 0 0
-AuthenticationHelperUtil__m_isAuthorized_2__pOS() {
+AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String() {
     local -i this=${1/#$jMIN/$jMINX} p_authenticationHelper=${2/#$jMIN/$jMINX} p_filePath=${3/#$jMIN/$jMINX}
     local -i l_authenticationHelper=0 l_filePath=0 l_endIndex=0 l_fullPath=0 l_downloadFilePermissions=0 l_userRoles=0 l_userRole=0 l_basicUserRole=0
     (( l_authenticationHelper = p_authenticationHelper ))
     (( l_filePath = p_filePath ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(AuthenticationHelperUtil__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_filePath), this, jr_str(jr_lit(jls_5070f452bda2eb3c))) ))
+        (( jm_putF_3__hSOS__xString_0_String(AuthenticationHelperUtil__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_filePath), this, jr_str(jr_lit(jls_5070f452bda2eb3c))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -110,9 +110,9 @@ AuthenticationHelperUtil__m_isAuthorized_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hO(l_userRoles, l_basicUserRole)) )); then
+    if (( jt(jm_contains_1__hO__xBasicUserRole(l_userRoles, l_basicUserRole)) )); then
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(AuthenticationHelperUtil__uget_logUtil(this), jr_str(jr_lit(jls_48d5fde43c1cc3b2)), this, jr_str(jr_lit(jls_5070f452bda2eb3c))) ))
+            (( jm_putF_3__hSOS__xString_0_String(AuthenticationHelperUtil__uget_logUtil(this), jr_str(jr_lit(jls_48d5fde43c1cc3b2)), this, jr_str(jr_lit(jls_5070f452bda2eb3c))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -120,7 +120,7 @@ AuthenticationHelperUtil__m_isAuthorized_2__pOS() {
         (( 1 )); return
     else
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(AuthenticationHelperUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4fdccc68a35a32d5)), jm_toString_0(l_basicUserRole)), this, jr_str(jr_lit(jls_5070f452bda2eb3c))) ))
+            (( jm_putF_3__hSOS__xString_0_String(AuthenticationHelperUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4fdccc68a35a32d5)), jm_toString_0(l_basicUserRole)), this, jr_str(jr_lit(jls_5070f452bda2eb3c))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -129,7 +129,7 @@ AuthenticationHelperUtil__m_isAuthorized_2__pOS() {
     fi
     (( 0 )); return
 }
-functions -M AuthenticationHelperUtil__m_isAuthorized_2__pOS 3 3
+functions -M AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_5070f452bda2eb3c=(105 115 65 117 116 104 111 114 105 122 101 100 40 41)
 typeset -ga jls_48d5fde43c1cc3b2=(65 117 116 104 111 114 105 122 101 100)

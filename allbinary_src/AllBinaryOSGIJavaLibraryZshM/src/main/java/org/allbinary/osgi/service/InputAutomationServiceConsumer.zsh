@@ -58,11 +58,11 @@ InputAutomationServiceConsumer__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBundleContext_1__hO(this, l_bundleContext) ))
+    (( jm_setBundleContext_1__hO__xBundleContext(this, l_bundleContext) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setOsgiServiceVisitorInterface_1__hO(this, l_osgiServiceVisitorInterface) ))
+    (( jm_setOsgiServiceVisitorInterface_1__hO__xOSGIServiceVisitorInterface(this, l_osgiServiceVisitorInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,7 +84,7 @@ functions -M InputAutomationServiceConsumer__new_3 3 3
 InputAutomationServiceConsumer__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_vector=0 l_size=0 l_osgiServiceInterface=0 l_index=0 jfirst_N68744=0
-    (( jm_putF_3__hSOS(InputAutomationServiceConsumer__uget_logUtil(this), jgetf_START(InputAutomationServiceConsumer__uget_commonStrings(this)), this, jgetf_PROCESS(InputAutomationServiceConsumer__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationServiceConsumer__uget_logUtil(this), jgetf_START(InputAutomationServiceConsumer__uget_commonStrings(this)), this, jgetf_PROCESS(InputAutomationServiceConsumer__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,7 +92,7 @@ InputAutomationServiceConsumer__m_process_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(InputAutomationServiceConsumer__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_75b7af2917501cea)), jr_strOfLong(jm_size_0(l_vector))), jr_str(jr_lit(jls_876138526c8da383))), this, jgetf_PROCESS(InputAutomationServiceConsumer__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationServiceConsumer__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_75b7af2917501cea)), jr_strOfLong(jm_size_0(l_vector))), jr_str(jr_lit(jls_876138526c8da383))), this, jgetf_PROCESS(InputAutomationServiceConsumer__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,7 +115,7 @@ InputAutomationServiceConsumer__m_process_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_visit_1__hO(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this), l_osgiServiceInterface))) )); then
+        if (( jt(jnot(jm_visit_1__hO__xOSGIServiceInterface(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this), l_osgiServiceInterface))) )); then
             (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_b5ddcdf170d00a98)), jr_strOf(l_osgiServiceInterface)))) ))
             if (( (jexc != 0) )); then
                 break
@@ -140,14 +140,14 @@ InputAutomationServiceConsumer__m_getBundleContext_0() {
     (( 0 )); return
 }
 functions -M InputAutomationServiceConsumer__m_getBundleContext_0 1 1
-InputAutomationServiceConsumer__m_setBundleContext_1__pO() {
+InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_aBundleContext=${2/#$jMIN/$jMINX}
     local -i l_aBundleContext=0
     (( l_aBundleContext = p_aBundleContext ))
     (( InputAutomationServiceConsumer__uset_bundleContext(this, l_aBundleContext) ))
     (( 0 )); return
 }
-functions -M InputAutomationServiceConsumer__m_setBundleContext_1__pO 2 2
+functions -M InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext 2 2
 InputAutomationServiceConsumer__m_getRegistryName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( InputAutomationServiceConsumer__uget_registryName(this) )); return
@@ -168,14 +168,14 @@ InputAutomationServiceConsumer__m_getOsgiServiceVisitorInterface_0() {
     (( 0 )); return
 }
 functions -M InputAutomationServiceConsumer__m_getOsgiServiceVisitorInterface_0 1 1
-InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO() {
+InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_osgiServiceVisitorInterface=${2/#$jMIN/$jMINX}
     local -i l_osgiServiceVisitorInterface=0
     (( l_osgiServiceVisitorInterface = p_osgiServiceVisitorInterface ))
     (( InputAutomationServiceConsumer__uset_osgiServiceVisitorInterface(this, l_osgiServiceVisitorInterface) ))
     (( 0 )); return
 }
-functions -M InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO 2 2
+functions -M InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_75b7af2917501cea=(80 114 111 99 101 115 115 105 110 103 32)
 typeset -ga jls_876138526c8da383=(32 83 101 114 118 105 99 101 115)

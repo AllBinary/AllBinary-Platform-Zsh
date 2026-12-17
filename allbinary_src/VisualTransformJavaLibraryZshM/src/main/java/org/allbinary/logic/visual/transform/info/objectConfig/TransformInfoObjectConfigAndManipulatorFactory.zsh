@@ -76,25 +76,25 @@ TransformInfoObjectConfigAndManipulatorFactory__new_0() {
     (( this )); return
 }
 functions -M TransformInfoObjectConfigAndManipulatorFactory__new_0 0 0
-TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO() {
+TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX} p_objectConfigFileAbPath=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_objectConfigFileAbPath=0 l_data=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoInterface = p_transformInfoInterface ))
     (( l_objectConfigFileAbPath = p_objectConfigFileAbPath ))
     while true; do
-        (( l_data = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath) ))
+        (( l_data = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_getInstance_3__hOOU(this, l_abeClientInformation, l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data)) )); return
+        (( jm_getInstance_3__hOOU__xAbeClientInformationInterface_TransformInfoInterface_0(this, l_abeClientInformation, l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data)) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jr_str(jr_lit(jls_c7c4f18e2a2be1a7)), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jgetf_GET_INSTANCE(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jr_str(jr_lit(jls_c7c4f18e2a2be1a7)), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jgetf_GET_INSTANCE(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -109,8 +109,8 @@ TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO 4 4
-TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO() {
+functions -M TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath 4 4
+TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_stringValidationUtil=0 l_e=0 l_error=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -138,7 +138,7 @@ TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO() {
             fi
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jgetf_GET_INSTANCE(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jgetf_GET_INSTANCE(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -153,8 +153,8 @@ TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO 3 3
-TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO() {
+functions -M TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface 3 3
+TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX} p_document=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_document=0 l_stringValidationUtil=0 l_e=0 l_error=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -183,7 +183,7 @@ TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO() {
             fi
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jr_str(jr_lit(jls_3fdd6f496e07a619)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoObjectConfigAndManipulatorFactory__uget_commonStrings(this)), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), jr_str(jr_lit(jls_3fdd6f496e07a619)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -198,7 +198,7 @@ TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO 4 4
+functions -M TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_c7c4f18e2a2be1a7=(67 111 117 108 100 32 78 111 116 32 76 111 97 100 32 79 98 106 101 99 116 32 67 111 110 102 105 103)
 typeset -ga jls_7f2f4d2e94904c14=(70 97 105 108 101 100 32 84 111 32 71 101 116 32 73 110 115 116 97 110 99 101 58 32)

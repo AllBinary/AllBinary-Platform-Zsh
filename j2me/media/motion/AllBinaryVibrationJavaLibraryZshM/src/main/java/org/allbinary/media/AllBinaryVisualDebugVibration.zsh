@@ -71,7 +71,7 @@ AllBinaryVisualDebugVibration__new_0() {
     (( this )); return
 }
 functions -M AllBinaryVisualDebugVibration__new_0 0 0
-AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO() {
+AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -89,7 +89,7 @@ AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO 2 2
+functions -M AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics 2 2
 AllBinaryVisualDebugVibration__m_vibrate_3__pIII() {
     local -i this=${1/#$jMIN/$jMINX} p_duration=${2/#$jMIN/$jMINX} p_type=${3/#$jMIN/$jMINX} p_volume=${4/#$jMIN/$jMINX}
     local -i l_duration=0 l_type=0 l_volume=0
@@ -100,13 +100,13 @@ AllBinaryVisualDebugVibration__m_vibrate_3__pIII() {
     (( 0 )); return
 }
 functions -M AllBinaryVisualDebugVibration__m_vibrate_3__pIII 4 4
-AllBinaryVisualDebugVibration__m_paint_1__pO() {
+AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     if (( jt(jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this))) )); then
         (( jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE()) ))
-        (( jm_process_1__hO(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics) ))
+        (( jm_process_1__hO__xGraphics(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -117,7 +117,7 @@ AllBinaryVisualDebugVibration__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryVisualDebugVibration__m_paint_1__pO 2 2
+functions -M AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_d0687f463add5741=(86 105 98 114 97 116 105 110 103)
 

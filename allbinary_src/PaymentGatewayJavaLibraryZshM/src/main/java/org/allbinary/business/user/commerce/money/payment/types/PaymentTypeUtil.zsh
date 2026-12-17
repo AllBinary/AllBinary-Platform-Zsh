@@ -157,32 +157,32 @@ PaymentTypeUtil__new_0() {
     (( this )); return
 }
 functions -M PaymentTypeUtil__new_0 0 0
-PaymentTypeUtil__m_add_1__pO() {
+PaymentTypeUtil__m_add_1__pO__xPaymentType() {
     local -i this=${1/#$jMIN/$jMINX} p_paymentType=${2/#$jMIN/$jMINX}
     local -i l_paymentType=0
     (( l_paymentType = p_paymentType ))
-    (( jm_add_1__hO(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType) ))
+    (( jm_add_1__hO__xPaymentType(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PaymentTypeUtil__m_add_1__pO 2 2
+functions -M PaymentTypeUtil__m_add_1__pO__xPaymentType 2 2
 PaymentTypeUtil__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_paymentTypeString=${2/#$jMIN/$jMINX}
-    local -i l_paymentTypeString=0 l_size=0 l_i=0 jfirst_N72947=0 l_paymentType=0
+    local -i l_paymentTypeString=0 l_size=0 l_i=0 jfirst_N74245=0 l_paymentType=0
     (( l_paymentTypeString = p_paymentTypeString ))
     (( l_size = jm_size_0(PaymentTypeUtil__uget_paymentTypeVector(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N72947 = 1 ))
+    (( jfirst_N74245 = 1 ))
     while true; do
-        if (( (!jfirst_N72947) )); then
+        if (( (!jfirst_N74245) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N72947 = 0 ))
+        (( jfirst_N74245 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -206,10 +206,10 @@ PaymentTypeUtil__m_get_1__pS() {
 functions -M PaymentTypeUtil__m_get_1__pS 2 2
 PaymentTypeUtil__m_initDefault_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_storeName=${2/#$jMIN/$jMINX}
-    local -i l_storeName=0 l_stringBuffer=0 l_abPath=0 l_data=0 l_document=0 l_nodeList=0 l_index=0 jfirst_N73966=0 l_node=0 l_defaultPaymentGatewayNode=0 l_defaultPaymentGatewayNodeValue=0
+    local -i l_storeName=0 l_stringBuffer=0 l_abPath=0 l_data=0 l_document=0 l_nodeList=0 l_index=0 jfirst_N75264=0 l_node=0 l_defaultPaymentGatewayNode=0 l_defaultPaymentGatewayNodeValue=0
     (( l_storeName = p_storeName ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(PaymentTypeUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3e2a32fb52fc7401)), PaymentTypeUtil__uget_defaultName(this)), this, jr_str(jr_lit(jls_85134f3155c7182f))) ))
+        (( jm_putF_3__hSOS__xString_0_String(PaymentTypeUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3e2a32fb52fc7401)), PaymentTypeUtil__uget_defaultName(this)), this, jr_str(jr_lit(jls_85134f3155c7182f))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -243,7 +243,7 @@ PaymentTypeUtil__m_initDefault_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_data = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath) ))
+        (( l_data = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -256,12 +256,12 @@ PaymentTypeUtil__m_initDefault_1__pS() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N73966 = 1 ))
+        (( jfirst_N75264 = 1 ))
         while true; do
-            if (( (!jfirst_N73966) )); then
+            if (( (!jfirst_N75264) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73966 = 0 ))
+            (( jfirst_N75264 = 0 ))
             if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
                 break
             fi
@@ -269,16 +269,16 @@ PaymentTypeUtil__m_initDefault_1__pS() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_defaultPaymentGatewayNode = DomSearchHelper__s_getNode_2__hSU(jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
+            (( l_defaultPaymentGatewayNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_defaultPaymentGatewayNodeValue = DomNodeHelper__s_getTextNodeValue_1__hO(l_defaultPaymentGatewayNode) ))
+            (( l_defaultPaymentGatewayNodeValue = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_defaultPaymentGatewayNode) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(PaymentTypeUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ff574d5809dc96d6)), l_defaultPaymentGatewayNodeValue), this, jr_str(jr_lit(jls_85134f3155c7182f))) ))
+                (( jm_putF_3__hSOS__xString_0_String(PaymentTypeUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ff574d5809dc96d6)), l_defaultPaymentGatewayNodeValue), this, jr_str(jr_lit(jls_85134f3155c7182f))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -299,7 +299,7 @@ PaymentTypeUtil__m_getDefault_1__pS() {
     local -i l_storeName=0
     (( l_storeName = p_storeName ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(PaymentTypeUtil__uget_logUtil(this), jgetf_START(PaymentTypeUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_282e694791965893))) ))
+        (( jm_putF_3__hSOS__xString_0_String(PaymentTypeUtil__uget_logUtil(this), jgetf_START(PaymentTypeUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_282e694791965893))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -318,17 +318,17 @@ PaymentTypeUtil__m_getDefault_1__pS() {
     (( 0 )); return
 }
 functions -M PaymentTypeUtil__m_getDefault_1__pS 2 2
-PaymentTypeUtil__m_isContain_1__pO() {
+PaymentTypeUtil__m_isContain_1__pO__xPaymentType() {
     local -i this=${1/#$jMIN/$jMINX} p_paymentType=${2/#$jMIN/$jMINX}
     local -i l_paymentType=0
     (( l_paymentType = p_paymentType ))
-    (( jm_contains_1__hO(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType) )); return
+    (( jm_contains_1__hO__xPaymentType(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType) )); return
     (( 0 )); return
 }
-functions -M PaymentTypeUtil__m_isContain_1__pO 2 2
-PaymentTypeUtil__m_difference_1__pO() {
+functions -M PaymentTypeUtil__m_isContain_1__pO__xPaymentType 2 2
+PaymentTypeUtil__m_difference_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_a_PaymentTypeVector=${2/#$jMIN/$jMINX}
-    local -i l_a_PaymentTypeVector=0 l_diff=0 l_size=0 l_i=0 jfirst_N74984=0 l_paymentType=0
+    local -i l_a_PaymentTypeVector=0 l_diff=0 l_size=0 l_i=0 jfirst_N76282=0 l_paymentType=0
     (( l_a_PaymentTypeVector = p_a_PaymentTypeVector ))
     (( l_diff = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -339,12 +339,12 @@ PaymentTypeUtil__m_difference_1__pO() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N74984 = 1 ))
+    (( jfirst_N76282 = 1 ))
     while true; do
-        if (( (!jfirst_N74984) )); then
+        if (( (!jfirst_N76282) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N74984 = 0 ))
+        (( jfirst_N76282 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -352,8 +352,8 @@ PaymentTypeUtil__m_difference_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_contains_1__hO(l_a_PaymentTypeVector, l_paymentType))) )); then
-            (( jm_add_1__hO(l_diff, l_paymentType) ))
+        if (( jt(jnot(jm_contains_1__hO__xPaymentType(l_a_PaymentTypeVector, l_paymentType))) )); then
+            (( jm_add_1__hO__xPaymentType(l_diff, l_paymentType) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -365,7 +365,7 @@ PaymentTypeUtil__m_difference_1__pO() {
     (( l_diff )); return
     (( 0 )); return
 }
-functions -M PaymentTypeUtil__m_difference_1__pO 2 2
+functions -M PaymentTypeUtil__m_difference_1__pO__xBasicArrayList 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_ace472469fe0759b=(112 97 121 109 101 110 116 71 97 116 101 119 97 121 84 121 112 101 115 46 120 109 108)
 typeset -ga jls_aa82f62a3b773f2a=(103 101 110 101 114 105 99)

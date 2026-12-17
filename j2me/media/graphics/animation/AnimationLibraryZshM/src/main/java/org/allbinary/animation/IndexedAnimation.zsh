@@ -126,20 +126,20 @@ IndexedAnimation__m_isLastFrame_0() {
     (( 0 )); return
 }
 functions -M IndexedAnimation__m_isLastFrame_0 1 1
-IndexedAnimation__m_setSequence_1__pA() {
+IndexedAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
     local -i l_sequence=0
     (( l_sequence = p_sequence ))
     (( 0 )); return
 }
-functions -M IndexedAnimation__m_setSequence_1__pA 2 2
+functions -M IndexedAnimation__m_setSequence_1__pA__xintA 2 2
 IndexedAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PrimitiveIntUtil__s_getArrayInstance_0() )); return
     (( 0 )); return
 }
 functions -M IndexedAnimation__m_getSequence_0 1 1
-IndexedAnimation__m_setState_1__pO() {
+IndexedAnimation__m_setState_1__pO__xIndexedAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_indexedAnimation=${2/#$jMIN/$jMINX}
     local -i l_indexedAnimation=0
     (( l_indexedAnimation = p_indexedAnimation ))
@@ -157,7 +157,7 @@ IndexedAnimation__m_setState_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M IndexedAnimation__m_setState_1__pO 2 2
+functions -M IndexedAnimation__m_setState_1__pO__xIndexedAnimation 2 2
 IndexedAnimation__m_getWidth_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

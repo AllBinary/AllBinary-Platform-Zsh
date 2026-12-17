@@ -138,7 +138,7 @@ RootStoreCategoryProperties__init_b_2() {
     fi
     (( RootStoreCategoryProperties__initFields(this) ))
     (( RootStoreCategoryProperties__uset_transformInfoInterface(this, l_transformInfoInterface) ))
-    (( l_categoryPath = CategoryUtil__s_getNameFromNode_1__hO(l_node) ))
+    (( l_categoryPath = CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -253,7 +253,7 @@ RootStoreCategoryProperties__m_initPath_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRootFilePath_1__hO(this, AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), l_postPath), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) ))
+    (( jm_setRootFilePath_1__hO__xAbPath(this, AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), l_postPath), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -278,22 +278,22 @@ RootStoreCategoryProperties__m_getKey_0() {
     (( 0 )); return
 }
 functions -M RootStoreCategoryProperties__m_getKey_0 1 1
-RootStoreCategoryProperties__m_setPath_1__pO() {
+RootStoreCategoryProperties__m_setPath_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX}
     local -i l_path=0
     (( l_path = p_path ))
     (( RootStoreCategoryProperties__uset_abPath(this, l_path) ))
     (( 0 )); return
 }
-functions -M RootStoreCategoryProperties__m_setPath_1__pO 2 2
-RootStoreCategoryProperties__m_setRootFilePath_1__pO() {
+functions -M RootStoreCategoryProperties__m_setPath_1__pO__xAbPath 2 2
+RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
     (( RootStoreCategoryProperties__uset_fileAbPath(this, l_value) ))
     (( 0 )); return
 }
-functions -M RootStoreCategoryProperties__m_setRootFilePath_1__pO 2 2
+functions -M RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath 2 2
 RootStoreCategoryProperties__m_getRootFilePath_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RootStoreCategoryProperties__uget_fileAbPath(this) )); return
@@ -312,14 +312,14 @@ RootStoreCategoryProperties__m_getWebAppPath_0() {
     (( 0 )); return
 }
 functions -M RootStoreCategoryProperties__m_getWebAppPath_0 1 1
-RootStoreCategoryProperties__m_getPath_1__pO() {
+RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryHierarchyInterface=${2/#$jMIN/$jMINX}
     local -i l_categoryHierarchyInterface=0
     (( l_categoryHierarchyInterface = p_categoryHierarchyInterface ))
     (( RootStoreCategoryProperties__uget_abPath(this) )); return
     (( 0 )); return
 }
-functions -M RootStoreCategoryProperties__m_getPath_1__pO 2 2
+functions -M RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface 2 2
 RootStoreCategoryProperties__m_getFileName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jr_concat(jr_concat(jr_strOf(jm_getValue_0(this)), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0())) )); return
@@ -347,7 +347,7 @@ RootStoreCategoryProperties__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_categoryHashMap, jgetf_NAME(CategoryData__s_getInstance_0()), jm_getValue_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_categoryHashMap, jgetf_NAME(CategoryData__s_getInstance_0()), jm_getValue_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -376,14 +376,14 @@ RootStoreCategoryProperties__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M RootStoreCategoryProperties__m_toValidationInfoDoc_0 1 1
-RootStoreCategoryProperties__m_toValidationInfoNode_1__pO() {
+RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M RootStoreCategoryProperties__m_toValidationInfoNode_1__pO 2 2
+functions -M RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument 2 2
 RootStoreCategoryProperties__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -393,7 +393,7 @@ functions -M RootStoreCategoryProperties__m_validationInfo_0 1 1
 RootStoreCategoryProperties__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(RootStoreCategoryProperties__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_80d18bb5743f7f71))), jm_toString_0(RootStoreCategoryProperties__uget_fileAbPath(this))), jr_str(jr_lit(jls_d7955523d77a587b))), jm_toString_0(RootStoreCategoryProperties__uget_abPath(this))), jr_str(jr_lit(jls_4c6f948991c3c020))), RootStoreCategoryProperties__uget_category(this))), this, jr_str(jr_lit(jls_475e6636f03757e3))) ))
+        (( jm_putF_3__hSOS__xString_0_String(RootStoreCategoryProperties__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_80d18bb5743f7f71))), jm_toString_0(RootStoreCategoryProperties__uget_fileAbPath(this))), jr_str(jr_lit(jls_d7955523d77a587b))), jm_toString_0(RootStoreCategoryProperties__uget_abPath(this))), jr_str(jr_lit(jls_4c6f948991c3c020))), RootStoreCategoryProperties__uget_category(this))), this, jr_str(jr_lit(jls_475e6636f03757e3))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

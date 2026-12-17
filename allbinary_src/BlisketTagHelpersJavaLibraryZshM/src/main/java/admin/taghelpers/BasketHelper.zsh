@@ -99,7 +99,7 @@ BasketHelper__m_isBasketEmpty_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasketHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1574b9f78af2ea7e)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasketHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1574b9f78af2ea7e)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

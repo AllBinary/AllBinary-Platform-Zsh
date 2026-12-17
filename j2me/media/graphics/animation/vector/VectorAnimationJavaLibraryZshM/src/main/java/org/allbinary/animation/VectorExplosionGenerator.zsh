@@ -88,7 +88,7 @@ VectorExplosionGenerator__new_0() {
     (( this )); return
 }
 functions -M VectorExplosionGenerator__new_0 0 0
-VectorExplosionGenerator__m_createList_3__pOIO() {
+VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_howMuch=${3/#$jMIN/$jMINX} p_type=${4/#$jMIN/$jMINX}
     local -i l_list=0 l_howMuch=0 l_type=0 l_point=0 l_size=0 l_points=0 l_index=0 jfirst_N67412=0
     (( l_list = p_list ))
@@ -129,17 +129,17 @@ VectorExplosionGenerator__m_createList_3__pOIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_createListFromPoints_4__hOAIO(this, l_list, l_points, l_howMuch, l_type) )); return
+    (( jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_list, l_points, l_howMuch, l_type) )); return
     (( 0 )); return
 }
-functions -M VectorExplosionGenerator__m_createList_3__pOIO 4 4
-VectorExplosionGenerator__m_getInstance_3__pAIO() {
+functions -M VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType 4 4
+VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX} p_howMuch=${3/#$jMIN/$jMINX} p_type=${4/#$jMIN/$jMINX}
     local -i l_points=0 l_howMuch=0 l_type=0 l_pointsBasicArrayList=0 l_tempBasicArrayList=0 l_newPoints=0
     (( l_points = p_points ))
     (( l_howMuch = p_howMuch ))
     (( l_type = p_type ))
-    (( l_pointsBasicArrayList = jm_getInstanceStartFrame_4__hAIOZ(this, l_points, l_howMuch, l_type, 1) ))
+    (( l_pointsBasicArrayList = jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean(this, l_points, l_howMuch, l_type, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -147,15 +147,15 @@ VectorExplosionGenerator__m_getInstance_3__pAIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList)) ))
+    (( l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_newPoints )); return
     (( 0 )); return
 }
-functions -M VectorExplosionGenerator__m_getInstance_3__pAIO 4 4
-VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ() {
+functions -M VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType 4 4
+VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX} p_howMuch=${3/#$jMIN/$jMINX} p_type=${4/#$jMIN/$jMINX} p_startFrame=${5/#$jMIN/$jMINX}
     local -i l_points=0 l_howMuch=0 l_type=0 l_startFrame=0 l_pointsBasicArrayList=0 l_frameIndex=0 l_tempBasicArrayList=0 l_pointBasicArrayList=0 l_e=0
     (( l_points = p_points ))
@@ -167,7 +167,7 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA(this, l_points)) ))
+        (( jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA__xintAA(this, l_points)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -179,11 +179,11 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO(this, l_tempBasicArrayList, l_points, l_howMuch, l_type) ))
+            (( l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_tempBasicArrayList, l_points, l_howMuch, l_type) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList) ))
+            (( jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -214,8 +214,8 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ() {
     fi
     (( 0 )); return
 }
-functions -M VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ 5 5
-VectorExplosionGenerator__m_createListFromPoints_4__pOAIO() {
+functions -M VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean 5 5
+VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType() {
     local -i this=${1/#$jMIN/$jMINX} p_tempBasicArrayList=${2/#$jMIN/$jMINX} p_points=${3/#$jMIN/$jMINX} p_howMuch=${4/#$jMIN/$jMINX} p_type=${5/#$jMIN/$jMINX}
     local -i l_tempBasicArrayList=0 l_points=0 l_howMuch=0 l_type=0 l_index=0 l_pointBasicArrayList=0 l_sectionBasicArrayList=0 l_size=0 l_index2=0 jfirst_N69374=0
     (( l_tempBasicArrayList = p_tempBasicArrayList ))
@@ -246,12 +246,12 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI(l_sectionBasicArrayList, l_howMuch) ))
+        (( l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(l_sectionBasicArrayList, l_howMuch) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_type == VectorExplosionGenerator__uget_ROTATION(this)))) )); then
-            (( l_sectionBasicArrayList = jm_getInstanceList_2__hOI(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch) ))
+            (( l_sectionBasicArrayList = jm_getInstanceList_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -294,8 +294,8 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO() {
     (( l_pointBasicArrayList )); return
     (( 0 )); return
 }
-functions -M VectorExplosionGenerator__m_createListFromPoints_4__pOAIO 5 5
-VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA() {
+functions -M VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType 5 5
+VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX}
     local -i l_points=0 l_firstPointBasicArrayList=0 l_pointFactory=0 l_index=0 jfirst_N70022=0
     (( l_points = p_points ))
@@ -334,7 +334,7 @@ VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA() {
     (( l_firstPointBasicArrayList )); return
     (( 0 )); return
 }
-functions -M VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA 2 2
+functions -M VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_58a03327d6d5f1c8=(78 111 116 32 80 111 105 110 116 115 32 80 114 111 118 105 100 101 100)
 

@@ -70,7 +70,7 @@ ActivityFractureUtilAPI19__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ActivityFractureUtilAPI19__s_getInstance_0 0 0
-ActivityFractureUtilAPI19__m_setFullScreen_1__pO() {
+ActivityFractureUtilAPI19__m_setFullScreen_1__pO__xActivity() {
     local -i this=${1/#$jMIN/$jMINX} p_activity=${2/#$jMIN/$jMINX}
     local -i l_activity=0 l_decorView=0 l_visibility=0
     (( l_activity = p_activity ))
@@ -85,5 +85,5 @@ ActivityFractureUtilAPI19__m_setFullScreen_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ActivityFractureUtilAPI19__m_setFullScreen_1__pO 2 2
+functions -M ActivityFractureUtilAPI19__m_setFullScreen_1__pO__xActivity 2 2
 

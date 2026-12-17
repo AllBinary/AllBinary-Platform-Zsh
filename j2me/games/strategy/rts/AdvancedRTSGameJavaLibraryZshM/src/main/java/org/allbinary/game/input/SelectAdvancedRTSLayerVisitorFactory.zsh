@@ -71,12 +71,12 @@ SelectAdvancedRTSLayerVisitorFactory__new_0() {
     (( this )); return
 }
 functions -M SelectAdvancedRTSLayerVisitorFactory__new_0 0 0
-SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO() {
+SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_selectedRTSLayersPlayerGameInput=${2/#$jMIN/$jMINX}
     local -i l_selectedRTSLayersPlayerGameInput=0
     (( l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput ))
     (( SelectAdvancedRTSLayerVisitor__new_1(l_selectedRTSLayersPlayerGameInput) )); return
     (( 0 )); return
 }
-functions -M SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO 2 2
+functions -M SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput 2 2
 

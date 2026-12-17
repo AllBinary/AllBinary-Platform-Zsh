@@ -70,7 +70,7 @@ MirrorMotionGestureEventUtil__new_0() {
     (( this )); return
 }
 functions -M MirrorMotionGestureEventUtil__new_0 0 0
-MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI() {
+MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGestureEvent=${2/#$jMIN/$jMINX} p_halfWidth=${3/#$jMIN/$jMINX}
     local -i l_motionGestureEvent=0 l_halfWidth=0 l_event=0 l_previousNewX=0 l_currentNewX=0 l_pointFactory=0 l_mirroredPreviousPoint=0 l_mirroredCurrentPoint=0
     (( l_motionGestureEvent = p_motionGestureEvent ))
@@ -99,18 +99,18 @@ MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPreviousPoint_1__hO(l_event, l_mirroredPreviousPoint) ))
+    (( jm_setPreviousPoint_1__hO__xGPoint(l_event, l_mirroredPreviousPoint) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCurrentPoint_1__hO(l_event, l_mirroredCurrentPoint) ))
+    (( jm_setCurrentPoint_1__hO__xGPoint(l_event, l_mirroredCurrentPoint) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_event )); return
     (( 0 )); return
 }
-functions -M MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI 3 3
+functions -M MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int 3 3
 MirrorMotionGestureEventUtil__m_getNewX_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_halfWidth=${3/#$jMIN/$jMINX}
     local -i l_x=0 l_halfWidth=0 l_newX=0

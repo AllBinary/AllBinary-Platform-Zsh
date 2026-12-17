@@ -107,12 +107,12 @@ RelativeRelationship__m_getTypesAllowedList_0() {
     (( 0 )); return
 }
 functions -M RelativeRelationship__m_getTypesAllowedList_0 1 1
-RelativeRelationship__m_setTypesAllowedList_1__pO() {
+RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_typesAllowedList=${2/#$jMIN/$jMINX}
     local -i l_typesAllowedList=0
     (( l_typesAllowedList = p_typesAllowedList ))
     (( RelativeRelationship__uset_typesAllowedList(this, l_typesAllowedList) ))
     (( 0 )); return
 }
-functions -M RelativeRelationship__m_setTypesAllowedList_1__pO 2 2
+functions -M RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList 2 2
 

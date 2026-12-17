@@ -80,7 +80,7 @@ OnDemandResources__m_init_0() {
     (( 0 )); return
 }
 functions -M OnDemandResources__m_init_0 1 1
-OnDemandResources__m_initAt_5__pOOISI() {
+OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_imageCache=${2/#$jMIN/$jMINX} p_resourceAnimationInterfaceFactoryInterfaceFactory=${3/#$jMIN/$jMINX} p_portion=${4/#$jMIN/$jMINX} p_loadingString=${5/#$jMIN/$jMINX} p_index=${6/#$jMIN/$jMINX}
     local -i l_imageCache=0 l_resourceAnimationInterfaceFactoryInterfaceFactory=0 l_portion=0 l_loadingString=0 l_index=0
     (( l_imageCache = p_imageCache ))
@@ -91,5 +91,5 @@ OnDemandResources__m_initAt_5__pOOISI() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M OnDemandResources__m_initAt_5__pOOISI 6 6
+functions -M OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int 6 6
 

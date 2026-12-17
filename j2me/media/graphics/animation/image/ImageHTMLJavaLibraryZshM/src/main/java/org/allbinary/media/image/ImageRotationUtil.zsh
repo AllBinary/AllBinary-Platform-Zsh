@@ -71,7 +71,7 @@ ImageRotationUtil__new_0() {
     (( this )); return
 }
 functions -M ImageRotationUtil__new_0 0 0
-ImageRotationUtil__m_createRotatedImage_2__pOI() {
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_rotationInDegrees=${3/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_rotationInDegrees=0 l_image=0 l_originalPlayNImage=0 l_originalHTMLImage=0 l_htmlImage=0 l_canvasImage=0 l_canvasSurface=0
     (( l_originalImage = p_originalImage ))
@@ -100,7 +100,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_canvasSurface = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage) ))
+        (( l_canvasSurface = jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -112,7 +112,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_drawImage_3__hOUU(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_width_0(l_originalPlayNImage))), 2), jidiv(ji((0 - jm_height_0(l_originalPlayNImage))), 2)) ))
+        (( jm_drawImage_3__hOUU__xImage_0_0(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_width_0(l_originalPlayNImage))), 2), jidiv(ji((0 - jm_height_0(l_originalPlayNImage))), 2)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -125,7 +125,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M ImageRotationUtil__m_createRotatedImage_2__pOI 3 3
+functions -M ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_dea9fd9f3fc99b3a=(78 111 116 32 77 117 116 97 98 108 101)
 

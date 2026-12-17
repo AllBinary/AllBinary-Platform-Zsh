@@ -76,7 +76,7 @@ ValidationOnlyTempUtil__new_0() {
     (( this )); return
 }
 functions -M ValidationOnlyTempUtil__new_0 0 0
-ValidationOnlyTempUtil__m_view_1__pO() {
+ValidationOnlyTempUtil__m_view_1__pO__xValidationComponentInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_validationComponentInterface=${2/#$jMIN/$jMINX}
     local -i l_validationComponentInterface=0 l_commonStrings=0 l_e=0
     (( l_validationComponentInterface = p_validationComponentInterface ))
@@ -86,7 +86,7 @@ ValidationOnlyTempUtil__m_view_1__pO() {
     fi
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(ValidationOnlyTempUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(jm_getTransformInfoInterface_0(l_validationComponentInterface))), this, jr_str(jr_lit(jls_6080306ba09febb0))) ))
+            (( jm_putF_3__hSOS__xString_0_String(ValidationOnlyTempUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(jm_getTransformInfoInterface_0(l_validationComponentInterface))), this, jr_str(jr_lit(jls_6080306ba09febb0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -98,7 +98,7 @@ ValidationOnlyTempUtil__m_view_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(ValidationOnlyTempUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ValidationOnlyTempUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -113,7 +113,7 @@ ValidationOnlyTempUtil__m_view_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ValidationOnlyTempUtil__m_view_1__pO 2 2
+functions -M ValidationOnlyTempUtil__m_view_1__pO__xValidationComponentInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_e4f46b16719eda3a=(86 105 101 119 32 78 97 109 101 58 32)
 typeset -ga jls_6080306ba09febb0=(118 105 101 119 40 41)

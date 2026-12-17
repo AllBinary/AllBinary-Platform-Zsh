@@ -56,11 +56,11 @@ PropertiesJPanel__new_0() {
     (( this )); return
 }
 functions -M PropertiesJPanel__new_0 0 0
-PropertiesJPanel__m_set_1__pO() {
+PropertiesJPanel__m_set_1__pO__xJPanel() {
     local -i this=${1/#$jMIN/$jMINX} p_panel=${2/#$jMIN/$jMINX}
     local -i l_panel=0
     (( l_panel = p_panel ))
-    (( jm_add_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), l_panel) ))
+    (( jm_add_1__hO__xJPanel(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), l_panel) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -70,7 +70,7 @@ PropertiesJPanel__m_set_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PropertiesJPanel__m_set_1__pO 2 2
+functions -M PropertiesJPanel__m_set_1__pO__xJPanel 2 2
 PropertiesJPanel__m_initComponents_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PropertiesJPanel__uset_workAreaPropertiesJPanel(this, JPanel__new_0()) ))
@@ -125,11 +125,11 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PropertiesJPanel__u_setLayout_1__hO(this, GridLayout__new_2(2, 1)) ))
+    (( PropertiesJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_2(2, 1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), GridLayout__new_0()) ))
+    (( jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), GridLayout__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -137,11 +137,11 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(PropertiesJPanel__uget_modifierJPanel(this), GridLayout__new_2(6, 0)) ))
+    (( jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_modifierJPanel(this), GridLayout__new_2(6, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFont_1__hO(PropertiesJPanel__uget_copyVerticalJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
+    (( jm_setFont_1__hO__xFont(PropertiesJPanel__uget_copyVerticalJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -153,7 +153,7 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFont_1__hO(PropertiesJPanel__uget_copyHorizontalJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
+    (( jm_setFont_1__hO__xFont(PropertiesJPanel__uget_copyHorizontalJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -165,11 +165,11 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(PropertiesJPanel__uget_rotateJPanel(this), GridLayout__new_2(1, 2)) ))
+    (( jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_rotateJPanel(this), GridLayout__new_2(1, 2)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFont_1__hO(PropertiesJPanel__uget_rotateJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
+    (( jm_setFont_1__hO__xFont(PropertiesJPanel__uget_rotateJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -193,11 +193,11 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel7(this), GridLayout__new_2(1, 2)) ))
+    (( jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_jPanel7(this), GridLayout__new_2(1, 2)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFont_1__hO(PropertiesJPanel__uget_upJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
+    (( jm_setFont_1__hO__xFont(PropertiesJPanel__uget_upJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -209,7 +209,7 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFont_1__hO(PropertiesJPanel__uget_downJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
+    (( jm_setFont_1__hO__xFont(PropertiesJPanel__uget_downJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -225,11 +225,11 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel8(this), GridLayout__new_2(1, 2)) ))
+    (( jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_jPanel8(this), GridLayout__new_2(1, 2)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFont_1__hO(PropertiesJPanel__uget_leftJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
+    (( jm_setFont_1__hO__xFont(PropertiesJPanel__uget_leftJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -241,7 +241,7 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFont_1__hO(PropertiesJPanel__uget_rightJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
+    (( jm_setFont_1__hO__xFont(PropertiesJPanel__uget_rightJButton(this), Font__new_3(jr_str(jr_lit(jls_2939898c600cfe11)), 0, 10)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

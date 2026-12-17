@@ -60,20 +60,20 @@ InputAutomationRobotOSGIServiceVisitor__new_0() {
     (( this )); return
 }
 functions -M InputAutomationRobotOSGIServiceVisitor__new_0 0 0
-InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO() {
+InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( jm_visit_1__hO(this, l_anyType) )); return
+    (( jm_visit_1__hO__xOSGIServiceInterface(this, l_anyType) )); return
     (( 0 )); return
 }
-functions -M InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO 2 2
-InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO() {
+functions -M InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xAny 2 2
+InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_osgiServiceInterface=${2/#$jMIN/$jMINX}
     local -i l_osgiServiceInterface=0 l_inputAutomationRobotServiceInterface=0 l_inputRobotInterfaceArray=0 l_index=0 jfirst_N68955=0 l_e=0
     (( l_osgiServiceInterface = p_osgiServiceInterface ))
     while true; do
-        (( jm_putF_3__hSOS(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jgetf_START(InputAutomationRobotOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jgetf_START(InputAutomationRobotOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -92,7 +92,7 @@ InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO() {
             if (( (!jt(jb((l_index < jr_alen(l_inputRobotInterfaceArray))))) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4532221ac64acce7)), jm_getName_0(jr_aget(l_inputRobotInterfaceArray, l_index))), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
+            (( jm_putF_3__hSOS__xString_0_String(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4532221ac64acce7)), jm_getName_0(jr_aget(l_inputRobotInterfaceArray, l_index))), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -110,7 +110,7 @@ InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationRobotOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e246c779473efd5b)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationRobotOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e246c779473efd5b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -121,7 +121,7 @@ InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO 2 2
+functions -M InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_e246c779473efd5b=(118 105 115 105 116)
 typeset -ga jls_4532221ac64acce7=(65 100 100 105 110 103 58 32)

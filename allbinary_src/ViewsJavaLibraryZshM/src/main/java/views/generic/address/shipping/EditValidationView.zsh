@@ -73,7 +73,7 @@ EditValidationView__m_isValid_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( EditValidationView__uset_streetAddress(this, jm_get_1__hO(l_billingAddressesEntity, Integer__new_1(EditValidationView__uget_value(this)))) ))
+    (( EditValidationView__uset_streetAddress(this, jm_get_1__hO__xInteger(l_billingAddressesEntity, Integer__new_1(EditValidationView__uget_value(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -96,14 +96,14 @@ EditValidationView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M EditValidationView__m_toValidationInfoDoc_0 1 1
-EditValidationView__m_toValidationInfoNode_1__pO() {
+EditValidationView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M EditValidationView__m_toValidationInfoNode_1__pO 2 2
+functions -M EditValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 EditValidationView__m_getTransformInfoInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ShippingAddressView__m_getTransformInfoInterface_0(this) )); return

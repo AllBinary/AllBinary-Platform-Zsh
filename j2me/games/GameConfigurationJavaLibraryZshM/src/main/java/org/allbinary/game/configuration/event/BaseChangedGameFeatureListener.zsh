@@ -67,22 +67,22 @@ BaseChangedGameFeatureListener__new_0() {
     (( this )); return
 }
 functions -M BaseChangedGameFeatureListener__new_0 0 0
-BaseChangedGameFeatureListener__m_onEvent_1__pO() {
+BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BaseChangedGameFeatureListener__m_onEvent_1__pO 2 2
-BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO() {
+functions -M BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeatureEvent=${2/#$jMIN/$jMINX}
     local -i l_gameFeatureEvent=0
     (( l_gameFeatureEvent = p_gameFeatureEvent ))
-    (( jm_putF_3__hSOS(BaseChangedGameFeatureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_FEATURE_CHANGED(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this))), jm_getWhatChanged_0(l_gameFeatureEvent))), this, jgetf_ON_GAME_FEATURE_CHANGE(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(BaseChangedGameFeatureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_FEATURE_CHANGED(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this))), jm_getWhatChanged_0(l_gameFeatureEvent))), this, jgetf_ON_GAME_FEATURE_CHANGE(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -96,29 +96,29 @@ BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO 2 2
-BaseChangedGameFeatureListener__m_add_1__pO() {
+functions -M BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent 2 2
+BaseChangedGameFeatureListener__m_add_1__pO__xFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX}
     local -i l_gameFeature=0
     (( l_gameFeature = p_gameFeature ))
-    (( jm_add_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature) ))
+    (( jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BaseChangedGameFeatureListener__m_add_1__pO 2 2
-BaseChangedGameFeatureListener__m_remove_1__pO() {
+functions -M BaseChangedGameFeatureListener__m_add_1__pO__xFeature 2 2
+BaseChangedGameFeatureListener__m_remove_1__pO__xFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX}
     local -i l_gameFeature=0
     (( l_gameFeature = p_gameFeature ))
-    (( jm_remove_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature) ))
+    (( jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BaseChangedGameFeatureListener__m_remove_1__pO 2 2
+functions -M BaseChangedGameFeatureListener__m_remove_1__pO__xFeature 2 2
 BaseChangedGameFeatureListener__m_setChanged_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_initialized=${2/#$jMIN/$jMINX}
     local -i l_initialized=0
@@ -133,11 +133,11 @@ BaseChangedGameFeatureListener__m_setChanged_1__pZ() {
     (( 0 )); return
 }
 functions -M BaseChangedGameFeatureListener__m_setChanged_1__pZ 2 2
-BaseChangedGameFeatureListener__m_isChangedFeature_1__pO() {
+BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX}
     local -i l_gameFeature=0 l_isChanged=0 l_stringBuffer=0
     (( l_gameFeature = p_gameFeature ))
-    (( l_isChanged = jm_contains_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature) ))
+    (( l_isChanged = jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -149,7 +149,7 @@ BaseChangedGameFeatureListener__m_isChangedFeature_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameFeature)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeature(StringUtil__s_getInstance_0(), l_gameFeature)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -157,7 +157,7 @@ BaseChangedGameFeatureListener__m_isChangedFeature_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO(Features__s_getInstance_0(), l_gameFeature)) ))
+    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), l_gameFeature)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -169,14 +169,14 @@ BaseChangedGameFeatureListener__m_isChangedFeature_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(BaseChangedGameFeatureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_948c9060298c7423))) ))
+    (( jm_putF_3__hSOS__xString_0_String(BaseChangedGameFeatureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_948c9060298c7423))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_isChanged )); return
     (( 0 )); return
 }
-functions -M BaseChangedGameFeatureListener__m_isChangedFeature_1__pO 2 2
+functions -M BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature 2 2
 BaseChangedGameFeatureListener__m_isChanged_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BaseChangedGameFeatureListener__uget_changed(this) )); return

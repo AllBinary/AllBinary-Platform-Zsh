@@ -98,19 +98,19 @@ NullIndexedAnimationFactory__m_getInstance_1__pI() {
     (( 0 )); return
 }
 functions -M NullIndexedAnimationFactory__m_getInstance_1__pI 2 2
-NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO() {
+NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX}
     local -i l_animationInterface=0
     (( l_animationInterface = p_animationInterface ))
     (( NullIndexedAnimationFactory__uget_NULL_ANIMATION(this) )); return
     (( 0 )); return
 }
-functions -M NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO 2 2
-NullIndexedAnimationFactory__m_setInitialScale_1__pO() {
+functions -M NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2 2
+NullIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
     (( 0 )); return
 }
-functions -M NullIndexedAnimationFactory__m_setInitialScale_1__pO 2 2
+functions -M NullIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2 2
 

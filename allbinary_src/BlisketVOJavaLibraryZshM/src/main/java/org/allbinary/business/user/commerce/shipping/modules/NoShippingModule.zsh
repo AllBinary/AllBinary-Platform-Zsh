@@ -64,14 +64,14 @@ NoShippingModule__new_0() {
     (( this )); return
 }
 functions -M NoShippingModule__new_0 0 0
-NoShippingModule__m_getCost_1__pO() {
+NoShippingModule__m_getCost_1__pO__xOrderInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_order=${2/#$jMIN/$jMINX}
     local -i l_order=0
     (( l_order = p_order ))
     (( Money__new_0() )); return
     (( 0 )); return
 }
-functions -M NoShippingModule__m_getCost_1__pO 2 2
+functions -M NoShippingModule__m_getCost_1__pO__xOrderInterface 2 2
 NoShippingModule__m_getDescription_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( NoShippingModule__uget_description(this) )); return

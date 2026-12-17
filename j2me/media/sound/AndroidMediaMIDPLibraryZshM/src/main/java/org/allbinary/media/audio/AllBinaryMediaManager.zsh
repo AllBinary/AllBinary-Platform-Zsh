@@ -116,7 +116,7 @@ AllBinaryMediaManager__s_init_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface) ))
+    (( AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(l_soundsFactoryInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -245,7 +245,7 @@ AllBinaryMediaManager__s_createPlayer_1__pS() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSSSU(l_logUtil, jr_concat(jr_concat(jr_str(jr_lit(jls_2159f6500719696a)), jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())), jr_strOfLong(AllBinaryMediaManager__sget_mostUsedTotal())), AllBinaryMediaManager__sget_THIS(), jr_str(jr_lit(jls_ddeabf4d307a47a1)), l_e) ))
+            (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jr_concat(jr_concat(jr_str(jr_lit(jls_2159f6500719696a)), jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())), jr_strOfLong(AllBinaryMediaManager__sget_mostUsedTotal())), AllBinaryMediaManager__sget_THIS(), jr_str(jr_lit(jls_ddeabf4d307a47a1)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

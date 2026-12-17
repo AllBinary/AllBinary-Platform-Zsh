@@ -4601,7 +4601,7 @@ NoDecimalTrigTable__m_antiTanDebug_4__pIIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_548c8e575f2b1760))), l_screenX), jr_str(jr_lit(jls_16f372857731e10d))), l_screenY), jr_str(jr_lit(jls_e6b5ffc6e9faf826))), l_targetX), jr_str(jr_lit(jls_b403ffccb654808d))), l_targetY)), this, l_METHOD_NAME) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_548c8e575f2b1760))), l_screenX), jr_str(jr_lit(jls_16f372857731e10d))), l_screenY), jr_str(jr_lit(jls_e6b5ffc6e9faf826))), l_targetX), jr_str(jr_lit(jls_b403ffccb654808d))), l_targetY)), this, l_METHOD_NAME) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -4687,7 +4687,7 @@ NoDecimalTrigTable__m_antiTanDebug_4__pIIII() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendshort_1__hI(jm_append_1__hS(jm_appendshort_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0())), l_index), jr_str(jr_lit(jls_1bc5d4ddbc524ccb))), l_index2), jgetf_DX_LABEL(PositionStrings__s_getInstance_0())), jr_aget(l_dx, l_index)), jgetf_DY_LABEL(PositionStrings__s_getInstance_0())), jr_aget(l_dy, l_index2)), l_TARGET_ANGLE), l_angleOfTarget), jgetf_EQUALS(CommonSeps__s_getInstance_0())), jm_getValue_0(l_angle))), this, l_METHOD_NAME) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendshort_1__hI(jm_append_1__hS(jm_appendshort_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0())), l_index), jr_str(jr_lit(jls_1bc5d4ddbc524ccb))), l_index2), jgetf_DX_LABEL(PositionStrings__s_getInstance_0())), jr_aget(l_dx, l_index)), jgetf_DY_LABEL(PositionStrings__s_getInstance_0())), jr_aget(l_dy, l_index2)), l_TARGET_ANGLE), l_angleOfTarget), jgetf_EQUALS(CommonSeps__s_getInstance_0())), jm_getValue_0(l_angle))), this, l_METHOD_NAME) ))
             if (( (jexc != 0) )); then
                 break
             fi

@@ -51,12 +51,12 @@ TransformInfoHttp__init_3() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_edfb5bada97e32fd))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_edfb5bada97e32fd))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_override_1__hO(this, l_propertiesHashMap) ))
+    (( jm_override_1__hO__xHashMap(this, l_propertiesHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,7 +91,7 @@ TransformInfoHttp__init_b_3() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_1473c2bac3311014))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_1473c2bac3311014))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -100,7 +100,7 @@ TransformInfoHttp__init_b_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_override_1__hO(this, l_propertiesHashMap) ))
+    (( jm_override_1__hO__xHashMap(this, l_propertiesHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -135,12 +135,12 @@ TransformInfoHttp__init_c_3() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_c55f726bb2bdcc79))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_c55f726bb2bdcc79))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_set_1__hO(this, l_databaseHashMap) ))
+    (( jm_set_1__hO__xHashMap(this, l_databaseHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -174,12 +174,12 @@ TransformInfoHttp__init_2() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_30f23d99940e478d))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_30f23d99940e478d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_set_1__hO(this, l_propertiesHashMap) ))
+    (( jm_set_1__hO__xHashMap(this, l_propertiesHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -226,12 +226,12 @@ TransformInfoHttp__new_1() {
     (( this )); return
 }
 functions -M TransformInfoHttp__new_1 1 1
-TransformInfoHttp__m_set_1__pO() {
+TransformInfoHttp__m_set_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_transformInfoData=0 l_stringValidationUtil=0 l_objectConfigString=0
     (( l_hashMap = p_hashMap ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5bf511272ab0f252)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -240,19 +240,19 @@ TransformInfoHttp__m_set_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setName_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_NAME(l_transformInfoData))) ))
+    (( jm_setName_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_NAME(l_transformInfoData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setStoreName_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))) ))
+    (( jm_setStoreName_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setObjectFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData))) ))
+    (( jm_setObjectFile_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setObject_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECT(l_transformInfoData))) ))
+    (( jm_setObject_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_OBJECT(l_transformInfoData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -275,37 +275,37 @@ TransformInfoHttp__m_set_1__pO() {
             (( 0 )); return
         fi
     fi
-    if (( jt(jnot(jm_isEmpty_1__hO(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData))))) )); then
-        (( jm_setObjectConfigFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData))) ))
+    if (( jt(jnot(jm_isEmpty_1__hO__xString(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData))))) )); then
+        (( jm_setObjectConfigFile_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_setTemplateFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData))) ))
+    (( jm_setTemplateFile_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTemplate_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATE(l_transformInfoData))) ))
+    (( jm_setTemplate_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATE(l_transformInfoData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDataFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData))) ))
+    (( jm_setDataFile_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setData_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_DATA(l_transformInfoData))) ))
+    (( jm_setData_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_DATA(l_transformInfoData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hUOS(TransformInfoHttp__uget_logUtil(this), jm_log_0(this), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
+        (( jm_putF_3__hUOS__x0_0_String(TransformInfoHttp__uget_logUtil(this), jm_log_0(this), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M TransformInfoHttp__m_set_1__pO 2 2
+functions -M TransformInfoHttp__m_set_1__pO__xHashMap 2 2
 TransformInfoHttp__m_getWeblisketSession_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_getWeblisketSession_0(TransformInfoHttp__uget_abContext(this)) )); return

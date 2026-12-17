@@ -56,14 +56,14 @@ GLHolder__new_0() {
     (( this )); return
 }
 functions -M GLHolder__new_0 0 0
-GLHolder__m_runOnSurfaceCreated_1__pO() {
+GLHolder__m_runOnSurfaceCreated_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_renderer=${2/#$jMIN/$jMINX}
     local -i l_renderer=0
     (( l_renderer = p_renderer ))
     (( 0 )); return
 }
-functions -M GLHolder__m_runOnSurfaceCreated_1__pO 2 2
-GLHolder__m_runOnSurfaceChanged_3__pOII() {
+functions -M GLHolder__m_runOnSurfaceCreated_1__pO__xAny 2 2
+GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_renderer=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
     local -i l_renderer=0 l_width=0 l_height=0
     (( l_renderer = p_renderer ))
@@ -71,12 +71,12 @@ GLHolder__m_runOnSurfaceChanged_3__pOII() {
     (( l_height = p_height ))
     (( 0 )); return
 }
-functions -M GLHolder__m_runOnSurfaceChanged_3__pOII 4 4
-GLHolder__m_run_1__pO() {
+functions -M GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int 4 4
+GLHolder__m_run_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_renderer=${2/#$jMIN/$jMINX}
     local -i l_renderer=0
     (( l_renderer = p_renderer ))
     (( 0 )); return
 }
-functions -M GLHolder__m_run_1__pO 2 2
+functions -M GLHolder__m_run_1__pO__xAny 2 2
 

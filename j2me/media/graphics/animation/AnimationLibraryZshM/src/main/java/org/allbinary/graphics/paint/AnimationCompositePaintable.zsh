@@ -56,26 +56,26 @@ AnimationCompositePaintable__new_1() {
     (( this )); return
 }
 functions -M AnimationCompositePaintable__new_1 1 1
-AnimationCompositePaintable__m_paint_1__pO() {
+AnimationCompositePaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paintXY_3__hOII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AnimationCompositePaintable__m_paint_1__pO 2 2
-AnimationCompositePaintable__m_paintThreed_1__pO() {
+functions -M AnimationCompositePaintable__m_paint_1__pO__xGraphics 2 2
+AnimationCompositePaintable__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paintThreedXYZ_4__hOIII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0, 0) ))
+    (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AnimationCompositePaintable__m_paintThreed_1__pO 2 2
+functions -M AnimationCompositePaintable__m_paintThreed_1__pO__xGraphics 2 2
 

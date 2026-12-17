@@ -75,7 +75,7 @@ PlatformRecordIdUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M PlatformRecordIdUtil__s_getInstance_0 0 0
-PlatformRecordIdUtil__m_getRecordId_2__pOS() {
+PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_baseRecordId=${3/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_baseRecordId=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -83,7 +83,7 @@ PlatformRecordIdUtil__m_getRecordId_2__pOS() {
     (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(this)), l_baseRecordId)) )); return
     (( 0 )); return
 }
-functions -M PlatformRecordIdUtil__m_getRecordId_2__pOS 3 3
+functions -M PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_83b1fce595261624=(65 78 68)
 

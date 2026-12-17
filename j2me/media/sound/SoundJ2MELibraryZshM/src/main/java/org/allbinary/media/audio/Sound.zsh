@@ -72,14 +72,14 @@ Sound__m_getPlayerP_0() {
     (( 0 )); return
 }
 functions -M Sound__m_getPlayerP_0 1 1
-Sound__m_setPlayerP_1__pO() {
+Sound__m_setPlayerP_1__pO__xPlayer() {
     local -i this=${1/#$jMIN/$jMINX} p_player=${2/#$jMIN/$jMINX}
     local -i l_player=0
     (( l_player = p_player ))
     (( Sound__uset_player(this, l_player) ))
     (( 0 )); return
 }
-functions -M Sound__m_setPlayerP_1__pO 2 2
+functions -M Sound__m_setPlayerP_1__pO__xPlayer 2 2
 Sound__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -108,7 +108,7 @@ Sound__m_run_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

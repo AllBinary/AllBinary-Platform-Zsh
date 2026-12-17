@@ -60,15 +60,15 @@ InputAutomationModuleOSGIServiceVisitor__new_0() {
     (( this )); return
 }
 functions -M InputAutomationModuleOSGIServiceVisitor__new_0 0 0
-InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO() {
+InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( jm_visit_1__hO(this, l_anyType) )); return
+    (( jm_visit_1__hO__xOSGIServiceInterface(this, l_anyType) )); return
     (( 0 )); return
 }
-functions -M InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO 2 2
-InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO() {
+functions -M InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xAny 2 2
+InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_osgiServiceInterface=${2/#$jMIN/$jMINX}
     local -i l_osgiServiceInterface=0 l_inputAutomationModuleService=0 l_inputAutomationModuleInterfaceArray=0 l_index=0 jfirst_N68828=0 l_e=0
     (( l_osgiServiceInterface = p_osgiServiceInterface ))
@@ -102,7 +102,7 @@ InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InputAutomationModuleOSGIServiceVisitor__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationModuleOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e246c779473efd5b)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationModuleOSGIServiceVisitor__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationModuleOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e246c779473efd5b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -113,7 +113,7 @@ InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO 2 2
+functions -M InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_e246c779473efd5b=(118 105 115 105 116)
 

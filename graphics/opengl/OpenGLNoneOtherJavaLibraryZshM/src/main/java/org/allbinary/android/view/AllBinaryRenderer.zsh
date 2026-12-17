@@ -70,13 +70,13 @@ AllBinaryRenderer__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AllBinaryRenderer__s_getInstance_0 0 0
-AllBinaryRenderer__m_setRunnable_1__pO() {
+AllBinaryRenderer__m_setRunnable_1__pO__xRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_runnable=${2/#$jMIN/$jMINX}
     local -i l_runnable=0
     (( l_runnable = p_runnable ))
     (( 0 )); return
 }
-functions -M AllBinaryRenderer__m_setRunnable_1__pO 2 2
+functions -M AllBinaryRenderer__m_setRunnable_1__pO__xRunnable 2 2
 AllBinaryRenderer__m_clearRunnable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

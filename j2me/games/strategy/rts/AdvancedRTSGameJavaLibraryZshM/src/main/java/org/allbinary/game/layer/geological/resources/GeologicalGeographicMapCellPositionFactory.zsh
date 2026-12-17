@@ -56,7 +56,7 @@ GeologicalGeographicMapCellPositionFactory__new_1() {
     (( this )); return
 }
 functions -M GeologicalGeographicMapCellPositionFactory__new_1 1 1
-GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII() {
+GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_i_column=${3/#$jMIN/$jMINX} p_i_row=${4/#$jMIN/$jMINX} p_columns=${5/#$jMIN/$jMINX} p_rows=${6/#$jMIN/$jMINX} p_width=${7/#$jMIN/$jMINX} p_height=${8/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_i_column=0 l_i_row=0 l_columns=0 l_rows=0 l_width=0 l_height=0 l_tiledLayer=0 l_resources=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -77,5 +77,5 @@ GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII() {
     (( GeologicalGeographicMapCellPosition__new_7(l_i_column, l_i_row, l_columns, l_rows, l_width, l_height, GeologicalResource__new_1(l_resources)) )); return
     (( 0 )); return
 }
-functions -M GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII 8 8
+functions -M GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int 8 8
 

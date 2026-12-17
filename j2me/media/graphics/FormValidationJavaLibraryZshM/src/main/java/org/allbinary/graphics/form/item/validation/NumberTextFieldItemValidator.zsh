@@ -62,22 +62,22 @@ NumberTextFieldItemValidator__new_4() {
     (( this )); return
 }
 functions -M NumberTextFieldItemValidator__new_4 4 4
-NumberTextFieldItemValidator__m_isNumberValid_1__pO() {
+NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
     (( jgetf_TRUE(BooleanFactory__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M NumberTextFieldItemValidator__m_isNumberValid_1__pO 2 2
-NumberTextFieldItemValidator__m_toNumberVector_1__pO() {
+functions -M NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger 2 2
+NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
     (( BasicArrayListD__new_0() )); return
     (( 0 )); return
 }
-functions -M NumberTextFieldItemValidator__m_toNumberVector_1__pO 2 2
+functions -M NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger 2 2
 NumberTextFieldItemValidator__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_result=0 l_string=0 l_textLength=0 l_e=0

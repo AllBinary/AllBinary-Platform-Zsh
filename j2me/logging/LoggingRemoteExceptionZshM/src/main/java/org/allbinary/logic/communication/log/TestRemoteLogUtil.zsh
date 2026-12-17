@@ -52,7 +52,7 @@ TestRemoteLogUtil__init_0() {
         (( 0 )); return
     fi
     (( TestRemoteLogUtil__initFields(this) ))
-    (( jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), TestRemoteLogUtil__sget_PATH()) ))
+    (( jm_init_2__hUS__x0_String(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), TestRemoteLogUtil__sget_PATH()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -64,7 +64,7 @@ TestRemoteLogUtil__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_e70d5571fe3ff326)), jr_str(jr_lit(jls_db28223d30cbbafd)), Exception__new_1(jr_str(jr_lit(jls_518bc52d600d4c0d)))) ))
+    (( jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_e70d5571fe3ff326)), jr_str(jr_lit(jls_db28223d30cbbafd)), Exception__new_1(jr_str(jr_lit(jls_518bc52d600d4c0d)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

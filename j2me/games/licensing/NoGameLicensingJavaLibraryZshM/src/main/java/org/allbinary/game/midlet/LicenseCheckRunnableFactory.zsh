@@ -50,12 +50,12 @@ LicenseCheckRunnableFactory__new_0() {
     (( this )); return
 }
 functions -M LicenseCheckRunnableFactory__new_0 0 0
-LicenseCheckRunnableFactory__m_getInstance_1__pO() {
+LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet() {
     local -i this=${1/#$jMIN/$jMINX} p_specialDemoGameMidlet=${2/#$jMIN/$jMINX}
     local -i l_specialDemoGameMidlet=0
     (( l_specialDemoGameMidlet = p_specialDemoGameMidlet ))
     (( NullABRunnable__s_getInstance_0() )); return
     (( 0 )); return
 }
-functions -M LicenseCheckRunnableFactory__m_getInstance_1__pO 2 2
+functions -M LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet 2 2
 

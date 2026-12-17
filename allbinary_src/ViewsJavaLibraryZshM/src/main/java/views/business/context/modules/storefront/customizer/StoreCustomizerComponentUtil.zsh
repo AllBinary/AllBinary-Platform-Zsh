@@ -76,13 +76,13 @@ StoreCustomizerComponentUtil__new_0() {
     (( this )); return
 }
 functions -M StoreCustomizerComponentUtil__new_0 0 0
-StoreCustomizerComponentUtil__m_generate_2__pOO() {
+StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_customizerUtil=0 l_allCustomizedViews=0 l_size=0 l_index=0 jfirst_N70557=0 l_nextTransformInfoInterface=0 l_allViewsToBeModified=0
+    local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_customizerUtil=0 l_allCustomizedViews=0 l_size=0 l_index=0 jfirst_N70659=0 l_nextTransformInfoInterface=0 l_allViewsToBeModified=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoInterface = p_transformInfoInterface ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_10fdcf08011e0425)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
+        (( jm_putF_3__hSOS__xString_0_String(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_10fdcf08011e0425)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -91,7 +91,7 @@ StoreCustomizerComponentUtil__m_generate_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_allCustomizedViews = jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO(l_customizerUtil, l_transformInfoInterface) ))
+    (( l_allCustomizedViews = jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface(l_customizerUtil, l_transformInfoInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -100,12 +100,12 @@ StoreCustomizerComponentUtil__m_generate_2__pOO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70557 = 1 ))
+    (( jfirst_N70659 = 1 ))
     while true; do
-        if (( (!jfirst_N70557) )); then
+        if (( (!jfirst_N70659) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70557 = 0 ))
+        (( jfirst_N70659 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -113,17 +113,17 @@ StoreCustomizerComponentUtil__m_generate_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_allViewsToBeModified = jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface) ))
+        (( l_allViewsToBeModified = jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO__xTransformInfoInterface_TransformInfo(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ce1c894d587bb54c)), jm_getName_0(l_nextTransformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
+            (( jm_putF_3__hSOS__xString_0_String(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ce1c894d587bb54c)), jm_getName_0(l_nextTransformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( jm_generate_3__hOOO(this, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified) ))
+        (( jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList(this, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -134,10 +134,10 @@ StoreCustomizerComponentUtil__m_generate_2__pOO() {
     (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M StoreCustomizerComponentUtil__m_generate_2__pOO 3 3
-StoreCustomizerComponentUtil__m_generate_3__pOOO() {
+functions -M StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface 3 3
+StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX} p_allViewsToBeModifiedVector=${4/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_allViewsToBeModifiedVector=0 l_customizerUtil=0 l_size=0 l_index=0 jfirst_N71134=0 l_nextTransformInfoInterface=0 l_specifiedTransformInfoInterface=0
+    local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_allViewsToBeModifiedVector=0 l_customizerUtil=0 l_size=0 l_index=0 jfirst_N71236=0 l_nextTransformInfoInterface=0 l_specifiedTransformInfoInterface=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoInterface = p_transformInfoInterface ))
     (( l_allViewsToBeModifiedVector = p_allViewsToBeModifiedVector ))
@@ -150,12 +150,12 @@ StoreCustomizerComponentUtil__m_generate_3__pOOO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71134 = 1 ))
+    (( jfirst_N71236 = 1 ))
     while true; do
-        if (( (!jfirst_N71134) )); then
+        if (( (!jfirst_N71236) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71134 = 0 ))
+        (( jfirst_N71236 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -163,17 +163,17 @@ StoreCustomizerComponentUtil__m_generate_3__pOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_specifiedTransformInfoInterface = jm_getTransformInfoInterfaceToCustomize_2__hOO(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface) ))
+        (( l_specifiedTransformInfoInterface = jm_getTransformInfoInterfaceToCustomize_2__hOO__xTransformInfoInterface_TransformInfo(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_767702c7d2af2b39)), jm_getName_0(l_specifiedTransformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
+            (( jm_putF_3__hSOS__xString_0_String(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_767702c7d2af2b39)), jm_getName_0(l_specifiedTransformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( jm_generate_3__hOOO(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface) ))
+        (( jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfo_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -183,7 +183,7 @@ StoreCustomizerComponentUtil__m_generate_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M StoreCustomizerComponentUtil__m_generate_3__pOOO 4 4
+functions -M StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_10fdcf08011e0425=(71 101 110 101 114 97 116 105 110 103 32 77 111 100 105 102 105 101 100 32 86 105 101 119 115 32 70 111 114 58 32)
 typeset -ga jls_c9897aae90b01a92=(103 101 110 101 114 97 116 101 77 111 100 105 102 105 101 100 86 105 101 119 115 40 41)

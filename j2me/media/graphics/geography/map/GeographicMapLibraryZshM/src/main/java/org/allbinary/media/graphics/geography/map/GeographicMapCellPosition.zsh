@@ -92,12 +92,12 @@ GeographicMapCellPosition__m_getMidPoint_0() {
     (( 0 )); return
 }
 functions -M GeographicMapCellPosition__m_getMidPoint_0 1 1
-GeographicMapCellPosition__m_setMidPoint_1__pO() {
+GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_midPoint=${2/#$jMIN/$jMINX}
     local -i l_midPoint=0
     (( l_midPoint = p_midPoint ))
     (( GeographicMapCellPosition__uset_midPoint(this, l_midPoint) ))
     (( 0 )); return
 }
-functions -M GeographicMapCellPosition__m_setMidPoint_1__pO 2 2
+functions -M GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint 2 2
 

@@ -50,13 +50,13 @@ AllBinaryTiledLayerFactory__new_0() {
     (( this )); return
 }
 functions -M AllBinaryTiledLayerFactory__new_0 0 0
-AllBinaryTiledLayerFactory__m_getInstance_2__pOO() {
+AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData() {
     local -i this=${1/#$jMIN/$jMINX} p_raceTrackInfo=${2/#$jMIN/$jMINX} p_raceTrackData=${3/#$jMIN/$jMINX}
     local -i l_raceTrackInfo=0 l_raceTrackData=0 l_allbinaryTiledLayer=0 l_tiledLayer=0
     (( l_raceTrackInfo = p_raceTrackInfo ))
     (( l_raceTrackData = p_raceTrackData ))
     (( l_allbinaryTiledLayer = 0 ))
-    (( l_tiledLayer = jm_getInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData) ))
+    (( l_tiledLayer = jm_getInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -71,8 +71,8 @@ AllBinaryTiledLayerFactory__m_getInstance_2__pOO() {
     (( l_allbinaryTiledLayer )); return
     (( 0 )); return
 }
-functions -M AllBinaryTiledLayerFactory__m_getInstance_2__pOO 3 3
-AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO() {
+functions -M AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData 3 3
+AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData() {
     local -i this=${1/#$jMIN/$jMINX} p_raceTrackData=${2/#$jMIN/$jMINX}
     local -i l_raceTrackData=0 l_smallIntegerSingletonFactory=0 l_tiledLayer=0 l_allbinaryTiledLayer=0
     (( l_raceTrackData = p_raceTrackData ))
@@ -80,7 +80,7 @@ AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_tiledLayer = jm_getMiniInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData) ))
+    (( l_tiledLayer = jm_getMiniInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -95,5 +95,5 @@ AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO() {
     (( l_allbinaryTiledLayer )); return
     (( 0 )); return
 }
-functions -M AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO 2 2
+functions -M AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData 2 2
 

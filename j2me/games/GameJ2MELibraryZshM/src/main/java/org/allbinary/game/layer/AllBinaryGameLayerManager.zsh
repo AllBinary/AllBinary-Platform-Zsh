@@ -133,7 +133,7 @@ AllBinaryGameLayerManager__m_getBackgroundBasicColor_0() {
     (( 0 )); return
 }
 functions -M AllBinaryGameLayerManager__m_getBackgroundBasicColor_0 1 1
-AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO() {
+AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_backgroundBasicColor=${2/#$jMIN/$jMINX}
     local -i l_backgroundBasicColor=0
     (( l_backgroundBasicColor = p_backgroundBasicColor ))
@@ -144,14 +144,14 @@ AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO 2 2
+functions -M AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor 2 2
 AllBinaryGameLayerManager__m_getForegroundBasicColor_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AllBinaryGameLayerManager__uget_foregroundBasicColor(this) )); return
     (( 0 )); return
 }
 functions -M AllBinaryGameLayerManager__m_getForegroundBasicColor_0 1 1
-AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO() {
+AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_foregroundBasicColor=${2/#$jMIN/$jMINX}
     local -i l_foregroundBasicColor=0
     (( l_foregroundBasicColor = p_foregroundBasicColor ))
@@ -162,22 +162,22 @@ AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO 2 2
+functions -M AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor 2 2
 AllBinaryGameLayerManager__m_getGameInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AllBinaryGameLayerManager__uget_gameInfo(this) )); return
     (( 0 )); return
 }
 functions -M AllBinaryGameLayerManager__m_getGameInfo_0 1 1
-AllBinaryGameLayerManager__m_setGameInfo_1__pO() {
+AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_gameInfo=${2/#$jMIN/$jMINX}
     local -i l_gameInfo=0
     (( l_gameInfo = p_gameInfo ))
     (( AllBinaryGameLayerManager__uset_gameInfo(this, l_gameInfo) ))
     (( 0 )); return
 }
-functions -M AllBinaryGameLayerManager__m_setGameInfo_1__pO 2 2
-AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO() {
+functions -M AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo 2 2
+AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0 l_layerProcessorInterfaceArray=0 l_size=0 l_index=0 jfirst_N71323=0
     (( l_list = p_list ))
@@ -204,21 +204,21 @@ AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayerProcessorArray_1__hA(this, l_layerProcessorInterfaceArray) ))
+    (( jm_setLayerProcessorArray_1__hA__xLayerProcessorA(this, l_layerProcessorInterfaceArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO 2 2
-AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO() {
+functions -M AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList 2 2
+AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_playerGameInputCompositeInterface=${2/#$jMIN/$jMINX}
     local -i l_playerGameInputCompositeInterface=0
     (( l_playerGameInputCompositeInterface = p_playerGameInputCompositeInterface ))
     (( AllBinaryGameLayerManager__uset_playerGameInputCompositeInterface(this, l_playerGameInputCompositeInterface) ))
     (( 0 )); return
 }
-functions -M AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO 2 2
+functions -M AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface 2 2
 AllBinaryGameLayerManager__m_getPlayerGameInputCompositeInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AllBinaryGameLayerManager__uget_playerGameInputCompositeInterface(this) )); return

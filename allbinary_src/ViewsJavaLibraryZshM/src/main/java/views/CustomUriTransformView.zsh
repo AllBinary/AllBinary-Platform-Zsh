@@ -57,12 +57,12 @@ CustomUriTransformView__init_1() {
     fi
     (( CustomUriTransformView__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(CustomUriTransformView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(CustomUriTransformView__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(CustomUriTransformView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(CustomUriTransformView__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_setTransformInfoInterface_1__hO(this, l_transformInfoInterface) ))
+    (( jm_setTransformInfoInterface_1__hO__xTransformInfoInterface(this, l_transformInfoInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,28 +97,28 @@ CustomUriTransformView__m_getTransformInfoInterface_0() {
     (( 0 )); return
 }
 functions -M CustomUriTransformView__m_getTransformInfoInterface_0 1 1
-CustomUriTransformView__m_setTransformInfoInterface_1__pO() {
+CustomUriTransformView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX}
     local -i l_transformInfoInterface=0
     (( l_transformInfoInterface = p_transformInfoInterface ))
     (( CustomUriTransformView__uset_transformInfoInterface(this, l_transformInfoInterface) ))
     (( 0 )); return
 }
-functions -M CustomUriTransformView__m_setTransformInfoInterface_1__pO 2 2
+functions -M CustomUriTransformView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface 2 2
 CustomUriTransformView__m_getTransformDocumentInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CustomUriTransformView__uget_transformDocumentInterface(this) )); return
     (( 0 )); return
 }
 functions -M CustomUriTransformView__m_getTransformDocumentInterface_0 1 1
-CustomUriTransformView__m_setTransformDocumentInterface_1__pO() {
+CustomUriTransformView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_transformDocumentInterface=${2/#$jMIN/$jMINX}
     local -i l_transformDocumentInterface=0
     (( l_transformDocumentInterface = p_transformDocumentInterface ))
     (( CustomUriTransformView__uset_transformDocumentInterface(this, l_transformDocumentInterface) ))
     (( 0 )); return
 }
-functions -M CustomUriTransformView__m_setTransformDocumentInterface_1__pO 2 2
+functions -M CustomUriTransformView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface 2 2
 CustomUriTransformView__m_toXmlDoc_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_getDoc_0(CustomUriTransformView__uget_transformDocumentInterface(this)) )); return
@@ -132,12 +132,12 @@ CustomUriTransformView__m_getDoc_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_dataNode = jm_importNode_2__hUZ(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), jm_getFirstChild_0(l_document), 1) ))
+    (( l_dataNode = jm_importNode_2__hUZ__x0_boolean(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), jm_getFirstChild_0(l_document), 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_dataNode != 0))) )); then
-        (( jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode) ))
+        (( jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -165,7 +165,7 @@ CustomUriTransformView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CustomUriTransformView__uget_logUtil(this), jgetf_EXCEPTION(CustomUriTransformView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CustomUriTransformView__uget_logUtil(this), jgetf_EXCEPTION(CustomUriTransformView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

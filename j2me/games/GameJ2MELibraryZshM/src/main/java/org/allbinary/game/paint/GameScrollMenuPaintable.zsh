@@ -42,7 +42,7 @@ GameScrollMenuPaintable__init_4() {
         (( 0 )); return
     fi
     (( GameScrollMenuPaintable__initFields(this) ))
-    (( jm_setColor_1__hO(this, l_basicColor) ))
+    (( jm_setColor_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,16 +76,16 @@ GameScrollMenuPaintable__m_setState_1__pI() {
     (( 0 )); return
 }
 functions -M GameScrollMenuPaintable__m_setState_1__pI 2 2
-GameScrollMenuPaintable__m_onEvent_1__pO() {
+GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
     (( 0 )); return
 }
-functions -M GameScrollMenuPaintable__m_onEvent_1__pO 2 2
-GameScrollMenuPaintable__m_setColor_1__pO() {
+functions -M GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
-    local -i l_basicColor=0 l_mainGameDemoStatePaintable=0 l_formPaintable=0 l_scrollSelectionForm=0 l_item=0 l_stringComponent=0 l_index=0 jfirst_N74560=0
+    local -i l_basicColor=0 l_mainGameDemoStatePaintable=0 l_formPaintable=0 l_scrollSelectionForm=0 l_item=0 l_stringComponent=0 l_index=0 jfirst_N74595=0
     (( l_basicColor = p_basicColor ))
     (( l_mainGameDemoStatePaintable = jm_getMainDemoStatePaintable_0(this) ))
     if (( (jexc != 0) )); then
@@ -99,23 +99,23 @@ GameScrollMenuPaintable__m_setColor_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setButtonBasicColor_1__hO(l_scrollSelectionForm, l_basicColor) ))
+    (( jm_setButtonBasicColor_1__hO__xBasicColor(l_scrollSelectionForm, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_item = 0 ))
     (( l_stringComponent = 0 ))
     (( l_index = ji((jm_size_0(l_scrollSelectionForm) - 1)) ))
-    (( jfirst_N74560 = 1 ))
+    (( jfirst_N74595 = 1 ))
     while true; do
-        if (( (!jfirst_N74560) )); then
+        if (( (!jfirst_N74595) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N74560 = 0 ))
+        (( jfirst_N74595 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -128,7 +128,7 @@ GameScrollMenuPaintable__m_setColor_1__pO() {
             break
         fi
         if (( jt(jb((l_stringComponent != 0))) )); then
-            (( jm_setForegroundBasicColor_1__hO(l_stringComponent, l_basicColor) ))
+            (( jm_setForegroundBasicColor_1__hO__xBasicColor(l_stringComponent, l_basicColor) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -139,5 +139,5 @@ GameScrollMenuPaintable__m_setColor_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GameScrollMenuPaintable__m_setColor_1__pO 2 2
+functions -M GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor 2 2
 

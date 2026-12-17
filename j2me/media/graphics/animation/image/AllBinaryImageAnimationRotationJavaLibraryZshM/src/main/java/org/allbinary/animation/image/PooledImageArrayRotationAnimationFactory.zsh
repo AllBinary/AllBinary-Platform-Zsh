@@ -93,7 +93,7 @@ PooledImageArrayRotationAnimationFactory__init_7() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_imageArray = jm_generate_3__hOII(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle) ))
+    (( l_imageArray = jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -124,11 +124,11 @@ PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI() {
     (( 0 )); return
 }
 functions -M PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI 2 2
-PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO() {
+PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
     (( 0 )); return
 }
-functions -M PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO 2 2
+functions -M PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2 2
 

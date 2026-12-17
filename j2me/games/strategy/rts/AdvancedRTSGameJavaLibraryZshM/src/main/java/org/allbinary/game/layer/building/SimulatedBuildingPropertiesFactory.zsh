@@ -70,15 +70,15 @@ SimulatedBuildingPropertiesFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M SimulatedBuildingPropertiesFactory__s_getInstance_0 0 0
-SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO() {
+SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_buildingLayer=${2/#$jMIN/$jMINX}
     local -i l_buildingLayer=0
     (( l_buildingLayer = p_buildingLayer ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO 2 2
-SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO() {
+functions -M SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer 2 2
+SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_buildingLayer=${2/#$jMIN/$jMINX}
     local -i l_buildingLayer=0 l_damageFloaters=0
     (( l_buildingLayer = p_buildingLayer ))
@@ -90,27 +90,27 @@ SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO() {
     (( l_damageFloaters )); return
     (( 0 )); return
 }
-functions -M SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO 2 2
-SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO() {
+functions -M SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer 2 2
+SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_buildingLayer=${2/#$jMIN/$jMINX}
     local -i l_buildingLayer=0
     (( l_buildingLayer = p_buildingLayer ))
     (( NullPaintable__s_getInstance_0() )); return
     (( 0 )); return
 }
-functions -M SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO 2 2
+functions -M SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer 2 2
 SimulatedBuildingPropertiesFactory__m_getHashtable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jgetf_NULL_TABLE(StdUtil__s_getInstance_0()) )); return
     (( 0 )); return
 }
 functions -M SimulatedBuildingPropertiesFactory__m_getHashtable_0 1 1
-SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO() {
+SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_buildingLayer=${2/#$jMIN/$jMINX}
     local -i l_buildingLayer=0
     (( l_buildingLayer = p_buildingLayer ))
     (( TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO 2 2
+functions -M SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer 2 2
 

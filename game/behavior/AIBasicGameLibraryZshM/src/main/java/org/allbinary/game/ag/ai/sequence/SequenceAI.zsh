@@ -71,17 +71,17 @@ SequenceAI__new_3() {
     (( this )); return
 }
 functions -M SequenceAI__new_3 3 3
-SequenceAI__m_processAI_1__pO() {
+SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
-    (( jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager) ))
+    (( jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M SequenceAI__m_processAI_1__pO 2 2
+functions -M SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 SequenceAI__m_next_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_artificialIntelligenceInterface=0 l_artificialIntelligenceTransitionInterface=0

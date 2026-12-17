@@ -63,14 +63,14 @@ JTreeInterfaceFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M JTreeInterfaceFactory__s_getInstance_0 0 0
-JTreeInterfaceFactory__m_set_1__pO() {
+JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_jTreeInterface=${2/#$jMIN/$jMINX}
     local -i l_jTreeInterface=0
     (( l_jTreeInterface = p_jTreeInterface ))
     (( JTreeInterfaceFactory__uset_jTreeInterface(this, l_jTreeInterface) ))
     (( 0 )); return
 }
-functions -M JTreeInterfaceFactory__m_set_1__pO 2 2
+functions -M JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface 2 2
 JTreeInterfaceFactory__m_getJTreeInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( JTreeInterfaceFactory__uget_jTreeInterface(this) )); return

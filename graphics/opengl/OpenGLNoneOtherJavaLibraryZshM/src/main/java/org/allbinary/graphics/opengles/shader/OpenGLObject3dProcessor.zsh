@@ -41,15 +41,15 @@ OpenGLObject3dProcessor__new_0() {
     (( this )); return
 }
 functions -M OpenGLObject3dProcessor__new_0 0 0
-OpenGLObject3dProcessor__m_process_2__pOO() {
+OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_object3d=${3/#$jMIN/$jMINX}
     local -i l_gl=0 l_object3d=0
     (( l_gl = p_gl ))
     (( l_object3d = p_object3d ))
     (( 0 )); return
 }
-functions -M OpenGLObject3dProcessor__m_process_2__pOO 3 3
-OpenGLObject3dProcessor__m_process_3__pOOI() {
+functions -M OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any 3 3
+OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_object3d=${3/#$jMIN/$jMINX} p_index=${4/#$jMIN/$jMINX}
     local -i l_gl=0 l_object3d=0 l_index=0
     (( l_gl = p_gl ))
@@ -57,5 +57,5 @@ OpenGLObject3dProcessor__m_process_3__pOOI() {
     (( l_index = p_index ))
     (( 0 )); return
 }
-functions -M OpenGLObject3dProcessor__m_process_3__pOOI 4 4
+functions -M OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int 4 4
 

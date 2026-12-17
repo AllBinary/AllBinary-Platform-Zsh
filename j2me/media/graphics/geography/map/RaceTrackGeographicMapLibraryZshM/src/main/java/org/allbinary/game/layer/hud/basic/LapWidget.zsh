@@ -71,7 +71,7 @@ LapWidget__new_3() {
     (( this )); return
 }
 functions -M LapWidget__new_3 3 3
-LapWidget__m_update_1__pO() {
+LapWidget__m_update_1__pO__xLapInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_lapInfo=${2/#$jMIN/$jMINX}
     local -i l_lapInfo=0 l_stringBuffer=0
     (( l_lapInfo = p_lapInfo ))
@@ -105,18 +105,18 @@ LapWidget__m_update_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M LapWidget__m_update_1__pO 2 2
-LapWidget__m_paint_1__pO() {
+functions -M LapWidget__m_update_1__pO__xLapInfo 2 2
+LapWidget__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this)) ))
+    (( BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, LapWidget__uget_string(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LapWidget__m_paint_1__pO 2 2
+functions -M LapWidget__m_paint_1__pO__xGraphics 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_5aa31a0f4426dab7=(76 97 112 32)
 typeset -ga jls_cf0e8d46cddd3c60=(32 111 102 32)

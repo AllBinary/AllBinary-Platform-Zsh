@@ -91,7 +91,7 @@ AbSqlTableUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AbSqlTableUtil__s_getInstance_0 0 0
-AbSqlTableUtil__m_backupTable_1__pO() {
+AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
     local -i this=${1/#$jMIN/$jMINX} p_abSqlTable=${2/#$jMIN/$jMINX}
     local -i l_abSqlTable=0 l_tableName=0
     (( l_abSqlTable = p_abSqlTable ))
@@ -102,8 +102,8 @@ AbSqlTableUtil__m_backupTable_1__pO() {
     (( jr_concat(jr_concat(AbSqlTableUtil__uget_TABLE_LABEL(this), l_tableName), jr_str(jr_lit(jls_dfba89ccfda13af7))) )); return
     (( 0 )); return
 }
-functions -M AbSqlTableUtil__m_backupTable_1__pO 2 2
-AbSqlTableUtil__m_restoreTable_2__pOO() {
+functions -M AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable 2 2
+AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion() {
     local -i this=${1/#$jMIN/$jMINX} p_abSqlTable=${2/#$jMIN/$jMINX} p_portion=${3/#$jMIN/$jMINX}
     local -i l_abSqlTable=0 l_portion=0 l_tableName=0 l_stringBuffer=0
     (( l_abSqlTable = p_abSqlTable ))
@@ -131,7 +131,7 @@ AbSqlTableUtil__m_restoreTable_2__pOO() {
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
 }
-functions -M AbSqlTableUtil__m_restoreTable_2__pOO 3 3
+functions -M AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_2b3a0459f9b9ef5d=(84 97 98 108 101 58 32)
 typeset -ga jls_dfba89ccfda13af7=(32 66 97 99 107 117 112 32 70 97 105 108 101 100)

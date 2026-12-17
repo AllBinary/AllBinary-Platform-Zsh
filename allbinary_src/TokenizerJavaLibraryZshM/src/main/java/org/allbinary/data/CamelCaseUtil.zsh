@@ -75,9 +75,9 @@ CamelCaseUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M CamelCaseUtil__s_getInstance_0 0 0
-CamelCaseUtil__m_getAsCamelCase_2__pSO() {
+CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX} p_stringBuilder=${3/#$jMIN/$jMINX}
-    local -i l_string=0 l_stringBuilder=0 l_stringValidationUtil=0 l_list=0 l_tokenizer=0 l_size=0 l_word=0 l_i=0 jfirst_N68086=0
+    local -i l_string=0 l_stringBuilder=0 l_stringValidationUtil=0 l_list=0 l_tokenizer=0 l_size=0 l_word=0 l_i=0 jfirst_N69269=0
     (( l_string = p_string ))
     (( l_stringBuilder = p_stringBuilder ))
     (( l_stringValidationUtil = StringValidationUtil__s_getInstance_0() ))
@@ -96,7 +96,7 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list) ))
+    (( jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_string, l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,12 +106,12 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO() {
     fi
     (( l_word = 0 ))
     (( l_i = 0 ))
-    (( jfirst_N68086 = 1 ))
+    (( jfirst_N69269 = 1 ))
     while true; do
-        if (( (!jfirst_N68086) )); then
+        if (( (!jfirst_N69269) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N68086 = 0 ))
+        (( jfirst_N69269 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -134,5 +134,5 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO() {
     (( jm_toString_0(l_stringBuilder) )); return
     (( 0 )); return
 }
-functions -M CamelCaseUtil__m_getAsCamelCase_2__pSO 3 3
+functions -M CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker 3 3
 

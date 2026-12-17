@@ -88,7 +88,7 @@ SelectionHudPaintable__new_0() {
     (( this )); return
 }
 functions -M SelectionHudPaintable__new_0 0 0
-SelectionHudPaintable__m_updateMeasurement_1__pO() {
+SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_commonButtons=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -110,7 +110,7 @@ SelectionHudPaintable__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M SelectionHudPaintable__m_updateMeasurement_1__pO 2 2
+functions -M SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 SelectionHudPaintable__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_commonButtons=0 l_touchButtonLocationHelper=0 l_displayInfoSingleton=0
@@ -162,14 +162,14 @@ SelectionHudPaintable__m_getPrimitiveLongUtil_0() {
     (( 0 )); return
 }
 functions -M SelectionHudPaintable__m_getPrimitiveLongUtil_0 1 1
-SelectionHudPaintable__m_setAnimationInterface_1__pO() {
+SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX}
     local -i l_animationInterface=0
     (( l_animationInterface = p_animationInterface ))
     (( SelectionHudPaintable__uset_animationInterface(this, l_animationInterface) ))
     (( 0 )); return
 }
-functions -M SelectionHudPaintable__m_setAnimationInterface_1__pO 2 2
+functions -M SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation 2 2
 SelectionHudPaintable__m_getAnimationInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( SelectionHudPaintable__uget_animationInterface(this) )); return
@@ -190,7 +190,7 @@ SelectionHudPaintable__m_getName_0() {
     (( 0 )); return
 }
 functions -M SelectionHudPaintable__m_getName_0 1 1
-SelectionHudPaintable__m_setBasicColorP_1__pO() {
+SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
@@ -201,7 +201,7 @@ SelectionHudPaintable__m_setBasicColorP_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M SelectionHudPaintable__m_setBasicColorP_1__pO 2 2
+functions -M SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor 2 2
 SelectionHudPaintable__m_getBasicColorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( SelectionHudPaintable__uget_basicColor(this) )); return
@@ -248,11 +248,11 @@ SelectionHudPaintable__m_getX_0() {
     (( 0 )); return
 }
 functions -M SelectionHudPaintable__m_getX_0 1 1
-SelectionHudPaintable__m_paint_1__pO() {
+SelectionHudPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_process_1__hO(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -274,5 +274,5 @@ SelectionHudPaintable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M SelectionHudPaintable__m_paint_1__pO 2 2
+functions -M SelectionHudPaintable__m_paint_1__pO__xGraphics 2 2
 

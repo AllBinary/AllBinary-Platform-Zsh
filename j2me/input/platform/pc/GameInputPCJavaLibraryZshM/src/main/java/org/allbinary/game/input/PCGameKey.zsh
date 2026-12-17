@@ -45,7 +45,7 @@ PCGameKey__init_2() {
         (( 0 )); return
     fi
     if (( jt(jb((l_id >= 0))) )); then
-        (( jm_add_2__hIO(InputFactory__s_getInstance_0(), l_id, this) ))
+        (( jm_add_2__hIO__xint_0(InputFactory__s_getInstance_0(), l_id, this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -60,7 +60,7 @@ ThrustAIVisitor__new_0() {
     (( this )); return
 }
 functions -M ThrustAIVisitor__new_0 0 0
-ThrustAIVisitor__m_visit_1__pO() {
+ThrustAIVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0 l_basicAI=0 l_e=0 l_commonStrings=0
     (( l_anyType = p_anyType ))
@@ -79,7 +79,7 @@ ThrustAIVisitor__m_visit_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(ThrustAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ThrustAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -90,5 +90,5 @@ ThrustAIVisitor__m_visit_1__pO() {
     (( ThrustAIVisitor__uget_TRUE(this) )); return
     (( 0 )); return
 }
-functions -M ThrustAIVisitor__m_visit_1__pO 2 2
+functions -M ThrustAIVisitor__m_visit_1__pO__xAny 2 2
 

@@ -48,7 +48,7 @@ AllBinaryFlickerAndroidImageRotationAnimationFactory__init_5() {
         (( 0 )); return
     fi
     (( AllBinaryFlickerAndroidImageRotationAnimationFactory__initFields(this) ))
-    (( jm_setImage_1__hO(this, l_image) ))
+    (( jm_setImage_1__hO__xImage(this, l_image) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,25 +87,25 @@ AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getAngleIncrement_0() {
     (( 0 )); return
 }
 functions -M AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getAngleIncrement_0 1 1
-AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO() {
+AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0
     (( l_image = p_image ))
     (( AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_image(this, l_image) ))
     (( 0 )); return
 }
-functions -M AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO 2 2
+functions -M AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO__xImage 2 2
 AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getImage_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_image(this) )); return
     (( 0 )); return
 }
 functions -M AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getImage_0 1 1
-AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO() {
+AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
     (( 0 )); return
 }
-functions -M AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO 2 2
+functions -M AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2 2
 

@@ -68,11 +68,11 @@ MotionRectanglesWorker__new_1() {
     (( this )); return
 }
 functions -M MotionRectanglesWorker__new_1 1 1
-MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO() {
+MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_imageComparisonResultsEvent=${2/#$jMIN/$jMINX}
     local -i l_imageComparisonResultsEvent=0
     (( l_imageComparisonResultsEvent = p_imageComparisonResultsEvent ))
-    (( jm_add_1__hO(MotionRectanglesWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent) ))
+    (( jm_add_1__hO__xImageComparisonResultsEvent(MotionRectanglesWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -82,18 +82,18 @@ MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO 2 2
-MotionRectanglesWorker__m_onEvent_1__pO() {
+functions -M MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent 2 2
+MotionRectanglesWorker__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryEventObject=${2/#$jMIN/$jMINX}
     local -i l_allBinaryEventObject=0
     (( l_allBinaryEventObject = p_allBinaryEventObject ))
-    (( jm_onImageComparisonResultsEvent_1__hO(this, l_allBinaryEventObject) ))
+    (( jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent(this, l_allBinaryEventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M MotionRectanglesWorker__m_onEvent_1__pO 2 2
+functions -M MotionRectanglesWorker__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 MotionRectanglesWorker__m_isRunning_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MotionRectanglesWorker__uget_running(this) )); return
@@ -112,7 +112,7 @@ MotionRectanglesWorker__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_timeHelper=0 l_imageComparisonResultsEvent=0 l_imageComparisonInfo=0 l_allMotionRectangles=0 l_consolidatedMotionRectangles=0 l_constrainedMotionRectangles=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS(MotionRectanglesWorker__uget_logUtil(this), jgetf_START(MotionRectanglesWorker__uget_commonStrings(this)), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(MotionRectanglesWorker__uget_logUtil(this), jgetf_START(MotionRectanglesWorker__uget_commonStrings(this)), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -136,7 +136,7 @@ MotionRectanglesWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(MotionRectanglesWorker__uget_logUtil(this), jm_toString_0(l_imageComparisonInfo), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(MotionRectanglesWorker__uget_logUtil(this), jm_toString_0(l_imageComparisonInfo), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -144,7 +144,7 @@ MotionRectanglesWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(AllMotionRectanglesResultsCacheSingleton__s_getInstance_0(), MotionRectanglesResultsFrameCacheable__new_2(l_allMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo))) ))
+        (( jm_add_1__hO__xMotionRectanglesResultsFrameCacheable(AllMotionRectanglesResultsCacheSingleton__s_getInstance_0(), MotionRectanglesResultsFrameCacheable__new_2(l_allMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -152,7 +152,7 @@ MotionRectanglesWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0(), MotionRectanglesResultsFrameCacheable__new_2(l_consolidatedMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo))) ))
+        (( jm_add_1__hO__xMotionRectanglesResultsFrameCacheable(ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0(), MotionRectanglesResultsFrameCacheable__new_2(l_consolidatedMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -160,24 +160,24 @@ MotionRectanglesWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_applyMotionRectangleConstraints_1__hO(l_constrainedMotionRectangles, l_consolidatedMotionRectangles) ))
+        (( jm_applyMotionRectangleConstraints_1__hO__xConsolidateMotionRectangles(l_constrainedMotionRectangles, l_consolidatedMotionRectangles) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0(), MotionRectanglesResultsFrameCacheable__new_2(l_constrainedMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo))) ))
+        (( jm_add_1__hO__xMotionRectanglesResultsFrameCacheable(ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0(), MotionRectanglesResultsFrameCacheable__new_2(l_constrainedMotionRectangles, jm_getFrameTwo_0(l_imageComparisonInfo))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_fireEvent_1__hO(this, MotionRectanglesResultsEvent__new_3(this, jm_getFrameTwo_0(l_imageComparisonInfo), l_constrainedMotionRectangles)) ))
+        (( jm_fireEvent_1__hO__xMotionRectanglesResultsEvent(this, MotionRectanglesResultsEvent__new_3(this, jm_getFrameTwo_0(l_imageComparisonInfo), l_constrainedMotionRectangles)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_remove_1__hO(MotionRectanglesWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent) ))
+        (( jm_remove_1__hO__xImageComparisonResultsEvent(MotionRectanglesWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( MotionRectanglesWorker__uset_index(this, jladd(MotionRectanglesWorker__uget_index(this), 1)) ))
-        (( jm_putF_3__hSOS(MotionRectanglesWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(MotionRectanglesWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -185,7 +185,7 @@ MotionRectanglesWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(MotionRectanglesWorker__uget_logUtil(this), jgetf_END(MotionRectanglesWorker__uget_commonStrings(this)), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(MotionRectanglesWorker__uget_logUtil(this), jgetf_END(MotionRectanglesWorker__uget_commonStrings(this)), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -194,7 +194,7 @@ MotionRectanglesWorker__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(MotionRectanglesWorker__uget_logUtil(this), jgetf_EXCEPTION(MotionRectanglesWorker__uget_commonStrings(this)), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(MotionRectanglesWorker__uget_logUtil(this), jgetf_EXCEPTION(MotionRectanglesWorker__uget_commonStrings(this)), this, jgetf_RUN(MotionRectanglesWorker__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

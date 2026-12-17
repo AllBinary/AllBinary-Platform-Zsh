@@ -60,12 +60,12 @@ PathFinderGraphHackVisitorFactory__new_3() {
     (( this )); return
 }
 functions -M PathFinderGraphHackVisitorFactory__new_3 3 3
-PathFinderGraphHackVisitorFactory__m_getInstance_1__pO() {
+PathFinderGraphHackVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
     (( PathFinderGraphHackVisitor__new_4(l_geographicMapInterface, PathFinderGraphHackVisitorFactory__uget_edgeMinimum(this), PathFinderGraphHackVisitorFactory__uget_minPathWeight(this), PathFinderGraphHackVisitorFactory__uget_maxPathWeight(this)) )); return
     (( 0 )); return
 }
-functions -M PathFinderGraphHackVisitorFactory__m_getInstance_1__pO 2 2
+functions -M PathFinderGraphHackVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap 2 2
 

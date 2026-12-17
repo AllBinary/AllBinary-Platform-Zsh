@@ -56,7 +56,7 @@ ScrollSelectionFormTempHorizontalPaintable__new_1() {
     (( this )); return
 }
 functions -M ScrollSelectionFormTempHorizontalPaintable__new_1 1 1
-ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII() {
+ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX} p_item=${4/#$jMIN/$jMINX} p_dx=${5/#$jMIN/$jMINX} p_dy=${6/#$jMIN/$jMINX}
     local -i l_graphics=0 l_index=0 l_item=0 l_dx=0 l_dy=0
     (( l_graphics = p_graphics ))
@@ -64,8 +64,8 @@ ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII() {
     (( l_item = p_item ))
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
-    (( jm_paintItemTempHorizontal_5__hOIOII(ScrollSelectionFormTempHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy) )); return
+    (( jm_paintItemTempHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionFormTempHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy) )); return
     (( 0 )); return
 }
-functions -M ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII 6 6
+functions -M ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6 6
 

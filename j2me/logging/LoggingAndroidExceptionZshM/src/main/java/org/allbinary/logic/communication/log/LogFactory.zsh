@@ -81,7 +81,7 @@ LogFactory__s_getInstanceSE_4__pSSSO() {
     (( l_className = p_className ))
     (( l_functionName = p_functionName ))
     (( l_exception = p_exception ))
-    (( LogFactory__s_getInstance_4__hSSSO(l_specialMessage, l_className, l_functionName, l_exception) )); return
+    (( LogFactory__s_getInstance_4__hSSSO__xString_String_String_Any(l_specialMessage, l_className, l_functionName, l_exception) )); return
     (( 0 )); return
 }
 functions -M LogFactory__s_getInstanceSE_4__pSSSO 4 4

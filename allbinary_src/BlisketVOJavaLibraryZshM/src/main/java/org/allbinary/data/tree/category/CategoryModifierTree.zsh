@@ -53,7 +53,7 @@ CategoryModifierTree__init_1() {
     fi
     (( CategoryModifierTree__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(CategoryModifierTree__uget_logUtil(this), jgetf_START(CategoryModifierTree__uget_commonStrings(this)), this, jr_str(jr_lit(jls_fed20979de5c77c3))) ))
+        (( jm_putF_3__hSOS__xString_0_String(CategoryModifierTree__uget_logUtil(this), jgetf_START(CategoryModifierTree__uget_commonStrings(this)), this, jr_str(jr_lit(jls_fed20979de5c77c3))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -73,20 +73,20 @@ CategoryModifierTree__new_1() {
     (( this )); return
 }
 functions -M CategoryModifierTree__new_1 1 1
-CategoryModifierTree__m_insert_2__pOO() {
+CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_parentCategoryInterface=${2/#$jMIN/$jMINX} p_newChildCategoryInterface=${3/#$jMIN/$jMINX}
     local -i l_parentCategoryInterface=0 l_newChildCategoryInterface=0 l_directoryToBeCreatedAbPath=0 l_e=0
     (( l_parentCategoryInterface = p_parentCategoryInterface ))
     (( l_newChildCategoryInterface = p_newChildCategoryInterface ))
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(CategoryModifierTree__uget_logUtil(this), jr_str(jr_lit(jls_5f9c770a7914a472)), this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
+            (( jm_putF_3__hSOS__xString_0_String(CategoryModifierTree__uget_logUtil(this), jr_str(jr_lit(jls_5f9c770a7914a472)), this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( jt(jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface))) )); then
-            (( jm_addChild_1__hO(l_parentCategoryInterface, l_newChildCategoryInterface) ))
+            (( jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_newChildCategoryInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -94,21 +94,21 @@ CategoryModifierTree__m_insert_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_create_1__hO(CategoryModifierTree__uget_directory(this), l_directoryToBeCreatedAbPath) ))
+            (( jm_create_1__hO__xAbPath(CategoryModifierTree__uget_directory(this), l_directoryToBeCreatedAbPath) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(CategoryModifierTree__uget_logUtil(this), jr_str(jr_lit(jls_f4263f3cc0755feb)), this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
+                (( jm_putF_3__hSOS__xString_0_String(CategoryModifierTree__uget_logUtil(this), jr_str(jr_lit(jls_f4263f3cc0755feb)), this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
-            (( jm_save_1__hO(this, l_parentCategoryInterface) ))
+            (( jm_save_1__hO__xCategoryInterface(this, l_parentCategoryInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_save_1__hO(this, l_newChildCategoryInterface) ))
+            (( jm_save_1__hO__xCategoryInterface(this, l_newChildCategoryInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -124,7 +124,7 @@ CategoryModifierTree__m_insert_2__pOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CategoryModifierTree__uget_logUtil(this), jgetf_FAILURE(CategoryModifierTree__uget_commonStrings(this)), this, jr_str(jr_lit(jls_78249a5fad75b893)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CategoryModifierTree__uget_logUtil(this), jgetf_FAILURE(CategoryModifierTree__uget_commonStrings(this)), this, jr_str(jr_lit(jls_78249a5fad75b893)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -135,15 +135,15 @@ CategoryModifierTree__m_insert_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M CategoryModifierTree__m_insert_2__pOO 3 3
-CategoryModifierTree__m_delete_2__pOO() {
+functions -M CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface 3 3
+CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_parentCategoryInterface=${2/#$jMIN/$jMINX} p_existingChildCategoryInterface=${3/#$jMIN/$jMINX}
     local -i l_parentCategoryInterface=0 l_existingChildCategoryInterface=0 l_directoryToBeDeletedAbPath=0 l_e=0
     (( l_parentCategoryInterface = p_parentCategoryInterface ))
     (( l_existingChildCategoryInterface = p_existingChildCategoryInterface ))
     while true; do
         if (( jt(jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface))) )); then
-            (( jm_addChild_1__hO(l_parentCategoryInterface, l_existingChildCategoryInterface) ))
+            (( jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_existingChildCategoryInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -151,19 +151,19 @@ CategoryModifierTree__m_delete_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_delete_1__hO(this, l_existingChildCategoryInterface) ))
+            (( jm_delete_1__hO__xCategoryInterface(this, l_existingChildCategoryInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_removeChild_1__hO(l_parentCategoryInterface, l_existingChildCategoryInterface) ))
+            (( jm_removeChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_existingChildCategoryInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_save_1__hO(this, l_parentCategoryInterface) ))
+            (( jm_save_1__hO__xCategoryInterface(this, l_parentCategoryInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_remove_1__hO(CategoryModifierTree__uget_directory(this), l_directoryToBeDeletedAbPath) ))
+            (( jm_remove_1__hO__xAbPath(CategoryModifierTree__uget_directory(this), l_directoryToBeDeletedAbPath) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -179,7 +179,7 @@ CategoryModifierTree__m_delete_2__pOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CategoryModifierTree__uget_logUtil(this), jgetf_FAILURE(CategoryModifierTree__uget_commonStrings(this)), this, jgetf_delete(CategoryModifierTree__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CategoryModifierTree__uget_logUtil(this), jgetf_FAILURE(CategoryModifierTree__uget_commonStrings(this)), this, jgetf_delete(CategoryModifierTree__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -190,7 +190,7 @@ CategoryModifierTree__m_delete_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M CategoryModifierTree__m_delete_2__pOO 3 3
+functions -M CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_fed20979de5c77c3=(67 97 116 101 103 111 114 121 77 111 100 105 102 105 101 114 84 114 101 101 40 67 97 116 101 103 111 114 121 70 97 99 116 111 114 121 73 110 116 101 114 102 97 99 101 32 99 97 116 101 103 111 114 121 70 97 99 116 111 114 121 73 110 116 101 114 102 97 99 101 41)
 typeset -ga jls_5f9c770a7914a472=(73 110 115 101 114 116 105 110 103)

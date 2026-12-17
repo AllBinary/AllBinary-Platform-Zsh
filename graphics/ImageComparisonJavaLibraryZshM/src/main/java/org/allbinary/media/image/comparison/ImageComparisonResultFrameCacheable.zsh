@@ -41,7 +41,7 @@ ImageComparisonResultFrameCacheable__init_2() {
         (( 0 )); return
     fi
     (( ImageComparisonResultFrameCacheable__initFields(this) ))
-    (( jm_setImageComparisonResult_1__hO(this, l_imageComparisonResult) ))
+    (( jm_setImageComparisonResult_1__hO__xImageComparisonResult(this, l_imageComparisonResult) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,28 +73,28 @@ ImageComparisonResultFrameCacheable__m_getFrame_0() {
     (( 0 )); return
 }
 functions -M ImageComparisonResultFrameCacheable__m_getFrame_0 1 1
-ImageComparisonResultFrameCacheable__m_setFrame_1__pO() {
+ImageComparisonResultFrameCacheable__m_setFrame_1__pO__xLong() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
     (( l_frame = p_frame ))
     (( ImageComparisonResultFrameCacheable__uset_frame(this, l_frame) ))
     (( 0 )); return
 }
-functions -M ImageComparisonResultFrameCacheable__m_setFrame_1__pO 2 2
+functions -M ImageComparisonResultFrameCacheable__m_setFrame_1__pO__xLong 2 2
 ImageComparisonResultFrameCacheable__m_getImageComparisonResult_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageComparisonResultFrameCacheable__uget_imageComparisonResult(this) )); return
     (( 0 )); return
 }
 functions -M ImageComparisonResultFrameCacheable__m_getImageComparisonResult_0 1 1
-ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO() {
+ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO__xImageComparisonResult() {
     local -i this=${1/#$jMIN/$jMINX} p_imageComparisonResult=${2/#$jMIN/$jMINX}
     local -i l_imageComparisonResult=0
     (( l_imageComparisonResult = p_imageComparisonResult ))
     (( ImageComparisonResultFrameCacheable__uset_imageComparisonResult(this, l_imageComparisonResult) ))
     (( 0 )); return
 }
-functions -M ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO 2 2
+functions -M ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO__xImageComparisonResult 2 2
 ImageComparisonResultFrameCacheable__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0

@@ -65,26 +65,26 @@ RTSLayerInfoPaintable__m_update_0() {
     (( 0 )); return
 }
 functions -M RTSLayerInfoPaintable__m_update_0 1 1
-RTSLayerInfoPaintable__m_paint_1__pO() {
+RTSLayerInfoPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paint_1__hO(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayerInfoPaintable__m_paint_1__pO 2 2
-RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO() {
+functions -M RTSLayerInfoPaintable__m_paint_1__pO__xGraphics 2 2
+RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable() {
     local -i this=${1/#$jMIN/$jMINX} p_hudPaintable=${2/#$jMIN/$jMINX}
     local -i l_hudPaintable=0
     (( l_hudPaintable = p_hudPaintable ))
     (( RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable) ))
     (( 0 )); return
 }
-functions -M RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO 2 2
-RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO() {
+functions -M RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable 2 2
+RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable() {
     local -i this=${1/#$jMIN/$jMINX} p_hudPaintable=${2/#$jMIN/$jMINX}
     local -i l_hudPaintable=0
     (( l_hudPaintable = p_hudPaintable ))
@@ -95,5 +95,5 @@ RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO() {
     (( RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable) ))
     (( 0 )); return
 }
-functions -M RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO 2 2
+functions -M RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable 2 2
 

@@ -95,13 +95,13 @@ BaseGameInitialization__m_initKey_1__pI() {
     (( 0 )); return
 }
 functions -M BaseGameInitialization__m_initKey_1__pI 2 2
-BaseGameInitialization__m_initKeyMapping_2__pOI() {
+BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_portion=${3/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_portion=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_portion = p_portion ))
     if (( jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))) )); then
-        (( jm_init_1__hO(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation) ))
+        (( jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -116,8 +116,8 @@ BaseGameInitialization__m_initKeyMapping_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M BaseGameInitialization__m_initKeyMapping_2__pOI 3 3
-BaseGameInitialization__m_init_3__pOOI() {
+functions -M BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int 3 3
+BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_commandListener=${3/#$jMIN/$jMINX} p_level=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_commandListener=0 l_level=0 l_resourceLoadingLevelFactory=0 l_localPortion=0 l_progressCanvas=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -140,7 +140,7 @@ BaseGameInitialization__m_init_3__pOOI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_initKeyMapping_2__hOI(this, l_abeClientInformation, jm_getPortion_0(this)) ))
+        (( jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_getPortion_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -191,7 +191,7 @@ BaseGameInitialization__m_init_3__pOOI() {
     fi
     (( 0 )); return
 }
-functions -M BaseGameInitialization__m_init_3__pOOI 4 4
+functions -M BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int 4 4
 BaseGameInitialization__m_resourceInitialization_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_level=${2/#$jMIN/$jMINX}
     local -i l_level=0 l_resourceLoadingLevelFactory=0

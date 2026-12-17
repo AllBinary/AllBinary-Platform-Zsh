@@ -70,13 +70,13 @@ TransformInfoBasic__m_log_0() {
     (( 0 )); return
 }
 functions -M TransformInfoBasic__m_log_0 1 1
-TransformInfoBasic__m_override_1__pO() {
+TransformInfoBasic__m_override_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0
     (( l_hashMap = p_hashMap ))
     (( 0 )); return
 }
-functions -M TransformInfoBasic__m_override_1__pO 2 2
+functions -M TransformInfoBasic__m_override_1__pO__xHashMap 2 2
 TransformInfoBasic__m_getName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -101,13 +101,13 @@ TransformInfoBasic__m_getObjectConfigInterface_0() {
     (( 0 )); return
 }
 functions -M TransformInfoBasic__m_getObjectConfigInterface_0 1 1
-TransformInfoBasic__m_setObjectConfigInterface_1__pO() {
+TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoObjectConfigInterface=${2/#$jMIN/$jMINX}
     local -i l_transformInfoObjectConfigInterface=0
     (( l_transformInfoObjectConfigInterface = p_transformInfoObjectConfigInterface ))
     (( 0 )); return
 }
-functions -M TransformInfoBasic__m_setObjectConfigInterface_1__pO 2 2
+functions -M TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface 2 2
 TransformInfoBasic__m_getTemplateFilePath_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -168,13 +168,13 @@ TransformInfoBasic__m_setObjectFile_1__pS() {
     (( 0 )); return
 }
 functions -M TransformInfoBasic__m_setObjectFile_1__pS 2 2
-TransformInfoBasic__m_setObject_1__pO() {
+TransformInfoBasic__m_setObject_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
     (( 0 )); return
 }
-functions -M TransformInfoBasic__m_setObject_1__pO 2 2
+functions -M TransformInfoBasic__m_setObject_1__pO__xAny 2 2
 TransformInfoBasic__m_setObjectConfigFile_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0

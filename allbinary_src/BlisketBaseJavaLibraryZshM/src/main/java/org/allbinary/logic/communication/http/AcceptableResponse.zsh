@@ -50,7 +50,7 @@ AcceptableResponse__init_3() {
         (( 0 )); return
     fi
     (( AcceptableResponse__initFields(this) ))
-    (( jm_putF_3__hSOS(AcceptableResponse__uget_logUtil(this), l_tagName, this, jgetf_CONSTRUCTOR(AcceptableResponse__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(AcceptableResponse__uget_logUtil(this), l_tagName, this, jgetf_CONSTRUCTOR(AcceptableResponse__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

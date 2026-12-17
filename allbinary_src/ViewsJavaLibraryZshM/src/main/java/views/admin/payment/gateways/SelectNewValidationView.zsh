@@ -66,14 +66,14 @@ SelectNewValidationView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M SelectNewValidationView__m_toValidationInfoDoc_0 1 1
-SelectNewValidationView__m_toValidationInfoNode_1__pO() {
+SelectNewValidationView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M SelectNewValidationView__m_toValidationInfoNode_1__pO 2 2
+functions -M SelectNewValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 SelectNewValidationView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(Exception__new_1(jr_str(jr_lit(jls_b89378461c543173)))) ))
@@ -89,14 +89,14 @@ SelectNewValidationView__m_toXmlDoc_0() {
     (( 0 )); return
 }
 functions -M SelectNewValidationView__m_toXmlDoc_0 1 1
-SelectNewValidationView__m_toXmlNode_1__pO() {
+SelectNewValidationView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M SelectNewValidationView__m_toXmlNode_1__pO 2 2
+functions -M SelectNewValidationView__m_toXmlNode_1__pO__xDocument 2 2
 SelectNewValidationView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_view_0(SelectNewView__new_1(jm_getTransformInfoInterface_0(this))) )); return

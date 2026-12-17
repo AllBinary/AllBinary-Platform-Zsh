@@ -70,17 +70,17 @@ TechEventHandler__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M TechEventHandler__s_getInstance_0 0 0
-TechEventHandler__m_process_2__pOO() {
+TechEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX} p_eventListenerInterface=${3/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_eventListenerInterface=0 l_techEventListenerInterface=0
     (( l_eventObject = p_eventObject ))
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( l_techEventListenerInterface = (l_eventListenerInterface) ))
-    (( jm_onTechEvent_1__hO(l_techEventListenerInterface, l_eventObject) ))
+    (( jm_onTechEvent_1__hO__xAllBinaryEventObject(l_techEventListenerInterface, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TechEventHandler__m_process_2__pOO 3 3
+functions -M TechEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3 3
 

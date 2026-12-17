@@ -108,7 +108,7 @@ InitSql__init_1() {
         (( 0 )); return
     fi
     (( InitSql__initFields(this) ))
-    (( jm_setDatabaseConnectionInfoInterface_1__hO(this, l_databaseConnectionInfoInterface) ))
+    (( jm_setDatabaseConnectionInfoInterface_1__hO__xDbConnectionInfo(this, l_databaseConnectionInfoInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -135,14 +135,14 @@ InitSql__m_setTable_1__pS() {
     (( 0 )); return
 }
 functions -M InitSql__m_setTable_1__pS 2 2
-InitSql__m_setDatabaseConnectionInfoInterface_1__pO() {
+InitSql__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_databaseConnectionInfoInterface=${2/#$jMIN/$jMINX}
     local -i l_databaseConnectionInfoInterface=0
     (( l_databaseConnectionInfoInterface = p_databaseConnectionInfoInterface ))
     (( InitSql__uset_databaseConnectionInfoInterface(this, l_databaseConnectionInfoInterface) ))
     (( 0 )); return
 }
-functions -M InitSql__m_setDatabaseConnectionInfoInterface_1__pO 2 2
+functions -M InitSql__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo 2 2
 InitSql__m_createTable_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_tableData=${2/#$jMIN/$jMINX}
     local -i l_tableData=0 l_stringBuffer=0 l_e=0
@@ -175,7 +175,7 @@ InitSql__m_createTable_1__pS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(InitSql__uget_commonStrings(this)), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_327c8a1acb5ac804)), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(InitSql__uget_commonStrings(this)), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_327c8a1acb5ac804)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -204,7 +204,7 @@ InitSql__m_dropTable_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(InitSql__uget_commonStrings(this)), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_63229ef4c2baee09)), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(InitSql__uget_commonStrings(this)), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_63229ef4c2baee09)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -217,9 +217,9 @@ InitSql__m_dropTable_0() {
     (( 0 )); return
 }
 functions -M InitSql__m_dropTable_0 1 1
-InitSql__m_getRow_1__pO() {
+InitSql__m_getRow_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_keysAndValues=${2/#$jMIN/$jMINX}
-    local -i l_keysAndValues=0 l_stringBuffer=0 l_result=0 l_set=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N76551=0 l_key=0 l_value=0 l_sqlStatement=0 l_rset=0 l_resultSetMetaData=0 l_columnCount=0 l_index=0 jfirst_N77366=0 l_columnName=0 l_field=0 l_e=0
+    local -i l_keysAndValues=0 l_stringBuffer=0 l_result=0 l_set=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N76585=0 l_key=0 l_value=0 l_sqlStatement=0 l_rset=0 l_resultSetMetaData=0 l_columnCount=0 l_index=0 jfirst_N77400=0 l_columnName=0 l_field=0 l_e=0
     (( l_keysAndValues = p_keysAndValues ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -249,12 +249,12 @@ InitSql__m_getRow_1__pO() {
         fi
         (( l_size = jr_alen(l_keyArray) ))
         (( l_i = 0 ))
-        (( jfirst_N76551 = 1 ))
+        (( jfirst_N76585 = 1 ))
         while true; do
-            if (( (!jfirst_N76551) )); then
+            if (( (!jfirst_N76585) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N76551 = 0 ))
+            (( jfirst_N76585 = 0 ))
             if (( (!jt(jb((l_i < l_size)))) )); then
                 break
             fi
@@ -320,12 +320,12 @@ InitSql__m_getRow_1__pO() {
                 break
             fi
             (( l_index = 1 ))
-            (( jfirst_N77366 = 1 ))
+            (( jfirst_N77400 = 1 ))
             while true; do
-                if (( (!jfirst_N77366) )); then
+                if (( (!jfirst_N77400) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N77366 = 0 ))
+                (( jfirst_N77400 = 0 ))
                 if (( (!jt(jb((l_index <= l_columnCount)))) )); then
                     break
                 fi
@@ -369,7 +369,7 @@ InitSql__m_getRow_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jr_concat(InitSql__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), InitSql__uget_INIT_SQL(this), InitSql__uget_METHOD_GET_ROW(this), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_concat(InitSql__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), InitSql__uget_INIT_SQL(this), InitSql__uget_METHOD_GET_ROW(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -381,10 +381,10 @@ InitSql__m_getRow_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InitSql__m_getRow_1__pO 2 2
-InitSql__m_updateWhere_3__pSSO() {
+functions -M InitSql__m_getRow_1__pO__xHashMap 2 2
+InitSql__m_updateWhere_3__pSSO__xString_String_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX} p_updatedKeyValuePairs=${4/#$jMIN/$jMINX}
-    local -i l_key=0 l_value=0 l_updatedKeyValuePairs=0 l_stringBuffer=0 l_columnArray=0 l_size=0 l_i=0 jfirst_N78372=0 l_columnName=0 l_columnValue=0 l_sqlStatement=0 l_e=0
+    local -i l_key=0 l_value=0 l_updatedKeyValuePairs=0 l_stringBuffer=0 l_columnArray=0 l_size=0 l_i=0 jfirst_N78406=0 l_columnName=0 l_columnValue=0 l_sqlStatement=0 l_e=0
     (( l_key = p_key ))
     (( l_value = p_value ))
     (( l_updatedKeyValuePairs = p_updatedKeyValuePairs ))
@@ -411,12 +411,12 @@ InitSql__m_updateWhere_3__pSSO() {
         fi
         (( l_size = jr_alen(l_columnArray) ))
         (( l_i = 0 ))
-        (( jfirst_N78372 = 1 ))
+        (( jfirst_N78406 = 1 ))
         while true; do
-            if (( (!jfirst_N78372) )); then
+            if (( (!jfirst_N78406) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N78372 = 0 ))
+            (( jfirst_N78406 = 0 ))
             if (( (!jt(jb((l_i < l_size)))) )); then
                 break
             fi
@@ -503,7 +503,7 @@ InitSql__m_updateWhere_3__pSSO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jr_concat(InitSql__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), InitSql__uget_INIT_SQL(this), InitSql__uget_METHOD_UPDATE_WHERE(this), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_concat(InitSql__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), InitSql__uget_INIT_SQL(this), InitSql__uget_METHOD_UPDATE_WHERE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -514,10 +514,10 @@ InitSql__m_updateWhere_3__pSSO() {
     fi
     (( 0 )); return
 }
-functions -M InitSql__m_updateWhere_3__pSSO 4 4
-InitSql__m_insert_1__pO() {
+functions -M InitSql__m_updateWhere_3__pSSO__xString_String_HashMap 4 4
+InitSql__m_insert_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_values=${2/#$jMIN/$jMINX}
-    local -i l_values=0 l_stringBuffer=0 l_size=0 l_i=0 jfirst_N79780=0 l_value=0 l_sqlStatement=0 l_e=0
+    local -i l_values=0 l_stringBuffer=0 l_size=0 l_i=0 jfirst_N79814=0 l_value=0 l_sqlStatement=0 l_e=0
     (( l_values = p_values ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -541,16 +541,16 @@ InitSql__m_insert_1__pO() {
             break
         fi
         (( l_i = 0 ))
-        (( jfirst_N79780 = 1 ))
+        (( jfirst_N79814 = 1 ))
         while true; do
-            if (( (!jfirst_N79780) )); then
+            if (( (!jfirst_N79814) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N79780 = 0 ))
+            (( jfirst_N79814 = 0 ))
             if (( (!jt(jb((l_i < ji((l_size - 1)))))) )); then
                 break
             fi
-            (( l_value = jm_getValue_1__hO(this, jm_get_1__hI(l_values, l_i)) ))
+            (( l_value = jm_getValue_1__hO__xString(this, jm_get_1__hI(l_values, l_i)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -566,7 +566,7 @@ InitSql__m_insert_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_value = jm_getValue_1__hO(this, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1)))) ))
+        (( l_value = jm_getValue_1__hO__xString(this, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -598,7 +598,7 @@ InitSql__m_insert_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jr_concat(InitSql__uget_FAILED_SQL_STATEMENT(this), jm_toString_0(l_stringBuffer)), InitSql__uget_INIT_SQL(this), InitSql__uget_INSERT(this), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_concat(InitSql__uget_FAILED_SQL_STATEMENT(this), jm_toString_0(l_stringBuffer)), InitSql__uget_INIT_SQL(this), InitSql__uget_INSERT(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -609,7 +609,7 @@ InitSql__m_insert_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InitSql__m_insert_1__pO 2 2
+functions -M InitSql__m_insert_1__pO__xBasicArrayList 2 2
 InitSql__m_getValue_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
@@ -656,7 +656,7 @@ InitSql__m_executeSQLStatement_1__pS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(InitSql__uget_commonStrings(this)), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_fdb646d0e04ab04a)), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(InitSql__uget_commonStrings(this)), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_fdb646d0e04ab04a)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -669,7 +669,7 @@ InitSql__m_executeSQLStatement_1__pS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(InitSql__uget_commonStrings(this)), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_fdb646d0e04ab04a)), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(InitSql__uget_commonStrings(this)), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_fdb646d0e04ab04a)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -705,7 +705,7 @@ InitSql__m_createConnection_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_SQLException))) )); then
         (( l_se = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(InitSql__uget_commonStrings(this)), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_516f9540b0005a07)), l_se) ))
+        (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(InitSql__uget_commonStrings(this)), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_516f9540b0005a07)), l_se) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -743,7 +743,7 @@ InitSql__m_initialize_0() {
             (( l_e = jexc ))
             (( jexc = 0 ))
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( PreLogUtil__s_putOE_4__hSSSU(jr_concat(jr_str(jr_lit(jls_686d54e7f9ce262b)), jm_getJdbcDriver_0(InitSql__uget_databaseConnectionInfoInterface(this))), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_44647d9694295fe1)), l_e) ))
+                (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_concat(jr_str(jr_lit(jls_686d54e7f9ce262b)), jm_getJdbcDriver_0(InitSql__uget_databaseConnectionInfoInterface(this))), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_44647d9694295fe1)), l_e) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -769,7 +769,7 @@ InitSql__m_initialize_0() {
         (( l_se = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(InitSql__uget_commonStrings(this)), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_44647d9694295fe1)), l_se) ))
+            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(InitSql__uget_commonStrings(this)), InitSql__uget_INIT_SQL(this), jr_str(jr_lit(jls_44647d9694295fe1)), l_se) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

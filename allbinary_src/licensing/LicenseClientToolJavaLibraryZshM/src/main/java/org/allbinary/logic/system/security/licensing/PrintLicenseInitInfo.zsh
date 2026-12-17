@@ -93,7 +93,7 @@ PrintLicenseInitInfo__m_getLicenseInitInfo_0() {
 functions -M PrintLicenseInitInfo__m_getLicenseInitInfo_0 1 1
 PrintLicenseInitInfo__m_printInitInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_licenseInitInfo=0 l_list=0 l_size=0 l_index=0 jfirst_N68497=0 l_e=0
+    local -i l_licenseInitInfo=0 l_list=0 l_size=0 l_index=0 jfirst_N68617=0 l_e=0
     while true; do
         (( l_licenseInitInfo = jm_getLicenseInitInfo_0(this) ))
         if (( (jexc != 0) )); then
@@ -112,12 +112,12 @@ PrintLicenseInitInfo__m_printInitInfo_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N68497 = 1 ))
+        (( jfirst_N68617 = 1 ))
         while true; do
-            if (( (!jfirst_N68497) )); then
+            if (( (!jfirst_N68617) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N68497 = 0 ))
+            (( jfirst_N68617 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi

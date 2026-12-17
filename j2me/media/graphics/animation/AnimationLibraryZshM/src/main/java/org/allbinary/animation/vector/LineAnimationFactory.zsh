@@ -64,11 +64,11 @@ LineAnimationFactory__m_getInstance_1__pI() {
     (( 0 )); return
 }
 functions -M LineAnimationFactory__m_getInstance_1__pI 2 2
-LineAnimationFactory__m_setInitialScale_1__pO() {
+LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
     (( 0 )); return
 }
-functions -M LineAnimationFactory__m_setInitialScale_1__pO 2 2
+functions -M LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2 2
 

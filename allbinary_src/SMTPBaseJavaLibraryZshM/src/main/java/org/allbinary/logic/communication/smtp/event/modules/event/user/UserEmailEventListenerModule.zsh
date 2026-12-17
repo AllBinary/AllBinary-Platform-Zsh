@@ -60,7 +60,7 @@ UserEmailEventListenerModule__new_1() {
     (( this )); return
 }
 functions -M UserEmailEventListenerModule__new_1 1 1
-UserEmailEventListenerModule__m_onEmailSendFailure_1__pO() {
+UserEmailEventListenerModule__m_onEmailSendFailure_1__pO__xEmailEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_emailEvent=${2/#$jMIN/$jMINX}
     local -i l_emailEvent=0 l_to=0 l_email=0
     (( l_emailEvent = p_emailEvent ))
@@ -72,19 +72,19 @@ UserEmailEventListenerModule__m_onEmailSendFailure_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_offer_1__hO(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email)) ))
+    (( jm_offer_1__hO__xEmailInterface(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M UserEmailEventListenerModule__m_onEmailSendFailure_1__pO 2 2
-UserEmailEventListenerModule__m_onEmailSendRequest_1__pO() {
+functions -M UserEmailEventListenerModule__m_onEmailSendFailure_1__pO__xEmailEvent 2 2
+UserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_emailEvent=${2/#$jMIN/$jMINX}
     local -i l_emailEvent=0 l_to=0 l_email=0
     (( l_emailEvent = p_emailEvent ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(UserEmailEventListenerModule__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_75feff422e1fd2eb)), jm_toString_0(l_emailEvent)), this, jr_str(jr_lit(jls_129d9d02e78c3248))) ))
+        (( jm_putF_3__hSOS__xString_0_String(UserEmailEventListenerModule__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_75feff422e1fd2eb)), jm_toString_0(l_emailEvent)), this, jr_str(jr_lit(jls_129d9d02e78c3248))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -97,13 +97,13 @@ UserEmailEventListenerModule__m_onEmailSendRequest_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_offer_1__hO(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email)) ))
+    (( jm_offer_1__hO__xEmailInterface(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M UserEmailEventListenerModule__m_onEmailSendRequest_1__pO 2 2
+functions -M UserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_75feff422e1fd2eb=(65 100 100 32 69 109 97 105 108 32 84 111 32 81 117 101 32 70 111 114 32 83 101 110 100 105 110 103 58 32)
 typeset -ga jls_129d9d02e78c3248=(111 110 69 109 97 105 108 83 101 110 100 82 101 113 117 101 115 116)

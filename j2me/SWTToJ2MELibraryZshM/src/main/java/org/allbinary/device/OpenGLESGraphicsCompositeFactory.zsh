@@ -75,14 +75,14 @@ OpenGLESGraphicsCompositeFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M OpenGLESGraphicsCompositeFactory__s_getInstance_0 0 0
-OpenGLESGraphicsCompositeFactory__m_set_1__pO() {
+OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory() {
     local -i this=${1/#$jMIN/$jMINX} p_openGLESGraphicsFactory=${2/#$jMIN/$jMINX}
     local -i l_openGLESGraphicsFactory=0
     (( l_openGLESGraphicsFactory = p_openGLESGraphicsFactory ))
     (( OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this, l_openGLESGraphicsFactory) ))
     (( 0 )); return
 }
-functions -M OpenGLESGraphicsCompositeFactory__m_set_1__pO 2 2
+functions -M OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory 2 2
 OpenGLESGraphicsCompositeFactory__m_get_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( OpenGLESGraphicsCompositeFactory__uget_openGLESGraphicsFactory(this) )); return

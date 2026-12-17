@@ -40,7 +40,7 @@ InputAutomationRobotChangeEvent__init_1() {
         (( 0 )); return
     fi
     (( InputAutomationRobotChangeEvent__initFields(this) ))
-    (( jm_setInputAutomationRobotInterfaceWrapper_1__hO(this, l_inputAutomationRobotInterfaceWrapper) ))
+    (( jm_setInputAutomationRobotInterfaceWrapper_1__hO__xInputAutomationRobotInterfaceWrapper(this, l_inputAutomationRobotInterfaceWrapper) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -65,12 +65,12 @@ InputAutomationRobotChangeEvent__m_getInputAutomationRobotInterfaceWrapper_0() {
     (( 0 )); return
 }
 functions -M InputAutomationRobotChangeEvent__m_getInputAutomationRobotInterfaceWrapper_0 1 1
-InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO() {
+InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO__xInputAutomationRobotInterfaceWrapper() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationRobotInterfaceWrapper=${2/#$jMIN/$jMINX}
     local -i l_inputAutomationRobotInterfaceWrapper=0
     (( l_inputAutomationRobotInterfaceWrapper = p_inputAutomationRobotInterfaceWrapper ))
     (( InputAutomationRobotChangeEvent__uset_inputAutomationRobotInterfaceWrapper(this, l_inputAutomationRobotInterfaceWrapper) ))
     (( 0 )); return
 }
-functions -M InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO 2 2
+functions -M InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO__xInputAutomationRobotInterfaceWrapper 2 2
 

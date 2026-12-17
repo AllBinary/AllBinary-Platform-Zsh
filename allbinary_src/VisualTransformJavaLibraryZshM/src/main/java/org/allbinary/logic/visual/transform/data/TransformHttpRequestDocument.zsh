@@ -78,7 +78,7 @@ TransformHttpRequestDocument__init_2() {
     fi
     (( TransformHttpRequestDocument__initFields(this) ))
     while true; do
-        (( l_contentType = jm_get_1__hO(AcceptableResponseGenerator__s_getInstance_0(), jm_getRequest_0(l_pageContext)) ))
+        (( l_contentType = jm_get_1__hO__xHttpServletRequest(AcceptableResponseGenerator__s_getInstance_0(), jm_getRequest_0(l_pageContext)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -99,20 +99,20 @@ TransformHttpRequestDocument__init_2() {
             break
         fi
         (( TransformHttpRequestDocument__uset_baseNode(this, l_localTypeNode) ))
-        (( jm_appendChild_1__hO(l_languageTypeNode, l_localTypeNode) ))
+        (( jm_appendChild_1__hO__xNode(l_languageTypeNode, l_localTypeNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_contentTypeNode, l_languageTypeNode) ))
+        (( jm_appendChild_1__hO__xNode(l_contentTypeNode, l_languageTypeNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(TransformHttpRequestDocument__uget_document(this), l_contentTypeNode) ))
+        (( jm_appendChild_1__hO__xNode(TransformHttpRequestDocument__uget_document(this), l_contentTypeNode) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hOOS(TransformHttpRequestDocument__uget_logUtil(this), jm_log_0(this), this, jgetf_CONSTRUCTOR(TransformHttpRequestDocument__uget_commonStrings(this))) ))
+            (( jm_putF_3__hOOS__x0_0_String(TransformHttpRequestDocument__uget_logUtil(this), jm_log_0(this), this, jgetf_CONSTRUCTOR(TransformHttpRequestDocument__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -123,7 +123,7 @@ TransformHttpRequestDocument__init_2() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TransformHttpRequestDocument__uget_logUtil(this), jgetf_EXCEPTION(TransformHttpRequestDocument__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformHttpRequestDocument__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TransformHttpRequestDocument__uget_logUtil(this), jgetf_EXCEPTION(TransformHttpRequestDocument__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformHttpRequestDocument__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -182,15 +182,15 @@ TransformHttpRequestDocument__init_1() {
             break
         fi
         (( TransformHttpRequestDocument__uset_baseNode(this, l_localTypeNode) ))
-        (( jm_appendChild_1__hO(l_languageTypeNode, l_localTypeNode) ))
+        (( jm_appendChild_1__hO__xNode(l_languageTypeNode, l_localTypeNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_contentTypeNode, l_languageTypeNode) ))
+        (( jm_appendChild_1__hO__xNode(l_contentTypeNode, l_languageTypeNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(TransformHttpRequestDocument__uget_document(this), l_contentTypeNode) ))
+        (( jm_appendChild_1__hO__xNode(TransformHttpRequestDocument__uget_document(this), l_contentTypeNode) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -200,7 +200,7 @@ TransformHttpRequestDocument__init_1() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TransformHttpRequestDocument__uget_logUtil(this), jgetf_EXCEPTION(TransformHttpRequestDocument__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformHttpRequestDocument__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TransformHttpRequestDocument__uget_logUtil(this), jgetf_EXCEPTION(TransformHttpRequestDocument__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformHttpRequestDocument__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

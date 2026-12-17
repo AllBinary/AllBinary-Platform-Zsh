@@ -82,7 +82,7 @@ BasicPopupMenuPaintable__init_3() {
             (( 0 )); return
         fi
     fi
-    (( jm_init_1__hO(this, l_rectangle) ))
+    (( jm_init_1__hO__xRectangle(this, l_rectangle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,7 +101,7 @@ BasicPopupMenuPaintable__new_3() {
     (( this )); return
 }
 functions -M BasicPopupMenuPaintable__new_3 3 3
-BasicPopupMenuPaintable__m_updateMeasurement_1__pO() {
+BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0 l_features=0 l_isOpenGL=0 l_BORDER=0
     (( l_graphics = p_graphics ))
@@ -117,23 +117,23 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_updateMeasurement_2__hOS(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this)) ))
+    (( jm_updateMeasurement_2__hOS__xGraphics_String(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_BORDER = 0 ))
     if (( jt(jb((jt(J2MEUtil__s_isHTML_0()) || jt(l_isOpenGL)))) )); then
-        (( l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), 2) ))
+        (( l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), 2) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((jt(jb((jt(AndroidUtil__s_isAndroid_0()) || jt(J2MEUtil__s_isJ2SE_0())))) || jt(SWTUtil__sget_isSWT())))) )); then
-        (( l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO(l_font) ))
+        (( l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( l_BORDER = ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * 2)) ))
+        (( l_BORDER = ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * 2)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -170,8 +170,8 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicPopupMenuPaintable__m_updateMeasurement_1__pO 2 2
-BasicPopupMenuPaintable__m_init_1__pO() {
+functions -M BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
+BasicPopupMenuPaintable__m_init_1__pO__xRectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_rectangle=${2/#$jMIN/$jMINX}
     local -i l_rectangle=0 l_width=0 l_height=0 l_rectangleFilledAnimation=0
     (( l_rectangle = p_rectangle ))
@@ -199,12 +199,12 @@ BasicPopupMenuPaintable__m_init_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicPopupMenuPaintable__m_init_1__pO 2 2
-BasicPopupMenuPaintable__m_paint_1__pO() {
+functions -M BasicPopupMenuPaintable__m_init_1__pO__xRectangle 2 2
+BasicPopupMenuPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_point=0 l_x=0 l_y=0 l_width=0 l_height=0
     (( l_graphics = p_graphics ))
-    (( jm_process_1__hO(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -228,15 +228,15 @@ BasicPopupMenuPaintable__m_paint_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOII(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(BasicPopupMenuPaintable__uget_animationInterface(this), l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_2__hOO(BasicPopupMenuPaintable__uget_basicSetColorUtil(this), l_graphics, BasicPopupMenuPaintable__uget_foregroundBasicColor(this)) ))
+    (( jm_setBasicColorP_2__hOO__xGraphics_0(BasicPopupMenuPaintable__uget_basicSetColorUtil(this), l_graphics, BasicPopupMenuPaintable__uget_foregroundBasicColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintVerticle_5__hOSIII(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), ji((l_x + BasicPopupMenuPaintable__uget_BORDER(this))), ji((l_y + BasicPopupMenuPaintable__uget_offset(this))), 0) ))
+    (( jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this), ji((l_x + BasicPopupMenuPaintable__uget_BORDER(this))), ji((l_y + BasicPopupMenuPaintable__uget_offset(this))), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -246,7 +246,7 @@ BasicPopupMenuPaintable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicPopupMenuPaintable__m_paint_1__pO 2 2
+functions -M BasicPopupMenuPaintable__m_paint_1__pO__xGraphics 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_00134cb357903a79=(77 69 78 85)
 

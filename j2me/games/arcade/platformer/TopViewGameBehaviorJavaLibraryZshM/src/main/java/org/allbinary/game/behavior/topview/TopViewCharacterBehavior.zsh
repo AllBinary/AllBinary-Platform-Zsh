@@ -50,7 +50,7 @@ TopViewCharacterBehavior__new_0() {
     (( this )); return
 }
 functions -M TopViewCharacterBehavior__new_0 0 0
-TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO() {
+TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX} p_direction=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${6/#$jMIN/$jMINX} p_geographicMapCellPosition=${7/#$jMIN/$jMINX}
     local -i l_layer=0 l_direction=0 l_x=0 l_y=0 l_geographicMapInterfaceArray=0 l_geographicMapCellPosition=0
     (( l_layer = p_layer ))
@@ -61,8 +61,8 @@ TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO() {
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
     (( 0 )); return
 }
-functions -M TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO 7 7
-TopViewCharacterBehavior__m_terrainMove_4__pOAII() {
+functions -M TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition 7 7
+TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX}
     local -i l_layer=0 l_geographicMapInterfaceArray=0 l_x=0 l_y=0
     (( l_layer = p_layer ))
@@ -71,21 +71,21 @@ TopViewCharacterBehavior__m_terrainMove_4__pOAII() {
     (( l_y = p_y ))
     (( 0 )); return
 }
-functions -M TopViewCharacterBehavior__m_terrainMove_4__pOAII 5 5
-TopViewCharacterBehavior__m_hasSolidBlock_2__pAA() {
+functions -M TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int 5 5
+TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_geographicMapCellTypeArray=${3/#$jMIN/$jMINX}
-    local -i l_geographicMapInterfaceArray=0 l_geographicMapCellTypeArray=0 l_size=0 l_basicTopViewGeographicMapCellTypeFactory=0 l_index=0 jfirst_N70375=0
+    local -i l_geographicMapInterfaceArray=0 l_geographicMapCellTypeArray=0 l_size=0 l_basicTopViewGeographicMapCellTypeFactory=0 l_index=0 jfirst_N70390=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
     (( l_geographicMapCellTypeArray = p_geographicMapCellTypeArray ))
     (( l_size = jr_alen(l_geographicMapInterfaceArray) ))
     (( l_basicTopViewGeographicMapCellTypeFactory = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N70375 = 1 ))
+    (( jfirst_N70390 = 1 ))
     while true; do
-        if (( (!jfirst_N70375) )); then
+        if (( (!jfirst_N70390) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70375 = 0 ))
+        (( jfirst_N70390 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -103,5 +103,5 @@ TopViewCharacterBehavior__m_hasSolidBlock_2__pAA() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M TopViewCharacterBehavior__m_hasSolidBlock_2__pAA 3 3
+functions -M TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA 3 3
 

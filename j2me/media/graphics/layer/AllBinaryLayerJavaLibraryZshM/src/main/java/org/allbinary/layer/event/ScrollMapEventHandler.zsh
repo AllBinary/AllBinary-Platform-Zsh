@@ -71,17 +71,17 @@ ScrollMapEventHandler__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ScrollMapEventHandler__s_getInstance_0 0 0
-ScrollMapEventHandler__m_process_2__pOO() {
+ScrollMapEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX} p_eventListenerInterface=${3/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_eventListenerInterface=0 l_scrollMapEventListenerInterface=0
     (( l_eventObject = p_eventObject ))
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( l_scrollMapEventListenerInterface = (l_eventListenerInterface) ))
-    (( jm_onMoveEvent_1__hO(l_scrollMapEventListenerInterface, l_eventObject) ))
+    (( jm_onMoveEvent_1__hO__xScrollMapEvent(l_scrollMapEventListenerInterface, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ScrollMapEventHandler__m_process_2__pOO 3 3
+functions -M ScrollMapEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3 3
 

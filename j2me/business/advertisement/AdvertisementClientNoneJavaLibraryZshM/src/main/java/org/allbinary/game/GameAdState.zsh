@@ -58,22 +58,22 @@ GameAdState__new_1() {
     (( this )); return
 }
 functions -M GameAdState__new_1 1 1
-GameAdState__m_onVirtualKeyboardEvent_1__pO() {
+GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_virtualKeyboardEvent=${2/#$jMIN/$jMINX}
     local -i l_virtualKeyboardEvent=0
     (( l_virtualKeyboardEvent = p_virtualKeyboardEvent ))
     (( 0 )); return
 }
-functions -M GameAdState__m_onVirtualKeyboardEvent_1__pO 2 2
-GameAdState__m_onEvent_1__pO() {
+functions -M GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent 2 2
+GameAdState__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( GameAdStateBase__m_onEvent_1__hO(this, l_eventObject) ))
+    (( GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameAdState__m_onEvent_1__pO 2 2
+functions -M GameAdState__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 

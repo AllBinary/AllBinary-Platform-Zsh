@@ -66,7 +66,7 @@ RTSLayerTextAnimation__new_2() {
     (( this )); return
 }
 functions -M RTSLayerTextAnimation__new_2 2 2
-RTSLayerTextAnimation__m_updateMeasurement_1__pO() {
+RTSLayerTextAnimation__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -84,18 +84,18 @@ RTSLayerTextAnimation__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M RTSLayerTextAnimation__m_updateMeasurement_1__pO 2 2
-RTSLayerTextAnimation__m_paintXY_3__pOII() {
+functions -M RTSLayerTextAnimation__m_updateMeasurement_1__pO__xGraphics 2 2
+RTSLayerTextAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_adjustedCostY=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_process_1__hO(RTSLayerTextAnimation__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(RTSLayerTextAnimation__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Animation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y) ))
+    (( Animation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,5 +109,5 @@ RTSLayerTextAnimation__m_paintXY_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M RTSLayerTextAnimation__m_paintXY_3__pOII 4 4
+functions -M RTSLayerTextAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

@@ -76,7 +76,7 @@ NewWorkFlowFactory__new_0() {
     (( this )); return
 }
 functions -M NewWorkFlowFactory__new_0 0 0
-NewWorkFlowFactory__m_getInstance_3__pOOO() {
+NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_hashMap=${3/#$jMIN/$jMINX} p_pageContext=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_hashMap=0 l_pageContext=0 l_className=0 l_params=0 l_classes=0 l_anyType=0 l_e=0 l_commonStrings=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -99,7 +99,7 @@ NewWorkFlowFactory__m_getInstance_3__pOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_aset(l_classes, 1, jm_getClass_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(jr_lit(jls_a9d13ba130eb6e27)))) ))
+        (( jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(jr_lit(jls_a9d13ba130eb6e27)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -111,7 +111,7 @@ NewWorkFlowFactory__m_getInstance_3__pOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_anyType = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params) ))
+        (( l_anyType = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -126,7 +126,7 @@ NewWorkFlowFactory__m_getInstance_3__pOOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(NewWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_b3129053d04de288)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(NewWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_b3129053d04de288)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -143,7 +143,7 @@ NewWorkFlowFactory__m_getInstance_3__pOOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(NewWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_b3129053d04de288)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(NewWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_b3129053d04de288)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -158,8 +158,8 @@ NewWorkFlowFactory__m_getInstance_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M NewWorkFlowFactory__m_getInstance_3__pOOO 4 4
-NewWorkFlowFactory__m_getInstance_2__pOS() {
+functions -M NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext 4 4
+NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_className=${3/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_className=0 l_stringUtil=0 l_anyType=0 l_e=0 l_commonStrings=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -170,7 +170,7 @@ NewWorkFlowFactory__m_getInstance_2__pOS() {
             break
         fi
         if (( jt(jb((jt(jb((l_className != 0))) && jt(jb((jm_compareTo_1__hS(l_className, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) )); then
-            (( l_anyType = jm_getInstance_4__hOSNN(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, 0, 0) ))
+            (( l_anyType = jm_getInstance_4__hOSNN__xAbeClientInformationInterface_String_0_0(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, 0, 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -191,7 +191,7 @@ NewWorkFlowFactory__m_getInstance_2__pOS() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(NewWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(NewWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -208,7 +208,7 @@ NewWorkFlowFactory__m_getInstance_2__pOS() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(NewWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(NewWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -223,7 +223,7 @@ NewWorkFlowFactory__m_getInstance_2__pOS() {
     fi
     (( 0 )); return
 }
-functions -M NewWorkFlowFactory__m_getInstance_2__pOS 3 3
+functions -M NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_a9d13ba130eb6e27=(106 97 118 97 120 46 115 101 114 118 108 101 116 46 106 115 112 46 80 97 103 101 67 111 110 116 101 120 116)
 typeset -ga jls_b3129053d04de288=(103 101 116 73 110 115 116 97 110 99 101 40 72 97 115 104 77 97 112 41)

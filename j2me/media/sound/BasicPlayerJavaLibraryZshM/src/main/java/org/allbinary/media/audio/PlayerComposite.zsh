@@ -74,28 +74,28 @@ PlayerComposite__new_2() {
     (( this )); return
 }
 functions -M PlayerComposite__new_2 2 2
-PlayerComposite__m_addPlayerListener_1__pO() {
+PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener() {
     local -i this=${1/#$jMIN/$jMINX} p_playerListener=${2/#$jMIN/$jMINX}
     local -i l_playerListener=0
     (( l_playerListener = p_playerListener ))
-    (( jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener) ))
+    (( jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PlayerComposite__m_addPlayerListener_1__pO 2 2
-PlayerComposite__m_removePlayerListener_1__pO() {
+functions -M PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener 2 2
+PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener() {
     local -i this=${1/#$jMIN/$jMINX} p_playerListener=${2/#$jMIN/$jMINX}
     local -i l_playerListener=0
     (( l_playerListener = p_playerListener ))
-    (( jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener) ))
+    (( jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PlayerComposite__m_removePlayerListener_1__pO 2 2
+functions -M PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener 2 2
 PlayerComposite__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_close_0(PlayerComposite__uget_player(this)) ))
@@ -145,7 +145,7 @@ PlayerComposite__m_prefetch_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_str(jr_lit(jls_75a73dbeccb6cb97)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_str(jr_lit(jls_75a73dbeccb6cb97)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -169,7 +169,7 @@ PlayerComposite__m_realize_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_str(jr_lit(jls_27b24142d80f9e6f)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_str(jr_lit(jls_27b24142d80f9e6f)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -208,7 +208,7 @@ PlayerComposite__m_setMediaTime_1__pL() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b3087d441e8445fc)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b3087d441e8445fc)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -235,7 +235,7 @@ PlayerComposite__m_start_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(PlayerComposite__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(PlayerComposite__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -259,7 +259,7 @@ PlayerComposite__m_stop_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b907083bd5ad1fd2)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b907083bd5ad1fd2)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -50,7 +50,7 @@ AllAnalogControllerVisitor__new_0() {
     (( this )); return
 }
 functions -M AllAnalogControllerVisitor__new_0 0 0
-AllAnalogControllerVisitor__m_process_2__pOO() {
+AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_analogLocationInputProcessor=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_analogLocationInputProcessor=0 l_analogLocationInputList=0 l_analogLocationInput=0 l_index=0 jfirst_N68345=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -74,7 +74,7 @@ AllAnalogControllerVisitor__m_process_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput) ))
+        (( jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -84,5 +84,5 @@ AllAnalogControllerVisitor__m_process_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M AllAnalogControllerVisitor__m_process_2__pOO 3 3
+functions -M AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor 3 3
 

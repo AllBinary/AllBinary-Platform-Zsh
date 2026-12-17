@@ -60,7 +60,7 @@ MediaData__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(MediaData__sget_hashMap(), l_a_Name, this) ))
+    (( jm_put_2__hSO__xString_0(MediaData__sget_hashMap(), l_a_Name, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,7 +97,7 @@ MediaData__m_getExtension_0() {
     (( 0 )); return
 }
 functions -M MediaData__m_getExtension_0 1 1
-MediaData__m_isConvertableTo_1__pO() {
+MediaData__m_isConvertableTo_1__pO__xMediaData() {
     local -i this=${1/#$jMIN/$jMINX} p_mediaData=${2/#$jMIN/$jMINX}
     local -i l_mediaData=0
     (( l_mediaData = p_mediaData ))
@@ -107,7 +107,7 @@ MediaData__m_isConvertableTo_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M MediaData__m_isConvertableTo_1__pO 2 2
+functions -M MediaData__m_isConvertableTo_1__pO__xMediaData 2 2
 MediaData__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_getName_0(this) )); return

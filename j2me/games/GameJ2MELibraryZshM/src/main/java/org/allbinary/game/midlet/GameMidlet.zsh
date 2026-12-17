@@ -242,7 +242,7 @@ GameMidlet__m_pauseAppBackground_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_background=${2/#$jMIN/$jMINX}
     local -i l_background=0
     (( l_background = p_background ))
-    (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, GameMidlet__uget_PAUSE_APP_BACKGROUND(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, GameMidlet__uget_PAUSE_APP_BACKGROUND(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -252,7 +252,7 @@ GameMidlet__m_pauseAppBackground_1__pZ() {
             (( 0 )); return
         fi
     else
-        (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_9d6c169ef193e531)), this, GameMidlet__uget_PAUSE_APP_BACKGROUND(this)) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_9d6c169ef193e531)), this, GameMidlet__uget_PAUSE_APP_BACKGROUND(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -286,7 +286,7 @@ GameMidlet__m_unPauseAppBackground_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_background=${2/#$jMIN/$jMINX}
     local -i l_background=0 l_gameCanvasRunnableInterface=0
     (( l_background = p_background ))
-    (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, GameMidlet__uget_UN_PAUSE_APP_BACKGROUND(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, GameMidlet__uget_UN_PAUSE_APP_BACKGROUND(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -301,7 +301,7 @@ GameMidlet__m_unPauseAppBackground_1__pZ() {
             (( 0 )); return
         fi
     else
-        (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_9d6c169ef193e531)), this, GameMidlet__uget_UN_PAUSE_APP_BACKGROUND(this)) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_9d6c169ef193e531)), this, GameMidlet__uget_UN_PAUSE_APP_BACKGROUND(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -323,7 +323,7 @@ GameMidlet__m_destroyAppInRunnable_2__pZZ() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_commandAction_2__hUO(this, jgetf_SET_DISPLAYABLE(GameMidlet__uget_myCommandsFactory(this)), l_progressCanvas) ))
+        (( jm_commandAction_2__hUO__x0_ProgressCanvas(this, jgetf_SET_DISPLAYABLE(GameMidlet__uget_myCommandsFactory(this)), l_progressCanvas) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -347,7 +347,7 @@ GameMidlet__m_destroyApp_1__pZ() {
     (( l_unconditional = p_unconditional ))
     (( l_METHOD_NAME = jr_str(jr_lit(jls_516eb65d40cd5e44)) ))
     while true; do
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(GameStatisticsFactory__s_getInstance_0()), this, l_METHOD_NAME) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(GameStatisticsFactory__s_getInstance_0()), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -373,7 +373,7 @@ GameMidlet__m_destroyApp_1__pZ() {
                 break
             fi
         else
-            (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_5fd8b2e16231be48)), this, l_METHOD_NAME) ))
+            (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_5fd8b2e16231be48)), this, l_METHOD_NAME) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -382,7 +382,7 @@ GameMidlet__m_destroyApp_1__pZ() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( PreLogUtil__s_put_3__hSOS(jgetf_END(GameMidlet__uget_commonStrings(this)), this, l_METHOD_NAME) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jgetf_END(GameMidlet__uget_commonStrings(this)), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -391,7 +391,7 @@ GameMidlet__m_destroyApp_1__pZ() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(GameMidlet__uget_logUtil(this), jgetf_EXCEPTION(GameMidlet__uget_commonStrings(this)), this, l_METHOD_NAME, l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(GameMidlet__uget_logUtil(this), jgetf_EXCEPTION(GameMidlet__uget_commonStrings(this)), this, l_METHOD_NAME, l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -399,7 +399,7 @@ GameMidlet__m_destroyApp_1__pZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jgetf_END(GameMidlet__uget_commonStrings(this)), this, l_METHOD_NAME) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jgetf_END(GameMidlet__uget_commonStrings(this)), this, l_METHOD_NAME) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -419,7 +419,7 @@ GameMidlet__m_startApp_0() {
             break
         fi
         (( l_START_APP = jr_str(jr_lit(jls_018990c0e4b003c4)) ))
-        (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, l_START_APP) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, l_START_APP) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -434,7 +434,7 @@ GameMidlet__m_startApp_0() {
                 break
             fi
         else
-            (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_2acbd15a56eb1ec6)), this, l_START_APP) ))
+            (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_2acbd15a56eb1ec6)), this, l_START_APP) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -444,7 +444,7 @@ GameMidlet__m_startApp_0() {
                     break
                 fi
             else
-                (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_0937e62bd4d425ac)), this, l_START_APP) ))
+                (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_0937e62bd4d425ac)), this, l_START_APP) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -455,7 +455,7 @@ GameMidlet__m_startApp_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(GameMidlet__uget_logUtil(this), jgetf_EXCEPTION(GameMidlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_018990c0e4b003c4)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(GameMidlet__uget_logUtil(this), jgetf_EXCEPTION(GameMidlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_018990c0e4b003c4)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -474,7 +474,7 @@ GameMidlet__m_startApp_0() {
     (( 0 )); return
 }
 functions -M GameMidlet__m_startApp_0 1 1
-GameMidlet__m_commandAction_2__pOO() {
+GameMidlet__m_commandAction_2__pOO__xCommand_Displayable() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX} p_displayable=${3/#$jMIN/$jMINX}
     local -i l_command=0 l_displayable=0 l_displayableAsString=0 l_label=0 l_gameCommandsFactory=0 l_allbinaryGameCanvasRunnableInterface=0 l_gameCanvasRunnableInterface=0 l_menuListener=0 l_inApplicationPurchaseFactory=0 l_list=0 l_lockableFeature=0 l_gameCanvas=0 l_tempDisplayable=0 l_gameInputMappingCanvas=0 l_highScoresCanvas=0 l_progressCanvas=0 l_layerManager=0 l_inGameOptionsFormFactory=0 l_inGameOptionsForm=0 l_mainFeatureFactory=0 l_stringBuffer=0 l_keyValuePersistance=0 l_loadGameForm=0 l_index=0 l_highScoreTextBox=0 l_virtualKeyboardEventHandler=0 l_isFullScreen=0 l_e=0
     (( l_command = p_command ))
@@ -494,7 +494,7 @@ GameMidlet__m_commandAction_2__pOO() {
                 break
             fi
         fi
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameMidlet__uget_COMMAND_NAME(this)), l_label), GameMidlet__uget_DISPLAYABLE(this)), l_displayableAsString)), this, GameMidlet__uget_COMMAND_ACTION(this)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameMidlet__uget_COMMAND_NAME(this)), l_label), GameMidlet__uget_DISPLAYABLE(this)), l_displayableAsString)), this, GameMidlet__uget_COMMAND_ACTION(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -506,7 +506,7 @@ GameMidlet__m_commandAction_2__pOO() {
         (( l_gameCanvasRunnableInterface = l_allbinaryGameCanvasRunnableInterface ))
         if (( jt(jb((l_command == jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory)))) )); then
             if (( jt(jb((jt(jb((jm_getCurrent_0(jm_getDisplay_0(this)) != l_gameCanvasRunnableInterface))) && jt(jb((jm_getType_0(l_allbinaryGameCanvasRunnableInterface) != jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))))))) )); then
-                (( jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface) ))
+                (( jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -521,7 +521,7 @@ GameMidlet__m_commandAction_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setDisplay_1__hO(this, l_gameCanvasRunnableInterface) ))
+            (( jm_setDisplay_1__hO__xDisplayable(this, l_gameCanvasRunnableInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -536,7 +536,7 @@ GameMidlet__m_commandAction_2__pOO() {
                     break
                 fi
             fi
-            (( jm_fireEvent_1__hO(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0()))) ))
+            (( jm_fireEvent_1__hO__xDemoGameMidletEvent(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0()))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -549,7 +549,7 @@ GameMidlet__m_commandAction_2__pOO() {
             if (( jt(jb((jt(jb((jm_getCurrentGameState_0(GameMidlet__uget_gameMidletStateFactory(this)) != jgetf_PLAYING_GAME_STATE(GameMidlet__uget_gameStateFactory(this))))) || jt(jb((l_command == jgetf_RESTART_COMMAND(l_gameCommandsFactory))))))) )); then
                 if (( jt(jm_isTimeTNT_0(GameMidlet__uget_gameStartTimeHelper(this))) )); then
                     if (( jt(jb((jt(jb((l_command == jgetf_START_COMMAND(l_gameCommandsFactory)))) && jt(jm_isDemoLoading_0(this))))) )); then
-                        (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_83074090e37a23b5)), this, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this))) ))
+                        (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_83074090e37a23b5)), this, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this))) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
@@ -565,13 +565,13 @@ GameMidlet__m_commandAction_2__pOO() {
                         fi
                     fi
                 else
-                    (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_073ecbb3736fdc76)), this, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this))) ))
+                    (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_073ecbb3736fdc76)), this, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 fi
             else
-                (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_2960707196d8b300)), this, GameMidlet__uget_COMMAND_ACTION(this)) ))
+                (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_2960707196d8b300)), this, GameMidlet__uget_COMMAND_ACTION(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -589,8 +589,8 @@ GameMidlet__m_commandAction_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jt(jb((jm_size_0(l_list) > 0))) && jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature)))))) )); then
-                (( jm_purchase_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature) ))
+            if (( jt(jb((jt(jb((jm_size_0(l_list) > 0))) && jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature)))))) )); then
+                (( jm_purchase_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -637,7 +637,7 @@ GameMidlet__m_commandAction_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setDisplay_1__hO(this, l_displayable) ))
+            (( jm_setDisplay_1__hO__xDisplayable(this, l_displayable) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -651,7 +651,7 @@ GameMidlet__m_commandAction_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setDisplay_1__hO(this, l_displayable) ))
+            (( jm_setDisplay_1__hO__xDisplayable(this, l_displayable) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -694,7 +694,7 @@ GameMidlet__m_commandAction_2__pOO() {
         elif (( jt(jb((l_command == jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory)))) )); then
             (( l_tempDisplayable = l_displayable ))
             if (( jt(jb(jisa(jclass(l_tempDisplayable), jcid_GameOptionsForm))) )); then
-                (( jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable) ))
+                (( jm_setDefault_1__hO__xCommandForm(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -712,11 +712,11 @@ GameMidlet__m_commandAction_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), l_command)) )); then
+        elif (( jt(jm_isHighScoreCommand_1__hO__xCommand(HighScoreCommandsFactory__s_getInstance_0(), l_command)) )); then
             (( l_tempDisplayable = l_displayable ))
             if (( jt(jb(jisa(jclass(l_tempDisplayable), jcid_HighScoresCanvas))) )); then
                 (( l_highScoresCanvas = l_tempDisplayable ))
-                (( jm_updateCommand_1__hO(l_highScoresCanvas, l_command) ))
+                (( jm_updateCommand_1__hO__xCommand(l_highScoresCanvas, l_command) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -777,7 +777,7 @@ GameMidlet__m_commandAction_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_init_5__hOOSUU(l_inGameOptionsFormFactory, this, InGameFeatures__new_0(), jr_str(jr_lit(jls_005abaf7d277c09b)), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)) ))
+            (( jm_init_5__hOOSUU__x0_InGameFeatures_String_0_0(l_inGameOptionsFormFactory, this, InGameFeatures__new_0(), jr_str(jr_lit(jls_005abaf7d277c09b)), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -785,11 +785,11 @@ GameMidlet__m_commandAction_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setItemStateListener_1__hO(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface) ))
+            (( jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_commandAction_2__hUO(this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), l_inGameOptionsForm) ))
+            (( jm_commandAction_2__hUO__x0_CommandForm(this, jgetf_SET_MENU_DISPLAYABLE(l_gameCommandsFactory), l_inGameOptionsForm) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -798,7 +798,7 @@ GameMidlet__m_commandAction_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm) ))
+            (( jm_setDefault_1__hO__xInGameOptionsForm(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -836,7 +836,7 @@ GameMidlet__m_commandAction_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_commandAction_2__hUO(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory), l_displayable) ))
+            (( jm_commandAction_2__hUO__x0_Displayable(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory), l_displayable) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -864,7 +864,7 @@ GameMidlet__m_commandAction_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, GameMidlet__uget_COMMAND_ACTION(this)) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, GameMidlet__uget_COMMAND_ACTION(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -900,7 +900,7 @@ GameMidlet__m_commandAction_2__pOO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setLoadGameForm_1__hO(this, LoadGameForm__new_4(this, jr_str(jr_lit(jls_9581069e571f2eb1)), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager))) ))
+                (( jm_setLoadGameForm_1__hO__xLoadGameForm(this, LoadGameForm__new_4(this, jr_str(jr_lit(jls_9581069e571f2eb1)), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -940,7 +940,7 @@ GameMidlet__m_commandAction_2__pOO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( PreLogUtil__s_put_3__hSOS(jm_toString_0(BasicMotionGesturesHandler__s_getInstance_0()), this, GameMidlet__uget_COMMAND_ACTION(this)) ))
+                (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(BasicMotionGesturesHandler__s_getInstance_0()), this, GameMidlet__uget_COMMAND_ACTION(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -948,7 +948,7 @@ GameMidlet__m_commandAction_2__pOO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( PreLogUtil__s_put_3__hSOS(jm_toString_0(BasicMotionGesturesHandler__s_getInstance_0()), this, GameMidlet__uget_COMMAND_ACTION(this)) ))
+                (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(BasicMotionGesturesHandler__s_getInstance_0()), this, GameMidlet__uget_COMMAND_ACTION(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -967,7 +967,7 @@ GameMidlet__m_commandAction_2__pOO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_delete_2__hUI(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this), l_index) ))
+                (( jm_delete_2__hUI__x0_int(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this), l_index) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -975,7 +975,7 @@ GameMidlet__m_commandAction_2__pOO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_loadAllSize_2__hUI(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this), 1) ))
+                (( jm_loadAllSize_2__hUI__x0_int(l_keyValuePersistance, GameMidlet__uget_abeClientInformation(this), 1) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -1002,7 +1002,7 @@ GameMidlet__m_commandAction_2__pOO() {
                 break
             fi
         elif (( jt(jb((l_command == HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND()))) )); then
-            (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_23f29f49be069ae7)), this, GameMidlet__uget_COMMAND_ACTION(this)) ))
+            (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_23f29f49be069ae7)), this, GameMidlet__uget_COMMAND_ACTION(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1014,7 +1014,7 @@ GameMidlet__m_commandAction_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_commandAction_2__hUO(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory), l_displayable) ))
+            (( jm_commandAction_2__hUO__x0_Displayable(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory), l_displayable) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1067,7 +1067,7 @@ GameMidlet__m_commandAction_2__pOO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(GameMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(GameMidlet__uget_commonStrings(this))), jm_getLabel_0(l_command))), this, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(GameMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(GameMidlet__uget_commonStrings(this))), jm_getLabel_0(l_command))), this, jgetf_COMMAND_ACTION(GameMidlet__uget_midletStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1083,7 +1083,7 @@ GameMidlet__m_commandAction_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M GameMidlet__m_commandAction_2__pOO 3 3
+functions -M GameMidlet__m_commandAction_2__pOO__xCommand_Displayable 3 3
 GameMidlet__m_updateFullScreen_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_mainFeatureFactory=0 l_isFullScreen=0 l_displayable=0 l_canvas=0
@@ -1109,17 +1109,17 @@ GameMidlet__m_updateFullScreen_0() {
     (( 0 )); return
 }
 functions -M GameMidlet__m_updateFullScreen_0 1 1
-GameMidlet__m_onEvent_1__pO() {
+GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameMidlet__m_onEvent_1__pO 2 2
+functions -M GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 GameMidlet__m_getInputMappingInstructionsCanvas_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GameInputMappingInstructionsCanvas__new_2(this, jm_createGameLayerManager_0(this)) )); return
@@ -1167,7 +1167,7 @@ GameMidlet__m_startGameCanvasRunnableInterface_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_8dd221b72ca2c6aa))), jm_getPriority_0(GameMidlet__uget_thread(this)))), this, jr_str(jr_lit(jls_d3cfd7219ca29424))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_8dd221b72ca2c6aa))), jm_getPriority_0(GameMidlet__uget_thread(this)))), this, jr_str(jr_lit(jls_d3cfd7219ca29424))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1185,7 +1185,7 @@ functions -M GameMidlet__m_startGameCanvasRunnableInterface_0 1 1
 GameMidlet__m_stopGameCanvasRunnableInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_gameCanvasRunnableInterface=0 l_progressCanvas=0
-    (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1203,7 +1203,7 @@ GameMidlet__m_stopGameCanvasRunnableInterface_0() {
     fi
     (( l_gameCanvasRunnableInterface = GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this) ))
     if (( jt(jb((l_gameCanvasRunnableInterface != NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))) )); then
-        (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_cbb89690f0e74fed))), jm_toString_0(l_gameCanvasRunnableInterface))), this, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_cbb89690f0e74fed))), jm_toString_0(l_gameCanvasRunnableInterface))), this, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1212,7 +1212,7 @@ GameMidlet__m_stopGameCanvasRunnableInterface_0() {
             (( 0 )); return
         fi
     else
-        (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_77acc1b25ac6f59f)), this, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jr_str(jr_lit(jls_77acc1b25ac6f59f)), this, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1236,7 +1236,7 @@ GameMidlet__m_stopGameCanvasRunnableInterface_0() {
             (( 0 )); return
         fi
     fi
-    (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jgetf_END(GameMidlet__uget_commonStrings(this)), this, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jgetf_END(GameMidlet__uget_commonStrings(this)), this, jgetf_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(GameMidlet__uget_gameStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1249,14 +1249,14 @@ GameMidlet__m_getGameCanvasRunnableInterface_0() {
     (( 0 )); return
 }
 functions -M GameMidlet__m_getGameCanvasRunnableInterface_0 1 1
-GameMidlet__m_setGameCanvasRunnableInterface_1__pO() {
+GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_gameCanvasRunnableInterface=${2/#$jMIN/$jMINX}
     local -i l_gameCanvasRunnableInterface=0
     (( l_gameCanvasRunnableInterface = p_gameCanvasRunnableInterface ))
     (( GameMidlet__uset_allbinaryGameCanvasRunnableInterface(this, l_gameCanvasRunnableInterface) ))
     (( 0 )); return
 }
-functions -M GameMidlet__m_setGameCanvasRunnableInterface_1__pO 2 2
+functions -M GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface 2 2
 GameMidlet__m_createGameLayerManager_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_gameInfo=0
@@ -1275,14 +1275,14 @@ GameMidlet__m_getGameOptionsForm_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_4__hOSUU(GameOptionsFormFactory__s_getInstance_0(), this, jr_str(jr_lit(jls_01779a2f8b00e1fe)), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)) )); return
+    (( jm_init_4__hOSUU__x0_String_0_0(GameOptionsFormFactory__s_getInstance_0(), this, jr_str(jr_lit(jls_01779a2f8b00e1fe)), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)) )); return
     (( 0 )); return
 }
 functions -M GameMidlet__m_getGameOptionsForm_0 1 1
 GameMidlet__m_save_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_hashtable=0
-    (( jm_putF_3__hSOU(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, jgetf_SAVE(GameMidlet__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOU__xString_0_0(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, jgetf_SAVE(GameMidlet__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1290,7 +1290,7 @@ GameMidlet__m_save_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_save_2__hUO(GamePersistanceSingleton__s_getInstance_0(), GameMidlet__uget_abeClientInformation(this), l_hashtable) ))
+    (( jm_save_2__hUO__x0_ABHashtable(GamePersistanceSingleton__s_getInstance_0(), GameMidlet__uget_abeClientInformation(this), l_hashtable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1300,7 +1300,7 @@ functions -M GameMidlet__m_save_0 1 1
 GameMidlet__m_getCurrentStateHashtable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_currentHashtable=0 l_enumeration=0 l_key=0
-    (( jm_putF_3__hSOS(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c945a774a27a7f75))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameMidlet__uget_logUtil(this), jgetf_START(GameMidlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c945a774a27a7f75))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1318,12 +1318,12 @@ GameMidlet__m_getCurrentStateHashtable_0() {
             (( 0 )); return
         fi
         (( l_key = 0 ))
-        while (( jt(jm_hasMoreElements_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration)) )); do
-            (( l_key = jm_nextElement_1__hO(GameMidlet__uget_enumerationUtil(this), l_enumeration) ))
+        while (( jt(jm_hasMoreElements_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration)) )); do
+            (( l_key = jm_nextElement_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this), l_enumeration) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO(l_currentHashtable, l_key)) ))
+            (( jm_put_2__hOU__xAny_0(l_hashtable, l_key, jm_get_1__hO__xAny(l_currentHashtable, l_key)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1336,14 +1336,14 @@ GameMidlet__m_getCurrentStateHashtable_0() {
     (( 0 )); return
 }
 functions -M GameMidlet__m_getCurrentStateHashtable_0 1 1
-GameMidlet__m_setLoadGameForm_1__pO() {
+GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm() {
     local -i this=${1/#$jMIN/$jMINX} p_loadGameForm=${2/#$jMIN/$jMINX}
     local -i l_loadGameForm=0
     (( l_loadGameForm = p_loadGameForm ))
     (( GameMidlet__uset_loadGameForm(this, l_loadGameForm) ))
     (( 0 )); return
 }
-functions -M GameMidlet__m_setLoadGameForm_1__pO 2 2
+functions -M GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm 2 2
 GameMidlet__m_getLoadGameForm_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GameMidlet__uget_loadGameForm(this) )); return

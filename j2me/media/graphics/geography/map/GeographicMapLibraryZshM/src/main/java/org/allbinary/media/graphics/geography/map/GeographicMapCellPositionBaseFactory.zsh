@@ -50,12 +50,12 @@ GeographicMapCellPositionBaseFactory__new_0() {
     (( this )); return
 }
 functions -M GeographicMapCellPositionBaseFactory__new_0 0 0
-GeographicMapCellPositionBaseFactory__m_getInstance_1__pO() {
+GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
     (( BasicGeographicMapCellPositionFactory__new_1(l_geographicMapInterface) )); return
     (( 0 )); return
 }
-functions -M GeographicMapCellPositionBaseFactory__m_getInstance_1__pO 2 2
+functions -M GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap 2 2
 

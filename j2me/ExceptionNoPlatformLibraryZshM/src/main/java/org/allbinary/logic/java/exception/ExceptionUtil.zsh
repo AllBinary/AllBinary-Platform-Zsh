@@ -76,7 +76,7 @@ ExceptionUtil__new_0() {
     (( this )); return
 }
 functions -M ExceptionUtil__new_0 0 0
-ExceptionUtil__m_getStackTrace_1__pO() {
+ExceptionUtil__m_getStackTrace_1__pO__xThrowable() {
     local -i this=${1/#$jMIN/$jMINX} p_e=${2/#$jMIN/$jMINX}
     local -i l_e=0
     (( l_e = p_e ))
@@ -86,7 +86,7 @@ ExceptionUtil__m_getStackTrace_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ExceptionUtil__m_getStackTrace_1__pO 2 2
+functions -M ExceptionUtil__m_getStackTrace_1__pO__xThrowable 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_53e6509602514db1=(78 111 116 32 82 101 97 108 108 121 32 65 110 32 69 120 99 101 112 116 105 111 110)
 

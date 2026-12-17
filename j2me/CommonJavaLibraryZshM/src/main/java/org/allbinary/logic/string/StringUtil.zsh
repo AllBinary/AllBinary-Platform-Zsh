@@ -141,7 +141,7 @@ StringUtil__m_count_2__pSC() {
     (( 0 )); return
 }
 functions -M StringUtil__m_count_2__pSC 3 3
-StringUtil__m_toString_1__pO() {
+StringUtil__m_toString_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
@@ -152,7 +152,7 @@ StringUtil__m_toString_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M StringUtil__m_toString_1__pO 2 2
+functions -M StringUtil__m_toString_1__pO__xAny 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_d41d8cd98f00b204=()
 typeset -ga jls_996790c0ce101632=(110 117 108 108)

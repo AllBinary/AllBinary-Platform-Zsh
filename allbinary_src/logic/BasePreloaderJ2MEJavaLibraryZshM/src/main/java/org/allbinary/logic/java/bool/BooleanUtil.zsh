@@ -127,7 +127,7 @@ BooleanUtil__m_isStringBoolean_1__pS() {
     (( 0 )); return
 }
 functions -M BooleanUtil__m_isStringBoolean_1__pS 2 2
-BooleanUtil__m_toStringFromBooleanArray_1__pA() {
+BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA() {
     local -i this=${1/#$jMIN/$jMINX} p_booleanArray=${2/#$jMIN/$jMINX}
     local -i l_booleanArray=0 l_stringMaker=0 l_size=0 l_index=0 jfirst_N67537=0
     (( l_booleanArray = p_booleanArray ))
@@ -157,7 +157,7 @@ BooleanUtil__m_toStringFromBooleanArray_1__pA() {
     (( jm_toString_0(l_stringMaker) )); return
     (( 0 )); return
 }
-functions -M BooleanUtil__m_toStringFromBooleanArray_1__pA 2 2
+functions -M BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_78239a5ab8ac5d88=(73 110 118 97 108 105 100 32 98 111 111 108 101 97 110 83 116 114 105 110 103 32 45 32 77 117 115 116 32 98 101 32 116 114 117 101 32 111 114 32 102 97 108 115 101)
 

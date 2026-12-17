@@ -88,25 +88,25 @@ ImageFactory__m_createImage_3__pSII() {
     (( 0 )); return
 }
 functions -M ImageFactory__m_createImage_3__pSII 4 4
-ImageFactory__m_createImageFromInputStream_2__pOO() {
+ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_inputStream=${3/#$jMIN/$jMINX}
     local -i l_key=0 l_inputStream=0 l_image=0
     (( l_key = p_key ))
     (( l_inputStream = p_inputStream ))
-    (( l_image = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream) ))
+    (( l_image = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_image )); return
     (( 0 )); return
 }
-functions -M ImageFactory__m_createImageFromInputStream_2__pOO 3 3
-ImageFactory__m_createImageFromInputStream_1__pO() {
+functions -M ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream 3 3
+ImageFactory__m_createImageFromInputStream_1__pO__xInputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX}
     local -i l_inputStream=0
     (( l_inputStream = p_inputStream ))
-    (( jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream) )); return
+    (( jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream) )); return
     (( 0 )); return
 }
-functions -M ImageFactory__m_createImageFromInputStream_1__pO 2 2
+functions -M ImageFactory__m_createImageFromInputStream_1__pO__xInputStream 2 2
 

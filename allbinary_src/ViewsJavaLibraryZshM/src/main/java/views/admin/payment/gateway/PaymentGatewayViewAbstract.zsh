@@ -40,7 +40,7 @@ PaymentGatewayViewAbstract__init_1() {
         (( 0 )); return
     fi
     (( PaymentGatewayViewAbstract__initFields(this) ))
-    (( jm_getFormData_1__hO(this, jm_getRequest_0(jm_getPageContext_0(this))) ))
+    (( jm_getFormData_1__hO__xHttpServletRequest(this, jm_getRequest_0(jm_getPageContext_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -59,7 +59,7 @@ PaymentGatewayViewAbstract__new_1() {
     (( this )); return
 }
 functions -M PaymentGatewayViewAbstract__new_1 1 1
-PaymentGatewayViewAbstract__m_getFormData_1__pO() {
+PaymentGatewayViewAbstract__m_getFormData_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX}
     local -i l_request=0 l_storeName=0 l_gatewayName=0
     (( l_request = p_request ))
@@ -71,25 +71,25 @@ PaymentGatewayViewAbstract__m_getFormData_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPaymentGatewayPrimaryKey_1__hO(this, PaymentGatewayPrimaryKey__new_2(l_storeName, l_gatewayName)) ))
+    (( jm_setPaymentGatewayPrimaryKey_1__hO__xPaymentGatewayPrimaryKey(this, PaymentGatewayPrimaryKey__new_2(l_storeName, l_gatewayName)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PaymentGatewayViewAbstract__m_getFormData_1__pO 2 2
+functions -M PaymentGatewayViewAbstract__m_getFormData_1__pO__xHttpServletRequest 2 2
 PaymentGatewayViewAbstract__m_getPaymentGatewayPrimaryKey_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PaymentGatewayViewAbstract__uget_paymentGatewayPrimaryKey(this) )); return
     (( 0 )); return
 }
 functions -M PaymentGatewayViewAbstract__m_getPaymentGatewayPrimaryKey_0 1 1
-PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO() {
+PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO__xPaymentGatewayPrimaryKey() {
     local -i this=${1/#$jMIN/$jMINX} p_paymentGatewayPrimaryKey=${2/#$jMIN/$jMINX}
     local -i l_paymentGatewayPrimaryKey=0
     (( l_paymentGatewayPrimaryKey = p_paymentGatewayPrimaryKey ))
     (( PaymentGatewayViewAbstract__uset_paymentGatewayPrimaryKey(this, l_paymentGatewayPrimaryKey) ))
     (( 0 )); return
 }
-functions -M PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO 2 2
+functions -M PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO__xPaymentGatewayPrimaryKey 2 2
 

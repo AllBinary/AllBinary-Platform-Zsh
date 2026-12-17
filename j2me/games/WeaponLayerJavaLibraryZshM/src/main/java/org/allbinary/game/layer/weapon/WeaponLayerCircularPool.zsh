@@ -51,7 +51,7 @@ WeaponLayerCircularPool__new_0() {
     (( this )); return
 }
 functions -M WeaponLayerCircularPool__new_0 0 0
-WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO() {
+WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX} p_angle=${6/#$jMIN/$jMINX} p_otherAngle=${7/#$jMIN/$jMINX} p_weaponProperties=${8/#$jMIN/$jMINX} p_scoreable=${9/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0 l_x=0 l_y=0 l_z=0 l_angle=0 l_otherAngle=0 l_weaponProperties=0 l_scoreable=0 l_weaponLayer=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
@@ -70,12 +70,12 @@ WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_5__hOIIOO(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable) ))
+    (( jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_weaponLayer )); return
     (( 0 )); return
 }
-functions -M WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO 9 9
+functions -M WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface 9 9
 

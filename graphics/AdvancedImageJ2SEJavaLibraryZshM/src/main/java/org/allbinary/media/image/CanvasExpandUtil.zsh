@@ -79,7 +79,7 @@ CanvasExpandUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M CanvasExpandUtil__s_getInstance_0 0 0
-CanvasExpandUtil__m_process_4__pOIIO() {
+CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor() {
     local -i this=${1/#$jMIN/$jMINX} p_imageProcessorInput=${2/#$jMIN/$jMINX} p_increaseX=${3/#$jMIN/$jMINX} p_increaseY=${4/#$jMIN/$jMINX} p_visitor=${5/#$jMIN/$jMINX}
     local -i l_imageProcessorInput=0 l_increaseX=0 l_increaseY=0 l_visitor=0 l_imageUtil=0 l_bufferedImageArray=0 l_subBufferedImageArray=0 l_size=0 l_bufferedImage=0 l_index=0 jfirst_N69664=0
     (( l_imageProcessorInput = p_imageProcessorInput ))
@@ -114,11 +114,11 @@ CanvasExpandUtil__m_process_4__pOIIO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_aset(l_subBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(l_imageUtil, l_bufferedImage, ji((jm_getWidth_0(l_bufferedImage) + l_increaseX)), ji((jm_getHeight_0(l_bufferedImage) + l_increaseY)), 0)) ))
+        (( jr_aset(l_subBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(l_imageUtil, l_bufferedImage, ji((jm_getWidth_0(l_bufferedImage) + l_increaseX)), ji((jm_getHeight_0(l_bufferedImage) + l_increaseY)), 0)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_visit_3__hOSI(l_visitor, jr_aget(l_subBufferedImageArray, l_index), jgetf_EMPTY_STRING(CanvasExpandUtil__uget_stringUtil(this)), l_index) ))
+        (( jm_visit_3__hOSI__x0_String_int(l_visitor, jr_aget(l_subBufferedImageArray, l_index), jgetf_EMPTY_STRING(CanvasExpandUtil__uget_stringUtil(this)), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -128,5 +128,5 @@ CanvasExpandUtil__m_process_4__pOIIO() {
     fi
     (( 0 )); return
 }
-functions -M CanvasExpandUtil__m_process_4__pOIIO 5 5
+functions -M CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor 5 5
 

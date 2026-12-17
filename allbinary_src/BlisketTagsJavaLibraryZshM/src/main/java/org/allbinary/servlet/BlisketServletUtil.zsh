@@ -70,7 +70,7 @@ BlisketServletUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M BlisketServletUtil__s_getInstance_0 0 0
-BlisketServletUtil__m_init_1__pO() {
+BlisketServletUtil__m_init_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX}
     local -i l_request=0 l_urlGlobals=0
     (( l_request = p_request ))
@@ -82,7 +82,7 @@ BlisketServletUtil__m_init_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( URLGLOBALS__s_init_1__hO(l_urlGlobals) ))
+    (( URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,5 +92,5 @@ BlisketServletUtil__m_init_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BlisketServletUtil__m_init_1__pO 2 2
+functions -M BlisketServletUtil__m_init_1__pO__xHttpServletRequest 2 2
 

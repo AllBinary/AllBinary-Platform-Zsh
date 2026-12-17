@@ -83,7 +83,7 @@ TouchButton__init_7() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(TouchButton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_e7d3c9212ebe9985))), jm_toString_0(this))), this, jgetf_CONSTRUCTOR(TouchButton__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(TouchButton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_e7d3c9212ebe9985))), jm_toString_0(this))), this, jgetf_CONSTRUCTOR(TouchButton__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,28 +102,28 @@ TouchButton__new_7() {
     (( this )); return
 }
 functions -M TouchButton__new_7 7 7
-TouchButton__m_paintHint_1__pO() {
+TouchButton__m_paintHint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paintXY_3__hOII(TouchButton__uget_hintAnimationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_hintAnimationY(this)) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_hintAnimationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_hintAnimationY(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TouchButton__m_paintHint_1__pO 2 2
-TouchButton__m_paint_1__pO() {
+functions -M TouchButton__m_paintHint_1__pO__xGraphics 2 2
+TouchButton__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paintXY_3__hOII(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this)) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TouchButton__m_paint_1__pO 2 2
+functions -M TouchButton__m_paint_1__pO__xGraphics 2 2
 TouchButton__m_updateRectangle_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_pointFactory=0 l_x=0 l_y=0 l_point=0 l_e=0
@@ -162,7 +162,7 @@ TouchButton__m_updateRectangle_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(TouchButton__uget_logUtil(this), jgetf_EXCEPTION(TouchButton__uget_commonStrings(this)), this, jr_str(jr_lit(jls_fe19d3efba193b9e)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(TouchButton__uget_logUtil(this), jgetf_EXCEPTION(TouchButton__uget_commonStrings(this)), this, jr_str(jr_lit(jls_fe19d3efba193b9e)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

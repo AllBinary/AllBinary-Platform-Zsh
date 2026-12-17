@@ -89,11 +89,11 @@ AppRendererShaderUpdaterFactory__m_getTestShaders_0() {
     (( 0 )); return
 }
 functions -M AppRendererShaderUpdaterFactory__m_getTestShaders_0 1 1
-AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO() {
+AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_object3d=${2/#$jMIN/$jMINX}
     local -i l_object3d=0
     (( l_object3d = p_object3d ))
     (( 0 )); return
 }
-functions -M AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO 2 2
+functions -M AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny 2 2
 

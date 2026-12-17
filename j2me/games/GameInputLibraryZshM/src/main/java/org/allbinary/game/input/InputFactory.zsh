@@ -126,7 +126,7 @@ InputFactory__new_0() {
     (( this )); return
 }
 functions -M InputFactory__new_0 0 0
-InputFactory__m_add_2__pIO() {
+InputFactory__m_add_2__pIO__xint_Input() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX} p_input=${3/#$jMIN/$jMINX}
     local -i l_id=0 l_input=0
     (( l_id = p_id ))
@@ -137,7 +137,7 @@ InputFactory__m_add_2__pIO() {
     fi
     (( 0 )); return
 }
-functions -M InputFactory__m_add_2__pIO 3 3
+functions -M InputFactory__m_add_2__pIO__xint_Input 3 3
 InputFactory__m_getInstanceById_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
     local -i l_id=0
@@ -146,7 +146,7 @@ InputFactory__m_getInstanceById_1__pI() {
         (( l_id = ji((0 - l_id)) ))
     fi
     if (( jt(jb((l_id > jr_alen(InputFactory__uget_inputIntegerArray(this))))) )); then
-        (( jm_putF_3__hSOS(InputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_40bf372778d346e5))), l_id)), this, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_40bf372778d346e5))), l_id)), this, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

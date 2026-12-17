@@ -78,7 +78,7 @@ BasicGameResources__new_0() {
     (( this )); return
 }
 functions -M BasicGameResources__new_0 0 0
-BasicGameResources__m_init_2__pSA() {
+BasicGameResources__m_init_2__pSA__xString_StringA() {
     local -i this=${1/#$jMIN/$jMINX} p_ROOT=${2/#$jMIN/$jMINX} p_SIZE=${3/#$jMIN/$jMINX}
     local -i l_ROOT=0 l_SIZE=0 l_scale=0 l_e=0 l_commonStrings=0
     (( l_ROOT = p_ROOT ))
@@ -108,7 +108,7 @@ BasicGameResources__m_init_2__pSA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(BasicGameResources__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(BasicGameResources__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -118,7 +118,7 @@ BasicGameResources__m_init_2__pSA() {
     fi
     (( 0 )); return
 }
-functions -M BasicGameResources__m_init_2__pSA 3 3
+functions -M BasicGameResources__m_init_2__pSA__xString_StringA 3 3
 BasicGameResources__m_append_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_ROOT=${2/#$jMIN/$jMINX} p_sizeString=${3/#$jMIN/$jMINX}
     local -i l_ROOT=0 l_sizeString=0 l_DESTROY=0 l_string=0

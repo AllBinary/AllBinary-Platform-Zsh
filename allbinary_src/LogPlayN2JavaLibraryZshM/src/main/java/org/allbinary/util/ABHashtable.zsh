@@ -69,38 +69,38 @@ ABHashtable__m_elements_0() {
     (( 0 )); return
 }
 functions -M ABHashtable__m_elements_0 1 1
-ABHashtable__m_contains_1__pO() {
+ABHashtable__m_contains_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( Hashtable__m_contains_1__hO(this, l_value) )); return
+    (( Hashtable__m_contains_1__hO__xAny(this, l_value) )); return
     (( 0 )); return
 }
-functions -M ABHashtable__m_contains_1__pO 2 2
-ABHashtable__m_containsValue_1__pO() {
+functions -M ABHashtable__m_contains_1__pO__xAny 2 2
+ABHashtable__m_containsValue_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( Hashtable__m_containsValue_1__hO(this, l_value) )); return
+    (( Hashtable__m_containsValue_1__hO__xAny(this, l_value) )); return
     (( 0 )); return
 }
-functions -M ABHashtable__m_containsValue_1__pO 2 2
-ABHashtable__m_containsKey_1__pO() {
+functions -M ABHashtable__m_containsValue_1__pO__xAny 2 2
+ABHashtable__m_containsKey_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
-    (( Hashtable__m_containsKey_1__hO(this, l_key) )); return
+    (( Hashtable__m_containsKey_1__hO__xAny(this, l_key) )); return
     (( 0 )); return
 }
-functions -M ABHashtable__m_containsKey_1__pO 2 2
-ABHashtable__m_get_1__pO() {
+functions -M ABHashtable__m_containsKey_1__pO__xAny 2 2
+ABHashtable__m_get_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
-    (( Hashtable__m_get_1__hO(this, l_key) )); return
+    (( Hashtable__m_get_1__hO__xAny(this, l_key) )); return
     (( 0 )); return
 }
-functions -M ABHashtable__m_get_1__pO 2 2
+functions -M ABHashtable__m_get_1__pO__xAny 2 2
 ABHashtable__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Hashtable__m_clear_0(this) ))
@@ -122,14 +122,14 @@ ABHashtable__m_toString_0() {
     (( 0 )); return
 }
 functions -M ABHashtable__m_toString_0 1 1
-ABHashtable__m_equals_1__pO() {
+ABHashtable__m_equals_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX}
     local -i l_obj=0
     (( l_obj = p_obj ))
-    (( Hashtable__m_equals_1__hO(this, l_obj) )); return
+    (( Hashtable__m_equals_1__hO__xAny(this, l_obj) )); return
     (( 0 )); return
 }
-functions -M ABHashtable__m_equals_1__pO 2 2
+functions -M ABHashtable__m_equals_1__pO__xAny 2 2
 ABHashtable__m_hashCode_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Hashtable__m_hashCode_0(this) )); return

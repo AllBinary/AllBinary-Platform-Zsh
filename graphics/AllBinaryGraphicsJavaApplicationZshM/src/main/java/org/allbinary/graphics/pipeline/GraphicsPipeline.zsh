@@ -92,7 +92,7 @@ GraphicsPipeline__m_rotateTheta_1__pD() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_newVector, l_point) ))
+        (( jm_add_1__hO__xGPoint(l_newVector, l_point) ))
         if (( (jexc != 0) )); then
             break
         fi

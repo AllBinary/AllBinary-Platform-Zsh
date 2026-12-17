@@ -95,12 +95,12 @@ GameConfigurationUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M GameConfigurationUtil__s_getInstance_0 0 0
-GameConfigurationUtil__m_change_2__pOO() {
+GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge() {
     local -i this=${1/#$jMIN/$jMINX} p_gameOptionsForm=${2/#$jMIN/$jMINX} p_gauge=${3/#$jMIN/$jMINX}
     local -i l_gameOptionsForm=0 l_gauge=0 l_gameConfigurationSingleton=0 l_gameConfiguration=0
     (( l_gameOptionsForm = p_gameOptionsForm ))
     (( l_gauge = p_gauge ))
-    (( jm_update_1__hO(this, l_gauge) ))
+    (( jm_update_1__hO__xGameConfigurationGauge(this, l_gauge) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -112,14 +112,14 @@ GameConfigurationUtil__m_change_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_updateChallange_2__hOO(this, l_gameOptionsForm, l_gameConfiguration) ))
+    (( jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this, l_gameOptionsForm, l_gameConfiguration) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameConfigurationUtil__m_change_2__pOO 3 3
-GameConfigurationUtil__m_update_1__pO() {
+functions -M GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge 3 3
+GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge() {
     local -i this=${1/#$jMIN/$jMINX} p_gauge=${2/#$jMIN/$jMINX}
     local -i l_gauge=0 l_gameConfigurationSingleton=0 l_gameConfiguration=0 l_smallIntegerSingletonFactory=0 l_value=0 l_stringBuffer=0
     (( l_gauge = p_gauge ))
@@ -167,18 +167,18 @@ GameConfigurationUtil__m_update_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_UPDATE(GameConfigurationUtil__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameConfigurationUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_UPDATE(GameConfigurationUtil__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setValue_1__hO(l_gameConfiguration, l_value) ))
+    (( jm_setValue_1__hO__xInteger(l_gameConfiguration, l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameConfigurationUtil__m_update_1__pO 2 2
-GameConfigurationUtil__m_setDefault_1__pO() {
+functions -M GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge 2 2
+GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge() {
     local -i this=${1/#$jMIN/$jMINX} p_gauge=${2/#$jMIN/$jMINX}
     local -i l_gauge=0 l_gameConfigurationSingleton=0 l_gameConfiguration=0 l_stringBuffer=0
     (( l_gauge = p_gauge ))
@@ -210,7 +210,7 @@ GameConfigurationUtil__m_setDefault_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_26316a850ab6d1b9))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameConfigurationUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_26316a850ab6d1b9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -224,10 +224,10 @@ GameConfigurationUtil__m_setDefault_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GameConfigurationUtil__m_setDefault_1__pO 2 2
-GameConfigurationUtil__m_updateChallange_2__pOO() {
+functions -M GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge 2 2
+GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration() {
     local -i this=${1/#$jMIN/$jMINX} p_gameOptionsForm=${2/#$jMIN/$jMINX} p_gameConfiguration=${3/#$jMIN/$jMINX}
-    local -i l_gameOptionsForm=0 l_gameConfiguration=0 l_gameConfigurationSingleton=0 l_gameConfigurationCentral=0 l_size=0 l_index=0 jfirst_N79827=0 l_item=0 l_gauge=0 l_name=0 l_nextGameConfiguration=0
+    local -i l_gameOptionsForm=0 l_gameConfiguration=0 l_gameConfigurationSingleton=0 l_gameConfigurationCentral=0 l_size=0 l_index=0 jfirst_N80665=0 l_item=0 l_gauge=0 l_name=0 l_nextGameConfiguration=0
     (( l_gameOptionsForm = p_gameOptionsForm ))
     (( l_gameConfiguration = p_gameConfiguration ))
     (( l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0() ))
@@ -239,7 +239,7 @@ GameConfigurationUtil__m_updateChallange_2__pOO() {
         (( 0 )); return
     fi
     if (( jt(jb((l_gameConfiguration == jgetf_CHALLENGE_LEVEL(l_gameConfigurationCentral)))) )); then
-        (( jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jgetf_START(GameConfigurationUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f7afe02c9cabdc91))) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameConfigurationUtil__uget_logUtil(this), jgetf_START(GameConfigurationUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f7afe02c9cabdc91))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -264,12 +264,12 @@ GameConfigurationUtil__m_updateChallange_2__pOO() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N79827 = 1 ))
+        (( jfirst_N80665 = 1 ))
         while true; do
-            if (( (!jfirst_N79827) )); then
+            if (( (!jfirst_N80665) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N79827 = 0 ))
+            (( jfirst_N80665 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -316,11 +316,11 @@ GameConfigurationUtil__m_updateChallange_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M GameConfigurationUtil__m_updateChallange_2__pOO 3 3
+functions -M GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration 3 3
 GameConfigurationUtil__m_updateCompetitionValue_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_gameConfigurationCentral=0
-    (( jm_putF_3__hSOS(GameConfigurationUtil__uget_logUtil(this), jgetf_START(GameConfigurationUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_de21100276af5852))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GameConfigurationUtil__uget_logUtil(this), jgetf_START(GameConfigurationUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_de21100276af5852))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

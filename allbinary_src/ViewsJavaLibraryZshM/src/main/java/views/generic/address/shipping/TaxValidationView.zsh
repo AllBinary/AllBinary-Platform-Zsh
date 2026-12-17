@@ -56,7 +56,7 @@ TaxValidationView__new_1() {
 functions -M TaxValidationView__new_1 1 1
 TaxValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N72579=0 l_aStreetAddress=0
+    local -i l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N73707=0 l_aStreetAddress=0
     (( l_billingAddressesEntity = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -73,12 +73,12 @@ TaxValidationView__m_isValid_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72579 = 1 ))
+    (( jfirst_N73707 = 1 ))
     while true; do
-        if (( (!jfirst_N72579) )); then
+        if (( (!jfirst_N73707) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72579 = 0 ))
+        (( jfirst_N73707 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -110,14 +110,14 @@ TaxValidationView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M TaxValidationView__m_toValidationInfoDoc_0 1 1
-TaxValidationView__m_toValidationInfoNode_1__pO() {
+TaxValidationView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M TaxValidationView__m_toValidationInfoNode_1__pO 2 2
+functions -M TaxValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 TaxValidationView__m_getTransformInfoInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ShippingAddressView__m_getTransformInfoInterface_0(this) )); return

@@ -50,7 +50,7 @@ ItemPaintable__new_0() {
     (( this )); return
 }
 functions -M ItemPaintable__new_0 0 0
-ItemPaintable__m_paint_4__pOIII() {
+ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_currentIndex=${3/#$jMIN/$jMINX} p_x=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_currentIndex=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -59,5 +59,5 @@ ItemPaintable__m_paint_4__pOIII() {
     (( l_y = p_y ))
     (( 0 )); return
 }
-functions -M ItemPaintable__m_paint_4__pOIII 5 5
+functions -M ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int 5 5
 

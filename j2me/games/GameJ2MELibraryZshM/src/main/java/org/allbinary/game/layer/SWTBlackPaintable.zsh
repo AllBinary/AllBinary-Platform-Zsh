@@ -59,15 +59,15 @@ SWTBlackPaintable__new_0() {
     (( this )); return
 }
 functions -M SWTBlackPaintable__new_0 0 0
-SWTBlackPaintable__m_paint_1__pO() {
+SWTBlackPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this)) ))
+    (( jm_setBasicColorP_2__hOO__xGraphics_0(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M SWTBlackPaintable__m_paint_1__pO 2 2
+functions -M SWTBlackPaintable__m_paint_1__pO__xGraphics 2 2
 

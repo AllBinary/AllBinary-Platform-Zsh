@@ -75,12 +75,12 @@ OpenGLESImageExclusionUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M OpenGLESImageExclusionUtil__s_getInstance_0 0 0
-OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO() {
+OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0
     (( l_image = p_image ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO 2 2
+functions -M OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage 2 2
 

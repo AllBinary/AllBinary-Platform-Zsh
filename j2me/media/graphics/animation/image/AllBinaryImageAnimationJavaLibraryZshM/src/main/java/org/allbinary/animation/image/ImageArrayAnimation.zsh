@@ -53,7 +53,7 @@ ImageArrayAnimation__init_2() {
         (( 0 )); return
     fi
     (( ImageArrayAnimation__initFields(this) ))
-    (( jm_setImageArray_1__hA(this, l_imageArray) ))
+    (( jm_setImageArray_1__hA__xImageA(this, l_imageArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -119,13 +119,13 @@ ImageArrayAnimation__m_getSize_0() {
     (( 0 )); return
 }
 functions -M ImageArrayAnimation__m_getSize_0 1 1
-ImageArrayAnimation__m_setSequence_1__pA() {
+ImageArrayAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
     local -i l_sequence=0
     (( l_sequence = p_sequence ))
     (( 0 )); return
 }
-functions -M ImageArrayAnimation__m_setSequence_1__pA 2 2
+functions -M ImageArrayAnimation__m_setSequence_1__pA__xintA 2 2
 ImageArrayAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PrimitiveIntUtil__s_getArrayInstance_0() )); return
@@ -146,7 +146,7 @@ ImageArrayAnimation__m_getImageArray_0() {
     (( 0 )); return
 }
 functions -M ImageArrayAnimation__m_getImageArray_0 1 1
-ImageArrayAnimation__m_setImageArray_1__pA() {
+ImageArrayAnimation__m_setImageArray_1__pA__xImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_imageArray=${2/#$jMIN/$jMINX}
     local -i l_imageArray=0
     (( l_imageArray = p_imageArray ))
@@ -158,18 +158,18 @@ ImageArrayAnimation__m_setImageArray_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M ImageArrayAnimation__m_setImageArray_1__pA 2 2
-ImageArrayAnimation__m_paintXY_3__pOII() {
+functions -M ImageArrayAnimation__m_setImageArray_1__pA__xImageA 2 2
+ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_drawImage_4__hOIII(l_graphics, jr_aget(ImageArrayAnimation__uget_imageArray(this), jm_getIndex_0(ImageArrayAnimation__uget_circularIndexUtil(this))), l_x, l_y, ImageArrayAnimation__uget_anchor(this)) ))
+    (( jm_drawImage_4__hOIII__x0_int_int_int(l_graphics, jr_aget(ImageArrayAnimation__uget_imageArray(this), jm_getIndex_0(ImageArrayAnimation__uget_circularIndexUtil(this))), l_x, l_y, ImageArrayAnimation__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageArrayAnimation__m_paintXY_3__pOII 4 4
+functions -M ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

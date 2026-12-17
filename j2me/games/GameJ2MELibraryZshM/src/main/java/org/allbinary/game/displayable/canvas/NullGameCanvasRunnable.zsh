@@ -121,13 +121,13 @@ NullGameCanvasRunnable__m_isGameOver_0() {
     (( 0 )); return
 }
 functions -M NullGameCanvasRunnable__m_isGameOver_0 1 1
-NullGameCanvasRunnable__m_initCommands_1__pO() {
+NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
     local -i l_cmdListener=0
     (( l_cmdListener = p_cmdListener ))
     (( 0 )); return
 }
-functions -M NullGameCanvasRunnable__m_initCommands_1__pO 2 2
+functions -M NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener 2 2
 NullGameCanvasRunnable__m_getCurrentStateHashtable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jgetf_NULL_TABLE(StdUtil__s_getInstance_0()) )); return
@@ -140,53 +140,53 @@ NullGameCanvasRunnable__m_getLoadStateHashtable_0() {
     (( 0 )); return
 }
 functions -M NullGameCanvasRunnable__m_getLoadStateHashtable_0 1 1
-NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO() {
+NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX}
     local -i l_hashtable=0
     (( l_hashtable = p_hashtable ))
     (( 0 )); return
 }
-functions -M NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO 2 2
+functions -M NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable 2 2
 NullGameCanvasRunnable__m_getType_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ((-1)) )); return
     (( 0 )); return
 }
 functions -M NullGameCanvasRunnable__m_getType_0 1 1
-NullGameCanvasRunnable__m_setGameState_1__pO() {
+NullGameCanvasRunnable__m_setGameState_1__pO__xGameState() {
     local -i this=${1/#$jMIN/$jMINX} p_gameState=${2/#$jMIN/$jMINX}
     local -i l_gameState=0
     (( l_gameState = p_gameState ))
     (( 0 )); return
 }
-functions -M NullGameCanvasRunnable__m_setGameState_1__pO 2 2
+functions -M NullGameCanvasRunnable__m_setGameState_1__pO__xGameState 2 2
 NullGameCanvasRunnable__m_getGameState_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this)) )); return
     (( 0 )); return
 }
 functions -M NullGameCanvasRunnable__m_getGameState_0 1 1
-NullGameCanvasRunnable__m_itemStateChanged_1__pO() {
+NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem() {
     local -i this=${1/#$jMIN/$jMINX} p_item=${2/#$jMIN/$jMINX}
     local -i l_item=0
     (( l_item = p_item ))
     (( 0 )); return
 }
-functions -M NullGameCanvasRunnable__m_itemStateChanged_1__pO 2 2
-NullGameCanvasRunnable__m_paint_1__pO() {
+functions -M NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem 2 2
+NullGameCanvasRunnable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M NullGameCanvasRunnable__m_paint_1__pO 2 2
-NullGameCanvasRunnable__m_paintThreed_1__pO() {
+functions -M NullGameCanvasRunnable__m_paint_1__pO__xGraphics 2 2
+NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M NullGameCanvasRunnable__m_paintThreed_1__pO 2 2
+functions -M NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics 2 2
 NullGameCanvasRunnable__m_isRunning_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -200,13 +200,13 @@ NullGameCanvasRunnable__m_setRunning_1__pZ() {
     (( 0 )); return
 }
 functions -M NullGameCanvasRunnable__m_setRunning_1__pZ 2 2
-NullGameCanvasRunnable__m_setThread_1__pO() {
+NullGameCanvasRunnable__m_setThread_1__pO__xThread() {
     local -i this=${1/#$jMIN/$jMINX} p_thread=${2/#$jMIN/$jMINX}
     local -i l_thread=0
     (( l_thread = p_thread ))
     (( 0 )); return
 }
-functions -M NullGameCanvasRunnable__m_setThread_1__pO 2 2
+functions -M NullGameCanvasRunnable__m_setThread_1__pO__xThread 2 2
 NullGameCanvasRunnable__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

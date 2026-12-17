@@ -55,7 +55,7 @@ HealthBarTwodAnimation__new_2() {
     (( this )); return
 }
 functions -M HealthBarTwodAnimation__new_2 2 2
-HealthBarTwodAnimation__m_paintXY_3__pOII() {
+HealthBarTwodAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_ax=0
     (( l_graphics = p_graphics ))
@@ -65,15 +65,15 @@ HealthBarTwodAnimation__m_paintXY_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP3_3__hOUU(HealthBarTwodAnimation__uget_basicSetColorUtil(this), l_graphics, HealthBarTwodAnimation__uget_basicColor(this), HealthBarTwodAnimation__uget_colorP(this)) ))
+    (( jm_setBasicColorP3_3__hOUU__xGraphics_0_0(HealthBarTwodAnimation__uget_basicSetColorUtil(this), l_graphics, HealthBarTwodAnimation__uget_basicColor(this), HealthBarTwodAnimation__uget_colorP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fillRect_4__hIIUU(l_graphics, l_ax, ji((jm_getY_0(this) - 1)), HealthBarTwodAnimation__uget_x2(this), HealthBarTwodAnimation__uget_thickness(this)) ))
+    (( jm_fillRect_4__hIIUU__xint_int_0_0(l_graphics, l_ax, ji((jm_getY_0(this) - 1)), HealthBarTwodAnimation__uget_x2(this), HealthBarTwodAnimation__uget_thickness(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M HealthBarTwodAnimation__m_paintXY_3__pOII 4 4
+functions -M HealthBarTwodAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

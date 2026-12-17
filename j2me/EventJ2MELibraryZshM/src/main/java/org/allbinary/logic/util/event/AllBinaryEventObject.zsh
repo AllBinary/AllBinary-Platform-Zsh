@@ -76,12 +76,12 @@ AllBinaryEventObject__m_getSource_0() {
     (( 0 )); return
 }
 functions -M AllBinaryEventObject__m_getSource_0 1 1
-AllBinaryEventObject__m_setSource_1__pO() {
+AllBinaryEventObject__m_setSource_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_source=${2/#$jMIN/$jMINX}
     local -i l_source=0
     (( l_source = p_source ))
     (( AllBinaryEventObject__uset_source(this, l_source) ))
     (( 0 )); return
 }
-functions -M AllBinaryEventObject__m_setSource_1__pO 2 2
+functions -M AllBinaryEventObject__m_setSource_1__pO__xAny 2 2
 

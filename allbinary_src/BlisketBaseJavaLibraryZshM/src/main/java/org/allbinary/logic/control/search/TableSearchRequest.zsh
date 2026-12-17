@@ -71,14 +71,14 @@ TableSearchRequest__m_setKeywords_1__pS() {
     (( 0 )); return
 }
 functions -M TableSearchRequest__m_setKeywords_1__pS 2 2
-TableSearchRequest__m_setParams_1__pO() {
+TableSearchRequest__m_setParams_1__pO__xSearchParams() {
     local -i this=${1/#$jMIN/$jMINX} p_searchParams=${2/#$jMIN/$jMINX}
     local -i l_searchParams=0
     (( l_searchParams = p_searchParams ))
     (( TableSearchRequest__uset_searchParams(this, l_searchParams) ))
     (( 0 )); return
 }
-functions -M TableSearchRequest__m_setParams_1__pO 2 2
+functions -M TableSearchRequest__m_setParams_1__pO__xSearchParams 2 2
 TableSearchRequest__m_setXslFile_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
@@ -138,12 +138,12 @@ TableSearchRequest__m_getContentType_0() {
     (( 0 )); return
 }
 functions -M TableSearchRequest__m_getContentType_0 1 1
-TableSearchRequest__m_getFileBaseNameNode_1__pO() {
+TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
-    (( ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this)) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_0(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this)) )); return
     (( 0 )); return
 }
-functions -M TableSearchRequest__m_getFileBaseNameNode_1__pO 2 2
+functions -M TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument 2 2
 

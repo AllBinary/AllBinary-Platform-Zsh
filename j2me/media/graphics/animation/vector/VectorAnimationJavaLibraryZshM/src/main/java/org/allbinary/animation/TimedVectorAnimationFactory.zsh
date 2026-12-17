@@ -50,7 +50,7 @@ TimedVectorAnimationFactory__new_0() {
     (( this )); return
 }
 functions -M TimedVectorAnimationFactory__new_0 0 0
-TimedVectorAnimationFactory__m_getInstance_2__pAO() {
+TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX} p_basicColor=${3/#$jMIN/$jMINX}
     local -i l_points=0 l_basicColor=0
     (( l_points = p_points ))
@@ -58,5 +58,5 @@ TimedVectorAnimationFactory__m_getInstance_2__pAO() {
     (( TimedVectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M TimedVectorAnimationFactory__m_getInstance_2__pAO 3 3
+functions -M TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor 3 3
 

@@ -47,11 +47,11 @@ ResolveCompleteMotionGestureListener__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ResolveCompleteMotionGestureListener__uget_logUtil(this), jr_str(jr_lit(jls_0c968e9e561d2786)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(ResolveCompleteMotionGestureListener__uget_logUtil(this), jr_str(jr_lit(jls_0c968e9e561d2786)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0()) ))
+    (( jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -69,7 +69,7 @@ ResolveCompleteMotionGestureListener__new_0() {
     (( this )); return
 }
 functions -M ResolveCompleteMotionGestureListener__new_0 0 0
-ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO() {
+ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0 l_configuration=0 l_commandActionsList=0 l_size=0 l_index=0 jfirst_N69522=0 l_association=0 l_completeMotionGestureInputEvent=0
     (( l_list = p_list ))
@@ -99,12 +99,12 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1))) )); then
+        if (( jt(jb((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) == 1))) )); then
             (( l_completeMotionGestureInputEvent = jm_getCommandAction_0(l_association) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent) ))
+            (( jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -116,7 +116,7 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO 2 2
+functions -M ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_0c968e9e561d2786=(77 111 116 105 111 110 71 101 115 116 117 114 101 32 116 111 32 67 111 109 112 108 101 116 101 77 111 116 105 111 110 71 101 115 116 117 114 101 32 82 101 99 105 101 118 101 114)
 

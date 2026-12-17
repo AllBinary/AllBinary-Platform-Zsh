@@ -60,11 +60,11 @@ WaypointInfoHudPaintable__new_0() {
     (( this )); return
 }
 functions -M WaypointInfoHudPaintable__new_0 0 0
-WaypointInfoHudPaintable__m_updateMeasurement_1__pO() {
+WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
-    (( SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics) ))
+    (( SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -78,7 +78,7 @@ WaypointInfoHudPaintable__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WaypointInfoHudPaintable__m_updateMeasurement_1__pO 2 2
+functions -M WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 WaypointInfoHudPaintable__m_updateSelectionInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
@@ -98,39 +98,39 @@ WaypointInfoHudPaintable__m_updateSelectionInfo_0() {
     (( 0 )); return
 }
 functions -M WaypointInfoHudPaintable__m_updateSelectionInfo_0 1 1
-WaypointInfoHudPaintable__m_setRtsLayer_1__pO() {
+WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
     (( WaypointInfoHudPaintable__uset_rtsLayerP(this, l_rtsLayer) ))
     (( 0 )); return
 }
-functions -M WaypointInfoHudPaintable__m_setRtsLayer_1__pO 2 2
+functions -M WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer 2 2
 WaypointInfoHudPaintable__m_getRtsLayer_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( WaypointInfoHudPaintable__uget_rtsLayerP(this) )); return
     (( 0 )); return
 }
 functions -M WaypointInfoHudPaintable__m_getRtsLayer_0 1 1
-WaypointInfoHudPaintable__m_paint_1__pO() {
+WaypointInfoHudPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( SelectionHudPaintable__m_paint_1__hO(this, l_graphics) ))
+    (( SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this)) ))
+    (( jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOUU(jm_getAnimationInterface_0(this), l_graphics, WaypointInfoHudPaintable__uget_imageX(this), WaypointInfoHudPaintable__uget_y(this)) ))
+    (( jm_paintXY_3__hOUU__xGraphics_0_0(jm_getAnimationInterface_0(this), l_graphics, WaypointInfoHudPaintable__uget_imageX(this), WaypointInfoHudPaintable__uget_y(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WaypointInfoHudPaintable__m_paint_1__pO 2 2
+functions -M WaypointInfoHudPaintable__m_paint_1__pO__xGraphics 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_5fd0e14f1cc66756=(79 119 110 101 114 58 32)
 

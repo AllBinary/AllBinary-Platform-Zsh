@@ -71,7 +71,7 @@ ContextConfigurationInterfaceFactory__new_0() {
     (( this )); return
 }
 functions -M ContextConfigurationInterfaceFactory__new_0 0 0
-ContextConfigurationInterfaceFactory__m_getInstance_1__pO() {
+ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_contextConfigurationData=0 l_contextConfigurationNode=0
     (( l_document = p_document ))
@@ -79,14 +79,14 @@ ContextConfigurationInterfaceFactory__m_getInstance_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_contextConfigurationNode = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(l_contextConfigurationData), jm_getChildNodes_0(l_document)) ))
+    (( l_contextConfigurationNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(l_contextConfigurationData), jm_getChildNodes_0(l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( jm_getContextConfigurationInterface_0(ContextConfigurationView__new_1(l_contextConfigurationNode)) )); return
     (( 0 )); return
 }
-functions -M ContextConfigurationInterfaceFactory__m_getInstance_1__pO 2 2
+functions -M ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument 2 2
 ContextConfigurationInterfaceFactory__m_getInstance_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_contextName=${2/#$jMIN/$jMINX}
     local -i l_contextName=0 l_abPath=0 l_contextConfigurationData=0 l_documentString=0 l_document=0
@@ -99,7 +99,7 @@ ContextConfigurationInterfaceFactory__m_getInstance_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_documentString = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData)), l_abPath) ))
+    (( l_documentString = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData)), l_abPath) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -107,7 +107,7 @@ ContextConfigurationInterfaceFactory__m_getInstance_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getInstance_1__hO(this, l_document) )); return
+    (( jm_getInstance_1__hO__xDocument(this, l_document) )); return
     (( 0 )); return
 }
 functions -M ContextConfigurationInterfaceFactory__m_getInstance_1__pS 2 2

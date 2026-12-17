@@ -81,7 +81,7 @@ ApplicationConfiguration__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(ApplicationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ApplicationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -117,7 +117,7 @@ ApplicationConfiguration__m_read_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a2327e2f172ca7df)), jm_toString_0(this)), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
+    (( jm_putF_3__hSOS__xString_0_String(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a2327e2f172ca7df)), jm_toString_0(this)), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -129,7 +129,7 @@ ApplicationConfiguration__m_write_0() {
     (( 0 )); return
 }
 functions -M ApplicationConfiguration__m_write_0 1 1
-ApplicationConfiguration__m_update_1__pO() {
+ApplicationConfiguration__m_update_1__pO__xFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX}
     local -i l_gameFeature=0 l_features=0
     (( l_gameFeature = p_gameFeature ))
@@ -138,7 +138,7 @@ ApplicationConfiguration__m_update_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isFeature_1__hO(l_features, l_gameFeature)) )); then
+        if (( jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) )); then
             if (( jt(jnot(jm_isFullscreen_0(this))) )); then
                 (( jm_setFullscreen_1__hZ(this, 1) ))
                 if (( (jexc != 0) )); then
@@ -164,7 +164,7 @@ ApplicationConfiguration__m_update_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ApplicationConfiguration__m_update_1__pO 2 2
+functions -M ApplicationConfiguration__m_update_1__pO__xFeature 2 2
 ApplicationConfiguration__m_setFullscreen_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_fullscreen=${2/#$jMIN/$jMINX}
     local -i l_fullscreen=0

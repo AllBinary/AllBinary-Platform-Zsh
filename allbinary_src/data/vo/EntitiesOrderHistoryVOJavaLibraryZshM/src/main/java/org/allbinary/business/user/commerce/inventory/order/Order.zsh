@@ -273,7 +273,7 @@ Order__m_viewOrder_1__pS() {
     (( 0 )); return
 }
 functions -M Order__m_viewOrder_1__pS 2 2
-Order__m_emailOrder_3__pSSO() {
+Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_userName=${2/#$jMIN/$jMINX} p_paymentMethod=${3/#$jMIN/$jMINX} p_storeFrontInterface=${4/#$jMIN/$jMINX}
     local -i l_userName=0 l_paymentMethod=0 l_storeFrontInterface=0
     (( l_userName = p_userName ))
@@ -282,7 +282,7 @@ Order__m_emailOrder_3__pSSO() {
     (( jr_str(jr_lit(jls_491efef0516d1dbc)) )); return
     (( 0 )); return
 }
-functions -M Order__m_emailOrder_3__pSSO 4 4
+functions -M Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface 4 4
 Order__m_toHashMapOrder_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_hashMap=0
@@ -330,9 +330,9 @@ Order__m_toHashMapOrder_0() {
     (( 0 )); return
 }
 functions -M Order__m_toHashMapOrder_0 1 1
-Order__m_toXmlNode_1__pO() {
+Order__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_keySet=0 l_keyArray=0 l_size=0 l_node=0 l_i=0 jfirst_N73811=0 l_name=0 l_value=0
+    local -i l_document=0 l_hashMap=0 l_keySet=0 l_keyArray=0 l_size=0 l_node=0 l_i=0 jfirst_N75109=0 l_name=0 l_value=0
     (( l_document = p_document ))
     (( l_hashMap = jm_toHashMapOrder_0(this) ))
     if (( (jexc != 0) )); then
@@ -352,12 +352,12 @@ Order__m_toXmlNode_1__pO() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N73811 = 1 ))
+    (( jfirst_N75109 = 1 ))
     while true; do
-        if (( (!jfirst_N73811) )); then
+        if (( (!jfirst_N75109) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N73811 = 0 ))
+        (( jfirst_N75109 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -373,7 +373,7 @@ Order__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value)) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -384,7 +384,7 @@ Order__m_toXmlNode_1__pO() {
     (( l_node )); return
     (( 0 )); return
 }
-functions -M Order__m_toXmlNode_1__pO 2 2
+functions -M Order__m_toXmlNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_2a5f83ba5fa4144c=(80 108 101 97 115 101 32 101 110 116 101 114 32 97 32 118 97 108 105 100 32 111 114 100 101 114 32 73 100 32 60 32)
 typeset -ga jls_73426286d74f14e5=(32 100 105 103 105 116 115 32 105 110 32 108 101 110 103 116 104 46 60 98 114 62)

@@ -71,7 +71,7 @@ PickupLayerCircularStaticPool__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M PickupLayerCircularStaticPool__s_getInstance_0 0 0
-PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII() {
+PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_pickedUpLayerInterfaceFactoryInterface=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_pickedUpLayerInterfaceFactoryInterface=0 l_x=0 l_y=0 l_z=0 l_pickupLayer=0
     (( l_pickedUpLayerInterfaceFactoryInterface = p_pickedUpLayerInterfaceFactoryInterface ))
@@ -86,12 +86,12 @@ PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_2__hOU(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface)) ))
+    (( jm_init_2__hOU__xPickedUpLayerInterfaceFactoryInterface_0(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_pickupLayer )); return
     (( 0 )); return
 }
-functions -M PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII 5 5
+functions -M PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int 5 5
 

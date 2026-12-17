@@ -112,13 +112,13 @@ CompoundIndexedAnimation__m_previousFrame_0() {
     (( 0 )); return
 }
 functions -M CompoundIndexedAnimation__m_previousFrame_0 1 1
-CompoundIndexedAnimation__m_setSequence_1__pA() {
+CompoundIndexedAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
     local -i l_sequence=0
     (( l_sequence = p_sequence ))
     (( 0 )); return
 }
-functions -M CompoundIndexedAnimation__m_setSequence_1__pA 2 2
+functions -M CompoundIndexedAnimation__m_setSequence_1__pA__xintA 2 2
 CompoundIndexedAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PrimitiveIntUtil__s_getArrayInstance_0() )); return
@@ -134,33 +134,33 @@ CompoundIndexedAnimation__m_nextFrame_0() {
     (( 0 )); return
 }
 functions -M CompoundIndexedAnimation__m_nextFrame_0 1 1
-CompoundIndexedAnimation__m_paintXY_3__pOII() {
+CompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_paintXY_3__hOII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CompoundIndexedAnimation__m_paintXY_3__pOII 4 4
-CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII() {
+functions -M CompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
+CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_z=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_z = p_z ))
-    (( jm_paintThreedXYZ_4__hOIII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z) ))
+    (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII 5 5
+functions -M CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5 5
 CompoundIndexedAnimation__m_getCurrentAnimation_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this))) )); return
@@ -228,15 +228,15 @@ CompoundIndexedAnimation__m_getAnimationInterfaceArray_0() {
     (( 0 )); return
 }
 functions -M CompoundIndexedAnimation__m_getAnimationInterfaceArray_0 1 1
-CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA() {
+CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterfaceArray=${2/#$jMIN/$jMINX}
     local -i l_animationInterfaceArray=0
     (( l_animationInterfaceArray = p_animationInterfaceArray ))
     (( CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
     (( 0 )); return
 }
-functions -M CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA 2 2
-CompoundIndexedAnimation__m_set_1__pO() {
+functions -M CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA 2 2
+CompoundIndexedAnimation__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0 l_index=0 jfirst_N70214=0
     (( l_gl = p_gl ))
@@ -247,7 +247,7 @@ CompoundIndexedAnimation__m_set_1__pO() {
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( jm_set_1__hO(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl) ))
+        (( jm_set_1__hO__xGL(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -257,5 +257,5 @@ CompoundIndexedAnimation__m_set_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CompoundIndexedAnimation__m_set_1__pO 2 2
+functions -M CompoundIndexedAnimation__m_set_1__pO__xGL 2 2
 

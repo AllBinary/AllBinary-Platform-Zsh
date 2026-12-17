@@ -126,11 +126,11 @@ InitializeCloud__m_initialize_5__pSZZII() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_path) ))
+            (( l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_fileBasicArrayList = jm_search_2__hOZ(Directory__s_getInstance_0(), l_file, 1) ))
+            (( l_fileBasicArrayList = jm_search_2__hOZ__xAbFile_boolean(Directory__s_getInstance_0(), l_file, 1) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -180,7 +180,7 @@ InitializeCloud__m_initialize_5__pSZZII() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(InitializeCloud__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_44647d9694295fe1))) ))
+            (( jm_putF_3__hSOS__xString_0_String(InitializeCloud__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_44647d9694295fe1))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -202,7 +202,7 @@ InitializeCloud__m_initialize_5__pSZZII() {
                 if (( jt(jm_isDirectory_0(l_nextFile)) )); then
                     :
                 else
-                    (( jm_copyToCloud_6__hOOOSZZ(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll) ))
+                    (( jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -211,7 +211,7 @@ InitializeCloud__m_initialize_5__pSZZII() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(InitializeCloud__uget_logUtil(this), jr_str(jr_lit(jls_bd347984106c8242)), this, jr_str(jr_lit(jls_44647d9694295fe1))) ))
+            (( jm_putF_3__hSOS__xString_0_String(InitializeCloud__uget_logUtil(this), jr_str(jr_lit(jls_bd347984106c8242)), this, jr_str(jr_lit(jls_44647d9694295fe1))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -222,7 +222,7 @@ InitializeCloud__m_initialize_5__pSZZII() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InitializeCloud__uget_logUtil(this), jr_str(jr_lit(jls_3d06f8c3798a7a57)), this, jr_str(jr_lit(jls_44647d9694295fe1)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InitializeCloud__uget_logUtil(this), jr_str(jr_lit(jls_3d06f8c3798a7a57)), this, jr_str(jr_lit(jls_44647d9694295fe1)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

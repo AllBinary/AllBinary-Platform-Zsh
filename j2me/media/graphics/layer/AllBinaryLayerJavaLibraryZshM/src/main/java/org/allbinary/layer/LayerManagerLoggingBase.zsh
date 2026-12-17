@@ -50,29 +50,29 @@ LayerManagerLoggingBase__new_0() {
     (( this )); return
 }
 functions -M LayerManagerLoggingBase__new_0 0 0
-LayerManagerLoggingBase__m_append_1__pO() {
+LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
     (( 0 )); return
 }
-functions -M LayerManagerLoggingBase__m_append_1__pO 2 2
-LayerManagerLoggingBase__m_appendAt_2__pOI() {
+functions -M LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer 2 2
+LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX}
     local -i l_layerInterface=0 l_index=0
     (( l_layerInterface = p_layerInterface ))
     (( l_index = p_index ))
     (( 0 )); return
 }
-functions -M LayerManagerLoggingBase__m_appendAt_2__pOI 3 3
-LayerManagerLoggingBase__m_remove_1__pO() {
+functions -M LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int 3 3
+LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
     (( 0 )); return
 }
-functions -M LayerManagerLoggingBase__m_remove_1__pO 2 2
-LayerManagerLoggingBase__m_removeResult_3__pOOZ() {
+functions -M LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer 2 2
+LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_layerInterface=${3/#$jMIN/$jMINX} p_result=${4/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_layerInterface=0 l_result=0
     (( l_layerManager = p_layerManager ))
@@ -80,7 +80,7 @@ LayerManagerLoggingBase__m_removeResult_3__pOOZ() {
     (( l_result = p_result ))
     (( 0 )); return
 }
-functions -M LayerManagerLoggingBase__m_removeResult_3__pOOZ 4 4
+functions -M LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean 4 4
 LayerManagerLoggingBase__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

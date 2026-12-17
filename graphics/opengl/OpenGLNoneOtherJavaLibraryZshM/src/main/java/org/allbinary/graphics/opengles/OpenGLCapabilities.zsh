@@ -126,13 +126,13 @@ OpenGLCapabilities__m_isInitialized_0() {
     (( 0 )); return
 }
 functions -M OpenGLCapabilities__m_isInitialized_0 1 1
-OpenGLCapabilities__m_initCapabilities_1__pO() {
+OpenGLCapabilities__m_initCapabilities_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
     (( 0 )); return
 }
-functions -M OpenGLCapabilities__m_initCapabilities_1__pO 2 2
+functions -M OpenGLCapabilities__m_initCapabilities_1__pO__xAny 2 2
 OpenGLCapabilities__m_isGlExtensionDrawTexture_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

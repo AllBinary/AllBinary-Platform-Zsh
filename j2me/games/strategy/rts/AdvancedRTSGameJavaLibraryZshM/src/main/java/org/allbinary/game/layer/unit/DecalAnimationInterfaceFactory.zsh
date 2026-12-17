@@ -70,7 +70,7 @@ DecalAnimationInterfaceFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M DecalAnimationInterfaceFactory__s_getInstance_0 0 0
-DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO() {
+DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicGameResources=${2/#$jMIN/$jMINX} p_basicColor=${3/#$jMIN/$jMINX}
     local -i l_basicGameResources=0 l_basicColor=0 l_animationInterfaceFactoryInterface=0
     (( l_basicGameResources = p_basicGameResources ))
@@ -90,5 +90,5 @@ DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO() {
     (( l_animationInterfaceFactoryInterface )); return
     (( 0 )); return
 }
-functions -M DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO 3 3
+functions -M DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor 3 3
 

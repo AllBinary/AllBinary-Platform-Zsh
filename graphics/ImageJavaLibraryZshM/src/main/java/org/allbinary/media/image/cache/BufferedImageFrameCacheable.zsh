@@ -42,7 +42,7 @@ BufferedImageFrameCacheable__init_2() {
     fi
     (( BufferedImageFrameCacheable__initFields(this) ))
     (( BufferedImageFrameCacheable__uset_frame(this, l_frame) ))
-    (( jm_setBufferedImage_1__hO(this, l_bufferedImage) ))
+    (( jm_setBufferedImage_1__hO__xBufferedImage(this, l_bufferedImage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,28 +73,28 @@ BufferedImageFrameCacheable__m_getBufferedImage_0() {
     (( 0 )); return
 }
 functions -M BufferedImageFrameCacheable__m_getBufferedImage_0 1 1
-BufferedImageFrameCacheable__m_setBufferedImage_1__pO() {
+BufferedImageFrameCacheable__m_setBufferedImage_1__pO__xBufferedImage() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX}
     local -i l_bufferedImage=0
     (( l_bufferedImage = p_bufferedImage ))
     (( BufferedImageFrameCacheable__uset_bufferedImage(this, l_bufferedImage) ))
     (( 0 )); return
 }
-functions -M BufferedImageFrameCacheable__m_setBufferedImage_1__pO 2 2
+functions -M BufferedImageFrameCacheable__m_setBufferedImage_1__pO__xBufferedImage 2 2
 BufferedImageFrameCacheable__m_getFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BufferedImageFrameCacheable__uget_frame(this) )); return
     (( 0 )); return
 }
 functions -M BufferedImageFrameCacheable__m_getFrame_0 1 1
-BufferedImageFrameCacheable__m_setFrame_1__pO() {
+BufferedImageFrameCacheable__m_setFrame_1__pO__xLong() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
     (( l_frame = p_frame ))
     (( BufferedImageFrameCacheable__uset_frame(this, l_frame) ))
     (( 0 )); return
 }
-functions -M BufferedImageFrameCacheable__m_setFrame_1__pO 2 2
+functions -M BufferedImageFrameCacheable__m_setFrame_1__pO__xLong 2 2
 BufferedImageFrameCacheable__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0

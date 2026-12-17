@@ -60,13 +60,13 @@ CommonGameInitialization__new_2() {
     (( this )); return
 }
 functions -M CommonGameInitialization__new_2 2 2
-CommonGameInitialization__m_init_3__pOOI() {
+CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_commandListener=${3/#$jMIN/$jMINX} p_level=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_commandListener=0 l_level=0 l_resourceLoadingLevelFactory=0 l_progressCanvas=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_commandListener = p_commandListener ))
     (( l_level = p_level ))
-    (( BaseGameInitialization__m_init_3__hOOI(this, l_abeClientInformation, l_commandListener, l_level) ))
+    (( BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(this, l_abeClientInformation, l_commandListener, l_level) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -122,7 +122,7 @@ CommonGameInitialization__m_init_3__pOOI() {
     fi
     (( 0 )); return
 }
-functions -M CommonGameInitialization__m_init_3__pOOI 4 4
+functions -M CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int 4 4
 CommonGameInitialization__m_initGame_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonGameInitialization__uget_commonStrings(this)))) ))

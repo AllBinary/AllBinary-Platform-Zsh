@@ -81,7 +81,7 @@ TopViewGameLayerBehavior__m_gravity_0() {
     (( 0 )); return
 }
 functions -M TopViewGameLayerBehavior__m_gravity_0 1 1
-TopViewGameLayerBehavior__m_land_1__pO() {
+TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX}
     local -i l_velocityProperties=0
     (( l_velocityProperties = p_velocityProperties ))
@@ -95,7 +95,7 @@ TopViewGameLayerBehavior__m_land_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TopViewGameLayerBehavior__m_land_1__pO 2 2
+functions -M TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties 2 2
 TopViewGameLayerBehavior__m_landReset_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TopViewGameLayerBehavior__uset_gravityActionIndex(this, 0) ))
@@ -105,7 +105,7 @@ TopViewGameLayerBehavior__m_landReset_0() {
     (( 0 )); return
 }
 functions -M TopViewGameLayerBehavior__m_landReset_0 1 1
-TopViewGameLayerBehavior__m_up_4__pOOOI() {
+TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX} p_acceleration=${3/#$jMIN/$jMINX} p_jumpBehavior=${4/#$jMIN/$jMINX} p_accelerationMultiplier=${5/#$jMIN/$jMINX}
     local -i l_velocityProperties=0 l_acceleration=0 l_jumpBehavior=0 l_accelerationMultiplier=0 l_acceleration2=0
     (( l_velocityProperties = p_velocityProperties ))
@@ -142,8 +142,8 @@ TopViewGameLayerBehavior__m_up_4__pOOOI() {
     fi
     (( 0 )); return
 }
-functions -M TopViewGameLayerBehavior__m_up_4__pOOOI 5 5
-TopViewGameLayerBehavior__m_inputFrames_1__pO() {
+functions -M TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int 5 5
+TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX}
     local -i l_velocityProperties=0
     (( l_velocityProperties = p_velocityProperties ))
@@ -152,5 +152,5 @@ TopViewGameLayerBehavior__m_inputFrames_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TopViewGameLayerBehavior__m_inputFrames_1__pO 2 2
+functions -M TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties 2 2
 

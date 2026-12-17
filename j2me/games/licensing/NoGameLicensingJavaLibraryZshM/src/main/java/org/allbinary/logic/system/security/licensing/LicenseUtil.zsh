@@ -88,12 +88,12 @@ LicenseUtil__m_setRunning_1__pZ() {
     (( 0 )); return
 }
 functions -M LicenseUtil__m_setRunning_1__pZ 2 2
-LicenseUtil__m_shouldWait_1__pO() {
+LicenseUtil__m_shouldWait_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_commandListener=${2/#$jMIN/$jMINX}
     local -i l_commandListener=0
     (( l_commandListener = p_commandListener ))
     (( jm_isRunning_0(this) )); return
     (( 0 )); return
 }
-functions -M LicenseUtil__m_shouldWait_1__pO 2 2
+functions -M LicenseUtil__m_shouldWait_1__pO__xCommandListener 2 2
 

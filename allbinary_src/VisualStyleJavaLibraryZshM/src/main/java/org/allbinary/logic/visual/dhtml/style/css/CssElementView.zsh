@@ -90,20 +90,20 @@ CssElementView__init_1() {
     fi
     (( CssElementView__initFields(this) ))
     while true; do
-        (( l_valueNode = DomSearchHelper__s_getNode_2__hSU(DomData__sget_VALUE(), jm_getChildNodes_0(l_node)) ))
+        (( l_valueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(DomData__sget_VALUE(), jm_getChildNodes_0(l_node)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( CssElementView__uset_value(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode)) ))
+        (( CssElementView__uset_value(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_titleValueNode = DomSearchHelper__s_getNodeNoThrow_2__hSU(CssElementView__uget_TITLE(this), jm_getChildNodes_0(l_node)) ))
+        (( l_titleValueNode = DomSearchHelper__s_getNodeNoThrow_2__hSU__xString_0(CssElementView__uget_TITLE(this), jm_getChildNodes_0(l_node)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_titleValueNode != 0))) )); then
-            (( CssElementView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_titleValueNode)) ))
+            (( CssElementView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_titleValueNode)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -114,12 +114,12 @@ CssElementView__init_1() {
             fi
             (( CssElementView__uset_title(this, jgetf_EMPTY_STRING(l_stringUtil)) ))
         fi
-        (( l_descriptionValueNode = DomSearchHelper__s_getNodeNoThrow_2__hSU(CssElementView__uget_DESCRIPTION(this), jm_getChildNodes_0(l_node)) ))
+        (( l_descriptionValueNode = DomSearchHelper__s_getNodeNoThrow_2__hSU__xString_0(CssElementView__uget_DESCRIPTION(this), jm_getChildNodes_0(l_node)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_descriptionValueNode != 0))) )); then
-            (( CssElementView__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode)) ))
+            (( CssElementView__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -130,22 +130,22 @@ CssElementView__init_1() {
             fi
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(CssElementView__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_8690f99f816e3a2e))), CssElementView__uget_value(this)), jr_str(jr_lit(jls_ae33c4e4930d4388))), CssElementView__uget_title(this)), jr_str(jr_lit(jls_873aa9bee245ae1f))), CssElementView__uget_description(this))), this, jgetf_CONSTRUCTOR(CssElementView__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(CssElementView__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_8690f99f816e3a2e))), CssElementView__uget_value(this)), jr_str(jr_lit(jls_ae33c4e4930d4388))), CssElementView__uget_title(this)), jr_str(jr_lit(jls_873aa9bee245ae1f))), CssElementView__uget_description(this))), this, jgetf_CONSTRUCTOR(CssElementView__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( l_cssElementStyleNodeVector = DomSearchHelper__s_getAllNodes_2__hSU(jgetf_NAME(CssElementData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
+        (( l_cssElementStyleNodeVector = DomSearchHelper__s_getAllNodes_2__hSU__xString_0(jgetf_NAME(CssElementData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(CssElementView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6996ec10ce88e8d6)), jr_strOfLong(jm_size_0(l_cssElementStyleNodeVector))), this, jr_str(jr_lit(jls_aafe12e6c6a04a7f))) ))
+            (( jm_putF_3__hSOS__xString_0_String(CssElementView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6996ec10ce88e8d6)), jr_strOfLong(jm_size_0(l_cssElementStyleNodeVector))), this, jr_str(jr_lit(jls_aafe12e6c6a04a7f))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( CssElementView__uset_cssElementVector(this, CssElementsValidationFactory__s_getInstance_1__hO(l_cssElementStyleNodeVector)) ))
+        (( CssElementView__uset_cssElementVector(this, CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList(l_cssElementStyleNodeVector)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -153,7 +153,7 @@ CssElementView__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( CssElementView__uset_cssPropertyVector(this, CssPropertiesValidationFactory__s_getInstance_1__hO(l_nodeList)) ))
+        (( CssElementView__uset_cssPropertyVector(this, CssPropertiesValidationFactory__s_getInstance_1__hO__xNodeList(l_nodeList)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -163,7 +163,7 @@ CssElementView__init_1() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CssElementView__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_8690f99f816e3a2e))), CssElementView__uget_value(this)), jr_str(jr_lit(jls_ae33c4e4930d4388))), CssElementView__uget_title(this)), jr_str(jr_lit(jls_873aa9bee245ae1f))), CssElementView__uget_description(this))), this, jgetf_CONSTRUCTOR(CssElementView__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CssElementView__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_8690f99f816e3a2e))), CssElementView__uget_value(this)), jr_str(jr_lit(jls_ae33c4e4930d4388))), CssElementView__uget_title(this)), jr_str(jr_lit(jls_873aa9bee245ae1f))), CssElementView__uget_description(this))), this, jgetf_CONSTRUCTOR(CssElementView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -220,21 +220,21 @@ CssElementView__m_toHashMap_0() {
     (( 0 )); return
 }
 functions -M CssElementView__m_toHashMap_0 1 1
-CssElementView__m_toXmlNode_1__pO() {
+CssElementView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_node=0 l_size=0 l_index=0 jfirst_N73196=0 l_cssPropertyDomNodeInterface=0 l_size2=0 jfirst_N73438=0 l_cssElementDomNodeInterface=0
+    local -i l_document=0 l_hashMap=0 l_node=0 l_size=0 l_index=0 jfirst_N74494=0 l_cssPropertyDomNodeInterface=0 l_size2=0 jfirst_N74736=0 l_cssElementDomNodeInterface=0
     (( l_document = p_document ))
     (( l_hashMap = jm_toHashMap_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(CssElementView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5a540bc383fb9a48)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
+        (( jm_putF_3__hSOS__xString_0_String(CssElementView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5a540bc383fb9a48)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( l_node = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jgetf_NAME(CssElementData__s_getInstance_0()), l_hashMap) ))
+    (( l_node = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(CssElementData__s_getInstance_0()), l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -243,12 +243,12 @@ CssElementView__m_toXmlNode_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73196 = 1 ))
+    (( jfirst_N74494 = 1 ))
     while true; do
-        if (( (!jfirst_N73196) )); then
+        if (( (!jfirst_N74494) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73196 = 0 ))
+        (( jfirst_N74494 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -256,7 +256,7 @@ CssElementView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_cssPropertyDomNodeInterface, l_document)) ))
+        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_cssPropertyDomNodeInterface, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -269,12 +269,12 @@ CssElementView__m_toXmlNode_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73438 = 1 ))
+    (( jfirst_N74736 = 1 ))
     while true; do
-        if (( (!jfirst_N73438) )); then
+        if (( (!jfirst_N74736) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73438 = 0 ))
+        (( jfirst_N74736 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
@@ -282,7 +282,7 @@ CssElementView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_cssElementDomNodeInterface, l_document)) ))
+        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_cssElementDomNodeInterface, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -293,7 +293,7 @@ CssElementView__m_toXmlNode_1__pO() {
     (( l_node )); return
     (( 0 )); return
 }
-functions -M CssElementView__m_toXmlNode_1__pO 2 2
+functions -M CssElementView__m_toXmlNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_18708a0f9686745f=(116 105 116 108 101)
 typeset -ga jls_4561002d22704a42=(100 101 115 99 114 105 112 116 105 111 110)

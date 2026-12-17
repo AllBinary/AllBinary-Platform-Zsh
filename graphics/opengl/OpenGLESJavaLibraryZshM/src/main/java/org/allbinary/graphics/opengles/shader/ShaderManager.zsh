@@ -90,7 +90,7 @@ ShaderManager__new_2() {
     (( this )); return
 }
 functions -M ShaderManager__new_2 2 2
-ShaderManager__m_load_4__pOSAI() {
+ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_resource=${3/#$jMIN/$jMINX} p_shaderAsStringArray=${4/#$jMIN/$jMINX} p_shaderType=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_resource=0 l_shaderAsStringArray=0 l_shaderType=0
     (( l_gl = p_gl ))
@@ -100,8 +100,8 @@ ShaderManager__m_load_4__pOSAI() {
     (( ((-1)) )); return
     (( 0 )); return
 }
-functions -M ShaderManager__m_load_4__pOSAI 5 5
-ShaderManager__m_loadShader_4__pOSOI() {
+functions -M ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int 5 5
+ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_resource=${3/#$jMIN/$jMINX} p_stringList=${4/#$jMIN/$jMINX} p_shaderType=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_resource=0 l_stringList=0 l_shaderType=0
     (( l_gl = p_gl ))
@@ -111,7 +111,7 @@ ShaderManager__m_loadShader_4__pOSOI() {
     (( ((-1)) )); return
     (( 0 )); return
 }
-functions -M ShaderManager__m_loadShader_4__pOSOI 5 5
+functions -M ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int 5 5
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_67f99fd1f0361b8d=(108 111 97 100 83 104 97 100 101 114)
 typeset -ga jls_1590c852fbd5fd7f=(95 95 86 69 82 83 73 79 78 95 95)

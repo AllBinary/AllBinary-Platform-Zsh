@@ -114,13 +114,13 @@ OpenGLESGL10Image__m_initVertices_0() {
     (( 0 )); return
 }
 functions -M OpenGLESGL10Image__m_initVertices_0 1 1
-OpenGLESGL10Image__m_set_1__pO() {
+OpenGLESGL10Image__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0 l_gl10=0
     (( l_gl = p_gl ))
     (( l_gl10 = l_gl ))
-    if (( jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl10)) )); then
-        (( jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1) ))
+    if (( jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10)) )); then
+        (( jm_load_6__hOIIOIZ__xGL10_int_int_0_int_boolean(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -129,15 +129,15 @@ OpenGLESGL10Image__m_set_1__pO() {
             (( 0 )); return
         fi
         (( OpenGLESGL10Image__uset_openGLESImageDraw(this, OpenGLESGL10Image__uget_realOpenGLESImageDraw(this)) ))
-        (( jm_logError_2__hOO(OpenGLLogUtil__s_getInstance_0(), l_gl10, this) ))
+        (( jm_logError_2__hOO__xGL10_0(OpenGLLogUtil__s_getInstance_0(), l_gl10, this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M OpenGLESGL10Image__m_set_1__pO 2 2
-OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII() {
+functions -M OpenGLESGL10Image__m_set_1__pO__xGL 2 2
+OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_viewHeight=${3/#$jMIN/$jMINX} p_x_src=${4/#$jMIN/$jMINX} p_y_src=${5/#$jMIN/$jMINX} p_width=${6/#$jMIN/$jMINX} p_height=${7/#$jMIN/$jMINX} p_x=${8/#$jMIN/$jMINX} p_y=${9/#$jMIN/$jMINX} p_z=${10/#$jMIN/$jMINX}
     local -i l_gl=0 l_viewHeight=0 l_x_src=0 l_y_src=0 l_width=0 l_height=0 l_x=0 l_y=0 l_z=0
     (( l_gl = p_gl ))
@@ -149,27 +149,27 @@ OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_z = p_z ))
-    (( jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z) ))
+    (( jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII 10 10
-OpenGLESGL10Image__m_draw_4__pOIII() {
+functions -M OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int 10 10
+OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_x=0 l_y=0 l_z=0
     (( l_gl = p_gl ))
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_z = p_z ))
-    (( jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z) ))
+    (( jm_draw_4__hOIII__xGL10_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M OpenGLESGL10Image__m_draw_4__pOIII 5 5
+functions -M OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int 5 5
 # jclass OpenGLESGL10Image_1 extends OpenGLESImageDraw
 # jfield OpenGLESGL10Image_1 jouter glUtil displayInfoSingleton textureVertexFloatBuffer regionTextureRectangleFloatArray regionTextureVertexFloatBuffer regionRectangleFloatArray regionRectangleVertexFloatBuffer openGLESImageProperties
 # jouter OpenGLESGL10Image_1 OpenGLESGL10Image
@@ -230,7 +230,7 @@ OpenGLESGL10Image_1__new_1() {
     (( this )); return
 }
 functions -M OpenGLESGL10Image_1__new_1 1 1
-OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII() {
+OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_viewHeight=${3/#$jMIN/$jMINX} p_x_src=${4/#$jMIN/$jMINX} p_y_src=${5/#$jMIN/$jMINX} p_width=${6/#$jMIN/$jMINX} p_height=${7/#$jMIN/$jMINX} p_x=${8/#$jMIN/$jMINX} p_y=${9/#$jMIN/$jMINX} p_z=${10/#$jMIN/$jMINX}
     local -i l_gl=0 l_viewHeight=0 l_x_src=0 l_y_src=0 l_width=0 l_height=0 l_x=0 l_y=0 l_z=0 l_imageWidth=0 l_imageHeight=0 l_u_center=0 l_v_center=0 l_imageProcessor=0
     (( l_gl = p_gl ))
@@ -314,7 +314,7 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_rotateUVs_4__hUDDD(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), l_u_center, l_v_center) ))
+    (( jm_rotateUVs_4__hUDDD__x0_float_float_float(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), l_u_center, l_v_center) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -323,19 +323,19 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII() {
         (( 0 )); return
     fi
     (( l_imageProcessor = OpenGLESGL10Image_1__uget_imageProcessor(this) ))
-    (( jm_translate_4__hUODD(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y))))) ))
+    (( jm_translate_4__hUODD__xGL10_0_float_float(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
+    (( jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
+    (( jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_translate2_2__hUO(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this)) ))
+    (( jm_translate2_2__hUO__xGL10_0(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -343,11 +343,11 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hUI(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hUI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glVertexPointer_4__hIIIU(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this)) ))
+    (( jm_glVertexPointer_4__hIIIU__xint_int_int_0(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -371,11 +371,11 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hUI(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hUI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glTexCoordPointer_4__hIIIU(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this)) ))
+    (( jm_glTexCoordPointer_4__hIIIU__xint_int_int_0(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -401,8 +401,8 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII 10 10
-OpenGLESGL10Image_1__m_draw_4__pOIII() {
+functions -M OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int 10 10
+OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_x=0 l_y=0 l_z=0 l_width=0 l_height=0 l_imageProcessor=0
     (( l_gl = p_gl ))
@@ -477,20 +477,20 @@ OpenGLESGL10Image_1__m_draw_4__pOIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_translate_4__hUODD(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y))))) ))
+    (( jm_translate_4__hUODD__xGL10_0_float_float(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_imageProcessor = OpenGLESGL10Image_1__uget_imageProcessor(this) ))
-    (( jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
+    (( jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
+    (( jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_translate2_2__hUO(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this)) ))
+    (( jm_translate2_2__hUO__xGL10_0(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -498,11 +498,11 @@ OpenGLESGL10Image_1__m_draw_4__pOIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hUI(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hUI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glVertexPointer_4__hIIIU(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this)) ))
+    (( jm_glVertexPointer_4__hIIIU__xint_int_int_0(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -522,11 +522,11 @@ OpenGLESGL10Image_1__m_draw_4__pOIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_rotateUVs_4__hUDDD(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), jd(0.5), jd(0.5)) ))
+    (( jm_rotateUVs_4__hUDDD__x0_float_float_float(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), jd(0.5), jd(0.5)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hOI(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hOI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -534,11 +534,11 @@ OpenGLESGL10Image_1__m_draw_4__pOIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hOI(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hOI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glTexCoordPointer_4__hIIIO(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this)) ))
+    (( jm_glTexCoordPointer_4__hIIIO__xint_int_int_0(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -564,5 +564,5 @@ OpenGLESGL10Image_1__m_draw_4__pOIII() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESGL10Image_1__m_draw_4__pOIII 5 5
+functions -M OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int 5 5
 

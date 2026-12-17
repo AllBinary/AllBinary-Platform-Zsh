@@ -61,7 +61,7 @@ BufferedImageUtil2__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M BufferedImageUtil2__s_getInstance_0 0 0
-BufferedImageUtil2__m_createSpriteImage_1__pA() {
+BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX}
     local -i l_bufferedImageArray=0 l_columns=0 l_max=0 l_rows=0 l_bufferedImage=0 l_g=0 l_columnIndex=0 l_rowIndex=0 l_index=0 jfirst_N68820=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
@@ -115,5 +115,5 @@ BufferedImageUtil2__m_createSpriteImage_1__pA() {
     (( l_bufferedImage )); return
     (( 0 )); return
 }
-functions -M BufferedImageUtil2__m_createSpriteImage_1__pA 2 2
+functions -M BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA 2 2
 

@@ -76,7 +76,7 @@ TransformInfoObjectConfigNoManipulationFactory__new_0() {
     (( this )); return
 }
 functions -M TransformInfoObjectConfigNoManipulationFactory__new_0 0 0
-TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO() {
+TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX} p_objectConfigFileAbPath=${3/#$jMIN/$jMINX}
     local -i l_transformInfoInterface=0 l_objectConfigFileAbPath=0 l_transformInfoObjectConfigData=0 l_data=0 l_e=0 l_commonStrings=0
     (( l_transformInfoInterface = p_transformInfoInterface ))
@@ -86,7 +86,7 @@ TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_data = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData))), l_objectConfigFileAbPath) ))
+        (( l_data = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData))), l_objectConfigFileAbPath) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -101,7 +101,7 @@ TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO() {
             (( 0 )); return
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(TransformInfoObjectConfigNoManipulationFactory__uget_logUtil(this), jr_str(jr_lit(jls_c7c4f18e2a2be1a7)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TransformInfoObjectConfigNoManipulationFactory__uget_logUtil(this), jr_str(jr_lit(jls_c7c4f18e2a2be1a7)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -116,7 +116,7 @@ TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO 3 3
+functions -M TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_c7c4f18e2a2be1a7=(67 111 117 108 100 32 78 111 116 32 76 111 97 100 32 79 98 106 101 99 116 32 67 111 110 102 105 103)
 

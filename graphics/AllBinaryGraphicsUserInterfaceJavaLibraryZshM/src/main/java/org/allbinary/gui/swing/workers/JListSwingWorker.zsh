@@ -41,11 +41,11 @@ JListSwingWorker__init_2() {
         (( 0 )); return
     fi
     (( JListSwingWorker__initFields(this) ))
-    (( jm_setJList_1__hO(this, l_jList) ))
+    (( jm_setJList_1__hO__xJList(this, l_jList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setListModel_1__hO(this, l_listModel) ))
+    (( jm_setListModel_1__hO__xListModel(this, l_listModel) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,26 +85,26 @@ JListSwingWorker__m_getJList_0() {
     (( 0 )); return
 }
 functions -M JListSwingWorker__m_getJList_0 1 1
-JListSwingWorker__m_setJList_1__pO() {
+JListSwingWorker__m_setJList_1__pO__xJList() {
     local -i this=${1/#$jMIN/$jMINX} p_jList=${2/#$jMIN/$jMINX}
     local -i l_jList=0
     (( l_jList = p_jList ))
     (( JListSwingWorker__uset_jList(this, l_jList) ))
     (( 0 )); return
 }
-functions -M JListSwingWorker__m_setJList_1__pO 2 2
+functions -M JListSwingWorker__m_setJList_1__pO__xJList 2 2
 JListSwingWorker__m_getListModel_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( JListSwingWorker__uget_listModel(this) )); return
     (( 0 )); return
 }
 functions -M JListSwingWorker__m_getListModel_0 1 1
-JListSwingWorker__m_setListModel_1__pO() {
+JListSwingWorker__m_setListModel_1__pO__xListModel() {
     local -i this=${1/#$jMIN/$jMINX} p_listModel=${2/#$jMIN/$jMINX}
     local -i l_listModel=0
     (( l_listModel = p_listModel ))
     (( JListSwingWorker__uset_listModel(this, l_listModel) ))
     (( 0 )); return
 }
-functions -M JListSwingWorker__m_setListModel_1__pO 2 2
+functions -M JListSwingWorker__m_setListModel_1__pO__xListModel 2 2
 

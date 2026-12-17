@@ -81,14 +81,14 @@ WaypointPathRunnableBase__m_setRunning_1__pZ() {
     (( 0 )); return
 }
 functions -M WaypointPathRunnableBase__m_setRunning_1__pZ 2 2
-WaypointPathRunnableBase__m_setThread_1__pO() {
+WaypointPathRunnableBase__m_setThread_1__pO__xThread() {
     local -i this=${1/#$jMIN/$jMINX} p_thread=${2/#$jMIN/$jMINX}
     local -i l_thread=0
     (( l_thread = p_thread ))
     (( 0 )); return
 }
-functions -M WaypointPathRunnableBase__m_setThread_1__pO 2 2
-WaypointPathRunnableBase__m_setTargetLayer_1__pO() {
+functions -M WaypointPathRunnableBase__m_setThread_1__pO__xThread 2 2
+WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_waypointLayer=${2/#$jMIN/$jMINX}
     local -i l_waypointLayer=0
     (( l_waypointLayer = p_waypointLayer ))
@@ -99,14 +99,14 @@ WaypointPathRunnableBase__m_setTargetLayer_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WaypointPathRunnableBase__m_setTargetLayer_1__pO 2 2
+functions -M WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface 2 2
 WaypointPathRunnableBase__m_setPriority_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_pathFindingLayer=0 l_targetLayer=0 l_distance=0 l_distanceCategory=0
     (( l_pathFindingLayer = WaypointPathRunnableBase__uget_pathFindingLayer(this) ))
     (( l_targetLayer = WaypointPathRunnableBase__uget_targetPathFindingLayer(this) ))
     if (( jt(jb((l_targetLayer != 0))) )); then
-        (( l_distance = jm_getDistance_2__hOO(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer) ))
+        (( l_distance = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -122,14 +122,14 @@ WaypointPathRunnableBase__m_getTargetLayer_0() {
     (( 0 )); return
 }
 functions -M WaypointPathRunnableBase__m_getTargetLayer_0 1 1
-WaypointPathRunnableBase__m_setUnitLayer_1__pO() {
+WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_unitLayer=${2/#$jMIN/$jMINX}
     local -i l_unitLayer=0
     (( l_unitLayer = p_unitLayer ))
     (( WaypointPathRunnableBase__uset_pathFindingLayer(this, l_unitLayer) ))
     (( 0 )); return
 }
-functions -M WaypointPathRunnableBase__m_setUnitLayer_1__pO 2 2
+functions -M WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface 2 2
 WaypointPathRunnableBase__m_getPriority_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( WaypointPathRunnableBase__uget_priorityP(this) )); return

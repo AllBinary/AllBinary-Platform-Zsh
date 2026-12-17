@@ -84,7 +84,7 @@ AllBinaryTiledLayer__new_5() {
     (( this )); return
 }
 functions -M AllBinaryTiledLayer__new_5 5 5
-AllBinaryTiledLayer__m_setCells_1__pA() {
+AllBinaryTiledLayer__m_setCells_1__pA__xintAA() {
     local -i this=${1/#$jMIN/$jMINX} p_mapTwoDArray=${2/#$jMIN/$jMINX}
     local -i l_mapTwoDArray=0 l_stringBuffer=0 l_rows=0 l_columns=0 l_col=0 jfirst_N70274=0 l_row=0 jfirst_N70282=0
     (( l_mapTwoDArray = p_mapTwoDArray ))
@@ -124,7 +124,7 @@ AllBinaryTiledLayer__m_setCells_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(AllBinaryTiledLayer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_ac3a2ae8f915a2c0))) ))
+    (( jm_putF_3__hSOS__xString_0_String(AllBinaryTiledLayer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_ac3a2ae8f915a2c0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -156,7 +156,7 @@ AllBinaryTiledLayer__m_setCells_1__pA() {
             if (( (!jt(jb((l_row < l_rows)))) )); then
                 break
             fi
-            (( jm_setCell_3__hIIU(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)) ))
+            (( jm_setCell_3__hIIU__xint_int_0(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -170,8 +170,8 @@ AllBinaryTiledLayer__m_setCells_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryTiledLayer__m_setCells_1__pA 2 2
-AllBinaryTiledLayer__m_updateCells_3__pAII() {
+functions -M AllBinaryTiledLayer__m_setCells_1__pA__xintAA 2 2
+AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_mapTwoDArray=${2/#$jMIN/$jMINX} p_fromTileId=${3/#$jMIN/$jMINX} p_toTileId=${4/#$jMIN/$jMINX}
     local -i l_mapTwoDArray=0 l_fromTileId=0 l_toTileId=0 l_rows=0 l_columns=0 l_col=0 jfirst_N70632=0 l_row=0 jfirst_N70640=0
     (( l_mapTwoDArray = p_mapTwoDArray ))
@@ -210,7 +210,7 @@ AllBinaryTiledLayer__m_updateCells_3__pAII() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setCell_3__hIIU(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)) ))
+                (( jm_setCell_3__hIIU__xint_int_0(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -225,27 +225,27 @@ AllBinaryTiledLayer__m_updateCells_3__pAII() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryTiledLayer__m_updateCells_3__pAII 4 4
+functions -M AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int 4 4
 AllBinaryTiledLayer__m_getName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jr_classNameOf(this) )); return
     (( 0 )); return
 }
 functions -M AllBinaryTiledLayer__m_getName_0 1 1
-AllBinaryTiledLayer__m_paint_1__pO() {
+AllBinaryTiledLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M AllBinaryTiledLayer__m_paint_1__pO 2 2
-AllBinaryTiledLayer__m_paintThreed_1__pO() {
+functions -M AllBinaryTiledLayer__m_paint_1__pO__xGraphics 2 2
+AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M AllBinaryTiledLayer__m_paintThreed_1__pO 2 2
+functions -M AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics 2 2
 AllBinaryTiledLayer__m_getX2_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ji((AllBinaryTiledLayer__uget_x(this) + jm_getWidth_0(this))) )); return

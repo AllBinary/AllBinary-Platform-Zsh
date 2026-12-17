@@ -39,7 +39,7 @@ DynamicInitDb__init_1() {
         (( 0 )); return
     fi
     (( DynamicInitDb__initFields(this) ))
-    (( jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_1__hO(l_abeClientInformation)) ))
+    (( jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_1__hO__xAbeClientInformationInterface(l_abeClientInformation)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -68,7 +68,7 @@ DynamicInitDb__init_2() {
         (( 0 )); return
     fi
     (( DynamicInitDb__initFields(this) ))
-    (( jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_2__hOO(l_abeClientInformation, l_databaseConnectionInfoInterface)) ))
+    (( jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_2__hOO__xAbeClientInformationInterface_DatabaseConnectionInfoInterface(l_abeClientInformation, l_databaseConnectionInfoInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

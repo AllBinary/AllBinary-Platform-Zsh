@@ -76,17 +76,17 @@ BasicPaymentTypeUtil__new_0() {
     (( this )); return
 }
 functions -M BasicPaymentTypeUtil__new_0 0 0
-BasicPaymentTypeUtil__m_add_1__pO() {
+BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType() {
     local -i this=${1/#$jMIN/$jMINX} p_paymentType=${2/#$jMIN/$jMINX}
     local -i l_paymentType=0
     (( l_paymentType = p_paymentType ))
-    (( jm_add_1__hO(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType) ))
+    (( jm_add_1__hO__xBasicPaymentType(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicPaymentTypeUtil__m_add_1__pO 2 2
+functions -M BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType 2 2
 BasicPaymentTypeUtil__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_paymentTypeString=${2/#$jMIN/$jMINX}
     local -i l_paymentTypeString=0 l_size=0 l_i=0 jfirst_N67760=0 l_paymentType=0
@@ -123,15 +123,15 @@ BasicPaymentTypeUtil__m_get_1__pS() {
     (( 0 )); return
 }
 functions -M BasicPaymentTypeUtil__m_get_1__pS 2 2
-BasicPaymentTypeUtil__m_isContain_1__pO() {
+BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType() {
     local -i this=${1/#$jMIN/$jMINX} p_paymentType=${2/#$jMIN/$jMINX}
     local -i l_paymentType=0
     (( l_paymentType = p_paymentType ))
-    (( jm_contains_1__hO(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType) )); return
+    (( jm_contains_1__hO__xBasicPaymentType(BasicPaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType) )); return
     (( 0 )); return
 }
-functions -M BasicPaymentTypeUtil__m_isContain_1__pO 2 2
-BasicPaymentTypeUtil__m_difference_1__pO() {
+functions -M BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType 2 2
+BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_a_PaymentTypeVector=${2/#$jMIN/$jMINX}
     local -i l_a_PaymentTypeVector=0 l_diff=0 l_size=0 l_i=0 jfirst_N68228=0 l_paymentType=0
     (( l_a_PaymentTypeVector = p_a_PaymentTypeVector ))
@@ -157,8 +157,8 @@ BasicPaymentTypeUtil__m_difference_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_contains_1__hO(l_a_PaymentTypeVector, l_paymentType))) )); then
-            (( jm_add_1__hO(l_diff, l_paymentType) ))
+        if (( jt(jnot(jm_contains_1__hO__xBasicPaymentType(l_a_PaymentTypeVector, l_paymentType))) )); then
+            (( jm_add_1__hO__xBasicPaymentType(l_diff, l_paymentType) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -170,7 +170,7 @@ BasicPaymentTypeUtil__m_difference_1__pO() {
     (( l_diff )); return
     (( 0 )); return
 }
-functions -M BasicPaymentTypeUtil__m_difference_1__pO 2 2
+functions -M BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_d7892b84a7e70e89=(85 110 107 110 111 119 110 32 80 97 121 109 101 110 116 84 121 112 101 58 32)
 

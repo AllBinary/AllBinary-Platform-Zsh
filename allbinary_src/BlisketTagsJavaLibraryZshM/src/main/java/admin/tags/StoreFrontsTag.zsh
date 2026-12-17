@@ -42,11 +42,11 @@ StoreFrontsTag__init_0() {
         (( 0 )); return
     fi
     (( StoreFrontsTag__initFields(this) ))
-    (( jm_setTagHelperFactory_1__hO(this, StoreFrontsHelperFactory__new_0()) ))
+    (( jm_setTagHelperFactory_1__hO__xStoreFrontsHelperFactory(this, StoreFrontsHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTagRequestHelperFactory_1__hO(this, StoreFrontsRequestHelperFactory__new_0()) ))
+    (( jm_setTagRequestHelperFactory_1__hO__xStoreFrontsRequestHelperFactory(this, StoreFrontsRequestHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,7 +76,7 @@ StoreFrontsTag__m_generateSelect_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -95,7 +95,7 @@ StoreFrontsTag__m_generateSelect_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_9d95357f6e5e7630)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreFrontsTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_215aa7a7d76c65c1)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreFrontsTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_215aa7a7d76c65c1)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -120,7 +120,7 @@ StoreFrontsTag__m_install_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -139,7 +139,7 @@ StoreFrontsTag__m_install_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_9d95357f6e5e7630)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreFrontsTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_215aa7a7d76c65c1)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreFrontsTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_215aa7a7d76c65c1)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -164,7 +164,7 @@ StoreFrontsTag__m_sendStoreCreatedEmails_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -183,7 +183,7 @@ StoreFrontsTag__m_sendStoreCreatedEmails_0() {
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_d5037afa3376564b)) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreFrontsTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4882f8327f2c8ef6)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreFrontsTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4882f8327f2c8ef6)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -212,11 +212,11 @@ StoreFrontsTag__m_doStartTag_0() {
                         break
                     fi
                 elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSTALL(l_storeFrontData)) == 0))) )); then
-                    (( jm_put_2__hSU(jm_getPropertiesHashMap_0(this), jr_str(jr_lit(jls_ce8687863a7e9163)), jm_getCurrent_0(this)) ))
+                    (( jm_put_2__hSU__xString_0(jm_getPropertiesHashMap_0(this), jr_str(jr_lit(jls_ce8687863a7e9163)), jm_getCurrent_0(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_put_2__hSU(jm_getPropertiesHashMap_0(this), jr_str(jr_lit(jls_83e9748d5fd7eb3d)), jm_getTotal_0(this)) ))
+                    (( jm_put_2__hSU__xString_0(jm_getPropertiesHashMap_0(this), jr_str(jr_lit(jls_83e9748d5fd7eb3d)), jm_getTotal_0(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi

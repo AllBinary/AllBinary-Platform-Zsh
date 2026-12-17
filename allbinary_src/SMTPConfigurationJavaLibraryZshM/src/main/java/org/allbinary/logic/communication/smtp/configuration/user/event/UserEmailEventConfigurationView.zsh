@@ -48,7 +48,7 @@ UserEmailEventConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_name = DomNodeHelper__s_getTextNodeValue_2__hSO(UserEmailEventConfigurationData__sget_NAME(), l_childNodeList) ))
+    (( l_name = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(UserEmailEventConfigurationData__sget_NAME(), l_childNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -56,7 +56,7 @@ UserEmailEventConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_eventListenerClassPath = DomNodeHelper__s_getTextNodeValue_2__hSO(UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH(), l_childNodeList) ))
+    (( l_eventListenerClassPath = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH(), l_childNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -64,7 +64,7 @@ UserEmailEventConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setUserEmailEventConfigurationInterface_1__hO(this, UserEmailEventConfiguration__new_1(l_hashMap)) ))
+    (( jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface(this, UserEmailEventConfiguration__new_1(l_hashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,7 +92,7 @@ UserEmailEventConfigurationView__init_b_1() {
         (( 0 )); return
     fi
     (( UserEmailEventConfigurationView__initFields(this) ))
-    (( jm_setUserEmailEventConfigurationInterface_1__hO(this, l_userEmailEventConfigurationInterface) ))
+    (( jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface(this, l_userEmailEventConfigurationInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -111,7 +111,7 @@ UserEmailEventConfigurationView__new_b_1() {
     (( this )); return
 }
 functions -M UserEmailEventConfigurationView__new_b_1 1 1
-UserEmailEventConfigurationView__m_toXmlNode_1__pO() {
+UserEmailEventConfigurationView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_userEmailEventConfigurationMapping=0 l_hashMap=0 l_node=0
     (( l_document = p_document ))
@@ -123,26 +123,26 @@ UserEmailEventConfigurationView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserEmailEventConfigurationData__sget_NAME(), l_hashMap) ))
+    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UserEmailEventConfigurationData__sget_NAME(), l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M UserEmailEventConfigurationView__m_toXmlNode_1__pO 2 2
+functions -M UserEmailEventConfigurationView__m_toXmlNode_1__pO__xDocument 2 2
 UserEmailEventConfigurationView__m_getUserEmailEventConfigurationInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( UserEmailEventConfigurationView__uget_userEmailEventConfigurationInterface(this) )); return
     (( 0 )); return
 }
 functions -M UserEmailEventConfigurationView__m_getUserEmailEventConfigurationInterface_0 1 1
-UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO() {
+UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO__xUserEmailEventConfigurationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_userEmailEventConfigurationInterface=${2/#$jMIN/$jMINX}
     local -i l_userEmailEventConfigurationInterface=0
     (( l_userEmailEventConfigurationInterface = p_userEmailEventConfigurationInterface ))
     (( UserEmailEventConfigurationView__uset_userEmailEventConfigurationInterface(this, l_userEmailEventConfigurationInterface) ))
     (( 0 )); return
 }
-functions -M UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO 2 2
+functions -M UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO__xUserEmailEventConfigurationInterface 2 2
 

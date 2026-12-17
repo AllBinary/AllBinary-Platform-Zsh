@@ -85,7 +85,7 @@ InventoryHelperFactory__s_getInstance_2__pOO() {
     (( InventoryHelperFactory__clinit() ))
     (( l_hashMap = p_hashMap ))
     (( l_pageContext = p_pageContext ))
-    (( HelperFactory__s_getInstance_4__hSSOO(InventoryHelperFactory__uget_FACTORYNAME(0), InventoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext) )); return
+    (( HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(InventoryHelperFactory__uget_FACTORYNAME(0), InventoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext) )); return
     (( 0 )); return
 }
 functions -M InventoryHelperFactory__s_getInstance_2__pOO 2 2

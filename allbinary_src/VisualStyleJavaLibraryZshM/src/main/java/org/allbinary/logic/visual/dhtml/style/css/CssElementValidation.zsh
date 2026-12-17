@@ -86,13 +86,13 @@ CssElementValidation__m_isValid_0() {
     while true; do
         (( l_valid = 1 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(CssElementValidation__uget_logUtil(this), jr_str(jr_lit(jls_4573d137026051aa)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(CssElementValidation__uget_logUtil(this), jr_str(jr_lit(jls_4573d137026051aa)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(CssElementValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b9ca75b6a168c8bb)), jr_strOf(l_valid)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(CssElementValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b9ca75b6a168c8bb)), jr_strOf(l_valid)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -104,7 +104,7 @@ CssElementValidation__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CssElementValidation__uget_logUtil(this), jr_str(jr_lit(jls_4c332151e1c4e178)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CssElementValidation__uget_logUtil(this), jr_str(jr_lit(jls_4c332151e1c4e178)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -140,7 +140,7 @@ CssElementValidation__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CssElementValidation__uget_logUtil(this), jr_str(jr_lit(jls_199b05cf1afe0de7)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CssElementValidation__uget_logUtil(this), jr_str(jr_lit(jls_199b05cf1afe0de7)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -159,14 +159,14 @@ CssElementValidation__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M CssElementValidation__m_toValidationInfoDoc_0 1 1
-CssElementValidation__m_toValidationInfoNode_1__pO() {
+CssElementValidation__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M CssElementValidation__m_toValidationInfoNode_1__pO 2 2
+functions -M CssElementValidation__m_toValidationInfoNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_4573d137026051aa=(67 115 115 69 108 101 109 101 110 116 86 97 108 105 100 97 116 105 111 110)
 typeset -ga jls_b9ca75b6a168c8bb=(67 115 115 69 108 101 109 101 110 116 86 97 108 105 100 97 116 105 111 110 58 32)

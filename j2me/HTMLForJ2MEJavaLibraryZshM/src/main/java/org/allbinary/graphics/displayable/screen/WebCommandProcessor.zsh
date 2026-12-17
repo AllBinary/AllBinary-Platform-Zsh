@@ -83,14 +83,14 @@ WebCommandProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M WebCommandProcessor__s_getInstance_0 0 0
-WebCommandProcessor__m_process_3__pOOO() {
+WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas() {
     local -i this=${1/#$jMIN/$jMINX} p_midletCommandListener=${2/#$jMIN/$jMINX} p_command=${3/#$jMIN/$jMINX} p_canvas=${4/#$jMIN/$jMINX}
     local -i l_midletCommandListener=0 l_command=0 l_canvas=0 l_e=0 l_commonStrings=0
     (( l_midletCommandListener = p_midletCommandListener ))
     (( l_command = p_command ))
     (( l_canvas = p_canvas ))
     while true; do
-        (( PlayN__s_openURL_1__hO(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)) ))
+        (( PlayN__s_openURL_1__hO__xString(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -103,7 +103,7 @@ WebCommandProcessor__m_process_3__pOOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -113,5 +113,5 @@ WebCommandProcessor__m_process_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M WebCommandProcessor__m_process_3__pOOO 4 4
+functions -M WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas 4 4
 

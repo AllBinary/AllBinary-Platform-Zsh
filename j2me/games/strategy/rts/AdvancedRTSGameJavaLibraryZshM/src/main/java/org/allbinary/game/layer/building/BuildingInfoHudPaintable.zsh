@@ -119,7 +119,7 @@ BuildingInfoHudPaintable__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(BuildingInfoHudPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(BuildingInfoHudPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -145,7 +145,7 @@ BuildingInfoHudPaintable__new_0() {
     (( this )); return
 }
 functions -M BuildingInfoHudPaintable__new_0 0 0
-BuildingInfoHudPaintable__m_updateMeasurement_1__pO() {
+BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0 l_totalLength=0
     (( l_graphics = p_graphics ))
@@ -157,7 +157,7 @@ BuildingInfoHudPaintable__m_updateMeasurement_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), ji((BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_totalLength)))) ))
+    (( jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), ji((BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_totalLength)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -167,69 +167,69 @@ BuildingInfoHudPaintable__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BuildingInfoHudPaintable__m_updateMeasurement_1__pO 2 2
-BuildingInfoHudPaintable__m_setBasicColorP_1__pO() {
+functions -M BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
+BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
-    (( SelectionHudPaintable__m_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_productivityHud(this), l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_productivityHud(this), l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_healthHud(this), l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_healthHud(this), l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BuildingInfoHudPaintable__m_setBasicColorP_1__pO 2 2
-BuildingInfoHudPaintable__m_paint_1__pO() {
+functions -M BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor 2 2
+BuildingInfoHudPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( SelectionHudPaintable__m_paint_1__hO(this, l_graphics) ))
+    (( SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_process_1__hO(BuildingInfoHudPaintable__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(BuildingInfoHudPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(BuildingInfoHudPaintable__uget_productivityHud(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_productivityHud(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(BuildingInfoHudPaintable__uget_healthHud(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_healthHud(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOUU(jm_getAnimationInterface_0(this), l_graphics, BuildingInfoHudPaintable__uget_imageX(this), BuildingInfoHudPaintable__uget_y(this)) ))
+    (( jm_paintXY_3__hOUU__xGraphics_0_0(jm_getAnimationInterface_0(this), l_graphics, BuildingInfoHudPaintable__uget_imageX(this), BuildingInfoHudPaintable__uget_y(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BuildingInfoHudPaintable__m_paint_1__pO 2 2
+functions -M BuildingInfoHudPaintable__m_paint_1__pO__xGraphics 2 2
 BuildingInfoHudPaintable__m_updateSelectionInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_buildingLayer=0
@@ -266,15 +266,15 @@ BuildingInfoHudPaintable__m_updateSelectionInfo_0() {
     (( 0 )); return
 }
 functions -M BuildingInfoHudPaintable__m_updateSelectionInfo_0 1 1
-BuildingInfoHudPaintable__m_setRtsLayer_1__pO() {
+BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
     (( BuildingInfoHudPaintable__uset_rtsLayer(this, l_rtsLayer) ))
     (( 0 )); return
 }
-functions -M BuildingInfoHudPaintable__m_setRtsLayer_1__pO 2 2
-# jclass BuildingNumberHud extends SelectionHudPaintable
+functions -M BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface 2 2
+# jclass BuildingNumberHud extends NumberStringHud
 # jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 # jouter BuildingNumberHud BuildingInfoHudPaintable
 typeset -gi BuildingNumberHud__sinit=0
@@ -283,7 +283,7 @@ BuildingNumberHud__clinit() {
         (( 0 )); return
     fi
     (( BuildingNumberHud__sinit = 1 ))
-    (( SelectionHudPaintable__clinit() ))
+    (( NumberStringHud__clinit() ))
     (( 0 )); return
 }
 functions -M BuildingNumberHud__clinit 0 0
@@ -292,7 +292,7 @@ BuildingNumberHud__initFields() {
     (( 0 )); return
 }
 functions -M BuildingNumberHud__initFields 1 1
-BuildingInfoHudPaintable__init_9() {
+BuildingNumberHud__init_9() {
     local -i this=${1/#$jMIN/$jMINX} p_label=${2/#$jMIN/$jMINX} p_maximum=${3/#$jMIN/$jMINX} p_basicHudFactory=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX} p_baseTextX=${6/#$jMIN/$jMINX} p_baseY=${7/#$jMIN/$jMINX} p_row=${8/#$jMIN/$jMINX} p_prefixLength=${9/#$jMIN/$jMINX} p_positionBeforeMeasurement=${10/#$jMIN/$jMINX}
     local -i l_label=0 l_maximum=0 l_basicHudFactory=0 l_basicColor=0 l_baseTextX=0 l_baseY=0 l_row=0 l_prefixLength=0 l_positionBeforeMeasurement=0
     (( l_label = p_label ))
@@ -304,37 +304,37 @@ BuildingInfoHudPaintable__init_9() {
     (( l_row = p_row ))
     (( l_prefixLength = p_prefixLength ))
     (( l_positionBeforeMeasurement = p_positionBeforeMeasurement ))
-    (( SelectionHudPaintable__init_6(this, l_label, l_maximum, jgetf_ABSOLUTE(l_basicHudFactory), jgetf_HORIZONTAL(l_basicHudFactory), 0, l_basicColor) ))
+    (( NumberStringHud__init_6(this, l_label, l_maximum, jgetf_ABSOLUTE(l_basicHudFactory), jgetf_HORIZONTAL(l_basicHudFactory), 0, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BuildingInfoHudPaintable__initFields(this) ))
-    (( BuildingInfoHudPaintable__uset_baseTextX(this, l_baseTextX) ))
-    (( BuildingInfoHudPaintable__uset_baseY(this, l_baseY) ))
-    (( BuildingInfoHudPaintable__uset_row(this, l_row) ))
-    (( BuildingInfoHudPaintable__uset_prefixLength(this, l_prefixLength) ))
-    (( BuildingInfoHudPaintable__uset_positionBeforeMeasurement(this, l_positionBeforeMeasurement) ))
+    (( BuildingNumberHud__initFields(this) ))
+    (( BuildingNumberHud__uset_baseTextX(this, l_baseTextX) ))
+    (( BuildingNumberHud__uset_baseY(this, l_baseY) ))
+    (( BuildingNumberHud__uset_row(this, l_row) ))
+    (( BuildingNumberHud__uset_prefixLength(this, l_prefixLength) ))
+    (( BuildingNumberHud__uset_positionBeforeMeasurement(this, l_positionBeforeMeasurement) ))
     (( 0 )); return
 }
-functions -M BuildingInfoHudPaintable__init_9 10 10
-BuildingInfoHudPaintable__new_9() {
+functions -M BuildingNumberHud__init_9 10 10
+BuildingNumberHud__new_9() {
     local -i p_label=${1/#$jMIN/$jMINX} p_maximum=${2/#$jMIN/$jMINX} p_basicHudFactory=${3/#$jMIN/$jMINX} p_basicColor=${4/#$jMIN/$jMINX} p_baseTextX=${5/#$jMIN/$jMINX} p_baseY=${6/#$jMIN/$jMINX} p_row=${7/#$jMIN/$jMINX} p_prefixLength=${8/#$jMIN/$jMINX} p_positionBeforeMeasurement=${9/#$jMIN/$jMINX}
     local -i this=0
-    (( BuildingInfoHudPaintable__clinit() ))
-    (( this = jnew(jcid_BuildingInfoHudPaintable, jsize_BuildingInfoHudPaintable) ))
-    (( BuildingInfoHudPaintable__init_9(this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement) ))
+    (( BuildingNumberHud__clinit() ))
+    (( this = jnew(jcid_BuildingNumberHud, jsize_BuildingNumberHud) ))
+    (( BuildingNumberHud__init_9(this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( this )); return
 }
-functions -M BuildingInfoHudPaintable__new_9 9 9
-BuildingInfoHudPaintable__m_updateMeasurement_1__pO() {
+functions -M BuildingNumberHud__new_9 9 9
+BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
-    if (( jt(jnot(BuildingInfoHudPaintable__uget_positionBeforeMeasurement(this))) )); then
-        (( SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics) ))
+    if (( jt(jnot(BuildingNumberHud__uget_positionBeforeMeasurement(this))) )); then
+        (( NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -343,23 +343,23 @@ BuildingInfoHudPaintable__m_updateMeasurement_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BuildingInfoHudPaintable__uset_updateMaxWidth(this, ji((BuildingInfoHudPaintable__uget_baseTextX(this) + ji((BuildingInfoHudPaintable__uget_prefixLength(this) * jm_getHeight_0(l_font)))))) ))
+    (( BuildingNumberHud__uset_updateMaxWidth(this, ji((BuildingNumberHud__uget_baseTextX(this) + ji((BuildingNumberHud__uget_prefixLength(this) * jm_getHeight_0(l_font)))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BuildingInfoHudPaintable__uset_updateMaxHeight(this, ji((BuildingInfoHudPaintable__uget_baseY(this) + ji((BuildingInfoHudPaintable__uget_row(this) * jm_getHeight_0(l_font)))))) ))
+    (( BuildingNumberHud__uset_updateMaxHeight(this, ji((BuildingNumberHud__uget_baseY(this) + ji((BuildingNumberHud__uget_row(this) * jm_getHeight_0(l_font)))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(BuildingInfoHudPaintable__uget_positionBeforeMeasurement(this)) )); then
-        (( SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics) ))
+    if (( jt(BuildingNumberHud__uget_positionBeforeMeasurement(this)) )); then
+        (( NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M BuildingInfoHudPaintable__m_updateMeasurement_1__pO 2 2
+functions -M BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_629f374c7523a307=(72 101 97 108 116 104 58)
 typeset -ga jls_092a9c73ce01953c=(80 114 111 100 117 99 116 105 118 105 116 121 58)

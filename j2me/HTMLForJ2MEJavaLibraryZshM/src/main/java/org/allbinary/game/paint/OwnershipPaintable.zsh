@@ -82,7 +82,7 @@ OwnershipPaintable__new_0() {
     (( this )); return
 }
 functions -M OwnershipPaintable__new_0 0 0
-OwnershipPaintable__m_updateMeasurement_1__pO() {
+OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -104,8 +104,8 @@ OwnershipPaintable__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OwnershipPaintable__m_updateMeasurement_1__pO 2 2
-OwnershipPaintable__m_setBasicColorP_1__pO() {
+functions -M OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
+OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
@@ -116,18 +116,18 @@ OwnershipPaintable__m_setBasicColorP_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OwnershipPaintable__m_setBasicColorP_1__pO 2 2
+functions -M OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor 2 2
 OwnershipPaintable__m_getBasicColorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( OwnershipPaintable__uget_basicColor(this) )); return
     (( 0 )); return
 }
 functions -M OwnershipPaintable__m_getBasicColorP_0 1 1
-OwnershipPaintable__m_paint_1__pO() {
+OwnershipPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_halfWidth=0 l_height=0
     (( l_graphics = p_graphics ))
-    (( jm_process_1__hO(OwnershipPaintable__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -149,7 +149,7 @@ OwnershipPaintable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OwnershipPaintable__m_paint_1__pO 2 2
+functions -M OwnershipPaintable__m_paint_1__pO__xGraphics 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_4ba1b8a3b3cc1519=(65 108 108 66 105 110 97 114 121 32 67 111 112 121 114 105 103 104 116 32 40 99 41 32 50 48 49 49)
 

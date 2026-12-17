@@ -49,7 +49,7 @@ CategoryPrivateTree__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str(jr_lit(jls_f1b80fc23bcb8de5))) ))
+        (( jm_putF_3__hSOS__xString_0_String(CategoryPrivateTree__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str(jr_lit(jls_f1b80fc23bcb8de5))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -70,12 +70,12 @@ CategoryPrivateTree__new_1() {
     (( this )); return
 }
 functions -M CategoryPrivateTree__new_1 1 1
-CategoryPrivateTree__m_save_1__pO() {
+CategoryPrivateTree__m_save_1__pO__xCategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryInterface=${2/#$jMIN/$jMINX}
     local -i l_categoryInterface=0 l_document=0 l_cryptFileWriter=0
     (( l_categoryInterface = p_categoryInterface ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_475d624d2deb2f08)), jr_strOf(jm_getFilePath_0(l_categoryInterface))), this, jr_str(jr_lit(jls_c0fbc819745b042b))) ))
+        (( jm_putF_3__hSOS__xString_0_String(CategoryPrivateTree__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_475d624d2deb2f08)), jr_strOf(jm_getFilePath_0(l_categoryInterface))), this, jr_str(jr_lit(jls_c0fbc819745b042b))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -88,20 +88,20 @@ CategoryPrivateTree__m_save_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_write_2__hUO(l_cryptFileWriter, jm_getFilePath_0(l_categoryInterface), l_document) ))
+    (( jm_write_2__hUO__x0_Document(l_cryptFileWriter, jm_getFilePath_0(l_categoryInterface), l_document) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_str(jr_lit(jls_d32ca846902aba3c)), this, jr_str(jr_lit(jls_c0fbc819745b042b))) ))
+        (( jm_putF_3__hSOS__xString_0_String(CategoryPrivateTree__uget_logUtil(this), jr_str(jr_lit(jls_d32ca846902aba3c)), this, jr_str(jr_lit(jls_c0fbc819745b042b))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M CategoryPrivateTree__m_save_1__pO 2 2
-CategoryPrivateTree__m_delete_1__pO() {
+functions -M CategoryPrivateTree__m_save_1__pO__xCategoryInterface 2 2
+CategoryPrivateTree__m_delete_1__pO__xCategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryInterface=${2/#$jMIN/$jMINX}
     local -i l_categoryInterface=0 l_categoryFile=0
     (( l_categoryInterface = p_categoryInterface ))
@@ -112,7 +112,7 @@ CategoryPrivateTree__m_delete_1__pO() {
         fi
         if (( jt(jm_delete_0(l_categoryFile)) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_369d7b4b413e51f6)), jr_strOf(jm_getFilePath_0(l_categoryInterface))), this, jr_str(jr_lit(jls_6a0b506051629d10))) ))
+                (( jm_putF_3__hSOS__xString_0_String(CategoryPrivateTree__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_369d7b4b413e51f6)), jr_strOf(jm_getFilePath_0(l_categoryInterface))), this, jr_str(jr_lit(jls_6a0b506051629d10))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -120,7 +120,7 @@ CategoryPrivateTree__m_delete_1__pO() {
         fi
     else
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this), jr_str(jr_lit(jls_e26a78a9e2efd738)), this, jr_str(jr_lit(jls_6a0b506051629d10))) ))
+            (( jm_putF_3__hSOS__xString_0_String(CategoryPrivateTree__uget_logUtil(this), jr_str(jr_lit(jls_e26a78a9e2efd738)), this, jr_str(jr_lit(jls_6a0b506051629d10))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -128,7 +128,7 @@ CategoryPrivateTree__m_delete_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CategoryPrivateTree__m_delete_1__pO 2 2
+functions -M CategoryPrivateTree__m_delete_1__pO__xCategoryInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_f1b80fc23bcb8de5=(67 97 116 101 103 111 114 121 80 114 105 118 97 116 101 84 114 101 101 40 67 97 116 101 103 111 114 121 70 97 99 116 111 114 121 73 110 116 101 114 102 97 99 101 32 99 97 116 101 103 111 114 121 70 97 99 116 111 114 121 73 110 116 101 114 102 97 99 101 41)
 typeset -ga jls_475d624d2deb2f08=(83 97 118 105 110 103 32 67 97 116 101 103 111 114 121 32 70 105 108 101 58 32)

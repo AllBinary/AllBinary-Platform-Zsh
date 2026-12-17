@@ -87,7 +87,7 @@ MusicManager__init_2() {
         (( 0 )); return
     fi
     (( MusicManager__initFields(this) ))
-    (( PreLogUtil__s_put_3__hSOS(jr_concat(jgetf_CONTEXT(MusicManager__uget_commonStateStrings(this)), jr_strOf(jm_getContext_0(MusicManager__uget_resourceUtil(this)))), this, jgetf_CONSTRUCTOR(MusicManager__uget_commonStrings(this))) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jgetf_CONTEXT(MusicManager__uget_commonStateStrings(this)), jr_strOf(jm_getContext_0(MusicManager__uget_resourceUtil(this)))), this, jgetf_CONSTRUCTOR(MusicManager__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -112,7 +112,7 @@ MusicManager__new_2() {
     (( this )); return
 }
 functions -M MusicManager__new_2 2 2
-MusicManager__m_nextSong_3__pOII() {
+MusicManager__m_nextSong_3__pOII__xSound_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_nextSongSound=${2/#$jMIN/$jMINX} p_leftVolume=${3/#$jMIN/$jMINX} p_rightVolume=${4/#$jMIN/$jMINX}
     local -i l_nextSongSound=0 l_leftVolume=0 l_rightVolume=0
     (( l_nextSongSound = p_nextSongSound ))
@@ -133,7 +133,7 @@ MusicManager__m_nextSong_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M MusicManager__m_nextSong_3__pOII 4 4
+functions -M MusicManager__m_nextSong_3__pOII__xSound_int_int 4 4
 MusicManager__m_reset_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jsetf_delay(MusicManager__uget_timeDelayHelper(this), 0) ))
@@ -167,11 +167,11 @@ MusicManager__m_process_0() {
 functions -M MusicManager__m_process_0 1 1
 MusicManager__m_show_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N71307=0 l_sound=0 l_duration=0
+    local -i l_index=0 jfirst_N72810=0 l_sound=0 l_duration=0
     (( l_index = jm_size_0(MusicManager__uget_songList(this)) ))
-    (( jfirst_N71307 = 1 ))
+    (( jfirst_N72810 = 1 ))
     while true; do
-        (( jfirst_N71307 = 0 ))
+        (( jfirst_N72810 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
@@ -183,7 +183,7 @@ MusicManager__m_show_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_PLAY(this)), jm_getResource_0(l_sound)), MusicManager__uget_FOR(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_PLAY(this)), jm_getResource_0(l_sound)), MusicManager__uget_FOR(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -218,7 +218,7 @@ MusicManager__m_startNewSong_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_PLAY(this)), jm_getResource_0(MusicManager__uget_currentSongSound(this))), MusicManager__uget_FOR(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_PLAY(this)), jm_getResource_0(MusicManager__uget_currentSongSound(this))), MusicManager__uget_FOR(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -254,7 +254,7 @@ MusicManager__m_startNewSong_0() {
                 (( 0 )); return
             fi
         fi
-        (( PreLogUtil__s_putOE_4__hSOSU(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -292,7 +292,7 @@ MusicManager__s_pause_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_startService_1__hO(l_activity, l_musicPauseIntent) ))
+    (( jm_startService_1__hO__xIntent(l_activity, l_musicPauseIntent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -318,7 +318,7 @@ MusicManager__s_resume_2__pOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_startService_1__hO(l_activity, l_musicResumeIntent) ))
+        (( jm_startService_1__hO__xIntent(l_activity, l_musicResumeIntent) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

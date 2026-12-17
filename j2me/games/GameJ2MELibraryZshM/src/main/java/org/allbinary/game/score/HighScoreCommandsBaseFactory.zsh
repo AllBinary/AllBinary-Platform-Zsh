@@ -60,17 +60,17 @@ HighScoreCommandsBaseFactory__new_1() {
     (( this )); return
 }
 functions -M HighScoreCommandsBaseFactory__new_1 1 1
-HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO() {
+HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
-    local -i l_command=0 l_index=0 jfirst_N69092=0
+    local -i l_command=0 l_index=0 jfirst_N69178=0
     (( l_command = p_command ))
     (( l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)) ))
-    (( jfirst_N69092 = 1 ))
+    (( jfirst_N69178 = 1 ))
     while true; do
-        if (( (!jfirst_N69092) )); then
+        if (( (!jfirst_N69178) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N69092 = 0 ))
+        (( jfirst_N69178 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -84,18 +84,18 @@ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO 2 2
-HighScoreCommandsBaseFactory__m_getIndex_1__pO() {
+functions -M HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand 2 2
+HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
-    local -i l_command=0 l_index=0 jfirst_N69295=0
+    local -i l_command=0 l_index=0 jfirst_N69381=0
     (( l_command = p_command ))
     (( l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)) ))
-    (( jfirst_N69295 = 1 ))
+    (( jfirst_N69381 = 1 ))
     while true; do
-        if (( (!jfirst_N69295) )); then
+        if (( (!jfirst_N69381) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N69295 = 0 ))
+        (( jfirst_N69381 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -112,7 +112,7 @@ HighScoreCommandsBaseFactory__m_getIndex_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HighScoreCommandsBaseFactory__m_getIndex_1__pO 2 2
+functions -M HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_1b097334114c46bf=(78 111 32 83 117 99 104 32 67 111 109 109 97 110 100)
 

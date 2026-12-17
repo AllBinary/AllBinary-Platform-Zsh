@@ -44,11 +44,11 @@ BooleanFileVisitor__init_1() {
         (( 0 )); return
     fi
     (( BooleanFileVisitor__initFields(this) ))
-    (( jm_setFilterStringBasicArrayList_1__hO(this, l_filterStringBasicArrayList) ))
+    (( jm_setFilterStringBasicArrayList_1__hO__xBasicArrayList(this, l_filterStringBasicArrayList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit(jls_85665084e6b2facc)), jm_toString_0(jm_getFilterStringBasicArrayList_0(this))), this, jgetf_CONSTRUCTOR(BooleanFileVisitor__uget_commonStrings(this))) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_85665084e6b2facc)), jm_toString_0(jm_getFilterStringBasicArrayList_0(this))), this, jgetf_CONSTRUCTOR(BooleanFileVisitor__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -67,15 +67,15 @@ BooleanFileVisitor__new_1() {
     (( this )); return
 }
 functions -M BooleanFileVisitor__new_1 1 1
-BooleanFileVisitor__m_visit_1__pO() {
+BooleanFileVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( jm_visit_1__hO(this, l_anyType) )); return
+    (( jm_visit_1__hO__xAbFile(this, l_anyType) )); return
     (( 0 )); return
 }
-functions -M BooleanFileVisitor__m_visit_1__pO 2 2
-BooleanFileVisitor__m_visit_1__pO() {
+functions -M BooleanFileVisitor__m_visit_1__pO__xAny 2 2
+BooleanFileVisitor__m_visit_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0 l_list=0 l_size=0 l_nextFileFilterString=0 l_index=0 jfirst_N68408=0
     (( l_file = p_file ))
@@ -102,7 +102,7 @@ BooleanFileVisitor__m_visit_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_booleanValue_0(jm_visit_2__hOS(this, l_file, l_nextFileFilterString))) )); then
+        if (( jt(jm_booleanValue_0(jm_visit_2__hOS__xAbFile_String(this, l_file, l_nextFileFilterString))) )); then
             (( 1 )); return
         fi
     done
@@ -112,22 +112,22 @@ BooleanFileVisitor__m_visit_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M BooleanFileVisitor__m_visit_1__pO 2 2
+functions -M BooleanFileVisitor__m_visit_1__pO__xAbFile 2 2
 BooleanFileVisitor__m_getFilterStringBasicArrayList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BooleanFileVisitor__uget_filterStringBasicArrayList(this) )); return
     (( 0 )); return
 }
 functions -M BooleanFileVisitor__m_getFilterStringBasicArrayList_0 1 1
-BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO() {
+BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_filterStringBasicArrayList=${2/#$jMIN/$jMINX}
     local -i l_filterStringBasicArrayList=0
     (( l_filterStringBasicArrayList = p_filterStringBasicArrayList ))
     (( BooleanFileVisitor__uset_filterStringBasicArrayList(this, l_filterStringBasicArrayList) ))
     (( 0 )); return
 }
-functions -M BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO 2 2
-BooleanFileVisitor__m_visit_2__pOS() {
+functions -M BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList 2 2
+BooleanFileVisitor__m_visit_2__pOS__xAbFile_String() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_fileNameString=${3/#$jMIN/$jMINX}
     local -i l_file=0 l_fileNameString=0
     (( l_file = p_file ))
@@ -135,7 +135,7 @@ BooleanFileVisitor__m_visit_2__pOS() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M BooleanFileVisitor__m_visit_2__pOS 3 3
+functions -M BooleanFileVisitor__m_visit_2__pOS__xAbFile_String 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_85665084e6b2facc=(70 105 108 116 101 114 32 66 97 115 105 99 65 114 114 97 121 76 105 115 116 58 32)
 

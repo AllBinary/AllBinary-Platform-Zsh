@@ -56,7 +56,7 @@ PGUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M PGUtil__s_getInstance_0 0 0
-PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI() {
+PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_x0=${2/#$jMIN/$jMINX} p_y0=${3/#$jMIN/$jMINX} p_x1=${4/#$jMIN/$jMINX} p_y1=${5/#$jMIN/$jMINX} p_x2=${6/#$jMIN/$jMINX} p_y2=${7/#$jMIN/$jMINX} p_x3=${8/#$jMIN/$jMINX} p_y3=${9/#$jMIN/$jMINX} p_outX=${10/#$jMIN/$jMINX} p_outY=${11/#$jMIN/$jMINX} p_count=${12/#$jMIN/$jMINX} p_maxPoints=${13/#$jMIN/$jMINX}
     local -i l_x0=0 l_y0=0 l_x1=0 l_y1=0 l_x2=0 l_y2=0 l_x3=0 l_y3=0 l_outX=0 l_outY=0 l_count=0 l_maxPoints=0 l_fixedPoint=0 l_steps=0 l_i=0 jfirst_N65848=0 l_t=0 l_mt=0 l_mt3=0 l_mt2t3=0 l_mtt23=0 l_t3=0 l_x=0 l_y=0
     (( l_x0 = p_x0 ))
@@ -135,5 +135,5 @@ PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI() {
     fi
     (( 0 )); return
 }
-functions -M PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI 13 13
+functions -M PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int 13 13
 

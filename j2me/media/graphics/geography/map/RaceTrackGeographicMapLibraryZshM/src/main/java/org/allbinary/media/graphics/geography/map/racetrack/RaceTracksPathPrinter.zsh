@@ -50,7 +50,7 @@ RaceTracksPathPrinter__new_0() {
     (( this )); return
 }
 functions -M RaceTracksPathPrinter__new_0 0 0
-RaceTracksPathPrinter__m_printPath_1__pO() {
+RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0 l_size=0 l_index=0 jfirst_N67053=0 l_anyType=0
     (( l_list = p_list ))
@@ -72,7 +72,7 @@ RaceTracksPathPrinter__m_printPath_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5d05dcd03e4c3565))), jm_toString_0(l_anyType)), jr_str(jr_lit(jls_f1e38229d4a6ebbb)))), this, jr_str(jr_lit(jls_8f0f04e6cb3ba745))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5d05dcd03e4c3565))), jm_toString_0(l_anyType)), jr_str(jr_lit(jls_f1e38229d4a6ebbb)))), this, jr_str(jr_lit(jls_8f0f04e6cb3ba745))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -82,8 +82,8 @@ RaceTracksPathPrinter__m_printPath_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M RaceTracksPathPrinter__m_printPath_1__pO 2 2
-RaceTracksPathPrinter__m_printPaths_1__pO() {
+functions -M RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList 2 2
+RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0 l_size=0 l_index=0 jfirst_N67383=0
     (( l_list = p_list ))
@@ -105,7 +105,7 @@ RaceTracksPathPrinter__m_printPaths_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index)) ))
+        (( jm_printPath_1__hO__xBasicArrayList(this, jm_get_1__hI(l_list, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -115,7 +115,7 @@ RaceTracksPathPrinter__m_printPaths_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M RaceTracksPathPrinter__m_printPaths_1__pO 2 2
+functions -M RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_5d05dcd03e4c3565=(112 97 116 104 76 105 115 116 46 97 100 100 40 99 101 108 108 80 111 115 105 116 105 111 110 70 97 99 116 111 114 121 46 103 101 116 73 110 115 116 97 110 99 101)
 typeset -ga jls_f1e38229d4a6ebbb=(41 59)

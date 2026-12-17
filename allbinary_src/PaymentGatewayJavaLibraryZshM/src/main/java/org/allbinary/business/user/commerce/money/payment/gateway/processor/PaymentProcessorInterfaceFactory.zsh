@@ -76,12 +76,12 @@ PaymentProcessorInterfaceFactory__new_0() {
     (( this )); return
 }
 functions -M PaymentProcessorInterfaceFactory__new_0 0 0
-PaymentProcessorInterfaceFactory__m_getInstance_1__pO() {
+PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX}
     local -i l_transformInfoInterface=0 l_paymentTransactionInterface=0 l_gatewayName=0 l_paymentType=0 l_paymentProcessorInterfaceFactoryInterface=0 l_e=0 l_commonStrings=0
     (( l_transformInfoInterface = p_transformInfoInterface ))
     while true; do
-        (( l_paymentTransactionInterface = jm_getInstance_1__hO(PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface) ))
+        (( l_paymentTransactionInterface = jm_getInstance_1__hO__xTransformInfoInterface(PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -98,7 +98,7 @@ PaymentProcessorInterfaceFactory__m_getInstance_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_getInstance_2__hOO(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface) )); return
+            (( jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface) )); return
         fi
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_dd075ff39573b8bb)))) ))
         if (( (jexc != 0) )); then
@@ -114,7 +114,7 @@ PaymentProcessorInterfaceFactory__m_getInstance_1__pO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(PaymentProcessorInterfaceFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(PaymentProcessorInterfaceFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -129,7 +129,7 @@ PaymentProcessorInterfaceFactory__m_getInstance_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PaymentProcessorInterfaceFactory__m_getInstance_1__pO 2 2
+functions -M PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_dd075ff39573b8bb=(69 114 114 111 114 32 71 101 116 116 105 110 103 32 80 97 121 109 101 110 116 80 114 111 99 101 115 115 111 114 73 110 116 101 114 102 97 99 101)
 

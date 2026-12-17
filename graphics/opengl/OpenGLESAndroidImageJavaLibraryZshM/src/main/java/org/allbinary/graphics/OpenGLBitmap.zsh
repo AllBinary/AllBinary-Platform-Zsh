@@ -42,7 +42,7 @@ OpenGLBitmap__new_1() {
     (( this )); return
 }
 functions -M OpenGLBitmap__new_1 1 1
-OpenGLBitmap__m_getPixels_7__pAIIIIII() {
+OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_pixels=${2/#$jMIN/$jMINX} p_offset=${3/#$jMIN/$jMINX} p_stride=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX} p_width=${7/#$jMIN/$jMINX} p_height=${8/#$jMIN/$jMINX}
     local -i l_pixels=0 l_offset=0 l_stride=0 l_x=0 l_y=0 l_width=0 l_height=0
     (( l_pixels = p_pixels ))
@@ -52,14 +52,14 @@ OpenGLBitmap__m_getPixels_7__pAIIIIII() {
     (( l_y = p_y ))
     (( l_width = p_width ))
     (( l_height = p_height ))
-    (( jm_getPixels_7__hAIIIIII(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height) ))
+    (( jm_getPixels_7__hAIIIIII__xintA_int_int_int_int_int_int(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M OpenGLBitmap__m_getPixels_7__pAIIIIII 8 8
-OpenGLBitmap__m_setPixels_7__pAIIIIII() {
+functions -M OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int 8 8
+OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_pixels=${2/#$jMIN/$jMINX} p_offset=${3/#$jMIN/$jMINX} p_stride=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX} p_width=${7/#$jMIN/$jMINX} p_height=${8/#$jMIN/$jMINX}
     local -i l_pixels=0 l_offset=0 l_stride=0 l_x=0 l_y=0 l_width=0 l_height=0
     (( l_pixels = p_pixels ))
@@ -69,13 +69,13 @@ OpenGLBitmap__m_setPixels_7__pAIIIIII() {
     (( l_y = p_y ))
     (( l_width = p_width ))
     (( l_height = p_height ))
-    (( jm_setPixels_7__hAIIIIII(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height) ))
+    (( jm_setPixels_7__hAIIIIII__xintA_int_int_int_int_int_int(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M OpenGLBitmap__m_setPixels_7__pAIIIIII 8 8
+functions -M OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int 8 8
 OpenGLBitmap__m_getWidth_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_getWidth_0(OpenGLBitmap__uget_bitmap(this)) )); return

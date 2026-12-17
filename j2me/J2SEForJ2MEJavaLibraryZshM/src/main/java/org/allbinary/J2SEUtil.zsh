@@ -70,7 +70,7 @@ J2SEUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M J2SEUtil__s_getInstance_0 0 0
-J2SEUtil__m_getHashMapAsArray_1__pO() {
+J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_objectArray=0
     (( l_hashMap = p_hashMap ))
@@ -81,8 +81,8 @@ J2SEUtil__m_getHashMapAsArray_1__pO() {
     (( l_objectArray )); return
     (( 0 )); return
 }
-functions -M J2SEUtil__m_getHashMapAsArray_1__pO 2 2
-J2SEUtil__m_getMapAsArray_1__pO() {
+functions -M J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap 2 2
+J2SEUtil__m_getMapAsArray_1__pO__xMap() {
     local -i this=${1/#$jMIN/$jMINX} p_map=${2/#$jMIN/$jMINX}
     local -i l_map=0 l_objectArray=0
     (( l_map = p_map ))
@@ -93,8 +93,8 @@ J2SEUtil__m_getMapAsArray_1__pO() {
     (( l_objectArray )); return
     (( 0 )); return
 }
-functions -M J2SEUtil__m_getMapAsArray_1__pO 2 2
-J2SEUtil__m_getSetAsArray_1__pO() {
+functions -M J2SEUtil__m_getMapAsArray_1__pO__xMap 2 2
+J2SEUtil__m_getSetAsArray_1__pO__xSet() {
     local -i this=${1/#$jMIN/$jMINX} p_set=${2/#$jMIN/$jMINX}
     local -i l_set=0 l_objectArray=0
     (( l_set = p_set ))
@@ -105,5 +105,5 @@ J2SEUtil__m_getSetAsArray_1__pO() {
     (( l_objectArray )); return
     (( 0 )); return
 }
-functions -M J2SEUtil__m_getSetAsArray_1__pO 2 2
+functions -M J2SEUtil__m_getSetAsArray_1__pO__xSet 2 2
 

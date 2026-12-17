@@ -63,9 +63,9 @@ BasketView__new_1() {
     (( this )); return
 }
 functions -M BasketView__new_1 1 1
-BasketView__m_toXmlNode_1__pO() {
+BasketView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_inventoryEntity=0 l_basketInterface=0 l_basketNode=0 l_itemsAndNumberInBasket=0 l_numberOfResults=0 l_items=0 l_productArray=0 l_size=0 l_index=0 jfirst_N75319=0 l_product=0 l_itemInterface=0 l_basicItemView=0 l_node=0 l_numberInBasket=0 l_itemPrice=0 l_itemTotal=0 l_totalNumberNode=0 l_totalNumberTextNode=0 l_totalWeightNode=0 l_totalWeightTextNode=0 l_subTotalNode=0 l_subTotalTextNode=0 l_e=0
+    local -i l_document=0 l_inventoryEntity=0 l_basketInterface=0 l_basketNode=0 l_itemsAndNumberInBasket=0 l_numberOfResults=0 l_items=0 l_productArray=0 l_size=0 l_index=0 jfirst_N76447=0 l_product=0 l_itemInterface=0 l_basicItemView=0 l_node=0 l_numberInBasket=0 l_itemPrice=0 l_itemTotal=0 l_totalNumberNode=0 l_totalNumberTextNode=0 l_totalWeightNode=0 l_totalWeightTextNode=0 l_subTotalNode=0 l_subTotalTextNode=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_inventoryEntity = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()) ))
@@ -95,12 +95,12 @@ BasketView__m_toXmlNode_1__pO() {
         fi
         (( l_size = jr_alen(l_productArray) ))
         (( l_index = 0 ))
-        (( jfirst_N75319 = 1 ))
+        (( jfirst_N76447 = 1 ))
         while true; do
-            if (( (!jfirst_N75319) )); then
+            if (( (!jfirst_N76447) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N75319 = 0 ))
+            (( jfirst_N76447 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -117,7 +117,7 @@ BasketView__m_toXmlNode_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_node = jm_toXmlNode_1__hO(l_basicItemView, l_document) ))
+                (( l_node = jm_toXmlNode_1__hO__xDocument(l_basicItemView, l_document) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -125,7 +125,7 @@ BasketView__m_toXmlNode_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket)) ))
+                (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -141,16 +141,16 @@ BasketView__m_toXmlNode_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal))) ))
+                (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendChild_1__hO(l_basketNode, l_node) ))
+                (( jm_appendChild_1__hO__xNode(l_basketNode, l_node) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             else
-                (( jm_putF_3__hSOS(BasketView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_bae682d2d12200ae)), l_product), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
+                (( jm_putF_3__hSOS__xString_0_String(BasketView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_bae682d2d12200ae)), l_product), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -168,7 +168,7 @@ BasketView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_totalNumberNode, l_totalNumberTextNode) ))
+        (( jm_appendChild_1__hO__xNode(l_totalNumberNode, l_totalNumberTextNode) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -180,7 +180,7 @@ BasketView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_totalWeightNode, l_totalWeightTextNode) ))
+        (( jm_appendChild_1__hO__xNode(l_totalWeightNode, l_totalWeightTextNode) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -192,19 +192,19 @@ BasketView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_subTotalNode, l_subTotalTextNode) ))
+        (( jm_appendChild_1__hO__xNode(l_subTotalNode, l_subTotalTextNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_basketNode, l_totalNumberNode) ))
+        (( jm_appendChild_1__hO__xNode(l_basketNode, l_totalNumberNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_basketNode, l_totalWeightNode) ))
+        (( jm_appendChild_1__hO__xNode(l_basketNode, l_totalWeightNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_basketNode, l_subTotalNode) ))
+        (( jm_appendChild_1__hO__xNode(l_basketNode, l_subTotalNode) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -215,7 +215,7 @@ BasketView__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasketView__uget_logUtil(this), jgetf_FAILURE(BasketView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasketView__uget_logUtil(this), jgetf_FAILURE(BasketView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -230,10 +230,10 @@ BasketView__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasketView__m_toXmlNode_1__pO 2 2
+functions -M BasketView__m_toXmlNode_1__pO__xDocument 2 2
 BasketView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addDomNodeInterface_1__hO(this, this) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -255,7 +255,7 @@ BasketView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasketView__uget_logUtil(this), jgetf_EXCEPTION(BasketView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasketView__uget_logUtil(this), jgetf_EXCEPTION(BasketView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

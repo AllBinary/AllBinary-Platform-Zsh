@@ -57,7 +57,7 @@ CommandCurrentSelectionForm__init_6() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addAll_1__hA(this, l_items) ))
+    (( jm_addAll_1__hA__xABCustomItemA(this, l_items) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,32 +76,32 @@ CommandCurrentSelectionForm__new_6() {
     (( this )); return
 }
 functions -M CommandCurrentSelectionForm__new_6 6 6
-CommandCurrentSelectionForm__m_updateMeasurement_1__pO() {
+CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_updateAll_2__hOU(this, l_graphics, jm_getAllitems_0(this)) ))
+    (( jm_updateAll_2__hOU__xGraphics_0(this, l_graphics, jm_getAllitems_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this, l_graphics) ))
+    (( ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CommandCurrentSelectionForm__m_updateMeasurement_1__pO 2 2
+functions -M CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics 2 2
 CommandCurrentSelectionForm__m_initAnimations_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_nullAnimation=0 l_index=0 jfirst_N75324=0 jfirst_N75438=0
+    local -i l_nullAnimation=0 l_index=0 jfirst_N75437=0 jfirst_N75551=0
     (( l_nullAnimation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this)) ))
-    (( jfirst_N75324 = 1 ))
+    (( jfirst_N75437 = 1 ))
     while true; do
-        (( jfirst_N75324 = 0 ))
+        (( jfirst_N75437 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
@@ -114,9 +114,9 @@ CommandCurrentSelectionForm__m_initAnimations_0() {
         (( 0 )); return
     fi
     (( l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this)) ))
-    (( jfirst_N75438 = 1 ))
+    (( jfirst_N75551 = 1 ))
     while true; do
-        (( jfirst_N75438 = 0 ))
+        (( jfirst_N75551 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
@@ -131,18 +131,18 @@ CommandCurrentSelectionForm__m_initAnimations_0() {
     (( 0 )); return
 }
 functions -M CommandCurrentSelectionForm__m_initAnimations_0 1 1
-CommandCurrentSelectionForm__m_addAll_1__pA() {
+CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA() {
     local -i this=${1/#$jMIN/$jMINX} p_items=${2/#$jMIN/$jMINX}
-    local -i l_items=0 l_index=0 jfirst_N75577=0
+    local -i l_items=0 l_index=0 jfirst_N75690=0
     (( l_items = p_items ))
     (( l_index = jr_alen(l_items) ))
-    (( jfirst_N75577 = 1 ))
+    (( jfirst_N75690 = 1 ))
     while true; do
-        (( jfirst_N75577 = 0 ))
+        (( jfirst_N75690 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( jm_addAt_2__hIO(this, l_index, jr_aget(l_items, l_index)) ))
+        (( jm_addAt_2__hIO__xint_0(this, l_index, jr_aget(l_items, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -152,8 +152,8 @@ CommandCurrentSelectionForm__m_addAll_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M CommandCurrentSelectionForm__m_addAll_1__pA 2 2
-CommandCurrentSelectionForm__m_addAt_2__pIO() {
+functions -M CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA 2 2
+CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX}
     local -i l_index=0 l_item=0 l_basicColorFactory=0 l_buttonColor=0 l_selectedButtonColor=0 l_width=0 l_height=0 l_adjustedBorder=0 l_offset=0 l_rectWidth=0 l_rectHeight=0
     (( l_index = p_index ))
@@ -201,24 +201,24 @@ CommandCurrentSelectionForm__m_addAt_2__pIO() {
     fi
     (( 0 )); return
 }
-functions -M CommandCurrentSelectionForm__m_addAt_2__pIO 3 3
-CommandCurrentSelectionForm__m_updateAll_2__pOA() {
+functions -M CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem 3 3
+CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_items=${3/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_items=0 l_index=0 jfirst_N76762=0
+    local -i l_graphics=0 l_items=0 l_index=0 jfirst_N76875=0
     (( l_graphics = p_graphics ))
     (( l_items = p_items ))
     (( l_index = jr_alen(l_items) ))
-    (( jfirst_N76762 = 1 ))
+    (( jfirst_N76875 = 1 ))
     while true; do
-        (( jfirst_N76762 = 0 ))
+        (( jfirst_N76875 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
-        (( jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics) ))
+        (( jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_updateAt_2__hIO(this, l_index, jr_aget(l_items, l_index)) ))
+        (( jm_updateAt_2__hIO__xint_0(this, l_index, jr_aget(l_items, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -228,8 +228,8 @@ CommandCurrentSelectionForm__m_updateAll_2__pOA() {
     fi
     (( 0 )); return
 }
-functions -M CommandCurrentSelectionForm__m_updateAll_2__pOA 3 3
-CommandCurrentSelectionForm__m_updateAt_2__pIO() {
+functions -M CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA 3 3
+CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX}
     local -i l_index=0 l_item=0 l_basicColorFactory=0 l_buttonColor=0 l_selectedButtonColor=0 l_width=0 l_height=0 l_adjustedBorder=0 l_offset=0 l_rectWidth=0 l_rectHeight=0 l_rectangleAdjustedAnimation=0
     (( l_index = p_index ))
@@ -273,7 +273,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor) ))
+        (( jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -298,7 +298,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor) ))
+        (( jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -325,7 +325,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor) ))
+        (( jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -350,14 +350,14 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor) ))
+        (( jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M CommandCurrentSelectionForm__m_updateAt_2__pIO 3 3
+functions -M CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem 3 3
 CommandCurrentSelectionForm__m_getSelectedCommand_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_index=0 l_commandTextItem=0
@@ -373,22 +373,22 @@ CommandCurrentSelectionForm__m_getSelectedCommand_0() {
     (( 0 )); return
 }
 functions -M CommandCurrentSelectionForm__m_getSelectedCommand_0 1 1
-CommandCurrentSelectionForm__m_append_1__pO() {
+CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem() {
     local -i this=${1/#$jMIN/$jMINX} p_item=${2/#$jMIN/$jMINX}
     local -i l_item=0 l_result=0
     (( l_item = p_item ))
-    (( l_result = ScrollCurrentSelectionForm__m_append_1__hO(this, l_item) ))
+    (( l_result = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addAt_2__hIO(this, l_result, l_item) ))
+    (( jm_addAt_2__hIO__xint_ABCustomItem(this, l_result, l_item) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_result )); return
     (( 0 )); return
 }
-functions -M CommandCurrentSelectionForm__m_append_1__pO 2 2
+functions -M CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem 2 2
 CommandCurrentSelectionForm__m_delete_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_itemNum=${2/#$jMIN/$jMINX}
     local -i l_itemNum=0
@@ -413,46 +413,46 @@ CommandCurrentSelectionForm__m_deleteAll_0() {
     (( 0 )); return
 }
 functions -M CommandCurrentSelectionForm__m_deleteAll_0 1 1
-CommandCurrentSelectionForm__m_insert_2__pIO() {
+CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem() {
     local -i this=${1/#$jMIN/$jMINX} p_itemNum=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX}
     local -i l_itemNum=0 l_item=0
     (( l_itemNum = p_itemNum ))
     (( l_item = p_item ))
-    (( ScrollCurrentSelectionForm__m_insert_2__hIO(this, l_itemNum, l_item) ))
+    (( ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CommandCurrentSelectionForm__m_insert_2__pIO 3 3
-CommandCurrentSelectionForm__m_set_2__pIO() {
+functions -M CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem 3 3
+CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem() {
     local -i this=${1/#$jMIN/$jMINX} p_itemNum=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX}
     local -i l_itemNum=0 l_item=0
     (( l_itemNum = p_itemNum ))
     (( l_item = p_item ))
-    (( ScrollCurrentSelectionForm__m_set_2__hIO(this, l_itemNum, l_item) ))
+    (( ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CommandCurrentSelectionForm__m_set_2__pIO 3 3
-CommandCurrentSelectionForm__m_paint_1__pO() {
+functions -M CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem 3 3
+CommandCurrentSelectionForm__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ScrollCurrentSelectionForm__m_paint_1__hO(this, l_graphics) ))
+    (( ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CommandCurrentSelectionForm__m_paint_1__pO 2 2
-CommandCurrentSelectionForm__m_paintItem_5__pOIOII() {
+functions -M CommandCurrentSelectionForm__m_paint_1__pO__xGraphics 2 2
+CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX} p_item=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX}
     local -i l_graphics=0 l_index=0 l_item=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -460,15 +460,15 @@ CommandCurrentSelectionForm__m_paintItem_5__pOIOII() {
     (( l_item = p_item ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y) )); return
+    (( ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y) )); return
     (( 0 )); return
 }
-functions -M CommandCurrentSelectionForm__m_paintItem_5__pOIOII 6 6
-CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII() {
+functions -M CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6 6
+CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX} p_item=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX}
     local -i l_graphics=0 l_index=0 l_item=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -476,12 +476,12 @@ CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII() {
     (( l_item = p_item ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y) )); return
+    (( ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y) )); return
     (( 0 )); return
 }
-functions -M CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII 6 6
+functions -M CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int 6 6
 

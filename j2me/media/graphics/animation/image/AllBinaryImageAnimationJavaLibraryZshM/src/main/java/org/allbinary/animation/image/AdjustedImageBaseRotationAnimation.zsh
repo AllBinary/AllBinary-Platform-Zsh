@@ -74,17 +74,17 @@ AdjustedImageBaseRotationAnimation__m_init_2__pII() {
     (( 0 )); return
 }
 functions -M AdjustedImageBaseRotationAnimation__m_init_2__pII 3 3
-AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII() {
+AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( ImageBaseRotationAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedImageBaseRotationAnimation__uget_dx(this))), ji((l_y + AdjustedImageBaseRotationAnimation__uget_dy(this)))) ))
+    (( ImageBaseRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AdjustedImageBaseRotationAnimation__uget_dx(this))), ji((l_y + AdjustedImageBaseRotationAnimation__uget_dy(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII 4 4
+functions -M AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

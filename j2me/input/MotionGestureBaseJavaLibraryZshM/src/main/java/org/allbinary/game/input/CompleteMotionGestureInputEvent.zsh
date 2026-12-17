@@ -58,7 +58,7 @@ CompleteMotionGestureInputEvent__init_2() {
         (( 0 )); return
     fi
     while true; do
-        (( jm_setMotionGestureInput_1__hO(this, l_motionGestureInput) ))
+        (( jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -71,7 +71,7 @@ CompleteMotionGestureInputEvent__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(CompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_30b10470b229940f)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(CompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_30b10470b229940f)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -108,14 +108,14 @@ CompleteMotionGestureInputEvent__m_getName_0() {
     (( 0 )); return
 }
 functions -M CompleteMotionGestureInputEvent__m_getName_0 1 1
-CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO() {
+CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGestureInput=${2/#$jMIN/$jMINX}
     local -i l_motionGestureInput=0
     (( l_motionGestureInput = p_motionGestureInput ))
     (( CompleteMotionGestureInputEvent__uset_motionGestureInput(this, l_motionGestureInput) ))
     (( 0 )); return
 }
-functions -M CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO 2 2
+functions -M CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput 2 2
 CompleteMotionGestureInputEvent__m_getMotionGestureInput_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CompleteMotionGestureInputEvent__uget_motionGestureInput(this) )); return

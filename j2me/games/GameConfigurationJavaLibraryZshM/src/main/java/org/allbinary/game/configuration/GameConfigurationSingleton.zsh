@@ -94,17 +94,17 @@ GameConfigurationSingleton__m_getOptionsBasicArrayList_0() {
     (( 0 )); return
 }
 functions -M GameConfigurationSingleton__m_getOptionsBasicArrayList_0 1 1
-GameConfigurationSingleton__m_add_1__pO() {
+GameConfigurationSingleton__m_add_1__pO__xGameConfiguration() {
     local -i this=${1/#$jMIN/$jMINX} p_gameConfiguration=${2/#$jMIN/$jMINX}
     local -i l_gameConfiguration=0
     (( l_gameConfiguration = p_gameConfiguration ))
-    (( jm_add_1__hO(GameConfigurationSingleton__uget_list(this), l_gameConfiguration) ))
+    (( jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this), l_gameConfiguration) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameConfigurationSingleton__m_add_1__pO 2 2
+functions -M GameConfigurationSingleton__m_add_1__pO__xGameConfiguration 2 2
 GameConfigurationSingleton__m_getHashtable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GameConfigurationSingleton__uget_hashtable(this) )); return

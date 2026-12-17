@@ -56,27 +56,27 @@ BaseDropCellPositionGenerator__m_getName_0() {
     (( 0 )); return
 }
 functions -M BaseDropCellPositionGenerator__m_getName_0 1 1
-BaseDropCellPositionGenerator__m_update_2__pOO() {
+BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX} p_geographicMapInterface=${3/#$jMIN/$jMINX}
     local -i l_allBinaryGameLayerManager=0 l_geographicMapInterface=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
     (( l_geographicMapInterface = p_geographicMapInterface ))
     (( 0 )); return
 }
-functions -M BaseDropCellPositionGenerator__m_update_2__pOO 3 3
-BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO() {
+functions -M BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3 3
+BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
     (( 1 )); return
     (( 0 )); return
 }
-functions -M BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO 2 2
-BaseDropCellPositionGenerator__m_processTick_1__pO() {
+functions -M BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition 2 2
+BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( 0 )); return
 }
-functions -M BaseDropCellPositionGenerator__m_processTick_1__pO 2 2
+functions -M BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager 2 2
 

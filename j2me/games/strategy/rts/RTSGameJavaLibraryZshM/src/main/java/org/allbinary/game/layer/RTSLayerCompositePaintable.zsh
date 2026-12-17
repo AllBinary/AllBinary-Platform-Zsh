@@ -72,7 +72,7 @@ RTSLayerCompositePaintable__new_1() {
     (( this )); return
 }
 functions -M RTSLayerCompositePaintable__new_1 1 1
-RTSLayerCompositePaintable__m_update_1__pO() {
+RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
@@ -100,22 +100,22 @@ RTSLayerCompositePaintable__m_update_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M RTSLayerCompositePaintable__m_update_1__pO 2 2
-RTSLayerCompositePaintable__m_paint_1__pO() {
+functions -M RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer 2 2
+RTSLayerCompositePaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_drawString_4__hOIII(l_graphics, jm_getDownGradeCost_0(this), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY1(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), 0) ))
+    (( jm_drawString_4__hOIII__x0_int_int_int(l_graphics, jm_getDownGradeCost_0(this), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY1(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hOIII(l_graphics, jm_getUpgradeCost_0(this), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), 0) ))
+    (( jm_drawString_4__hOIII__x0_int_int_int(l_graphics, jm_getUpgradeCost_0(this), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this)), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M RTSLayerCompositePaintable__m_paint_1__pO 2 2
+functions -M RTSLayerCompositePaintable__m_paint_1__pO__xGraphics 2 2
 RTSLayerCompositePaintable__m_setUpgradeCost_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_upgradeCost=${2/#$jMIN/$jMINX}
     local -i l_upgradeCost=0

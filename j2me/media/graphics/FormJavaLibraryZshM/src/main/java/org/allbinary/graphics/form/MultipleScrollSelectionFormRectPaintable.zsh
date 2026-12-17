@@ -56,15 +56,15 @@ MultipleScrollSelectionFormRectPaintable__new_1() {
     (( this )); return
 }
 functions -M MultipleScrollSelectionFormRectPaintable__new_1 1 1
-MultipleScrollSelectionFormRectPaintable__m_paint_1__pO() {
+MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_fillRect_1__hO(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics) ))
+    (( jm_fillRect_1__hO__xGraphics(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M MultipleScrollSelectionFormRectPaintable__m_paint_1__pO 2 2
+functions -M MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics 2 2
 

@@ -86,32 +86,32 @@ AllBinarySpriteRotationAnimation__m_previousRotation_0() {
     (( 0 )); return
 }
 functions -M AllBinarySpriteRotationAnimation__m_previousRotation_0 1 1
-AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO() {
+AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection() {
     local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX}
     local -i l_direction=0 l_angle=0
     (( l_direction = p_direction ))
-    (( l_angle = jm_getFrameAngle_1__hO(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction) ))
+    (( l_angle = jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_adjustFrameToAngle_1__hO(this, l_angle) ))
+    (( jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO 2 2
-AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO() {
+functions -M AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection 2 2
+AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
     (( l_angle = p_angle ))
-    (( jm_adjustFrameToAngle_1__hO(this, l_angle) ))
+    (( jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO 2 2
+functions -M AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle 2 2
 AllBinarySpriteRotationAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
@@ -127,7 +127,7 @@ AllBinarySpriteRotationAnimation__m_setFrame_1__pI() {
     (( 0 )); return
 }
 functions -M AllBinarySpriteRotationAnimation__m_setFrame_1__pI 2 2
-AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO() {
+AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
     (( l_angle = p_angle ))
@@ -137,7 +137,7 @@ AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO 2 2
+functions -M AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle 2 2
 AllBinarySpriteRotationAnimation__m_adjustFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0

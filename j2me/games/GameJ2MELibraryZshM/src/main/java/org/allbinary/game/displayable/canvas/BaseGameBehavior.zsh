@@ -84,7 +84,7 @@ BaseGameBehavior__m_init_0() {
     (( 0 )); return
 }
 functions -M BaseGameBehavior__m_init_0 1 1
-BaseGameBehavior__m_pause_1__pO() {
+BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0 l_features=0 l_currentDisplayableFactory=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -104,8 +104,8 @@ BaseGameBehavior__m_pause_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BaseGameBehavior__m_pause_1__pO 2 2
-BaseGameBehavior__m_unPause_1__pO() {
+functions -M BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas 2 2
+BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0 l_currentDisplayableFactory=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -118,15 +118,15 @@ BaseGameBehavior__m_unPause_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setDisplayable_1__hO(l_currentDisplayableFactory, l_allBinaryGameCanvas) ))
+        (( jm_setDisplayable_1__hO__xAllBinaryGameCanvas(l_currentDisplayableFactory, l_allBinaryGameCanvas) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M BaseGameBehavior__m_unPause_1__pO 2 2
-BaseGameBehavior__m_updateTouch_1__pO() {
+functions -M BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas 2 2
+BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -136,8 +136,8 @@ BaseGameBehavior__m_updateTouch_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BaseGameBehavior__m_updateTouch_1__pO 2 2
-BaseGameBehavior__m_updateScreenButtonPaintable_1__pO() {
+functions -M BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas 2 2
+BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -147,8 +147,8 @@ BaseGameBehavior__m_updateScreenButtonPaintable_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BaseGameBehavior__m_updateScreenButtonPaintable_1__pO 2 2
-BaseGameBehavior__m_setGameState_1__pO() {
+functions -M BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas 2 2
+BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -158,8 +158,8 @@ BaseGameBehavior__m_setGameState_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BaseGameBehavior__m_setGameState_1__pO 2 2
-BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO() {
+functions -M BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas 2 2
+BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -169,8 +169,8 @@ BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO 2 2
-BaseGameBehavior__m_updateEndGameProcessor_1__pO() {
+functions -M BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas 2 2
+BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -180,8 +180,8 @@ BaseGameBehavior__m_updateEndGameProcessor_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BaseGameBehavior__m_updateEndGameProcessor_1__pO 2 2
-BaseGameBehavior__m_buildGame_1__pO() {
+functions -M BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas 2 2
+BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -191,8 +191,8 @@ BaseGameBehavior__m_buildGame_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BaseGameBehavior__m_buildGame_1__pO 2 2
-BaseGameBehavior__m_run_1__pO() {
+functions -M BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas 2 2
+BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
@@ -202,8 +202,8 @@ BaseGameBehavior__m_run_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BaseGameBehavior__m_run_1__pO 2 2
-BaseGameBehavior__m_setHighScore_6__pOOSLZZ() {
+functions -M BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas 2 2
+BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_allBinaryGameCanvas=${3/#$jMIN/$jMINX} p_name=${4/#$jMIN/$jMINX} p_score=${5/#$jMIN/$jMINX} p_autoSubmit=${6/#$jMIN/$jMINX} p_isLast=${7/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_allBinaryGameCanvas=0 l_name=0 l_score=0 l_autoSubmit=0 l_isLast=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -212,11 +212,11 @@ BaseGameBehavior__m_setHighScore_6__pOOSLZZ() {
     (( l_score = p_score ))
     (( l_autoSubmit = p_autoSubmit ))
     (( l_isLast = p_isLast ))
-    (( jm_setHighScore2_5__hOSLZZ(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast) ))
+    (( jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BaseGameBehavior__m_setHighScore_6__pOOSLZZ 7 7
+functions -M BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean 7 7
 

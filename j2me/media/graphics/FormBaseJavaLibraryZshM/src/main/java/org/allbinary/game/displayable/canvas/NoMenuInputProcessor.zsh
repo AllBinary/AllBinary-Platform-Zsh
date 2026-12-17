@@ -71,25 +71,25 @@ NoMenuInputProcessor__new_0() {
     (( this )); return
 }
 functions -M NoMenuInputProcessor__new_0 0 0
-NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO() {
+NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO 2 2
-NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO() {
+functions -M NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2 2
+NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO 2 2
-NoMenuInputProcessor__m_onMotionGestureEvent_1__pO() {
+functions -M NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2 2
+NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGestureEvent=${2/#$jMIN/$jMINX}
     local -i l_motionGestureEvent=0
     (( l_motionGestureEvent = p_motionGestureEvent ))
     (( 0 )); return
 }
-functions -M NoMenuInputProcessor__m_onMotionGestureEvent_1__pO 2 2
+functions -M NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent 2 2
 

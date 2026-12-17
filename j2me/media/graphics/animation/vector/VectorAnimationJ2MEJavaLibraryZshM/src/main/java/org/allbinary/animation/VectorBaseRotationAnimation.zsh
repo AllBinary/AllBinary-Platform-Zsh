@@ -47,11 +47,11 @@ VectorBaseRotationAnimation__init_4() {
         (( 0 )); return
     fi
     (( VectorBaseRotationAnimation__initFields(this) ))
-    (( jm_setPoints_1__hA(this, l_currentPoints) ))
+    (( jm_setPoints_1__hA__xintAAA(this, l_currentPoints) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,26 +117,26 @@ VectorBaseRotationAnimation__m_getSize_0() {
     (( 0 )); return
 }
 functions -M VectorBaseRotationAnimation__m_getSize_0 1 1
-VectorBaseRotationAnimation__m_setSequence_1__pA() {
+VectorBaseRotationAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
     local -i l_sequence=0
     (( l_sequence = p_sequence ))
     (( 0 )); return
 }
-functions -M VectorBaseRotationAnimation__m_setSequence_1__pA 2 2
+functions -M VectorBaseRotationAnimation__m_setSequence_1__pA__xintA 2 2
 VectorBaseRotationAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PrimitiveIntUtil__s_getArrayInstance_0() )); return
     (( 0 )); return
 }
 functions -M VectorBaseRotationAnimation__m_getSequence_0 1 1
-VectorBaseRotationAnimation__m_paintXY_3__pOII() {
+VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_nextPointX=0 l_nextPointY=0 l_nextPoint=0 l_point=0 l_currentPointsFrame=0 l_size=0 l_index=0 l_e=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setBasicColorP_2__hOU(VectorBaseRotationAnimation__uget_basicSetColorUtil(this), l_graphics, VectorBaseRotationAnimation__uget_basicColor(this)) ))
+    (( jm_setBasicColorP_2__hOU__xGraphics_0(VectorBaseRotationAnimation__uget_basicSetColorUtil(this), l_graphics, VectorBaseRotationAnimation__uget_basicColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -185,7 +185,7 @@ VectorBaseRotationAnimation__m_paintXY_3__pOII() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(VectorBaseRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorBaseRotationAnimation__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1364e55f4f22e7a5)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(VectorBaseRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorBaseRotationAnimation__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1364e55f4f22e7a5)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -195,7 +195,7 @@ VectorBaseRotationAnimation__m_paintXY_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M VectorBaseRotationAnimation__m_paintXY_3__pOII 4 4
+functions -M VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 VectorBaseRotationAnimation__m_getPoints_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
@@ -204,7 +204,7 @@ VectorBaseRotationAnimation__m_getPoints_1__pI() {
     (( 0 )); return
 }
 functions -M VectorBaseRotationAnimation__m_getPoints_1__pI 2 2
-VectorBaseRotationAnimation__m_setPoints_1__pA() {
+VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA() {
     local -i this=${1/#$jMIN/$jMINX} p_currentPoints=${2/#$jMIN/$jMINX}
     local -i l_currentPoints=0
     (( l_currentPoints = p_currentPoints ))
@@ -215,24 +215,24 @@ VectorBaseRotationAnimation__m_setPoints_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M VectorBaseRotationAnimation__m_setPoints_1__pA 2 2
+functions -M VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA 2 2
 VectorBaseRotationAnimation__m_getBasicColorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RotationAnimation__m_getBasicColorP_0(this) )); return
     (( 0 )); return
 }
 functions -M VectorBaseRotationAnimation__m_getBasicColorP_0 1 1
-VectorBaseRotationAnimation__m_setBasicColorP_1__pO() {
+VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
-    (( RotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M VectorBaseRotationAnimation__m_setBasicColorP_1__pO 2 2
+functions -M VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_1364e55f4f22e7a5=(112 97 105 110 116 86 101 99 116 111 114 115)
 

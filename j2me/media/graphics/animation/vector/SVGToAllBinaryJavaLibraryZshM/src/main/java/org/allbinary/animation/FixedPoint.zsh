@@ -61,22 +61,22 @@ FixedPoint__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M FixedPoint__s_getInstance_0 0 0
-FixedPoint__m_toFixed_1__pD() {
+FixedPoint__m_toFixed_1__pD__xdouble() {
     local -i this=${1/#$jMIN/$jMINX} p_val=${2/#$jMIN/$jMINX}
     local -i l_val=0
     (( l_val = p_val ))
     (( jr_d2i((jd((jf(l_val) * jf(jd(65536.0)))))) )); return
     (( 0 )); return
 }
-functions -M FixedPoint__m_toFixed_1__pD 2 2
-FixedPoint__m_toFixed_1__pD() {
+functions -M FixedPoint__m_toFixed_1__pD__xdouble 2 2
+FixedPoint__m_toFixed_1__pD__xfloat() {
     local -i this=${1/#$jMIN/$jMINX} p_val=${2/#$jMIN/$jMINX}
     local -i l_val=0
     (( l_val = p_val ))
     (( jr_d2i((jd2f(jd((jf(l_val) * jf(jd(65536.0))))))) )); return
     (( 0 )); return
 }
-functions -M FixedPoint__m_toFixed_1__pD 2 2
+functions -M FixedPoint__m_toFixed_1__pD__xfloat 2 2
 FixedPoint__m_mul_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_a=${2/#$jMIN/$jMINX} p_b=${3/#$jMIN/$jMINX}
     local -i l_a=0 l_b=0

@@ -74,11 +74,11 @@ ImageArrayRotationAnimationPool__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ImageArrayRotationAnimationPool__s_getInstance_0 0 0
-ImageArrayRotationAnimationPool__m_remove_1__pO() {
+ImageArrayRotationAnimationPool__m_remove_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0 l_cacheableInterface=0 l_allBinaryImageRotationAnimationInfo=0 l_imageArrayRotationAnimationCacheable=0
     (( l_key = p_key ))
-    (( l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO(this, l_key) ))
+    (( l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO__xAny(this, l_key) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,5 +91,5 @@ ImageArrayRotationAnimationPool__m_remove_1__pO() {
     (( l_cacheableInterface )); return
     (( 0 )); return
 }
-functions -M ImageArrayRotationAnimationPool__m_remove_1__pO 2 2
+functions -M ImageArrayRotationAnimationPool__m_remove_1__pO__xAny 2 2
 

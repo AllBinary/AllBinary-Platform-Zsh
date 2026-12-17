@@ -93,7 +93,7 @@ UserNameOrderHistoryView__new_1() {
 functions -M UserNameOrderHistoryView__new_1 1 1
 UserNameOrderHistoryView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addDomNodeInterface_1__hO(this, this) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,7 +115,7 @@ UserNameOrderHistoryView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(UserNameOrderHistoryView__uget_logUtil(this), jgetf_EXCEPTION(UserNameOrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(UserNameOrderHistoryView__uget_logUtil(this), jgetf_EXCEPTION(UserNameOrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -131,9 +131,9 @@ UserNameOrderHistoryView__m_view_0() {
     (( 0 )); return
 }
 functions -M UserNameOrderHistoryView__m_view_0 1 1
-UserNameOrderHistoryView__m_toXmlNode_1__pO() {
+UserNameOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_orderHistoryEntity=0 l_orderReviewVector=0 l_size=0 l_index=0 jfirst_N77180=0 l_orderHistory=0 l_orderHistoryNode=0 l_orderNode=0 l_e=0
+    local -i l_document=0 l_node=0 l_orderHistoryEntity=0 l_orderReviewVector=0 l_size=0 l_index=0 jfirst_N78308=0 l_orderHistory=0 l_orderHistoryNode=0 l_orderNode=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_node = jm_createElement_1__hS(l_document, OrderData__sget_ORDERS()) ))
@@ -153,12 +153,12 @@ UserNameOrderHistoryView__m_toXmlNode_1__pO() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N77180 = 1 ))
+        (( jfirst_N78308 = 1 ))
         while true; do
-            if (( (!jfirst_N77180) )); then
+            if (( (!jfirst_N78308) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N77180 = 0 ))
+            (( jfirst_N78308 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -166,7 +166,7 @@ UserNameOrderHistoryView__m_toXmlNode_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_orderHistoryNode = jm_toXmlNode_1__hO(l_orderHistory, l_document) ))
+            (( l_orderHistoryNode = jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -174,7 +174,7 @@ UserNameOrderHistoryView__m_toXmlNode_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document)) ))
+            (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -183,32 +183,32 @@ UserNameOrderHistoryView__m_toXmlNode_1__pO() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(UserNameOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_cd2eb5d160aa33b5)), this, jr_str(jr_lit(jls_ff60c592e56c3339))) ))
+            (( jm_putF_3__hSOS__xString_0_String(UserNameOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_cd2eb5d160aa33b5)), this, jr_str(jr_lit(jls_ff60c592e56c3339))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING())) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING())) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED())) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED())) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED())) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW())) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU__xDocument_String_0(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -219,7 +219,7 @@ UserNameOrderHistoryView__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(UserNameOrderHistoryView__uget_logUtil(this), jgetf_FAILURE(UserNameOrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(UserNameOrderHistoryView__uget_logUtil(this), jgetf_FAILURE(UserNameOrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -231,11 +231,11 @@ UserNameOrderHistoryView__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M UserNameOrderHistoryView__m_toXmlNode_1__pO 2 2
+functions -M UserNameOrderHistoryView__m_toXmlNode_1__pO__xDocument 2 2
 UserNameOrderHistoryView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(UserNameOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_1eb8d5bb09e96eee)), this, jgetf_IS_VALID(UserNameOrderHistoryView__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(UserNameOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_1eb8d5bb09e96eee)), this, jgetf_IS_VALID(UserNameOrderHistoryView__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -253,14 +253,14 @@ UserNameOrderHistoryView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M UserNameOrderHistoryView__m_toValidationInfoDoc_0 1 1
-UserNameOrderHistoryView__m_toValidationInfoNode_1__pO() {
+UserNameOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M UserNameOrderHistoryView__m_toValidationInfoNode_1__pO 2 2
+functions -M UserNameOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument 2 2
 UserNameOrderHistoryView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((UserNameOrderHistoryView__uget_userName(this) == 0))) )); then

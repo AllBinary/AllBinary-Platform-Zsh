@@ -72,7 +72,7 @@ ChoiceGroupImageUtil__s_getInstance_0() {
 functions -M ChoiceGroupImageUtil__s_getInstance_0 0 0
 ChoiceGroupImageUtil__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_features=0 l_choiceGroupFactory=0 l_imageArray=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N71876=0
+    local -i l_features=0 l_choiceGroupFactory=0 l_imageArray=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N71903=0
     (( l_features = Features__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -92,12 +92,12 @@ ChoiceGroupImageUtil__m_init_0() {
         fi
         (( l_size = jr_alen(l_imageArray) ))
         (( l_index = 0 ))
-        (( jfirst_N71876 = 1 ))
+        (( jfirst_N71903 = 1 ))
         while true; do
-            if (( (!jfirst_N71876) )); then
+            if (( (!jfirst_N71903) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71876 = 0 ))
+            (( jfirst_N71903 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -109,7 +109,7 @@ ChoiceGroupImageUtil__m_init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_init_1__hA(l_choiceGroupFactory, l_imageArray) ))
+        (( jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -117,9 +117,9 @@ ChoiceGroupImageUtil__m_init_0() {
     (( 0 )); return
 }
 functions -M ChoiceGroupImageUtil__m_init_0 1 1
-ChoiceGroupImageUtil__m_update_1__pO() {
+ChoiceGroupImageUtil__m_update_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_features=0 l_choiceGroupFactory=0 l_imageArray=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N72379=0
+    local -i l_gl=0 l_features=0 l_choiceGroupFactory=0 l_imageArray=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N72406=0
     (( l_gl = p_gl ))
     (( l_features = Features__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -140,16 +140,16 @@ ChoiceGroupImageUtil__m_update_1__pO() {
         fi
         (( l_size = jr_alen(l_imageArray) ))
         (( l_index = 0 ))
-        (( jfirst_N72379 = 1 ))
+        (( jfirst_N72406 = 1 ))
         while true; do
-            if (( (!jfirst_N72379) )); then
+            if (( (!jfirst_N72406) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N72379 = 0 ))
+            (( jfirst_N72406 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( jm_updateGL_2__hOO(l_preResourceImageUtil, l_gl, jr_aget(l_imageArray, l_index)) ))
+            (( jm_updateGL_2__hOO__xGL_0(l_preResourceImageUtil, l_gl, jr_aget(l_imageArray, l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -158,16 +158,16 @@ ChoiceGroupImageUtil__m_update_1__pO() {
             (( 0 )); return
         fi
     fi
-    (( jm_init_1__hA(l_choiceGroupFactory, l_imageArray) ))
+    (( jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ChoiceGroupImageUtil__m_update_1__pO 2 2
-ChoiceGroupImageUtil__m_update_1__pO() {
+functions -M ChoiceGroupImageUtil__m_update_1__pO__xGL 2 2
+ChoiceGroupImageUtil__m_update_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_features=0 l_choiceGroupFactory=0 l_imageArray=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N72885=0
+    local -i l_graphics=0 l_features=0 l_choiceGroupFactory=0 l_imageArray=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N72912=0
     (( l_graphics = p_graphics ))
     (( l_features = Features__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -188,16 +188,16 @@ ChoiceGroupImageUtil__m_update_1__pO() {
         fi
         (( l_size = jr_alen(l_imageArray) ))
         (( l_index = 0 ))
-        (( jfirst_N72885 = 1 ))
+        (( jfirst_N72912 = 1 ))
         while true; do
-            if (( (!jfirst_N72885) )); then
+            if (( (!jfirst_N72912) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N72885 = 0 ))
+            (( jfirst_N72912 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( jm_update_2__hOO(l_preResourceImageUtil, l_graphics, jr_aget(l_imageArray, l_index)) ))
+            (( jm_update_2__hOO__xGraphics_0(l_preResourceImageUtil, l_graphics, jr_aget(l_imageArray, l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -206,11 +206,11 @@ ChoiceGroupImageUtil__m_update_1__pO() {
             (( 0 )); return
         fi
     fi
-    (( jm_init_1__hA(l_choiceGroupFactory, l_imageArray) ))
+    (( jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ChoiceGroupImageUtil__m_update_1__pO 2 2
+functions -M ChoiceGroupImageUtil__m_update_1__pO__xGraphics 2 2
 

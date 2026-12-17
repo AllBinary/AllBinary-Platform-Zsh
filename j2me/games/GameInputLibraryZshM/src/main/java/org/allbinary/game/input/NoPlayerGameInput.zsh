@@ -71,18 +71,18 @@ NoPlayerGameInput__new_0() {
     (( this )); return
 }
 functions -M NoPlayerGameInput__new_0 0 0
-NoPlayerGameInput__m_onDownGameKeyEvent_1__pO() {
+NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M NoPlayerGameInput__m_onDownGameKeyEvent_1__pO 2 2
-NoPlayerGameInput__m_onUpGameKeyEvent_1__pO() {
+functions -M NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent 2 2
+NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M NoPlayerGameInput__m_onUpGameKeyEvent_1__pO 2 2
+functions -M NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent 2 2
 

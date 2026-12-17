@@ -87,7 +87,7 @@ MotionGestureEvent__init_3() {
     fi
     (( MotionGestureEvent__initFields(this) ))
     (( MotionGestureEvent__uset_id(this, l_id) ))
-    (( jm_setMotionGesture_1__hO(this, l_motionGesture) ))
+    (( jm_setMotionGesture_1__hO__xMotionGestureInput(this, l_motionGesture) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -112,42 +112,42 @@ MotionGestureEvent__m_getMotionGesture_0() {
     (( 0 )); return
 }
 functions -M MotionGestureEvent__m_getMotionGesture_0 1 1
-MotionGestureEvent__m_setMotionGesture_1__pO() {
+MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGesture=${2/#$jMIN/$jMINX}
     local -i l_motionGesture=0
     (( l_motionGesture = p_motionGesture ))
     (( MotionGestureEvent__uset_motionGesture(this, l_motionGesture) ))
     (( 0 )); return
 }
-functions -M MotionGestureEvent__m_setMotionGesture_1__pO 2 2
+functions -M MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput 2 2
 MotionGestureEvent__m_getPreviousPoint_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MotionGestureEvent__uget_previousPoint(this) )); return
     (( 0 )); return
 }
 functions -M MotionGestureEvent__m_getPreviousPoint_0 1 1
-MotionGestureEvent__m_setPreviousPoint_1__pO() {
+MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_previousPoint=${2/#$jMIN/$jMINX}
     local -i l_previousPoint=0
     (( l_previousPoint = p_previousPoint ))
     (( MotionGestureEvent__uset_previousPoint(this, l_previousPoint) ))
     (( 0 )); return
 }
-functions -M MotionGestureEvent__m_setPreviousPoint_1__pO 2 2
+functions -M MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint 2 2
 MotionGestureEvent__m_getCurrentPoint_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MotionGestureEvent__uget_currentPoint(this) )); return
     (( 0 )); return
 }
 functions -M MotionGestureEvent__m_getCurrentPoint_0 1 1
-MotionGestureEvent__m_setCurrentPoint_1__pO() {
+MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_currentPoint=${2/#$jMIN/$jMINX}
     local -i l_currentPoint=0
     (( l_currentPoint = p_currentPoint ))
     (( MotionGestureEvent__uset_currentPoint(this, l_currentPoint) ))
     (( 0 )); return
 }
-functions -M MotionGestureEvent__m_setCurrentPoint_1__pO 2 2
+functions -M MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint 2 2
 MotionGestureEvent__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0 l_stringUtil=0

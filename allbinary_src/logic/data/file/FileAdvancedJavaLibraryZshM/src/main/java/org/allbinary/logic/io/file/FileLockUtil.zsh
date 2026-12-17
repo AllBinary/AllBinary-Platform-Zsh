@@ -76,7 +76,7 @@ FileLockUtil__new_0() {
     (( this )); return
 }
 functions -M FileLockUtil__new_0 0 0
-FileLockUtil__m_getAll_2__pOZ() {
+FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_vector=${2/#$jMIN/$jMINX} p_isReturnOnFailure=${3/#$jMIN/$jMINX}
     local -i l_vector=0 l_isReturnOnFailure=0 l_fileLockVector=0 l_size=0 l_index=0 jfirst_N69532=0 l_file=0 l_fileLock=0
     (( l_vector = p_vector ))
@@ -103,21 +103,21 @@ FileLockUtil__m_getAll_2__pOZ() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_fileLock = jm_getLock_1__hO(this, l_file) ))
+        (( l_fileLock = jm_getLock_1__hO__xAbFile(this, l_file) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_fileLock != 0))) )); then
-            (( jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1575bf90e16c9d85)), jm_getAbsolutePath_0(l_file)), this, jr_str(jr_lit(jls_340440ad8a9d47a0))) ))
+            (( jm_putF_3__hSOS__xString_0_String(FileLockUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1575bf90e16c9d85)), jm_getAbsolutePath_0(l_file)), this, jr_str(jr_lit(jls_340440ad8a9d47a0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO(l_fileLockVector, l_fileLock) ))
+            (( jm_add_1__hO__xFileLock(l_fileLockVector, l_fileLock) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(l_isReturnOnFailure) )); then
-            (( jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e053e7d2a0c93c0a)), jr_strOfLong(jm_size_0(l_fileLockVector))), this, jr_str(jr_lit(jls_340440ad8a9d47a0))) ))
+            (( jm_putF_3__hSOS__xString_0_String(FileLockUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e053e7d2a0c93c0a)), jr_strOfLong(jm_size_0(l_fileLockVector))), this, jr_str(jr_lit(jls_340440ad8a9d47a0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -127,27 +127,27 @@ FileLockUtil__m_getAll_2__pOZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e053e7d2a0c93c0a)), jr_strOfLong(jm_size_0(l_fileLockVector))), this, jr_str(jr_lit(jls_340440ad8a9d47a0))) ))
+    (( jm_putF_3__hSOS__xString_0_String(FileLockUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e053e7d2a0c93c0a)), jr_strOfLong(jm_size_0(l_fileLockVector))), this, jr_str(jr_lit(jls_340440ad8a9d47a0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_fileLockVector )); return
     (( 0 )); return
 }
-functions -M FileLockUtil__m_getAll_2__pOZ 3 3
-FileLockUtil__m_getAllPossible_1__pO() {
+functions -M FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean 3 3
+FileLockUtil__m_getAllPossible_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_vector=${2/#$jMIN/$jMINX}
     local -i l_vector=0
     (( l_vector = p_vector ))
-    (( jm_getAll_2__hOZ(this, l_vector, 0) )); return
+    (( jm_getAll_2__hOZ__xBasicArrayList_boolean(this, l_vector, 0) )); return
     (( 0 )); return
 }
-functions -M FileLockUtil__m_getAllPossible_1__pO 2 2
-FileLockUtil__m_getAllOrNone_1__pO() {
+functions -M FileLockUtil__m_getAllPossible_1__pO__xBasicArrayList 2 2
+FileLockUtil__m_getAllOrNone_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_vector=${2/#$jMIN/$jMINX}
     local -i l_vector=0 l_fileLockVector=0
     (( l_vector = p_vector ))
-    (( l_fileLockVector = jm_getAll_2__hOZ(this, l_vector, 1) ))
+    (( l_fileLockVector = jm_getAll_2__hOZ__xBasicArrayList_boolean(this, l_vector, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -158,19 +158,19 @@ FileLockUtil__m_getAllOrNone_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FileLockUtil__m_getAllOrNone_1__pO 2 2
-FileLockUtil__m_getLock_1__pO() {
+functions -M FileLockUtil__m_getAllOrNone_1__pO__xBasicArrayList 2 2
+FileLockUtil__m_getLock_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0 l_e=0 jsave_N70358=0
     (( l_file = p_file ))
     while true; do
-        (( jm_getLock_1__hU(this, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ(l_file, 1)) )); return
+        (( jm_getLock_1__hU(this, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ__xAbFile_boolean(l_file, 1)) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(FileLockUtil__uget_logUtil(this), jr_str(jr_lit(jls_0093cc5a04a5236f)), this, jr_str(jr_lit(jls_e2ca4c063116f309)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(FileLockUtil__uget_logUtil(this), jr_str(jr_lit(jls_0093cc5a04a5236f)), this, jr_str(jr_lit(jls_e2ca4c063116f309)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -186,8 +186,8 @@ FileLockUtil__m_getLock_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FileLockUtil__m_getLock_1__pO 2 2
-FileLockUtil__m_getLock_1__pO() {
+functions -M FileLockUtil__m_getLock_1__pO__xAbFile 2 2
+FileLockUtil__m_getLock_1__pO__xAbFileOutputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_fileOutputStream=${2/#$jMIN/$jMINX}
     local -i l_fileOutputStream=0 l_fileLock=0 l_e=0 jsave_N70565=0
     (( l_fileOutputStream = p_fileOutputStream ))
@@ -202,7 +202,7 @@ FileLockUtil__m_getLock_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(FileLockUtil__uget_logUtil(this), jr_str(jr_lit(jls_0093cc5a04a5236f)), this, jr_str(jr_lit(jls_e2ca4c063116f309)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(FileLockUtil__uget_logUtil(this), jr_str(jr_lit(jls_0093cc5a04a5236f)), this, jr_str(jr_lit(jls_e2ca4c063116f309)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -210,11 +210,11 @@ FileLockUtil__m_getLock_1__pO() {
     fi
     (( jsave_N70565 = jexc ))
     (( jexc = 0 ))
-    (( jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_str(jr_lit(jls_5bd0ea358282ad6f)), this, jr_str(jr_lit(jls_e2ca4c063116f309))) ))
+    (( jm_putF_3__hSOS__xString_0_String(FileLockUtil__uget_logUtil(this), jr_str(jr_lit(jls_5bd0ea358282ad6f)), this, jr_str(jr_lit(jls_e2ca4c063116f309))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream) ))
+    (( jm_close_1__hO__xAbFileOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -226,8 +226,8 @@ FileLockUtil__m_getLock_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FileLockUtil__m_getLock_1__pO 2 2
-FileLockUtil__m_getLock_1__pO() {
+functions -M FileLockUtil__m_getLock_1__pO__xAbFileOutputStream 2 2
+FileLockUtil__m_getLock_1__pO__xFileChannel() {
     local -i this=${1/#$jMIN/$jMINX} p_fileChannel=${2/#$jMIN/$jMINX}
     local -i l_fileChannel=0 l_fileLock=0 l_e=0 jsave_N70872=0
     (( l_fileChannel = p_fileChannel ))
@@ -242,7 +242,7 @@ FileLockUtil__m_getLock_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(FileLockUtil__uget_logUtil(this), jr_str(jr_lit(jls_0093cc5a04a5236f)), this, jr_str(jr_lit(jls_e2ca4c063116f309)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(FileLockUtil__uget_logUtil(this), jr_str(jr_lit(jls_0093cc5a04a5236f)), this, jr_str(jr_lit(jls_e2ca4c063116f309)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -250,7 +250,7 @@ FileLockUtil__m_getLock_1__pO() {
     fi
     (( jsave_N70872 = jexc ))
     (( jexc = 0 ))
-    (( jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_str(jr_lit(jls_04986511bcaf0a48)), this, jr_str(jr_lit(jls_e2ca4c063116f309))) ))
+    (( jm_putF_3__hSOS__xString_0_String(FileLockUtil__uget_logUtil(this), jr_str(jr_lit(jls_04986511bcaf0a48)), this, jr_str(jr_lit(jls_e2ca4c063116f309))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -266,7 +266,7 @@ FileLockUtil__m_getLock_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FileLockUtil__m_getLock_1__pO 2 2
+functions -M FileLockUtil__m_getLock_1__pO__xFileChannel 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_1575bf90e16c9d85=(70 105 108 101 32 76 111 99 107 32 79 98 116 97 105 110 101 100 58 32)
 typeset -ga jls_340440ad8a9d47a0=(103 101 116 65 108 108)

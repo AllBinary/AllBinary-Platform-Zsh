@@ -62,7 +62,7 @@ ColorChooser__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ColorChooser__u_setLayout_1__hO(this, BorderLayout__new_0()) ))
+    (( ColorChooser__u_setLayout_1__hO__xBorderLayout(this, BorderLayout__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

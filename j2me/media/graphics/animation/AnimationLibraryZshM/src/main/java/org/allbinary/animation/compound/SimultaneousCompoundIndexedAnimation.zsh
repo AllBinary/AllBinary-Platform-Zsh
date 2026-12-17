@@ -132,13 +132,13 @@ SimultaneousCompoundIndexedAnimation__m_previousFrame_0() {
     (( 0 )); return
 }
 functions -M SimultaneousCompoundIndexedAnimation__m_previousFrame_0 1 1
-SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA() {
+SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
     local -i l_sequence=0
     (( l_sequence = p_sequence ))
     (( 0 )); return
 }
-functions -M SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA 2 2
+functions -M SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA 2 2
 SimultaneousCompoundIndexedAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PrimitiveIntUtil__s_getArrayInstance_0() )); return
@@ -166,7 +166,7 @@ SimultaneousCompoundIndexedAnimation__m_nextFrame_0() {
     (( 0 )); return
 }
 functions -M SimultaneousCompoundIndexedAnimation__m_nextFrame_0 1 1
-SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII() {
+SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_size=0 l_index=0 jfirst_N69127=0
     (( l_graphics = p_graphics ))
@@ -183,7 +183,7 @@ SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y) ))
+        (( jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -193,8 +193,8 @@ SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII 4 4
-SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII() {
+functions -M SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
+SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_z=0 l_size=0 l_index=0 jfirst_N69408=0
     (( l_graphics = p_graphics ))
@@ -212,7 +212,7 @@ SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z) ))
+        (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -222,19 +222,19 @@ SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII() {
     fi
     (( 0 )); return
 }
-functions -M SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII 5 5
+functions -M SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int 5 5
 SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this) )); return
     (( 0 )); return
 }
 functions -M SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0 1 1
-SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA() {
+SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterfaceArray=${2/#$jMIN/$jMINX}
     local -i l_animationInterfaceArray=0
     (( l_animationInterfaceArray = p_animationInterfaceArray ))
     (( SimultaneousCompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
     (( 0 )); return
 }
-functions -M SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA 2 2
+functions -M SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA 2 2
 

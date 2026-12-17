@@ -70,7 +70,7 @@ LocationPaintable__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M LocationPaintable__s_getInstance_0 0 0
-LocationPaintable__m_paintXY_3__pOII() {
+LocationPaintable__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -78,5 +78,5 @@ LocationPaintable__m_paintXY_3__pOII() {
     (( l_y = p_y ))
     (( 0 )); return
 }
-functions -M LocationPaintable__m_paintXY_3__pOII 4 4
+functions -M LocationPaintable__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

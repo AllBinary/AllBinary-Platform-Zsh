@@ -70,7 +70,7 @@ WorkAreaJPanel__init_4() {
             break
         fi
         (( WorkAreaJPanel__uset_name(this, l_name) ))
-        (( jm_initMyComponents_1__hO(this, l_dimension) ))
+        (( jm_initMyComponents_1__hO__xDimension(this, l_dimension) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -82,7 +82,7 @@ WorkAreaJPanel__init_4() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel) ))
+        (( jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -91,7 +91,7 @@ WorkAreaJPanel__init_4() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel) ))
+        (( jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -125,7 +125,7 @@ WorkAreaJPanel__new_4() {
 functions -M WorkAreaJPanel__new_4 4 4
 WorkAreaJPanel__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_workAreaDom=${2/#$jMIN/$jMINX} p_dimension=${3/#$jMIN/$jMINX}
-    local -i l_workAreaDom=0 l_dimension=0 l_canvasNodeList=0 l_numberOfFrames=0 l_index=0 jfirst_N75398=0 l_node=0 l_canvasJPanel=0 l_e=0
+    local -i l_workAreaDom=0 l_dimension=0 l_canvasNodeList=0 l_numberOfFrames=0 l_index=0 jfirst_N75513=0 l_node=0 l_canvasJPanel=0 l_e=0
     (( l_workAreaDom = p_workAreaDom ))
     (( l_dimension = p_dimension ))
     (( JPanel__init_0(this) ))
@@ -142,7 +142,7 @@ WorkAreaJPanel__init_2() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_initMyComponents_1__hO(this, l_dimension) ))
+        (( jm_initMyComponents_1__hO__xDimension(this, l_dimension) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -155,12 +155,12 @@ WorkAreaJPanel__init_2() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N75398 = 1 ))
+        (( jfirst_N75513 = 1 ))
         while true; do
-            if (( (!jfirst_N75398) )); then
+            if (( (!jfirst_N75513) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N75398 = 0 ))
+            (( jfirst_N75513 = 0 ))
             if (( (!jt(jb((l_index < l_numberOfFrames)))) )); then
                 break
             fi
@@ -172,7 +172,7 @@ WorkAreaJPanel__init_2() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel) ))
+            (( jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -181,7 +181,7 @@ WorkAreaJPanel__init_2() {
             break
         fi
         (( WorkAreaJPanel__uset_selectedFrame(this, 0) ))
-        (( jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this)) ))
+        (( jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -195,7 +195,7 @@ WorkAreaJPanel__init_2() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(LOGGING__s_contains_1__hU(LOGGING__sget_LOADINGERROR())) )); then
-            (( jm_put_4__hSOSU(WorkAreaJPanel__uget_logUtil(this), jr_str(jr_lit(jls_4ff7b0af4b8a2ff5)), this, jr_str(jr_lit(jls_3a45746c164a26fe)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(WorkAreaJPanel__uget_logUtil(this), jr_str(jr_lit(jls_4ff7b0af4b8a2ff5)), this, jr_str(jr_lit(jls_3a45746c164a26fe)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -223,7 +223,7 @@ WorkAreaJPanel__new_2() {
     (( this )); return
 }
 functions -M WorkAreaJPanel__new_2 2 2
-WorkAreaJPanel__m_initMyComponents_1__pO() {
+WorkAreaJPanel__m_initMyComponents_1__pO__xDimension() {
     local -i this=${1/#$jMIN/$jMINX} p_dimension=${2/#$jMIN/$jMINX}
     local -i l_dimension=0 l_gridBagLayout=0 l_gridBagConstraints=0 l_toolJPanel=0
     (( l_dimension = p_dimension ))
@@ -235,15 +235,15 @@ WorkAreaJPanel__m_initMyComponents_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSize_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_dimension) ))
+    (( jm_setSize_1__hO__xDimension(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_dimension) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), GridLayout__new_2(1, 1)) ))
+    (( jm_setLayout_1__hO__xGridLayout(WorkAreaJPanel__uget_canvasHolderJPanel(this), GridLayout__new_2(1, 1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSize_1__hO(this, l_dimension) ))
+    (( jm_setSize_1__hO__xDimension(this, l_dimension) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -259,7 +259,7 @@ WorkAreaJPanel__m_initMyComponents_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayout_1__hO(WorkAreaJPanel__uget_innerJPanel(this), l_gridBagLayout) ))
+    (( jm_setLayout_1__hO__xGridBagLayout(WorkAreaJPanel__uget_innerJPanel(this), l_gridBagLayout) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -273,11 +273,11 @@ WorkAreaJPanel__m_initMyComponents_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setConstraints_2__hOO(l_gridBagLayout, l_toolJPanel, l_gridBagConstraints) ))
+    (( jm_setConstraints_2__hOO__xToolJPanel_GridBagConstraints(l_gridBagLayout, l_toolJPanel, l_gridBagConstraints) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(WorkAreaJPanel__uget_innerJPanel(this), l_toolJPanel) ))
+    (( jm_add_1__hO__xToolJPanel(WorkAreaJPanel__uget_innerJPanel(this), l_toolJPanel) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -291,7 +291,7 @@ WorkAreaJPanel__m_initMyComponents_1__pO() {
     (( jsetf_fill(l_gridBagConstraints, GridBagConstraints__sget_BOTH()) ))
     (( jsetf_weightx(l_gridBagConstraints, 1) ))
     (( jsetf_weighty(l_gridBagConstraints, 1) ))
-    (( jm_setConstraints_2__hOO(l_gridBagLayout, WorkAreaJPanel__uget_canvasHolderJPanel(this), l_gridBagConstraints) ))
+    (( jm_setConstraints_2__hOO__x0_GridBagConstraints(l_gridBagLayout, WorkAreaJPanel__uget_canvasHolderJPanel(this), l_gridBagConstraints) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -313,7 +313,7 @@ WorkAreaJPanel__m_initMyComponents_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setConstraints_2__hOO(l_gridBagLayout, WorkAreaJPanel__uget_propertiesJPanel(this), l_gridBagConstraints) ))
+    (( jm_setConstraints_2__hOO__x0_GridBagConstraints(l_gridBagLayout, WorkAreaJPanel__uget_propertiesJPanel(this), l_gridBagConstraints) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -321,16 +321,16 @@ WorkAreaJPanel__m_initMyComponents_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( MyCanvasEventService__s_addListener_1__hO(this) ))
+    (( MyCanvasEventService__s_addListener_1__hO__xMyCanvasEventListener(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_initMyComponents_1__pO 2 2
+functions -M WorkAreaJPanel__m_initMyComponents_1__pO__xDimension 2 2
 WorkAreaJPanel__m_getCanvasHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_canvasJPanelHashMap=0 l_size=0 l_index=0 jfirst_N77447=0 l_canvasJPanel=0
+    local -i l_canvasJPanelHashMap=0 l_size=0 l_index=0 jfirst_N77562=0 l_canvasJPanel=0
     (( l_canvasJPanelHashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -340,12 +340,12 @@ WorkAreaJPanel__m_getCanvasHashMap_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N77447 = 1 ))
+    (( jfirst_N77562 = 1 ))
     while true; do
-        if (( (!jfirst_N77447) )); then
+        if (( (!jfirst_N77562) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77447 = 0 ))
+        (( jfirst_N77562 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -353,7 +353,7 @@ WorkAreaJPanel__m_getCanvasHashMap_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_2__hUO(l_canvasJPanelHashMap, jm_getTreeNode_0(l_canvasJPanel), Integer__new_1(l_index)) ))
+        (( jm_put_2__hUO__x0_Integer(l_canvasJPanelHashMap, jm_getTreeNode_0(l_canvasJPanel), Integer__new_1(l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -408,7 +408,7 @@ WorkAreaJPanel__m_disableCanvas_0() {
 functions -M WorkAreaJPanel__m_disableCanvas_0 1 1
 WorkAreaJPanel__m_enableCanvas_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this)) ))
+    (( jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -448,19 +448,19 @@ WorkAreaJPanel__m_select_0() {
 functions -M WorkAreaJPanel__m_select_0 1 1
 WorkAreaJPanel__m_changeZoom_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_factor=${2/#$jMIN/$jMINX}
-    local -i l_factor=0 l_size=0 l_index=0 jfirst_N78385=0 l_canvasJPanel=0
+    local -i l_factor=0 l_size=0 l_index=0 jfirst_N78500=0 l_canvasJPanel=0
     (( l_factor = p_factor ))
     (( l_size = jm_size_0(WorkAreaJPanel__uget_canvasJPanelList(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N78385 = 1 ))
+    (( jfirst_N78500 = 1 ))
     while true; do
-        if (( (!jfirst_N78385) )); then
+        if (( (!jfirst_N78500) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78385 = 0 ))
+        (( jfirst_N78500 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -485,12 +485,12 @@ WorkAreaJPanel__m_getCurrentFrame_0() {
     (( 0 )); return
 }
 functions -M WorkAreaJPanel__m_getCurrentFrame_0 1 1
-WorkAreaJPanel__m_initDuplicate_1__pO() {
+WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel() {
     local -i this=${1/#$jMIN/$jMINX} p_newCanvasJPanel=${2/#$jMIN/$jMINX}
     local -i l_newCanvasJPanel=0
     (( l_newCanvasJPanel = p_newCanvasJPanel ))
     if (( jt(jb((l_newCanvasJPanel != 0))) )); then
-        (( jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this), l_newCanvasJPanel) ))
+        (( jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this), l_newCanvasJPanel) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -501,8 +501,8 @@ WorkAreaJPanel__m_initDuplicate_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_initDuplicate_1__pO 2 2
-WorkAreaJPanel__m_duplicate_1__pO() {
+functions -M WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel 2 2
+WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode() {
     local -i this=${1/#$jMIN/$jMINX} p_treeNode=${2/#$jMIN/$jMINX}
     local -i l_treeNode=0 l_canvasJPanelHashMap=0 l_frameInteger=0 l_canvasJPanel=0
     (( l_treeNode = p_treeNode ))
@@ -510,8 +510,8 @@ WorkAreaJPanel__m_duplicate_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_containsKey_1__hO(l_canvasJPanelHashMap, l_treeNode)) )); then
-        (( l_frameInteger = jm_get_1__hO(l_canvasJPanelHashMap, l_treeNode) ))
+    if (( jt(jm_containsKey_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode)) )); then
+        (( l_frameInteger = jm_get_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -526,20 +526,20 @@ WorkAreaJPanel__m_duplicate_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_duplicate_1__pO 2 2
+functions -M WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode 2 2
 WorkAreaJPanel__m_autoRotate_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_increments=${2/#$jMIN/$jMINX} p_totalAngle=${3/#$jMIN/$jMINX}
-    local -i l_increments=0 l_totalAngle=0 l_incrementAngle=0 l_index=0 jfirst_N79237=0 l_canvasJPanel=0 l_newCanvasJPanel=0
+    local -i l_increments=0 l_totalAngle=0 l_incrementAngle=0 l_index=0 jfirst_N79352=0 l_canvasJPanel=0 l_newCanvasJPanel=0
     (( l_increments = p_increments ))
     (( l_totalAngle = p_totalAngle ))
     (( l_incrementAngle = (jidiv(l_totalAngle, l_increments)) ))
     (( l_index = 1 ))
-    (( jfirst_N79237 = 1 ))
+    (( jfirst_N79352 = 1 ))
     while true; do
-        if (( (!jfirst_N79237) )); then
+        if (( (!jfirst_N79352) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79237 = 0 ))
+        (( jfirst_N79352 = 0 ))
         if (( (!jt(jb((l_index < l_increments)))) )); then
             break
         fi
@@ -555,7 +555,7 @@ WorkAreaJPanel__m_autoRotate_2__pII() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_initDuplicate_1__hO(this, l_newCanvasJPanel) ))
+        (( jm_initDuplicate_1__hO__xCanvasJPanel(this, l_newCanvasJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -582,16 +582,16 @@ WorkAreaJPanel__m_explodeAll_0() {
 functions -M WorkAreaJPanel__m_explodeAll_0 1 1
 WorkAreaJPanel__m_autoExplode_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_numberOfFrames=${2/#$jMIN/$jMINX} p_explodeType=${3/#$jMIN/$jMINX}
-    local -i l_numberOfFrames=0 l_explodeType=0 l_index=0 jfirst_N79638=0 l_canvasJPanel=0 l_newCanvasJPanel=0
+    local -i l_numberOfFrames=0 l_explodeType=0 l_index=0 jfirst_N79753=0 l_canvasJPanel=0 l_newCanvasJPanel=0
     (( l_numberOfFrames = p_numberOfFrames ))
     (( l_explodeType = p_explodeType ))
     (( l_index = 1 ))
-    (( jfirst_N79638 = 1 ))
+    (( jfirst_N79753 = 1 ))
     while true; do
-        if (( (!jfirst_N79638) )); then
+        if (( (!jfirst_N79753) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79638 = 0 ))
+        (( jfirst_N79753 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfFrames)))) )); then
             break
         fi
@@ -607,7 +607,7 @@ WorkAreaJPanel__m_autoExplode_2__pII() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_initDuplicate_1__hO(this, l_newCanvasJPanel) ))
+        (( jm_initDuplicate_1__hO__xCanvasJPanel(this, l_newCanvasJPanel) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -633,7 +633,7 @@ WorkAreaJPanel__m_autoMirror_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initDuplicate_1__hO(this, l_newCanvasJPanel) ))
+    (( jm_initDuplicate_1__hO__xCanvasJPanel(this, l_newCanvasJPanel) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -654,7 +654,7 @@ WorkAreaJPanel__m_select_1__pI() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel) ))
+            (( jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -676,7 +676,7 @@ WorkAreaJPanel__m_select_1__pI() {
     (( 0 )); return
 }
 functions -M WorkAreaJPanel__m_select_1__pI 2 2
-WorkAreaJPanel__m_select_1__pO() {
+WorkAreaJPanel__m_select_1__pO__xMutableTreeNode() {
     local -i this=${1/#$jMIN/$jMINX} p_treeNode=${2/#$jMIN/$jMINX}
     local -i l_treeNode=0 l_canvasJPanelHashMap=0 l_frameInteger=0
     (( l_treeNode = p_treeNode ))
@@ -684,7 +684,7 @@ WorkAreaJPanel__m_select_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_frameInteger = jm_get_1__hO(l_canvasJPanelHashMap, l_treeNode) ))
+    (( l_frameInteger = jm_get_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -696,7 +696,7 @@ WorkAreaJPanel__m_select_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_select_1__pO 2 2
+functions -M WorkAreaJPanel__m_select_1__pO__xMutableTreeNode 2 2
 WorkAreaJPanel__s_getDocument_0() {
     (( WorkAreaJPanel__clinit() ))
     (( WorkAreaJPanel__sget_document() )); return
@@ -705,7 +705,7 @@ WorkAreaJPanel__s_getDocument_0() {
 functions -M WorkAreaJPanel__s_getDocument_0 0 0
 WorkAreaJPanel__m_toDocument_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_workAreaNode=0 l_nameNode=0 l_nameTextNode=0 l_framesNode=0 l_size=0 l_index=0 jfirst_N81123=0 l_canvasJPanel=0
+    local -i l_workAreaNode=0 l_nameNode=0 l_nameTextNode=0 l_framesNode=0 l_size=0 l_index=0 jfirst_N81238=0 l_canvasJPanel=0
     (( WorkAreaJPanel__sset_document(jm_createDocument_0(DomHelper__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -722,7 +722,7 @@ WorkAreaJPanel__m_toDocument_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_nameNode, l_nameTextNode) ))
+    (( jm_appendChild_1__hO__xNode(l_nameNode, l_nameTextNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -735,12 +735,12 @@ WorkAreaJPanel__m_toDocument_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N81123 = 1 ))
+    (( jfirst_N81238 = 1 ))
     while true; do
-        if (( (!jfirst_N81123) )); then
+        if (( (!jfirst_N81238) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N81123 = 0 ))
+        (( jfirst_N81238 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -756,15 +756,15 @@ WorkAreaJPanel__m_toDocument_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_workAreaNode, l_nameNode) ))
+    (( jm_appendChild_1__hO__xNode(l_workAreaNode, l_nameNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_workAreaNode, l_framesNode) ))
+    (( jm_appendChild_1__hO__xNode(l_workAreaNode, l_framesNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(WorkAreaJPanel__sget_document(), l_workAreaNode) ))
+    (( jm_appendChild_1__hO__xNode(WorkAreaJPanel__sget_document(), l_workAreaNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -778,11 +778,11 @@ WorkAreaJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( WorkAreaJPanel__u_setLayout_1__hO(this, GridLayout__new_2(1, 1)) ))
+    (( WorkAreaJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_2(1, 1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addKeyListener_1__hO(WorkAreaJPanel__uget_innerJPanel(this), WorkAreaJPanel_1__new_1(this)) ))
+    (( jm_addKeyListener_1__hO__xKeyAdapter(WorkAreaJPanel__uget_innerJPanel(this), WorkAreaJPanel_1__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -793,7 +793,7 @@ WorkAreaJPanel__m_initComponents_0() {
     (( 0 )); return
 }
 functions -M WorkAreaJPanel__m_initComponents_0 1 1
-WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO() {
+WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -803,8 +803,8 @@ WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO 2 2
-WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO() {
+functions -M WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent 2 2
+WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -814,8 +814,8 @@ WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO 2 2
-WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO() {
+functions -M WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent 2 2
+WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -825,33 +825,33 @@ WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO 2 2
-WorkAreaJPanel__m_keyPressed_1__pO() {
+functions -M WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent 2 2
+WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_keyEvent=${2/#$jMIN/$jMINX}
     local -i l_keyEvent=0
     (( l_keyEvent = p_keyEvent ))
-    (( jm_keyPressed_1__hO(jm_getCurrentFrame_0(this), l_keyEvent) ))
+    (( jm_keyPressed_1__hO__xAwtKeyEvent(jm_getCurrentFrame_0(this), l_keyEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_keyPressed_1__pO 2 2
-WorkAreaJPanel__m_keyReleased_1__pO() {
+functions -M WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent 2 2
+WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_keyEvent=${2/#$jMIN/$jMINX}
     local -i l_keyEvent=0
     (( l_keyEvent = p_keyEvent ))
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_keyReleased_1__pO 2 2
-WorkAreaJPanel__m_keyTyped_1__pO() {
+functions -M WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent 2 2
+WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_keyEvent=${2/#$jMIN/$jMINX}
     local -i l_keyEvent=0
     (( l_keyEvent = p_keyEvent ))
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_keyTyped_1__pO 2 2
-WorkAreaJPanel__m_delete_1__pO() {
+functions -M WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent 2 2
+WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_canvasJPanelHashMap=0 l_frameInt=0
     (( l_evt = p_evt ))
@@ -879,8 +879,8 @@ WorkAreaJPanel__m_delete_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_delete_1__pO 2 2
-WorkAreaJPanel__m_duplicate_1__pO() {
+functions -M WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent 2 2
+WorkAreaJPanel__m_duplicate_1__pO__xMyCanvasEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -890,8 +890,8 @@ WorkAreaJPanel__m_duplicate_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_duplicate_1__pO 2 2
-WorkAreaJPanel__m_select_1__pO() {
+functions -M WorkAreaJPanel__m_duplicate_1__pO__xMyCanvasEvent 2 2
+WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -905,8 +905,8 @@ WorkAreaJPanel__m_select_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_select_1__pO 2 2
-WorkAreaJPanel__m_rotate_1__pO() {
+functions -M WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent 2 2
+WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_canvasJPanelHashMap=0 l_treeNode=0 l_frameInt=0 l_canvasJPanel=0
     (( l_evt = p_evt ))
@@ -942,8 +942,8 @@ WorkAreaJPanel__m_rotate_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_rotate_1__pO 2 2
-WorkAreaJPanel__m_explode_1__pO() {
+functions -M WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent 2 2
+WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -953,8 +953,8 @@ WorkAreaJPanel__m_explode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_explode_1__pO 2 2
-WorkAreaJPanel__m_autoExplode_1__pO() {
+functions -M WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent 2 2
+WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -964,7 +964,7 @@ WorkAreaJPanel__m_autoExplode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_autoExplode_1__pO 2 2
+functions -M WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent 2 2
 WorkAreaJPanel__m_center_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_canvasJPanel=0
@@ -979,7 +979,7 @@ WorkAreaJPanel__m_center_0() {
     (( 0 )); return
 }
 functions -M WorkAreaJPanel__m_center_0 1 1
-WorkAreaJPanel__m_center_1__pO() {
+WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
@@ -989,10 +989,10 @@ WorkAreaJPanel__m_center_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel__m_center_1__pO 2 2
+functions -M WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent 2 2
 WorkAreaJPanel__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N83661=0 l_e=0
+    local -i l_size=0 l_index=0 jfirst_N83776=0 l_e=0
     while true; do
         while (( jt(1) )); do
             if (( jt(jm_isPlaying_0(this)) )); then
@@ -1001,12 +1001,12 @@ WorkAreaJPanel__m_run_0() {
                     break
                 fi
                 (( l_index = 0 ))
-                (( jfirst_N83661 = 1 ))
+                (( jfirst_N83776 = 1 ))
                 while true; do
-                    if (( (!jfirst_N83661) )); then
+                    if (( (!jfirst_N83776) )); then
                         (( l_index = ji((l_index + 1)) ))
                     fi
-                    (( jfirst_N83661 = 0 ))
+                    (( jfirst_N83776 = 0 ))
                     if (( (!jt(jb((l_index < l_size)))) )); then
                         break
                     fi
@@ -1079,39 +1079,39 @@ WorkAreaJPanel_1__new_1() {
     (( this )); return
 }
 functions -M WorkAreaJPanel_1__new_1 1 1
-WorkAreaJPanel_1__m_keyTyped_1__pO() {
+WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU(this, l_evt) ))
+    (( WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU__xAwtKeyEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel_1__m_keyTyped_1__pO 2 2
-WorkAreaJPanel_1__m_keyPressed_1__pO() {
+functions -M WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent 2 2
+WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU(this, l_evt) ))
+    (( WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU__xAwtKeyEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel_1__m_keyPressed_1__pO 2 2
-WorkAreaJPanel_1__m_keyReleased_1__pO() {
+functions -M WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent 2 2
+WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU(this, l_evt) ))
+    (( WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU__xAwtKeyEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WorkAreaJPanel_1__m_keyReleased_1__pO 2 2
+functions -M WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_4ff7b0af4b8a2ff5=(67 111 110 115 116 114 117 99 116 111 114 32 69 114 114 111 114)
 typeset -ga jls_3a45746c164a26fe=(87 111 114 107 65 114 101 97 74 80 97 110 101 108)

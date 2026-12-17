@@ -73,7 +73,7 @@ AbstractArrayListPool__m_clear_0() {
     (( 0 )); return
 }
 functions -M AbstractArrayListPool__m_clear_0 1 1
-AbstractArrayListPool__m_remove_1__pO() {
+AbstractArrayListPool__m_remove_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
@@ -83,19 +83,19 @@ AbstractArrayListPool__m_remove_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AbstractArrayListPool__m_remove_1__pO 2 2
-AbstractArrayListPool__m_add_1__pO() {
+functions -M AbstractArrayListPool__m_remove_1__pO__xAny 2 2
+AbstractArrayListPool__m_add_1__pO__xCacheableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_cacheableInterface=${2/#$jMIN/$jMINX}
     local -i l_cacheableInterface=0
     (( l_cacheableInterface = p_cacheableInterface ))
-    (( jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface) ))
+    (( jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AbstractArrayListPool__m_add_1__pO 2 2
-AbstractArrayListPool__m_addArray_1__pA() {
+functions -M AbstractArrayListPool__m_add_1__pO__xCacheableInterface 2 2
+AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA() {
     local -i this=${1/#$jMIN/$jMINX} p_cacheableInterfaces=${2/#$jMIN/$jMINX}
     local -i l_cacheableInterfaces=0 l_index=0 jfirst_N67341=0
     (( l_cacheableInterfaces = p_cacheableInterfaces ))
@@ -119,5 +119,5 @@ AbstractArrayListPool__m_addArray_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M AbstractArrayListPool__m_addArray_1__pA 2 2
+functions -M AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA 2 2
 

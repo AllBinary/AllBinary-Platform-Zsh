@@ -73,7 +73,7 @@ StoreFileGenerator__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_fileName = jm_get_1__hU(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0())) ))
+    (( l_fileName = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -161,7 +161,7 @@ StoreFileGenerator__init_1() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(StoreFileGenerator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f7140518dbd0003e)), jm_toString_0(StoreFileGenerator__uget_fileAbPath(this))), this, jgetf_CONSTRUCTOR(StoreFileGenerator__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(StoreFileGenerator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f7140518dbd0003e)), jm_toString_0(StoreFileGenerator__uget_fileAbPath(this))), this, jgetf_CONSTRUCTOR(StoreFileGenerator__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -186,7 +186,7 @@ StoreFileGenerator__m_process_1__pS() {
     local -i l_input=0 l_inputStream=0
     (( l_input = p_input ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(StoreFileGenerator__uget_logUtil(this), jr_str(jr_lit(jls_185f3de5ca119b56)), this, jgetf_PROCESS(StoreFileGenerator__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(StoreFileGenerator__uget_logUtil(this), jr_str(jr_lit(jls_185f3de5ca119b56)), this, jgetf_PROCESS(StoreFileGenerator__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -202,7 +202,7 @@ StoreFileGenerator__m_process_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_write_2__hOO(FileUtil__s_getInstance_0(), l_inputStream, StoreFileGenerator__uget_file(this)) ))
+        (( jm_write_2__hOO__xInputStream_0(FileUtil__s_getInstance_0(), l_inputStream, StoreFileGenerator__uget_file(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -213,7 +213,7 @@ StoreFileGenerator__m_process_1__pS() {
         fi
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(StoreFileGenerator__uget_logUtil(this), jr_str(jr_lit(jls_365437b01a78df41)), this, jgetf_PROCESS(StoreFileGenerator__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(StoreFileGenerator__uget_logUtil(this), jr_str(jr_lit(jls_365437b01a78df41)), this, jgetf_PROCESS(StoreFileGenerator__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

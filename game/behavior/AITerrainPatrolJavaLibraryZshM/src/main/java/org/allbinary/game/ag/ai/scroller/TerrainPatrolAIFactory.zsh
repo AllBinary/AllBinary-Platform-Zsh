@@ -50,7 +50,7 @@ TerrainPatrolAIFactory__new_0() {
     (( this )); return
 }
 functions -M TerrainPatrolAIFactory__new_0 0 0
-TerrainPatrolAIFactory__m_getInstance_3__pOOO() {
+TerrainPatrolAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_ownerLayerInterface=${3/#$jMIN/$jMINX} p_gameInput=${4/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_ownerLayerInterface=0 l_gameInput=0
     (( l_hashtable = p_hashtable ))
@@ -63,5 +63,5 @@ TerrainPatrolAIFactory__m_getInstance_3__pOOO() {
     (( TerrainPatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput) )); return
     (( 0 )); return
 }
-functions -M TerrainPatrolAIFactory__m_getInstance_3__pOOO 4 4
+functions -M TerrainPatrolAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput 4 4
 

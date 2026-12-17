@@ -70,14 +70,14 @@ PointsUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M PointsUtil__s_getInstance_0 0 0
-PointsUtil__m_doTransforms_3__pOOO() {
+PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_pointVector=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_fulcrumPoint=${4/#$jMIN/$jMINX}
     local -i l_pointVector=0 l_angle=0 l_fulcrumPoint=0
     (( l_pointVector = p_pointVector ))
     (( l_angle = p_angle ))
     (( l_fulcrumPoint = p_fulcrumPoint ))
-    (( jm_getListAtAngle_4__hIIOU(VectorRotationGenerator__s_getInstance_0(), jm_getX_0(l_fulcrumPoint), jm_getY_0(l_fulcrumPoint), l_pointVector, jm_getAt_1__hI(AngleFactory__s_getInstance_0(), jm_intValue_0(l_angle))) )); return
+    (( jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_0(VectorRotationGenerator__s_getInstance_0(), jm_getX_0(l_fulcrumPoint), jm_getY_0(l_fulcrumPoint), l_pointVector, jm_getAt_1__hI(AngleFactory__s_getInstance_0(), jm_intValue_0(l_angle))) )); return
     (( 0 )); return
 }
-functions -M PointsUtil__m_doTransforms_3__pOOO 4 4
+functions -M PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint 4 4
 

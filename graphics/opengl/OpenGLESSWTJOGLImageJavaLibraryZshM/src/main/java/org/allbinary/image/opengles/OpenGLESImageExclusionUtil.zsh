@@ -80,9 +80,9 @@ OpenGLESImageExclusionUtil__new_0() {
     (( this )); return
 }
 functions -M OpenGLESImageExclusionUtil__new_0 0 0
-OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO() {
+OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
-    local -i l_image=0 l_imageName=0 l_isNormalScaling=0 l_size=0 l_name=0 l_index=0 jfirst_N70735=0
+    local -i l_image=0 l_imageName=0 l_isNormalScaling=0 l_size=0 l_name=0 l_index=0 jfirst_N70762=0
     (( l_image = p_image ))
     (( l_imageName = jm_getName_0(l_image) ))
     if (( (jexc != 0) )); then
@@ -101,12 +101,12 @@ OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO() {
         fi
         (( l_name = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N70735 = 1 ))
+        (( jfirst_N70762 = 1 ))
         while true; do
-            if (( (!jfirst_N70735) )); then
+            if (( (!jfirst_N70762) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70735 = 0 ))
+            (( jfirst_N70762 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -129,7 +129,7 @@ OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO 2 2
+functions -M OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_19ce599c5e520e4a=(102 111 110 116)
 

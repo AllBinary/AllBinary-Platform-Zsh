@@ -124,13 +124,13 @@ InputAutomationNewBundleRunnable__new_1() {
     (( this )); return
 }
 functions -M InputAutomationNewBundleRunnable__new_1 1 1
-InputAutomationNewBundleRunnable__m_setThread_1__pO() {
+InputAutomationNewBundleRunnable__m_setThread_1__pO__xThread() {
     local -i this=${1/#$jMIN/$jMINX} p_thread=${2/#$jMIN/$jMINX}
     local -i l_thread=0
     (( l_thread = p_thread ))
     (( 0 )); return
 }
-functions -M InputAutomationNewBundleRunnable__m_setThread_1__pO 2 2
+functions -M InputAutomationNewBundleRunnable__m_setThread_1__pO__xThread 2 2
 InputAutomationNewBundleRunnable__m_isRunning_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( InputAutomationNewBundleRunnable__uget_running(this) )); return
@@ -148,7 +148,7 @@ functions -M InputAutomationNewBundleRunnable__m_setRunning_1__pZ 2 2
 InputAutomationNewBundleRunnable__m_updateModules_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_list=0 l_size=0 l_bundle=0 l_index=0 jfirst_N73647=0
-    (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit(jls_661f118b718749ac))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit(jls_661f118b718749ac))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -171,7 +171,7 @@ InputAutomationNewBundleRunnable__m_updateModules_0() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_bundle = jm_install_1__hO(this, jm_get_1__hI(l_list, l_index)) ))
+        (( l_bundle = jm_install_1__hO__xURL(this, jm_get_1__hI(l_list, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -191,7 +191,7 @@ functions -M InputAutomationNewBundleRunnable__m_updateModules_0 1 1
 InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_jarFileBasicArrayList=0 l_size=0 l_file=0 l_index=0 jfirst_N74175=0 l_fileInputStream=0 l_jarInputStream=0 l_manifest=0 l_symbolicName=0
-    (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit(jls_2b426b89fdd9efe6))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit(jls_2b426b89fdd9efe6))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -203,7 +203,7 @@ InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9b28e7be70273dfa)), jr_strOf(l_jarFileBasicArrayList)), this, jr_str(jr_lit(jls_2b426b89fdd9efe6))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9b28e7be70273dfa)), jr_strOf(l_jarFileBasicArrayList)), this, jr_str(jr_lit(jls_2b426b89fdd9efe6))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -247,7 +247,7 @@ InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0() {
                     break
                 fi
                 if (( jt(jb((l_symbolicName != 0))) )); then
-                    (( jm_put_2__hSO(l_hashMap, l_symbolicName, URL__new_1(jr_concat(InputAutomationNewBundleRunnable__sget_FILE(), jm_getAbsolutePath_0(l_file)))) ))
+                    (( jm_put_2__hSO__xString_URL(l_hashMap, l_symbolicName, URL__new_1(jr_concat(InputAutomationNewBundleRunnable__sget_FILE(), jm_getAbsolutePath_0(l_file)))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -265,7 +265,7 @@ functions -M InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0 
 InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_baseJarPath=0 l_jarFileFilter=0 l_path=0 l_file=0
-    (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f07235b26ee8e579))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f07235b26ee8e579))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -284,7 +284,7 @@ InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_0() {
         (( 0 )); return
     fi
     (( l_path = jr_concat(l_baseJarPath, InputAutomationNewBundleRunnable__sget_INPUT_AUTMATION_MODULE_BUNDLE_JAR_PATH()) ))
-    (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_588446c4b95498ea)), l_path), this, jr_str(jr_lit(jls_f07235b26ee8e579))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_588446c4b95498ea)), l_path), this, jr_str(jr_lit(jls_f07235b26ee8e579))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -292,18 +292,18 @@ InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_f7140518dbd0003e)), jm_getAbsolutePath_0(l_file)), jr_str(jr_lit(jls_5b5831b4592a81a4))), jr_strOfBool(jm_isDirectory_0(l_file))), this, jr_str(jr_lit(jls_f07235b26ee8e579))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_f7140518dbd0003e)), jm_getAbsolutePath_0(l_file)), jr_str(jr_lit(jls_5b5831b4592a81a4))), jr_strOfBool(jm_isDirectory_0(l_file))), this, jr_str(jr_lit(jls_f07235b26ee8e579))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_search_2__hOU(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO(l_file)) )); return
+    (( jm_search_2__hOU__xFileFilter_0(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file)) )); return
     (( 0 )); return
 }
 functions -M InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_0 1 1
 InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_vector=0 l_bundleContext=0 l_bundleArray=0 l_index=0 jfirst_N75623=0 l_bundle=0
-    (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3ac7e0361c6d7b4b))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3ac7e0361c6d7b4b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -320,7 +320,7 @@ InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayList_0(
         (( 0 )); return
     fi
     if (( jt(jb((l_bundleArray != 0))) )); then
-        (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4b4cfb262d7d3d1e)), jr_strOfLong(jr_alen(l_bundleArray))), this, jr_str(jr_lit(jls_44c891633011ab4a))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4b4cfb262d7d3d1e)), jr_strOfLong(jr_alen(l_bundleArray))), this, jr_str(jr_lit(jls_44c891633011ab4a))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -355,7 +355,7 @@ InputAutomationNewBundleRunnable__m_isInstalled_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_symbolicName=${2/#$jMIN/$jMINX}
     local -i l_symbolicName=0 l_list=0 l_size=0 l_nextSymbolicName=0 l_index=0 jfirst_N76035=0
     (( l_symbolicName = p_symbolicName ))
-    (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_symbolicName), this, jr_str(jr_lit(jls_6d5e716f3854dedf))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_symbolicName), this, jr_str(jr_lit(jls_6d5e716f3854dedf))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -396,7 +396,7 @@ functions -M InputAutomationNewBundleRunnable__m_isInstalled_1__pS 2 2
 InputAutomationNewBundleRunnable__m_findNewModules_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_vector=0 l_hashMap=0 l_set=0 l_symbolicNameArray=0 l_size=0 l_index=0 jfirst_N76608=0 l_symbolicName=0
-    (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0c10f63f64d2ec2f))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0c10f63f64d2ec2f))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -408,7 +408,7 @@ InputAutomationNewBundleRunnable__m_findNewModules_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_040f65f9939cb7fb)), jr_strOf(l_hashMap)), this, jr_str(jr_lit(jls_0c10f63f64d2ec2f))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_040f65f9939cb7fb)), jr_strOf(l_hashMap)), this, jr_str(jr_lit(jls_0c10f63f64d2ec2f))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -449,11 +449,11 @@ InputAutomationNewBundleRunnable__m_findNewModules_0() {
     (( 0 )); return
 }
 functions -M InputAutomationNewBundleRunnable__m_findNewModules_0 1 1
-InputAutomationNewBundleRunnable__m_install_1__pO() {
+InputAutomationNewBundleRunnable__m_install_1__pO__xURL() {
     local -i this=${1/#$jMIN/$jMINX} p_url=${2/#$jMIN/$jMINX}
     local -i l_url=0 l_bundleContext=0
     (( l_url = p_url ))
-    (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jr_strOf(l_url)), this, jr_str(jr_lit(jls_75d6bff3d496373f))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jr_strOf(l_url)), this, jr_str(jr_lit(jls_75d6bff3d496373f))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -464,12 +464,12 @@ InputAutomationNewBundleRunnable__m_install_1__pO() {
     (( jm_installBundle_1__hS(l_bundleContext, jm_toString_0(l_url)) )); return
     (( 0 )); return
 }
-functions -M InputAutomationNewBundleRunnable__m_install_1__pO 2 2
+functions -M InputAutomationNewBundleRunnable__m_install_1__pO__xURL 2 2
 InputAutomationNewBundleRunnable__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_timeHelper=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -486,7 +486,7 @@ InputAutomationNewBundleRunnable__m_run_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -499,7 +499,7 @@ InputAutomationNewBundleRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_END(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_END(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -508,7 +508,7 @@ InputAutomationNewBundleRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

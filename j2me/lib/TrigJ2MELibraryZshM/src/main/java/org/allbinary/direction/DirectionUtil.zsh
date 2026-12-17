@@ -121,20 +121,20 @@ DirectionUtil__new_0() {
     (( this )); return
 }
 functions -M DirectionUtil__new_0 0 0
-DirectionUtil__m_getAngle_1__pO() {
+DirectionUtil__m_getAngle_1__pO__xDirection() {
     local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX}
     local -i l_direction=0
     (( l_direction = p_direction ))
     (( jr_aget(DirectionUtil__uget_directionArray2(this), jm_getValue_0(l_direction)) )); return
     (( 0 )); return
 }
-functions -M DirectionUtil__m_getAngle_1__pO 2 2
-DirectionUtil__m_getFrameAngle_1__pO() {
+functions -M DirectionUtil__m_getAngle_1__pO__xDirection 2 2
+DirectionUtil__m_getFrameAngle_1__pO__xDirection() {
     local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX}
     local -i l_direction=0
     (( l_direction = p_direction ))
     (( jr_aget(DirectionUtil__uget_directionArray(this), jm_getValue_0(l_direction)) )); return
     (( 0 )); return
 }
-functions -M DirectionUtil__m_getFrameAngle_1__pO 2 2
+functions -M DirectionUtil__m_getFrameAngle_1__pO__xDirection 2 2
 

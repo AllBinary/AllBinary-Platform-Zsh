@@ -83,7 +83,7 @@ DisplaysUtil__m_getPrimaryScreenSize_0() {
 functions -M DisplaysUtil__m_getPrimaryScreenSize_0 1 1
 DisplaysUtil__m_getScreenSizesAsRectangleArray_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_graphicsEnvironment=0 l_graphicsDeviceArray=0 l_graphicsDevice=0 l_displayMode=0 l_rectangle=0 l_size=0 l_rectangleArray=0 l_index=0 jfirst_N67116=0
+    local -i l_graphicsEnvironment=0 l_graphicsDeviceArray=0 l_graphicsDevice=0 l_displayMode=0 l_rectangle=0 l_size=0 l_rectangleArray=0 l_index=0 jfirst_N67128=0
     (( l_graphicsEnvironment = GraphicsEnvironment__s_getLocalGraphicsEnvironment_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -101,12 +101,12 @@ DisplaysUtil__m_getScreenSizesAsRectangleArray_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67116 = 1 ))
+    (( jfirst_N67128 = 1 ))
     while true; do
-        if (( (!jfirst_N67116) )); then
+        if (( (!jfirst_N67128) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67116 = 0 ))
+        (( jfirst_N67128 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

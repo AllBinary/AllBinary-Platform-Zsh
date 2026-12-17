@@ -70,12 +70,12 @@ ImageCompleteUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ImageCompleteUtil__s_getInstance_0 0 0
-ImageCompleteUtil__m_waitForImage_2__pOS() {
+ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX}
     local -i l_image=0 l_name=0
     (( l_image = p_image ))
     (( l_name = p_name ))
     (( 0 )); return
 }
-functions -M ImageCompleteUtil__m_waitForImage_2__pOS 3 3
+functions -M ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String 3 3
 

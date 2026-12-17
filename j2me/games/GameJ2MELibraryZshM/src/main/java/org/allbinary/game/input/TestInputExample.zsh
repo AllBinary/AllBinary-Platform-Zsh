@@ -83,18 +83,18 @@ TestInputExample__m_strafeRight_0() {
     (( 0 )); return
 }
 functions -M TestInputExample__m_strafeRight_0 1 1
-TestInputExample__m_paint_1__pO() {
+TestInputExample__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M TestInputExample__m_paint_1__pO 2 2
-TestInputExample__m_paintThreed_1__pO() {
+functions -M TestInputExample__m_paint_1__pO__xGraphics 2 2
+TestInputExample__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M TestInputExample__m_paintThreed_1__pO 2 2
+functions -M TestInputExample__m_paintThreed_1__pO__xGraphics 2 2
 

@@ -72,7 +72,7 @@ WeaponLayer__init_8() {
     fi
     (( WeaponLayer__initFields(this) ))
     (( WeaponLayer__uset_initAnimationInterface(this, l_animationInterface) ))
-    (( jm_setAnimationInterface_1__hO(this, l_animationInterface) ))
+    (( jm_setAnimationInterface_1__hO__xAnimation(this, l_animationInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -94,11 +94,11 @@ WeaponLayer__new_8() {
     (( this )); return
 }
 functions -M WeaponLayer__new_8 8 8
-WeaponLayer__m_setCollidableInferface_1__pO() {
+WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior() {
     local -i this=${1/#$jMIN/$jMINX} p_collidableInferface=${2/#$jMIN/$jMINX}
     local -i l_collidableInferface=0
     (( l_collidableInferface = p_collidableInferface ))
-    (( MultiPlayerGameLayer__m_setCollidableInferface_1__hO(this, l_collidableInferface) ))
+    (( MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, l_collidableInferface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +108,7 @@ WeaponLayer__m_setCollidableInferface_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WeaponLayer__m_setCollidableInferface_1__pO 2 2
+functions -M WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior 2 2
 WeaponLayer__m_initXYZ_3__pIII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX} p_z=${4/#$jMIN/$jMINX}
     local -i l_x=0 l_y=0 l_z=0
@@ -121,7 +121,7 @@ WeaponLayer__m_initXYZ_3__pIII() {
     (( 0 )); return
 }
 functions -M WeaponLayer__m_initXYZ_3__pIII 4 4
-WeaponLayer__m_init_5__pOIIOO() {
+WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX} p_weaponProperties=${5/#$jMIN/$jMINX} p_scoreable=${6/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0 l_angle=0 l_otherAngle=0 l_weaponProperties=0 l_scoreable=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
@@ -129,7 +129,7 @@ WeaponLayer__m_init_5__pOIIOO() {
     (( l_otherAngle = p_otherAngle ))
     (( l_weaponProperties = p_weaponProperties ))
     (( l_scoreable = p_scoreable ))
-    (( jm_setWeaponPropertiesP_1__hO(this, l_weaponProperties) ))
+    (( jm_setWeaponPropertiesP_1__hO__xWeaponProperties(this, l_weaponProperties) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,11 +141,11 @@ WeaponLayer__m_init_5__pOIIOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setOwnerLayerInterface_1__hO(this, l_sourceLayerInterface) ))
+    (( jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this, l_sourceLayerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_1__hO(WeaponLayer__uget_collidableWeaponBehavior(this), l_sourceLayerInterface) ))
+    (( jm_init_1__hO__xAllBinaryLayer(WeaponLayer__uget_collidableWeaponBehavior(this), l_sourceLayerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -165,13 +165,13 @@ WeaponLayer__m_init_5__pOIIOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_3__hUII(WeaponLayer__uget_movement(this), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle) ))
+    (( jm_init_3__hUII__x0_int_int(WeaponLayer__uget_movement(this), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WeaponLayer__m_init_5__pOIIOO 6 6
+functions -M WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface 6 6
 WeaponLayer__m_setGroupInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_basicGroupFactory=0
@@ -193,7 +193,7 @@ WeaponLayer__m_setGroupInterfaces_0() {
     (( 0 )); return
 }
 functions -M WeaponLayer__m_setGroupInterfaces_0 1 1
-WeaponLayer__m_processTick_1__pO() {
+WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_indexedAnimationInterface=0 l_currentFrame=0 l_collidableWeaponBehavior=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -254,7 +254,7 @@ WeaponLayer__m_processTick_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WeaponLayer__m_processTick_1__pO 2 2
+functions -M WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager 2 2
 WeaponLayer__m_isDestroyed_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( WeaponLayer__uget_destroyed(this) )); return
@@ -334,14 +334,14 @@ WeaponLayer__m_getInitDamage_0() {
     (( 0 )); return
 }
 functions -M WeaponLayer__m_getInitDamage_0 1 1
-WeaponLayer__m_setAnimationInterface_1__pO() {
+WeaponLayer__m_setAnimationInterface_1__pO__xAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX}
     local -i l_animationInterface=0
     (( l_animationInterface = p_animationInterface ))
     (( WeaponLayer__uset_animationInterface(this, l_animationInterface) ))
     (( 0 )); return
 }
-functions -M WeaponLayer__m_setAnimationInterface_1__pO 2 2
+functions -M WeaponLayer__m_setAnimationInterface_1__pO__xAnimation 2 2
 WeaponLayer__m_getAnimationInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( WeaponLayer__uget_animationInterface(this) )); return
@@ -354,14 +354,14 @@ WeaponLayer__m_getInitAnimationInterfaceP_0() {
     (( 0 )); return
 }
 functions -M WeaponLayer__m_getInitAnimationInterfaceP_0 1 1
-WeaponLayer__m_setInitAnimationInterfaceP_1__pO() {
+WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_initAnimationInterface=${2/#$jMIN/$jMINX}
     local -i l_initAnimationInterface=0
     (( l_initAnimationInterface = p_initAnimationInterface ))
     (( WeaponLayer__uset_initAnimationInterface(this, l_initAnimationInterface) ))
     (( 0 )); return
 }
-functions -M WeaponLayer__m_setInitAnimationInterfaceP_1__pO 2 2
+functions -M WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation 2 2
 WeaponLayer__m_getDestroyedAnimationInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( WeaponLayer__uget_destroyedAnimationInterface(this) )); return
@@ -374,15 +374,15 @@ WeaponLayer__m_getOwnerLayerInterface_0() {
     (( 0 )); return
 }
 functions -M WeaponLayer__m_getOwnerLayerInterface_0 1 1
-WeaponLayer__m_setOwnerLayerInterface_1__pO() {
+WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
     (( WeaponLayer__uset_sourceLayerInterface(this, l_sourceLayerInterface) ))
     (( 0 )); return
 }
-functions -M WeaponLayer__m_setOwnerLayerInterface_1__pO 2 2
-WeaponLayer__m_paint_1__pO() {
+functions -M WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer 2 2
+WeaponLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_viewPosition=0
     (( l_graphics = p_graphics ))
@@ -390,14 +390,14 @@ WeaponLayer__m_paint_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOII(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this)))) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WeaponLayer__m_paint_1__pO 2 2
-WeaponLayer__m_paintThreed_1__pO() {
+functions -M WeaponLayer__m_paint_1__pO__xGraphics 2 2
+WeaponLayer__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_viewPosition=0
     (( l_graphics = p_graphics ))
@@ -405,27 +405,27 @@ WeaponLayer__m_paintThreed_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintThreedXYZ_4__hOIII(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this)))) ))
+    (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WeaponLayer__m_paintThreed_1__pO 2 2
+functions -M WeaponLayer__m_paintThreed_1__pO__xGraphics 2 2
 WeaponLayer__m_getMovement_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( WeaponLayer__uget_movement(this) )); return
     (( 0 )); return
 }
 functions -M WeaponLayer__m_getMovement_0 1 1
-WeaponLayer__m_setMovement_1__pO() {
+WeaponLayer__m_setMovement_1__pO__xMovement() {
     local -i this=${1/#$jMIN/$jMINX} p_movement=${2/#$jMIN/$jMINX}
     local -i l_movement=0
     (( l_movement = p_movement ))
     (( WeaponLayer__uset_movement(this, l_movement) ))
     (( 0 )); return
 }
-functions -M WeaponLayer__m_setMovement_1__pO 2 2
+functions -M WeaponLayer__m_setMovement_1__pO__xMovement 2 2
 WeaponLayer__m_getType_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( WeaponLayer__s_getStaticType_0() )); return
@@ -444,14 +444,14 @@ WeaponLayer__m_getMultiPlayerType_0() {
     (( 0 )); return
 }
 functions -M WeaponLayer__m_getMultiPlayerType_0 1 1
-WeaponLayer__m_setWeaponPropertiesP_1__pO() {
+WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_weaponProperties=${2/#$jMIN/$jMINX}
     local -i l_weaponProperties=0
     (( l_weaponProperties = p_weaponProperties ))
     (( WeaponLayer__uset_weaponProperties(this, l_weaponProperties) ))
     (( 0 )); return
 }
-functions -M WeaponLayer__m_setWeaponPropertiesP_1__pO 2 2
+functions -M WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties 2 2
 WeaponLayer__m_getWeaponPropertiesP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( WeaponLayer__uget_weaponProperties(this) )); return
@@ -464,15 +464,15 @@ WeaponLayer__m_implmentsTickableInterface_0() {
     (( 0 )); return
 }
 functions -M WeaponLayer__m_implmentsTickableInterface_0 1 1
-WeaponLayer__m_set_1__pO() {
+WeaponLayer__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
-    (( jm_set_1__hO(WeaponLayer__uget_initAnimationInterface(this), l_gl) ))
+    (( jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(this), l_gl) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M WeaponLayer__m_set_1__pO 2 2
+functions -M WeaponLayer__m_set_1__pO__xGL 2 2
 

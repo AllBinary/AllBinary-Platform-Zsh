@@ -66,15 +66,15 @@ PopupCommandFormInputProcessor__m_processInput_1__pI() {
     (( 0 )); return
 }
 functions -M PopupCommandFormInputProcessor__m_processInput_1__pI 2 2
-PopupCommandFormInputProcessor__m_processMotionInput_1__pO() {
+PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGestureEvent=${2/#$jMIN/$jMINX}
     local -i l_motionGestureEvent=0
     (( l_motionGestureEvent = p_motionGestureEvent ))
-    (( CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent) ))
+    (( CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PopupCommandFormInputProcessor__m_processMotionInput_1__pO 2 2
+functions -M PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent 2 2
 

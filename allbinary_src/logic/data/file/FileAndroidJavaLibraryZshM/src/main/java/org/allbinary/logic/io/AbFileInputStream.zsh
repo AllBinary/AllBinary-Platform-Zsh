@@ -109,24 +109,24 @@ AbFileInputStream__m_read_0() {
     (( 0 )); return
 }
 functions -M AbFileInputStream__m_read_0 1 1
-AbFileInputStream__m_read_1__pA() {
+AbFileInputStream__m_read_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_b=${2/#$jMIN/$jMINX}
     local -i l_b=0
     (( l_b = p_b ))
-    (( jm_read_1__hA(AbFileInputStream__uget_fileInputStream(this), l_b) )); return
+    (( jm_read_1__hA__xbyteA(AbFileInputStream__uget_fileInputStream(this), l_b) )); return
     (( 0 )); return
 }
-functions -M AbFileInputStream__m_read_1__pA 2 2
-AbFileInputStream__m_read_3__pAII() {
+functions -M AbFileInputStream__m_read_1__pA__xbyteA 2 2
+AbFileInputStream__m_read_3__pAII__xbyteA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_buffer=${2/#$jMIN/$jMINX} p_offset=${3/#$jMIN/$jMINX} p_count=${4/#$jMIN/$jMINX}
     local -i l_buffer=0 l_offset=0 l_count=0
     (( l_buffer = p_buffer ))
     (( l_offset = p_offset ))
     (( l_count = p_count ))
-    (( jm_read_3__hAII(AbFileInputStream__uget_fileInputStream(this), l_buffer, l_offset, l_count) )); return
+    (( jm_read_3__hAII__xbyteA_int_int(AbFileInputStream__uget_fileInputStream(this), l_buffer, l_offset, l_count) )); return
     (( 0 )); return
 }
-functions -M AbFileInputStream__m_read_3__pAII 4 4
+functions -M AbFileInputStream__m_read_3__pAII__xbyteA_int_int 4 4
 AbFileInputStream__m_skip_1__pL() {
     local -i this=${1/#$jMIN/$jMINX} p_n=${2/#$jMIN/$jMINX}
     local -i l_n=0

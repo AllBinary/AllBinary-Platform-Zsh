@@ -95,12 +95,12 @@ PointsDomUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M PointsDomUtil__s_getInstance_0 0 0
-PointsDomUtil__m_toDom_2__pOO() {
+PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_canvasDom=${2/#$jMIN/$jMINX} p_pointVector=${3/#$jMIN/$jMINX}
     local -i l_canvasDom=0 l_pointVector=0 l_tempPointVector=0 l_document=0 l_linesNode=0 l_size2=0 l_size=0 l_firstPoint=0 l_rotatedFirstPoint=0 l_index=0 l_lineNode=0 l_rotatedSecondPoint=0 l_secondPoint=0 l_pointOneNode=0 l_pointTwoNode=0 l_rotatedPointOneNode=0 l_rotatedPointTwoNode=0
     (( l_canvasDom = p_canvasDom ))
     (( l_pointVector = p_pointVector ))
-    (( l_tempPointVector = jm_doTransforms_3__hOOU(PointsUtil__s_getInstance_0(), l_pointVector, Double__new_1(jm_getAngle_0(l_canvasDom)), jm_createXY_2__hUU(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom)))) ))
+    (( l_tempPointVector = jm_doTransforms_3__hOOU__xBasicArrayList_Double_0(PointsUtil__s_getInstance_0(), l_pointVector, Double__new_1(jm_getAngle_0(l_canvasDom)), jm_createXY_2__hUU(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -147,41 +147,41 @@ PointsDomUtil__m_toDom_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_pointOneNode = jm_getPointNode_2__hOS(this, l_firstPoint, PointsDomUtil__uget_POINTONE(this)) ))
+        (( l_pointOneNode = jm_getPointNode_2__hOS__xGPoint_String(this, l_firstPoint, PointsDomUtil__uget_POINTONE(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_pointTwoNode = jm_getPointNode_2__hOS(this, l_secondPoint, PointsDomUtil__uget_POINTTWO(this)) ))
+        (( l_pointTwoNode = jm_getPointNode_2__hOS__xGPoint_String(this, l_secondPoint, PointsDomUtil__uget_POINTTWO(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_rotatedPointOneNode = jm_getPointNode_2__hOS(this, l_rotatedFirstPoint, PointsDomUtil__uget_ROTATEDPOINTONE(this)) ))
+        (( l_rotatedPointOneNode = jm_getPointNode_2__hOS__xGPoint_String(this, l_rotatedFirstPoint, PointsDomUtil__uget_ROTATEDPOINTONE(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_rotatedPointTwoNode = jm_getPointNode_2__hOS(this, l_rotatedSecondPoint, PointsDomUtil__uget_ROTATEDPOINTTWO(this)) ))
+        (( l_rotatedPointTwoNode = jm_getPointNode_2__hOS__xGPoint_String(this, l_rotatedSecondPoint, PointsDomUtil__uget_ROTATEDPOINTTWO(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_lineNode, l_pointOneNode) ))
+        (( jm_appendChild_1__hO__xNode(l_lineNode, l_pointOneNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_lineNode, l_pointTwoNode) ))
+        (( jm_appendChild_1__hO__xNode(l_lineNode, l_pointTwoNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_lineNode, l_rotatedPointOneNode) ))
+        (( jm_appendChild_1__hO__xNode(l_lineNode, l_rotatedPointOneNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_lineNode, l_rotatedPointTwoNode) ))
+        (( jm_appendChild_1__hO__xNode(l_lineNode, l_rotatedPointTwoNode) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_firstPoint = l_secondPoint ))
         (( l_rotatedFirstPoint = l_rotatedSecondPoint ))
-        (( jm_appendChild_1__hO(l_linesNode, l_lineNode) ))
+        (( jm_appendChild_1__hO__xNode(l_linesNode, l_lineNode) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -193,8 +193,8 @@ PointsDomUtil__m_toDom_2__pOO() {
     (( l_linesNode )); return
     (( 0 )); return
 }
-functions -M PointsDomUtil__m_toDom_2__pOO 3 3
-PointsDomUtil__m_getPointNode_2__pOS() {
+functions -M PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList 3 3
+PointsDomUtil__m_getPointNode_2__pOS__xGPoint_String() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX} p_pointName=${3/#$jMIN/$jMINX}
     local -i l_point=0 l_pointName=0 l_document=0 l_pointNode=0 l_xNode=0 l_xTextNode=0 l_yNode=0 l_yTextNode=0
     (( l_point = p_point ))
@@ -215,7 +215,7 @@ PointsDomUtil__m_getPointNode_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_xNode, l_xTextNode) ))
+    (( jm_appendChild_1__hO__xNode(l_xNode, l_xTextNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -227,22 +227,22 @@ PointsDomUtil__m_getPointNode_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_yNode, l_yTextNode) ))
+    (( jm_appendChild_1__hO__xNode(l_yNode, l_yTextNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_pointNode, l_xNode) ))
+    (( jm_appendChild_1__hO__xNode(l_pointNode, l_xNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_pointNode, l_yNode) ))
+    (( jm_appendChild_1__hO__xNode(l_pointNode, l_yNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_pointNode )); return
     (( 0 )); return
 }
-functions -M PointsDomUtil__m_getPointNode_2__pOS 3 3
+functions -M PointsDomUtil__m_getPointNode_2__pOS__xGPoint_String 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_5b924bbf2dfa63e5=(108 105 110 101 115)
 typeset -ga jls_233e4141270e2968=(112 111 105 110 116 79 110 101)

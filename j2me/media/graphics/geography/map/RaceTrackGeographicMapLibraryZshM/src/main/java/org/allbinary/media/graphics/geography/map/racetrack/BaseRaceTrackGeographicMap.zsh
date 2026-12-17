@@ -66,7 +66,7 @@ BaseRaceTrackGeographicMap__init_7() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -81,7 +81,7 @@ BaseRaceTrackGeographicMap__init_7() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -111,22 +111,22 @@ BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0() {
     (( 0 )); return
 }
 functions -M BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0 1 1
-BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO() {
+BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_aRaceTrackInfo=${2/#$jMIN/$jMINX}
     local -i l_aRaceTrackInfo=0
     (( l_aRaceTrackInfo = p_aRaceTrackInfo ))
     (( BaseRaceTrackGeographicMap__uset_raceTrackInfo(this, l_aRaceTrackInfo) ))
     (( 0 )); return
 }
-functions -M BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO 2 2
-BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO() {
+functions -M BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo 2 2
+BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_miniBasicGeographicMap=${2/#$jMIN/$jMINX}
     local -i l_miniBasicGeographicMap=0
     (( l_miniBasicGeographicMap = p_miniBasicGeographicMap ))
     (( BaseRaceTrackGeographicMap__uset_miniGeographicMap(this, l_miniBasicGeographicMap) ))
     (( 0 )); return
 }
-functions -M BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO 2 2
+functions -M BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap 2 2
 BaseRaceTrackGeographicMap__m_getMiniBasicGeographicMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BaseRaceTrackGeographicMap__uget_miniGeographicMap(this) )); return
@@ -139,14 +139,14 @@ BaseRaceTrackGeographicMap__m_getRaceTrackData_0() {
     (( 0 )); return
 }
 functions -M BaseRaceTrackGeographicMap__m_getRaceTrackData_0 1 1
-BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO() {
+BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData() {
     local -i this=${1/#$jMIN/$jMINX} p_raceTrackData=${2/#$jMIN/$jMINX}
     local -i l_raceTrackData=0
     (( l_raceTrackData = p_raceTrackData ))
     (( BaseRaceTrackGeographicMap__uset_raceTrackData(this, l_raceTrackData) ))
     (( 0 )); return
 }
-functions -M BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO 2 2
+functions -M BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData 2 2
 BaseRaceTrackGeographicMap__m_getId_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicGeographicMap__m_getId_0(this) )); return
@@ -182,14 +182,14 @@ BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI() {
     (( 0 )); return
 }
 functions -M BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI 2 2
-BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO() {
+BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_cellPosition=${2/#$jMIN/$jMINX}
     local -i l_cellPosition=0
     (( l_cellPosition = p_cellPosition ))
-    (( BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition) )); return
+    (( BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition) )); return
     (( 0 )); return
 }
-functions -M BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO 2 2
+functions -M BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2 2
 BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicGeographicMap__m_getForegroundBasicColor_0(this) )); return

@@ -55,11 +55,11 @@ BasicWorkFlow__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_workFlowNode = jm_createElement_1__hU(BasicWorkFlow__uget_workFlowDoc(this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0())) ))
+    (( l_workFlowNode = jm_createElement_1__hS(BasicWorkFlow__uget_workFlowDoc(this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(BasicWorkFlow__uget_workFlowDoc(this), l_workFlowNode) ))
+    (( jm_appendChild_1__hO__xNode(BasicWorkFlow__uget_workFlowDoc(this), l_workFlowNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -103,7 +103,7 @@ BasicWorkFlow__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hO(jm_get_1__hS(l_requestHashMap, jgetf_DATA(WorkFlowData__s_getInstance_0())))) ))
+    (( BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hO__xString(jm_get_1__hS(l_requestHashMap, jgetf_DATA(WorkFlowData__s_getInstance_0())))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -139,7 +139,7 @@ BasicWorkFlow__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hO(jm_get_1__hS(l_hashMap, jgetf_DATA(WorkFlowData__s_getInstance_0())))) ))
+    (( BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_1__hO__xString(jm_get_1__hS(l_hashMap, jgetf_DATA(WorkFlowData__s_getInstance_0())))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -250,9 +250,9 @@ BasicWorkFlow__m_toHashMap_0() {
     (( 0 )); return
 }
 functions -M BasicWorkFlow__m_toHashMap_0 1 1
-BasicWorkFlow__m_toXmlNode_1__pO() {
+BasicWorkFlow__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_keySet=0 l_node=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N74795=0 l_name=0 l_value=0 l_e=0
+    local -i l_document=0 l_hashMap=0 l_keySet=0 l_node=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N76093=0 l_name=0 l_value=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_hashMap = jm_toHashMap_0(this) ))
@@ -263,7 +263,7 @@ BasicWorkFlow__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_node = jm_createElement_1__hU(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0())) ))
+        (( l_node = jm_createElement_1__hS(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -273,12 +273,12 @@ BasicWorkFlow__m_toXmlNode_1__pO() {
         fi
         (( l_size = jr_alen(l_nameArray) ))
         (( l_index = 0 ))
-        (( jfirst_N74795 = 1 ))
+        (( jfirst_N76093 = 1 ))
         while true; do
-            if (( (!jfirst_N74795) )); then
+            if (( (!jfirst_N76093) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N74795 = 0 ))
+            (( jfirst_N76093 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -290,7 +290,7 @@ BasicWorkFlow__m_toXmlNode_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value)) ))
+            (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -305,7 +305,7 @@ BasicWorkFlow__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicWorkFlow__uget_logUtil(this), jgetf_EXCEPTION(BasicWorkFlow__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dd783253a05324a0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicWorkFlow__uget_logUtil(this), jgetf_EXCEPTION(BasicWorkFlow__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dd783253a05324a0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -317,7 +317,7 @@ BasicWorkFlow__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BasicWorkFlow__m_toXmlNode_1__pO 2 2
+functions -M BasicWorkFlow__m_toXmlNode_1__pO__xDocument 2 2
 BasicWorkFlow__m_toXmlDoc_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
@@ -329,7 +329,7 @@ BasicWorkFlow__m_toXmlDoc_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicWorkFlow__uget_logUtil(this), jgetf_EXCEPTION(BasicWorkFlow__uget_commonStrings(this)), this, jr_str(jr_lit(jls_2518b2036f90294a)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicWorkFlow__uget_logUtil(this), jgetf_EXCEPTION(BasicWorkFlow__uget_commonStrings(this)), this, jr_str(jr_lit(jls_2518b2036f90294a)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -357,7 +357,7 @@ BasicWorkFlow__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicWorkFlow__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(BasicWorkFlow__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicWorkFlow__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(BasicWorkFlow__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -391,7 +391,7 @@ BasicWorkFlow__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(BasicWorkFlow__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(BasicWorkFlow__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -410,14 +410,14 @@ BasicWorkFlow__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M BasicWorkFlow__m_toValidationInfoDoc_0 1 1
-BasicWorkFlow__m_toValidationInfoNode_1__pO() {
+BasicWorkFlow__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M BasicWorkFlow__m_toValidationInfoNode_1__pO 2 2
+functions -M BasicWorkFlow__m_toValidationInfoNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_dd783253a05324a0=(116 111 88 109 108 78 111 100 101 40 41)
 typeset -ga jls_2518b2036f90294a=(116 111 88 109 108 68 111 99 40 41)

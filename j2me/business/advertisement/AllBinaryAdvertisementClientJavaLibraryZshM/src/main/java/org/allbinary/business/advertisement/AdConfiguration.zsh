@@ -73,13 +73,13 @@ AdConfiguration__m_getValidAdSpots_0() {
     (( 0 )); return
 }
 functions -M AdConfiguration__m_getValidAdSpots_0 1 1
-AdConfiguration__m_process_1__pO() {
+AdConfiguration__m_process_1__pO__xGameState() {
     local -i this=${1/#$jMIN/$jMINX} p_gameState=${2/#$jMIN/$jMINX}
     local -i l_gameState=0
     (( l_gameState = p_gameState ))
     (( 0 )); return
 }
-functions -M AdConfiguration__m_process_1__pO 2 2
+functions -M AdConfiguration__m_process_1__pO__xGameState 2 2
 AdConfiguration__m_processDemo_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_state=${2/#$jMIN/$jMINX}
     local -i l_state=0

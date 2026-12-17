@@ -45,7 +45,7 @@ CategoryLoader__init_1() {
     fi
     (( CategoryLoader__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(CategoryLoader__uget_logUtil(this), jgetf_START(CategoryLoader__uget_commonStrings(this)), this, jr_str(jr_lit(jls_903f11703fd1d5bb))) ))
+        (( jm_putF_3__hSOS__xString_0_String(CategoryLoader__uget_logUtil(this), jgetf_START(CategoryLoader__uget_commonStrings(this)), this, jr_str(jr_lit(jls_903f11703fd1d5bb))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -65,7 +65,7 @@ CategoryLoader__new_1() {
     (( this )); return
 }
 functions -M CategoryLoader__new_1 1 1
-CategoryLoader__m_getDoc_1__pO() {
+CategoryLoader__m_getDoc_1__pO__xCategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryInterface=${2/#$jMIN/$jMINX}
     local -i l_categoryInterface=0 l_rootAbFile=0 l_fileAbPath=0 l_cryptFileReader=0 l_document=0 l_e=0 l_e2=0
     (( l_categoryInterface = p_categoryInterface ))
@@ -87,7 +87,7 @@ CategoryLoader__m_getDoc_1__pO() {
                             break
                         fi
                     fi
-                    (( jm_save_1__hO(this, l_categoryInterface) ))
+                    (( jm_save_1__hO__xCategoryInterface(this, l_categoryInterface) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -101,7 +101,7 @@ CategoryLoader__m_getDoc_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_document = DomDocumentHelper__s_create_1__hU(jm_get_1__hO(l_cryptFileReader, l_fileAbPath)) ))
+            (( l_document = DomDocumentHelper__s_create_1__hU(jm_get_1__hO__xAbPath(l_cryptFileReader, l_fileAbPath)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -128,7 +128,7 @@ CategoryLoader__m_getDoc_1__pO() {
             if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
                 (( l_e2 = jexc ))
                 (( jexc = 0 ))
-                (( jm_put_4__hSOSU(CategoryLoader__uget_logUtil(this), jr_str(jr_lit(jls_0a8571973ff0762b)), this, jr_str(jr_lit(jls_60f64aced86a62d0)), l_e) ))
+                (( jm_put_4__hSOSU__xString_0_String_0(CategoryLoader__uget_logUtil(this), jr_str(jr_lit(jls_0a8571973ff0762b)), this, jr_str(jr_lit(jls_60f64aced86a62d0)), l_e) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -136,7 +136,7 @@ CategoryLoader__m_getDoc_1__pO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jr_str(jr_lit(jls_60f64aced86a62d0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jr_str(jr_lit(jls_60f64aced86a62d0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -148,28 +148,28 @@ CategoryLoader__m_getDoc_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CategoryLoader__m_getDoc_1__pO 2 2
-CategoryLoader__m_get_1__pO() {
+functions -M CategoryLoader__m_getDoc_1__pO__xCategoryInterface 2 2
+CategoryLoader__m_get_1__pO__xCategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryInterface=${2/#$jMIN/$jMINX}
     local -i l_categoryInterface=0 l_document=0 l_categoryNode=0 l_e=0
     (( l_categoryInterface = p_categoryInterface ))
     while true; do
-        (( l_document = jm_getDoc_1__hO(this, l_categoryInterface) ))
+        (( l_document = jm_getDoc_1__hO__xCategoryInterface(this, l_categoryInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_categoryNode = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document)) ))
+        (( l_categoryNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addProperties_2__hOU(this, l_categoryInterface, jm_getChildNodes_0(l_categoryNode)) )); return
+        (( jm_addProperties_2__hOU__xCategoryInterface_0(this, l_categoryInterface, jm_getChildNodes_0(l_categoryNode)) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -181,28 +181,28 @@ CategoryLoader__m_get_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CategoryLoader__m_get_1__pO 2 2
-CategoryLoader__m_get_1__pO() {
+functions -M CategoryLoader__m_get_1__pO__xCategoryInterface 2 2
+CategoryLoader__m_get_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_categoryNode=0 l_loadedCategoryInterface=0 l_e=0
     (( l_document = p_document ))
     while true; do
-        (( l_categoryNode = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document)) ))
+        (( l_categoryNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_loadedCategoryInterface = jm_getRootInstanceFromNode_1__hO(CategoryLoader__uget_categoryFactoryInterface(this), l_categoryNode) ))
+        (( l_loadedCategoryInterface = jm_getRootInstanceFromNode_1__hO__xNode(CategoryLoader__uget_categoryFactoryInterface(this), l_categoryNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addProperties_2__hOU(this, l_loadedCategoryInterface, jm_getChildNodes_0(l_categoryNode)) )); return
+        (( jm_addProperties_2__hOU__xCategoryInterface_0(this, l_loadedCategoryInterface, jm_getChildNodes_0(l_categoryNode)) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -214,24 +214,24 @@ CategoryLoader__m_get_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CategoryLoader__m_get_1__pO 2 2
-CategoryLoader__m_getAll_1__pO() {
+functions -M CategoryLoader__m_get_1__pO__xDocument 2 2
+CategoryLoader__m_getAll_1__pO__xCategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryInterface=${2/#$jMIN/$jMINX}
     local -i l_categoryInterface=0 l_document=0 l_e=0
     (( l_categoryInterface = p_categoryInterface ))
     while true; do
-        (( l_document = jm_getDoc_1__hO(this, l_categoryInterface) ))
+        (( l_document = jm_getDoc_1__hO__xCategoryInterface(this, l_categoryInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_getAll_1__hO(this, l_document) )); return
+        (( jm_getAll_1__hO__xDocument(this, l_document) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -243,28 +243,28 @@ CategoryLoader__m_getAll_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CategoryLoader__m_getAll_1__pO 2 2
-CategoryLoader__m_getAll_1__pO() {
+functions -M CategoryLoader__m_getAll_1__pO__xCategoryInterface 2 2
+CategoryLoader__m_getAll_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_categoryNode=0 l_loadedCategoryInterface=0 l_e=0
     (( l_document = p_document ))
     while true; do
-        (( l_categoryNode = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document)) ))
+        (( l_categoryNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_loadedCategoryInterface = jm_getRootInstanceFromNode_1__hO(CategoryLoader__uget_categoryFactoryInterface(this), l_categoryNode) ))
+        (( l_loadedCategoryInterface = jm_getRootInstanceFromNode_1__hO__xNode(CategoryLoader__uget_categoryFactoryInterface(this), l_categoryNode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addProperties_2__hOU(this, l_loadedCategoryInterface, jm_getChildNodes_0(l_categoryNode)) )); return
+        (( jm_addProperties_2__hOU__xCategoryInterface_0(this, l_loadedCategoryInterface, jm_getChildNodes_0(l_categoryNode)) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -276,21 +276,21 @@ CategoryLoader__m_getAll_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CategoryLoader__m_getAll_1__pO 2 2
-CategoryLoader__m_getAll_2__pOO() {
+functions -M CategoryLoader__m_getAll_1__pO__xDocument 2 2
+CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList() {
     local -i this=${1/#$jMIN/$jMINX} p_parentCategoryInterface=${2/#$jMIN/$jMINX} p_categoryNodeList=${3/#$jMIN/$jMINX}
-    local -i l_parentCategoryInterface=0 l_categoryNodeList=0 l_index=0 jfirst_N74337=0 l_categoryNode=0 l_categoryInterface=0 l_e=0
+    local -i l_parentCategoryInterface=0 l_categoryNodeList=0 l_index=0 jfirst_N75635=0 l_categoryNode=0 l_categoryInterface=0 l_e=0
     (( l_parentCategoryInterface = p_parentCategoryInterface ))
     (( l_categoryNodeList = p_categoryNodeList ))
     while true; do
         if (( jt(jb((l_categoryNodeList != 0))) )); then
             (( l_index = 0 ))
-            (( jfirst_N74337 = 1 ))
+            (( jfirst_N75635 = 1 ))
             while true; do
-                if (( (!jfirst_N74337) )); then
+                if (( (!jfirst_N75635) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N74337 = 0 ))
+                (( jfirst_N75635 = 0 ))
                 if (( (!jt(jb((l_index < jm_getLength_0(l_categoryNodeList))))) )); then
                     break
                 fi
@@ -299,11 +299,11 @@ CategoryLoader__m_getAll_2__pOO() {
                     break
                 fi
                 if (( jt(jb((jt(jb((l_categoryNode != 0))) && jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_categoryNode), jgetf_NAME(CategoryData__s_getInstance_0())) == 0)))))) )); then
-                    (( l_categoryInterface = jm_getInstance_3__hUOO(CategoryLoader__uget_categoryFactoryInterface(this), jm_getRoot_0(jm_getHierarchy_0(l_parentCategoryInterface)), l_parentCategoryInterface, l_categoryNode) ))
+                    (( l_categoryInterface = jm_getInstance_3__hUOO__x0_CategoryInterface_Node(CategoryLoader__uget_categoryFactoryInterface(this), jm_getRoot_0(jm_getHierarchy_0(l_parentCategoryInterface)), l_parentCategoryInterface, l_categoryNode) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_addChild_1__hO(l_parentCategoryInterface, l_categoryInterface) ))
+                    (( jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_categoryInterface) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -320,7 +320,7 @@ CategoryLoader__m_getAll_2__pOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -332,21 +332,21 @@ CategoryLoader__m_getAll_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M CategoryLoader__m_getAll_2__pOO 3 3
-CategoryLoader__m_addProperties_2__pOO() {
+functions -M CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList 3 3
+CategoryLoader__m_addProperties_2__pOO__xCategoryInterface_NodeList() {
     local -i this=${1/#$jMIN/$jMINX} p_loadedCategoryInterface=${2/#$jMIN/$jMINX} p_categoryNodeList=${3/#$jMIN/$jMINX}
-    local -i l_loadedCategoryInterface=0 l_categoryNodeList=0 l_index=0 jfirst_N74993=0 l_categoryNode=0 l_categoryPropertiesInterface=0 l_e=0
+    local -i l_loadedCategoryInterface=0 l_categoryNodeList=0 l_index=0 jfirst_N76291=0 l_categoryNode=0 l_categoryPropertiesInterface=0 l_e=0
     (( l_loadedCategoryInterface = p_loadedCategoryInterface ))
     (( l_categoryNodeList = p_categoryNodeList ))
     while true; do
         if (( jt(jb((l_categoryNodeList != 0))) )); then
             (( l_index = 0 ))
-            (( jfirst_N74993 = 1 ))
+            (( jfirst_N76291 = 1 ))
             while true; do
-                if (( (!jfirst_N74993) )); then
+                if (( (!jfirst_N76291) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N74993 = 0 ))
+                (( jfirst_N76291 = 0 ))
                 if (( (!jt(jb((l_index < jm_getLength_0(l_categoryNodeList))))) )); then
                     break
                 fi
@@ -359,7 +359,7 @@ CategoryLoader__m_addProperties_2__pOO() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_addChildProperty_1__hO(l_loadedCategoryInterface, l_categoryPropertiesInterface) ))
+                    (( jm_addChildProperty_1__hO__xCategoryPropertiesInterface(l_loadedCategoryInterface, l_categoryPropertiesInterface) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -376,7 +376,7 @@ CategoryLoader__m_addProperties_2__pOO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CategoryLoader__uget_logUtil(this), jgetf_FAILURE(CategoryLoader__uget_commonStrings(this)), this, jgetf_GET(CategoryLoader__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -388,7 +388,7 @@ CategoryLoader__m_addProperties_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M CategoryLoader__m_addProperties_2__pOO 3 3
+functions -M CategoryLoader__m_addProperties_2__pOO__xCategoryInterface_NodeList 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_903f11703fd1d5bb=(67 97 116 101 103 111 114 121 76 111 97 100 101 114 40 67 97 116 101 103 111 114 121 70 97 99 116 111 114 121 73 110 116 101 114 102 97 99 101 32 99 97 116 101 103 111 114 121 70 97 99 116 111 114 121 73 110 116 101 114 102 97 99 101 41)
 typeset -ga jls_a24e90221cc4d9c0=(67 111 117 108 100 32 78 111 116 32 67 114 101 97 116 101 32 68 105 114 101 99 116 111 114 121)

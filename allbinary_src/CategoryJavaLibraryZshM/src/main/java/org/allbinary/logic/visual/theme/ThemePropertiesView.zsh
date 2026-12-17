@@ -56,16 +56,16 @@ ThemePropertiesView__new_1() {
     (( this )); return
 }
 functions -M ThemePropertiesView__new_1 1 1
-ThemePropertiesView__m_toXmlNode_1__pO() {
+ThemePropertiesView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
     (( l_document = p_document ))
-    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(ThemePropertiesView__uget_themeInterface(this))) ))
+    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSU__xDocument_String_0(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(ThemePropertiesView__uget_themeInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M ThemePropertiesView__m_toXmlNode_1__pO 2 2
+functions -M ThemePropertiesView__m_toXmlNode_1__pO__xDocument 2 2
 

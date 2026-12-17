@@ -61,17 +61,17 @@ AdjustedVectorAnimation__new_5() {
     (( this )); return
 }
 functions -M AdjustedVectorAnimation__new_5 5 5
-AdjustedVectorAnimation__m_paintXY_3__pOII() {
+AdjustedVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( VectorAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedVectorAnimation__uget_dx(this))), ji((l_y + AdjustedVectorAnimation__uget_dy(this)))) ))
+    (( VectorAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AdjustedVectorAnimation__uget_dx(this))), ji((l_y + AdjustedVectorAnimation__uget_dy(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AdjustedVectorAnimation__m_paintXY_3__pOII 4 4
+functions -M AdjustedVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

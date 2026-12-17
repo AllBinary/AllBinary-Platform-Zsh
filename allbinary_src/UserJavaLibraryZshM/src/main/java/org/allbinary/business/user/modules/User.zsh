@@ -105,7 +105,7 @@ User__init_b_1() {
         (( 0 )); return
     fi
     (( User__initFields(this) ))
-    (( jm_getFormData_1__hO(this, l_userHashMap) ))
+    (( jm_getFormData_1__hO__xHashMap(this, l_userHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -128,7 +128,7 @@ User__new_b_1() {
     (( this )); return
 }
 functions -M User__new_b_1 1 1
-User__m_getFormData_1__pO() {
+User__m_getFormData_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_userHashMap=${2/#$jMIN/$jMINX}
     local -i l_userHashMap=0 l_stringUtil=0 l_passwordString=0 l_stringValidationUtil=0 l_encryption=0 l_secret=0
     (( l_userHashMap = p_userHashMap ))
@@ -140,7 +140,7 @@ User__m_getFormData_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_passwordString = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PASSWORD())) ))
+    (( l_passwordString = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PASSWORD())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -149,20 +149,20 @@ User__m_getFormData_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jb((jt(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_userName(this))) && jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_passwordString))))) )); then
-        (( User__uset_userName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME()))) ))
+        (( User__uset_userName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_passwordString = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD())) ))
+        (( l_passwordString = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( l_encryption = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0()))) ))
+    (( l_encryption = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_secret = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECRET())) ))
+    (( l_secret = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECRET())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -170,89 +170,89 @@ User__m_getFormData_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_prefixName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PREFIXNAME()))) ))
+    (( User__uset_prefixName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PREFIXNAME()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_firstName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FIRSTNAME()))) ))
+    (( User__uset_firstName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FIRSTNAME()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_lastName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_LASTNAME()))) ))
+    (( User__uset_lastName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_LASTNAME()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_middleName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MIDDLENAME()))) ))
+    (( User__uset_middleName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MIDDLENAME()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_suffixName(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SUFFIXNAME()))) ))
+    (( User__uset_suffixName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SUFFIXNAME()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_company(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_COMPANY()))) ))
+    (( User__uset_company(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_COMPANY()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_positionAtCompany(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_POSITIONATCOMPANY()))) ))
+    (( User__uset_positionAtCompany(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_POSITIONATCOMPANY()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_mainEmail(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MAINEMAIL()))) ))
+    (( User__uset_mainEmail(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MAINEMAIL()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_secondaryEmail(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECONDARYEMAIL()))) ))
+    (( User__uset_secondaryEmail(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECONDARYEMAIL()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_homePhone(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_HOMEPHONE()))) ))
+    (( User__uset_homePhone(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_HOMEPHONE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_cellPhone(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_CELLPHONE()))) ))
+    (( User__uset_cellPhone(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_CELLPHONE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_workPhone(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_WORKPHONE()))) ))
+    (( User__uset_workPhone(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_WORKPHONE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_otherContact(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_OTHERCONTACT()))) ))
+    (( User__uset_otherContact(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_OTHERCONTACT()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_electronicDevice(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_ELECTRONICDEVICE()))) ))
+    (( User__uset_electronicDevice(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_ELECTRONICDEVICE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_fax(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FAX()))) ))
+    (( User__uset_fax(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FAX()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_role(this, UserRoleB__s_getRole_1__hO(jm_get_1__hS(l_userHashMap, jm_toString_0(UserRoleData__sget_NAME())))) ))
+    (( User__uset_role(this, UserRoleB__s_getRole_1__hO__xString(jm_get_1__hS(l_userHashMap, jm_toString_0(UserRoleData__sget_NAME())))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_permissions(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS()))) ))
+    (( User__uset_permissions(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_permissions(this)))) && jt(jb((jm_compareTo_1__hS(User__uget_permissions(this), jgetf_NAME(StoreFrontData__s_getInstance_0())) == 0)))))) )); then
-        (( User__uset_permissions(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))) ))
+        (( User__uset_permissions(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((User__uget_permissions(this) == 0))) )); then
         (( User__uset_permissions(this, jr_str(jr_lit(jls_a572a4946dbff944))) ))
     fi
-    (( User__uset_enable(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENABLE(EntryData__s_getInstance_0())))) ))
+    (( User__uset_enable(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENABLE(EntryData__s_getInstance_0())))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M User__m_getFormData_1__pO 2 2
+functions -M User__m_getFormData_1__pO__xHashMap 2 2
 User__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_valid=0 l_stringValidationUtil=0 l_e=0 l_commonStrings=0
@@ -288,7 +288,7 @@ User__m_isValid_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(User__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(User__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -346,7 +346,7 @@ User__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(User__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(User__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -487,14 +487,14 @@ User__m_setFax_1__pS() {
     (( 0 )); return
 }
 functions -M User__m_setFax_1__pS 2 2
-User__m_setRole_1__pO() {
+User__m_setRole_1__pO__xUserRole() {
     local -i this=${1/#$jMIN/$jMINX} p_role=${2/#$jMIN/$jMINX}
     local -i l_role=0
     (( l_role = p_role ))
     (( User__uset_role(this, l_role) ))
     (( 0 )); return
 }
-functions -M User__m_setRole_1__pO 2 2
+functions -M User__m_setRole_1__pO__xUserRole 2 2
 User__m_setPermissions_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
@@ -916,7 +916,7 @@ User__m_toPasswordHashMap_0() {
     (( 0 )); return
 }
 functions -M User__m_toPasswordHashMap_0 1 1
-User__m_validateSession_1__pO() {
+User__m_validateSession_1__pO__xWeblisketSessionInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_weblisketSession=${2/#$jMIN/$jMINX}
     local -i l_weblisketSession=0
     (( l_weblisketSession = p_weblisketSession ))
@@ -934,14 +934,14 @@ User__m_validateSession_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M User__m_validateSession_1__pO 2 2
-User__m_updateSession_1__pO() {
+functions -M User__m_validateSession_1__pO__xWeblisketSessionInterface 2 2
+User__m_updateSession_1__pO__xWeblisketSessionInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_weblisketSession=${2/#$jMIN/$jMINX}
     local -i l_weblisketSession=0
     (( l_weblisketSession = p_weblisketSession ))
     (( 0 )); return
 }
-functions -M User__m_updateSession_1__pO 2 2
+functions -M User__m_updateSession_1__pO__xWeblisketSessionInterface 2 2
 User__m_isSessionValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 1 )); return
@@ -960,28 +960,28 @@ User__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M User__m_toValidationInfoDoc_0 1 1
-User__m_toValidationInfoNode_1__pO() {
+User__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M User__m_toValidationInfoNode_1__pO 2 2
+functions -M User__m_toValidationInfoNode_1__pO__xDocument 2 2
 User__m_getUserConfigurationInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( User__uget_userConfigurationInterface(this) )); return
     (( 0 )); return
 }
 functions -M User__m_getUserConfigurationInterface_0 1 1
-User__m_setUserConfigurationInterface_1__pO() {
+User__m_setUserConfigurationInterface_1__pO__xUserConfigurationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_userConfigurationInterface=${2/#$jMIN/$jMINX}
     local -i l_userConfigurationInterface=0
     (( l_userConfigurationInterface = p_userConfigurationInterface ))
     (( User__uset_userConfigurationInterface(this, l_userConfigurationInterface) ))
     (( 0 )); return
 }
-functions -M User__m_setUserConfigurationInterface_1__pO 2 2
+functions -M User__m_setUserConfigurationInterface_1__pO__xUserConfigurationInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_a572a4946dbff944=(78 111 32 80 101 114 109 105 115 115 105 111 110 115)
 typeset -ga jls_c77028ed7aef3949=(64)

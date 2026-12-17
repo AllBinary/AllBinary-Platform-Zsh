@@ -83,7 +83,7 @@ MyFormUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M MyFormUtil__s_getInstance_0 0 0
-MyFormUtil__m_updateMeasurement_1__pO() {
+MyFormUtil__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0 l_displayInfo=0 l_features=0 l_isOpenGL=0 l_TOTAL_CHAR_WIDTH=0 l_width=0 l_pointFactory=0
     (( l_graphics = p_graphics ))
@@ -107,7 +107,7 @@ MyFormUtil__m_updateMeasurement_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_width = MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH) ))
+    (( l_width = MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_TOTAL_CHAR_WIDTH) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -128,7 +128,7 @@ MyFormUtil__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M MyFormUtil__m_updateMeasurement_1__pO 2 2
+functions -M MyFormUtil__m_updateMeasurement_1__pO__xGraphics 2 2
 MyFormUtil__m_getPopupMenuRectangle_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MyFormUtil__uget_popupMenuRectangle(this) )); return

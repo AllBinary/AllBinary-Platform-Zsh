@@ -70,7 +70,7 @@ VectorUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M VectorUtil__s_getInstance_0 0 0
-VectorUtil__m_getSize_1__pO() {
+VectorUtil__m_getSize_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0 l_vector=0
     (( l_anyType = p_anyType ))
@@ -78,8 +78,8 @@ VectorUtil__m_getSize_1__pO() {
     (( jm_size_0(l_vector) )); return
     (( 0 )); return
 }
-functions -M VectorUtil__m_getSize_1__pO 2 2
-VectorUtil__m_elementAt_2__pOI() {
+functions -M VectorUtil__m_getSize_1__pO__xAny 2 2
+VectorUtil__m_elementAt_2__pOI__xAny_int() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX}
     local -i l_anyType=0 l_index=0 l_vector=0
     (( l_anyType = p_anyType ))
@@ -88,5 +88,5 @@ VectorUtil__m_elementAt_2__pOI() {
     (( jm_elementAt_1__hI(l_vector, l_index) )); return
     (( 0 )); return
 }
-functions -M VectorUtil__m_elementAt_2__pOI 3 3
+functions -M VectorUtil__m_elementAt_2__pOI__xAny_int 3 3
 

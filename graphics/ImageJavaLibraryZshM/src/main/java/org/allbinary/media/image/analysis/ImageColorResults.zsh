@@ -38,7 +38,7 @@ ImageColorResults__init_0() {
         (( 0 )); return
     fi
     (( ImageColorResults__initFields(this) ))
-    (( jm_setColorRange_1__hO(this, ColorRange__new_0()) ))
+    (( jm_setColorRange_1__hO__xColorRange(this, ColorRange__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -66,7 +66,7 @@ ImageColorResults__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColorAverage_1__hO(this, ColorAverage__new_0()) ))
+    (( jm_setColorAverage_1__hO__xColorAverage(this, ColorAverage__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -90,26 +90,26 @@ ImageColorResults__m_getColorRange_0() {
     (( 0 )); return
 }
 functions -M ImageColorResults__m_getColorRange_0 1 1
-ImageColorResults__m_setColorRange_1__pO() {
+ImageColorResults__m_setColorRange_1__pO__xColorRange() {
     local -i this=${1/#$jMIN/$jMINX} p_colorRange=${2/#$jMIN/$jMINX}
     local -i l_colorRange=0
     (( l_colorRange = p_colorRange ))
     (( ImageColorResults__uset_colorRange(this, l_colorRange) ))
     (( 0 )); return
 }
-functions -M ImageColorResults__m_setColorRange_1__pO 2 2
+functions -M ImageColorResults__m_setColorRange_1__pO__xColorRange 2 2
 ImageColorResults__m_getColorAverage_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageColorResults__uget_colorAverage(this) )); return
     (( 0 )); return
 }
 functions -M ImageColorResults__m_getColorAverage_0 1 1
-ImageColorResults__m_setColorAverage_1__pO() {
+ImageColorResults__m_setColorAverage_1__pO__xColorAverage() {
     local -i this=${1/#$jMIN/$jMINX} p_colorAverage=${2/#$jMIN/$jMINX}
     local -i l_colorAverage=0
     (( l_colorAverage = p_colorAverage ))
     (( ImageColorResults__uset_colorAverage(this, l_colorAverage) ))
     (( 0 )); return
 }
-functions -M ImageColorResults__m_setColorAverage_1__pO 2 2
+functions -M ImageColorResults__m_setColorAverage_1__pO__xColorAverage 2 2
 

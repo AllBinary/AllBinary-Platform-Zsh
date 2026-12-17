@@ -116,7 +116,7 @@ CustomLoaderHelper__m_setWebappPath_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( URLGLOBALS__s_init_1__hO(l_urlGlobals) ))
+        (( URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -126,7 +126,7 @@ CustomLoaderHelper__m_setWebappPath_1__pS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(CustomLoaderHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dafe6a938b229573)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CustomLoaderHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dafe6a938b229573)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

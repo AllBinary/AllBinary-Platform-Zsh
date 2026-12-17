@@ -87,7 +87,7 @@ NullGameCanvas__s_createNull_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSSSU(LogUtil__s_getInstance_0(), jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_5b7e462e3a1b527a)), jgetf_GET_INSTANCE(CommonStrings__s_getInstance_0()), l_e) ))
+        (( jm_put_4__hSSSU__xString_String_String_0(LogUtil__s_getInstance_0(), jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_5b7e462e3a1b527a)), jgetf_GET_INSTANCE(CommonStrings__s_getInstance_0()), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -201,7 +201,7 @@ NullGameCanvas__m_unPause_0() {
     (( 0 )); return
 }
 functions -M NullGameCanvas__m_unPause_0 1 1
-NullGameCanvas__m_initCommands_1__pO() {
+NullGameCanvas__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
     local -i l_cmdListener=0
     (( l_cmdListener = p_cmdListener ))
@@ -209,13 +209,13 @@ NullGameCanvas__m_initCommands_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCommandListener_1__hO(this, l_cmdListener) ))
+    (( jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M NullGameCanvas__m_initCommands_1__pO 2 2
+functions -M NullGameCanvas__m_initCommands_1__pO__xCommandListener 2 2
 NullGameCanvas__m_buildGameInit_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_isProgress=${2/#$jMIN/$jMINX}
     local -i l_isProgress=0
@@ -223,22 +223,22 @@ NullGameCanvas__m_buildGameInit_1__pZ() {
     (( 0 )); return
 }
 functions -M NullGameCanvas__m_buildGameInit_1__pZ 2 2
-NullGameCanvas__m_draw_1__pO() {
+NullGameCanvas__m_draw_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M NullGameCanvas__m_draw_1__pO 2 2
+functions -M NullGameCanvas__m_draw_1__pO__xGraphics 2 2
 NullGameCanvas__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        (( jm_putF_3__hSOS(NullGameCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(NullGameCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(NullGameCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(NullGameCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -247,7 +247,7 @@ NullGameCanvas__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(NullGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(NullGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

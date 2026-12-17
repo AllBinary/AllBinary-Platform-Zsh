@@ -113,7 +113,7 @@ CellPositionFactory__m_init_2__pII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(CellPositionFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(CellPositionFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -174,7 +174,7 @@ CellPositionFactory__m_getInstanceColRow_2__pII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(CellPositionFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_e455e957a99b2e0b))), jm_getColumns_0(this)), jr_str(jr_lit(jls_d4442b5167763a74))), jm_getRows_0(this)), jr_str(jr_lit(jls_87e800504a261dc8))), l_i_column), jr_str(jr_lit(jls_09ff4134381263eb))), l_i_row)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(CellPositionFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_e455e957a99b2e0b))), jm_getColumns_0(this)), jr_str(jr_lit(jls_d4442b5167763a74))), jm_getRows_0(this)), jr_str(jr_lit(jls_87e800504a261dc8))), l_i_column), jr_str(jr_lit(jls_09ff4134381263eb))), l_i_row)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

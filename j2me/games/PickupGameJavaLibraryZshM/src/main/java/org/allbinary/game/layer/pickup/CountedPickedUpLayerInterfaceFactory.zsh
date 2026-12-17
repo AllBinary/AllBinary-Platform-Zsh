@@ -83,7 +83,7 @@ CountedPickedUpLayerInterfaceFactory__new_3() {
     (( this )); return
 }
 functions -M CountedPickedUpLayerInterfaceFactory__new_3 3 3
-CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII() {
+CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_hashtable=0 l_x=0 l_y=0 l_z=0
     (( l_hashtable = p_hashtable ))
@@ -96,7 +96,7 @@ CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII() {
     fi
     (( 0 )); return
 }
-functions -M CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII 5 5
+functions -M CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int 5 5
 CountedPickedUpLayerInterfaceFactory__m_getTotal_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ((-1)) )); return

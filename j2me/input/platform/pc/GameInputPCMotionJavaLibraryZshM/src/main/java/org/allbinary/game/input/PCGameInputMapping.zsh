@@ -51,11 +51,11 @@ PCGameInputMapping__new_0() {
     (( this )); return
 }
 functions -M PCGameInputMapping__new_0 0 0
-PCGameInputMapping__m_init_1__pO() {
+PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0
     (( l_abeClientInformation = p_abeClientInformation ))
-    (( jm_putF_3__hSOS(PCGameInputMapping__uget_logUtil(this), jgetf_START(PCGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PCGameInputMapping__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(PCGameInputMapping__uget_logUtil(this), jgetf_START(PCGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PCGameInputMapping__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -75,7 +75,7 @@ PCGameInputMapping__m_init_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation) ))
+    (( PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,15 +84,15 @@ PCGameInputMapping__m_init_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_save_1__hO(this, l_abeClientInformation) ))
+        (( jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M PCGameInputMapping__m_init_1__pO 2 2
-PCGameInputMapping__m_isDelete_1__pO() {
+functions -M PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface 2 2
+PCGameInputMapping__m_isDelete_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
@@ -103,13 +103,13 @@ PCGameInputMapping__m_isDelete_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PCGameInputMapping__m_isDelete_1__pO 2 2
-PCGameInputMapping__m_isSystemInput_1__pO() {
+functions -M PCGameInputMapping__m_isDelete_1__pO__xInput 2 2
+PCGameInputMapping__m_isSystemInput_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M PCGameInputMapping__m_isSystemInput_1__pO 2 2
+functions -M PCGameInputMapping__m_isSystemInput_1__pO__xInput 2 2
 

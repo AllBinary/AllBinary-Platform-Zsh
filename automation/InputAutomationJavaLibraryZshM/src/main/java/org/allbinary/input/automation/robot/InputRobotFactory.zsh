@@ -65,7 +65,7 @@ InputRobotFactory__s_getInstance_0() {
 functions -M InputRobotFactory__s_getInstance_0 0 0
 InputRobotFactory__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_graphenv=0 l_screens=0 l_inputRobotInterface=0 l_i=0 jfirst_N70404=0 l_e=0
+    local -i l_graphenv=0 l_screens=0 l_inputRobotInterface=0 l_i=0 jfirst_N70473=0 l_e=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -82,12 +82,12 @@ InputRobotFactory__init_0() {
         fi
         (( l_inputRobotInterface = 0 ))
         (( l_i = 0 ))
-        (( jfirst_N70404 = 1 ))
+        (( jfirst_N70473 = 1 ))
         while true; do
-            if (( (!jfirst_N70404) )); then
+            if (( (!jfirst_N70473) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N70404 = 0 ))
+            (( jfirst_N70473 = 0 ))
             if (( (!jt(jb((l_i < jr_alen(l_screens))))) )); then
                 break
             fi
@@ -95,11 +95,11 @@ InputRobotFactory__init_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f7eb82ff04dcfbca)), jm_getName_0(l_inputRobotInterface)), this, jr_str(jr_lit(jls_7d4eb3f2218bf654))) ))
+            (( jm_putF_3__hSOS__xString_0_String(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f7eb82ff04dcfbca)), jm_getName_0(l_inputRobotInterface)), this, jr_str(jr_lit(jls_7d4eb3f2218bf654))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSO(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface) ))
+            (( jm_put_2__hSO__xString_InputRobotInterface(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -107,7 +107,7 @@ InputRobotFactory__init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_dd7c2b2d87216464)), jr_strOfLong(jm_size_0(InputRobotFactory__uget_hashtable(this)))), this, jr_str(jr_lit(jls_7d4eb3f2218bf654))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_dd7c2b2d87216464)), jr_strOfLong(jm_size_0(InputRobotFactory__uget_hashtable(this)))), this, jr_str(jr_lit(jls_7d4eb3f2218bf654))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -116,7 +116,7 @@ InputRobotFactory__init_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jgetf_EXCEPTION(InputRobotFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InputRobotFactory__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputRobotFactory__uget_logUtil(this), jgetf_EXCEPTION(InputRobotFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InputRobotFactory__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -138,23 +138,23 @@ InputRobotFactory__new_0() {
     (( this )); return
 }
 functions -M InputRobotFactory__new_0 0 0
-InputRobotFactory__m_addListener_1__pO() {
+InputRobotFactory__m_addListener_1__pO__xHelpSetListener() {
     local -i this=${1/#$jMIN/$jMINX} p_helpSetListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_helpSetListenerInterface=0
     (( l_helpSetListenerInterface = p_helpSetListenerInterface ))
     (( InputRobotFactory__uset_helpSetListenerInterface(this, l_helpSetListenerInterface) ))
     (( 0 )); return
 }
-functions -M InputRobotFactory__m_addListener_1__pO 2 2
-InputRobotFactory__m_add_1__pO() {
+functions -M InputRobotFactory__m_addListener_1__pO__xHelpSetListener 2 2
+InputRobotFactory__m_add_1__pO__xInputRobotInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_inputRobotInterface=${2/#$jMIN/$jMINX}
     local -i l_inputRobotInterface=0 l_helpSet=0 l_helpSetEvent=0
     (( l_inputRobotInterface = p_inputRobotInterface ))
-    (( jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_57e5c6703650b21a)), jm_getName_0(l_inputRobotInterface)), this, jr_str(jr_lit(jls_ca677246a9cde1b0))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_57e5c6703650b21a)), jm_getName_0(l_inputRobotInterface)), this, jr_str(jr_lit(jls_ca677246a9cde1b0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface) ))
+    (( jm_put_2__hSO__xString_InputRobotInterface(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -164,39 +164,39 @@ InputRobotFactory__m_add_1__pO() {
     fi
     if (( jt(jb((InputRobotFactory__uget_helpSetListenerInterface(this) != 0))) )); then
         if (( jt(jb((l_helpSet != 0))) )); then
-            if (( jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet))) )); then
+            if (( jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet(l_helpSet))) )); then
                 (( l_helpSetEvent = HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_helpSetAdded_1__hO(InputRobotFactory__uget_helpSetListenerInterface(this), l_helpSetEvent) ))
+                (( jm_helpSetAdded_1__hO__xHelpSetEvent(InputRobotFactory__uget_helpSetListenerInterface(this), l_helpSetEvent) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             fi
         else
-            (( jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a4ab911126334788)), jm_getName_0(l_inputRobotInterface)), this, jr_str(jr_lit(jls_ca677246a9cde1b0))) ))
+            (( jm_putF_3__hSOS__xString_0_String(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a4ab911126334788)), jm_getName_0(l_inputRobotInterface)), this, jr_str(jr_lit(jls_ca677246a9cde1b0))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
     else
-        (( jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_str(jr_lit(jls_49491689a92baefd)), this, jr_str(jr_lit(jls_ca677246a9cde1b0))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputRobotFactory__uget_logUtil(this), jr_str(jr_lit(jls_49491689a92baefd)), this, jr_str(jr_lit(jls_ca677246a9cde1b0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M InputRobotFactory__m_add_1__pO 2 2
+functions -M InputRobotFactory__m_add_1__pO__xInputRobotInterface 2 2
 InputRobotFactory__m_loadLibraries_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_set=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N71653=0 l_inputRobotInterface=0
+    local -i l_set=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N71722=0 l_inputRobotInterface=0
     (( l_set = jm_keySet_0(jm_get_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_str(jr_lit(jls_ef188ebf6aa9cba9)), this, jr_str(jr_lit(jls_c40d29a7f15537eb))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputRobotFactory__uget_logUtil(this), jr_str(jr_lit(jls_ef188ebf6aa9cba9)), this, jr_str(jr_lit(jls_c40d29a7f15537eb))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -206,20 +206,20 @@ InputRobotFactory__m_loadLibraries_0() {
     fi
     (( l_size = jr_alen(l_nameArray) ))
     (( l_index = 0 ))
-    (( jfirst_N71653 = 1 ))
+    (( jfirst_N71722 = 1 ))
     while true; do
-        if (( (!jfirst_N71653) )); then
+        if (( (!jfirst_N71722) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71653 = 0 ))
+        (( jfirst_N71722 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_inputRobotInterface = jm_get_1__hO(InputRobotFactory__s_getInstance_0(), jr_aget(l_nameArray, l_index)) ))
+        (( l_inputRobotInterface = jm_get_1__hO__xString(InputRobotFactory__s_getInstance_0(), jr_aget(l_nameArray, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( InputRobotFactory__s_loadLibrary_1__hO(l_inputRobotInterface) ))
+        (( InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(l_inputRobotInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -248,7 +248,7 @@ InputRobotFactory__s_loadLibraries_1__pO() {
         (( 0 )); return
     fi
     while (( jt(jm_hasNext_0(l_iterator)) )); do
-        (( InputRobotFactory__s_loadLibrary_1__hO(jm_next_0(l_iterator)) ))
+        (( InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(jm_next_0(l_iterator)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -268,7 +268,7 @@ InputRobotFactory__s_loadLibrary_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(InterfaceUtil__s_isImplemented_2__hUO(jr_str(jr_lit(jls_b0af598e180f6a69)), l_inputRobotInterface)) )); then
+    if (( jt(InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_str(jr_lit(jls_b0af598e180f6a69)), l_inputRobotInterface)) )); then
         (( jm_putF_3__hSSS(l_logUtil, jr_concat(jr_str(jr_lit(jls_c614412c19b2e328)), jm_getName_0(l_inputRobotInterface)), jr_str(jr_lit(jls_073b959a0fec9e08)), jr_str(jr_lit(jls_c40d29a7f15537eb))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -284,8 +284,8 @@ InputRobotFactory__s_loadLibrary_1__pO() {
 functions -M InputRobotFactory__s_loadLibrary_1__pO 1 1
 InputRobotFactory__m_unloadLibraries_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_set=0 l_inputRobotInterface=0 l_inputRobotArray=0 l_size=0 l_index=0 jfirst_N72668=0 l_securedNativeLibraryInterface=0
-    (( jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_str(jr_lit(jls_0cea98bed9b1839c)), this, jr_str(jr_lit(jls_d00f5936ab556326))) ))
+    local -i l_set=0 l_inputRobotInterface=0 l_inputRobotArray=0 l_size=0 l_index=0 jfirst_N72737=0 l_securedNativeLibraryInterface=0
+    (( jm_putF_3__hSOS__xString_0_String(InputRobotFactory__uget_logUtil(this), jr_str(jr_lit(jls_0cea98bed9b1839c)), this, jr_str(jr_lit(jls_d00f5936ab556326))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -300,21 +300,21 @@ InputRobotFactory__m_unloadLibraries_0() {
     fi
     (( l_size = jr_alen(l_inputRobotArray) ))
     (( l_index = 0 ))
-    (( jfirst_N72668 = 1 ))
+    (( jfirst_N72737 = 1 ))
     while true; do
-        if (( (!jfirst_N72668) )); then
+        if (( (!jfirst_N72737) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72668 = 0 ))
+        (( jfirst_N72737 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_inputRobotInterface = jm_get_1__hO(this, jr_aget(l_inputRobotArray, l_index)) ))
+        (( l_inputRobotInterface = jm_get_1__hO__xString(this, jr_aget(l_inputRobotArray, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(InterfaceUtil__s_isImplemented_2__hUO(jr_str(jr_lit(jls_b0af598e180f6a69)), l_inputRobotInterface)) )); then
-            (( jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a60ab6c0c4c17d97)), jm_getName_0(l_inputRobotInterface)), this, jr_str(jr_lit(jls_d00f5936ab556326))) ))
+        if (( jt(InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_str(jr_lit(jls_b0af598e180f6a69)), l_inputRobotInterface)) )); then
+            (( jm_putF_3__hSOS__xString_0_String(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a60ab6c0c4c17d97)), jm_getName_0(l_inputRobotInterface)), this, jr_str(jr_lit(jls_d00f5936ab556326))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -341,7 +341,7 @@ InputRobotFactory__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
     local -i l_name=0
     (( l_name = p_name ))
-    (( jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_d66e8009d62843b7)), l_name), this, jr_str(jr_lit(jls_7d4eb3f2218bf654))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_d66e8009d62843b7)), l_name), this, jr_str(jr_lit(jls_7d4eb3f2218bf654))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

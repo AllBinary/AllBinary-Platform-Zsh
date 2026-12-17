@@ -79,9 +79,9 @@ AssignWaypointsUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M AssignWaypointsUtil__s_getInstance_0 0 0
-AssignWaypointsUtil__m_set_2__pOO() {
+AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_unitLayer=${2/#$jMIN/$jMINX} p_ownerAdvancedRTSGameLayer=${3/#$jMIN/$jMINX}
-    local -i l_unitLayer=0 l_ownerAdvancedRTSGameLayer=0 l_list=0 l_unitWaypointBehavior=0 l_index=0 jfirst_N79143=0 l_ownedWaypointLayer=0 l_waypointLayer=0 l_e=0 l_commonStrings=0
+    local -i l_unitLayer=0 l_ownerAdvancedRTSGameLayer=0 l_list=0 l_unitWaypointBehavior=0 l_index=0 jfirst_N79158=0 l_ownedWaypointLayer=0 l_waypointLayer=0 l_e=0 l_commonStrings=0
     (( l_unitLayer = p_unitLayer ))
     (( l_ownerAdvancedRTSGameLayer = p_ownerAdvancedRTSGameLayer ))
     while true; do
@@ -94,12 +94,12 @@ AssignWaypointsUtil__m_set_2__pOO() {
             break
         fi
         (( l_index = ji((jm_size_0(l_list) - 1)) ))
-        (( jfirst_N79143 = 1 ))
+        (( jfirst_N79158 = 1 ))
         while true; do
-            if (( (!jfirst_N79143) )); then
+            if (( (!jfirst_N79158) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N79143 = 0 ))
+            (( jfirst_N79158 = 0 ))
             if (( (!jt(jb((l_index >= 0)))) )); then
                 break
             fi
@@ -107,7 +107,7 @@ AssignWaypointsUtil__m_set_2__pOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer) ))
+            (( jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -124,7 +124,7 @@ AssignWaypointsUtil__m_set_2__pOO() {
             break
         fi
         if (( jt(jb((l_waypointLayer != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()))) )); then
-            (( jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer) ))
+            (( jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -142,7 +142,7 @@ AssignWaypointsUtil__m_set_2__pOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(AssignWaypointsUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_88086a3f729e44aa)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AssignWaypointsUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_88086a3f729e44aa)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -152,7 +152,7 @@ AssignWaypointsUtil__m_set_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M AssignWaypointsUtil__m_set_2__pOO 3 3
+functions -M AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_88086a3f729e44aa=(115 101 116)
 

@@ -84,15 +84,15 @@ ImageCopyUtil__new_0() {
     (( this )); return
 }
 functions -M ImageCopyUtil__new_0 0 0
-ImageCopyUtil__m_createImageForRotation_1__pO() {
+ImageCopyUtil__m_createImageForRotation_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX}
     local -i l_originalImage=0
     (( l_originalImage = p_originalImage ))
-    (( jm_createImage_1__hO(this, l_originalImage) )); return
+    (( jm_createImage_1__hO__xImage(this, l_originalImage) )); return
     (( 0 )); return
 }
-functions -M ImageCopyUtil__m_createImageForRotation_1__pO 2 2
-ImageCopyUtil__m_createImage_1__pO() {
+functions -M ImageCopyUtil__m_createImageForRotation_1__pO__xImage 2 2
+ImageCopyUtil__m_createImage_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0
     (( l_originalImage = p_originalImage ))
@@ -101,7 +101,7 @@ ImageCopyUtil__m_createImage_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jm_isMutable_0(l_image)) )); then
-        (( jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this)) ))
+        (( jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -114,8 +114,8 @@ ImageCopyUtil__m_createImage_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ImageCopyUtil__m_createImage_1__pO 2 2
-ImageCopyUtil__m_createImageScale_3__pODZ() {
+functions -M ImageCopyUtil__m_createImage_1__pO__xImage 2 2
+ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_canvasScale=${3/#$jMIN/$jMINX} p_resize=${4/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_canvasScale=0 l_resize=0 l_newWidth=0 l_newHeight=0 l_image=0 l_halfWidthDelta=0 l_halfHeightDelta=0 l_graphics=0
     (( l_originalImage = p_originalImage ))
@@ -154,7 +154,7 @@ ImageCopyUtil__m_createImageScale_3__pODZ() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this)) ))
+        (( jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -167,7 +167,7 @@ ImageCopyUtil__m_createImageScale_3__pODZ() {
     fi
     (( 0 )); return
 }
-functions -M ImageCopyUtil__m_createImageScale_3__pODZ 4 4
+functions -M ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_dea9fd9f3fc99b3a=(78 111 116 32 77 117 116 97 98 108 101)
 

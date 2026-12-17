@@ -128,13 +128,13 @@ CustomTextAnimationFactory__m_getInstance_1__pI() {
     (( 0 )); return
 }
 functions -M CustomTextAnimationFactory__m_getInstance_1__pI 2 2
-CustomTextAnimationFactory__m_setInitialScale_1__pO() {
+CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
     (( 0 )); return
 }
-functions -M CustomTextAnimationFactory__m_setInitialScale_1__pO 2 2
+functions -M CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2 2
 CustomTextAnimationFactory__m_getWidth_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_stringWidth_1__hS(CustomTextAnimationFactory__uget_font(this), CustomTextAnimationFactory__uget_text(this)) )); return

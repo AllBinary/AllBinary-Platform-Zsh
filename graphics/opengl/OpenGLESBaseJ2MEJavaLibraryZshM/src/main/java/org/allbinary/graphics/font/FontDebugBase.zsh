@@ -61,7 +61,7 @@ FontDebugBase__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M FontDebugBase__s_getInstance_0 0 0
-FontDebugBase__m_debugMetrics_4__pODOO() {
+FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_currentFont=${2/#$jMIN/$jMINX} p_convertedTextSize=${3/#$jMIN/$jMINX} p_displayMetrics=${4/#$jMIN/$jMINX} p_stringBuffer=${5/#$jMIN/$jMINX}
     local -i l_currentFont=0 l_convertedTextSize=0 l_displayMetrics=0 l_stringBuffer=0
     (( l_currentFont = p_currentFont ))
@@ -70,16 +70,16 @@ FontDebugBase__m_debugMetrics_4__pODOO() {
     (( l_stringBuffer = p_stringBuffer ))
     (( 0 )); return
 }
-functions -M FontDebugBase__m_debugMetrics_4__pODOO 5 5
-FontDebugBase__m_debugDpi_2__pIO() {
+functions -M FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker 5 5
+FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_densityDpi=${2/#$jMIN/$jMINX} p_stringBuffer=${3/#$jMIN/$jMINX}
     local -i l_densityDpi=0 l_stringBuffer=0
     (( l_densityDpi = p_densityDpi ))
     (( l_stringBuffer = p_stringBuffer ))
     (( 0 )); return
 }
-functions -M FontDebugBase__m_debugDpi_2__pIO 3 3
-FontDebugBase__m_debugDimension_4__pODIO() {
+functions -M FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker 3 3
+FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_currentFont=${2/#$jMIN/$jMINX} p_convertedTextSize=${3/#$jMIN/$jMINX} p_longestDimensionTotalPixels=${4/#$jMIN/$jMINX} p_stringBuffer=${5/#$jMIN/$jMINX}
     local -i l_currentFont=0 l_convertedTextSize=0 l_longestDimensionTotalPixels=0 l_stringBuffer=0
     (( l_currentFont = p_currentFont ))
@@ -88,7 +88,7 @@ FontDebugBase__m_debugDimension_4__pODIO() {
     (( l_stringBuffer = p_stringBuffer ))
     (( 0 )); return
 }
-functions -M FontDebugBase__m_debugDimension_4__pODIO 5 5
+functions -M FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker 5 5
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_ad4bc0c1f62ca99d=(115 101 116 70 111 110 116)
 

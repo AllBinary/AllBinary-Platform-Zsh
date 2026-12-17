@@ -74,7 +74,7 @@ BaseCircularPool__m_getNextInstance_0() {
     (( 0 )); return
 }
 functions -M BaseCircularPool__m_getNextInstance_0 1 1
-BaseCircularPool__m_init_1__pO() {
+BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryObjectFactoryInterface=${2/#$jMIN/$jMINX}
     local -i l_allBinaryObjectFactoryInterface=0 l_size=0 l_index=0 jfirst_N66710=0
     (( l_allBinaryObjectFactoryInterface = p_allBinaryObjectFactoryInterface ))
@@ -106,7 +106,7 @@ BaseCircularPool__m_init_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M BaseCircularPool__m_init_1__pO 2 2
+functions -M BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface 2 2
 BaseCircularPool__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0

@@ -55,7 +55,7 @@ UniformTextureOpenGLProcessor__new_2() {
     (( this )); return
 }
 functions -M UniformTextureOpenGLProcessor__new_2 2 2
-UniformTextureOpenGLProcessor__m_process_3__pOOI() {
+UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_unused=${3/#$jMIN/$jMINX} p_index=${4/#$jMIN/$jMINX}
     local -i l_gl=0 l_unused=0 l_index=0
     (( l_gl = p_gl ))
@@ -63,5 +63,5 @@ UniformTextureOpenGLProcessor__m_process_3__pOOI() {
     (( l_index = p_index ))
     (( 0 )); return
 }
-functions -M UniformTextureOpenGLProcessor__m_process_3__pOOI 4 4
+functions -M UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int 4 4
 

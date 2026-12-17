@@ -56,7 +56,7 @@ UserDomNode__new_1() {
     (( this )); return
 }
 functions -M UserDomNode__new_1 1 1
-UserDomNode__m_toXmlNode_1__pO() {
+UserDomNode__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_EMPTY_STRING=0 l_hashMap=0
     (( l_document = p_document ))
@@ -80,10 +80,10 @@ UserDomNode__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserData__sget_NAME(), l_hashMap) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UserData__sget_NAME(), l_hashMap) )); return
     (( 0 )); return
 }
-functions -M UserDomNode__m_toXmlNode_1__pO 2 2
+functions -M UserDomNode__m_toXmlNode_1__pO__xDocument 2 2
 UserDomNode__m_toXmlDoc_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

@@ -83,7 +83,7 @@ RootCategoryPropertiesAbstract__m_setValue_1__pS() {
     (( 0 )); return
 }
 functions -M RootCategoryPropertiesAbstract__m_setValue_1__pS 2 2
-RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO() {
+RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
@@ -93,7 +93,7 @@ RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO 2 2
+functions -M RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath 2 2
 RootCategoryPropertiesAbstract__m_setRootFilePath_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
@@ -132,7 +132,7 @@ RootCategoryPropertiesAbstract__m_isRoot_0() {
     (( 0 )); return
 }
 functions -M RootCategoryPropertiesAbstract__m_isRoot_0 1 1
-RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO() {
+RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryHierarchyInterface=${2/#$jMIN/$jMINX}
     local -i l_categoryHierarchyInterface=0
     (( l_categoryHierarchyInterface = p_categoryHierarchyInterface ))
@@ -142,15 +142,15 @@ RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO 2 2
-RootCategoryPropertiesAbstract__m_getPath_1__pO() {
+functions -M RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface 2 2
+RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryHierarchyInterface=${2/#$jMIN/$jMINX}
     local -i l_categoryHierarchyInterface=0
     (( l_categoryHierarchyInterface = p_categoryHierarchyInterface ))
     (( AbPath__s_createAbPath_0() )); return
     (( 0 )); return
 }
-functions -M RootCategoryPropertiesAbstract__m_getPath_1__pO 2 2
+functions -M RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface 2 2
 RootCategoryPropertiesAbstract__m_getFileName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RootCategoryPropertiesAbstract__uget_fileName(this) )); return
@@ -199,14 +199,14 @@ RootCategoryPropertiesAbstract__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M RootCategoryPropertiesAbstract__m_toValidationInfoDoc_0 1 1
-RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO() {
+RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO 2 2
+functions -M RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument 2 2
 RootCategoryPropertiesAbstract__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

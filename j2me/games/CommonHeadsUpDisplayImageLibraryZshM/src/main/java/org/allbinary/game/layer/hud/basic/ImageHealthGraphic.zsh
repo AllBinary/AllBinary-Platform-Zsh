@@ -33,7 +33,7 @@ ImageHealthGraphic__initFields() {
 functions -M ImageHealthGraphic__initFields 1 1
 ImageHealthGraphic__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX} p_healthInterface=${3/#$jMIN/$jMINX} p_location=${4/#$jMIN/$jMINX} p_direction=${5/#$jMIN/$jMINX}
-    local -i l_animationInterface=0 l_healthInterface=0 l_location=0 l_direction=0 l_imageCacheFactory=0 l_numOfHealth=0 jfirst_N71179=0 jfirst_N71337=0 l_index=0 jfirst_N71345=0
+    local -i l_animationInterface=0 l_healthInterface=0 l_location=0 l_direction=0 l_imageCacheFactory=0 l_numOfHealth=0 jfirst_N71206=0 jfirst_N71364=0 l_index=0 jfirst_N71372=0
     (( l_animationInterface = p_animationInterface ))
     (( l_healthInterface = p_healthInterface ))
     (( l_location = p_location ))
@@ -52,16 +52,16 @@ ImageHealthGraphic__init_4() {
         (( 0 )); return
     fi
     (( l_numOfHealth = 0 ))
-    (( jfirst_N71179 = 1 ))
+    (( jfirst_N71206 = 1 ))
     while true; do
-        if (( (!jfirst_N71179) )); then
+        if (( (!jfirst_N71206) )); then
             (( l_numOfHealth = ji((l_numOfHealth + 1)) ))
         fi
-        (( jfirst_N71179 = 0 ))
+        (( jfirst_N71206 = 0 ))
         if (( (!jt(jb((l_numOfHealth <= ImageHealthGraphic__uget_max(this))))) )); then
             break
         fi
-        (( jr_aset(ImageHealthGraphic__uget_image(this), l_numOfHealth, jm_get_3__hOII(l_imageCacheFactory, this, ji((l_numOfHealth + ji((1 * 10)))), 10)) ))
+        (( jr_aset(ImageHealthGraphic__uget_image(this), l_numOfHealth, jm_get_3__hOII__x0_int_int(l_imageCacheFactory, this, ji((l_numOfHealth + ji((1 * 10)))), 10)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -70,26 +70,26 @@ ImageHealthGraphic__init_4() {
         (( 0 )); return
     fi
     (( l_numOfHealth = 0 ))
-    (( jfirst_N71337 = 1 ))
+    (( jfirst_N71364 = 1 ))
     while true; do
-        if (( (!jfirst_N71337) )); then
+        if (( (!jfirst_N71364) )); then
             (( l_numOfHealth = ji((l_numOfHealth + 1)) ))
         fi
-        (( jfirst_N71337 = 0 ))
+        (( jfirst_N71364 = 0 ))
         if (( (!jt(jb((l_numOfHealth <= ImageHealthGraphic__uget_max(this))))) )); then
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N71345 = 1 ))
+        (( jfirst_N71372 = 1 ))
         while true; do
-            if (( (!jfirst_N71345) )); then
+            if (( (!jfirst_N71372) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71345 = 0 ))
+            (( jfirst_N71372 = 0 ))
             if (( (!jt(jb((l_index < l_numOfHealth)))) )); then
                 break
             fi
-            (( jm_paint_3__hUII(ImageHealthGraphic__uget_animationInterface(this), jm_getGraphics_0(jr_aget(ImageHealthGraphic__uget_image(this), l_numOfHealth)), ji((l_numOfHealth * 10)), 0) ))
+            (( jm_paint_3__hUII__x0_int_int(ImageHealthGraphic__uget_animationInterface(this), jm_getGraphics_0(jr_aget(ImageHealthGraphic__uget_image(this), l_numOfHealth)), ji((l_numOfHealth * 10)), 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -116,15 +116,15 @@ ImageHealthGraphic__new_4() {
     (( this )); return
 }
 functions -M ImageHealthGraphic__new_4 4 4
-ImageHealthGraphic__m_paint_1__pO() {
+ImageHealthGraphic__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_drawImage_4__hOUUI(l_graphics, jr_aget(ImageHealthGraphic__uget_image(this), ImageHealthGraphic__uget_max(this)), ImageHealthGraphic__uget_x(this), ImageHealthGraphic__uget_y(this), Anchor__sget_TOP_LEFT()) ))
+    (( jm_drawImage_4__hOUUI__x0_0_0_int(l_graphics, jr_aget(ImageHealthGraphic__uget_image(this), ImageHealthGraphic__uget_max(this)), ImageHealthGraphic__uget_x(this), ImageHealthGraphic__uget_y(this), Anchor__sget_TOP_LEFT()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageHealthGraphic__m_paint_1__pO 2 2
+functions -M ImageHealthGraphic__m_paint_1__pO__xGraphics 2 2
 

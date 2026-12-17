@@ -79,7 +79,7 @@ MakeCountedPartsSingletonArrayFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M MakeCountedPartsSingletonArrayFactory__s_getInstance_0 0 0
-MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA() {
+MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA() {
     local -i this=${1/#$jMIN/$jMINX} p_partInterfaceArray=${2/#$jMIN/$jMINX}
     local -i l_partInterfaceArray=0 l_index=0 jfirst_N69594=0 l_countedBasicArrayList=0 l_layerInterfaceFactoryInterface=0 l_size=0 jfirst_N69846=0 l_stringBuffer=0 l_commonStrings=0 l_newPartInterfaceArray=0 l_newSize=0 jfirst_N70449=0
     (( l_partInterfaceArray = p_partInterfaceArray ))
@@ -128,7 +128,7 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface)) ))
+        (( jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -160,7 +160,7 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(MakeCountedPartsSingletonArrayFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(MakeCountedPartsSingletonArrayFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -190,7 +190,7 @@ MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA() {
     (( l_newPartInterfaceArray )); return
     (( 0 )); return
 }
-functions -M MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA 2 2
+functions -M MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_8e236bce36c08e21=(84 111 116 97 108 32 80 97 114 116 115 58 32)
 typeset -ga jls_4a326371876c679c=(32 67 111 117 110 116 101 100 58 32)

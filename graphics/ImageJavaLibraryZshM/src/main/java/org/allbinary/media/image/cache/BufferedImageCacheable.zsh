@@ -41,7 +41,7 @@ BufferedImageCacheable__init_1() {
     fi
     (( BufferedImageCacheable__initFields(this) ))
     (( BufferedImageCacheable__uset_key(this, l_key) ))
-    (( jm_setBufferedImage_1__hO(this, BufferedImage__new_3(jm_getWidth_0(l_key), jm_getHeight_0(l_key), jm_getType_0(l_key))) ))
+    (( jm_setBufferedImage_1__hO__xBufferedImage(this, BufferedImage__new_3(jm_getWidth_0(l_key), jm_getHeight_0(l_key), jm_getType_0(l_key))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -72,14 +72,14 @@ BufferedImageCacheable__m_getBufferedImage_0() {
     (( 0 )); return
 }
 functions -M BufferedImageCacheable__m_getBufferedImage_0 1 1
-BufferedImageCacheable__m_setBufferedImage_1__pO() {
+BufferedImageCacheable__m_setBufferedImage_1__pO__xBufferedImage() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX}
     local -i l_bufferedImage=0
     (( l_bufferedImage = p_bufferedImage ))
     (( BufferedImageCacheable__uset_bufferedImage(this, l_bufferedImage) ))
     (( 0 )); return
 }
-functions -M BufferedImageCacheable__m_setBufferedImage_1__pO 2 2
+functions -M BufferedImageCacheable__m_setBufferedImage_1__pO__xBufferedImage 2 2
 BufferedImageCacheable__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0

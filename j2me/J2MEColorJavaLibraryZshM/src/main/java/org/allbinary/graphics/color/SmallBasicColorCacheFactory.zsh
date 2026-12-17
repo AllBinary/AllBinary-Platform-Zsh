@@ -88,7 +88,7 @@ SmallBasicColorCacheFactory__new_0() {
     (( this )); return
 }
 functions -M SmallBasicColorCacheFactory__new_0 0 0
-SmallBasicColorCacheFactory__m_add_1__pO() {
+SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicDefaultColor=${2/#$jMIN/$jMINX}
     local -i l_basicDefaultColor=0
     (( l_basicDefaultColor = p_basicDefaultColor ))
@@ -103,7 +103,7 @@ SmallBasicColorCacheFactory__m_add_1__pO() {
     (( SmallBasicColorCacheFactory__uset_colorIndex(this, ji((SmallBasicColorCacheFactory__uget_colorIndex(this) + 1))) ))
     (( 0 )); return
 }
-functions -M SmallBasicColorCacheFactory__m_add_1__pO 2 2
+functions -M SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor 2 2
 SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_colorAsInt=${2/#$jMIN/$jMINX}
     local -i l_colorAsInt=0 l_basicColor=0 l_index=0 jfirst_N66862=0 l_ALPHA_MASK=0
@@ -131,7 +131,7 @@ SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(this, l_basicColor) ))
+    (( jm_add_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

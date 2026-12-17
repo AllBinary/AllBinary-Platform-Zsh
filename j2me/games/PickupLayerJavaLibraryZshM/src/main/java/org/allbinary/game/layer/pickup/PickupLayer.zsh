@@ -66,7 +66,7 @@ PickupLayer__init_7() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_2__hOO(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface) ))
+    (( jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,7 +85,7 @@ PickupLayer__new_7() {
     (( this )); return
 }
 functions -M PickupLayer__new_7 7 7
-PickupLayer__m_init_2__pOO() {
+PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation() {
     local -i this=${1/#$jMIN/$jMINX} p_pickedUpLayerInterfaceFactoryInterface=${2/#$jMIN/$jMINX} p_animationInterface=${3/#$jMIN/$jMINX}
     local -i l_pickedUpLayerInterfaceFactoryInterface=0 l_animationInterface=0
     (( l_pickedUpLayerInterfaceFactoryInterface = p_pickedUpLayerInterfaceFactoryInterface ))
@@ -98,7 +98,7 @@ PickupLayer__m_init_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M PickupLayer__m_init_2__pOO 3 3
+functions -M PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation 3 3
 PickupLayer__m_initXYZ_3__pIII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX} p_z=${4/#$jMIN/$jMINX}
     local -i l_x=0 l_y=0 l_z=0
@@ -112,7 +112,7 @@ PickupLayer__m_initXYZ_3__pIII() {
     (( 0 )); return
 }
 functions -M PickupLayer__m_initXYZ_3__pIII 4 4
-PickupLayer__m_paint_1__pO() {
+PickupLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_viewPosition=0 l_viewX=0 l_viewY=0
     (( l_graphics = p_graphics ))
@@ -128,14 +128,14 @@ PickupLayer__m_paint_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PickupLayer__m_paint_1__pO 2 2
-PickupLayer__m_paintThreed_1__pO() {
+functions -M PickupLayer__m_paint_1__pO__xGraphics 2 2
+PickupLayer__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_viewPosition=0 l_viewX=0 l_viewY=0
     (( l_graphics = p_graphics ))
@@ -151,13 +151,13 @@ PickupLayer__m_paintThreed_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3) ))
+    (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(PickupLayer__uget_animationInterface(this), l_graphics, l_viewX, l_viewY, 3) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PickupLayer__m_paintThreed_1__pO 2 2
+functions -M PickupLayer__m_paintThreed_1__pO__xGraphics 2 2
 PickupLayer__m_getPickedUpLayerInterfaceFactoryInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PickupLayer__uget_pickedUpLayerInterfaceFactoryInterface(this) )); return
@@ -209,16 +209,16 @@ PickupLayer__m_getDamage_1__pI() {
     (( 0 )); return
 }
 functions -M PickupLayer__m_getDamage_1__pI 2 2
-PickupLayer__m_set_1__pO() {
+PickupLayer__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0 l_openGLSurfaceChangedInterface=0
     (( l_gl = p_gl ))
     (( l_openGLSurfaceChangedInterface = PickupLayer__uget_animationInterface(this) ))
-    (( jm_set_1__hO(l_openGLSurfaceChangedInterface, l_gl) ))
+    (( jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PickupLayer__m_set_1__pO 2 2
+functions -M PickupLayer__m_set_1__pO__xGL 2 2
 

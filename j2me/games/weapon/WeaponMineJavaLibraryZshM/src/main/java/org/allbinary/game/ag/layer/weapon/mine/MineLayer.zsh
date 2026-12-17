@@ -83,7 +83,7 @@ MineLayer__m_initXYZ_3__pIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this) ))
+    (( jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

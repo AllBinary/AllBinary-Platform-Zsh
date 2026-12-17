@@ -50,7 +50,7 @@ PathFinderGraphVisitorFactoryBase__new_0() {
     (( this )); return
 }
 functions -M PathFinderGraphVisitorFactoryBase__new_0 0 0
-PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO() {
+PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -60,5 +60,5 @@ PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO 2 2
+functions -M PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap 2 2
 

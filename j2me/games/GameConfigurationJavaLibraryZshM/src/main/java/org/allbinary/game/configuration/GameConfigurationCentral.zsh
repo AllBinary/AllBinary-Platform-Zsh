@@ -151,7 +151,7 @@ GameConfigurationCentral__new_0() {
     (( this )); return
 }
 functions -M GameConfigurationCentral__new_0 0 0
-GameConfigurationCentral__m_load_1__pO() {
+GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_commonStrings=0 l_smallIntegerSingletonFactory=0 l_keyValuePersistance=0 l_list=0 l_hashtable=0 l_anyType=0 l_value=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -172,7 +172,7 @@ GameConfigurationCentral__m_load_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation) ))
+        (( jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -189,7 +189,7 @@ GameConfigurationCentral__m_load_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_value = jm_get_1__hO(l_hashtable, l_anyType) ))
+            (( l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -198,7 +198,7 @@ GameConfigurationCentral__m_load_1__pO() {
                 break
             fi
         else
-            (( jm_putF_3__hSOS(GameConfigurationCentral__uget_logUtil(this), jr_str(jr_lit(jls_d379385a34e0d34e)), this, jgetf_LOAD(l_commonStrings)) ))
+            (( jm_putF_3__hSOS__xString_0_String(GameConfigurationCentral__uget_logUtil(this), jr_str(jr_lit(jls_d379385a34e0d34e)), this, jgetf_LOAD(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -208,7 +208,7 @@ GameConfigurationCentral__m_load_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(GameConfigurationCentral__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_LOAD(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(GameConfigurationCentral__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_LOAD(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -218,7 +218,7 @@ GameConfigurationCentral__m_load_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GameConfigurationCentral__m_load_1__pO 2 2
+functions -M GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface 2 2
 GameConfigurationCentral__m_setGameControlFidelity_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_gameControlFidelity=${2/#$jMIN/$jMINX}
     local -i l_gameControlFidelity=0

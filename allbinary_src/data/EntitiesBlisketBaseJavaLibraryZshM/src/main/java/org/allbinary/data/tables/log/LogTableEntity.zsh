@@ -97,17 +97,17 @@ LogTableEntity__m_deleteWhere_2__pSS() {
     (( 0 )); return
 }
 functions -M LogTableEntity__m_deleteWhere_2__pSS 3 3
-LogTableEntity__m_insert_1__pO() {
+LogTableEntity__m_insert_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_values=${2/#$jMIN/$jMINX}
     local -i l_values=0
     (( l_values = p_values ))
-    (( AbSqlBean__m_insert_1__hO(this, l_values) ))
+    (( AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LogTableEntity__m_insert_1__pO 2 2
+functions -M LogTableEntity__m_insert_1__pO__xBasicArrayList 2 2
 LogTableEntity__m_dropTable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AbSqlBean__m_dropTable_0(this) )); return

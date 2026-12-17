@@ -109,7 +109,7 @@ GameKeyCompleteMotionGestureInputEvent__m_update_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(GameKeyCompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(GameKeyCompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -120,28 +120,28 @@ GameKeyCompleteMotionGestureInputEvent__m_update_0() {
     (( 0 )); return
 }
 functions -M GameKeyCompleteMotionGestureInputEvent__m_update_0 1 1
-GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO() {
+GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, l_gameKeyEvent) ))
     (( 0 )); return
 }
-functions -M GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO 2 2
+functions -M GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent 2 2
 GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this) )); return
     (( 0 )); return
 }
 functions -M GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 1 1
-GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO() {
+GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKey=${2/#$jMIN/$jMINX}
     local -i l_gameKey=0
     (( l_gameKey = p_gameKey ))
     (( GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, l_gameKey) ))
     (( 0 )); return
 }
-functions -M GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO 2 2
+functions -M GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey 2 2
 GameKeyCompleteMotionGestureInputEvent__m_getGameKey_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GameKeyCompleteMotionGestureInputEvent__uget_gameKey(this) )); return

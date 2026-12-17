@@ -56,15 +56,15 @@ ProgressPaintable__new_1() {
     (( this )); return
 }
 functions -M ProgressPaintable__new_1 1 1
-ProgressPaintable__m_paint_1__pO() {
+ProgressPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paint2_1__hO(ProgressPaintable__uget_progressCanvas(this), l_graphics) ))
+    (( jm_paint2_1__hO__xGraphics(ProgressPaintable__uget_progressCanvas(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ProgressPaintable__m_paint_1__pO 2 2
+functions -M ProgressPaintable__m_paint_1__pO__xGraphics 2 2
 

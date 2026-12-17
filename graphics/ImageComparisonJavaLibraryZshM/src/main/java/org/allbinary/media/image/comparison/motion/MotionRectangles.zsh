@@ -46,11 +46,11 @@ MotionRectangles__init_2() {
     fi
     (( MotionRectangles__initFields(this) ))
     (( MotionRectangles__uset_name(this, l_name) ))
-    (( jm_setImageComparisonResult_1__hO(this, l_imageComparisonResult) ))
+    (( jm_setImageComparisonResult_1__hO__xImageComparisonResult(this, l_imageComparisonResult) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVector_1__hO(this, BasicArrayListD__new_0()) ))
+    (( jm_setVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -75,14 +75,14 @@ MotionRectangles__m_getVector_0() {
     (( 0 )); return
 }
 functions -M MotionRectangles__m_getVector_0 1 1
-MotionRectangles__m_setVector_1__pO() {
+MotionRectangles__m_setVector_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_rectangleVector=${2/#$jMIN/$jMINX}
     local -i l_rectangleVector=0
     (( l_rectangleVector = p_rectangleVector ))
     (( MotionRectangles__uset_rectangleVector(this, l_rectangleVector) ))
     (( 0 )); return
 }
-functions -M MotionRectangles__m_setVector_1__pO 2 2
+functions -M MotionRectangles__m_setVector_1__pO__xBasicArrayList 2 2
 MotionRectangles__m_getName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MotionRectangles__uget_name(this) )); return
@@ -95,12 +95,12 @@ MotionRectangles__m_getImageComparisonResult_0() {
     (( 0 )); return
 }
 functions -M MotionRectangles__m_getImageComparisonResult_0 1 1
-MotionRectangles__m_setImageComparisonResult_1__pO() {
+MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult() {
     local -i this=${1/#$jMIN/$jMINX} p_imageComparisonResult=${2/#$jMIN/$jMINX}
     local -i l_imageComparisonResult=0
     (( l_imageComparisonResult = p_imageComparisonResult ))
     (( MotionRectangles__uset_imageComparisonResult(this, l_imageComparisonResult) ))
     (( 0 )); return
 }
-functions -M MotionRectangles__m_setImageComparisonResult_1__pO 2 2
+functions -M MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult 2 2
 

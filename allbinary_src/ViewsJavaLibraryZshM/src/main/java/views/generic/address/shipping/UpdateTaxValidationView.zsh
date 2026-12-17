@@ -56,7 +56,7 @@ UpdateTaxValidationView__new_1() {
 functions -M UpdateTaxValidationView__new_1 1 1
 UpdateTaxValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_count=0 l_size=0 l_index=0 jfirst_N74074=0 l_aStreetAddress=0
+    local -i l_storeFrontInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_count=0 l_size=0 l_index=0 jfirst_N75202=0 l_aStreetAddress=0
     (( UpdateTaxValidationView__uset_streetAddress(this, StreetAddress__new_1(jm_getRequest_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -65,7 +65,7 @@ UpdateTaxValidationView__m_isValid_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_isValid_2__hUO(jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), UpdateTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface), UpdateTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0))) )); then
+    if (( jt(jb((jm_isValid_2__hUO__x0_StoreFrontInterface(jm_getInstance_2__hUO__x0_StoreFrontInterface(TaxFactory__s_getInstance_0(), UpdateTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface), UpdateTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0))) )); then
         (( 0 )); return
     fi
     (( l_billingAddressesEntity = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this))) ))
@@ -85,12 +85,12 @@ UpdateTaxValidationView__m_isValid_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74074 = 1 ))
+    (( jfirst_N75202 = 1 ))
     while true; do
-        if (( (!jfirst_N74074) )); then
+        if (( (!jfirst_N75202) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74074 = 0 ))
+        (( jfirst_N75202 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -124,14 +124,14 @@ UpdateTaxValidationView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M UpdateTaxValidationView__m_toValidationInfoDoc_0 1 1
-UpdateTaxValidationView__m_toValidationInfoNode_1__pO() {
+UpdateTaxValidationView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M UpdateTaxValidationView__m_toValidationInfoNode_1__pO 2 2
+functions -M UpdateTaxValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 UpdateTaxValidationView__m_getTransformInfoInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ShippingAddressView__m_getTransformInfoInterface_0(this) )); return

@@ -115,7 +115,7 @@ FullTouchButton__m_updateRectangle_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(FullTouchButton__uget_logUtil(this), jgetf_EXCEPTION(FullTouchButton__uget_commonStrings(this)), this, jr_str(jr_lit(jls_fe19d3efba193b9e)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(FullTouchButton__uget_logUtil(this), jgetf_EXCEPTION(FullTouchButton__uget_commonStrings(this)), this, jr_str(jr_lit(jls_fe19d3efba193b9e)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

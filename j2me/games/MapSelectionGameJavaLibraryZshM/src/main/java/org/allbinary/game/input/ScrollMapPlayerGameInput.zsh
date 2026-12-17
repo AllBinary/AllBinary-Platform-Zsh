@@ -170,12 +170,12 @@ ScrollMapPlayerGameInput__m_scrollY_1__pI() {
         (( 0 )); return
     fi
     if (( jt(jb((l_anchor == Graphics__sget_TOP()))) )); then
-        (( jm_putF_3__hSOS(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str(jr_lit(jls_b5b273408b7f9cc6)), this, jr_str(jr_lit(jls_bf6fcf7cee1d66db))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str(jr_lit(jls_b5b273408b7f9cc6)), this, jr_str(jr_lit(jls_bf6fcf7cee1d66db))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((l_anchor == Graphics__sget_BOTTOM()))) )); then
-        (( jm_putF_3__hSOS(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str(jr_lit(jls_d2bb823243c5ac58)), this, jr_str(jr_lit(jls_bf6fcf7cee1d66db))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str(jr_lit(jls_d2bb823243c5ac58)), this, jr_str(jr_lit(jls_bf6fcf7cee1d66db))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -188,7 +188,7 @@ ScrollMapPlayerGameInput__m_scrollY_1__pI() {
             (( 0 )); return
         fi
     elif (( jt(jb((l_anchor == Graphics__sget_VCENTER()))) )); then
-        (( jm_putF_3__hSOS(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str(jr_lit(jls_3e135f82824ed744)), this, jr_str(jr_lit(jls_bf6fcf7cee1d66db))) ))
+        (( jm_putF_3__hSOS__xString_0_String(ScrollMapPlayerGameInput__uget_logUtil(this), jr_str(jr_lit(jls_3e135f82824ed744)), this, jr_str(jr_lit(jls_bf6fcf7cee1d66db))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -309,9 +309,9 @@ ScrollMapPlayerGameInput__m_processInputKey_1__pI() {
     (( 0 )); return
 }
 functions -M ScrollMapPlayerGameInput__m_processInputKey_1__pI 2 2
-ScrollMapPlayerGameInput__m_processInput_1__pO() {
+ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_size=0 l_key=0 l_index=0 jfirst_N81940=0 l_gameKeyEvent=0 l_e=0
+    local -i l_layerManager=0 l_size=0 l_key=0 l_index=0 jfirst_N82018=0 l_gameKeyEvent=0 l_e=0
     (( l_layerManager = p_layerManager ))
     while true; do
         (( l_size = jm_size_0(ScrollMapPlayerGameInput__uget_inputList(this)) ))
@@ -320,12 +320,12 @@ ScrollMapPlayerGameInput__m_processInput_1__pO() {
         fi
         (( l_key = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N81940 = 1 ))
+        (( jfirst_N82018 = 1 ))
         while true; do
-            if (( (!jfirst_N81940) )); then
+            if (( (!jfirst_N82018) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N81940 = 0 ))
+            (( jfirst_N82018 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -361,7 +361,7 @@ ScrollMapPlayerGameInput__m_processInput_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(ScrollMapPlayerGameInput__uget_logUtil(this), jgetf_EXCEPTION(ScrollMapPlayerGameInput__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(ScrollMapPlayerGameInput__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(ScrollMapPlayerGameInput__uget_logUtil(this), jgetf_EXCEPTION(ScrollMapPlayerGameInput__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(ScrollMapPlayerGameInput__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -371,7 +371,7 @@ ScrollMapPlayerGameInput__m_processInput_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ScrollMapPlayerGameInput__m_processInput_1__pO 2 2
+functions -M ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager 2 2
 ScrollMapPlayerGameInput__m_getSpecialHeight_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_terrainTiledLayer=0 l_displayInfo=0

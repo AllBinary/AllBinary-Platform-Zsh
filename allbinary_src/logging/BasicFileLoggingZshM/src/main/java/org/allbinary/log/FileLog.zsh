@@ -362,7 +362,7 @@ FileLog__s_put_3__pSOS() {
     (( l_specialMessage = p_specialMessage ))
     (( l_anyType = p_anyType ))
     (( l_functionName = p_functionName ))
-    (( FileLog__s_put_4__hSOSN(l_specialMessage, l_anyType, l_functionName, 0) )); return
+    (( FileLog__s_put_4__hSOSN__xString_Any_String_0(l_specialMessage, l_anyType, l_functionName, 0) )); return
     (( 0 )); return
 }
 functions -M FileLog__s_put_3__pSOS 3 3
@@ -415,7 +415,7 @@ FileLog__s_put_4__pSOSO() {
                 break
             fi
         fi
-        (( l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception) ))
+        (( l_message = jm_get_4__hSSSO__xString_String_String_Throwable(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -495,7 +495,7 @@ FileLog__s_put_4__pSSSO() {
                 break
             fi
         fi
-        (( l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception) ))
+        (( l_message = jm_get_4__hSSSO__xString_String_String_Exception(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception) ))
         if (( (jexc != 0) )); then
             break
         fi

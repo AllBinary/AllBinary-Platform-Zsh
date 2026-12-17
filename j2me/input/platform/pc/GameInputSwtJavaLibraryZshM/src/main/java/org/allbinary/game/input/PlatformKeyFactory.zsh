@@ -84,68 +84,68 @@ PlatformKeyFactory__m_getString_1__pI() {
     (( 0 )); return
 }
 functions -M PlatformKeyFactory__m_getString_1__pI 2 2
-PlatformKeyFactory__m_isSubmission_1__pO() {
+PlatformKeyFactory__m_isSubmission_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
-    (( jm_isSubmission_1__hO(PCKeyFactory__s_getInstance_0(), l_input) )); return
+    (( jm_isSubmission_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input) )); return
     (( 0 )); return
 }
-functions -M PlatformKeyFactory__m_isSubmission_1__pO 2 2
-PlatformKeyFactory__m_isDelete_1__pO() {
+functions -M PlatformKeyFactory__m_isSubmission_1__pO__xInput 2 2
+PlatformKeyFactory__m_isDelete_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
-    (( jm_isDelete_1__hO(PCKeyFactory__s_getInstance_0(), l_input) )); return
+    (( jm_isDelete_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input) )); return
     (( 0 )); return
 }
-functions -M PlatformKeyFactory__m_isDelete_1__pO 2 2
-PlatformKeyFactory__m_isBackSpace_1__pO() {
+functions -M PlatformKeyFactory__m_isDelete_1__pO__xInput 2 2
+PlatformKeyFactory__m_isBackSpace_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
-    (( jm_isBackSpace_1__hO(PCKeyFactory__s_getInstance_0(), l_input) )); return
+    (( jm_isBackSpace_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input) )); return
     (( 0 )); return
 }
-functions -M PlatformKeyFactory__m_isBackSpace_1__pO 2 2
-PlatformKeyFactory__m_isUp_1__pO() {
+functions -M PlatformKeyFactory__m_isBackSpace_1__pO__xInput 2 2
+PlatformKeyFactory__m_isUp_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
-    (( jm_isUp_1__hO(PCKeyFactory__s_getInstance_0(), l_input) )); return
+    (( jm_isUp_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input) )); return
     (( 0 )); return
 }
-functions -M PlatformKeyFactory__m_isUp_1__pO 2 2
-PlatformKeyFactory__m_isDown_1__pO() {
+functions -M PlatformKeyFactory__m_isUp_1__pO__xInput 2 2
+PlatformKeyFactory__m_isDown_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
-    (( jm_isDown_1__hO(PCKeyFactory__s_getInstance_0(), l_input) )); return
+    (( jm_isDown_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input) )); return
     (( 0 )); return
 }
-functions -M PlatformKeyFactory__m_isDown_1__pO 2 2
-PlatformKeyFactory__m_isEnter_1__pO() {
+functions -M PlatformKeyFactory__m_isDown_1__pO__xInput 2 2
+PlatformKeyFactory__m_isEnter_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
-    (( jm_isEnter_1__hO(PCKeyFactory__s_getInstance_0(), l_input) )); return
+    (( jm_isEnter_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input) )); return
     (( 0 )); return
 }
-functions -M PlatformKeyFactory__m_isEnter_1__pO 2 2
-PlatformKeyFactory__m_isLeft_1__pO() {
+functions -M PlatformKeyFactory__m_isEnter_1__pO__xInput 2 2
+PlatformKeyFactory__m_isLeft_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
-    (( jm_isLeft_1__hO(PCKeyFactory__s_getInstance_0(), l_input) )); return
+    (( jm_isLeft_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input) )); return
     (( 0 )); return
 }
-functions -M PlatformKeyFactory__m_isLeft_1__pO 2 2
-PlatformKeyFactory__m_isRight_1__pO() {
+functions -M PlatformKeyFactory__m_isLeft_1__pO__xInput 2 2
+PlatformKeyFactory__m_isRight_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
-    (( jm_isRight_1__hO(PCKeyFactory__s_getInstance_0(), l_input) )); return
+    (( jm_isRight_1__hO__xInput(PCKeyFactory__s_getInstance_0(), l_input) )); return
     (( 0 )); return
 }
-functions -M PlatformKeyFactory__m_isRight_1__pO 2 2
+functions -M PlatformKeyFactory__m_isRight_1__pO__xInput 2 2
 

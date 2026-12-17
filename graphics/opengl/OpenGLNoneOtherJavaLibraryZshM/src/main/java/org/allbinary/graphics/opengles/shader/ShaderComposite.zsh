@@ -126,15 +126,15 @@ ShaderComposite__new_8() {
     (( this )); return
 }
 functions -M ShaderComposite__new_8 8 8
-ShaderComposite__m_init_1__pO() {
+ShaderComposite__m_init_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
-    (( ShaderComposite__uset_programHandle(this, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jm_getArrayInstance_0(StringUtil__s_getInstance_0()))) ))
+    (( ShaderComposite__uset_programHandle(this, jm_init_3__hOAU__xGL10_0_0(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jm_getArrayInstance_0(StringUtil__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ShaderComposite__m_init_1__pO 2 2
+functions -M ShaderComposite__m_init_1__pO__xGL10 2 2
 

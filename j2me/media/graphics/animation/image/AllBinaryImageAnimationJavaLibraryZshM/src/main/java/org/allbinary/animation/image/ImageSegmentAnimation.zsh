@@ -113,21 +113,21 @@ ImageSegmentAnimation__m_getSize_0() {
     (( 0 )); return
 }
 functions -M ImageSegmentAnimation__m_getSize_0 1 1
-ImageSegmentAnimation__m_setSequence_1__pA() {
+ImageSegmentAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequenceArray=${2/#$jMIN/$jMINX}
     local -i l_sequenceArray=0
     (( l_sequenceArray = p_sequenceArray ))
     (( ImageSegmentAnimation__uset_sequenceArray(this, l_sequenceArray) ))
     (( 0 )); return
 }
-functions -M ImageSegmentAnimation__m_setSequence_1__pA 2 2
+functions -M ImageSegmentAnimation__m_setSequence_1__pA__xintA 2 2
 ImageSegmentAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageSegmentAnimation__uget_sequenceArray(this) )); return
     (( 0 )); return
 }
 functions -M ImageSegmentAnimation__m_getSequence_0 1 1
-ImageSegmentAnimation__m_paintXY_3__pOII() {
+ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -135,7 +135,7 @@ ImageSegmentAnimation__m_paintXY_3__pOII() {
     (( l_y = p_y ))
     (( 0 )); return
 }
-functions -M ImageSegmentAnimation__m_paintXY_3__pOII 4 4
+functions -M ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 ImageSegmentAnimation__m_getStartX_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageSegmentAnimation__uget_startX(this) )); return

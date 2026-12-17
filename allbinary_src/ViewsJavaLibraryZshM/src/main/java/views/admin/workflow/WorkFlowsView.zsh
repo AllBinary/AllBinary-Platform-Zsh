@@ -65,7 +65,7 @@ WorkFlowsView__new_1() {
 functions -M WorkFlowsView__new_1 1 1
 WorkFlowsView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addDomNodeInterface_1__hO(this, this) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,7 +87,7 @@ WorkFlowsView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(WorkFlowsView__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowsView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(WorkFlowsView__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowsView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -103,9 +103,9 @@ WorkFlowsView__m_view_0() {
     (( 0 )); return
 }
 functions -M WorkFlowsView__m_view_0 1 1
-WorkFlowsView__m_toXmlNode_1__pO() {
+WorkFlowsView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_size=0 l_index=0 jfirst_N71751=0 l_workFlowInterface=0 l_e=0
+    local -i l_document=0 l_node=0 l_size=0 l_index=0 jfirst_N72879=0 l_workFlowInterface=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_node = jm_createElement_1__hS(l_document, jgetf_WORKFLOWS(WorkFlowData__s_getInstance_0())) ))
@@ -117,12 +117,12 @@ WorkFlowsView__m_toXmlNode_1__pO() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N71751 = 1 ))
+        (( jfirst_N72879 = 1 ))
         while true; do
-            if (( (!jfirst_N71751) )); then
+            if (( (!jfirst_N72879) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71751 = 0 ))
+            (( jfirst_N72879 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -141,7 +141,7 @@ WorkFlowsView__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(WorkFlowsView__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowsView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dd783253a05324a0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(WorkFlowsView__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowsView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dd783253a05324a0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -153,7 +153,7 @@ WorkFlowsView__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkFlowsView__m_toXmlNode_1__pO 2 2
+functions -M WorkFlowsView__m_toXmlNode_1__pO__xDocument 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_6080306ba09febb0=(118 105 101 119 40 41)
 typeset -ga jls_dd783253a05324a0=(116 111 88 109 108 78 111 100 101 40 41)

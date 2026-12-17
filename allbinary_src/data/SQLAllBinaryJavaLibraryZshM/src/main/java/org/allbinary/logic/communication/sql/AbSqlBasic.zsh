@@ -173,7 +173,7 @@ AbSqlBasic__m_executeSQLStatement_1__pS() {
         fi
         (( l_tempConnection = AbSqlBasic__uget_conn(this) ))
         (( AbSqlBasic__uset_conn(this, 0) ))
-        (( jm_add_2__hSO(AbSqlBasic__uget_sqlConnectionPool(this), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this)), l_tempConnection) ))
+        (( jm_add_2__hSO__xString_Connection(AbSqlBasic__uget_sqlConnectionPool(this), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this)), l_tempConnection) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -184,7 +184,7 @@ AbSqlBasic__m_executeSQLStatement_1__pS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AbSqlBasic__uget_logUtil(this), jr_concat(AbSqlBasic__uget_FAILED_SQL_STATEMENT(this), l_statement), this, AbSqlBasic__uget_METHOD_EXECUTED_SQL_STATEMENT(this), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlBasic__uget_logUtil(this), jr_concat(AbSqlBasic__uget_FAILED_SQL_STATEMENT(this), l_statement), this, AbSqlBasic__uget_METHOD_EXECUTED_SQL_STATEMENT(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -215,7 +215,7 @@ AbSqlBasic__m_create_1__pS() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(AbSqlBasic__uget_logUtil(this), jr_concat(AbSqlBasic__uget_DATABASE_CREATED_LABEL(this), l_databaseName), this, AbSqlBasic__uget_METHOD_CREATE(this)) ))
+            (( jm_putF_3__hSOS__xString_0_String(AbSqlBasic__uget_logUtil(this), jr_concat(AbSqlBasic__uget_DATABASE_CREATED_LABEL(this), l_databaseName), this, AbSqlBasic__uget_METHOD_CREATE(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -227,7 +227,7 @@ AbSqlBasic__m_create_1__pS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AbSqlBasic__uget_logUtil(this), jr_concat(AbSqlBasic__uget_DATABASE_CREATION_FAILED_LABEL(this), l_databaseName), this, AbSqlBasic__uget_METHOD_CREATE(this), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlBasic__uget_logUtil(this), jr_concat(AbSqlBasic__uget_DATABASE_CREATION_FAILED_LABEL(this), l_databaseName), this, AbSqlBasic__uget_METHOD_CREATE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -254,7 +254,7 @@ AbSqlBasic__m_createConnection_0() {
         (( l_se = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AbSqlBasic__uget_logUtil(this), AbSqlBasic__uget_SQL_CONNECTION_RETRYING(this), this, AbSqlBasic__uget_METHOD_CREATE_CONNECTION(this), l_se) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlBasic__uget_logUtil(this), AbSqlBasic__uget_SQL_CONNECTION_RETRYING(this), this, AbSqlBasic__uget_METHOD_CREATE_CONNECTION(this), l_se) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -277,7 +277,7 @@ AbSqlBasic__m_createConnection_0() {
             (( l_e = jexc ))
             (( jexc = 0 ))
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_put_4__hSOSU(AbSqlBasic__uget_logUtil(this), jr_concat(AbSqlBasic__uget_SQL_CONNECTION_RETRY(this), jm_getMessage_0(l_se)), this, AbSqlBasic__uget_METHOD_CREATE_CONNECTION(this), l_e) ))
+                (( jm_put_4__hSOSU__xString_0_String_0(AbSqlBasic__uget_logUtil(this), jr_concat(AbSqlBasic__uget_SQL_CONNECTION_RETRY(this), jm_getMessage_0(l_se)), this, AbSqlBasic__uget_METHOD_CREATE_CONNECTION(this), l_e) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -316,7 +316,7 @@ AbSqlBasic__m_initialize_0() {
             (( l_e = jexc ))
             (( jexc = 0 ))
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_put_4__hSOSU(AbSqlBasic__uget_logUtil(this), jr_concat(AbSqlBasic__uget_LOAD_JDBC_DRIVER_FAILED_LABEL(this), jm_getJdbcDriver_0(jm_getDatabaseConnectionInfoInterface_0(this))), this, AbSqlBasic__uget_METHOD_INITIALIZE(this), l_e) ))
+                (( jm_put_4__hSOSU__xString_0_String_0(AbSqlBasic__uget_logUtil(this), jr_concat(AbSqlBasic__uget_LOAD_JDBC_DRIVER_FAILED_LABEL(this), jm_getJdbcDriver_0(jm_getDatabaseConnectionInfoInterface_0(this))), this, AbSqlBasic__uget_METHOD_INITIALIZE(this), l_e) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -335,7 +335,7 @@ AbSqlBasic__m_initialize_0() {
         (( l_se = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AbSqlBasic__uget_logUtil(this), AbSqlBasic__uget_SQL_CONNECTION_FAILED(this), this, AbSqlBasic__uget_METHOD_INITIALIZE(this), l_se) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlBasic__uget_logUtil(this), AbSqlBasic__uget_SQL_CONNECTION_FAILED(this), this, AbSqlBasic__uget_METHOD_INITIALIZE(this), l_se) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -353,14 +353,14 @@ AbSqlBasic__m_getDatabaseConnectionInfoInterface_0() {
     (( 0 )); return
 }
 functions -M AbSqlBasic__m_getDatabaseConnectionInfoInterface_0 1 1
-AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO() {
+AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_databaseConnectionInfoInterface=${2/#$jMIN/$jMINX}
     local -i l_databaseConnectionInfoInterface=0
     (( l_databaseConnectionInfoInterface = p_databaseConnectionInfoInterface ))
     (( AbSqlBasic__uset_databaseConnectionInfoInterface(this, l_databaseConnectionInfoInterface) ))
     (( 0 )); return
 }
-functions -M AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO 2 2
+functions -M AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_78249a5fad75b893=(105 110 115 101 114 116)
 typeset -ga jls_59d9346e5db0e70c=(117 112 100 97 116 101)

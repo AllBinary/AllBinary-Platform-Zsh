@@ -51,14 +51,14 @@ LifeLayer__new_0() {
     (( this )); return
 }
 functions -M LifeLayer__new_0 0 0
-LifeLayer__m_paint_1__pO() {
+LifeLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M LifeLayer__m_paint_1__pO 2 2
-LifeLayer__m_visit_1__pO() {
+functions -M LifeLayer__m_paint_1__pO__xGraphics 2 2
+LifeLayer__m_visit_1__pO__xLife() {
     local -i this=${1/#$jMIN/$jMINX} p_lifeInterface=${2/#$jMIN/$jMINX}
     local -i l_lifeInterface=0
     (( l_lifeInterface = p_lifeInterface ))
@@ -68,5 +68,5 @@ LifeLayer__m_visit_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M LifeLayer__m_visit_1__pO 2 2
+functions -M LifeLayer__m_visit_1__pO__xLife 2 2
 

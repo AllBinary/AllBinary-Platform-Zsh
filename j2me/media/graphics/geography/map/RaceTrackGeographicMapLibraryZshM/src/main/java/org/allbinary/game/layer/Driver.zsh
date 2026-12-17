@@ -64,11 +64,11 @@ Driver__init_3() {
         (( 0 )); return
     fi
     (( Driver__initFields(this) ))
-    (( jm_setTurnSpeed_1__hO(this, l_turnSpeed) ))
+    (( jm_setTurnSpeed_1__hO__xInteger(this, l_turnSpeed) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTrackPathSelectionSkill_1__hO(this, l_trackPathSelectionSkill) ))
+    (( jm_setTrackPathSelectionSkill_1__hO__xInteger(this, l_trackPathSelectionSkill) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -94,40 +94,40 @@ Driver__m_getTurnSpeed_0() {
     (( 0 )); return
 }
 functions -M Driver__m_getTurnSpeed_0 1 1
-Driver__m_setTurnSpeed_1__pO() {
+Driver__m_setTurnSpeed_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_turnSpeed=${2/#$jMIN/$jMINX}
     local -i l_turnSpeed=0
     (( l_turnSpeed = p_turnSpeed ))
     (( Driver__uset_turnSpeed(this, l_turnSpeed) ))
     (( 0 )); return
 }
-functions -M Driver__m_setTurnSpeed_1__pO 2 2
+functions -M Driver__m_setTurnSpeed_1__pO__xInteger 2 2
 Driver__m_getTrackPathSelectionSkill_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Driver__uget_trackPathSelectionSkill(this) )); return
     (( 0 )); return
 }
 functions -M Driver__m_getTrackPathSelectionSkill_0 1 1
-Driver__m_setTrackPathSelectionSkill_1__pO() {
+Driver__m_setTrackPathSelectionSkill_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_trackPathSelectionSkill=${2/#$jMIN/$jMINX}
     local -i l_trackPathSelectionSkill=0
     (( l_trackPathSelectionSkill = p_trackPathSelectionSkill ))
     (( Driver__uset_trackPathSelectionSkill(this, l_trackPathSelectionSkill) ))
     (( 0 )); return
 }
-functions -M Driver__m_setTrackPathSelectionSkill_1__pO 2 2
+functions -M Driver__m_setTrackPathSelectionSkill_1__pO__xInteger 2 2
 Driver__m_getAggression_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Driver__uget_aggression(this) )); return
     (( 0 )); return
 }
 functions -M Driver__m_getAggression_0 1 1
-Driver__m_setAggression_1__pO() {
+Driver__m_setAggression_1__pO__xAggression() {
     local -i this=${1/#$jMIN/$jMINX} p_aggression=${2/#$jMIN/$jMINX}
     local -i l_aggression=0
     (( l_aggression = p_aggression ))
     (( Driver__uset_aggression(this, l_aggression) ))
     (( 0 )); return
 }
-functions -M Driver__m_setAggression_1__pO 2 2
+functions -M Driver__m_setAggression_1__pO__xAggression 2 2
 

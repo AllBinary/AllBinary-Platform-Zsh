@@ -80,7 +80,7 @@ OrderedObjectArrayPermutationUtil__new_0() {
     (( this )); return
 }
 functions -M OrderedObjectArrayPermutationUtil__new_0 0 0
-OrderedObjectArrayPermutationUtil__m_getNext_1__pA() {
+OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA() {
     local -i this=${1/#$jMIN/$jMINX} p_data=${2/#$jMIN/$jMINX}
     local -i l_data=0 l_length=0 l_i=0 l_tsUtil=0 l_j=0
     (( l_data = p_data ))
@@ -103,14 +103,14 @@ OrderedObjectArrayPermutationUtil__m_getNext_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_swap_3__hAII(this, l_data, ji((l_i - 1)), ji((l_j - 1))) ))
+    (( jm_swap_3__hAII__xAnyA_int_int(this, l_data, ji((l_i - 1)), ji((l_j - 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_i = ji((l_i + 1)) ))
     (( l_j = l_length ))
     while (( jt(jb((l_i < l_j))) )); do
-        (( jm_swap_3__hAII(this, l_data, ji((l_i - 1)), ji((l_j - 1))) ))
+        (( jm_swap_3__hAII__xAnyA_int_int(this, l_data, ji((l_i - 1)), ji((l_j - 1))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -122,8 +122,8 @@ OrderedObjectArrayPermutationUtil__m_getNext_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M OrderedObjectArrayPermutationUtil__m_getNext_1__pA 2 2
-OrderedObjectArrayPermutationUtil__m_swap_3__pAII() {
+functions -M OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA 2 2
+OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_data=${2/#$jMIN/$jMINX} p_a=${3/#$jMIN/$jMINX} p_b=${4/#$jMIN/$jMINX}
     local -i l_data=0 l_a=0 l_b=0 l_temp=0
     (( l_data = p_data ))
@@ -143,7 +143,7 @@ OrderedObjectArrayPermutationUtil__m_swap_3__pAII() {
     fi
     (( 0 )); return
 }
-functions -M OrderedObjectArrayPermutationUtil__m_swap_3__pAII 4 4
+functions -M OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int 4 4
 OrderedObjectArrayPermutationUtil__m_factorial_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_dataLength=${2/#$jMIN/$jMINX}
     local -i l_dataLength=0 l_temp=0 l_i=0 jfirst_N68028=0
@@ -167,7 +167,7 @@ OrderedObjectArrayPermutationUtil__m_factorial_1__pI() {
     (( 0 )); return
 }
 functions -M OrderedObjectArrayPermutationUtil__m_factorial_1__pI 2 2
-OrderedObjectArrayPermutationUtil__m_generate_2__pAO() {
+OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor() {
     local -i this=${1/#$jMIN/$jMINX} p_data=${2/#$jMIN/$jMINX} p_visitor=${3/#$jMIN/$jMINX}
     local -i l_data=0 l_visitor=0 l_iterations=0 l_count=0 jfirst_N68318=0
     (( l_data = p_data ))
@@ -194,7 +194,7 @@ OrderedObjectArrayPermutationUtil__m_generate_2__pAO() {
         if (( (!jt(jb((l_count < jlsub(l_iterations, 1))))) )); then
             break
         fi
-        (( jm_getNext_1__hA(this, l_data) ))
+        (( jm_getNext_1__hA__xAnyA(this, l_data) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -212,7 +212,7 @@ OrderedObjectArrayPermutationUtil__m_generate_2__pAO() {
     fi
     (( 0 )); return
 }
-functions -M OrderedObjectArrayPermutationUtil__m_generate_2__pAO 3 3
+functions -M OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor 3 3
 OrderedObjectArrayPermutationUtil__s_main_1__pA() {
     local -i p_args=${1/#$jMIN/$jMINX}
     local -i l_args=0 l_TOTAL=0 l_data=0 l_i=0 jfirst_N68670=0 l_permutationVisitor=0 l_ORIGINAL_DATA_LABEL=0
@@ -254,11 +254,11 @@ OrderedObjectArrayPermutationUtil__s_main_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_visit_1__hA(l_permutationVisitor, l_data) ))
+    (( jm_visit_1__hA__xAnyA(l_permutationVisitor, l_data) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_generate_2__hAO(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor) ))
+    (( jm_generate_2__hAO__xAnyA_ObjectPermutationVisitor(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

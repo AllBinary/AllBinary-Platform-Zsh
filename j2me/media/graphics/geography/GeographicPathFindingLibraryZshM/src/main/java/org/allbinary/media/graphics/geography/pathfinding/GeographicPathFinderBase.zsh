@@ -69,7 +69,7 @@ GeographicPathFinderBase__new_0() {
     (( this )); return
 }
 functions -M GeographicPathFinderBase__new_0 0 0
-GeographicPathFinderBase__m_searchTotalPath_3__pOOI() {
+GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int() {
     local -i this=${1/#$jMIN/$jMINX} p_startPathFindingNodeList=${2/#$jMIN/$jMINX} p_endPathFindingNodeList=${3/#$jMIN/$jMINX} p_totalPaths=${4/#$jMIN/$jMINX}
     local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_totalPaths=0
     (( l_startPathFindingNodeList = p_startPathFindingNodeList ))
@@ -81,8 +81,8 @@ GeographicPathFinderBase__m_searchTotalPath_3__pOOI() {
     fi
     (( 0 )); return
 }
-functions -M GeographicPathFinderBase__m_searchTotalPath_3__pOOI 4 4
-GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO() {
+functions -M GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int 4 4
+GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState() {
     local -i this=${1/#$jMIN/$jMINX} p_startPathFindingNodeList=${2/#$jMIN/$jMINX} p_endPathFindingNodeList=${3/#$jMIN/$jMINX} p_totalPaths=${4/#$jMIN/$jMINX} p_multipassState=${5/#$jMIN/$jMINX}
     local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_totalPaths=0 l_multipassState=0
     (( l_startPathFindingNodeList = p_startPathFindingNodeList ))
@@ -95,5 +95,5 @@ GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO() {
     fi
     (( 0 )); return
 }
-functions -M GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO 5 5
+functions -M GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState 5 5
 

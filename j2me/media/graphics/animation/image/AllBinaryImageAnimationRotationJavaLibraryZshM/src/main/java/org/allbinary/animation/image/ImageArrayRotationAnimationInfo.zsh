@@ -64,14 +64,14 @@ ImageArrayRotationAnimationInfo__new_5() {
     (( this )); return
 }
 functions -M ImageArrayRotationAnimationInfo__new_5 5 5
-ImageArrayRotationAnimationInfo__m_setImageArray_1__pA() {
+ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_imageArray=${2/#$jMIN/$jMINX}
     local -i l_imageArray=0
     (( l_imageArray = p_imageArray ))
     (( ImageArrayRotationAnimationInfo__uset_imageArray(this, l_imageArray) ))
     (( 0 )); return
 }
-functions -M ImageArrayRotationAnimationInfo__m_setImageArray_1__pA 2 2
+functions -M ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA 2 2
 ImageArrayRotationAnimationInfo__m_getImageArray_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageArrayRotationAnimationInfo__uget_imageArray(this) )); return

@@ -98,22 +98,22 @@ AbPathUtilOld__new_0() {
     (( this )); return
 }
 functions -M AbPathUtilOld__new_0 0 0
-AbPathUtilOld__m_getExtension_1__pO() {
+AbPathUtilOld__m_getExtension_1__pO__xAbFilePath() {
     local -i this=${1/#$jMIN/$jMINX} p_abFilePath=${2/#$jMIN/$jMINX}
     local -i l_abFilePath=0
     (( l_abFilePath = p_abFilePath ))
     (( jm_getExtension_1__hS(this, jm_toString_0(l_abFilePath)) )); return
     (( 0 )); return
 }
-functions -M AbPathUtilOld__m_getExtension_1__pO 2 2
-AbPathUtilOld__m_getExtension_1__pO() {
+functions -M AbPathUtilOld__m_getExtension_1__pO__xAbFilePath 2 2
+AbPathUtilOld__m_getExtension_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_abPath=${2/#$jMIN/$jMINX}
     local -i l_abPath=0
     (( l_abPath = p_abPath ))
     (( jm_getExtension_1__hS(this, jm_toString_0(l_abPath)) )); return
     (( 0 )); return
 }
-functions -M AbPathUtilOld__m_getExtension_1__pO 2 2
+functions -M AbPathUtilOld__m_getExtension_1__pO__xAbPath 2 2
 AbPathUtilOld__m_getExtension_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX}
     local -i l_filePath=0 l_beginIndex=0 l_extension=0
@@ -133,7 +133,7 @@ AbPathUtilOld__m_getExtension_1__pS() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c4677b7a102d157c)), l_extension), this, jr_str(jr_lit(jls_b74a550046542f13))) ))
+        (( jm_putF_3__hSOS__xString_0_String(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c4677b7a102d157c)), l_extension), this, jr_str(jr_lit(jls_b74a550046542f13))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -142,22 +142,22 @@ AbPathUtilOld__m_getExtension_1__pS() {
     (( 0 )); return
 }
 functions -M AbPathUtilOld__m_getExtension_1__pS 2 2
-AbPathUtilOld__m_getWithoutExtension_1__pO() {
+AbPathUtilOld__m_getWithoutExtension_1__pO__xAbFilePath() {
     local -i this=${1/#$jMIN/$jMINX} p_abFilePath=${2/#$jMIN/$jMINX}
     local -i l_abFilePath=0
     (( l_abFilePath = p_abFilePath ))
     (( jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath)) )); return
     (( 0 )); return
 }
-functions -M AbPathUtilOld__m_getWithoutExtension_1__pO 2 2
-AbPathUtilOld__m_getWithoutExtension_1__pO() {
+functions -M AbPathUtilOld__m_getWithoutExtension_1__pO__xAbFilePath 2 2
+AbPathUtilOld__m_getWithoutExtension_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_abPath=${2/#$jMIN/$jMINX}
     local -i l_abPath=0
     (( l_abPath = p_abPath ))
     (( jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath)) )); return
     (( 0 )); return
 }
-functions -M AbPathUtilOld__m_getWithoutExtension_1__pO 2 2
+functions -M AbPathUtilOld__m_getWithoutExtension_1__pO__xAbPath 2 2
 AbPathUtilOld__m_getWithoutExtension_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX}
     local -i l_filePath=0 l_endIndex=0 l_pathWithoutExtension=0
@@ -177,7 +177,7 @@ AbPathUtilOld__m_getWithoutExtension_1__pS() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a1f7a3a00d41d933)), l_pathWithoutExtension), this, jr_str(jr_lit(jls_238cb5beaa336721))) ))
+        (( jm_putF_3__hSOS__xString_0_String(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a1f7a3a00d41d933)), l_pathWithoutExtension), this, jr_str(jr_lit(jls_238cb5beaa336721))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

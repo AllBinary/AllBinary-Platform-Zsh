@@ -76,7 +76,7 @@ HttpFileUploadUtil__new_0() {
     (( this )); return
 }
 functions -M HttpFileUploadUtil__new_0 0 0
-HttpFileUploadUtil__m_isValid_1__pO() {
+HttpFileUploadUtil__m_isValid_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
@@ -84,7 +84,7 @@ HttpFileUploadUtil__m_isValid_1__pO() {
         if (( jt(jb(jisa(jclass(l_anyType), jcid_FileItem))) )); then
             (( 1 )); return
         else
-            (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_3f8f0207559f932b)), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))))) ))
+            (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_3f8f0207559f932b)), ClassUtil__s_viewAll_2__hOS__xAny_String(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -93,8 +93,8 @@ HttpFileUploadUtil__m_isValid_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M HttpFileUploadUtil__m_isValid_1__pO 2 2
-HttpFileUploadUtil__s_log_1__pO() {
+functions -M HttpFileUploadUtil__m_isValid_1__pO__xAny 2 2
+HttpFileUploadUtil__s_log_1__pO__xFileItemStream() {
     local -i p_fileItem=${1/#$jMIN/$jMINX}
     local -i l_fileItem=0 l_logUtil=0 l_stringBuffer=0 l_commonSeps=0
     (( HttpFileUploadUtil__clinit() ))
@@ -164,15 +164,15 @@ HttpFileUploadUtil__s_log_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_str(jr_lit(jls_475e6636f03757e3))) ))
+        (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_str(jr_lit(jls_475e6636f03757e3))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M HttpFileUploadUtil__s_log_1__pO 1 1
-HttpFileUploadUtil__s_log_1__pO() {
+functions -M HttpFileUploadUtil__s_log_1__pO__xFileItemStream 1 1
+HttpFileUploadUtil__s_log_1__pO__xFileItem() {
     local -i p_fileItem=${1/#$jMIN/$jMINX}
     local -i l_fileItem=0 l_logUtil=0 l_stringBuffer=0 l_commonSeps=0
     (( HttpFileUploadUtil__clinit() ))
@@ -242,14 +242,14 @@ HttpFileUploadUtil__s_log_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_str(jr_lit(jls_475e6636f03757e3))) ))
+        (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_str(jr_lit(jls_475e6636f03757e3))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M HttpFileUploadUtil__s_log_1__pO 1 1
+functions -M HttpFileUploadUtil__s_log_1__pO__xFileItem 1 1
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_3f8f0207559f932b=(79 98 106 101 99 116 32 78 111 116 32 73 110 115 116 97 110 99 101 32 79 102 32 70 105 108 101 73 116 101 109 32 98 117 116 32 105 115 58 32)
 typeset -ga jls_b17e07bf8000aad5=(70 105 108 101 73 116 101 109 32 76 111 103 58)

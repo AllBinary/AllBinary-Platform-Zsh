@@ -62,7 +62,7 @@ NullDisplayable__new_0() {
     (( this )); return
 }
 functions -M NullDisplayable__new_0 0 0
-NullDisplayable__m_paint_1__pO() {
+NullDisplayable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
@@ -72,5 +72,5 @@ NullDisplayable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullDisplayable__m_paint_1__pO 2 2
+functions -M NullDisplayable__m_paint_1__pO__xGraphics 2 2
 

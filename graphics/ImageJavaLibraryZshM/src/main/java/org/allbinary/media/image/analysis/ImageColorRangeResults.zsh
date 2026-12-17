@@ -38,7 +38,7 @@ ImageColorRangeResults__init_0() {
         (( 0 )); return
     fi
     (( ImageColorRangeResults__initFields(this) ))
-    (( jm_setColorRangeInterface_1__hO(this, ColorRange__new_0()) ))
+    (( jm_setColorRangeInterface_1__hO__xColorRangeInterface(this, ColorRange__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -62,14 +62,14 @@ ImageColorRangeResults__m_getColorRangeInterface_0() {
     (( 0 )); return
 }
 functions -M ImageColorRangeResults__m_getColorRangeInterface_0 1 1
-ImageColorRangeResults__m_setColorRangeInterface_1__pO() {
+ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_colorRangeInterface=${2/#$jMIN/$jMINX}
     local -i l_colorRangeInterface=0
     (( l_colorRangeInterface = p_colorRangeInterface ))
     (( ImageColorRangeResults__uset_colorRangeInterface(this, l_colorRangeInterface) ))
     (( 0 )); return
 }
-functions -M ImageColorRangeResults__m_setColorRangeInterface_1__pO 2 2
+functions -M ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface 2 2
 ImageColorRangeResults__m_getMatchingPixelsChecked_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ImageColorRangeResults__uget_matchingPixelsChecked(this) )); return

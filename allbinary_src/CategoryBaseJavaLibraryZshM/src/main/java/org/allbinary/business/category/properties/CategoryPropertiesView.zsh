@@ -56,7 +56,7 @@ CategoryPropertiesView__new_1() {
     (( this )); return
 }
 functions -M CategoryPropertiesView__new_1 1 1
-CategoryPropertiesView__m_toXmlNode_1__pO() {
+CategoryPropertiesView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_categoryNode=0 l_newCategoryNode=0
     (( l_document = p_document ))
@@ -72,5 +72,5 @@ CategoryPropertiesView__m_toXmlNode_1__pO() {
     (( l_categoryNode )); return
     (( 0 )); return
 }
-functions -M CategoryPropertiesView__m_toXmlNode_1__pO 2 2
+functions -M CategoryPropertiesView__m_toXmlNode_1__pO__xDocument 2 2
 

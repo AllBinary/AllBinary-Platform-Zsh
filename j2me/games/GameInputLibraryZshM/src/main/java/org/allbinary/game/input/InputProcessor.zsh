@@ -63,7 +63,7 @@ InputProcessor__m_keyPressedByDevice_2__pII() {
     (( 0 )); return
 }
 functions -M InputProcessor__m_keyPressedByDevice_2__pII 3 3
-InputProcessor__m_keyReleasedByDevice_3__pOII() {
+InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_canvas=${2/#$jMIN/$jMINX} p_keyCode=${3/#$jMIN/$jMINX} p_deviceId=${4/#$jMIN/$jMINX}
     local -i l_canvas=0 l_keyCode=0 l_deviceId=0
     (( l_canvas = p_canvas ))
@@ -71,5 +71,5 @@ InputProcessor__m_keyReleasedByDevice_3__pOII() {
     (( l_deviceId = p_deviceId ))
     (( 0 )); return
 }
-functions -M InputProcessor__m_keyReleasedByDevice_3__pOII 4 4
+functions -M InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int 4 4
 

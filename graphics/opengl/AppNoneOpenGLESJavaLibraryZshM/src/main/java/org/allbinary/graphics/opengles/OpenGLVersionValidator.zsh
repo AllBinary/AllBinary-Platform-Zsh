@@ -89,12 +89,12 @@ OpenGLVersionValidator__m_isAvailable_1__pS() {
     (( 0 )); return
 }
 functions -M OpenGLVersionValidator__m_isAvailable_1__pS 2 2
-OpenGLVersionValidator__m_setShaderComposite_2__pOO() {
+OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_shaderComposite=${2/#$jMIN/$jMINX} p_anyType=${3/#$jMIN/$jMINX}
     local -i l_shaderComposite=0 l_anyType=0
     (( l_shaderComposite = p_shaderComposite ))
     (( l_anyType = p_anyType ))
     (( 0 )); return
 }
-functions -M OpenGLVersionValidator__m_setShaderComposite_2__pOO 3 3
+functions -M OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any 3 3
 

@@ -51,7 +51,7 @@ ABTextItem__m_keyPressed_1__pI() {
     (( 0 )); return
 }
 functions -M ABTextItem__m_keyPressed_1__pI 2 2
-ABTextItem__m_paintUnselected_3__pOII() {
+ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -59,7 +59,7 @@ ABTextItem__m_paintUnselected_3__pOII() {
     (( l_y = p_y ))
     (( 0 )); return
 }
-functions -M ABTextItem__m_paintUnselected_3__pOII 4 4
+functions -M ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int 4 4
 ABTextItem__m_getLabelStringComponent_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ABStringComponent__sget_NULL_STRING_COMPONENT() )); return
@@ -84,17 +84,17 @@ ABTextItem__m_getLabel_0() {
     (( 0 )); return
 }
 functions -M ABTextItem__m_getLabel_0 1 1
-ABTextItem__m_paintXY_3__pOII() {
+ABTextItem__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( CustomCustomItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y) ))
+    (( CustomCustomItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ABTextItem__m_paintXY_3__pOII 4 4
+functions -M ABTextItem__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

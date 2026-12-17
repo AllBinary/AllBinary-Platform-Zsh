@@ -51,14 +51,14 @@ MouseActionScriptInput__initFields() {
 functions -M MouseActionScriptInput__initFields 1 1
 MouseActionScriptInput__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N70923=0 l_childNode=0 l_buttons=0 l_mouseXNode=0 l_mouseXString=0 l_mouseXInteger=0 l_mouseYNode=0 l_mouseYString=0 l_mouseYInteger=0 l_newPoint=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N72221=0 l_childNode=0 l_buttons=0 l_mouseXNode=0 l_mouseXString=0 l_mouseXInteger=0 l_mouseYNode=0 l_mouseYString=0 l_mouseYInteger=0 l_newPoint=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptInput__init_2(this, MouseActionScriptInput__uget_NAME(this), l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( MouseActionScriptInput__initFields(this) ))
-    (( jm_putF_3__hSOS(MouseActionScriptInput__uget_logUtil(this), jgetf_START(MouseActionScriptInput__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(MouseActionScriptInput__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(MouseActionScriptInput__uget_logUtil(this), jgetf_START(MouseActionScriptInput__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(MouseActionScriptInput__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -66,7 +66,7 @@ MouseActionScriptInput__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU(MouseActionScriptInputData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
+    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU__xString_0(MouseActionScriptInputData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,12 +76,12 @@ MouseActionScriptInput__init_1() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N70923 = 1 ))
+        (( jfirst_N72221 = 1 ))
         while true; do
-            if (( (!jfirst_N70923) )); then
+            if (( (!jfirst_N72221) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70923 = 0 ))
+            (( jfirst_N72221 = 0 ))
             if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
                 break
             fi
@@ -90,7 +90,7 @@ MouseActionScriptInput__init_1() {
                 break
             fi
             if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_BUTTONS()) == 0))) )); then
-                (( l_buttons = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode) ))
+                (( l_buttons = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -99,11 +99,11 @@ MouseActionScriptInput__init_1() {
                     break
                 fi
             elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_MOVE()) == 0))) )); then
-                (( l_mouseXNode = DomSearchHelper__s_getNode_2__hSU(MouseActionScriptInputData__sget_MOVE_X(), jm_getChildNodes_0(l_childNode)) ))
+                (( l_mouseXNode = DomSearchHelper__s_getNode_2__hSU__xString_0(MouseActionScriptInputData__sget_MOVE_X(), jm_getChildNodes_0(l_childNode)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_mouseXString = DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseXNode) ))
+                (( l_mouseXString = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_mouseXNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -111,11 +111,11 @@ MouseActionScriptInput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_mouseYNode = DomSearchHelper__s_getNode_2__hSU(MouseActionScriptInputData__sget_MOVE_Y(), jm_getChildNodes_0(l_childNode)) ))
+                (( l_mouseYNode = DomSearchHelper__s_getNode_2__hSU__xString_0(MouseActionScriptInputData__sget_MOVE_Y(), jm_getChildNodes_0(l_childNode)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_mouseYString = DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseYNode) ))
+                (( l_mouseYString = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_mouseYNode) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -127,7 +127,7 @@ MouseActionScriptInput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setPoint_1__hO(this, l_newPoint) ))
+                (( jm_setPoint_1__hO__xPoint(this, l_newPoint) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -203,14 +203,14 @@ MouseActionScriptInput__new_0() {
     (( this )); return
 }
 functions -M MouseActionScriptInput__new_0 0 0
-MouseActionScriptInput__m_setPoint_1__pO() {
+MouseActionScriptInput__m_setPoint_1__pO__xPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_point=0
     (( l_point = p_point ))
     (( MouseActionScriptInput__uset_point(this, l_point) ))
     (( 0 )); return
 }
-functions -M MouseActionScriptInput__m_setPoint_1__pO 2 2
+functions -M MouseActionScriptInput__m_setPoint_1__pO__xPoint 2 2
 MouseActionScriptInput__m_getPoint_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MouseActionScriptInput__uget_point(this) )); return
@@ -251,7 +251,7 @@ MouseActionScriptInput__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(MouseActionScriptInput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
+    (( jm_putF_3__hSOS__xString_0_String(MouseActionScriptInput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -259,19 +259,19 @@ MouseActionScriptInput__m_toHashMap_0() {
     (( 0 )); return
 }
 functions -M MouseActionScriptInput__m_toHashMap_0 1 1
-MouseActionScriptInput__m_toXmlNode_1__pO() {
+MouseActionScriptInput__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0 l_mouseNode=0 l_hashMap=0
     (( l_document = p_document ))
-    (( l_node = BasicProfileActionScriptInput__m_toXmlNode_1__hO(this, l_document) ))
+    (( l_node = BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument(this, l_document) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_mouseNode = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, MouseActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)) ))
+    (( l_mouseNode = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_0(l_document, MouseActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hO(l_node, l_mouseNode) ))
+    (( jm_appendChild_1__hO__xNode(l_node, l_mouseNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -287,15 +287,15 @@ MouseActionScriptInput__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap)) ))
+    (( jm_appendChild_1__hU(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M MouseActionScriptInput__m_toXmlNode_1__pO 2 2
-MouseActionScriptInput__m_process_1__pO() {
+functions -M MouseActionScriptInput__m_toXmlNode_1__pO__xDocument 2 2
+MouseActionScriptInput__m_process_1__pO__xLong() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
     (( l_frame = p_frame ))
@@ -305,7 +305,7 @@ MouseActionScriptInput__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M MouseActionScriptInput__m_process_1__pO 2 2
+functions -M MouseActionScriptInput__m_process_1__pO__xLong 2 2
 MouseActionScriptInput__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_buttonStringBuffer=0 l_booleanFactory=0
@@ -362,7 +362,7 @@ MouseActionScriptInput__m_log_0() {
             (( 0 )); return
         fi
     fi
-    (( jm_putF_3__hSOS(MouseActionScriptInput__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_8d7e9bd52c8be8ce)), jm_getName_0(jm_getInputRobotInterface_0(this))), jr_str(jr_lit(jls_fc1c5ad3b8402567))), jr_strOf(jm_getPoint_0(this))), jr_str(jr_lit(jls_074c5991b7836848))), jm_toString_0(l_buttonStringBuffer)), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
+    (( jm_putF_3__hSOS__xString_0_String(MouseActionScriptInput__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_8d7e9bd52c8be8ce)), jm_getName_0(jm_getInputRobotInterface_0(this))), jr_str(jr_lit(jls_fc1c5ad3b8402567))), jr_strOf(jm_getPoint_0(this))), jr_str(jr_lit(jls_074c5991b7836848))), jm_toString_0(l_buttonStringBuffer)), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

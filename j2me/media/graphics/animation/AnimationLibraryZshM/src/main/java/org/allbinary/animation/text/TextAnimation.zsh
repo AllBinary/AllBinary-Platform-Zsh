@@ -88,7 +88,7 @@ TextAnimation__new_2() {
     (( this )); return
 }
 functions -M TextAnimation__new_2 2 2
-TextAnimation__m_updateMeasurement_1__pO() {
+TextAnimation__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0 l_adjustedFontHeight=0
     (( l_graphics = p_graphics ))
@@ -119,36 +119,36 @@ TextAnimation__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TextAnimation__m_updateMeasurement_1__pO 2 2
+functions -M TextAnimation__m_updateMeasurement_1__pO__xGraphics 2 2
 TextAnimation__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
 }
 functions -M TextAnimation__m_nextFrame_0 1 1
-TextAnimation__m_paintXY_3__pOII() {
+TextAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_process_1__hO(TextAnimation__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(TextAnimation__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y) ))
+    (( jm_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TextAnimation__m_paintXY_3__pOII 4 4
-TextAnimation__m_paintXYNoUpdate_3__pOII() {
+functions -M TextAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
+TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_size=0 l_index=0 jfirst_N77363=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
+    (( jm_setBasicColorP3_3__hOUI__xGraphics_0_int(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -173,8 +173,8 @@ TextAnimation__m_paintXYNoUpdate_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M TextAnimation__m_paintXYNoUpdate_3__pOII 4 4
-TextAnimation__m_setTextWithOnMeasure_2__pSO() {
+functions -M TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int 4 4
+TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener() {
     local -i this=${1/#$jMIN/$jMINX} p_text=${2/#$jMIN/$jMINX} p_textChangeListener=${3/#$jMIN/$jMINX}
     local -i l_text=0 l_textChangeListener=0
     (( l_text = p_text ))
@@ -186,7 +186,7 @@ TextAnimation__m_setTextWithOnMeasure_2__pSO() {
     (( TextAnimation__uset_textChangeListener(this, l_textChangeListener) ))
     (( 0 )); return
 }
-functions -M TextAnimation__m_setTextWithOnMeasure_2__pSO 3 3
+functions -M TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener 3 3
 TextAnimation__m_setText_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_text=${2/#$jMIN/$jMINX}
     local -i l_text=0 l_list=0 l_index=0 l_startIndex=0 l_endIndex=0 l_textArray=0 l_size=0 jfirst_N78436=0

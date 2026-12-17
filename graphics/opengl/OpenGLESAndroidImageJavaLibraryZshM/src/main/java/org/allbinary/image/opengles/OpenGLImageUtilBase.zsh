@@ -50,7 +50,7 @@ OpenGLImageUtilBase__new_0() {
     (( this )); return
 }
 functions -M OpenGLImageUtilBase__new_0 0 0
-OpenGLImageUtilBase__m_paint_3__pOOI() {
+OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int() {
     local -i this=${1/#$jMIN/$jMINX} p_alphaBitmap=${2/#$jMIN/$jMINX} p_originalBitmap=${3/#$jMIN/$jMINX} p_index=${4/#$jMIN/$jMINX}
     local -i l_alphaBitmap=0 l_originalBitmap=0 l_index=0
     (( l_alphaBitmap = p_alphaBitmap ))
@@ -62,8 +62,8 @@ OpenGLImageUtilBase__m_paint_3__pOOI() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLImageUtilBase__m_paint_3__pOOI 4 4
-OpenGLImageUtilBase__m_paint_4__pOOIO() {
+functions -M OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int 4 4
+OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_colorBitmap=${2/#$jMIN/$jMINX} p_originalBitmap=${3/#$jMIN/$jMINX} p_alpha=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX}
     local -i l_colorBitmap=0 l_originalBitmap=0 l_alpha=0 l_basicColor=0
     (( l_colorBitmap = p_colorBitmap ))
@@ -76,7 +76,7 @@ OpenGLImageUtilBase__m_paint_4__pOOIO() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLImageUtilBase__m_paint_4__pOOIO 5 5
+functions -M OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor 5 5
 OpenGLImageUtilBase__m_createImage_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
     local -i l_name=0
@@ -88,7 +88,7 @@ OpenGLImageUtilBase__m_createImage_1__pS() {
     (( 0 )); return
 }
 functions -M OpenGLImageUtilBase__m_createImage_1__pS 2 2
-OpenGLImageUtilBase__m_createImageFromInputStream_1__pO() {
+OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX}
     local -i l_inputStream=0
     (( l_inputStream = p_inputStream ))
@@ -98,5 +98,5 @@ OpenGLImageUtilBase__m_createImageFromInputStream_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLImageUtilBase__m_createImageFromInputStream_1__pO 2 2
+functions -M OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream 2 2
 

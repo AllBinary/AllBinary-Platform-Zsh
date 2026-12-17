@@ -85,7 +85,7 @@ ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1__pS
     (( 0 )); return
 }
 functions -M ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1__pS 2 2
-ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO() {
+ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_hardPoint=${3/#$jMIN/$jMINX}
     local -i l_resource=0 l_hardPoint=0 l_list=0
     (( l_resource = p_resource ))
@@ -100,17 +100,17 @@ ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO() 
             (( 0 )); return
         fi
     fi
-    (( jm_add_1__hO(l_list, l_hardPoint) ))
+    (( jm_add_1__hO__xRelativeRelationship(l_list, l_hardPoint) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list) ))
+    (( jm_put_2__hSO__xString_BasicArrayList(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO 3 3
+functions -M ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship 3 3
 ResourceRelativeRelationshipFactory__m_isLoadingLevel_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_level=${2/#$jMIN/$jMINX}
     local -i l_level=0

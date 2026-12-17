@@ -80,9 +80,9 @@ InputAutomationConfigurationFactory__new_0() {
     (( this )); return
 }
 functions -M InputAutomationConfigurationFactory__new_0 0 0
-InputAutomationConfigurationFactory__m_init_1__pO() {
+InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_logUtil=0 l_commonStrings=0 l_INPUT_AUTOMATION_CONFIGURATION=0 l_file=0 l_jaxbContext=0 l_unmarshaller=0 l_root=0 l_inputAutomationModuleConfigurationList=0 l_size=0 l_inputAutomationModuleConfiguration=0 l_index=0 jfirst_N78304=0
+    local -i l_abeClientInformation=0 l_logUtil=0 l_commonStrings=0 l_INPUT_AUTOMATION_CONFIGURATION=0 l_file=0 l_jaxbContext=0 l_unmarshaller=0 l_root=0 l_inputAutomationModuleConfigurationList=0 l_size=0 l_inputAutomationModuleConfiguration=0 l_index=0 jfirst_N78414=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -102,7 +102,7 @@ InputAutomationConfigurationFactory__m_init_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_jaxbContext = JAXBContext__s_newInstance_1__hU(jr_str(jr_lit(jls_3974a5d0c2d02b73))) ))
+        (( l_jaxbContext = JAXBContext__s_newInstance_1__hU__xClass(jr_str(jr_lit(jls_3974a5d0c2d02b73))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -110,7 +110,7 @@ InputAutomationConfigurationFactory__m_init_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_root = jm_unmarshal_2__hOU(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_str(jr_lit(jls_3974a5d0c2d02b73))) ))
+        (( l_root = jm_unmarshal_2__hOU__xStreamSource_Class(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_str(jr_lit(jls_3974a5d0c2d02b73))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -133,12 +133,12 @@ InputAutomationConfigurationFactory__m_init_1__pO() {
             fi
             (( l_inputAutomationModuleConfiguration = 0 ))
             (( l_index = 0 ))
-            (( jfirst_N78304 = 1 ))
+            (( jfirst_N78414 = 1 ))
             while true; do
-                if (( (!jfirst_N78304) )); then
+                if (( (!jfirst_N78414) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N78304 = 0 ))
+                (( jfirst_N78414 = 0 ))
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
@@ -146,7 +146,7 @@ InputAutomationConfigurationFactory__m_init_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_init_1__hO(l_inputAutomationModuleConfiguration, l_abeClientInformation) ))
+                (( jm_init_1__hO__xAbeClientInformationInterface(l_inputAutomationModuleConfiguration, l_abeClientInformation) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -171,7 +171,7 @@ InputAutomationConfigurationFactory__m_init_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputAutomationConfigurationFactory__m_init_1__pO 2 2
+functions -M InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_3974a5d0c2d02b73=(73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 67 111 110 102 105 103 117 114 97 116 105 111 110)
 typeset -ga jls_90db73969626f88e=(76 111 97 100 105 110 103 67 111 110 102 105 103 117 114 97 116 105 111 110)

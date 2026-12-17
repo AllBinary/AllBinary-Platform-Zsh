@@ -75,13 +75,13 @@ NullTickable__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M NullTickable__s_getInstance_0 0 0
-NullTickable__m_processTick_1__pO() {
+NullTickable__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( 0 )); return
 }
-functions -M NullTickable__m_processTick_1__pO 2 2
+functions -M NullTickable__m_processTick_1__pO__xAllBinaryLayerManager 2 2
 NullTickable__m_getName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( NullTickable__uget_NAME(this) )); return

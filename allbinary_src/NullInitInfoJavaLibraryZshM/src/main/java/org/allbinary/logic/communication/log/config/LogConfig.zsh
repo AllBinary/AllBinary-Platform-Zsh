@@ -72,11 +72,11 @@ LogConfig__init_1() {
         (( 0 )); return
     fi
     (( LogConfig__initFields(this) ))
-    (( l_enabledValueNode = DomSearchHelper__s_getNode_2__hSU(jgetf_ENABLE(EntryData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
+    (( l_enabledValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_ENABLE(EntryData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_isEnabledString = DomNodeHelper__s_getTextNodeValue_1__hO(l_enabledValueNode) ))
+    (( l_isEnabledString = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_enabledValueNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,27 +88,27 @@ LogConfig__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_nameValueNode = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(l_logConfigData), jm_getChildNodes_0(l_node)) ))
+    (( l_nameValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(l_logConfigData), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( LogConfig__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode)) ))
+    (( LogConfig__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_descriptionValueNode = DomSearchHelper__s_getNode_2__hSU(jgetf_DESCRIPTION(l_logConfigData), jm_getChildNodes_0(l_node)) ))
+    (( l_descriptionValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_DESCRIPTION(l_logConfigData), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( LogConfig__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode)) ))
+    (( LogConfig__uset_description(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_fileValueNode = DomSearchHelper__s_getNode_2__hSU(jgetf_FILE(l_logConfigData), jm_getChildNodes_0(l_node)) ))
+    (( l_fileValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_FILE(l_logConfigData), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( LogConfig__uset_fileName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_fileValueNode)) ))
+    (( LogConfig__uset_fileName(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_fileValueNode)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

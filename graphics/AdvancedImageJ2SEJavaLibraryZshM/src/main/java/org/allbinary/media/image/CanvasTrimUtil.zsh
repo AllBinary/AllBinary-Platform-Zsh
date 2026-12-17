@@ -79,7 +79,7 @@ CanvasTrimUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M CanvasTrimUtil__s_getInstance_0 0 0
-CanvasTrimUtil__m_process_6__pOIIIIO() {
+CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor() {
     local -i this=${1/#$jMIN/$jMINX} p_imageProcessorInput=${2/#$jMIN/$jMINX} p_cutCanvasFromLeftReduction=${3/#$jMIN/$jMINX} p_cutCanvasFromTopReduction=${4/#$jMIN/$jMINX} p_cutCanvasFromRightReduction=${5/#$jMIN/$jMINX} p_cutCanvasFromBottomReduction=${6/#$jMIN/$jMINX} p_visitor=${7/#$jMIN/$jMINX}
     local -i l_imageProcessorInput=0 l_cutCanvasFromLeftReduction=0 l_cutCanvasFromTopReduction=0 l_cutCanvasFromRightReduction=0 l_cutCanvasFromBottomReduction=0 l_visitor=0 l_bufferedImageArray=0 l_subBufferedImageArray=0 l_size=0 l_bufferedImage=0 l_index=0 jfirst_N67711=0
     (( l_imageProcessorInput = p_imageProcessorInput ))
@@ -112,11 +112,11 @@ CanvasTrimUtil__m_process_6__pOIIIIO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_aset(l_subBufferedImageArray, l_index, jm_getSubimage_4__hIIUU(l_bufferedImage, l_cutCanvasFromLeftReduction, l_cutCanvasFromTopReduction, ji((ji((jm_getWidth_0(l_bufferedImage) - l_cutCanvasFromLeftReduction)) - l_cutCanvasFromRightReduction)), ji((ji((jm_getHeight_0(l_bufferedImage) - l_cutCanvasFromTopReduction)) - l_cutCanvasFromBottomReduction)))) ))
+        (( jr_aset(l_subBufferedImageArray, l_index, jm_getSubimage_4__hIIUU__xint_int_0_0(l_bufferedImage, l_cutCanvasFromLeftReduction, l_cutCanvasFromTopReduction, ji((ji((jm_getWidth_0(l_bufferedImage) - l_cutCanvasFromLeftReduction)) - l_cutCanvasFromRightReduction)), ji((ji((jm_getHeight_0(l_bufferedImage) - l_cutCanvasFromTopReduction)) - l_cutCanvasFromBottomReduction)))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_visit_3__hOSI(l_visitor, jr_aget(l_subBufferedImageArray, l_index), jgetf_EMPTY_STRING(CanvasTrimUtil__uget_stringUtil(this)), l_index) ))
+        (( jm_visit_3__hOSI__x0_String_int(l_visitor, jr_aget(l_subBufferedImageArray, l_index), jgetf_EMPTY_STRING(CanvasTrimUtil__uget_stringUtil(this)), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -126,5 +126,5 @@ CanvasTrimUtil__m_process_6__pOIIIIO() {
     fi
     (( 0 )); return
 }
-functions -M CanvasTrimUtil__m_process_6__pOIIIIO 7 7
+functions -M CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor 7 7
 

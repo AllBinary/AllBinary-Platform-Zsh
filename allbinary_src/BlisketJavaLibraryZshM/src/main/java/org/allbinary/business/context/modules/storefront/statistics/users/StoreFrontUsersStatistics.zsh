@@ -33,7 +33,7 @@ StoreFrontUsersStatistics__initFields() {
 functions -M StoreFrontUsersStatistics__initFields 1 1
 StoreFrontUsersStatistics__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFrontInterface=${2/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_userEntityInterface=0 l_userVector=0 l_size=0 l_index=0 jfirst_N70029=0 l_userInterface=0 l_nextUserRole=0 l_currentNumberOfUsersForRole=0
+    local -i l_storeFrontInterface=0 l_userEntityInterface=0 l_userVector=0 l_size=0 l_index=0 jfirst_N70131=0 l_userInterface=0 l_nextUserRole=0 l_currentNumberOfUsersForRole=0
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -61,12 +61,12 @@ StoreFrontUsersStatistics__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70029 = 1 ))
+    (( jfirst_N70131 = 1 ))
     while true; do
-        if (( (!jfirst_N70029) )); then
+        if (( (!jfirst_N70131) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70029 = 0 ))
+        (( jfirst_N70131 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -78,11 +78,11 @@ StoreFrontUsersStatistics__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_currentNumberOfUsersForRole = jm_getNewTotal_1__hO(this, l_nextUserRole) ))
+        (( l_currentNumberOfUsersForRole = jm_getNewTotal_1__hO__xUserRole(this, l_nextUserRole) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_2__hOO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole, l_currentNumberOfUsersForRole) ))
+        (( jm_put_2__hOO__xUserRole_Long(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole, l_currentNumberOfUsersForRole) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -105,11 +105,11 @@ StoreFrontUsersStatistics__new_1() {
     (( this )); return
 }
 functions -M StoreFrontUsersStatistics__new_1 1 1
-StoreFrontUsersStatistics__m_getNewTotal_1__pO() {
+StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole() {
     local -i this=${1/#$jMIN/$jMINX} p_userRole=${2/#$jMIN/$jMINX}
     local -i l_userRole=0 l_numberOfUsersForRoleLong=0
     (( l_userRole = p_userRole ))
-    (( l_numberOfUsersForRoleLong = jm_get_1__hO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_userRole) ))
+    (( l_numberOfUsersForRoleLong = jm_get_1__hO__xUserRole(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_userRole) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -122,7 +122,7 @@ StoreFrontUsersStatistics__m_getNewTotal_1__pO() {
     (( Long__new_1(jladd(jm_longValue_0(l_numberOfUsersForRoleLong), 1)) )); return
     (( 0 )); return
 }
-functions -M StoreFrontUsersStatistics__m_getNewTotal_1__pO 2 2
+functions -M StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole 2 2
 StoreFrontUsersStatistics__m_getNumberOfUsers_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( StoreFrontUsersStatistics__uget_totalNumberOfUsers(this) )); return
@@ -143,7 +143,7 @@ StoreFrontUsersStatistics__m_getNumberOfUsersByRole_1__pS() {
 functions -M StoreFrontUsersStatistics__m_getNumberOfUsersByRole_1__pS 2 2
 StoreFrontUsersStatistics__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_setOfUserRoles=0 l_nextUserRole=0 l_userRoleArray=0 l_size=0 l_index=0 jfirst_N71049=0 l_totalForRole=0
+    local -i l_hashMap=0 l_setOfUserRoles=0 l_nextUserRole=0 l_userRoleArray=0 l_size=0 l_index=0 jfirst_N71151=0 l_totalForRole=0
     (( l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -163,12 +163,12 @@ StoreFrontUsersStatistics__m_toHashMap_0() {
     fi
     (( l_size = jr_alen(l_userRoleArray) ))
     (( l_index = 0 ))
-    (( jfirst_N71049 = 1 ))
+    (( jfirst_N71151 = 1 ))
     while true; do
-        if (( (!jfirst_N71049) )); then
+        if (( (!jfirst_N71151) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71049 = 0 ))
+        (( jfirst_N71151 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -176,7 +176,7 @@ StoreFrontUsersStatistics__m_toHashMap_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_totalForRole = jm_get_1__hO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole) ))
+        (( l_totalForRole = jm_get_1__hO__xUserRole(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole) ))
         if (( (jexc != 0) )); then
             break
         fi

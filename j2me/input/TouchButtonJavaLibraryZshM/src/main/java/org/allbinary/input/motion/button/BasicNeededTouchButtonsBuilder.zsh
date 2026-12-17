@@ -59,7 +59,7 @@ BasicNeededTouchButtonsBuilder__m_getList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_list=0 l_touchButtonLocationHelper=0 l_basicTouchButtonCellPositionFactory=0 l_commonButtons=0 l_animationInterface=0 l_UP=0 l_DOWN=0 l_LEFT=0 l_RIGHT=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS(BasicNeededTouchButtonsBuilder__uget_logUtil(this), jgetf_START(BasicNeededTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicNeededTouchButtonsBuilder__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(BasicNeededTouchButtonsBuilder__uget_logUtil(this), jgetf_START(BasicNeededTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicNeededTouchButtonsBuilder__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -99,19 +99,19 @@ BasicNeededTouchButtonsBuilder__m_getList_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_list, l_UP) ))
+        (( jm_add_1__hO__xTouchButton(l_list, l_UP) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_list, l_DOWN) ))
+        (( jm_add_1__hO__xTouchButton(l_list, l_DOWN) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_list, l_LEFT) ))
+        (( jm_add_1__hO__xTouchButton(l_list, l_LEFT) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_list, l_RIGHT) ))
+        (( jm_add_1__hO__xTouchButton(l_list, l_RIGHT) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -121,7 +121,7 @@ BasicNeededTouchButtonsBuilder__m_getList_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(BasicNeededTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(BasicNeededTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_GET_LIST(BasicNeededTouchButtonsBuilder__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(BasicNeededTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(BasicNeededTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_GET_LIST(BasicNeededTouchButtonsBuilder__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

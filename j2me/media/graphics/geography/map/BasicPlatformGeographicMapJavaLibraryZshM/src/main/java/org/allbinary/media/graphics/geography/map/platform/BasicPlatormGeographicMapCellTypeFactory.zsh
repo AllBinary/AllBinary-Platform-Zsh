@@ -49,7 +49,7 @@ BasicPlatormGeographicMapCellTypeFactory__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -74,12 +74,12 @@ BasicPlatormGeographicMapCellTypeFactory__init_2() {
     (( l_idsWithTypeList = 0 ))
     (( l_key = 0 ))
     (( l_basicPlatormGeographicMapCellType = 0 ))
-    while (( jt(jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)) )); do
-        (( l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration) ))
+    while (( jt(jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)) )); do
+        (( l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), l_key, this, jgetf_INIT(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), l_key, this, jgetf_INIT(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -148,7 +148,7 @@ BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0() {
     (( 0 )); return
 }
 functions -M BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0 1 1
-BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO() {
+BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType() {
     local -i this=${1/#$jMIN/$jMINX} p_cellType=${2/#$jMIN/$jMINX}
     local -i l_cellType=0
     (( l_cellType = p_cellType ))
@@ -158,7 +158,7 @@ BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO 2 2
+functions -M BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_eb350c8878a7a298=(80 108 97 116 102 111 114 109)
 typeset -ga jls_bd4474da3b6b599f=(74 117 109 112 84 104 114 117)

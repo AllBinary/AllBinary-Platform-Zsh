@@ -71,16 +71,16 @@ AdvancedRTSGameLayerPositionFinder__new_0() {
     (( this )); return
 }
 functions -M AdvancedRTSGameLayerPositionFinder__new_0 0 0
-AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO() {
+AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0 l_layerInterface=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
-    (( l_layerInterface = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition) ))
+    (( l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_layerInterface == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()))) )); then
-        (( l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition) ))
+        (( l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -88,5 +88,5 @@ AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO() {
     (( l_layerInterface )); return
     (( 0 )); return
 }
-functions -M AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO 2 2
+functions -M AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition 2 2
 

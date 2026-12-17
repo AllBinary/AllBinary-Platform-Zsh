@@ -80,9 +80,9 @@ DestroyedLayerProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M DestroyedLayerProcessor__s_getInstance_0 0 0
-DestroyedLayerProcessor__m_process_1__pO() {
+DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_list=0 l_size=0 l_destroyedEventHandler=0 l_destroyEventCircularStaticPool=0 l_destroyedEvent=0 l_layerInterface=0 l_index=0 jfirst_N74046=0 l_layerInterfaceCanBeNull=0 l_commonStrings=0
+    local -i l_allBinaryLayerManager=0 l_list=0 l_size=0 l_destroyedEventHandler=0 l_destroyEventCircularStaticPool=0 l_destroyedEvent=0 l_layerInterface=0 l_index=0 jfirst_N74061=0 l_layerInterfaceCanBeNull=0 l_commonStrings=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_list = jm_getList_0(this) ))
     if (( (jexc != 0) )); then
@@ -103,12 +103,12 @@ DestroyedLayerProcessor__m_process_1__pO() {
     (( l_destroyedEvent = 0 ))
     (( l_layerInterface = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N74046 = 1 ))
+    (( jfirst_N74061 = 1 ))
     while true; do
-        if (( (!jfirst_N74046) )); then
+        if (( (!jfirst_N74061) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74046 = 0 ))
+        (( jfirst_N74061 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -118,15 +118,15 @@ DestroyedLayerProcessor__m_process_1__pO() {
         fi
         if (( jt(jb((l_layerInterfaceCanBeNull != 0))) )); then
             (( l_layerInterface = l_layerInterfaceCanBeNull ))
-            (( jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface) ))
+            (( jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface) ))
+            (( l_destroyedEvent = jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool, l_layerInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent) ))
+            (( jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -146,5 +146,5 @@ DestroyedLayerProcessor__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M DestroyedLayerProcessor__m_process_1__pO 2 2
+functions -M DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager 2 2
 

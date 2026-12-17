@@ -53,7 +53,7 @@ StupidTimer__new_0() {
     (( this )); return
 }
 functions -M StupidTimer__new_0 0 0
-StupidTimer__m_visitBool_1__pO() {
+StupidTimer__m_visitBool_1__pO__xVisitor() {
     local -i this=${1/#$jMIN/$jMINX} p_visitorInterface=${2/#$jMIN/$jMINX}
     local -i l_visitorInterface=0 l_result=0 l_result2=0
     (( l_visitorInterface = p_visitorInterface ))
@@ -68,28 +68,28 @@ StupidTimer__m_visitBool_1__pO() {
     (( l_result2 )); return
     (( 0 )); return
 }
-functions -M StupidTimer__m_visitBool_1__pO 2 2
-StupidTimer__m_visit_2__pOO() {
+functions -M StupidTimer__m_visitBool_1__pO__xVisitor 2 2
+StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper() {
     local -i this=${1/#$jMIN/$jMINX} p_visitorInterface=${2/#$jMIN/$jMINX} p_timeDelayHelper=${3/#$jMIN/$jMINX}
     local -i l_visitorInterface=0 l_timeDelayHelper=0 l_tookTooLong=0 l_WAITING_FOR=0 l_index=0
     (( l_visitorInterface = p_visitorInterface ))
     (( l_timeDelayHelper = p_timeDelayHelper ))
     (( l_tookTooLong = 0 ))
     (( l_WAITING_FOR = jr_str(jr_lit(jls_cef04c44009862f2)) ))
-    (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this))) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    while (( jt(jm_visitBool_1__hO(this, l_visitorInterface)) )); do
+    while (( jt(jm_visitBool_1__hO__xVisitor(this, l_visitorInterface)) )); do
         if (( jt(jb((jirem(l_index, 10) == 0))) )); then
-            (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), l_index)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this))) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), l_index)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         (( l_index = ji((l_index + 1)) ))
-        (( jm_waitObjectFor_2__hOI(StupidTimer__uget_threadObjectUtil(this), this, 1800) ))
+        (( jm_waitObjectFor_2__hOI__x0_int(StupidTimer__uget_threadObjectUtil(this), this, 1800) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -102,19 +102,19 @@ StupidTimer__m_visit_2__pOO() {
         (( 0 )); return
     fi
     if (( jt(l_tookTooLong) )); then
-        (( jm_put_4__hSOSO(StupidTimer__uget_logUtil(this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_eb1b8ec1ca8f491a))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface))))) ))
+        (( jm_put_4__hSOSO__xString_0_String_Exception(StupidTimer__uget_logUtil(this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_eb1b8ec1ca8f491a))), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), l_visitorInterface))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(l_timeDelayHelper), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_timeDelayHelper), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M StupidTimer__m_visit_2__pOO 3 3
+functions -M StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper 3 3
 StupidTimer__m_stopWaiting_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_notifyObject_1__hO(StupidTimer__uget_threadObjectUtil(this), this) ))

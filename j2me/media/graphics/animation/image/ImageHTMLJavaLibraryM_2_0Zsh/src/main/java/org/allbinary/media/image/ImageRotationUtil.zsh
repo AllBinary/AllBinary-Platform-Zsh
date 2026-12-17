@@ -76,7 +76,7 @@ ImageRotationUtil__new_0() {
     (( this )); return
 }
 functions -M ImageRotationUtil__new_0 0 0
-ImageRotationUtil__m_rotateImage_3__pOOI() {
+ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_totalAngle=${4/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0 l_totalAngle=0 l_htmlImage=0 l_canvasImage=0 l_canvas=0 l_image2=0
     (( l_originalImage = p_originalImage ))
@@ -88,7 +88,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_canvas = jm_getCanvas_1__hO(ImageRotationUtil__uget_playnUtil(this), l_canvasImage) ))
+        (( l_canvas = jm_getCanvas_1__hO__xImageImpl(ImageRotationUtil__uget_playnUtil(this), l_canvasImage) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -104,11 +104,11 @@ ImageRotationUtil__m_rotateImage_3__pOOI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_image2 = jm_rotateImageCanvasSurface_4__hOOOI(this, l_originalImage, l_image, l_canvas, l_totalAngle) ))
+        (( l_image2 = jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_Canvas_int(this, l_originalImage, l_image, l_canvas, l_totalAngle) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_drawImage_3__hOOO(this, l_originalImage, l_image, l_canvas) ))
+        (( jm_drawImage_3__hOOO__xImage_Image_Canvas(this, l_originalImage, l_image, l_canvas) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -122,8 +122,8 @@ ImageRotationUtil__m_rotateImage_3__pOOI() {
     fi
     (( 0 )); return
 }
-functions -M ImageRotationUtil__m_rotateImage_3__pOOI 4 4
-ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI() {
+functions -M ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int 4 4
+ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_Canvas_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_canvasSurface=${4/#$jMIN/$jMINX} p_totalAngle=${5/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0 l_canvasSurface=0 l_totalAngle=0
     (( l_originalImage = p_originalImage ))
@@ -143,14 +143,14 @@ ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_rotateImageCanvasSurface_4__hOOOI(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle) )); return
+        (( jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_Canvas_int(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle) )); return
     else
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI 5 5
-ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI() {
+functions -M ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_Canvas_int 5 5
+ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_Canvas_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_canvasSurface=${4/#$jMIN/$jMINX} p_totalAngle=${5/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0 l_canvasSurface=0 l_totalAngle=0
     (( l_originalImage = p_originalImage ))
@@ -168,8 +168,8 @@ ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI() {
     fi
     (( 0 )); return
 }
-functions -M ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI 5 5
-ImageRotationUtil__m_drawImage_3__pOOO() {
+functions -M ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_Canvas_int 5 5
+ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_Canvas() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_canvasSurface=${4/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0 l_canvasSurface=0 l_originalPlayNImage=0 l_originalHTMLImage=0
     (( l_originalImage = p_originalImage ))
@@ -189,14 +189,14 @@ ImageRotationUtil__m_drawImage_3__pOOO() {
             (( 0 )); return
         fi
     fi
-    (( jm_draw_3__hOII(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_getWidth_0(l_originalImage))), 2), jidiv(ji((0 - jm_getHeight_0(l_originalImage))), 2)) ))
+    (( jm_draw_3__hOII__xCoreImage_int_int(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_getWidth_0(l_originalImage))), 2), jidiv(ji((0 - jm_getHeight_0(l_originalImage))), 2)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageRotationUtil__m_drawImage_3__pOOO 4 4
-ImageRotationUtil__m_createRotatedImage_2__pOI() {
+functions -M ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_Canvas 4 4
+ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_rotationInDegrees=${3/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_rotationInDegrees=0 l_image=0 l_rotatedImage=0
     (( l_originalImage = p_originalImage ))
@@ -205,7 +205,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_rotatedImage = jm_rotateImage_3__hOOI(this, l_originalImage, l_image, l_rotationInDegrees) ))
+    (( l_rotatedImage = jm_rotateImage_3__hOOI__xImage_Image_int(this, l_originalImage, l_image, l_rotationInDegrees) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -218,7 +218,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI() {
     (( l_rotatedImage )); return
     (( 0 )); return
 }
-functions -M ImageRotationUtil__m_createRotatedImage_2__pOI 3 3
+functions -M ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_dea9fd9f3fc99b3a=(78 111 116 32 77 117 116 97 98 108 101)
 

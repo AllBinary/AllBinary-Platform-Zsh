@@ -100,7 +100,7 @@ NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0() {
     (( 0 )); return
 }
 functions -M NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0 1 1
-NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA() {
+NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX} p_currentCellPositionArray=${3/#$jMIN/$jMINX} p_cellPositionArray=${4/#$jMIN/$jMINX}
     local -i l_layer=0 l_currentCellPositionArray=0 l_cellPositionArray=0
     (( l_layer = p_layer ))
@@ -112,7 +112,7 @@ NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA() {
     fi
     (( 0 )); return
 }
-functions -M NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA 4 4
+functions -M NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA 4 4
 NullRaceTrackGeographicMap__m_getCellPositionAtXY_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
     local -i l_x=0 l_y=0
@@ -160,7 +160,7 @@ NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII() {
     (( 0 )); return
 }
 functions -M NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII 3 3
-NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO() {
+NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
@@ -170,7 +170,7 @@ NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO 2 2
+functions -M NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2 2
 NullRaceTrackGeographicMap__m_getGeographicMapCellPositionFactory_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))
@@ -216,7 +216,7 @@ NullRaceTrackGeographicMap__m_getRaceTrackInfo_0() {
     (( 0 )); return
 }
 functions -M NullRaceTrackGeographicMap__m_getRaceTrackInfo_0 1 1
-NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO() {
+NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_aRaceTrackInfo=${2/#$jMIN/$jMINX}
     local -i l_aRaceTrackInfo=0
     (( l_aRaceTrackInfo = p_aRaceTrackInfo ))
@@ -226,7 +226,7 @@ NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO 2 2
+functions -M NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo 2 2
 NullRaceTrackGeographicMap__m_getRaceTrackData_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))
@@ -236,7 +236,7 @@ NullRaceTrackGeographicMap__m_getRaceTrackData_0() {
     (( 0 )); return
 }
 functions -M NullRaceTrackGeographicMap__m_getRaceTrackData_0 1 1
-NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO() {
+NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData() {
     local -i this=${1/#$jMIN/$jMINX} p_raceTrackData=${2/#$jMIN/$jMINX}
     local -i l_raceTrackData=0
     (( l_raceTrackData = p_raceTrackData ))
@@ -246,5 +246,5 @@ NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO 2 2
+functions -M NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData 2 2
 

@@ -174,7 +174,7 @@ Layer__m_isVisible_0() {
     (( 0 )); return
 }
 functions -M Layer__m_isVisible_0 1 1
-Layer__m_paint_1__pO() {
+Layer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_commonStrings=0 l_canvasStrings=0
     (( l_graphics = p_graphics ))
@@ -186,13 +186,13 @@ Layer__m_paint_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(Layer__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_PAINT(l_canvasStrings)) ))
+    (( jm_putF_3__hSOS__xString_0_String(Layer__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_PAINT(l_canvasStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M Layer__m_paint_1__pO 2 2
+functions -M Layer__m_paint_1__pO__xGraphics 2 2
 Layer__m_setLayerWidth_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX}
     local -i l_width=0
@@ -221,11 +221,11 @@ Layer__m_setLayerHeight_1__pI() {
     (( 0 )); return
 }
 functions -M Layer__m_setLayerHeight_1__pI 2 2
-Layer__m_toStringAppend_1__pO() {
+Layer__m_toStringAppend_1__pO__xStringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_stringBuffer=${2/#$jMIN/$jMINX}
     local -i l_stringBuffer=0
     (( l_stringBuffer = p_stringBuffer ))
     (( 0 )); return
 }
-functions -M Layer__m_toStringAppend_1__pO 2 2
+functions -M Layer__m_toStringAppend_1__pO__xStringMaker 2 2
 

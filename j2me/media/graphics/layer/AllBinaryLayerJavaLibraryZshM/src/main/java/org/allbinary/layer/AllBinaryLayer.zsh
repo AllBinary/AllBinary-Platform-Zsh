@@ -193,31 +193,31 @@ AllBinaryLayer__m_isVisible_0() {
     (( 0 )); return
 }
 functions -M AllBinaryLayer__m_isVisible_0 1 1
-AllBinaryLayer__m_paint_1__pO() {
+AllBinaryLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( Layer__m_paint_1__hO(this, l_graphics) ))
+    (( Layer__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AllBinaryLayer__m_paint_1__pO 2 2
-AllBinaryLayer__m_onChangeEvent_1__pO() {
+functions -M AllBinaryLayer__m_paint_1__pO__xGraphics 2 2
+AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManagerEvent=${2/#$jMIN/$jMINX}
     local -i l_layerManagerEvent=0
     (( l_layerManagerEvent = p_layerManagerEvent ))
     (( 0 )); return
 }
-functions -M AllBinaryLayer__m_onChangeEvent_1__pO 2 2
-AllBinaryLayer__m_paintThreed_1__pO() {
+functions -M AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent 2 2
+AllBinaryLayer__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M AllBinaryLayer__m_paintThreed_1__pO 2 2
+functions -M AllBinaryLayer__m_paintThreed_1__pO__xGraphics 2 2
 AllBinaryLayer__m_getX2_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ji((jm_getXP_0(this) + jm_getWidth_0(this))) )); return
@@ -282,14 +282,14 @@ AllBinaryLayer__m_getViewPosition_0() {
     (( 0 )); return
 }
 functions -M AllBinaryLayer__m_getViewPosition_0 1 1
-AllBinaryLayer__m_setViewPosition_1__pO() {
+AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase() {
     local -i this=${1/#$jMIN/$jMINX} p_viewPosition=${2/#$jMIN/$jMINX}
     local -i l_viewPosition=0
     (( l_viewPosition = p_viewPosition ))
     (( AllBinaryLayer__uset_viewPosition(this, l_viewPosition) ))
     (( 0 )); return
 }
-functions -M AllBinaryLayer__m_setViewPosition_1__pO 2 2
+functions -M AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase 2 2
 AllBinaryLayer__m_getGroupInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()) )); return
@@ -338,7 +338,7 @@ AllBinaryLayer__m_getMultiPlayerType_0() {
     (( 0 )); return
 }
 functions -M AllBinaryLayer__m_getMultiPlayerType_0 1 1
-AllBinaryLayer__m_toStringAppend_1__pO() {
+AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_stringBuffer=${2/#$jMIN/$jMINX}
     local -i l_stringBuffer=0 l_commonSeps=0 l_positionStrings=0 l_commonLabels=0
     (( l_stringBuffer = p_stringBuffer ))
@@ -432,7 +432,7 @@ AllBinaryLayer__m_toStringAppend_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryLayer__m_toStringAppend_1__pO 2 2
+functions -M AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker 2 2
 AllBinaryLayer__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0
@@ -440,7 +440,7 @@ AllBinaryLayer__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_toStringAppend_1__hO(this, l_stringBuffer) ))
+    (( jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

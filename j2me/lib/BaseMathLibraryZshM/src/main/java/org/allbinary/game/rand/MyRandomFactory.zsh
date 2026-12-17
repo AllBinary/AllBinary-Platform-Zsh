@@ -120,18 +120,18 @@ MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI() {
     (( 0 )); return
 }
 functions -M MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI 2 2
-MyRandomFactory__m_shuffle_1__pA() {
+MyRandomFactory__m_shuffle_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_intArray=${2/#$jMIN/$jMINX}
     local -i l_intArray=0
     (( l_intArray = p_intArray ))
-    (( jm_shuffleTotal_2__hAI(this, l_intArray, ji((jr_alen(l_intArray) * 7))) ))
+    (( jm_shuffleTotal_2__hAI__xintA_int(this, l_intArray, ji((jr_alen(l_intArray) * 7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M MyRandomFactory__m_shuffle_1__pA 2 2
-MyRandomFactory__m_shuffleTotal_2__pAI() {
+functions -M MyRandomFactory__m_shuffle_1__pA__xintA 2 2
+MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_intArray=${2/#$jMIN/$jMINX} p_shuffleTotal=${3/#$jMIN/$jMINX}
     local -i l_intArray=0 l_shuffleTotal=0 l_size=0 l_randomIndex=0 l_randomIndex2=0 l_value=0 l_index=0 jfirst_N68038=0
     (( l_intArray = p_intArray ))
@@ -176,20 +176,20 @@ MyRandomFactory__m_shuffleTotal_2__pAI() {
     fi
     (( 0 )); return
 }
-functions -M MyRandomFactory__m_shuffleTotal_2__pAI 3 3
-MyRandomFactory__m_shuffle2_2__pAA() {
+functions -M MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int 3 3
+MyRandomFactory__m_shuffle2_2__pAA__xintA_intA() {
     local -i this=${1/#$jMIN/$jMINX} p_intArray=${2/#$jMIN/$jMINX} p_intArray2=${3/#$jMIN/$jMINX}
     local -i l_intArray=0 l_intArray2=0
     (( l_intArray = p_intArray ))
     (( l_intArray2 = p_intArray2 ))
-    (( jm_shuffle2Total_3__hAAI(this, l_intArray, l_intArray2, ji((jr_alen(l_intArray) * 7))) ))
+    (( jm_shuffle2Total_3__hAAI__xintA_intA_int(this, l_intArray, l_intArray2, ji((jr_alen(l_intArray) * 7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M MyRandomFactory__m_shuffle2_2__pAA 3 3
-MyRandomFactory__m_shuffle2Total_3__pAAI() {
+functions -M MyRandomFactory__m_shuffle2_2__pAA__xintA_intA 3 3
+MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_intArray=${2/#$jMIN/$jMINX} p_intArray2=${3/#$jMIN/$jMINX} p_shuffleTotal=${4/#$jMIN/$jMINX}
     local -i l_intArray=0 l_intArray2=0 l_shuffleTotal=0 l_size=0 l_randomIndex=0 l_randomIndex2=0 l_value=0 l_value2=0 l_index=0 jfirst_N68683=0
     (( l_intArray = p_intArray ))
@@ -248,7 +248,7 @@ MyRandomFactory__m_shuffle2Total_3__pAAI() {
     fi
     (( 0 )); return
 }
-functions -M MyRandomFactory__m_shuffle2Total_3__pAAI 4 4
+functions -M MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int 4 4
 MyRandomFactory__s_main_1__pA() {
     local -i p_args=${1/#$jMIN/$jMINX}
     local -i l_args=0 l_randomFactory=0 l_stringBuilder=0 l_commonSeps=0 l_size2=0 l_index=0 jfirst_N69370=0 l_intArray=0 l_intArray2=0 l_size=0 jfirst_N69761=0 jfirst_N69948=0 jfirst_N70182=0 l_found=0 jfirst_N70400=0 l_index2=0 jfirst_N70429=0
@@ -324,7 +324,7 @@ MyRandomFactory__s_main_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2) ))
+    (( jm_shuffle2_2__hAA__xintA_intA(l_randomFactory, l_intArray, l_intArray2) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

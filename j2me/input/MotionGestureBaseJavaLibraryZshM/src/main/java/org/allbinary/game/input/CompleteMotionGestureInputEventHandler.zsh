@@ -76,19 +76,19 @@ CompleteMotionGestureInputEventHandler__new_0() {
     (( this )); return
 }
 functions -M CompleteMotionGestureInputEventHandler__new_0 0 0
-CompleteMotionGestureInputEventHandler__m_addListener_1__pO() {
+CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener() {
     local -i this=${1/#$jMIN/$jMINX} p_completeMotionGestureInputEventListener=${2/#$jMIN/$jMINX}
     local -i l_completeMotionGestureInputEventListener=0
     (( l_completeMotionGestureInputEventListener = p_completeMotionGestureInputEventListener ))
-    if (( jt(jnot(jm_contains_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener))) )); then
-        (( jm_add_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener) ))
+    if (( jt(jnot(jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener))) )); then
+        (( jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M CompleteMotionGestureInputEventHandler__m_addListener_1__pO 2 2
+functions -M CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener 2 2
 CompleteMotionGestureInputEventHandler__m_removeAllListeners_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_clear_0(CompleteMotionGestureInputEventHandler__uget_list(this)) ))
@@ -102,22 +102,22 @@ CompleteMotionGestureInputEventHandler__m_removeAllListeners_0() {
     (( 0 )); return
 }
 functions -M CompleteMotionGestureInputEventHandler__m_removeAllListeners_0 1 1
-CompleteMotionGestureInputEventHandler__m_removeListener_1__pO() {
+CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface) ))
+    (( jm_remove_1__hO__xEventListenerInterface(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface) ))
+    (( BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CompleteMotionGestureInputEventHandler__m_removeListener_1__pO 2 2
-CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO() {
+functions -M CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
+CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_index=0 jfirst_N67801=0 l_completeMotionGestureInputEventListener=0 l_e=0
     (( l_eventObject = p_eventObject ))
@@ -133,7 +133,7 @@ CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListener, l_eventObject) ))
+            (( jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListener, l_eventObject) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -142,7 +142,7 @@ CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU(CompleteMotionGestureInputEventHandler__uget_logUtil(this), jgetf_EXCEPTION(CompleteMotionGestureInputEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(CompleteMotionGestureInputEventHandler__uget_logUtil(this), jgetf_EXCEPTION(CompleteMotionGestureInputEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -154,24 +154,24 @@ CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject) ))
+    (( BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO 2 2
-CompleteMotionGestureInputEventHandler__m_process_2__pOO() {
+functions -M CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject 2 2
+CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX} p_eventListenerInterface=${3/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_eventListenerInterface=0 l_completeMotionGestureInputEventListenerInterface=0
     (( l_eventObject = p_eventObject ))
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( l_completeMotionGestureInputEventListenerInterface = l_eventListenerInterface ))
-    (( jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListenerInterface, l_eventObject) ))
+    (( jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListenerInterface, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CompleteMotionGestureInputEventHandler__m_process_2__pOO 3 3
+functions -M CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3 3
 

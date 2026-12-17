@@ -47,7 +47,7 @@ FillAnimation__new_4() {
     (( this )); return
 }
 functions -M FillAnimation__new_4 4 4
-FillAnimation__m_setBasicColorP_1__pO() {
+FillAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0 l_changed=0
     (( l_basicColor = p_basicColor ))
@@ -55,7 +55,7 @@ FillAnimation__m_setBasicColorP_1__pO() {
     if (( jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))))))) )); then
         (( l_changed = 1 ))
     fi
-    (( IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -67,8 +67,8 @@ FillAnimation__m_setBasicColorP_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FillAnimation__m_setBasicColorP_1__pO 2 2
-FillAnimation__m_changeBasicColor_1__pO() {
+functions -M FillAnimation__m_setBasicColorP_1__pO__xBasicColor 2 2
+FillAnimation__m_changeBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0 l_changed=0
     (( l_basicColor = p_basicColor ))
@@ -76,7 +76,7 @@ FillAnimation__m_changeBasicColor_1__pO() {
     if (( jt(jb((jt(jb((jm_getChangeBasicColor_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor))))))) )); then
         (( l_changed = 1 ))
     fi
-    (( IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor) ))
+    (( IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ FillAnimation__m_changeBasicColor_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FillAnimation__m_changeBasicColor_1__pO 2 2
+functions -M FillAnimation__m_changeBasicColor_1__pO__xBasicColor 2 2
 FillAnimation__m_setAlpha_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_alpha=${2/#$jMIN/$jMINX}
     local -i l_alpha=0 l_changed=0
@@ -131,15 +131,15 @@ FillAnimation__m_updateModifiers_0() {
     (( 0 )); return
 }
 functions -M FillAnimation__m_updateModifiers_0 1 1
-FillAnimation__m_paint_1__pO() {
+FillAnimation__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_g=${2/#$jMIN/$jMINX}
     local -i l_g=0
     (( l_g = p_g ))
-    (( jm_drawRGB_8__hAIIIIIIZ(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1) ))
+    (( jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FillAnimation__m_paint_1__pO 2 2
+functions -M FillAnimation__m_paint_1__pO__xGraphics 2 2
 

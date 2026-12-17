@@ -80,7 +80,7 @@ LogUtil__new_0() {
     (( this )); return
 }
 functions -M LogUtil__new_0 0 0
-LogUtil__m_putL_1__pO() {
+LogUtil__m_putL_1__pO__xLog() {
     local -i this=${1/#$jMIN/$jMINX} p_log=${2/#$jMIN/$jMINX}
     local -i l_log=0 l_specialMessage=0 l_anyType=0 l_functionName=0 l_exception=0
     (( l_log = p_log ))
@@ -100,40 +100,40 @@ LogUtil__m_putL_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception) ))
+    (( jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LogUtil__m_putL_1__pO 2 2
-LogUtil__m_putF_3__pSOS() {
+functions -M LogUtil__m_putL_1__pO__xLog 2 2
+LogUtil__m_putF_3__pSOS__xString_Any_String() {
     local -i this=${1/#$jMIN/$jMINX} p_specialMessage=${2/#$jMIN/$jMINX} p_anyType=${3/#$jMIN/$jMINX} p_functionName=${4/#$jMIN/$jMINX}
     local -i l_specialMessage=0 l_anyType=0 l_functionName=0
     (( l_specialMessage = p_specialMessage ))
     (( l_anyType = p_anyType ))
     (( l_functionName = p_functionName ))
-    (( jm_put_4__hSOSU(this, l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( jm_put_4__hSOSU__xString_Any_String_0(this, l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M LogUtil__m_putF_3__pSOS 4 4
+functions -M LogUtil__m_putF_3__pSOS__xString_Any_String 4 4
 LogUtil__m_putFS_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_specialMessage=${2/#$jMIN/$jMINX} p_className=${3/#$jMIN/$jMINX} p_functionName=${4/#$jMIN/$jMINX}
     local -i l_specialMessage=0 l_className=0 l_functionName=0
     (( l_specialMessage = p_specialMessage ))
     (( l_className = p_className ))
     (( l_functionName = p_functionName ))
-    (( jm_putS_4__hSSSU(this, l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( jm_putS_4__hSSSU__xString_String_String_0(this, l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M LogUtil__m_putFS_3__pSSS 4 4
-LogUtil__m_put_4__pSOSO() {
+LogUtil__m_put_4__pSOSO__xString_Any_String_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_specialMessage=${2/#$jMIN/$jMINX} p_anyType=${3/#$jMIN/$jMINX} p_functionName=${4/#$jMIN/$jMINX} p_exception=${5/#$jMIN/$jMINX}
     local -i l_specialMessage=0 l_anyType=0 l_functionName=0 l_exception=0 l_className=0 l_clazz=0 l_message=0 l_e=0
     (( l_specialMessage = p_specialMessage ))
@@ -160,12 +160,12 @@ LogUtil__m_put_4__pSOSO() {
             break
         fi
         if (( jt(jb((l_exception != 0))) )); then
-            (( jm_log_3__hUSO(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception) ))
+            (( jm_log_3__hUSO__x0_String_Any(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jm_log_2__hUS(LogUtil__uget_logger(this), Level__sget_INFO(), l_message) ))
+            (( jm_log_2__hUS__x0_String(LogUtil__uget_logger(this), Level__sget_INFO(), l_message) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -181,8 +181,8 @@ LogUtil__m_put_4__pSOSO() {
     fi
     (( 0 )); return
 }
-functions -M LogUtil__m_put_4__pSOSO 5 5
-LogUtil__m_putS_4__pSSSO() {
+functions -M LogUtil__m_put_4__pSOSO__xString_Any_String_Any 5 5
+LogUtil__m_putS_4__pSSSO__xString_String_String_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_specialMessage=${2/#$jMIN/$jMINX} p_className=${3/#$jMIN/$jMINX} p_functionName=${4/#$jMIN/$jMINX} p_exception=${5/#$jMIN/$jMINX}
     local -i l_specialMessage=0 l_className=0 l_functionName=0 l_exception=0 l_message=0 l_e=0
     (( l_specialMessage = p_specialMessage ))
@@ -195,12 +195,12 @@ LogUtil__m_putS_4__pSSSO() {
             break
         fi
         if (( jt(jb((l_exception != 0))) )); then
-            (( jm_log_3__hUSO(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception) ))
+            (( jm_log_3__hUSO__x0_String_Any(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jm_log_2__hUS(LogUtil__uget_logger(this), Level__sget_INFO(), l_message) ))
+            (( jm_log_2__hUS__x0_String(LogUtil__uget_logger(this), Level__sget_INFO(), l_message) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -216,7 +216,7 @@ LogUtil__m_putS_4__pSSSO() {
     fi
     (( 0 )); return
 }
-functions -M LogUtil__m_putS_4__pSSSO 5 5
+functions -M LogUtil__m_putS_4__pSSSO__xString_String_String_Any 5 5
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_ac92a2f7dce787e0=(76 111 103 85 116 105 108)
 

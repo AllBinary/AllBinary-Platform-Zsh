@@ -76,12 +76,12 @@ LockedUtil__m_isLocked_0() {
     (( 0 )); return
 }
 functions -M LockedUtil__m_isLocked_0 1 1
-LockedUtil__m_isLockedFeature_1__pO() {
+LockedUtil__m_isLockedFeature_1__pO__xLockableFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_lockableFeatrue=${2/#$jMIN/$jMINX}
     local -i l_lockableFeatrue=0
     (( l_lockableFeatrue = p_lockableFeatrue ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M LockedUtil__m_isLockedFeature_1__pO 2 2
+functions -M LockedUtil__m_isLockedFeature_1__pO__xLockableFeature 2 2
 

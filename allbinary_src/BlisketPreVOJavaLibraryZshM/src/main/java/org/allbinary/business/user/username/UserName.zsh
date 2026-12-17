@@ -115,7 +115,7 @@ UserName__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(UserName__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jr_str(jr_lit(jls_1c427b9ecbfbbf18)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(UserName__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jr_str(jr_lit(jls_1c427b9ecbfbbf18)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -149,14 +149,14 @@ UserName__m_isValid_1__pS() {
         fi
         (( l_valid = jgetf_TRUE(l_booleanFactory) ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(UserName__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a57ea5199df30ba3)), l_aUserName), this, jgetf_IS_VALID(l_commonStrings)) ))
+            (( jm_putF_3__hSOS__xString_0_String(UserName__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a57ea5199df30ba3)), l_aUserName), this, jgetf_IS_VALID(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(UserName__uget_logUtil(this), jr_str(jr_lit(jls_90f896ede7aadc96)), this, jgetf_IS_VALID(l_commonStrings)) ))
+                (( jm_putF_3__hSOS__xString_0_String(UserName__uget_logUtil(this), jr_str(jr_lit(jls_90f896ede7aadc96)), this, jgetf_IS_VALID(l_commonStrings)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -170,7 +170,7 @@ UserName__m_isValid_1__pS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(UserName__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(UserName__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

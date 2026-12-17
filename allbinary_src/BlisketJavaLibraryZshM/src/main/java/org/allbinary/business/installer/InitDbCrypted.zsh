@@ -67,7 +67,7 @@ InitDbCrypted__m_addUsers_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_CUSTOMERDB=0 l_CUSTOMERDBUSER=0 l_CUSTOMERDBPASSWORD=0 l_INVENTORYDB=0 l_INVENTORYDBUSER=0 l_INVENTORYDBPASSWORD=0 l_HISTORYDB=0 l_HISTORYDBUSER=0 l_HISTORYDBPASSWORD=0 l_STATICPAGESDB=0 l_STATICPAGESDBUSER=0 l_STATICPAGESDBPASSWORD=0 l_LOGDB=0 l_LOGDBUSER=0 l_LOGDBPASSWORD=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jgetf_START(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
+        (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jgetf_START(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -104,7 +104,7 @@ InitDbCrypted__m_addUsers_0() {
             break
         fi
         if (( jt(jnot(jm_addDbUser_3__hSSS(this, l_CUSTOMERDB, l_CUSTOMERDBUSER, l_CUSTOMERDBPASSWORD))) )); then
-            (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_CUSTOMERDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_CUSTOMERDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -123,7 +123,7 @@ InitDbCrypted__m_addUsers_0() {
             break
         fi
         if (( jt(jnot(jm_addDbUser_3__hSSS(this, l_INVENTORYDB, l_INVENTORYDBUSER, l_INVENTORYDBPASSWORD))) )); then
-            (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_INVENTORYDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_INVENTORYDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -142,7 +142,7 @@ InitDbCrypted__m_addUsers_0() {
             break
         fi
         if (( jt(jnot(jm_addDbUser_3__hSSS(this, l_HISTORYDB, l_HISTORYDBUSER, l_HISTORYDBPASSWORD))) )); then
-            (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_HISTORYDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_HISTORYDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -161,7 +161,7 @@ InitDbCrypted__m_addUsers_0() {
             break
         fi
         if (( jt(jnot(jm_addDbUser_3__hSSS(this, l_STATICPAGESDB, l_STATICPAGESDBUSER, l_STATICPAGESDBPASSWORD))) )); then
-            (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_STATICPAGESDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_STATICPAGESDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -180,13 +180,13 @@ InitDbCrypted__m_addUsers_0() {
             break
         fi
         if (( jt(jnot(jm_addDbUser_3__hSSS(this, l_LOGDB, l_LOGDBUSER, l_LOGDBPASSWORD))) )); then
-            (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_LOGDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_LOGDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jgetf_END(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
+        (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jgetf_END(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_USERS(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -196,7 +196,7 @@ InitDbCrypted__m_addUsers_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOUU(InitDbCrypted__uget_logUtil(this), jgetf_EXCEPTION(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_USERS(this), l_e) ))
+        (( jm_put_4__hSOUU__xString_0_0_0(InitDbCrypted__uget_logUtil(this), jgetf_EXCEPTION(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_USERS(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -212,7 +212,7 @@ InitDbCrypted__m_addDatabases_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_CUSTOMERDB=0 l_INVENTORYDB=0 l_HISTORYDB=0 l_STATICPAGESDB=0 l_LOGDB=0 l_file=0 l_idOutData=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jgetf_START(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this)) ))
+        (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jgetf_START(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -241,7 +241,7 @@ InitDbCrypted__m_addDatabases_0() {
             break
         fi
         if (( jt(jnot(jm_addDb_1__hS(this, l_CUSTOMERDB))) )); then
-            (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_CUSTOMERDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_CUSTOMERDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -252,7 +252,7 @@ InitDbCrypted__m_addDatabases_0() {
             break
         fi
         if (( jt(jnot(jm_addDb_1__hS(this, l_INVENTORYDB))) )); then
-            (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_INVENTORYDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_INVENTORYDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -263,7 +263,7 @@ InitDbCrypted__m_addDatabases_0() {
             break
         fi
         if (( jt(jnot(jm_addDb_1__hS(this, l_HISTORYDB))) )); then
-            (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_HISTORYDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_HISTORYDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -274,7 +274,7 @@ InitDbCrypted__m_addDatabases_0() {
             break
         fi
         if (( jt(jnot(jm_addDb_1__hS(this, l_STATICPAGESDB))) )); then
-            (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_STATICPAGESDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_STATICPAGESDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -285,7 +285,7 @@ InitDbCrypted__m_addDatabases_0() {
             break
         fi
         if (( jt(jnot(jm_addDb_1__hS(this, l_LOGDB))) )); then
-            (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_LOGDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this)) ))
+            (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_LOGDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -299,7 +299,7 @@ InitDbCrypted__m_addDatabases_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_idOutData = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file) ))
+        (( l_idOutData = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -313,7 +313,7 @@ InitDbCrypted__m_addDatabases_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOUU(InitDbCrypted__uget_logUtil(this), jgetf_EXCEPTION(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this), l_e) ))
+        (( jm_put_4__hSOUU__xString_0_0_0(InitDbCrypted__uget_logUtil(this), jgetf_EXCEPTION(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -333,7 +333,7 @@ InitDbCrypted__m_addTables_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jgetf_START(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_TABLES(this)) ))
+        (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jgetf_START(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_TABLES(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -401,7 +401,7 @@ InitDbCrypted__m_addTables_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_ADD_TABLES_RESULTS_LABEL(this)), jm_toString_0(l_stringBuffer)), this, InitDbCrypted__uget_METHOD_ADD_TABLES(this)) ))
+        (( jm_putF_3__hSOU__xString_0_0(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_ADD_TABLES_RESULTS_LABEL(this)), jm_toString_0(l_stringBuffer)), this, InitDbCrypted__uget_METHOD_ADD_TABLES(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -411,7 +411,7 @@ InitDbCrypted__m_addTables_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOUU(InitDbCrypted__uget_logUtil(this), jgetf_EXCEPTION(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_TABLES(this), l_e) ))
+        (( jm_put_4__hSOUU__xString_0_0_0(InitDbCrypted__uget_logUtil(this), jgetf_EXCEPTION(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_TABLES(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

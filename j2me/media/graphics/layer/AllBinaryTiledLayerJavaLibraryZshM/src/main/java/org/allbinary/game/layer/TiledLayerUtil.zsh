@@ -70,7 +70,7 @@ TiledLayerUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M TiledLayerUtil__s_getInstance_0 0 0
-TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII() {
+TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_terrainTiledLayer=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_width=${4/#$jMIN/$jMINX} p_mapBorderBufferWidth=${5/#$jMIN/$jMINX}
     local -i l_terrainTiledLayer=0 l_x=0 l_width=0 l_mapBorderBufferWidth=0 l_newX=0 l_maxRight=0
     (( l_terrainTiledLayer = p_terrainTiledLayer ))
@@ -91,8 +91,8 @@ TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII() {
     (( l_newX )); return
     (( 0 )); return
 }
-functions -M TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII 5 5
-TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII() {
+functions -M TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int 5 5
+TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_terrainTiledLayer=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX} p_mapBorderBufferHeight=${5/#$jMIN/$jMINX}
     local -i l_terrainTiledLayer=0 l_y=0 l_height=0 l_mapBorderBufferHeight=0 l_newY=0 l_maxBottom=0
     (( l_terrainTiledLayer = p_terrainTiledLayer ))
@@ -113,8 +113,8 @@ TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII() {
     (( l_newY )); return
     (( 0 )); return
 }
-functions -M TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII 5 5
-TiledLayerUtil__m_keepOnMapX_3__pOII() {
+functions -M TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int 5 5
+TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_terrainTiledLayer=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_width=${4/#$jMIN/$jMINX}
     local -i l_terrainTiledLayer=0 l_x=0 l_width=0 l_newX=0 l_maxRight=0
     (( l_terrainTiledLayer = p_terrainTiledLayer ))
@@ -134,8 +134,8 @@ TiledLayerUtil__m_keepOnMapX_3__pOII() {
     (( l_newX )); return
     (( 0 )); return
 }
-functions -M TiledLayerUtil__m_keepOnMapX_3__pOII 4 4
-TiledLayerUtil__m_keepOnMapY_3__pOII() {
+functions -M TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int 4 4
+TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_terrainTiledLayer=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
     local -i l_terrainTiledLayer=0 l_y=0 l_height=0 l_newY=0 l_maxBottom=0
     (( l_terrainTiledLayer = p_terrainTiledLayer ))
@@ -155,5 +155,5 @@ TiledLayerUtil__m_keepOnMapY_3__pOII() {
     (( l_newY )); return
     (( 0 )); return
 }
-functions -M TiledLayerUtil__m_keepOnMapY_3__pOII 4 4
+functions -M TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int 4 4
 

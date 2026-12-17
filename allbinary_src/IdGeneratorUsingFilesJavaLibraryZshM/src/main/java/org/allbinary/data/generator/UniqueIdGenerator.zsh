@@ -101,7 +101,7 @@ UniqueIdGenerator__m_initialize_1__pI() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_1eae30236159109e)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_1eae30236159109e)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -170,7 +170,7 @@ UniqueIdGenerator__m_getNext_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_ea16df8e8d94d016)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_ea16df8e8d94d016)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -179,11 +179,11 @@ UniqueIdGenerator__m_getNext_0() {
     fi
     (( jsave_N73346 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(StreamUtil__s_getInstance_0(), l_idData) ))
+    (( jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_idData) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_close_1__hO(StreamUtil__s_getInstance_0(), l_idOutData) ))
+    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_idOutData) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

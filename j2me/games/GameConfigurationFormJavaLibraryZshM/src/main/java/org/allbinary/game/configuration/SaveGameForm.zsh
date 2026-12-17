@@ -83,7 +83,7 @@ SaveGameForm__init_4() {
         (( 0 )); return
     fi
     (( SaveGameForm__initFields(this) ))
-    (( jm_putF_3__hSOS(SaveGameForm__uget_logUtil(this), jgetf_START(SaveGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SaveGameForm__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(SaveGameForm__uget_logUtil(this), jgetf_START(SaveGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SaveGameForm__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,11 +91,11 @@ SaveGameForm__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendItem_2__hOO(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str(jr_lit(jls_5e76f9640107b2bb)), l_timeString, 30, TextField__sget_ANY())) ))
+    (( jm_appendItem_2__hOO__x0_TextField(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str(jr_lit(jls_5e76f9640107b2bb)), l_timeString, 30, TextField__sget_ANY())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initCommands_1__hO(this, l_commandListener) ))
+    (( jm_initCommands_1__hO__xCommandListener(this, l_commandListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -114,7 +114,7 @@ SaveGameForm__new_4() {
     (( this )); return
 }
 functions -M SaveGameForm__new_4 4 4
-SaveGameForm__m_initCommands_1__pO() {
+SaveGameForm__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
     local -i l_cmdListener=0 l_gameCommandsFactory=0
     (( l_cmdListener = p_cmdListener ))
@@ -134,13 +134,13 @@ SaveGameForm__m_initCommands_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCommandListener_1__hO(this, l_cmdListener) ))
+    (( jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M SaveGameForm__m_initCommands_1__pO 2 2
+functions -M SaveGameForm__m_initCommands_1__pO__xCommandListener 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_5e76f9640107b2bb=(78 97 109 101 58 32)
 

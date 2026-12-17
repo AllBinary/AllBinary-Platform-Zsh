@@ -71,17 +71,17 @@ TrackingEventHandler__new_0() {
     (( this )); return
 }
 functions -M TrackingEventHandler__new_0 0 0
-TrackingEventHandler__m_process_2__pOO() {
+TrackingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX} p_eventListenerInterface=${3/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_eventListenerInterface=0 l_trackingEventListenerInterface=0
     (( l_eventObject = p_eventObject ))
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( l_trackingEventListenerInterface = l_eventListenerInterface ))
-    (( jm_onMovement_1__hO(l_trackingEventListenerInterface, l_eventObject) ))
+    (( jm_onMovement_1__hO__xTrackingEvent(l_trackingEventListenerInterface, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TrackingEventHandler__m_process_2__pOO 3 3
+functions -M TrackingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3 3
 

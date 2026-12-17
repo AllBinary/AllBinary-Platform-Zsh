@@ -75,14 +75,14 @@ ScreenListenerHandler__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ScreenListenerHandler__s_getInstance_0 0 0
-ScreenListenerHandler__m_setListener_1__pO() {
+ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_screenListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_screenListenerInterface=0
     (( l_screenListenerInterface = p_screenListenerInterface ))
     (( ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface) ))
     (( 0 )); return
 }
-functions -M ScreenListenerHandler__m_setListener_1__pO 2 2
+functions -M ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface 2 2
 ScreenListenerHandler__m_fireWithState_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_isFullScreen=${2/#$jMIN/$jMINX}
     local -i l_isFullScreen=0

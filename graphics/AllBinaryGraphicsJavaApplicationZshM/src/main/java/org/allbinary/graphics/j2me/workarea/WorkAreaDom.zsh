@@ -96,7 +96,7 @@ WorkAreaDom__init_1() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( l_nameNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), WorkAreaDom__uget_NAME(this), jm_getChildNodes_0(jm_item_1__hI(l_workAreaNodeList, 0))) ))
+            (( l_nameNode = jm_searchNodeList_2__hSU__xString_0(DomHelper__s_getInstance_0(), WorkAreaDom__uget_NAME(this), jm_getChildNodes_0(jm_item_1__hI(l_workAreaNodeList, 0))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -114,7 +114,7 @@ WorkAreaDom__init_1() {
                 (( 0 )); return
             fi
         fi
-        (( WorkAreaDom__uset_canvasNodeList(this, jm_getChildrenWithoutTextNodes_2__hSU(DomHelper__s_getInstance_0(), WorkAreaDom__sget_FRAMES(), jm_getChildNodes_0(jm_item_1__hI(l_workAreaNodeList, 0)))) ))
+        (( WorkAreaDom__uset_canvasNodeList(this, jm_getChildrenWithoutTextNodes_2__hSU__xString_0(DomHelper__s_getInstance_0(), WorkAreaDom__sget_FRAMES(), jm_getChildNodes_0(jm_item_1__hI(l_workAreaNodeList, 0)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -79,7 +79,7 @@ ThreadUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ThreadUtil__s_getInstance_0 0 0
-ThreadUtil__m_isRunning_1__pO() {
+ThreadUtil__m_isRunning_1__pO__xThread() {
     local -i this=${1/#$jMIN/$jMINX} p_thread=${2/#$jMIN/$jMINX}
     local -i l_thread=0
     (( l_thread = p_thread ))
@@ -90,13 +90,13 @@ ThreadUtil__m_isRunning_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ThreadUtil__m_isRunning_1__pO 2 2
-ThreadUtil__m_join_1__pO() {
+functions -M ThreadUtil__m_isRunning_1__pO__xThread 2 2
+ThreadUtil__m_join_1__pO__xThread() {
     local -i this=${1/#$jMIN/$jMINX} p_thread=${2/#$jMIN/$jMINX}
     local -i l_thread=0
     (( l_thread = p_thread ))
-    if (( jt(jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread)) )); then
-        (( jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_str(jr_lit(jls_2c3e22031e8f6cc5)), this, ThreadUtil__uget_JOIN(this)) ))
+    if (( jt(jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread)) )); then
+        (( jm_putF_3__hSOS__xString_0_String(ThreadUtil__uget_logUtil(this), jr_str(jr_lit(jls_2c3e22031e8f6cc5)), this, ThreadUtil__uget_JOIN(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -107,7 +107,7 @@ ThreadUtil__m_join_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ThreadUtil__m_join_1__pO 2 2
+functions -M ThreadUtil__m_join_1__pO__xThread 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_ac07b2ee34bad6ef=(106 111 105 110)
 typeset -ga jls_2c3e22031e8f6cc5=(87 97 105 116 105 110 103 32 102 111 114 32 84 104 114 101 97 100 32 84 111 32 74 111 105 110 47 69 110 100)

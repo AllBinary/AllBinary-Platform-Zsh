@@ -54,7 +54,7 @@ PathFindingNodeCostInfoFactory__new_1() {
     (( this )); return
 }
 functions -M PathFindingNodeCostInfoFactory__new_1 1 1
-PathFindingNodeCostInfoFactory__m_create_5__pOOOLL() {
+PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_goingToGeographicMapCellPosition=${3/#$jMIN/$jMINX} p_geographicMapCellPosition=${4/#$jMIN/$jMINX} p_costFromStart=${5/#$jMIN/$jMINX} p_costToEnd=${6/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_goingToGeographicMapCellPosition=0 l_geographicMapCellPosition=0 l_costFromStart=0 l_costToEnd=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -64,18 +64,18 @@ PathFindingNodeCostInfoFactory__m_create_5__pOOOLL() {
     (( l_costToEnd = p_costToEnd ))
     (( 0 )); return
 }
-functions -M PathFindingNodeCostInfoFactory__m_create_5__pOOOLL 6 6
-PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO() {
+functions -M PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long 6 6
+PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_comingFromGeographicMapCellPosition=${3/#$jMIN/$jMINX} p_geographicMapCellPosition=${4/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_comingFromGeographicMapCellPosition=0 l_geographicMapCellPosition=0 l_geographicMapCellType=0 l_geographicMapCellType2=0 l_raceTrackGeographicMapCellType=0 l_raceTrackGeographicMapCellType2=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
     (( l_comingFromGeographicMapCellPosition = p_comingFromGeographicMapCellPosition ))
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
-    (( l_geographicMapCellType = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_comingFromGeographicMapCellPosition) ))
+    (( l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_comingFromGeographicMapCellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_geographicMapCellType2 = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_geographicMapCellPosition) ))
+    (( l_geographicMapCellType2 = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_geographicMapCellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,5 +84,5 @@ PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO() {
     (( jladd(jm_getTravelCost_0(l_raceTrackGeographicMapCellType), jm_getTravelCost_0(l_raceTrackGeographicMapCellType2)) )); return
     (( 0 )); return
 }
-functions -M PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO 4 4
+functions -M PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition 4 4
 

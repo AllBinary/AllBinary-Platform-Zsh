@@ -64,25 +64,25 @@ NullEmulatorView__new_0() {
     (( this )); return
 }
 functions -M NullEmulatorView__new_0 0 0
-NullEmulatorView__m_setMidlet_1__pO() {
+NullEmulatorView__m_setMidlet_1__pO__xMIDlet() {
     local -i this=${1/#$jMIN/$jMINX} p_midlet=${2/#$jMIN/$jMINX}
     local -i l_midlet=0
     (( l_midlet = p_midlet ))
     (( 0 )); return
 }
-functions -M NullEmulatorView__m_setMidlet_1__pO 2 2
-NullEmulatorView__m_onEmulatorInitComplete_1__pO() {
+functions -M NullEmulatorView__m_setMidlet_1__pO__xMIDlet 2 2
+NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_midletActivity=${2/#$jMIN/$jMINX}
     local -i l_midletActivity=0
     (( l_midletActivity = p_midletActivity ))
     (( 0 )); return
 }
-functions -M NullEmulatorView__m_onEmulatorInitComplete_1__pO 2 2
-NullEmulatorView__m_onSetDisplayable_1__pO() {
+functions -M NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny 2 2
+NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable() {
     local -i this=${1/#$jMIN/$jMINX} p_displayable=${2/#$jMIN/$jMINX}
     local -i l_displayable=0
     (( l_displayable = p_displayable ))
     (( 0 )); return
 }
-functions -M NullEmulatorView__m_onSetDisplayable_1__pO 2 2
+functions -M NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable 2 2
 

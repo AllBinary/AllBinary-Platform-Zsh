@@ -85,7 +85,7 @@ CombatGameCanvas__m_CombatGameCanvas_init_0() {
     (( 0 )); return
 }
 functions -M CombatGameCanvas__m_CombatGameCanvas_init_0 1 1
-CombatGameCanvas__m_initApp_1__pO() {
+CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -93,13 +93,13 @@ CombatGameCanvas__m_initApp_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation) ))
+    (( AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CombatGameCanvas__m_initApp_1__pO 2 2
+functions -M CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface 2 2
 CombatGameCanvas__m_initConfigurablePortion_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_portion=${2/#$jMIN/$jMINX}
     local -i l_portion=0 l_features=0 l_gameFeatureFactory=0
@@ -148,15 +148,15 @@ CombatGameCanvas__m_initConfigurablePortion_1__pI() {
 functions -M CombatGameCanvas__m_initConfigurablePortion_1__pI 2 2
 CombatGameCanvas__m_processPlayingGame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N84425=0
+    local -i l_index=0 jfirst_N84503=0
     (( AllBinaryGameCanvas__m_processPlayingGame_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor()) ))
-    (( jfirst_N84425 = 1 ))
+    (( jfirst_N84503 = 1 ))
     while true; do
-        (( jfirst_N84425 = 0 ))
+        (( jfirst_N84503 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
@@ -173,15 +173,15 @@ CombatGameCanvas__m_processPlayingGame_0() {
 functions -M CombatGameCanvas__m_processPlayingGame_0 1 1
 CombatGameCanvas__m_cleanupGame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N84620=0
+    local -i l_index=0 jfirst_N84698=0
     (( AllBinaryGameCanvas__m_cleanupGame_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor()) ))
-    (( jfirst_N84620 = 1 ))
+    (( jfirst_N84698 = 1 ))
     while true; do
-        (( jfirst_N84620 = 0 ))
+        (( jfirst_N84698 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi

@@ -40,7 +40,7 @@ FtpConfigurationView__init_1() {
         (( 0 )); return
     fi
     (( FtpConfigurationView__initFields(this) ))
-    (( jm_setFtpConfigurationInterface_1__hO(this, FtpConfiguration__new_0()) ))
+    (( jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface(this, FtpConfiguration__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -48,7 +48,7 @@ FtpConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_server = DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_SERVER(), l_chileNodeList) ))
+    (( l_server = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_SERVER(), l_chileNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -56,7 +56,7 @@ FtpConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_userName = DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_USERNAME(), l_chileNodeList) ))
+    (( l_userName = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_USERNAME(), l_chileNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -64,7 +64,7 @@ FtpConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_password = DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_PASSWORD(), l_chileNodeList) ))
+    (( l_password = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_PASSWORD(), l_chileNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -72,7 +72,7 @@ FtpConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_path = DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_PATH(), l_chileNodeList) ))
+    (( l_path = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_PATH(), l_chileNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -104,7 +104,7 @@ FtpConfigurationView__init_b_1() {
         (( 0 )); return
     fi
     (( FtpConfigurationView__initFields(this) ))
-    (( jm_setFtpConfigurationInterface_1__hO(this, l_ftpConfigurationInterface) ))
+    (( jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface(this, l_ftpConfigurationInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -123,7 +123,7 @@ FtpConfigurationView__new_b_1() {
     (( this )); return
 }
 functions -M FtpConfigurationView__new_b_1 1 1
-FtpConfigurationView__m_toXmlNode_1__pO() {
+FtpConfigurationView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_ftpConfigurationMapping=0 l_hashMap=0 l_node=0
     (( l_document = p_document ))
@@ -135,26 +135,26 @@ FtpConfigurationView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, FtpConfigurationData__sget_NAME(), l_hashMap) ))
+    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, FtpConfigurationData__sget_NAME(), l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M FtpConfigurationView__m_toXmlNode_1__pO 2 2
+functions -M FtpConfigurationView__m_toXmlNode_1__pO__xDocument 2 2
 FtpConfigurationView__m_getFtpConfigurationInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( FtpConfigurationView__uget_ftpConfigurationInterface(this) )); return
     (( 0 )); return
 }
 functions -M FtpConfigurationView__m_getFtpConfigurationInterface_0 1 1
-FtpConfigurationView__m_setFtpConfigurationInterface_1__pO() {
+FtpConfigurationView__m_setFtpConfigurationInterface_1__pO__xFtpConfigurationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_ftpConfigurationInterface=${2/#$jMIN/$jMINX}
     local -i l_ftpConfigurationInterface=0
     (( l_ftpConfigurationInterface = p_ftpConfigurationInterface ))
     (( FtpConfigurationView__uset_ftpConfigurationInterface(this, l_ftpConfigurationInterface) ))
     (( 0 )); return
 }
-functions -M FtpConfigurationView__m_setFtpConfigurationInterface_1__pO 2 2
+functions -M FtpConfigurationView__m_setFtpConfigurationInterface_1__pO__xFtpConfigurationInterface 2 2
 

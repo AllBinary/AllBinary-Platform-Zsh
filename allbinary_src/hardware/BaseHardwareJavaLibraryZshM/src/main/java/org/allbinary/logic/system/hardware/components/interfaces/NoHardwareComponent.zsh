@@ -70,7 +70,7 @@ NoHardwareComponent__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M NoHardwareComponent__s_getInstance_0 0 0
-NoHardwareComponent__m_compareTo_1__pO() {
+NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_componentInterface=${2/#$jMIN/$jMINX}
     local -i l_componentInterface=0
     (( l_componentInterface = p_componentInterface ))
@@ -80,7 +80,7 @@ NoHardwareComponent__m_compareTo_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M NoHardwareComponent__m_compareTo_1__pO 2 2
+functions -M NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface 2 2
 NoHardwareComponent__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jgetf_NULL_STRING(StringUtil__s_getInstance_0()) )); return

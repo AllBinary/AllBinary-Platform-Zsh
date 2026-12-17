@@ -105,7 +105,7 @@ EditValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_vector = jm_getForItem_2__hUS(l_downloadItemsEntity, EditValidationView__uget_id(this), EditValidationView__uget_downloadItemId(this)) ))
+        (( l_vector = jm_getForItem_2__hUS__x0_String(l_downloadItemsEntity, EditValidationView__uget_id(this), EditValidationView__uget_downloadItemId(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -129,14 +129,14 @@ EditValidationView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M EditValidationView__m_toValidationInfoDoc_0 1 1
-EditValidationView__m_toValidationInfoNode_1__pO() {
+EditValidationView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M EditValidationView__m_toValidationInfoNode_1__pO 2 2
+functions -M EditValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 EditValidationView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0 l_downloadable=0

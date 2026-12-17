@@ -60,7 +60,7 @@ Payment__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Payment__uset_number(this, jm_decrypt_1__hO(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Payment__uget_encryption(this)))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER()))) ))
+    (( Payment__uset_number(this, jm_decrypt_1__hO__xString(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Payment__uget_encryption(this)))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -495,7 +495,7 @@ Payment__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_hashMap, PaymentData__sget_NUMBER(), jm_getLastFour_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_hashMap, PaymentData__sget_NUMBER(), jm_getLastFour_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -550,7 +550,7 @@ Payment__m_toHashMap_0() {
     (( 0 )); return
 }
 functions -M Payment__m_toHashMap_0 1 1
-Payment__m_toXmlNode_1__pO() {
+Payment__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_hashMap=0 l_node=0
     (( l_document = p_document ))
@@ -558,14 +558,14 @@ Payment__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, PaymentData__sget_PAYMENT(), l_hashMap) ))
+    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, PaymentData__sget_PAYMENT(), l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M Payment__m_toXmlNode_1__pO 2 2
+functions -M Payment__m_toXmlNode_1__pO__xDocument 2 2
 Payment__m_toXmlDoc_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -584,14 +584,14 @@ Payment__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M Payment__m_toValidationInfoDoc_0 1 1
-Payment__m_toValidationInfoNode_1__pO() {
+Payment__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M Payment__m_toValidationInfoNode_1__pO 2 2
+functions -M Payment__m_toValidationInfoNode_1__pO__xDocument 2 2
 Payment__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

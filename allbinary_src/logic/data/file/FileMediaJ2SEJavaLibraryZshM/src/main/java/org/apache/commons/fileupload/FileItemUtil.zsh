@@ -65,23 +65,23 @@ FileItemUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M FileItemUtil__s_getInstance_0 0 0
-FileItemUtil__m_getString_1__pA() {
+FileItemUtil__m_getString_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_byteArray=${2/#$jMIN/$jMINX}
     local -i l_byteArray=0
     (( l_byteArray = p_byteArray ))
     (( jr_newString1(l_byteArray) )); return
     (( 0 )); return
 }
-functions -M FileItemUtil__m_getString_1__pA 2 2
-FileItemUtil__m_getString_1__pO() {
+functions -M FileItemUtil__m_getString_1__pA__xbyteA 2 2
+FileItemUtil__m_getString_1__pO__xFileItemStream() {
     local -i this=${1/#$jMIN/$jMINX} p_fileItem=${2/#$jMIN/$jMINX}
     local -i l_fileItem=0
     (( l_fileItem = p_fileItem ))
-    (( jr_newString1(jm_getBytes_1__hO(this, l_fileItem)) )); return
+    (( jr_newString1(jm_getBytes_1__hO__xFileItemStream(this, l_fileItem)) )); return
     (( 0 )); return
 }
-functions -M FileItemUtil__m_getString_1__pO 2 2
-FileItemUtil__m_getBytes_1__pO() {
+functions -M FileItemUtil__m_getString_1__pO__xFileItemStream 2 2
+FileItemUtil__m_getBytes_1__pO__xFileItemStream() {
     local -i this=${1/#$jMIN/$jMINX} p_fileItem=${2/#$jMIN/$jMINX}
     local -i l_fileItem=0 l_streamUtil=0 l_inputStream=0 l_outputStream=0 l_stringBuffer=0 jsave_N70239=0
     (( l_fileItem = p_fileItem ))
@@ -101,7 +101,7 @@ FileItemUtil__m_getBytes_1__pO() {
             break
         fi
         if (( jt(jm_isFormField_0(l_fileItem)) )); then
-            (( jm_putF_3__hSOS(FileItemUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_370cf8a8d7843638)), jr_strOf(jm_getFieldName_0(l_fileItem))), this, jr_str(jr_lit(jls_ebd2f01f4a55a3c0))) ))
+            (( jm_putF_3__hSOS__xString_0_String(FileItemUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_370cf8a8d7843638)), jr_strOf(jm_getFieldName_0(l_fileItem))), this, jr_str(jr_lit(jls_ebd2f01f4a55a3c0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -126,12 +126,12 @@ FileItemUtil__m_getBytes_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(FileItemUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_ebd2f01f4a55a3c0))) ))
+            (( jm_putF_3__hSOS__xString_0_String(FileItemUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_ebd2f01f4a55a3c0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( l_outputStream = jm_get_3__hOOA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384)) ))
+        (( l_outputStream = jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -140,11 +140,11 @@ FileItemUtil__m_getBytes_1__pO() {
     done
     (( jsave_N70239 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO(l_streamUtil, l_outputStream) ))
+    (( jm_close_1__hO__xByteArrayOutputStream(l_streamUtil, l_outputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_close_1__hO(l_streamUtil, l_inputStream) ))
+    (( jm_close_1__hO__xInputStream(l_streamUtil, l_inputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -156,19 +156,19 @@ FileItemUtil__m_getBytes_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FileItemUtil__m_getBytes_1__pO 2 2
-FileItemUtil__m_write_2__pOO() {
+functions -M FileItemUtil__m_getBytes_1__pO__xFileItemStream 2 2
+FileItemUtil__m_write_2__pOO__xFileItem_AbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_fileItem=${2/#$jMIN/$jMINX} p_file=${3/#$jMIN/$jMINX}
     local -i l_fileItem=0 l_file=0
     (( l_fileItem = p_fileItem ))
     (( l_file = p_file ))
-    (( jm_write_1__hU(l_fileItem, AbFileNativeUtil__s_get_1__hO(l_file)) ))
+    (( jm_write_1__hU(l_fileItem, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M FileItemUtil__m_write_2__pOO 3 3
+functions -M FileItemUtil__m_write_2__pOO__xFileItem_AbFile 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_d73b78b716ef63ad=(73 83 79 45 56 56 53 57 45 49)
 typeset -ga jls_370cf8a8d7843638=(70 105 108 101 73 116 101 109 83 116 114 101 97 109 32 70 105 101 108 100 78 97 109 101 58 32)

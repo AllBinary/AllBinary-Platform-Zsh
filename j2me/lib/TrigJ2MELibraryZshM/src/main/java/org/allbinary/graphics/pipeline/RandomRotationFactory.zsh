@@ -79,7 +79,7 @@ RandomRotationFactory__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M RandomRotationFactory__s_getInstance_0 0 0
-RandomRotationFactory__m_getInstanceList_2__pOI() {
+RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int() {
     local -i this=${1/#$jMIN/$jMINX} p_vector=${2/#$jMIN/$jMINX} p_howMuch=${3/#$jMIN/$jMINX}
     local -i l_vector=0 l_howMuch=0 l_graphicsPipe=0
     (( l_vector = p_vector ))
@@ -99,7 +99,7 @@ RandomRotationFactory__m_getInstanceList_2__pOI() {
     (( jm_getMatrix_0(l_graphicsPipe) )); return
     (( 0 )); return
 }
-functions -M RandomRotationFactory__m_getInstanceList_2__pOI 3 3
+functions -M RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int 3 3
 RandomRotationFactory__m_getNextRandomAngle_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_howMuch=${2/#$jMIN/$jMINX}
     local -i l_howMuch=0

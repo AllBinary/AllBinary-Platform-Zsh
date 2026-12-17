@@ -37,7 +37,7 @@ KeyPressesAI__initFields() {
 functions -M KeyPressesAI__initFields 1 1
 KeyPressesAI__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_ownerLayerInterface=${3/#$jMIN/$jMINX} p_gameInput=${4/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_ownerLayerInterface=0 l_gameInput=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N71134=0
+    local -i l_hashtable=0 l_ownerLayerInterface=0 l_gameInput=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N71192=0
     (( l_hashtable = p_hashtable ))
     (( l_ownerLayerInterface = p_ownerLayerInterface ))
     (( l_gameInput = p_gameInput ))
@@ -50,22 +50,22 @@ KeyPressesAI__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable) ))
+    (( l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_objectArray) ))
     (( l_index = 0 ))
-    (( jfirst_N71134 = 1 ))
+    (( jfirst_N71192 = 1 ))
     while true; do
-        if (( (!jfirst_N71134) )); then
+        if (( (!jfirst_N71192) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71134 = 0 ))
+        (( jfirst_N71192 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index))) ))
+        (( jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -88,18 +88,18 @@ KeyPressesAI__new_3() {
     (( this )); return
 }
 functions -M KeyPressesAI__new_3 3 3
-KeyPressesAI__m_processAI_1__pO() {
+KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_index=0 jfirst_N71417=0
+    local -i l_allBinaryLayerManager=0 l_index=0 jfirst_N71475=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     if (( jt(KeyPressesAI__uget_on(this)) )); then
         (( l_index = 0 ))
-        (( jfirst_N71417 = 1 ))
+        (( jfirst_N71475 = 1 ))
         while true; do
-            if (( (!jfirst_N71417) )); then
+            if (( (!jfirst_N71475) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71417 = 0 ))
+            (( jfirst_N71475 = 0 ))
             if (( (!jt(jb((l_index < jr_alen(KeyPressesAI__uget_keys(this)))))) )); then
                 break
             fi
@@ -114,7 +114,7 @@ KeyPressesAI__m_processAI_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M KeyPressesAI__m_processAI_1__pO 2 2
+functions -M KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 KeyPressesAI__m_toggle_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jm_isOn_0(this)) )); then

@@ -84,22 +84,22 @@ NoHardware__m_toString_0() {
     (( 0 )); return
 }
 functions -M NoHardware__m_toString_0 1 1
-NoHardware__m_compareTo_1__pO() {
+NoHardware__m_compareTo_1__pO__xHardwareInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_hardwareInterface=${2/#$jMIN/$jMINX}
     local -i l_hardwareInterface=0
     (( l_hardwareInterface = p_hardwareInterface ))
     (( 1 )); return
     (( 0 )); return
 }
-functions -M NoHardware__m_compareTo_1__pO 2 2
-NoHardware__m_difference_1__pO() {
+functions -M NoHardware__m_compareTo_1__pO__xHardwareInterface 2 2
+NoHardware__m_difference_1__pO__xHardwareInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_hardwareInterface=${2/#$jMIN/$jMINX}
     local -i l_hardwareInterface=0
     (( l_hardwareInterface = p_hardwareInterface ))
     (( jgetf_NULL_TABLE(StdUtil__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M NoHardware__m_difference_1__pO 2 2
+functions -M NoHardware__m_difference_1__pO__xHardwareInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_fec765d995532428=(78 111 32 72 97 114 100 119 97 114 101)
 

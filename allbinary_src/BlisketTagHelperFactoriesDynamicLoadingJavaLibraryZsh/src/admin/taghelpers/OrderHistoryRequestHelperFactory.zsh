@@ -79,15 +79,15 @@ OrderHistoryRequestHelperFactory__new_0() {
     (( this )); return
 }
 functions -M OrderHistoryRequestHelperFactory__new_0 0 0
-OrderHistoryRequestHelperFactory__m_getInstance_2__pOO() {
+OrderHistoryRequestHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_pageContext=0
     (( l_hashMap = p_hashMap ))
     (( l_pageContext = p_pageContext ))
-    (( HelperFactory__s_getInstance_4__hSSOO(OrderHistoryRequestHelperFactory__uget_FACTORYNAME(this), OrderHistoryRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext) )); return
+    (( HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(OrderHistoryRequestHelperFactory__uget_FACTORYNAME(this), OrderHistoryRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext) )); return
     (( 0 )); return
 }
-functions -M OrderHistoryRequestHelperFactory__m_getInstance_2__pOO 3 3
+functions -M OrderHistoryRequestHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_2db948d1244e4dbe=(97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 79 114 100 101 114 72 105 115 116 111 114 121 82 101 113 117 101 115 116 72 101 108 112 101 114)
 typeset -ga jls_1a60d56ad6f12952=(79 114 100 101 114 72 105 115 116 111 114 121 82 101 113 117 101 115 116 72 101 108 112 101 114 70 97 99 116 111 114 121)

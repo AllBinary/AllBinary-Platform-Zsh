@@ -107,7 +107,7 @@ DirectionalAnalogLocationInputProcessor__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(DirectionalAnalogLocationInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(DirectionalAnalogLocationInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -130,7 +130,7 @@ DirectionalAnalogLocationInputProcessor__new_1() {
     (( this )); return
 }
 functions -M DirectionalAnalogLocationInputProcessor__new_1 1 1
-DirectionalAnalogLocationInputProcessor__m_process_2__pOO() {
+DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_analogLocationInput=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_analogLocationInput=0 l_customGPoint=0 l_x=0 l_y=0 l_leftTrigger=0 l_rightTrigger=0 l_e=0 l_commonStrings=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -158,35 +158,35 @@ DirectionalAnalogLocationInputProcessor__m_process_2__pOO() {
             break
         fi
         if (( jt(jb((l_x < 0))) )); then
-            (( jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent(this), l_x) ))
+            (( jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent(this), l_x) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb((l_x > 0))) )); then
-            (( jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent(this), l_x) ))
+            (( jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent(this), l_x) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( jt(jb((l_y < 0))) )); then
-            (( jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent(this), l_y) ))
+            (( jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent(this), l_y) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb((l_y > 0))) )); then
-            (( jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent(this), l_y) ))
+            (( jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent(this), l_y) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( jt(jb((l_leftTrigger > 0))) )); then
-            (( jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent(this), l_leftTrigger) ))
+            (( jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent(this), l_leftTrigger) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( jt(jb((l_rightTrigger > 0))) )); then
-            (( jm_processAnalog_3__hOOI(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent(this), l_rightTrigger) ))
+            (( jm_processAnalog_3__hOOI__xAllBinaryLayerManager_0_int(jr_aget(DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray(this), jm_getKey_0(DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent(this))), l_allbinaryLayerManager, DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent(this), l_rightTrigger) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -200,7 +200,7 @@ DirectionalAnalogLocationInputProcessor__m_process_2__pOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(DirectionalAnalogLocationInputProcessor__uget_logUtil(this), jr_str(jr_lit(jls_827c77105f609f82)), this, jgetf_PROCESS(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(DirectionalAnalogLocationInputProcessor__uget_logUtil(this), jr_str(jr_lit(jls_827c77105f609f82)), this, jgetf_PROCESS(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -210,7 +210,7 @@ DirectionalAnalogLocationInputProcessor__m_process_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M DirectionalAnalogLocationInputProcessor__m_process_2__pOO 3 3
+functions -M DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput 3 3
 DirectionalAnalogLocationInputProcessor__m_getSourceId_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

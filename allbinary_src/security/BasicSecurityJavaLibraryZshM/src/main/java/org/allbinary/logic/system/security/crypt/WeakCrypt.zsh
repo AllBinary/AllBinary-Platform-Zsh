@@ -90,7 +90,7 @@ WeakCrypt__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_186157fdacbf30b0)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_186157fdacbf30b0)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -122,13 +122,13 @@ WeakCrypt__m_encrypt_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( DatabaseEncoder__s_encode_1__hA(l_crypted) )); return
+        (( DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted) )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit(jls_dd73901c2fa68014)), this, jr_str(jr_lit(jls_a20a03fd57c26623)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit(jls_dd73901c2fa68014)), this, jr_str(jr_lit(jls_a20a03fd57c26623)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -155,7 +155,7 @@ WeakCrypt__m_decrypt_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit(jls_22f660162dab4e66)), this, jr_str(jr_lit(jls_e7f5efc7fcc17f95)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit(jls_22f660162dab4e66)), this, jr_str(jr_lit(jls_e7f5efc7fcc17f95)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

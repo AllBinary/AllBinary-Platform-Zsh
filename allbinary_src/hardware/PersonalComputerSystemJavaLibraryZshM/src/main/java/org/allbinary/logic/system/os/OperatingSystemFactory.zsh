@@ -113,14 +113,14 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
             break
         fi
         if (( jt(jnot(OperatingSystemFactory__uget_hasDetected(this))) )); then
-            (( jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_83d24f14df4b3cbf)), l_osName), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(OperatingSystemFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_83d24f14df4b3cbf)), l_osName), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( OperatingSystemFactory__uset_hasDetected(this, 1) ))
             if (( jt(jb((jm_indexOf_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) >= 0))) )); then
                 if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                    (( jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_451b4f3e3f95f06f)), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this))) ))
+                    (( jm_putF_3__hSOS__xString_0_String(OperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_451b4f3e3f95f06f)), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -131,7 +131,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
                 fi
             elif (( jt(jb((jm_indexOf_1__hS(l_osName, jgetf_WINDOWS(l_operatingSystems)) >= 0))) )); then
                 if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                    (( jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_a1732daa22b24d58)), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this))) ))
+                    (( jm_putF_3__hSOS__xString_0_String(OperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_a1732daa22b24d58)), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -142,7 +142,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
                 fi
             elif (( jt(jb((jm_indexOf_1__hS(l_osName, jgetf_SOLARIS(l_operatingSystems)) >= 0))) )); then
                 if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                    (( jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_bdd2b6728b634ab2)), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this))) ))
+                    (( jm_putF_3__hSOS__xString_0_String(OperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_bdd2b6728b634ab2)), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -157,7 +157,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
                     break
                 fi
             fi
-            (( l_log = LogFactory__s_getInstanceF_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_3ac060ec3054042c))), jm_toString_1__hO(StringUtil__s_getInstance_0(), OperatingSystemFactory__uget_genericOperatingSystem(this)))), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this))) ))
+            (( l_log = LogFactory__s_getInstanceF_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_3ac060ec3054042c))), jm_toString_1__hO(StringUtil__s_getInstance_0(), OperatingSystemFactory__uget_genericOperatingSystem(this)))), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -165,7 +165,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putL_1__hO(OperatingSystemFactory__uget_logUtil(this), l_log) ))
+            (( jm_putL_1__hO__xLog(OperatingSystemFactory__uget_logUtil(this), l_log) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -177,7 +177,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(OperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(OperatingSystemFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(OperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(OperatingSystemFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(OperatingSystemFactory__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

@@ -63,7 +63,7 @@ TerrainEventHandler__s_getInstance_1__pO() {
     local -i l_anyType=0 l_eventHandlerCanBeNull=0
     (( TerrainEventHandler__clinit() ))
     (( l_anyType = p_anyType ))
-    (( l_eventHandlerCanBeNull = jm_get_1__hO(TerrainEventHandler__sget_hashtable(), l_anyType) ))
+    (( l_eventHandlerCanBeNull = jm_get_1__hO__xAny(TerrainEventHandler__sget_hashtable(), l_anyType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -72,7 +72,7 @@ TerrainEventHandler__s_getInstance_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull) ))
+        (( jm_put_2__hOO__xAny_Any(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -102,19 +102,19 @@ TerrainEventHandler__new_0() {
     (( this )); return
 }
 functions -M TerrainEventHandler__new_0 0 0
-TerrainEventHandler__m_addListener_1__pO() {
+TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener() {
     local -i this=${1/#$jMIN/$jMINX} p_terrainEventListener=${2/#$jMIN/$jMINX}
     local -i l_terrainEventListener=0
     (( l_terrainEventListener = p_terrainEventListener ))
-    if (( jt(jnot(jm_contains_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener))) )); then
-        (( jm_add_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener) ))
+    if (( jt(jnot(jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener))) )); then
+        (( jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M TerrainEventHandler__m_addListener_1__pO 2 2
+functions -M TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener 2 2
 TerrainEventHandler__m_removeAllListeners_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_clear_0(TerrainEventHandler__uget_list(this)) ))
@@ -128,29 +128,29 @@ TerrainEventHandler__m_removeAllListeners_0() {
     (( 0 )); return
 }
 functions -M TerrainEventHandler__m_removeAllListeners_0 1 1
-TerrainEventHandler__m_removeListener_1__pO() {
+TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO(TerrainEventHandler__uget_list(this), l_eventListenerInterface) ))
+    (( jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(this), l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface) ))
+    (( BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TerrainEventHandler__m_removeListener_1__pO 2 2
-TerrainEventHandler__m_fireEvent_1__pO() {
+functions -M TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
+TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N69420=0 l_terrainEventListener=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N69463=0 l_terrainEventListener=0 l_e=0
     (( l_eventObject = p_eventObject ))
     (( l_index = jm_size_0(TerrainEventHandler__uget_list(this)) ))
-    (( jfirst_N69420 = 1 ))
+    (( jfirst_N69463 = 1 ))
     while true; do
-        (( jfirst_N69420 = 0 ))
+        (( jfirst_N69463 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
@@ -159,7 +159,7 @@ TerrainEventHandler__m_fireEvent_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject) ))
+            (( jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListener, l_eventObject) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -168,7 +168,7 @@ TerrainEventHandler__m_fireEvent_1__pO() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU(TerrainEventHandler__uget_logUtil(this), jgetf_EXCEPTION(TerrainEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(TerrainEventHandler__uget_logUtil(this), jgetf_EXCEPTION(TerrainEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -180,24 +180,24 @@ TerrainEventHandler__m_fireEvent_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject) ))
+    (( BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TerrainEventHandler__m_fireEvent_1__pO 2 2
-TerrainEventHandler__m_process_2__pOO() {
+functions -M TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject 2 2
+TerrainEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX} p_eventListenerInterface=${3/#$jMIN/$jMINX}
     local -i l_eventObject=0 l_eventListenerInterface=0 l_terrainEventListenerInterface=0
     (( l_eventObject = p_eventObject ))
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( l_terrainEventListenerInterface = l_eventListenerInterface ))
-    (( jm_onTerrainEvent_1__hO(l_terrainEventListenerInterface, l_eventObject) ))
+    (( jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListenerInterface, l_eventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TerrainEventHandler__m_process_2__pOO 3 3
+functions -M TerrainEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface 3 3
 

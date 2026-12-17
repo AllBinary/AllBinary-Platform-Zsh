@@ -61,7 +61,7 @@ TouchButtonInput__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_2__hIO(l_inputFactory, jm_getId_0(this), this) ))
+    (( jm_add_2__hIO__xint_0(l_inputFactory, jm_getId_0(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,7 +80,7 @@ TouchButtonInput__new_2() {
     (( this )); return
 }
 functions -M TouchButtonInput__new_2 2 2
-TouchButtonInput__m_update_1__pO() {
+TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping() {
     local -i this=${1/#$jMIN/$jMINX} p_inputToGameKeyMapping=${2/#$jMIN/$jMINX}
     local -i l_inputToGameKeyMapping=0 l_gameKey=0 l_e=0 l_commonStrings=0
     (( l_inputToGameKeyMapping = p_inputToGameKeyMapping ))
@@ -89,7 +89,7 @@ TouchButtonInput__m_update_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( TouchButtonInput__uset_gameKeyEvent(this, jm_getInstanceForInput_2__hOO(TouchButtonInput__uget_gameKeyEventFactory(this), this, l_gameKey)) ))
+        (( TouchButtonInput__uset_gameKeyEvent(this, jm_getInstanceForInput_2__hOO__x0_GameKey(TouchButtonInput__uget_gameKeyEventFactory(this), this, l_gameKey)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -102,7 +102,7 @@ TouchButtonInput__m_update_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(TouchButtonInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(TouchButtonInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -112,7 +112,7 @@ TouchButtonInput__m_update_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TouchButtonInput__m_update_1__pO 2 2
+functions -M TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping 2 2
 TouchButtonInput__m_getSourceId_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TouchButtonInput__uget_TOUCH_BUTTON_SOURCE_ID(this) )); return

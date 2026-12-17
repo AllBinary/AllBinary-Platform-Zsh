@@ -128,7 +128,7 @@ Tokenizer__m_getInsideSep_1__pS() {
     (( 0 )); return
 }
 functions -M Tokenizer__m_getInsideSep_1__pS 2 2
-Tokenizer__m_getTokensFromString_2__pSO() {
+Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX} p_tokenVector=${3/#$jMIN/$jMINX}
     local -i l_string=0 l_tokenVector=0 l_index=0 l_end=0
     (( l_string = p_string ))
@@ -163,10 +163,10 @@ Tokenizer__m_getTokensFromString_2__pSO() {
     (( l_tokenVector )); return
     (( 0 )); return
 }
-functions -M Tokenizer__m_getTokensFromString_2__pSO 3 3
-Tokenizer__m_getTokens_1__pO() {
+functions -M Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList 3 3
+Tokenizer__m_getTokens_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_stringVector=${2/#$jMIN/$jMINX}
-    local -i l_stringVector=0 l_tokenHashtable=0 l_string=0 l_end=0 l_size=0 l_index=0 jfirst_N69647=0
+    local -i l_stringVector=0 l_tokenHashtable=0 l_string=0 l_end=0 l_size=0 l_index=0 jfirst_N70873=0
     (( l_stringVector = p_stringVector ))
     (( l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
@@ -182,12 +182,12 @@ Tokenizer__m_getTokens_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69647 = 1 ))
+    (( jfirst_N70873 = 1 ))
     while true; do
-        if (( (!jfirst_N69647) )); then
+        if (( (!jfirst_N70873) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69647 = 0 ))
+        (( jfirst_N70873 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -212,7 +212,7 @@ Tokenizer__m_getTokens_1__pO() {
     (( l_tokenHashtable )); return
     (( 0 )); return
 }
-functions -M Tokenizer__m_getTokens_1__pO 2 2
+functions -M Tokenizer__m_getTokens_1__pO__xBasicArrayList 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_746702c97fc49886=(83 101 112 32 112 114 111 118 105 100 101 100 32 105 115 32 110 111 116 32 118 97 108 105 100)
 

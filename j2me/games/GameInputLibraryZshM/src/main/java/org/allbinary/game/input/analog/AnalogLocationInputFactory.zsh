@@ -78,7 +78,7 @@ AnalogLocationInputFactory__m_addPlayer_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput) ))
+        (( jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

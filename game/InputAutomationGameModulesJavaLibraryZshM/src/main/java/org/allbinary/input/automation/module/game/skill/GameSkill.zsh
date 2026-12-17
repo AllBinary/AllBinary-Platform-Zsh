@@ -68,7 +68,7 @@ GameSkill__init_3() {
         (( 0 )); return
     fi
     (( GameSkill__initFields(this) ))
-    (( jm_setGameSkillType_1__hO(this, l_gameSkillType) ))
+    (( jm_setGameSkillType_1__hO__xGameSkillType(this, l_gameSkillType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,7 +84,7 @@ GameSkill__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(GameSkill__sget_hashMap(), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jm_getGameSkillType_0(this))), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_extra)), this) ))
+    (( jm_put_2__hSO__xString_0(GameSkill__sget_hashMap(), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jm_getGameSkillType_0(this))), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_extra)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,14 +109,14 @@ GameSkill__m_getGameSkillType_0() {
     (( 0 )); return
 }
 functions -M GameSkill__m_getGameSkillType_0 1 1
-GameSkill__m_setGameSkillType_1__pO() {
+GameSkill__m_setGameSkillType_1__pO__xGameSkillType() {
     local -i this=${1/#$jMIN/$jMINX} p_gameSkillType=${2/#$jMIN/$jMINX}
     local -i l_gameSkillType=0
     (( l_gameSkillType = p_gameSkillType ))
     (( GameSkill__uset_gameSkillType(this, l_gameSkillType) ))
     (( 0 )); return
 }
-functions -M GameSkill__m_setGameSkillType_1__pO 2 2
+functions -M GameSkill__m_setGameSkillType_1__pO__xGameSkillType 2 2
 GameSkill__m_getExtra_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GameSkill__uget_extra(this) )); return
@@ -145,17 +145,17 @@ GameSkill__m_setTime_1__pI() {
     (( 0 )); return
 }
 functions -M GameSkill__m_setTime_1__pI 2 2
-GameSkill__m_addProperty_1__pO() {
+GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_gameSkillPropertyInterface=${2/#$jMIN/$jMINX}
     local -i l_gameSkillPropertyInterface=0
     (( l_gameSkillPropertyInterface = p_gameSkillPropertyInterface ))
-    (( jm_add_1__hO(GameSkill__uget_vector(this), l_gameSkillPropertyInterface) ))
+    (( jm_add_1__hO__xGameSkillPropertyInterface(GameSkill__uget_vector(this), l_gameSkillPropertyInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameSkill__m_addProperty_1__pO 2 2
+functions -M GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface 2 2
 GameSkill__m_getProperties_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GameSkill__uget_vector(this) )); return

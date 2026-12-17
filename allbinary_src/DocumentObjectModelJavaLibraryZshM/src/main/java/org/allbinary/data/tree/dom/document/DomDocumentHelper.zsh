@@ -126,7 +126,7 @@ DomDocumentHelper__s_create_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_document = jm_parse_1__hO(l_builder, l_inputStream) ))
+        (( l_document = jm_parse_1__hO__xInputStream(l_builder, l_inputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -161,7 +161,7 @@ DomDocumentHelper__s_create_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_document = jm_parse_1__hO(l_builder, StringBufferInputStream__new_1(l_xmlString)) ))
+        (( l_document = jm_parse_1__hO__xStringBufferInputStream(l_builder, StringBufferInputStream__new_1(l_xmlString)) ))
         if (( (jexc != 0) )); then
             break
         fi

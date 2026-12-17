@@ -84,7 +84,7 @@ TrackballGameInputMotionEventProcessor__new_0() {
     (( this )); return
 }
 functions -M TrackballGameInputMotionEventProcessor__new_0 0 0
-TrackballGameInputMotionEventProcessor__m_process_1__pO() {
+TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionEvent=${2/#$jMIN/$jMINX}
     local -i l_motionEvent=0 l_x=0 l_y=0 l_e=0
     (( l_motionEvent = p_motionEvent ))
@@ -124,7 +124,7 @@ TrackballGameInputMotionEventProcessor__m_process_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(TrackballGameInputMotionEventProcessor__uget_logUtil(this), jgetf_EXCEPTION(TrackballGameInputMotionEventProcessor__uget_commonStrings(this)), this, jgetf_PROCESS(TrackballGameInputMotionEventProcessor__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(TrackballGameInputMotionEventProcessor__uget_logUtil(this), jgetf_EXCEPTION(TrackballGameInputMotionEventProcessor__uget_commonStrings(this)), this, jgetf_PROCESS(TrackballGameInputMotionEventProcessor__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -134,5 +134,5 @@ TrackballGameInputMotionEventProcessor__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TrackballGameInputMotionEventProcessor__m_process_1__pO 2 2
+functions -M TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent 2 2
 

@@ -83,7 +83,7 @@ BasicCryptUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M BasicCryptUtil__s_getInstance_0 0 0
-BasicCryptUtil__m_getDecryptedInputStream_2__pOO() {
+BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_cryptInterface=${3/#$jMIN/$jMINX}
     local -i l_inputStream=0 l_cryptInterface=0 l_buffer=0 l_ch=0 l_decrypted=0 l_decryptedString=0 l_index=0
     (( l_inputStream = p_inputStream ))
@@ -130,7 +130,7 @@ BasicCryptUtil__m_getDecryptedInputStream_2__pOO() {
     (( ByteArrayInputStream__new_1(jm_getByteArray_1__hS(BasicCryptUtil__uget_tsUtil(this), l_decryptedString)) )); return
     (( 0 )); return
 }
-functions -M BasicCryptUtil__m_getDecryptedInputStream_2__pOO 3 3
+functions -M BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_e388a48858e251d1=(60 63 120 109 108)
 

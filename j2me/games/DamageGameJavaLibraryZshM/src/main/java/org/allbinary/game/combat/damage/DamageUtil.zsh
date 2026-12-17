@@ -80,7 +80,7 @@ DamageUtil__new_0() {
     (( this )); return
 }
 functions -M DamageUtil__new_0 0 0
-DamageUtil__m_process_2__pOO() {
+DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_damageableInterface=${2/#$jMIN/$jMINX} p_damageableInterface2=${3/#$jMIN/$jMINX}
     local -i l_damageableInterface=0 l_damageableInterface2=0
     (( l_damageableInterface = p_damageableInterface ))
@@ -91,8 +91,8 @@ DamageUtil__m_process_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M DamageUtil__m_process_2__pOO 3 3
-DamageUtil__m_debugDamage_2__pOO() {
+functions -M DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface 3 3
+DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface1=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX}
     local -i l_collidableInterfaceCompositeInterface1=0 l_collidableInterfaceCompositeInterface=0 l_collidableDestroyableDamageableLayer=0 l_damage=0 l_stringBuffer=0
     (( l_collidableInterfaceCompositeInterface1 = p_collidableInterfaceCompositeInterface1 ))
@@ -131,14 +131,14 @@ DamageUtil__m_debugDamage_2__pOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this)) ))
+        (( jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M DamageUtil__m_debugDamage_2__pOO 3 3
+functions -M DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_b2db8f210275a3ab=(99 111 108 108 105 100 101)
 typeset -ga jls_2fd21c0b9d0ae712=(67 111 108 108 105 115 105 111 110 32)

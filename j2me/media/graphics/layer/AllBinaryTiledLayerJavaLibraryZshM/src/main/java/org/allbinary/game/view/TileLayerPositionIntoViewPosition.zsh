@@ -74,12 +74,12 @@ TileLayerPositionIntoViewPosition__m_getZ_0() {
     (( 0 )); return
 }
 functions -M TileLayerPositionIntoViewPosition__m_getZ_0 1 1
-TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO() {
+TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_tiledLayer=${2/#$jMIN/$jMINX}
     local -i l_tiledLayer=0
     (( l_tiledLayer = p_tiledLayer ))
     (( TileLayerPositionIntoViewPosition__uset_tiledLayer(this, l_tiledLayer) ))
     (( 0 )); return
 }
-functions -M TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO 2 2
+functions -M TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer 2 2
 

@@ -64,7 +64,7 @@ MotionRectangleConstraints__m_getMaxDimension_0() {
     (( 0 )); return
 }
 functions -M MotionRectangleConstraints__m_getMaxDimension_0 1 1
-MotionRectangleConstraints__m_isTooSmall_1__pO() {
+MotionRectangleConstraints__m_isTooSmall_1__pO__xRectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_rectangle=${2/#$jMIN/$jMINX}
     local -i l_rectangle=0
     (( l_rectangle = p_rectangle ))
@@ -75,8 +75,8 @@ MotionRectangleConstraints__m_isTooSmall_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M MotionRectangleConstraints__m_isTooSmall_1__pO 2 2
-MotionRectangleConstraints__m_isAreaTooSmall_1__pO() {
+functions -M MotionRectangleConstraints__m_isTooSmall_1__pO__xRectangle 2 2
+MotionRectangleConstraints__m_isAreaTooSmall_1__pO__xRectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_rectangle=${2/#$jMIN/$jMINX}
     local -i l_rectangle=0
     (( l_rectangle = p_rectangle ))
@@ -87,8 +87,8 @@ MotionRectangleConstraints__m_isAreaTooSmall_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M MotionRectangleConstraints__m_isAreaTooSmall_1__pO 2 2
-MotionRectangleConstraints__m_isTooBig_1__pO() {
+functions -M MotionRectangleConstraints__m_isAreaTooSmall_1__pO__xRectangle 2 2
+MotionRectangleConstraints__m_isTooBig_1__pO__xRectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_rectangle=${2/#$jMIN/$jMINX}
     local -i l_rectangle=0
     (( l_rectangle = p_rectangle ))
@@ -99,8 +99,8 @@ MotionRectangleConstraints__m_isTooBig_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M MotionRectangleConstraints__m_isTooBig_1__pO 2 2
-MotionRectangleConstraints__m_isValid_3__pOOO() {
+functions -M MotionRectangleConstraints__m_isTooBig_1__pO__xRectangle 2 2
+MotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX} p_bufferedImage=${3/#$jMIN/$jMINX} p_rectangle=${4/#$jMIN/$jMINX}
     local -i l_frame=0 l_bufferedImage=0 l_rectangle=0
     (( l_frame = p_frame ))
@@ -112,23 +112,23 @@ MotionRectangleConstraints__m_isValid_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M MotionRectangleConstraints__m_isValid_3__pOOO 4 4
-MotionRectangleConstraints__m_setMinDimension_1__pO() {
+functions -M MotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle 4 4
+MotionRectangleConstraints__m_setMinDimension_1__pO__xDimension() {
     local -i this=${1/#$jMIN/$jMINX} p_minDimension=${2/#$jMIN/$jMINX}
     local -i l_minDimension=0
     (( l_minDimension = p_minDimension ))
     (( MotionRectangleConstraints__uset_minDimension(this, l_minDimension) ))
     (( 0 )); return
 }
-functions -M MotionRectangleConstraints__m_setMinDimension_1__pO 2 2
-MotionRectangleConstraints__m_setMaxDimension_1__pO() {
+functions -M MotionRectangleConstraints__m_setMinDimension_1__pO__xDimension 2 2
+MotionRectangleConstraints__m_setMaxDimension_1__pO__xDimension() {
     local -i this=${1/#$jMIN/$jMINX} p_maxDimension=${2/#$jMIN/$jMINX}
     local -i l_maxDimension=0
     (( l_maxDimension = p_maxDimension ))
     (( MotionRectangleConstraints__uset_maxDimension(this, l_maxDimension) ))
     (( 0 )); return
 }
-functions -M MotionRectangleConstraints__m_setMaxDimension_1__pO 2 2
+functions -M MotionRectangleConstraints__m_setMaxDimension_1__pO__xDimension 2 2
 MotionRectangleConstraints__m_getMaxMotionRectangles_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MotionRectangleConstraints__uget_maxMotionRectangles(this) )); return

@@ -99,7 +99,7 @@ InputMapping__m_removeAll_0() {
     (( 0 )); return
 }
 functions -M InputMapping__m_removeAll_0 1 1
-InputMapping__m_remove_2__pOO() {
+InputMapping__m_remove_2__pOO__xInput_Input() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX} p_mappedToInput=${3/#$jMIN/$jMINX}
     local -i l_input=0 l_mappedToInput=0 l_stringBuffer=0 l_stringUtil=0 l_list=0
     (( l_input = p_input ))
@@ -116,7 +116,7 @@ InputMapping__m_remove_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -124,24 +124,24 @@ InputMapping__m_remove_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_c2b6d66bd90dd495))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_c2b6d66bd90dd495))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_list = jm_getMappedInput_1__hO(this, l_input) ))
+    (( l_list = jm_getMappedInput_1__hO__xInput(this, l_input) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hO(l_list, l_mappedToInput)) )); then
-        (( jm_remove_1__hO(l_list, l_mappedToInput) ))
+    if (( jt(jm_contains_1__hO__xInput(l_list, l_mappedToInput)) )); then
+        (( jm_remove_1__hO__xInput(l_list, l_mappedToInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput) ))
+        (( jm_remove_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -153,7 +153,7 @@ InputMapping__m_remove_2__pOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input)) ))
+        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -161,11 +161,11 @@ InputMapping__m_remove_2__pOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput)) ))
+        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_c2b6d66bd90dd495))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_c2b6d66bd90dd495))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -178,7 +178,7 @@ InputMapping__m_remove_2__pOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input)) ))
+        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -186,19 +186,19 @@ InputMapping__m_remove_2__pOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput)) ))
+        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_c2b6d66bd90dd495))) ))
+        (( jm_putF_3__hSOS__xString_0_String(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_c2b6d66bd90dd495))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M InputMapping__m_remove_2__pOO 3 3
-InputMapping__m_addMapping_1__pO() {
+functions -M InputMapping__m_remove_2__pOO__xInput_Input 3 3
+InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping() {
     local -i this=${1/#$jMIN/$jMINX} p_inputToGameKeyMapping=${2/#$jMIN/$jMINX}
     local -i l_inputToGameKeyMapping=0
     (( l_inputToGameKeyMapping = p_inputToGameKeyMapping ))
@@ -208,42 +208,42 @@ InputMapping__m_addMapping_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InputMapping__m_addMapping_1__pO 2 2
-InputMapping__m_add_2__pOO() {
+functions -M InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping 2 2
+InputMapping__m_add_2__pOO__xInput_Input() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX} p_mappedToInput=${3/#$jMIN/$jMINX}
     local -i l_input=0 l_mappedToInput=0 l_list=0
     (( l_input = p_input ))
     (( l_mappedToInput = p_mappedToInput ))
-    (( l_list = jm_getMappedInput_1__hO(this, l_input) ))
+    (( l_list = jm_getMappedInput_1__hO__xInput(this, l_input) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_contains_1__hO(l_list, l_mappedToInput))) )); then
-        (( jm_add_1__hO(l_list, l_mappedToInput) ))
+    if (( jt(jnot(jm_contains_1__hO__xInput(l_list, l_mappedToInput))) )); then
+        (( jm_add_1__hO__xInput(l_list, l_mappedToInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput) ))
+        (( jm_add_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M InputMapping__m_add_2__pOO 3 3
-InputMapping__m_isMapped_1__pO() {
+functions -M InputMapping__m_add_2__pOO__xInput_Input 3 3
+InputMapping__m_isMapped_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
-    (( jm_contains_1__hO(InputMapping__uget_mappedList(this), l_input) )); return
+    (( jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input) )); return
     (( 0 )); return
 }
-functions -M InputMapping__m_isMapped_1__pO 2 2
-InputMapping__m_getMappedInput_1__pO() {
+functions -M InputMapping__m_isMapped_1__pO__xInput 2 2
+InputMapping__m_getMappedInput_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
     local -i l_id=0 l_mappingInputCanBeNullList=0 l_list=0
     (( l_id = p_id ))
-    (( l_mappingInputCanBeNullList = jm_get_1__hO(InputMapping__uget_hashtable(this), l_id) ))
+    (( l_mappingInputCanBeNullList = jm_get_1__hO__xInput(InputMapping__uget_hashtable(this), l_id) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -252,7 +252,7 @@ InputMapping__m_getMappedInput_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hOO(InputMapping__uget_hashtable(this), l_id, l_list) ))
+        (( jm_put_2__hOO__xInput_BasicArrayList(InputMapping__uget_hashtable(this), l_id, l_list) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -261,7 +261,7 @@ InputMapping__m_getMappedInput_1__pO() {
     (( l_mappingInputCanBeNullList )); return
     (( 0 )); return
 }
-functions -M InputMapping__m_getMappedInput_1__pO 2 2
+functions -M InputMapping__m_getMappedInput_1__pO__xInput 2 2
 InputMapping__m_getHashtable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( InputMapping__uget_hashtable(this) )); return

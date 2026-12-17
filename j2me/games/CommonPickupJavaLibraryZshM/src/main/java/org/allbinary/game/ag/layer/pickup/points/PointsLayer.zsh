@@ -56,14 +56,14 @@ PointsLayer__new_1() {
     (( this )); return
 }
 functions -M PointsLayer__new_1 1 1
-PointsLayer__m_paint_1__pO() {
+PointsLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M PointsLayer__m_paint_1__pO 2 2
-PointsLayer__m_visit_1__pO() {
+functions -M PointsLayer__m_paint_1__pO__xGraphics 2 2
+PointsLayer__m_visit_1__pO__xScoreableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_scoreableInterface=${2/#$jMIN/$jMINX}
     local -i l_scoreableInterface=0
     (( l_scoreableInterface = p_scoreableInterface ))
@@ -73,5 +73,5 @@ PointsLayer__m_visit_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M PointsLayer__m_visit_1__pO 2 2
+functions -M PointsLayer__m_visit_1__pO__xScoreableInterface 2 2
 

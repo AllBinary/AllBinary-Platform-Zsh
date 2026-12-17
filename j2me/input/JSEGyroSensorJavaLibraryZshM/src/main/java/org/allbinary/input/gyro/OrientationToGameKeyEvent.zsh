@@ -67,14 +67,14 @@ OrientationToGameKeyEvent__new_0() {
     (( this )); return
 }
 functions -M OrientationToGameKeyEvent__new_0 0 0
-OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO() {
+OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGyroSensor=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGyroSensor=0
     (( l_allBinaryGyroSensor = p_allBinaryGyroSensor ))
     (( OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, l_allBinaryGyroSensor) ))
     (( 0 )); return
 }
-functions -M OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO 2 2
+functions -M OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor 2 2
 OrientationToGameKeyEvent__m_getAllBinaryGyroSensor_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( OrientationToGameKeyEvent__uget_allBinaryGyroSensor(this) )); return
@@ -86,7 +86,7 @@ OrientationToGameKeyEvent__m_process_0() {
     (( 0 )); return
 }
 functions -M OrientationToGameKeyEvent__m_process_0 1 1
-OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII() {
+OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_orientation=${2/#$jMIN/$jMINX} p_yaw=${3/#$jMIN/$jMINX} p_pitch=${4/#$jMIN/$jMINX} p_roll=${5/#$jMIN/$jMINX}
     local -i l_orientation=0 l_yaw=0 l_pitch=0 l_roll=0
     (( l_orientation = p_orientation ))
@@ -95,7 +95,7 @@ OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII() {
     (( l_roll = p_roll ))
     (( 0 )); return
 }
-functions -M OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII 5 5
+functions -M OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int 5 5
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_5a3b4f6f2f7e289a=(78 111 116 32 83 117 99 104 32 70 101 97 116 117 114 101)
 

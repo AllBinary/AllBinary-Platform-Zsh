@@ -50,15 +50,15 @@ PlatformImage__new_0() {
     (( this )); return
 }
 functions -M PlatformImage__new_0 0 0
-PlatformImage__m_getImage_1__pO() {
+PlatformImage__m_getImage_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_graphicsSurface2=${2/#$jMIN/$jMINX}
     local -i l_graphicsSurface2=0
     (( l_graphicsSurface2 = p_graphicsSurface2 ))
     (( NullImage__sget_NULL_IMAGE() )); return
     (( 0 )); return
 }
-functions -M PlatformImage__m_getImage_1__pO 2 2
-PlatformImage__m_getSurfaceWidth_2__pOI() {
+functions -M PlatformImage__m_getImage_1__pO__xAny 2 2
+PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphicsSurface2=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX}
     local -i l_graphicsSurface2=0 l_width=0
     (( l_graphicsSurface2 = p_graphicsSurface2 ))
@@ -66,8 +66,8 @@ PlatformImage__m_getSurfaceWidth_2__pOI() {
     (( l_width )); return
     (( 0 )); return
 }
-functions -M PlatformImage__m_getSurfaceWidth_2__pOI 3 3
-PlatformImage__m_getSurfaceHeight_2__pOI() {
+functions -M PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int 3 3
+PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphicsSurface2=${2/#$jMIN/$jMINX} p_height=${3/#$jMIN/$jMINX}
     local -i l_graphicsSurface2=0 l_height=0
     (( l_graphicsSurface2 = p_graphicsSurface2 ))
@@ -75,8 +75,8 @@ PlatformImage__m_getSurfaceHeight_2__pOI() {
     (( l_height )); return
     (( 0 )); return
 }
-functions -M PlatformImage__m_getSurfaceHeight_2__pOI 3 3
-PlatformImage__m_getWidth_2__pOI() {
+functions -M PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int 3 3
+PlatformImage__m_getWidth_2__pOI__xImage_int() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX}
     local -i l_image=0 l_width=0
     (( l_image = p_image ))
@@ -84,8 +84,8 @@ PlatformImage__m_getWidth_2__pOI() {
     (( l_width )); return
     (( 0 )); return
 }
-functions -M PlatformImage__m_getWidth_2__pOI 3 3
-PlatformImage__m_getHeight_2__pOI() {
+functions -M PlatformImage__m_getWidth_2__pOI__xImage_int 3 3
+PlatformImage__m_getHeight_2__pOI__xImage_int() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_height=${3/#$jMIN/$jMINX}
     local -i l_image=0 l_height=0
     (( l_image = p_image ))
@@ -93,8 +93,8 @@ PlatformImage__m_getHeight_2__pOI() {
     (( l_height )); return
     (( 0 )); return
 }
-functions -M PlatformImage__m_getHeight_2__pOI 3 3
-PlatformImage__m_getGraphics_4__pOIIO() {
+functions -M PlatformImage__m_getHeight_2__pOI__xImage_int 3 3
+PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image() {
     local -i this=${1/#$jMIN/$jMINX} p_graphicsSurface=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX} p_image=${5/#$jMIN/$jMINX}
     local -i l_graphicsSurface=0 l_width=0 l_height=0 l_image=0
     (( l_graphicsSurface = p_graphicsSurface ))
@@ -107,8 +107,8 @@ PlatformImage__m_getGraphics_4__pOIIO() {
     fi
     (( 0 )); return
 }
-functions -M PlatformImage__m_getGraphics_4__pOIIO 5 5
-PlatformImage__m_drawImage_6__pOIIIOO() {
+functions -M PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image 5 5
+PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_anchor=${5/#$jMIN/$jMINX} p_g2=${6/#$jMIN/$jMINX} p_g=${7/#$jMIN/$jMINX}
     local -i l_image=0 l_x=0 l_y=0 l_anchor=0 l_g2=0 l_g=0
     (( l_image = p_image ))
@@ -119,8 +119,8 @@ PlatformImage__m_drawImage_6__pOIIIOO() {
     (( l_g = p_g ))
     (( 0 )); return
 }
-functions -M PlatformImage__m_drawImage_6__pOIIIOO 7 7
-PlatformImage__m_drawRegion_10__pOIIIIIIIIO() {
+functions -M PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any 7 7
+PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_x_src=${3/#$jMIN/$jMINX} p_y_src=${4/#$jMIN/$jMINX} p_width=${5/#$jMIN/$jMINX} p_height=${6/#$jMIN/$jMINX} p_transform=${7/#$jMIN/$jMINX} p_x_dst=${8/#$jMIN/$jMINX} p_y_dst=${9/#$jMIN/$jMINX} p_anchor=${10/#$jMIN/$jMINX} p_g=${11/#$jMIN/$jMINX}
     local -i l_image=0 l_x_src=0 l_y_src=0 l_width=0 l_height=0 l_transform=0 l_x_dst=0 l_y_dst=0 l_anchor=0 l_g=0
     (( l_image = p_image ))
@@ -135,8 +135,8 @@ PlatformImage__m_drawRegion_10__pOIIIIIIIIO() {
     (( l_g = p_g ))
     (( 0 )); return
 }
-functions -M PlatformImage__m_drawRegion_10__pOIIIIIIIIO 11 11
-PlatformImage__m_getRGB_8__pAIIIIIIO() {
+functions -M PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics 11 11
+PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image() {
     local -i this=${1/#$jMIN/$jMINX} p_argb=${2/#$jMIN/$jMINX} p_offset=${3/#$jMIN/$jMINX} p_scanlength=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX} p_width=${7/#$jMIN/$jMINX} p_height=${8/#$jMIN/$jMINX} p_image=${9/#$jMIN/$jMINX}
     local -i l_argb=0 l_offset=0 l_scanlength=0 l_x=0 l_y=0 l_width=0 l_height=0 l_image=0
     (( l_argb = p_argb ))
@@ -149,8 +149,8 @@ PlatformImage__m_getRGB_8__pAIIIIIIO() {
     (( l_image = p_image ))
     (( 0 )); return
 }
-functions -M PlatformImage__m_getRGB_8__pAIIIIIIO 9 9
-PlatformImage__m_setRGB_8__pAIIIIIIO() {
+functions -M PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image 9 9
+PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image() {
     local -i this=${1/#$jMIN/$jMINX} p_argb=${2/#$jMIN/$jMINX} p_offset=${3/#$jMIN/$jMINX} p_scanlength=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX} p_width=${7/#$jMIN/$jMINX} p_height=${8/#$jMIN/$jMINX} p_image=${9/#$jMIN/$jMINX}
     local -i l_argb=0 l_offset=0 l_scanlength=0 l_x=0 l_y=0 l_width=0 l_height=0 l_image=0
     (( l_argb = p_argb ))
@@ -163,13 +163,13 @@ PlatformImage__m_setRGB_8__pAIIIIIIO() {
     (( l_image = p_image ))
     (( 0 )); return
 }
-functions -M PlatformImage__m_setRGB_8__pAIIIIIIO 9 9
-PlatformImage__m_getData_1__pO() {
+functions -M PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image 9 9
+PlatformImage__m_getData_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0
     (( l_image = p_image ))
     (( jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M PlatformImage__m_getData_1__pO 2 2
+functions -M PlatformImage__m_getData_1__pO__xImage 2 2
 

@@ -84,18 +84,18 @@ MotionGestureConfiguration__new_0() {
     (( this )); return
 }
 functions -M MotionGestureConfiguration__new_0 0 0
-MotionGestureConfiguration__m_addMotionGestureAction_2__pOO() {
+MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_commandAction=${3/#$jMIN/$jMINX}
     local -i l_list=0 l_commandAction=0
     (( l_list = p_list ))
     (( l_commandAction = p_commandAction ))
-    (( jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction)) ))
+    (( jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M MotionGestureConfiguration__m_addMotionGestureAction_2__pOO 3 3
+functions -M MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent 3 3
 MotionGestureConfiguration__m_clearMotionGestureAction_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_clear_0(MotionGestureConfiguration__uget_activeCommands(this)) ))
@@ -187,14 +187,14 @@ MotionGestureConfiguration__m_getColor_0() {
     (( 0 )); return
 }
 functions -M MotionGestureConfiguration__m_getColor_0 1 1
-MotionGestureConfiguration__m_setColor_1__pO() {
+MotionGestureConfiguration__m_setColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_color=${2/#$jMIN/$jMINX}
     local -i l_color=0
     (( l_color = p_color ))
     (( MotionGestureConfiguration__uset_color(this, l_color) ))
     (( 0 )); return
 }
-functions -M MotionGestureConfiguration__m_setColor_1__pO 2 2
+functions -M MotionGestureConfiguration__m_setColor_1__pO__xBasicColor 2 2
 MotionGestureConfiguration__m_getMouseButtonMask_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MotionGestureConfiguration__uget_mouseButtonMask(this) )); return

@@ -80,7 +80,7 @@ EndGameProcessor__m_process_0() {
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores) ))
+                    (( jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi

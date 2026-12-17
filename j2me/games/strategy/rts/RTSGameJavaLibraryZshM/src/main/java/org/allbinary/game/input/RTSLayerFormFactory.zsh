@@ -50,7 +50,7 @@ RTSLayerFormFactory__new_0() {
     (( this )); return
 }
 functions -M RTSLayerFormFactory__new_0 0 0
-RTSLayerFormFactory__m_getInstance_1__pO() {
+RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
@@ -60,5 +60,5 @@ RTSLayerFormFactory__m_getInstance_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M RTSLayerFormFactory__m_getInstance_1__pO 2 2
+functions -M RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer 2 2
 

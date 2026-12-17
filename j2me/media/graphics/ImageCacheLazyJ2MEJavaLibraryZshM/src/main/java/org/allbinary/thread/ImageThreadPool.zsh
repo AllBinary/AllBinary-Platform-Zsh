@@ -81,31 +81,31 @@ ImageThreadPool__new_3() {
     (( this )); return
 }
 functions -M ImageThreadPool__new_3 3 3
-ImageThreadPool__m_runTask_1__pO() {
+ImageThreadPool__m_runTask_1__pO__xRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_task=${2/#$jMIN/$jMINX}
     local -i l_task=0
     (( l_task = p_task ))
-    (( ThreadPool__m_runTask_1__hO(this, l_task) ))
+    (( ThreadPool__m_runTask_1__hO__xRunnable(this, l_task) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageThreadPool__m_runTask_1__pO 2 2
-ImageThreadPool__m_startTask_1__pO() {
+functions -M ImageThreadPool__m_runTask_1__pO__xRunnable 2 2
+ImageThreadPool__m_startTask_1__pO__xRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_task=${2/#$jMIN/$jMINX}
     local -i l_task=0
     (( l_task = p_task ))
     (( 0 )); return
 }
-functions -M ImageThreadPool__m_startTask_1__pO 2 2
-ImageThreadPool__m_completedTask_1__pO() {
+functions -M ImageThreadPool__m_startTask_1__pO__xRunnable 2 2
+ImageThreadPool__m_completedTask_1__pO__xRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_task=${2/#$jMIN/$jMINX}
     local -i l_task=0
     (( l_task = p_task ))
     (( 0 )); return
 }
-functions -M ImageThreadPool__m_completedTask_1__pO 2 2
+functions -M ImageThreadPool__m_completedTask_1__pO__xRunnable 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_58dba1839d4a8f0f=(73 109 97 103 101 76 111 97 100 101 114)
 

@@ -55,28 +55,28 @@ AbCrypt__new_2() {
     (( this )); return
 }
 functions -M AbCrypt__new_2 2 2
-AbCrypt__m_encrypt_1__pA() {
+AbCrypt__m_encrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
     local -i l_array=0
     (( l_array = p_array ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AbCrypt__m_encrypt_1__pA 2 2
-AbCrypt__m_decrypt_1__pA() {
+functions -M AbCrypt__m_encrypt_1__pA__xbyteA 2 2
+AbCrypt__m_decrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
     local -i l_array=0
     (( l_array = p_array ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AbCrypt__m_decrypt_1__pA 2 2
-AbCrypt__m_mutilate_1__pA() {
+functions -M AbCrypt__m_decrypt_1__pA__xbyteA 2 2
+AbCrypt__m_mutilate_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
     local -i l_array=0
     (( l_array = p_array ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M AbCrypt__m_mutilate_1__pA 2 2
+functions -M AbCrypt__m_mutilate_1__pA__xbyteA 2 2
 

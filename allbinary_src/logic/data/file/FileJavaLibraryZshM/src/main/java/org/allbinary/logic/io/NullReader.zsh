@@ -70,7 +70,7 @@ NullReader__m_read_0() {
     (( 0 )); return
 }
 functions -M NullReader__m_read_0 1 1
-NullReader__m_read_3__pAII() {
+NullReader__m_read_3__pAII__xcharA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_cbuf=${2/#$jMIN/$jMINX} p_off=${3/#$jMIN/$jMINX} p_len=${4/#$jMIN/$jMINX}
     local -i l_cbuf=0 l_off=0 l_len=0
     (( l_cbuf = p_cbuf ))
@@ -79,7 +79,7 @@ NullReader__m_read_3__pAII() {
     (( ((-1)) )); return
     (( 0 )); return
 }
-functions -M NullReader__m_read_3__pAII 4 4
+functions -M NullReader__m_read_3__pAII__xcharA_int_int 4 4
 NullReader__m_ready_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

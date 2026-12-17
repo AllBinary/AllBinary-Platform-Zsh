@@ -77,14 +77,14 @@ TrackingEventCircularStaticPool__s_getInstance_0() {
 functions -M TrackingEventCircularStaticPool__s_getInstance_0 0 0
 TrackingEventCircularStaticPool__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0()) ))
+    (( jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M TrackingEventCircularStaticPool__m_init_0 1 1
-TrackingEventCircularStaticPool__m_getNextInstance_1__pO() {
+TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0 l_trackingEvent=0
     (( l_layerInterface = p_layerInterface ))
@@ -92,12 +92,12 @@ TrackingEventCircularStaticPool__m_getNextInstance_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface) ))
+    (( jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent, l_layerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_trackingEvent )); return
     (( 0 )); return
 }
-functions -M TrackingEventCircularStaticPool__m_getNextInstance_1__pO 2 2
+functions -M TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer 2 2
 

@@ -123,7 +123,7 @@ ImageArraySpecialAnimation__m_isComplete_0() {
     (( 0 )); return
 }
 functions -M ImageArraySpecialAnimation__m_isComplete_0 1 1
-ImageArraySpecialAnimation__m_paintXY_3__pOII() {
+ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -134,11 +134,11 @@ ImageArraySpecialAnimation__m_paintXY_3__pOII() {
         (( 0 )); return
     fi
     (( l_y = 5 ))
-    (( ImageArrayAnimation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y) ))
+    (( ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ImageArraySpecialAnimation__m_paintXY_3__pOII 4 4
+functions -M ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 

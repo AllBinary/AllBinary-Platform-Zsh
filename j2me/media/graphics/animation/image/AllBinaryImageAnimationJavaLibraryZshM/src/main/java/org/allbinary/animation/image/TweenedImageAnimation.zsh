@@ -118,20 +118,20 @@ TweenedImageAnimation__m_getSize_0() {
     (( 0 )); return
 }
 functions -M TweenedImageAnimation__m_getSize_0 1 1
-TweenedImageAnimation__m_setSequence_1__pA() {
+TweenedImageAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
     local -i l_sequence=0
     (( l_sequence = p_sequence ))
     (( 0 )); return
 }
-functions -M TweenedImageAnimation__m_setSequence_1__pA 2 2
+functions -M TweenedImageAnimation__m_setSequence_1__pA__xintA 2 2
 TweenedImageAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PrimitiveIntUtil__s_getArrayInstance_0() )); return
     (( 0 )); return
 }
 functions -M TweenedImageAnimation__m_getSequence_0 1 1
-TweenedImageAnimation__m_paintXY_3__pOII() {
+TweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_frame=0 l_currentX=0 l_currentY=0
     (( l_graphics = p_graphics ))
@@ -143,13 +143,13 @@ TweenedImageAnimation__m_paintXY_3__pOII() {
     fi
     (( l_currentX = ji((TweenedImageAnimation__uget_dx(this) * l_frame)) ))
     (( l_currentY = ji((TweenedImageAnimation__uget_dy(this) * l_frame)) ))
-    (( jm_drawImage_4__hOIII(l_graphics, TweenedImageAnimation__uget_image(this), ji((l_x + l_currentX)), ji((l_y + l_currentY)), TweenedImageAnimation__uget_anchor(this)) ))
+    (( jm_drawImage_4__hOIII__x0_int_int_int(l_graphics, TweenedImageAnimation__uget_image(this), ji((l_x + l_currentX)), ji((l_y + l_currentY)), TweenedImageAnimation__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TweenedImageAnimation__m_paintXY_3__pOII 4 4
+functions -M TweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 TweenedImageAnimation__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), TweenedImageAnimation__uget_image(this)) ))

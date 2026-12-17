@@ -79,7 +79,7 @@ Category__init_1() {
     fi
     (( Category__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(Category__uget_logUtil(this), jgetf_CONSTRUCTOR(Category__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c8c3eb826be9c082))) ))
+        (( jm_putF_3__hSOS__xString_0_String(Category__uget_logUtil(this), jgetf_CONSTRUCTOR(Category__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c8c3eb826be9c082))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -240,7 +240,7 @@ Category__m_getPath_0() {
     (( 0 )); return
 }
 functions -M Category__m_getPath_0 1 1
-Category__m_addChildProperty_1__pO() {
+Category__m_addChildProperty_1__pO__xCategoryPropertiesInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryPropertiesInterface=${2/#$jMIN/$jMINX}
     local -i l_categoryPropertiesInterface=0
     (( l_categoryPropertiesInterface = p_categoryPropertiesInterface ))
@@ -248,20 +248,20 @@ Category__m_addChildProperty_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(Category__uget_childCategoryVector(this), l_categoryPropertiesInterface) )); return
+    (( jm_add_1__hO__xCategoryPropertiesInterface(Category__uget_childCategoryVector(this), l_categoryPropertiesInterface) )); return
     (( 0 )); return
 }
-functions -M Category__m_addChildProperty_1__pO 2 2
-Category__m_addChild_1__pO() {
+functions -M Category__m_addChildProperty_1__pO__xCategoryPropertiesInterface 2 2
+Category__m_addChild_1__pO__xCategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryInterface=${2/#$jMIN/$jMINX}
     local -i l_categoryInterface=0 l_childCategoryHierarchyInterface=0
     (( l_categoryInterface = p_categoryInterface ))
-    (( jm_removeDuplicateChild_1__hO(this, l_categoryInterface) ))
+    (( jm_removeDuplicateChild_1__hO__xCategoryInterface(this, l_categoryInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(Category__uget_logUtil(this), jr_str(jr_lit(jls_0c7af7078d2e2782)), this, jr_str(jr_lit(jls_30c18f874cdf21f4))) ))
+        (( jm_putF_3__hSOS__xString_0_String(Category__uget_logUtil(this), jr_str(jr_lit(jls_0c7af7078d2e2782)), this, jr_str(jr_lit(jls_30c18f874cdf21f4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -278,7 +278,7 @@ Category__m_addChild_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHierarchy_1__hO(l_categoryInterface, l_childCategoryHierarchyInterface) ))
+    (( jm_setHierarchy_1__hO__xCategoryHierarchyInterface(l_categoryInterface, l_childCategoryHierarchyInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -286,19 +286,19 @@ Category__m_addChild_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(Category__uget_childCategoryVector(this), l_categoryInterface) )); return
+    (( jm_add_1__hO__xCategoryInterface(Category__uget_childCategoryVector(this), l_categoryInterface) )); return
     (( 0 )); return
 }
-functions -M Category__m_addChild_1__pO 2 2
+functions -M Category__m_addChild_1__pO__xCategoryInterface 2 2
 Category__m_getChildNodes_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Category__uget_childCategoryVector(this) )); return
     (( 0 )); return
 }
 functions -M Category__m_getChildNodes_0 1 1
-Category__m_removeChild_1__pO() {
+Category__m_removeChild_1__pO__xCategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryInterface=${2/#$jMIN/$jMINX}
-    local -i l_categoryInterface=0 l_removalVector=0 l_bool_return=0 l_size=0 l_index=0 jfirst_N73825=0 l_anyType=0 l_currentCategoryInterface=0
+    local -i l_categoryInterface=0 l_removalVector=0 l_bool_return=0 l_size=0 l_index=0 jfirst_N75123=0 l_anyType=0 l_currentCategoryInterface=0
     (( l_categoryInterface = p_categoryInterface ))
     (( l_removalVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -310,12 +310,12 @@ Category__m_removeChild_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73825 = 1 ))
+    (( jfirst_N75123 = 1 ))
     while true; do
-        if (( (!jfirst_N73825) )); then
+        if (( (!jfirst_N75123) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73825 = 0 ))
+        (( jfirst_N75123 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -326,7 +326,7 @@ Category__m_removeChild_1__pO() {
             fi
             (( l_currentCategoryInterface = l_anyType ))
             if (( jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_currentCategoryInterface)), jm_getValue_0(jm_getProperties_0(l_categoryInterface))) == 0))) )); then
-                (( jm_add_1__hO(l_removalVector, l_currentCategoryInterface) ))
+                (( jm_add_1__hO__xCategoryInterface(l_removalVector, l_currentCategoryInterface) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -337,29 +337,29 @@ Category__m_removeChild_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_removal_1__hO(this, l_removalVector) ))
+    (( jm_removal_1__hO__xBasicArrayList(this, l_removalVector) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_bool_return )); return
     (( 0 )); return
 }
-functions -M Category__m_removeChild_1__pO 2 2
-Category__m_removal_1__pO() {
+functions -M Category__m_removeChild_1__pO__xCategoryInterface 2 2
+Category__m_removal_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_removalVector=${2/#$jMIN/$jMINX}
-    local -i l_removalVector=0 l_removalSize=0 l_index=0 jfirst_N74329=0 l_anyType=0 l_objectIndex=0
+    local -i l_removalVector=0 l_removalSize=0 l_index=0 jfirst_N75627=0 l_anyType=0 l_objectIndex=0
     (( l_removalVector = p_removalVector ))
     (( l_removalSize = jm_size_0(l_removalVector) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74329 = 1 ))
+    (( jfirst_N75627 = 1 ))
     while true; do
-        if (( (!jfirst_N74329) )); then
+        if (( (!jfirst_N75627) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74329 = 0 ))
+        (( jfirst_N75627 = 0 ))
         if (( (!jt(jb((l_index < l_removalSize)))) )); then
             break
         fi
@@ -367,7 +367,7 @@ Category__m_removal_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_objectIndex = jm_indexOf_1__hO(Category__uget_childCategoryVector(this), l_anyType) ))
+        (( l_objectIndex = jm_indexOf_1__hO__xAny(Category__uget_childCategoryVector(this), l_anyType) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -385,10 +385,10 @@ Category__m_removal_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M Category__m_removal_1__pO 2 2
-Category__m_removeDuplicateChild_1__pO() {
+functions -M Category__m_removal_1__pO__xBasicArrayList 2 2
+Category__m_removeDuplicateChild_1__pO__xCategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryInterface=${2/#$jMIN/$jMINX}
-    local -i l_categoryInterface=0 l_removalVector=0 l_bool_return=0 l_size=0 l_index=0 jfirst_N74749=0 l_anyType=0 l_categoryPropertiesInterface=0 l_existingCategoryInterface=0
+    local -i l_categoryInterface=0 l_removalVector=0 l_bool_return=0 l_size=0 l_index=0 jfirst_N76047=0 l_anyType=0 l_categoryPropertiesInterface=0 l_existingCategoryInterface=0
     (( l_categoryInterface = p_categoryInterface ))
     (( l_removalVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -400,12 +400,12 @@ Category__m_removeDuplicateChild_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74749 = 1 ))
+    (( jfirst_N76047 = 1 ))
     while true; do
-        if (( (!jfirst_N74749) )); then
+        if (( (!jfirst_N76047) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74749 = 0 ))
+        (( jfirst_N76047 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -416,7 +416,7 @@ Category__m_removeDuplicateChild_1__pO() {
         if (( jt(jb((Category__uget_PROPERTIES(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index)))) )); then
             (( l_categoryPropertiesInterface = l_anyType ))
             if (( jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) == 0))) )); then
-                (( jm_add_1__hO(l_removalVector, l_categoryPropertiesInterface) ))
+                (( jm_add_1__hO__xCategoryPropertiesInterface(l_removalVector, l_categoryPropertiesInterface) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -430,7 +430,7 @@ Category__m_removeDuplicateChild_1__pO() {
                 break
             fi
             if (( jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) == 0))) )); then
-                (( jm_add_1__hO(l_removalVector, l_existingCategoryInterface) ))
+                (( jm_add_1__hO__xCategoryInterface(l_removalVector, l_existingCategoryInterface) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -442,14 +442,14 @@ Category__m_removeDuplicateChild_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_removal_1__hO(this, l_removalVector) ))
+    (( jm_removal_1__hO__xBasicArrayList(this, l_removalVector) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_bool_return )); return
     (( 0 )); return
 }
-functions -M Category__m_removeDuplicateChild_1__pO 2 2
+functions -M Category__m_removeDuplicateChild_1__pO__xCategoryInterface 2 2
 Category__m_isLeaf_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((Category__uget_childCategoryVector(this) == 0))) )); then
@@ -472,31 +472,31 @@ Category__m_getProperties_0() {
     (( 0 )); return
 }
 functions -M Category__m_getProperties_0 1 1
-Category__m_setProperties_1__pO() {
+Category__m_setProperties_1__pO__xCategoryPropertiesInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryPropertiesInterface=${2/#$jMIN/$jMINX}
     local -i l_categoryPropertiesInterface=0
     (( l_categoryPropertiesInterface = p_categoryPropertiesInterface ))
     (( Category__uset_categoryPropertiesInterface(this, l_categoryPropertiesInterface) ))
     (( 0 )); return
 }
-functions -M Category__m_setProperties_1__pO 2 2
+functions -M Category__m_setProperties_1__pO__xCategoryPropertiesInterface 2 2
 Category__m_getHierarchy_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( Category__uget_categoryHierarchyInterface(this) )); return
     (( 0 )); return
 }
 functions -M Category__m_getHierarchy_0 1 1
-Category__m_setHierarchy_1__pO() {
+Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryHierarchyInterface=${2/#$jMIN/$jMINX}
     local -i l_categoryHierarchyInterface=0
     (( l_categoryHierarchyInterface = p_categoryHierarchyInterface ))
     (( Category__uset_categoryHierarchyInterface(this, l_categoryHierarchyInterface) ))
     (( 0 )); return
 }
-functions -M Category__m_setHierarchy_1__pO 2 2
+functions -M Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface 2 2
 Category__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N75971=0 l_anyType=0 l_categoryPropertiesInterface=0 l_categoryInterface=0
+    local -i l_size=0 l_index=0 jfirst_N77269=0 l_anyType=0 l_categoryPropertiesInterface=0 l_categoryInterface=0
     if (( jt(jnot(jm_booleanValue_0(jm_isValid_0(Category__uget_categoryPropertiesInterface(this))))) )); then
         (( 0 )); return
     fi
@@ -505,12 +505,12 @@ Category__m_isValid_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75971 = 1 ))
+    (( jfirst_N77269 = 1 ))
     while true; do
-        if (( (!jfirst_N75971) )); then
+        if (( (!jfirst_N77269) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75971 = 0 ))
+        (( jfirst_N77269 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -543,14 +543,14 @@ Category__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M Category__m_toValidationInfoDoc_0 1 1
-Category__m_toValidationInfoNode_1__pO() {
+Category__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M Category__m_toValidationInfoNode_1__pO 2 2
+functions -M Category__m_toValidationInfoNode_1__pO__xDocument 2 2
 Category__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -615,7 +615,7 @@ Category__m_log_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(Category__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_475e6636f03757e3))) ))
+        (( jm_putF_3__hSOS__xString_0_String(Category__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_475e6636f03757e3))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

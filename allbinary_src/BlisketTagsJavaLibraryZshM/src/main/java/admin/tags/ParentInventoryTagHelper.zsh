@@ -70,7 +70,7 @@ ParentInventoryTagHelper__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ParentInventoryTagHelper__s_getInstance_0 0 0
-ParentInventoryTagHelper__m_isValid_2__pOO() {
+ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag() {
     local -i this=${1/#$jMIN/$jMINX} p_tagClass=${2/#$jMIN/$jMINX} p_parentTag=${3/#$jMIN/$jMINX}
     local -i l_tagClass=0 l_parentTag=0 l_stringBuffer=0
     (( l_tagClass = p_tagClass ))
@@ -112,7 +112,7 @@ ParentInventoryTagHelper__m_isValid_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M ParentInventoryTagHelper__m_isValid_2__pOO 3 3
+functions -M ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_fa79afaa9fa29121=(77 117 115 116 32 104 97 118 101 32 112 97 114 101 110 116 32 116 97 103 46)
 typeset -ga jls_ad36c0f71ee843c9=(77 117 115 116 32 104 97 118 101 32 97 116 32 108 101 97 115 116 32 97 32)

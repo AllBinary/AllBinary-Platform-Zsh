@@ -86,7 +86,7 @@ AllBinaryGameLayer__new_3() {
     (( this )); return
 }
 functions -M AllBinaryGameLayer__new_3 3 3
-AllBinaryGameLayer__m_set_1__pO() {
+AllBinaryGameLayer__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
@@ -96,7 +96,7 @@ AllBinaryGameLayer__m_set_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryGameLayer__m_set_1__pO 2 2
+functions -M AllBinaryGameLayer__m_set_1__pO__xGL 2 2
 AllBinaryGameLayer__m_move_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
@@ -108,7 +108,7 @@ AllBinaryGameLayer__m_getGameKeyEventList_0() {
     (( 0 )); return
 }
 functions -M AllBinaryGameLayer__m_getGameKeyEventList_0 1 1
-AllBinaryGameLayer__m_processInput_1__pO() {
+AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -118,8 +118,8 @@ AllBinaryGameLayer__m_processInput_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryGameLayer__m_processInput_1__pO 2 2
-AllBinaryGameLayer__m_processTick_1__pO() {
+functions -M AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager 2 2
+AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -129,18 +129,18 @@ AllBinaryGameLayer__m_processTick_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryGameLayer__m_processTick_1__pO 2 2
-AllBinaryGameLayer__m_onEvent_1__pO() {
+functions -M AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager 2 2
+AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AllBinaryGameLayer__m_onEvent_1__pO 2 2
+functions -M AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 AllBinaryGameLayer__m_onViewPositionChangeEvent_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_onChangeEvent_1__hU(this, AllBinaryGameLayer__uget_viewPositionEvent(this)) ))
@@ -150,7 +150,7 @@ AllBinaryGameLayer__m_onViewPositionChangeEvent_0() {
     (( 0 )); return
 }
 functions -M AllBinaryGameLayer__m_onViewPositionChangeEvent_0 1 1
-AllBinaryGameLayer__m_onChangeEvent_1__pO() {
+AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManagerEvent=${2/#$jMIN/$jMINX}
     local -i l_layerManagerEvent=0
     (( l_layerManagerEvent = p_layerManagerEvent ))
@@ -167,19 +167,19 @@ AllBinaryGameLayer__m_onChangeEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryGameLayer__m_onChangeEvent_1__pO 2 2
-AllBinaryGameLayer__m_paintFirst_1__pO() {
+functions -M AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent 2 2
+AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paint_1__hO(AllBinaryGameLayer__uget_paintable(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AllBinaryGameLayer__m_paintFirst_1__pO 2 2
-AllBinaryGameLayer__m_paintDebug_1__pO() {
+functions -M AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics 2 2
+AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_viewPosition=0 l_viewX=0 l_viewY=0
     (( l_graphics = p_graphics ))
@@ -195,7 +195,7 @@ AllBinaryGameLayer__m_paintDebug_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_2__hOO(AllBinaryGameLayer__uget_basicSetColorUtil(this), l_graphics, AllBinaryGameLayer__uget_RED(this)) ))
+    (( jm_setBasicColorP_2__hOO__xGraphics_0(AllBinaryGameLayer__uget_basicSetColorUtil(this), l_graphics, AllBinaryGameLayer__uget_RED(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -205,7 +205,7 @@ AllBinaryGameLayer__m_paintDebug_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AllBinaryGameLayer__m_paintDebug_1__pO 2 2
+functions -M AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics 2 2
 AllBinaryGameLayer__m_setWidth_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX}
     local -i l_width=0

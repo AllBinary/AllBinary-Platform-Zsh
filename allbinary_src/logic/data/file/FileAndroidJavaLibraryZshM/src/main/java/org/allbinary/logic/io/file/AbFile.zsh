@@ -258,36 +258,36 @@ AbFile__m_list_0() {
     (( 0 )); return
 }
 functions -M AbFile__m_list_0 1 1
-AbFile__m_listWithFilter_1__pO() {
+AbFile__m_listWithFilter_1__pO__xFilenameFilter() {
     local -i this=${1/#$jMIN/$jMINX} p_filter=${2/#$jMIN/$jMINX}
     local -i l_filter=0
     (( l_filter = p_filter ))
-    (( jm_list_1__hO(AbFile__uget_file(this), l_filter) )); return
+    (( jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter) )); return
     (( 0 )); return
 }
-functions -M AbFile__m_listWithFilter_1__pO 2 2
+functions -M AbFile__m_listWithFilter_1__pO__xFilenameFilter 2 2
 AbFile__m_listFiles_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_listFiles_0(AbFile__uget_file(this)) )); return
     (( 0 )); return
 }
 functions -M AbFile__m_listFiles_0 1 1
-AbFile__m_listFilesFileNameFilter_1__pO() {
+AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter() {
     local -i this=${1/#$jMIN/$jMINX} p_filter=${2/#$jMIN/$jMINX}
     local -i l_filter=0
     (( l_filter = p_filter ))
-    (( jm_listFiles_1__hO(AbFile__uget_file(this), l_filter) )); return
+    (( jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter) )); return
     (( 0 )); return
 }
-functions -M AbFile__m_listFilesFileNameFilter_1__pO 2 2
-AbFile__m_listFilesFileFilter_1__pO() {
+functions -M AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter 2 2
+AbFile__m_listFilesFileFilter_1__pO__xFileFilter() {
     local -i this=${1/#$jMIN/$jMINX} p_filter=${2/#$jMIN/$jMINX}
     local -i l_filter=0
     (( l_filter = p_filter ))
-    (( jm_listFiles_1__hO(AbFile__uget_file(this), l_filter) )); return
+    (( jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter) )); return
     (( 0 )); return
 }
-functions -M AbFile__m_listFilesFileFilter_1__pO 2 2
+functions -M AbFile__m_listFilesFileFilter_1__pO__xFileFilter 2 2
 AbFile__m_mkdir_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_mkdir_0(AbFile__uget_file(this)) )); return
@@ -300,14 +300,14 @@ AbFile__m_mkdirs_0() {
     (( 0 )); return
 }
 functions -M AbFile__m_mkdirs_0 1 1
-AbFile__m_renameTo_1__pO() {
+AbFile__m_renameTo_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_dest=${2/#$jMIN/$jMINX}
     local -i l_dest=0
     (( l_dest = p_dest ))
     (( jm_renameTo_1__hO(AbFile__uget_file(this), jm_getFile_0(l_dest)) )); return
     (( 0 )); return
 }
-functions -M AbFile__m_renameTo_1__pO 2 2
+functions -M AbFile__m_renameTo_1__pO__xAbFile 2 2
 AbFile__m_setLastModified_1__pL() {
     local -i this=${1/#$jMIN/$jMINX} p_time=${2/#$jMIN/$jMINX}
     local -i l_time=0
@@ -322,22 +322,22 @@ AbFile__m_setReadOnly_0() {
     (( 0 )); return
 }
 functions -M AbFile__m_setReadOnly_0 1 1
-AbFile__m_compareTo_1__pO() {
+AbFile__m_compareTo_1__pO__xFile() {
     local -i this=${1/#$jMIN/$jMINX} p_pathname=${2/#$jMIN/$jMINX}
     local -i l_pathname=0
     (( l_pathname = p_pathname ))
-    (( jm_compareTo_1__hO(AbFile__uget_file(this), l_pathname) )); return
+    (( jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname) )); return
     (( 0 )); return
 }
-functions -M AbFile__m_compareTo_1__pO 2 2
-AbFile__m_equals_1__pO() {
+functions -M AbFile__m_compareTo_1__pO__xFile 2 2
+AbFile__m_equals_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX}
     local -i l_obj=0
     (( l_obj = p_obj ))
-    (( jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj) )); return
+    (( jm_equalsNotstring_2__hOO__x0_Any(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj) )); return
     (( 0 )); return
 }
-functions -M AbFile__m_equals_1__pO 2 2
+functions -M AbFile__m_equals_1__pO__xAny 2 2
 AbFile__m_hashCode_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_hashCode_0(AbFile__uget_file(this)) )); return

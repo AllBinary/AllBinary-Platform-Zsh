@@ -79,9 +79,9 @@ GameFeatureFormUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M GameFeatureFormUtil__s_getInstance_0 0 0
-GameFeatureFormUtil__m_getChoiceGroup_3__pOSI() {
+GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_name=0 l_option=0 l_stringMaker=0 l_choiceGroup=0 l_list=0 l_features=0 l_ADD_CHOICE=0 l_GET_CHOICE_GROUP=0 l_size=0 l_index=0 jfirst_N80676=0 l_gameFeature=0
+    local -i l_hashtable=0 l_name=0 l_option=0 l_stringMaker=0 l_choiceGroup=0 l_list=0 l_features=0 l_ADD_CHOICE=0 l_GET_CHOICE_GROUP=0 l_size=0 l_index=0 jfirst_N80828=0 l_gameFeature=0
     (( l_hashtable = p_hashtable ))
     (( l_name = p_name ))
     (( l_option = p_option ))
@@ -93,7 +93,7 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_list = jm_get_1__hO(l_hashtable, l_name) ))
+    (( l_list = jm_get_1__hO__xAny(l_hashtable, l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,12 +108,12 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80676 = 1 ))
+    (( jfirst_N80828 = 1 ))
     while true; do
-        if (( (!jfirst_N80676) )); then
+        if (( (!jfirst_N80828) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80676 = 0 ))
+        (( jfirst_N80828 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -125,15 +125,15 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(GameFeatureFormUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), l_ADD_CHOICE), jm_toString_0(l_gameFeature))), this, l_GET_CHOICE_GROUP) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameFeatureFormUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), l_ADD_CHOICE), jm_toString_0(l_gameFeature))), this, l_GET_CHOICE_GROUP) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_gameFeature), NullImage__sget_NULL_IMAGE()) ))
+        (( jm_append_2__hSU__xString_0(l_choiceGroup, jm_toString_0(l_gameFeature), NullImage__sget_NULL_IMAGE()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isFeature_1__hO(l_features, l_gameFeature)) )); then
+        if (( jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) )); then
             (( jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 1) ))
             if (( (jexc != 0) )); then
                 break
@@ -146,10 +146,10 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI() {
     (( l_choiceGroup )); return
     (( 0 )); return
 }
-functions -M GameFeatureFormUtil__m_getChoiceGroup_3__pOSI 4 4
-GameFeatureFormUtil__m_addChoiceGroup_3__pOOI() {
+functions -M GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int 4 4
+GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
     local -i this=${1/#$jMIN/$jMINX} p_form=${2/#$jMIN/$jMINX} p_hashtable=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_form=0 l_hashtable=0 l_option=0 l_stringMaker=0 l_ADDING_CHOICE_GROUP=0 l_ADD_CHOICE_GROUP=0 l_size=0 l_objectArray=0 l_name=0 l_index=0 jfirst_N81493=0
+    local -i l_form=0 l_hashtable=0 l_option=0 l_stringMaker=0 l_ADDING_CHOICE_GROUP=0 l_ADD_CHOICE_GROUP=0 l_size=0 l_objectArray=0 l_name=0 l_index=0 jfirst_N81645=0
     (( l_form = p_form ))
     (( l_hashtable = p_hashtable ))
     (( l_option = p_option ))
@@ -163,18 +163,18 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable) ))
+    (( l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_name = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N81493 = 1 ))
+    (( jfirst_N81645 = 1 ))
     while true; do
-        if (( (!jfirst_N81493) )); then
+        if (( (!jfirst_N81645) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N81493 = 0 ))
+        (( jfirst_N81645 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -186,11 +186,11 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(GameFeatureFormUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_ADDING_CHOICE_GROUP), l_name)), this, l_ADD_CHOICE_GROUP) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameFeatureFormUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_ADDING_CHOICE_GROUP), l_name)), this, l_ADD_CHOICE_GROUP) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI(this, l_hashtable, l_name, l_option)) ))
+        (( jm_appendItem_2__hOO__xCommandForm_0(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(this, l_hashtable, l_name, l_option)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -200,22 +200,22 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI() {
     fi
     (( 0 )); return
 }
-functions -M GameFeatureFormUtil__m_addChoiceGroup_3__pOOI 4 4
-GameFeatureFormUtil__m_setDefault_1__pO() {
+functions -M GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int 4 4
+GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm() {
     local -i this=${1/#$jMIN/$jMINX} p_form=${2/#$jMIN/$jMINX}
-    local -i l_form=0 l_size=0 l_index=0 jfirst_N81983=0 l_item=0
+    local -i l_form=0 l_size=0 l_index=0 jfirst_N82135=0 l_item=0
     (( l_form = p_form ))
     (( l_size = jm_size_0(l_form) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N81983 = 1 ))
+    (( jfirst_N82135 = 1 ))
     while true; do
-        if (( (!jfirst_N81983) )); then
+        if (( (!jfirst_N82135) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N81983 = 0 ))
+        (( jfirst_N82135 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -224,12 +224,12 @@ GameFeatureFormUtil__m_setDefault_1__pO() {
             break
         fi
         if (( jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) )); then
-            (( jm_setDefault_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item) ))
+            (( jm_setDefault_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb(jisa(jclass(l_item), jcid_ChoiceGroup))) )); then
-            (( jm_setDefault_1__hO(GameFeatureUtil__s_getInstance_0(), l_item) ))
+            (( jm_setDefault_1__hO__xChoiceGroup(GameFeatureUtil__s_getInstance_0(), l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -240,7 +240,7 @@ GameFeatureFormUtil__m_setDefault_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GameFeatureFormUtil__m_setDefault_1__pO 2 2
+functions -M GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_c2ddb02abbd8bd44=(58 32 65 100 100 105 110 103 32 67 104 111 105 99 101 58 32)
 typeset -ga jls_082eb3b1e4186e6b=(103 101 116 67 104 111 105 99 101 71 114 111 117 112)

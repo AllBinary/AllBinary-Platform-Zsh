@@ -54,12 +54,12 @@ MultitouchReleaseHelper__new_1() {
     (( this )); return
 }
 functions -M MultitouchReleaseHelper__new_1 1 1
-MultitouchReleaseHelper__m_release_2__pOI() {
+MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX} p_deviceId=${3/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0 l_deviceId=0 l_cancelTouchButtonInput=0 l_nextTouchButtonInput=0 l_gameKeyEvent=0 l_index=0 jfirst_N67291=0
     (( l_touchButtonInput = p_touchButtonInput ))
     (( l_deviceId = p_deviceId ))
-    (( l_cancelTouchButtonInput = jm_getCancel_1__hO(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput) ))
+    (( l_cancelTouchButtonInput = jm_getCancel_1__hO__xTouchButtonInput(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,11 +84,11 @@ MultitouchReleaseHelper__m_release_2__pOI() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent) ))
+            (( jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent) ))
+            (( jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -103,5 +103,5 @@ MultitouchReleaseHelper__m_release_2__pOI() {
     fi
     (( 0 )); return
 }
-functions -M MultitouchReleaseHelper__m_release_2__pOI 3 3
+functions -M MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int 3 3
 

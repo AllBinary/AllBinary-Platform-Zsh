@@ -86,7 +86,7 @@ CountedLayersHudPaintable__new_5() {
     (( this )); return
 }
 functions -M CountedLayersHudPaintable__new_5 5 5
-CountedLayersHudPaintable__m_updateMeasurement_1__pO() {
+CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0 l_XXString=0
     (( l_graphics = p_graphics ))
@@ -114,12 +114,12 @@ CountedLayersHudPaintable__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CountedLayersHudPaintable__m_updateMeasurement_1__pO 2 2
-CountedLayersHudPaintable__m_paint_1__pO() {
+functions -M CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
+CountedLayersHudPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_lastWidth=0 l_widthEdge=0 l_size=0 l_count=0 l_y=0 l_countedLayerInterfaceFactory=0 l_pickedUpLayerInterfaceFactoryInterface=0 l_layerInterface=0 l_charArray=0 l_index=0 jfirst_N73070=0
+    local -i l_graphics=0 l_lastWidth=0 l_widthEdge=0 l_size=0 l_count=0 l_y=0 l_countedLayerInterfaceFactory=0 l_pickedUpLayerInterfaceFactoryInterface=0 l_layerInterface=0 l_charArray=0 l_index=0 jfirst_N73085=0
     (( l_graphics = p_graphics ))
-    (( jm_process_1__hO(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,12 +136,12 @@ CountedLayersHudPaintable__m_paint_1__pO() {
     (( l_layerInterface = 0 ))
     (( l_charArray = 0 ))
     (( l_index = CountedLayersHudPaintable__uget_startIndex(this) ))
-    (( jfirst_N73070 = 1 ))
+    (( jfirst_N73085 = 1 ))
     while true; do
-        if (( (!jfirst_N73070) )); then
+        if (( (!jfirst_N73085) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73070 = 0 ))
+        (( jfirst_N73085 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -163,7 +163,7 @@ CountedLayersHudPaintable__m_paint_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_paint_1__hO(l_layerInterface, l_graphics) ))
+            (( jm_paint_1__hO__xGraphics(l_layerInterface, l_graphics) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -171,7 +171,7 @@ CountedLayersHudPaintable__m_paint_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_paint_1__hO(l_countedLayerInterfaceFactory, l_graphics) ))
+            (( jm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory, l_graphics) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -179,7 +179,7 @@ CountedLayersHudPaintable__m_paint_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji((l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory))), l_y, 0) ))
+            (( jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji((l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory))), l_y, 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -201,14 +201,14 @@ CountedLayersHudPaintable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M CountedLayersHudPaintable__m_paint_1__pO 2 2
-CountedLayersHudPaintable__m_paintThreed_1__pO() {
+functions -M CountedLayersHudPaintable__m_paint_1__pO__xGraphics 2 2
+CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M CountedLayersHudPaintable__m_paintThreed_1__pO 2 2
+functions -M CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_42166a825ec84355=(88 88)
 

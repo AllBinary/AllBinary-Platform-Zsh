@@ -55,7 +55,7 @@ TransformInfoObjectConfigAndManipulatorFactoryBase__new_0() {
     (( this )); return
 }
 functions -M TransformInfoObjectConfigAndManipulatorFactoryBase__new_0 0 0
-TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO() {
+TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX} p_objectConfigFileAbPath=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_objectConfigFileAbPath=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -67,8 +67,8 @@ TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO 4 4
-TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO() {
+functions -M TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath 4 4
+TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_transformInfoInterface=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -79,8 +79,8 @@ TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO 3 3
-TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO() {
+functions -M TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface 3 3
+TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX} p_document=${4/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_document=0
     (( l_abeClientInformation = p_abeClientInformation ))
@@ -92,5 +92,5 @@ TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO() {
     fi
     (( 0 )); return
 }
-functions -M TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO 4 4
+functions -M TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document 4 4
 

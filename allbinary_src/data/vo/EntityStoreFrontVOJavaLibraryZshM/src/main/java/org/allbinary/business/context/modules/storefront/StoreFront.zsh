@@ -232,7 +232,7 @@ StoreFront__init_1() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(StoreFront__uget_logUtil(this), jr_str(jr_lit(jls_e7ce1571fafe188f)), this, jr_str(jr_lit(jls_53eb896cf810e0cc))) ))
+        (( jm_putF_3__hSOS__xString_0_String(StoreFront__uget_logUtil(this), jr_str(jr_lit(jls_e7ce1571fafe188f)), this, jr_str(jr_lit(jls_53eb896cf810e0cc))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -265,7 +265,7 @@ StoreFront__init_b_1() {
         (( 0 )); return
     fi
     (( StoreFront__initFields(this) ))
-    (( jm_getFormData_1__hO(this, l_hashMap) ))
+    (( jm_getFormData_1__hO__xHashMap(this, l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -278,7 +278,7 @@ StoreFront__init_b_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setContextConfigurationInterface_1__hU(this, jm_getInstance_1__hO(ContextConfigurationInterfaceFactory__s_getInstance_0(), l_document)) ))
+        (( jm_setContextConfigurationInterface_1__hU(this, jm_getInstance_1__hO__xDocument(ContextConfigurationInterfaceFactory__s_getInstance_0(), l_document)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -310,35 +310,35 @@ StoreFront__m_isColumn_1__pS() {
     (( 0 )); return
 }
 functions -M StoreFront__m_isColumn_1__pS 2 2
-StoreFront__m_createPath_2__pSO() {
+StoreFront__m_createPath_2__pSO__xString_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_hashMap=${3/#$jMIN/$jMINX}
     local -i l_key=0 l_hashMap=0
     (( l_key = p_key ))
     (( l_hashMap = p_hashMap ))
-    (( AbPath__new_2(jm_create_3__hSSO(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) )); return
+    (( AbPath__new_2(jm_create_3__hSSO__xString_String_HashMap(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) )); return
     (( 0 )); return
 }
-functions -M StoreFront__m_createPath_2__pSO 3 3
-StoreFront__m_createPath_3__pSSO() {
+functions -M StoreFront__m_createPath_2__pSO__xString_HashMap 3 3
+StoreFront__m_createPath_3__pSSO__xString_String_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_append=${2/#$jMIN/$jMINX} p_key=${3/#$jMIN/$jMINX} p_hashMap=${4/#$jMIN/$jMINX}
     local -i l_append=0 l_key=0 l_hashMap=0
     (( l_append = p_append ))
     (( l_key = p_key ))
     (( l_hashMap = p_hashMap ))
-    (( AbPath__new_2(jm_create_3__hSSO(this, l_append, l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) )); return
+    (( AbPath__new_2(jm_create_3__hSSO__xString_String_HashMap(this, l_append, l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) )); return
     (( 0 )); return
 }
-functions -M StoreFront__m_createPath_3__pSSO 4 4
-StoreFront__m_get_2__pSO() {
+functions -M StoreFront__m_createPath_3__pSSO__xString_String_HashMap 4 4
+StoreFront__m_get_2__pSO__xString_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_hashMap=${3/#$jMIN/$jMINX}
     local -i l_key=0 l_hashMap=0
     (( l_key = p_key ))
     (( l_hashMap = p_hashMap ))
-    (( jm_create_3__hSSO(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap) )); return
+    (( jm_create_3__hSSO__xString_String_HashMap(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap) )); return
     (( 0 )); return
 }
-functions -M StoreFront__m_get_2__pSO 3 3
-StoreFront__m_create_3__pSSO() {
+functions -M StoreFront__m_get_2__pSO__xString_HashMap 3 3
+StoreFront__m_create_3__pSSO__xString_String_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_append=${2/#$jMIN/$jMINX} p_key=${3/#$jMIN/$jMINX} p_hashMap=${4/#$jMIN/$jMINX}
     local -i l_append=0 l_key=0 l_hashMap=0 l_path=0
     (( l_append = p_append ))
@@ -359,8 +359,8 @@ StoreFront__m_create_3__pSSO() {
     fi
     (( 0 )); return
 }
-functions -M StoreFront__m_create_3__pSSO 4 4
-StoreFront__m_getFormData_1__pO() {
+functions -M StoreFront__m_create_3__pSSO__xString_String_HashMap 4 4
+StoreFront__m_getFormData_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_storeHashMap=${2/#$jMIN/$jMINX}
     local -i l_storeHashMap=0 l_storeFrontData=0
     (( l_storeHashMap = p_storeHashMap ))
@@ -380,7 +380,7 @@ StoreFront__m_getFormData_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( StoreFront__uset_homeHostNamePath(this, jm_createPath_2__hSO(this, jgetf_HOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap)) ))
+    (( StoreFront__uset_homeHostNamePath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_HOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -388,7 +388,7 @@ StoreFront__m_getFormData_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( StoreFront__uset_hostNamePath(this, jm_createPath_2__hSO(this, jgetf_HOSTNAMEPATH(l_storeFrontData), l_storeHashMap)) ))
+    (( StoreFront__uset_hostNamePath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_HOSTNAMEPATH(l_storeFrontData), l_storeHashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -396,7 +396,7 @@ StoreFront__m_getFormData_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( StoreFront__uset_testHomeHostNamePath(this, jm_createPath_2__hSO(this, jgetf_TESTHOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap)) ))
+    (( StoreFront__uset_testHomeHostNamePath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_TESTHOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -404,19 +404,19 @@ StoreFront__m_getFormData_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( StoreFront__uset_testHostNamePath(this, jm_createPath_2__hSO(this, jgetf_TESTHOSTNAMEPATH(l_storeFrontData), l_storeHashMap)) ))
+    (( StoreFront__uset_testHostNamePath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_TESTHOSTNAMEPATH(l_storeFrontData), l_storeHashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( StoreFront__uset_imagePath(this, jm_createPath_3__hSSO(this, StoreFront__sget_RESOURCES(), jgetf_IMAGEPATH(l_storeFrontData), l_storeHashMap)) ))
+    (( StoreFront__uset_imagePath(this, jm_createPath_3__hSSO__xString_String_HashMap(this, StoreFront__sget_RESOURCES(), jgetf_IMAGEPATH(l_storeFrontData), l_storeHashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( StoreFront__uset_staticPath(this, jm_createPath_3__hSSO(this, jr_concat(jr_str(jr_lit(jls_023e68d58c2f941e)), jgetf_SEPARATOR(AbPathData__s_getInstance_0())), jgetf_STATICPATH(l_storeFrontData), l_storeHashMap)) ))
+    (( StoreFront__uset_staticPath(this, jm_createPath_3__hSSO__xString_String_HashMap(this, jr_concat(jr_str(jr_lit(jls_023e68d58c2f941e)), jgetf_SEPARATOR(AbPathData__s_getInstance_0())), jgetf_STATICPATH(l_storeFrontData), l_storeHashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( StoreFront__uset_categoryPath(this, jm_createPath_3__hSSO(this, StoreFront__sget_RESOURCES(), jgetf_CATEGORYPATH(l_storeFrontData), l_storeHashMap)) ))
+    (( StoreFront__uset_categoryPath(this, jm_createPath_3__hSSO__xString_String_HashMap(this, StoreFront__sget_RESOURCES(), jgetf_CATEGORYPATH(l_storeFrontData), l_storeHashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -440,7 +440,7 @@ StoreFront__m_getFormData_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( StoreFront__uset_ftpPath(this, jm_createPath_2__hSO(this, jgetf_FTPPATH(l_storeFrontData), l_storeHashMap)) ))
+    (( StoreFront__uset_ftpPath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_FTPPATH(l_storeFrontData), l_storeHashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -456,7 +456,7 @@ StoreFront__m_getFormData_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( StoreFront__uset_testFtpPath(this, jm_createPath_2__hSO(this, jgetf_TESTFTPPATH(l_storeFrontData), l_storeHashMap)) ))
+    (( StoreFront__uset_testFtpPath(this, jm_createPath_2__hSO__xString_HashMap(this, jgetf_TESTFTPPATH(l_storeFrontData), l_storeHashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -478,7 +478,7 @@ StoreFront__m_getFormData_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M StoreFront__m_getFormData_1__pO 2 2
+functions -M StoreFront__m_getFormData_1__pO__xHashMap 2 2
 StoreFront__m_isNameValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_isEscapedCharactersContained=0 l_storeNameEscaped=0 l_stringValidationUtil=0 l_isSpacesContained=0 l_hashMap=0
@@ -506,7 +506,7 @@ StoreFront__m_isNameValid_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, jgetf_SPACE(CommonSeps__s_getInstance_0())), StoreFront__uget_ONE_EMPTY_STRING_ARRAY(this)) ))
+            (( jm_put_2__hAA__xStringA_0(l_hashMap, jr_arrayOfN(1, jgetf_SPACE(CommonSeps__s_getInstance_0())), StoreFront__uget_ONE_EMPTY_STRING_ARRAY(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -849,7 +849,7 @@ StoreFront__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreFront__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreFront__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1030,7 +1030,7 @@ StoreFront__m_getSubStores_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_subStoreVector = jm_getTokensFromString_2__hSO(l_tokenizer, StoreFront__uget_subStores(this), BasicArrayListD__new_0()) ))
+        (( l_subStoreVector = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, StoreFront__uget_subStores(this), BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1381,13 +1381,13 @@ StoreFront__m_createDirectories_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_create_1__hO(StoreFront__uget_directory(this), l_storeAbPath))) )); then
+    if (( jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), l_storeAbPath))) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_create_1__hO(StoreFront__uget_directory(this), AbPath__new_2(jladd(l_storeAbPath, jm_getCategoryPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) )); then
+    if (( jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), AbPath__new_2(jladd(l_storeAbPath, jm_getCategoryPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_create_1__hO(StoreFront__uget_directory(this), AbPath__new_2(jladd(l_storeAbPath, jm_getStaticPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) )); then
+    if (( jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), AbPath__new_2(jladd(l_storeAbPath, jm_getStaticPath_0(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) )); then
         (( 0 )); return
     fi
     (( 1 )); return
@@ -1483,7 +1483,7 @@ StoreFront__m_install_2__pII() {
             break
         fi
         if (( jt(jb((l_current == 0))) )); then
-            if (( jt(jnot(jm_create_1__hO(StoreFront__uget_directory(this), l_toDirectoryAbPath))) )); then
+            if (( jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), l_toDirectoryAbPath))) )); then
                 (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_756e4876829cfe94)), jm_toString_0(l_toDirectoryAbPath)))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -1493,36 +1493,36 @@ StoreFront__m_install_2__pII() {
         (( l_viewTotal = jidiv((ji((l_total * 85))), 100) ))
         (( l_installTotal = jidiv((ji((l_total * 93))), 100) ))
         if (( jt(jb((l_current < l_viewTotal))) )); then
-            (( l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_fromSpecialDirectoryAbPath) ))
+            (( l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromSpecialDirectoryAbPath) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jm_isDirectory_0(l_file)) )); then
                 (( l_halfViewTotal = jidiv(l_viewTotal, 2) ))
                 if (( jt(jb((l_current < l_halfViewTotal))) )); then
-                    (( jm_installViews_4__hOOII(this, l_fromSpecialDirectoryAbPath, l_toDirectoryAbPath, l_current, l_halfViewTotal) ))
+                    (( jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this, l_fromSpecialDirectoryAbPath, l_toDirectoryAbPath, l_current, l_halfViewTotal) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 elif (( jt(jb((l_current < l_viewTotal))) )); then
-                    (( jm_installViews_4__hOOII(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, ji((l_current - l_halfViewTotal)), ji((l_viewTotal - l_halfViewTotal))) ))
+                    (( jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, ji((l_current - l_halfViewTotal)), ji((l_viewTotal - l_halfViewTotal))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 fi
             else
-                (( jm_installViews_4__hOOII(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, l_current, l_viewTotal) ))
+                (( jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, l_current, l_viewTotal) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
         elif (( jt(jb((l_current < l_installTotal))) )); then
-            (( jm_installResources_3__hOII(this, l_fromDirectoryAbPath, ji((l_current - l_viewTotal)), ji((l_installTotal - l_viewTotal))) ))
+            (( jm_installResources_3__hOII__xAbPath_int_int(this, l_fromDirectoryAbPath, ji((l_current - l_viewTotal)), ji((l_installTotal - l_viewTotal))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jm_installMedia_3__hOII(this, l_fromDirectoryAbPath, ji((l_current - l_installTotal)), ji((l_total - l_installTotal))) ))
+            (( jm_installMedia_3__hOII__xAbPath_int_int(this, l_fromDirectoryAbPath, ji((l_current - l_installTotal)), ji((l_total - l_installTotal))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1533,7 +1533,7 @@ StoreFront__m_install_2__pII() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(StoreFront__uget_logUtil(this), jgetf_EXCEPTION(StoreFront__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1855d41a84d6044c)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(StoreFront__uget_logUtil(this), jgetf_EXCEPTION(StoreFront__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1855d41a84d6044c)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1549,21 +1549,21 @@ StoreFront__m_install_2__pII() {
     (( 0 )); return
 }
 functions -M StoreFront__m_install_2__pII 3 3
-StoreFront__m_installViews_4__pOOII() {
+StoreFront__m_installViews_4__pOOII__xAbPath_AbPath_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_fromDirectoryAbPath=${2/#$jMIN/$jMINX} p_toDirectoryAbPath=${3/#$jMIN/$jMINX} p_current=${4/#$jMIN/$jMINX} p_total=${5/#$jMIN/$jMINX}
     local -i l_fromDirectoryAbPath=0 l_toDirectoryAbPath=0 l_current=0 l_total=0
     (( l_fromDirectoryAbPath = p_fromDirectoryAbPath ))
     (( l_toDirectoryAbPath = p_toDirectoryAbPath ))
     (( l_current = p_current ))
     (( l_total = p_total ))
-    (( jm_copyDirectoryPortion_6__hOOZZII(FileUtil__s_getInstance_0(), l_fromDirectoryAbPath, l_toDirectoryAbPath, 1, 0, l_current, l_total) ))
+    (( jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(FileUtil__s_getInstance_0(), l_fromDirectoryAbPath, l_toDirectoryAbPath, 1, 0, l_current, l_total) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M StoreFront__m_installViews_4__pOOII 5 5
-StoreFront__m_installResources_3__pOII() {
+functions -M StoreFront__m_installViews_4__pOOII__xAbPath_AbPath_int_int 5 5
+StoreFront__m_installResources_3__pOII__xAbPath_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_fromDirectoryAbPath=${2/#$jMIN/$jMINX} p_current=${3/#$jMIN/$jMINX} p_total=${4/#$jMIN/$jMINX}
     local -i l_fromDirectoryAbPath=0 l_current=0 l_total=0 l_stringBuffer=0 l_installCategoryAbPath=0 l_categoryAbPath=0
     (( l_fromDirectoryAbPath = p_fromDirectoryAbPath ))
@@ -1617,14 +1617,14 @@ StoreFront__m_installResources_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_copyDirectoryPortion_6__hOOZZII(FileUtil__s_getInstance_0(), l_installCategoryAbPath, l_categoryAbPath, 1, 0, l_current, l_total) ))
+    (( jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(FileUtil__s_getInstance_0(), l_installCategoryAbPath, l_categoryAbPath, 1, 0, l_current, l_total) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M StoreFront__m_installResources_3__pOII 4 4
-StoreFront__m_installMedia_3__pOII() {
+functions -M StoreFront__m_installResources_3__pOII__xAbPath_int_int 4 4
+StoreFront__m_installMedia_3__pOII__xAbPath_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_fromDirectoryAbPath=${2/#$jMIN/$jMINX} p_current=${3/#$jMIN/$jMINX} p_total=${4/#$jMIN/$jMINX}
     local -i l_fromDirectoryAbPath=0 l_current=0 l_total=0 l_stringBuffer=0 l_viewStoreImagesDirectoryAbPath=0 l_storeAbPath=0
     (( l_fromDirectoryAbPath = p_fromDirectoryAbPath ))
@@ -1662,13 +1662,13 @@ StoreFront__m_installMedia_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_copyDirectoryPortion_6__hOOZZII(FileUtil__s_getInstance_0(), l_viewStoreImagesDirectoryAbPath, l_storeAbPath, 1, 0, l_current, l_total) ))
+    (( jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(FileUtil__s_getInstance_0(), l_viewStoreImagesDirectoryAbPath, l_storeAbPath, 1, 0, l_current, l_total) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M StoreFront__m_installMedia_3__pOII 4 4
+functions -M StoreFront__m_installMedia_3__pOII__xAbPath_int_int 4 4
 StoreFront__m_toVector_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_dataVector=0 l_contextConfigurationDomDocumentMapping=0 l_calendar=0 l_time=0
@@ -1943,14 +1943,14 @@ StoreFront__m_getContextConfigurationInterface_0() {
     (( 0 )); return
 }
 functions -M StoreFront__m_getContextConfigurationInterface_0 1 1
-StoreFront__m_setContextConfigurationInterface_1__pO() {
+StoreFront__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_contextConfigurationInterface=${2/#$jMIN/$jMINX}
     local -i l_contextConfigurationInterface=0
     (( l_contextConfigurationInterface = p_contextConfigurationInterface ))
     (( StoreFront__uset_contextConfigurationInterface(this, l_contextConfigurationInterface) ))
     (( 0 )); return
 }
-functions -M StoreFront__m_setContextConfigurationInterface_1__pO 2 2
+functions -M StoreFront__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_a7d581845ba18fee=(32 82 101 115 111 117 114 99 101 115)
 typeset -ga jls_e7ce1571fafe188f=(84 87 66 45 32 110 101 101 100 115 32 117 112 100 97 116 101 32 102 111 114 32 97 100 100 105 110 103 32 97 110 100 32 117 112 100 97 116 105 110 103 32 99 111 110 116 101 120 116 32 99 111 110 102 105 103 117 114 97 116 105 111 110 32 45 32 99 117 114 114 101 110 116 108 121 32 100 101 102 97 117 108 116 115 32 116 111 32 97 100 109 105 110 32 99 111 110 116 101 120 116 32 99 111 110 102 105 103)

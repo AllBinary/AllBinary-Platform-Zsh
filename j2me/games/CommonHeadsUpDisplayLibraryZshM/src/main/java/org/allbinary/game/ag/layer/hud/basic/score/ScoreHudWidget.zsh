@@ -70,7 +70,7 @@ ScoreHudWidget__new_5() {
     (( this )); return
 }
 functions -M ScoreHudWidget__new_5 5 5
-ScoreHudWidget__m_updateMeasurement_1__pO() {
+ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -82,13 +82,13 @@ ScoreHudWidget__m_updateMeasurement_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics) ))
+    (( NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ScoreHudWidget__m_updateMeasurement_1__pO 2 2
+functions -M ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_a2a7ced40dfebe48=(80 116 115 32)
 

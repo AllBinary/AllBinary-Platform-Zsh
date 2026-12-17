@@ -52,7 +52,7 @@ MultipartRequestParamForwardHelper__init_5() {
     (( MultipartRequestParamForwardHelper__uset_page(this, l_page) ))
     (( MultipartRequestParamForwardHelper__uset_command(this, l_command) ))
     (( MultipartRequestParamForwardHelper__uset_paramVector(this, l_paramVector) ))
-    (( MultipartRequestParamForwardHelper__uset_requestMapInterface(this, jm_getRequestMapInterface_1__hO(InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag)) ))
+    (( MultipartRequestParamForwardHelper__uset_requestMapInterface(this, jm_getRequestMapInterface_1__hO__xHelperTag(InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -107,7 +107,7 @@ MultipartRequestParamForwardHelper__m_forward_0() {
             (( 0 )); return
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(MultipartRequestParamForwardHelper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_bc907e4206a2df22)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(MultipartRequestParamForwardHelper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_bc907e4206a2df22)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

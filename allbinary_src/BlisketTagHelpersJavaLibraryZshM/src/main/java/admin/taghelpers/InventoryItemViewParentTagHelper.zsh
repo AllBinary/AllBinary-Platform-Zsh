@@ -70,7 +70,7 @@ InventoryItemViewParentTagHelper__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M InventoryItemViewParentTagHelper__s_getInstance_0 0 0
-InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO() {
+InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag() {
     local -i this=${1/#$jMIN/$jMINX} p_inventoryTag=${2/#$jMIN/$jMINX}
     local -i l_inventoryTag=0 l_validationViewHelper=0 l_viewObject=0 l_stringBuffer=0
     (( l_inventoryTag = p_inventoryTag ))
@@ -118,8 +118,8 @@ InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO 2 2
-InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO() {
+functions -M InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag 2 2
+InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag() {
     local -i this=${1/#$jMIN/$jMINX} p_inventoryTag=${2/#$jMIN/$jMINX}
     local -i l_inventoryTag=0 l_validationViewHelper=0 l_viewObject=0 l_stringBuffer=0
     (( l_inventoryTag = p_inventoryTag ))
@@ -167,8 +167,8 @@ InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO 2 2
-InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO() {
+functions -M InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag 2 2
+InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag() {
     local -i this=${1/#$jMIN/$jMINX} p_inventoryTag=${2/#$jMIN/$jMINX}
     local -i l_inventoryTag=0 l_validationViewHelper=0 l_viewObject=0 l_stringBuffer=0
     (( l_inventoryTag = p_inventoryTag ))
@@ -216,8 +216,8 @@ InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO 2 2
-InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO() {
+functions -M InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag 2 2
+InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_helperObject=${2/#$jMIN/$jMINX}
     local -i l_helperObject=0 l_stringBuffer=0
     (( l_helperObject = p_helperObject ))
@@ -249,7 +249,7 @@ InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO 2 2
+functions -M InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_ca9b019202ba12fb=(77 117 115 116 32 104 97 118 101 32)
 typeset -ga jls_ee5d87c39e697684=(73 110 118 101 110 116 111 114 121 73 116 101 109 86 105 101 119 32 97 110 100 32 110 111 116 58 32)

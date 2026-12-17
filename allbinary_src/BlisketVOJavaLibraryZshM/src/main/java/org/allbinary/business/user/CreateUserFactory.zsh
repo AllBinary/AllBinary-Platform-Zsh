@@ -66,7 +66,7 @@ CreateUserFactory__s_getInstance_1__pO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_getInstance_1__hO(jm_getUserFactory_0(l_role), l_hashMap) )); return
+            (( jm_getInstance_1__hO__xHashMap(jm_getUserFactory_0(l_role), l_hashMap) )); return
         else
             (( jthrow(Exception__new_1(jr_str(jr_lit(jls_9ddce16040bea0ad)))) ))
             if (( (jexc != 0) )); then

@@ -132,7 +132,7 @@ WeaponProperties__init_5() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), l_MESSAGE), l_speed)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), l_MESSAGE), l_speed)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -154,7 +154,7 @@ WeaponProperties__init_5() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed)) ))
+    (( jm_setSpeed_1__hO__xBasicDecimal(this, BasicDecimal__new_1(l_speed)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -222,14 +222,14 @@ WeaponProperties__m_getSpeed_0() {
     (( 0 )); return
 }
 functions -M WeaponProperties__m_getSpeed_0 1 1
-WeaponProperties__m_setSpeed_1__pO() {
+WeaponProperties__m_setSpeed_1__pO__xBasicDecimal() {
     local -i this=${1/#$jMIN/$jMINX} p_speed=${2/#$jMIN/$jMINX}
     local -i l_speed=0
     (( l_speed = p_speed ))
     (( WeaponProperties__uset_speed(this, l_speed) ))
     (( 0 )); return
 }
-functions -M WeaponProperties__m_setSpeed_1__pO 2 2
+functions -M WeaponProperties__m_setSpeed_1__pO__xBasicDecimal 2 2
 WeaponProperties__m_getDamageI_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_range=${2/#$jMIN/$jMINX}
     local -i l_range=0

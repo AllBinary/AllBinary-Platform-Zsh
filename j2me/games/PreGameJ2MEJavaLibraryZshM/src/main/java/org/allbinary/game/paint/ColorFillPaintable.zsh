@@ -59,7 +59,7 @@ ColorFillPaintable__new_1() {
     (( this )); return
 }
 functions -M ColorFillPaintable__new_1 1 1
-ColorFillPaintable__m_paint_1__pO() {
+ColorFillPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
@@ -73,5 +73,5 @@ ColorFillPaintable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ColorFillPaintable__m_paint_1__pO 2 2
+functions -M ColorFillPaintable__m_paint_1__pO__xGraphics 2 2
 

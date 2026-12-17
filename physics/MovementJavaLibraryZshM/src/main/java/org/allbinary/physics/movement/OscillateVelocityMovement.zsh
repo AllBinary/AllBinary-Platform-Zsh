@@ -59,11 +59,11 @@ OscillateVelocityMovement__new_3() {
     (( this )); return
 }
 functions -M OscillateVelocityMovement__new_3 3 3
-OscillateVelocityMovement__m_process_1__pO() {
+OscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX}
     local -i l_layer=0
     (( l_layer = p_layer ))
-    (( BasicConstantVelocityMovement__m_process_1__hO(this, l_layer) ))
+    (( BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,5 +87,5 @@ OscillateVelocityMovement__m_process_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OscillateVelocityMovement__m_process_1__pO 2 2
+functions -M OscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer 2 2
 

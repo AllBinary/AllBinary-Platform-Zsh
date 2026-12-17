@@ -61,7 +61,7 @@ ImageTool__s_main_1__pA() {
     local -i l_args=0
     (( ImageTool__clinit() ))
     (( l_args = p_args ))
-    (( EventQueue__s_invokeLater_1__hO(ImageTool_1__new_1(0)) ))
+    (( EventQueue__s_invokeLater_1__hO__xARunnable(ImageTool_1__new_1(0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +108,7 @@ ImageTool_1__m_run_0() {
         (( 0 )); return
     fi
     while true; do
-        (( jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), this, jgetf_RUN(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jgetf_START(l_commonStrings), this, jgetf_RUN(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -121,7 +121,7 @@ ImageTool_1__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

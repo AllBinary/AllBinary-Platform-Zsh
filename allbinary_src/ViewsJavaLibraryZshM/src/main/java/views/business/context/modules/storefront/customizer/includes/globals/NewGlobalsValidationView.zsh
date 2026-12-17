@@ -80,7 +80,7 @@ NewGlobalsValidationView__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(NewGlobalsValidationView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(NewGlobalsValidationView__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(NewGlobalsValidationView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(NewGlobalsValidationView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -108,7 +108,7 @@ NewGlobalsValidationView__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(NewGlobalsValidationView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(NewGlobalsValidationView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -127,14 +127,14 @@ NewGlobalsValidationView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M NewGlobalsValidationView__m_toValidationInfoDoc_0 1 1
-NewGlobalsValidationView__m_toValidationInfoNode_1__pO() {
+NewGlobalsValidationView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M NewGlobalsValidationView__m_toValidationInfoNode_1__pO 2 2
+functions -M NewGlobalsValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 NewGlobalsValidationView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_view_1__hO(ValidationOnlyTempUtil__s_getInstance_0(), this) )); return

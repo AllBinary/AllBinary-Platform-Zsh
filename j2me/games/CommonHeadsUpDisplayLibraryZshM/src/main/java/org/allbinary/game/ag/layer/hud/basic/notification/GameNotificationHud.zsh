@@ -80,36 +80,36 @@ GameNotificationHud__new_4() {
     (( this )); return
 }
 functions -M GameNotificationHud__new_4 4 4
-GameNotificationHud__m_onEvent_1__pO() {
+GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameNotificationHud__m_onEvent_1__pO 2 2
-GameNotificationHud__m_onGameNotificationEvent_1__pO() {
+functions -M GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject 2 2
+GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameNotificationEvent=${2/#$jMIN/$jMINX}
     local -i l_gameNotificationEvent=0
     (( l_gameNotificationEvent = p_gameNotificationEvent ))
     if (( jt(jb((GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent))) )); then
         (( GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent) ))
-        (( jm_putF_3__hSOS(GameNotificationHud__uget_logUtil(this), jm_getString_0(l_gameNotificationEvent), this, GameNotificationHud__uget_METHOD_NAME(this)) ))
+        (( jm_putF_3__hSOS__xString_0_String(GameNotificationHud__uget_logUtil(this), jm_getString_0(l_gameNotificationEvent), this, GameNotificationHud__uget_METHOD_NAME(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_add_4__hSUUU(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent)) ))
+    (( jm_add_4__hSUUU__xString_0_0_0(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M GameNotificationHud__m_onGameNotificationEvent_1__pO 2 2
-GameNotificationHud__m_add_4__pSOOO() {
+functions -M GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent 2 2
+GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX} p_seconds=${3/#$jMIN/$jMINX} p_basicColor=${4/#$jMIN/$jMINX} p_permanent=${5/#$jMIN/$jMINX}
     local -i l_string=0 l_seconds=0 l_basicColor=0 l_permanent=0
     (( l_string = p_string ))
@@ -118,19 +118,19 @@ GameNotificationHud__m_add_4__pSOOO() {
     (( l_permanent = p_permanent ))
     (( 0 )); return
 }
-functions -M GameNotificationHud__m_add_4__pSOOO 5 5
+functions -M GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean 5 5
 GameNotificationHud__m_processTick_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
 }
 functions -M GameNotificationHud__m_processTick_0 1 1
-GameNotificationHud__m_paint_1__pO() {
+GameNotificationHud__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M GameNotificationHud__m_paint_1__pO 2 2
+functions -M GameNotificationHud__m_paint_1__pO__xGraphics 2 2
 GameNotificationHud__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

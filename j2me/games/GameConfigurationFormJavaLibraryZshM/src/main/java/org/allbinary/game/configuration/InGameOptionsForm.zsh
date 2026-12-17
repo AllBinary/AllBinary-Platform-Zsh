@@ -84,7 +84,7 @@ InGameOptionsForm__init_4() {
         (( 0 )); return
     fi
     (( InGameOptionsForm__initFields(this) ))
-    (( jm_putF_3__hSOS(InGameOptionsForm__uget_logUtil(this), jgetf_START(InGameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(InGameOptionsForm__uget_logUtil(this), jgetf_START(InGameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,15 +92,15 @@ InGameOptionsForm__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE()) ))
+    (( jm_addChoiceGroup_3__hOUI__x0_0_int(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE()) ))
+    (( jm_addChoiceGroup_3__hOUI__x0_0_int(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initCommands_1__hO(this, l_commandListener) ))
+    (( jm_initCommands_1__hO__xCommandListener(this, l_commandListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -119,7 +119,7 @@ InGameOptionsForm__new_4() {
     (( this )); return
 }
 functions -M InGameOptionsForm__new_4 4 4
-InGameOptionsForm__m_initCommands_1__pO() {
+InGameOptionsForm__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
     local -i l_cmdListener=0
     (( l_cmdListener = p_cmdListener ))
@@ -135,13 +135,13 @@ InGameOptionsForm__m_initCommands_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCommandListener_1__hO(this, l_cmdListener) ))
+    (( jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M InGameOptionsForm__m_initCommands_1__pO 2 2
+functions -M InGameOptionsForm__m_initCommands_1__pO__xCommandListener 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_005abaf7d277c09b=(79 112 116 105 111 110 115 32 73 110 32 71 97 109 101)
 typeset -ga jls_fb33eb5a48019085=(83 97 118 101)

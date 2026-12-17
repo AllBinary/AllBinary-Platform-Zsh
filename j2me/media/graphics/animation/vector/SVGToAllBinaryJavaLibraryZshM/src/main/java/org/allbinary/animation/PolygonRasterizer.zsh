@@ -56,7 +56,7 @@ PolygonRasterizer__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M PolygonRasterizer__s_getInstance_0 0 0
-PolygonRasterizer__m_getPixelBuffer_6__pSAAAII() {
+PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_svgPath=${2/#$jMIN/$jMINX} p_pathX=${3/#$jMIN/$jMINX} p_pathY=${4/#$jMIN/$jMINX} p_pixelBuffer=${5/#$jMIN/$jMINX} p_width=${6/#$jMIN/$jMINX} p_height=${7/#$jMIN/$jMINX}
     local -i l_svgPath=0 l_pathX=0 l_pathY=0 l_pixelBuffer=0 l_width=0 l_height=0 l_pointCount=0 l_i=0 jfirst_N66157=0
     (( l_svgPath = p_svgPath ))
@@ -65,7 +65,7 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII() {
     (( l_pixelBuffer = p_pixelBuffer ))
     (( l_width = p_width ))
     (( l_height = p_height ))
-    (( l_pointCount = PathParser__s_parsePath_4__hSAAI(l_svgPath, l_pathX, l_pathY, jr_alen(l_pathX)) ))
+    (( l_pointCount = PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int(l_svgPath, l_pathX, l_pathY, jr_alen(l_pathX)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,15 +87,15 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fillPolygon_7__hAAIAIII(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, ji(4294902015)) ))
+    (( jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, ji(4294902015)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_pixelBuffer )); return
     (( 0 )); return
 }
-functions -M PolygonRasterizer__m_getPixelBuffer_6__pSAAAII 7 7
-PolygonRasterizer__m_fillPolygon_7__pAAIAIII() {
+functions -M PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int 7 7
+PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_polyX=${2/#$jMIN/$jMINX} p_polyY=${3/#$jMIN/$jMINX} p_numPoints=${4/#$jMIN/$jMINX} p_buffer=${5/#$jMIN/$jMINX} p_width=${6/#$jMIN/$jMINX} p_height=${7/#$jMIN/$jMINX} p_colorRGB=${8/#$jMIN/$jMINX}
     local -i l_polyX=0 l_polyY=0 l_numPoints=0 l_buffer=0 l_width=0 l_height=0 l_colorRGB=0 l_fixedPoint=0 l_x=0 l_y=0 l_minY=0 l_maxY=0 l_i=0 jfirst_N66767=0 l_scanlineX=0 l_scanY=0 jfirst_N67285=0 l_intersectCount=0 jfirst_N67320=0 l_next=0 l_x1=0 l_y1=0 l_x2=0 l_y2=0 l_interX=0 jfirst_N67922=0 l_j=0 jfirst_N67930=0 l_temp=0 jfirst_N68281=0 l_startX=0 l_endX=0 l_rowOffset=0 l_pixelX=0 jfirst_N68566=0
     (( l_polyX = p_polyX ))
@@ -309,8 +309,8 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII() {
     fi
     (( 0 )); return
 }
-functions -M PolygonRasterizer__m_fillPolygon_7__pAAIAIII 8 8
-PolygonRasterizer__m_main_1__pA() {
+functions -M PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int 8 8
+PolygonRasterizer__m_main_1__pA__xStringA() {
     local -i this=${1/#$jMIN/$jMINX} p_args=${2/#$jMIN/$jMINX}
     local -i l_args=0 l_width=0 l_height=0 l_pathX=0 l_pathY=0 l_pixelBuffer=0 l_svgPath=0
     (( l_args = p_args ))
@@ -329,13 +329,13 @@ PolygonRasterizer__m_main_1__pA() {
         (( 0 )); return
     fi
     (( l_svgPath = jr_str(jr_lit(jls_a672600a2b3c2d68)) ))
-    (( jm_getPixelBuffer_6__hSAAAII(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height) ))
+    (( jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PolygonRasterizer__m_main_1__pA 2 2
+functions -M PolygonRasterizer__m_main_1__pA__xStringA 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_a672600a2b3c2d68=(77 32 51 50 46 49 51 57 56 49 50 44 56 49 46 53 53 52 53 55 53 32 49 52 46 52 53 48 49 50 56 44 55 52 46 50 57 52 51 55 50 32 86 32 53 48 46 48 48 48 48 51 52 32 50 53 46 55 48 53 54 57 55 32 108 32 49 55 46 55 51 50 51 49 44 45 55 46 50 54 56 51 50 57 32 67 32 52 49 46 57 51 53 50 48 57 44 49 52 46 52 51 57 55 56 56 32 52 57 46 57 53 51 49 49 50 44 49 49 46 49 54 56 56 57 56 32 53 48 44 49 49 46 49 54 56 55 50 51 32 99 32 48 46 48 52 54 56 57 44 45 49 46 55 52 101 45 52 32 56 46 48 54 52 55 57 49 44 51 46 50 55 48 50 51 56 32 49 55 46 56 49 55 53 54 50 44 55 46 50 54 55 53 56 51 32 108 32 49 55 46 55 51 50 51 49 44 55 46 50 54 55 56 57 57 32 86 32 53 48 32 55 52 46 50 57 53 55 57 53 32 108 32 45 49 55 46 55 51 50 51 49 44 55 46 50 54 55 57 32 99 32 45 57 46 55 53 50 55 55 49 44 51 46 57 57 55 51 52 52 32 45 49 55 46 55 56 57 56 53 53 44 55 46 50 54 52 49 49 54 32 45 49 55 46 56 54 48 49 56 56 44 55 46 50 53 57 52 57 50 32 45 48 46 48 55 48 51 51 44 45 48 46 48 48 52 54 32 45 56 46 48 56 56 50 51 53 44 45 51 46 50 55 53 52 57 57 32 45 49 55 46 56 49 55 53 54 50 44 45 55 46 50 54 56 54 49 50 32 122)
 

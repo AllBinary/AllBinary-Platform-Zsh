@@ -94,7 +94,7 @@ CustomTextBox__m_onEventRaw_3__pIIZ() {
     (( l_keyCode = p_keyCode ))
     (( l_deviceId = p_deviceId ))
     (( l_repeated = p_repeated ))
-    (( jm_putF_3__hSOS(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CustomTextBox__uget_commonStrings(this))), l_keyCode)), this, jr_str(jr_lit(jls_83f7c317d3bd9cbf))) ))
+    (( jm_putF_3__hSOS__xString_0_String(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CustomTextBox__uget_commonStrings(this))), l_keyCode)), this, jr_str(jr_lit(jls_83f7c317d3bd9cbf))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -144,7 +144,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII() {
     (( l_keyCode = p_keyCode ))
     (( l_deviceId = p_deviceId ))
     while true; do
-        (( jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this))) ))
+        (( jm_putF_3__hSOU__xString_0_0(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -156,7 +156,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isSubmission_1__hO(l_platformKeyFactory, l_input)) )); then
+        if (( jt(jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input)) )); then
             (( jm_submit_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -172,7 +172,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOUU(CustomTextBox__uget_logUtil(this), jgetf_EXCEPTION(CustomTextBox__uget_commonStrings(this)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOUU__xString_0_0_0(CustomTextBox__uget_logUtil(this), jgetf_EXCEPTION(CustomTextBox__uget_commonStrings(this)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -191,7 +191,7 @@ CustomTextBox__m_keyReleasedByDevice_2__pII() {
     (( 0 )); return
 }
 functions -M CustomTextBox__m_keyReleasedByDevice_2__pII 3 3
-CustomTextBox__m_paint_1__pO() {
+CustomTextBox__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
@@ -208,35 +208,35 @@ CustomTextBox__m_paint_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jnot(J2MEUtil__s_isJ2ME_0())) )); then
-        (( jm_drawString_4__hUIII(l_graphics, jm_getTitle_0(this), 8, 1, 0) ))
+        (( jm_drawString_4__hUIII__x0_int_int_int(l_graphics, jm_getTitle_0(this), 8, 1, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_paintXY_3__hOII(this, l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) + 2))) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) + 2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameCommandCanvas__m_paint_1__hO(this, l_graphics) ))
+    (( GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CustomTextBox__m_paint_1__pO 2 2
-CustomTextBox__m_paintXY_3__pOII() {
+functions -M CustomTextBox__m_paint_1__pO__xGraphics 2 2
+CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M CustomTextBox__m_paintXY_3__pOII 4 4
+functions -M CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int 4 4
 CustomTextBox__m_getTextFieldItem_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( CustomTextBox__uget_textFieldItem(this) )); return

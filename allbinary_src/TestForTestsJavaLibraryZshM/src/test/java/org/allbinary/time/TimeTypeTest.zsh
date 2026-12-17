@@ -168,7 +168,7 @@ TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( Assertions__s_assertEquals_3__hIUS(l_h, jm_getHourOfDay_1__hL(l_util, l_millis), jr_concat(jr_str(jr_lit(jls_1e7a42ed004efb0a)), jr_strOfLong(l_h))) ))
+        (( Assertions__s_assertEquals_3__hIUS__xint_0_String(l_h, jm_getHourOfDay_1__hL(l_util, l_millis), jr_concat(jr_str(jr_lit(jls_1e7a42ed004efb0a)), jr_strOfLong(l_h))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -306,14 +306,14 @@ TimeTypeTest__m_getInstance_returns_same_singleton_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Assertions__s_assertSame_2__hOO(l_a, l_b) ))
+    (( Assertions__s_assertSame_2__hOO__xTimeTypeUtil_TimeTypeUtil(l_a, l_b) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M TimeTypeTest__m_getInstance_returns_same_singleton_0 1 1
-# jclass TestableTimeTypeUtil extends Object
+# jclass TestableTimeTypeUtil extends TimeTypeUtil
 # jfield TestableTimeTypeUtil hour
 # jouter TestableTimeTypeUtil TimeTypeTest
 typeset -gi TestableTimeTypeUtil__sinit=0
@@ -322,7 +322,7 @@ TestableTimeTypeUtil__clinit() {
         (( 0 )); return
     fi
     (( TestableTimeTypeUtil__sinit = 1 ))
-    (( Object__clinit() ))
+    (( TimeTypeUtil__clinit() ))
     (( 0 )); return
 }
 functions -M TestableTimeTypeUtil__clinit 0 0
@@ -331,37 +331,37 @@ TestableTimeTypeUtil__initFields() {
     (( 0 )); return
 }
 functions -M TestableTimeTypeUtil__initFields 1 1
-TimeTypeTest__init_1() {
+TestableTimeTypeUtil__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_hour=${2/#$jMIN/$jMINX}
     local -i l_hour=0
     (( l_hour = p_hour ))
-    (( Object__init_0(this) ))
+    (( TimeTypeUtil__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( TimeTypeTest__initFields(this) ))
-    (( TimeTypeTest__uset_hour(this, l_hour) ))
+    (( TestableTimeTypeUtil__initFields(this) ))
+    (( TestableTimeTypeUtil__uset_hour(this, l_hour) ))
     (( 0 )); return
 }
-functions -M TimeTypeTest__init_1 2 2
-TimeTypeTest__new_1() {
+functions -M TestableTimeTypeUtil__init_1 2 2
+TestableTimeTypeUtil__new_1() {
     local -i p_hour=${1/#$jMIN/$jMINX}
     local -i this=0
-    (( TimeTypeTest__clinit() ))
-    (( this = jnew(jcid_TimeTypeTest, jsize_TimeTypeTest) ))
-    (( TimeTypeTest__init_1(this, p_hour) ))
+    (( TestableTimeTypeUtil__clinit() ))
+    (( this = jnew(jcid_TestableTimeTypeUtil, jsize_TestableTimeTypeUtil) ))
+    (( TestableTimeTypeUtil__init_1(this, p_hour) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( this )); return
 }
-functions -M TimeTypeTest__new_1 1 1
-TimeTypeTest__m_getHourOfDay_0() {
+functions -M TestableTimeTypeUtil__new_1 1 1
+TestableTimeTypeUtil__m_getHourOfDay_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( TimeTypeTest__uget_hour(this) )); return
+    (( TestableTimeTypeUtil__uget_hour(this) )); return
     (( 0 )); return
 }
-functions -M TimeTypeTest__m_getHourOfDay_0 1 1
+functions -M TestableTimeTypeUtil__m_getHourOfDay_0 1 1
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_705d356cdd9597ac=(69 120 112 101 99 116 101 100 32 110 105 103 104 116 32 102 111 114 32 104 111 117 114 61)
 typeset -ga jls_234070ae7d2478e9=(69 120 112 101 99 116 101 100 32 100 97 121 32 102 111 114 32 98 111 117 110 100 97 114 121 32 104 111 117 114 61)

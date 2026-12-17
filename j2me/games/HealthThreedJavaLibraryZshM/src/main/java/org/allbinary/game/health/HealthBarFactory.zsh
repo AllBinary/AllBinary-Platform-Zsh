@@ -50,7 +50,7 @@ HealthBarFactory__new_0() {
     (( this )); return
 }
 functions -M HealthBarFactory__new_0 0 0
-HealthBarFactory__m_getInstance_4__pOOII() {
+HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX} p_healthInterface=${3/#$jMIN/$jMINX} p_location=${4/#$jMIN/$jMINX} p_direction=${5/#$jMIN/$jMINX}
     local -i l_layerInterface=0 l_healthInterface=0 l_location=0 l_direction=0 l_featuredAnimationInterfaceFactoryInterfaceFactory=0 l_healthBarAnimationInterfaceFactory=0
     (( l_layerInterface = p_layerInterface ))
@@ -66,11 +66,11 @@ HealthBarFactory__m_getInstance_4__pOOII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( HealthBar__new_4(l_layerInterface, l_healthInterface, jm_getInstanceByLocation_2__hOI(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction) )); return
+        (( HealthBar__new_4(l_layerInterface, l_healthInterface, jm_getInstanceByLocation_2__hOI__xAllBinaryLayer_int(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction) )); return
     else
         (( HealthBar__new_4(l_layerInterface, l_healthInterface, HealthBarTwodAnimation__new_2(l_layerInterface, l_location), l_direction) )); return
     fi
     (( 0 )); return
 }
-functions -M HealthBarFactory__m_getInstance_4__pOOII 5 5
+functions -M HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int 5 5
 

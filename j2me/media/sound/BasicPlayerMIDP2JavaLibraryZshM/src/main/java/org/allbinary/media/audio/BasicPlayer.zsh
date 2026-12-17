@@ -103,30 +103,30 @@ BasicPlayer__m_close_0() {
     (( 0 )); return
 }
 functions -M BasicPlayer__m_close_0 1 1
-BasicPlayer__m_addPlayerListener_1__pO() {
+BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener() {
     local -i this=${1/#$jMIN/$jMINX} p_playerListener=${2/#$jMIN/$jMINX}
     local -i l_playerListener=0
     (( l_playerListener = p_playerListener ))
-    if (( jt(jnot(jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener))) )); then
-        (( jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener) ))
+    if (( jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener))) )); then
+        (( jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M BasicPlayer__m_addPlayerListener_1__pO 2 2
-BasicPlayer__m_removePlayerListener_1__pO() {
+functions -M BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener 2 2
+BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener() {
     local -i this=${1/#$jMIN/$jMINX} p_playerListener=${2/#$jMIN/$jMINX}
     local -i l_playerListener=0
     (( l_playerListener = p_playerListener ))
-    (( jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener) ))
+    (( jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicPlayer__m_removePlayerListener_1__pO 2 2
+functions -M BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener 2 2
 BasicPlayer__m_getState_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicPlayer__uget_stateP(this) )); return
@@ -159,14 +159,14 @@ BasicPlayer__m_getTimeBase_0() {
     (( 0 )); return
 }
 functions -M BasicPlayer__m_getTimeBase_0 1 1
-BasicPlayer__m_setTimeBase_1__pO() {
+BasicPlayer__m_setTimeBase_1__pO__xTimeBase() {
     local -i this=${1/#$jMIN/$jMINX} p_timeBase=${2/#$jMIN/$jMINX}
     local -i l_timeBase=0
     (( l_timeBase = p_timeBase ))
     (( BasicPlayer__uset_timeBase(this, l_timeBase) ))
     (( 0 )); return
 }
-functions -M BasicPlayer__m_setTimeBase_1__pO 2 2
+functions -M BasicPlayer__m_setTimeBase_1__pO__xTimeBase 2 2
 BasicPlayer__m_deallocate_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

@@ -77,7 +77,7 @@ DemoGameMidlet__m_getHighestLevel_0() {
 functions -M DemoGameMidlet__m_getHighestLevel_0 1 1
 DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(DemoGameMidlet__uget_commonStrings(this)), this, jgetf_CREATE(DemoGameMidlet__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(DemoGameMidlet__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(DemoGameMidlet__uget_commonStrings(this)), this, jgetf_CREATE(DemoGameMidlet__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,7 +85,7 @@ DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0() {
     (( 0 )); return
 }
 functions -M DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0 1 1
-DemoGameMidlet__m_createGameCanvasRunnable_1__pO() {
+DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameLayerManager=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
@@ -95,7 +95,7 @@ DemoGameMidlet__m_createGameCanvasRunnable_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M DemoGameMidlet__m_createGameCanvasRunnable_1__pO 2 2
+functions -M DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager 2 2
 DemoGameMidlet__m_createGameCanvasRunnableInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_createGameCanvasRunnable_1__hU(this, jm_createGameLayerManager_0(this)) )); return
@@ -115,7 +115,7 @@ functions -M DemoGameMidlet__m_postDemoSetup_0 1 1
 DemoGameMidlet__m_setDemo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_progressCanvas=0
-    (( jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_START(DemoGameMidlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_515e5c7ee06a6f66))) ))
+    (( jm_putF_3__hSOS__xString_0_String(DemoGameMidlet__uget_logUtil(this), jgetf_START(DemoGameMidlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_515e5c7ee06a6f66))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,7 +127,7 @@ DemoGameMidlet__m_setDemo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this)) ))
+    (( jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -138,7 +138,7 @@ DemoGameMidlet__m_createGame_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_CREATE_GAME=0 l_progressCanvas=0 l_hashtable=0
     (( l_CREATE_GAME = jr_str(jr_lit(jls_3924a2b22fd88d22)) ))
-    (( jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_START(DemoGameMidlet__uget_commonStrings(this)), this, l_CREATE_GAME) ))
+    (( jm_putF_3__hSOS__xString_0_String(DemoGameMidlet__uget_logUtil(this), jgetf_START(DemoGameMidlet__uget_commonStrings(this)), this, l_CREATE_GAME) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -158,11 +158,11 @@ DemoGameMidlet__m_createGame_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable)) ))
+    (( jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_END(DemoGameMidlet__uget_commonStrings(this)), this, l_CREATE_GAME) ))
+    (( jm_putF_3__hSOS__xString_0_String(DemoGameMidlet__uget_logUtil(this), jgetf_END(DemoGameMidlet__uget_commonStrings(this)), this, l_CREATE_GAME) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

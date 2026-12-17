@@ -51,7 +51,7 @@ VectorRotationAnimationInterfaceFactory__init_3() {
     fi
     (( VectorRotationAnimationInterfaceFactory__initFields(this) ))
     (( VectorRotationAnimationInterfaceFactory__uset_currentPoints(this, l_currentPoints) ))
-    (( jm_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,25 +79,25 @@ VectorRotationAnimationInterfaceFactory__m_getInstance_1__pI() {
     (( 0 )); return
 }
 functions -M VectorRotationAnimationInterfaceFactory__m_getInstance_1__pI 2 2
-VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO() {
+VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
     (( VectorRotationAnimationInterfaceFactory__uset_basicColor(this, l_basicColor) ))
     (( 0 )); return
 }
-functions -M VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO 2 2
+functions -M VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor 2 2
 VectorRotationAnimationInterfaceFactory__m_getBasicColorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( VectorRotationAnimationInterfaceFactory__uget_basicColor(this) )); return
     (( 0 )); return
 }
 functions -M VectorRotationAnimationInterfaceFactory__m_getBasicColorP_0 1 1
-VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO() {
+VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_scaleProperties=${2/#$jMIN/$jMINX}
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
     (( 0 )); return
 }
-functions -M VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO 2 2
+functions -M VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties 2 2
 

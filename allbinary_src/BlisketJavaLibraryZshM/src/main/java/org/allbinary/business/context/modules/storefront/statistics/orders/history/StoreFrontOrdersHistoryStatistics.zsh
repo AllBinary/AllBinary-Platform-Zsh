@@ -60,7 +60,7 @@ StoreFrontOrdersHistoryStatistics__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_orderHistoryInterfaceVector = jm_getStoreOrders_1__hO(l_orderHistoryEntityInterface, l_storeFrontInterface) ))
+    (( l_orderHistoryInterfaceVector = jm_getStoreOrders_1__hO__xStoreFrontInterface(l_orderHistoryEntityInterface, l_storeFrontInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

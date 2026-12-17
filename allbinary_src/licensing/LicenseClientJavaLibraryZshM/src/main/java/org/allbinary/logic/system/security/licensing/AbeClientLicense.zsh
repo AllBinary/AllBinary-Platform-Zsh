@@ -33,7 +33,7 @@ AbeClientLicense__initFields() {
 functions -M AbeClientLicense__initFields 1 1
 AbeClientLicense__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_abeClientInformationData=0 l_keyValue=0 l_vector=0 l_size=0 l_index=0 jfirst_N69126=0 l_stringUtil=0 l_licenseTypeString=0
+    local -i l_hashtable=0 l_abeClientInformationData=0 l_keyValue=0 l_vector=0 l_size=0 l_index=0 jfirst_N69169=0 l_stringUtil=0 l_licenseTypeString=0
     (( l_hashtable = p_hashtable ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -54,7 +54,7 @@ AbeClientLicense__init_1() {
     fi
     if (( jt(jb((l_keyValue != 0))) )); then
         if (( jt(jb(jisa(jclass(l_keyValue), jcid_String))) )); then
-            (( jm_put_2__hSO(AbeClientLicense__uget_hashtable(this), jgetf_KEY(l_abeClientInformationData), l_keyValue) ))
+            (( jm_put_2__hSO__xString_Any(AbeClientLicense__uget_hashtable(this), jgetf_KEY(l_abeClientInformationData), l_keyValue) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -77,12 +77,12 @@ AbeClientLicense__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69126 = 1 ))
+    (( jfirst_N69169 = 1 ))
     while true; do
-        if (( (!jfirst_N69126) )); then
+        if (( (!jfirst_N69169) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69126 = 0 ))
+        (( jfirst_N69169 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -98,11 +98,11 @@ AbeClientLicense__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSpecial_1__hS(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_SPECIAL(l_abeClientInformationData)))) ))
+    (( jm_setSpecial_1__hS(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_SPECIAL(l_abeClientInformationData)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_licenseTypeString = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData))) ))
+    (( l_licenseTypeString = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -184,7 +184,7 @@ AbeClientLicense__m_isValid_0() {
 functions -M AbeClientLicense__m_isValid_0 1 1
 AbeClientLicense__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_BREAK=0 l_serverVector=0 l_size=0 l_index=0 jfirst_N70742=0 l_nextServerString=0
+    local -i l_stringBuffer=0 l_BREAK=0 l_serverVector=0 l_size=0 l_index=0 jfirst_N70785=0 l_nextServerString=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -235,12 +235,12 @@ AbeClientLicense__m_toString_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70742 = 1 ))
+    (( jfirst_N70785 = 1 ))
     while true; do
-        if (( (!jfirst_N70742) )); then
+        if (( (!jfirst_N70785) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70742 = 0 ))
+        (( jfirst_N70785 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

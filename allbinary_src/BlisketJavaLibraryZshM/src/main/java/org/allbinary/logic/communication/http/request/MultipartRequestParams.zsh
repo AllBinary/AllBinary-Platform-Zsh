@@ -48,7 +48,7 @@ MultipartRequestParams__init_1() {
         (( 0 )); return
     fi
     (( MultipartRequestParams__initFields(this) ))
-    (( jm_processMultipartRequest_1__hO(this, l_request) ))
+    (( jm_processMultipartRequest_1__hO__xHttpServletRequest(this, l_request) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,7 +76,7 @@ MultipartRequestParams__init_b_1() {
         (( 0 )); return
     fi
     (( MultipartRequestParams__initFields(this) ))
-    (( jm_processMultipartRequest_1__hO(this, jm_getRequest_0(l_pageContext)) ))
+    (( jm_processMultipartRequest_1__hO__xHttpServletRequest(this, jm_getRequest_0(l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,22 +101,22 @@ MultipartRequestParams__m_setSpecial_0() {
     (( 0 )); return
 }
 functions -M MultipartRequestParams__m_setSpecial_0 1 1
-MultipartRequestParams__m_processMultipartRequest_1__pO() {
+MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_request=${2/#$jMIN/$jMINX}
-    local -i l_request=0 l_specialRequest=0 l_multipartRequestList=0 l_fileItemArray=0 l_size=0 l_index=0 jfirst_N79135=0 l_fileItem=0 l_name=0 l_e=0
+    local -i l_request=0 l_specialRequest=0 l_multipartRequestList=0 l_fileItemArray=0 l_size=0 l_index=0 jfirst_N79245=0 l_fileItem=0 l_name=0 l_e=0
     (( l_request = p_request ))
     while true; do
         (( l_specialRequest = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_multipartRequestList = jm_getFileItemStreamList_1__hO(AbFileUploadFactory__s_getInstance_0(), l_request) ))
+        (( l_multipartRequestList = jm_getFileItemStreamList_1__hO__xHttpServletRequest(AbFileUploadFactory__s_getInstance_0(), l_request) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_multipartRequestList != 0))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_233c6d5d5e885c7e)), jr_strOfLong(jm_size_0(l_multipartRequestList))), this, jr_str(jr_lit(jls_20f8f4fb70115af7))) ))
+                (( jm_putF_3__hSOS__xString_0_String(MultipartRequestParams__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_233c6d5d5e885c7e)), jr_strOfLong(jm_size_0(l_multipartRequestList))), this, jr_str(jr_lit(jls_20f8f4fb70115af7))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -127,12 +127,12 @@ MultipartRequestParams__m_processMultipartRequest_1__pO() {
             fi
             (( l_size = jr_alen(l_fileItemArray) ))
             (( l_index = 0 ))
-            (( jfirst_N79135 = 1 ))
+            (( jfirst_N79245 = 1 ))
             while true; do
-                if (( (!jfirst_N79135) )); then
+                if (( (!jfirst_N79245) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N79135 = 0 ))
+                (( jfirst_N79245 = 0 ))
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
@@ -145,12 +145,12 @@ MultipartRequestParams__m_processMultipartRequest_1__pO() {
                     break
                 fi
                 if (( jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_name)) )); then
-                    (( jm_put_2__hUS(l_specialRequest, jm_getFieldName_0(l_fileItem), jm_getString_0(l_fileItem)) ))
+                    (( jm_put_2__hUS__x0_String(l_specialRequest, jm_getFieldName_0(l_fileItem), jm_getString_0(l_fileItem)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 else
-                    (( jm_put_2__hUO(l_specialRequest, jm_getFieldName_0(l_fileItem), l_fileItem) ))
+                    (( jm_put_2__hUO__x0_FileItem(l_specialRequest, jm_getFieldName_0(l_fileItem), l_fileItem) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -160,7 +160,7 @@ MultipartRequestParams__m_processMultipartRequest_1__pO() {
                 break
             fi
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_d5cb165a09d2ac45)), jm_toString_0(l_specialRequest)), this, jr_str(jr_lit(jls_20f8f4fb70115af7))) ))
+                (( jm_putF_3__hSOS__xString_0_String(MultipartRequestParams__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_d5cb165a09d2ac45)), jm_toString_0(l_specialRequest)), this, jr_str(jr_lit(jls_20f8f4fb70115af7))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -169,7 +169,7 @@ MultipartRequestParams__m_processMultipartRequest_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setMap_1__hO(this, l_specialRequest) ))
+            (( jm_setMap_1__hO__xHashMap(this, l_specialRequest) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -180,7 +180,7 @@ MultipartRequestParams__m_processMultipartRequest_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_str(jr_lit(jls_1bc2957c63d5431c)), this, jr_str(jr_lit(jls_20f8f4fb70115af7))) ))
+            (( jm_putF_3__hSOS__xString_0_String(MultipartRequestParams__uget_logUtil(this), jr_str(jr_lit(jls_1bc2957c63d5431c)), this, jr_str(jr_lit(jls_20f8f4fb70115af7))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -193,7 +193,7 @@ MultipartRequestParams__m_processMultipartRequest_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUESTERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_str(jr_lit(jls_2d9492ed9136b77c)), this, jr_str(jr_lit(jls_20f8f4fb70115af7))) ))
+            (( jm_putF_3__hSOS__xString_0_String(MultipartRequestParams__uget_logUtil(this), jr_str(jr_lit(jls_2d9492ed9136b77c)), this, jr_str(jr_lit(jls_20f8f4fb70115af7))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -208,7 +208,7 @@ MultipartRequestParams__m_processMultipartRequest_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M MultipartRequestParams__m_processMultipartRequest_1__pO 2 2
+functions -M MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest 2 2
 MultipartRequestParams__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(MultipartRequestParams__uget_special(this)) )); then

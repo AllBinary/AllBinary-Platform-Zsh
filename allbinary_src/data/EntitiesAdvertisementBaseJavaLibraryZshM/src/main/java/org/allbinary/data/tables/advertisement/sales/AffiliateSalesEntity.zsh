@@ -74,7 +74,7 @@ AffiliateSalesEntity__m_delete_1__pS() {
             break
         fi
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS(AffiliateSalesEntity__uget_logUtil(this), jgetf_SUCCESS(AffiliateSalesEntity__uget_commonStrings(this)), this, jgetf_delete(AffiliateSalesEntity__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(AffiliateSalesEntity__uget_logUtil(this), jgetf_SUCCESS(AffiliateSalesEntity__uget_commonStrings(this)), this, jgetf_delete(AffiliateSalesEntity__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -85,7 +85,7 @@ AffiliateSalesEntity__m_delete_1__pS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AffiliateSalesEntity__uget_logUtil(this), jgetf_FAILURE(AffiliateSalesEntity__uget_commonStrings(this)), this, jgetf_delete(AffiliateSalesEntity__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AffiliateSalesEntity__uget_logUtil(this), jgetf_FAILURE(AffiliateSalesEntity__uget_commonStrings(this)), this, jgetf_delete(AffiliateSalesEntity__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -139,34 +139,34 @@ AffiliateSalesEntity__m_createTable_0() {
     (( 0 )); return
 }
 functions -M AffiliateSalesEntity__m_createTable_0 1 1
-AffiliateSalesEntity__m_update_1__pO() {
+AffiliateSalesEntity__m_update_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_updatedValues=${2/#$jMIN/$jMINX}
     local -i l_updatedValues=0
     (( l_updatedValues = p_updatedValues ))
-    (( AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_ID(EntryData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_ID(EntryData__s_getInstance_0())), l_updatedValues) ))
+    (( AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_ID(EntryData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_ID(EntryData__s_getInstance_0())), l_updatedValues) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AffiliateSalesEntity__m_update_1__pO 2 2
+functions -M AffiliateSalesEntity__m_update_1__pO__xHashMap 2 2
 AffiliateSalesEntity__m_dropTable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AbSqlBean__m_dropTable_0(this) )); return
     (( 0 )); return
 }
 functions -M AffiliateSalesEntity__m_dropTable_0 1 1
-AffiliateSalesEntity__m_insert_1__pO() {
+AffiliateSalesEntity__m_insert_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_values=${2/#$jMIN/$jMINX}
     local -i l_values=0
     (( l_values = p_values ))
-    (( AbSqlBean__m_insert_1__hO(this, l_values) ))
+    (( AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M AffiliateSalesEntity__m_insert_1__pO 2 2
+functions -M AffiliateSalesEntity__m_insert_1__pO__xBasicArrayList 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_52fd43f37166d0b6=(97 102 102 105 108 105 97 116 101)
 

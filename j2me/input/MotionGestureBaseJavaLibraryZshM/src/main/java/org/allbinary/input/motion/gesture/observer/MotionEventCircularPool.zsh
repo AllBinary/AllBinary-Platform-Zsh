@@ -57,7 +57,7 @@ MotionEventCircularPool__init_1() {
         (( 0 )); return
     fi
     (( MotionEventCircularPool__initFields(this) ))
-    (( jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id)) ))
+    (( jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,12 +76,12 @@ MotionEventCircularPool__new_1() {
     (( this )); return
 }
 functions -M MotionEventCircularPool__new_1 1 1
-MotionEventCircularPool__m_getInstance_1__pO() {
+MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGestureInput=${2/#$jMIN/$jMINX}
     local -i l_motionGestureInput=0
     (( l_motionGestureInput = p_motionGestureInput ))
     (( jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this), ji((jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this)))) )); return
     (( 0 )); return
 }
-functions -M MotionEventCircularPool__m_getInstance_1__pO 2 2
+functions -M MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput 2 2
 

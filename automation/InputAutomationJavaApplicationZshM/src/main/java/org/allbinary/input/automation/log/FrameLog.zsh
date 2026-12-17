@@ -117,7 +117,7 @@ FrameLog__m_addInfo_1__pS() {
     (( 0 )); return
 }
 functions -M FrameLog__m_addInfo_1__pS 2 2
-FrameLog__m_addActions_1__pO() {
+FrameLog__m_addActions_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_vectorOfStrings=${2/#$jMIN/$jMINX}
     local -i l_vectorOfStrings=0 l_size=0 l_index=0 jfirst_N67990=0
     (( l_vectorOfStrings = p_vectorOfStrings ))
@@ -135,7 +135,7 @@ FrameLog__m_addActions_1__pO() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_addAction_1__hO(this, jm_get_1__hI(l_vectorOfStrings, l_index)) ))
+        (( jm_addAction_1__hO__xString(this, jm_get_1__hI(l_vectorOfStrings, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -145,7 +145,7 @@ FrameLog__m_addActions_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M FrameLog__m_addActions_1__pO 2 2
+functions -M FrameLog__m_addActions_1__pO__xBasicArrayList 2 2
 FrameLog__m_addAction_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_action=${2/#$jMIN/$jMINX}
     local -i l_action=0

@@ -128,7 +128,7 @@ TransformInfoDomNodeView__new_b_1() {
     (( this )); return
 }
 functions -M TransformInfoDomNodeView__new_b_1 1 1
-TransformInfoDomNodeView__m_toXmlNode_1__pO() {
+TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_transformInfoData=0 l_subViewNode=0 l_viewNameAttr=0 l_componentNodeAttributes=0 l_mappedNameAttr=0
     (( l_document = p_document ))
@@ -152,7 +152,7 @@ TransformInfoDomNodeView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setNamedItem_1__hO(l_componentNodeAttributes, l_viewNameAttr) ))
+    (( jm_setNamedItem_1__hO__xAttr(l_componentNodeAttributes, l_viewNameAttr) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -165,7 +165,7 @@ TransformInfoDomNodeView__m_toXmlNode_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setNamedItem_1__hO(l_componentNodeAttributes, l_mappedNameAttr) ))
+        (( jm_setNamedItem_1__hO__xAttr(l_componentNodeAttributes, l_mappedNameAttr) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -173,5 +173,5 @@ TransformInfoDomNodeView__m_toXmlNode_1__pO() {
     (( l_subViewNode )); return
     (( 0 )); return
 }
-functions -M TransformInfoDomNodeView__m_toXmlNode_1__pO 2 2
+functions -M TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument 2 2
 

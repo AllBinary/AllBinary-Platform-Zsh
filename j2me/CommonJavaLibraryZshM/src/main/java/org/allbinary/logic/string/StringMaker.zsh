@@ -54,7 +54,7 @@ StringMaker__m_append_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getChars_4__hIIAI(l_string, 0, l_stringLength, StringMaker__uget_charArray(this), StringMaker__uget_currentLength(this)) ))
+    (( jm_getChars_4__hIIAI__xint_int_0_int(l_string, 0, l_stringLength, StringMaker__uget_charArray(this), StringMaker__uget_currentLength(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,7 +79,7 @@ StringMaker__m_appendchar_1__pC() {
     (( 0 )); return
 }
 functions -M StringMaker__m_appendchar_1__pC 2 2
-StringMaker__m_appendCharArray_3__pAII() {
+StringMaker__m_appendCharArray_3__pAII__xcharA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_charArray=${2/#$jMIN/$jMINX} p_start=${3/#$jMIN/$jMINX} p_end=${4/#$jMIN/$jMINX}
     local -i l_charArray=0 l_start=0 l_end=0 l_index=0 jfirst_N67312=0
     (( l_charArray = p_charArray ))
@@ -110,7 +110,7 @@ StringMaker__m_appendCharArray_3__pAII() {
     (( this )); return
     (( 0 )); return
 }
-functions -M StringMaker__m_appendCharArray_3__pAII 4 4
+functions -M StringMaker__m_appendCharArray_3__pAII__xcharA_int_int 4 4
 StringMaker__m_appendbyte_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_b=${2/#$jMIN/$jMINX}
     local -i l_b=0

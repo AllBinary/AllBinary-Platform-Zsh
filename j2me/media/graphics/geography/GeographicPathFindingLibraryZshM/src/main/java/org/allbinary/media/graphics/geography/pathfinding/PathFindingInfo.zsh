@@ -96,36 +96,36 @@ PathFindingInfo__m_getPathFinder_0() {
     (( 0 )); return
 }
 functions -M PathFindingInfo__m_getPathFinder_0 1 1
-PathFindingInfo__m_addStartPathFindingNode_1__pO() {
+PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode() {
     local -i this=${1/#$jMIN/$jMINX} p_startPathFindingNode=${2/#$jMIN/$jMINX}
     local -i l_startPathFindingNode=0
     (( l_startPathFindingNode = p_startPathFindingNode ))
-    (( jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode) ))
+    (( jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PathFindingInfo__m_addStartPathFindingNode_1__pO 2 2
-PathFindingInfo__m_addEndPathFindingNode_1__pO() {
+functions -M PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode 2 2
+PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode() {
     local -i this=${1/#$jMIN/$jMINX} p_endPathFindingNode=${2/#$jMIN/$jMINX}
     local -i l_endPathFindingNode=0
     (( l_endPathFindingNode = p_endPathFindingNode ))
-    (( jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode) ))
+    (( jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PathFindingInfo__m_addEndPathFindingNode_1__pO 2 2
-PathFindingInfo__m_setPathFinder_1__pO() {
+functions -M PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode 2 2
+PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFinder=${2/#$jMIN/$jMINX}
     local -i l_pathFinder=0
     (( l_pathFinder = p_pathFinder ))
     (( PathFindingInfo__uset_pathFinder(this, l_pathFinder) ))
     (( 0 )); return
 }
-functions -M PathFindingInfo__m_setPathFinder_1__pO 2 2
+functions -M PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase 2 2
 PathFindingInfo__m_getPathFindingNodeCostInfoFactoryInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PathFindingInfo__uget_pathFindingNodeCostInfoFactoryInterface(this) )); return

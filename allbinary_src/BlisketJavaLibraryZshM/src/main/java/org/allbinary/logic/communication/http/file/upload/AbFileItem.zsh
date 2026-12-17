@@ -126,7 +126,7 @@ AbFileItem__m_getString_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(AbFileItem__uget_logUtil(this), jgetf_EXCEPTION(AbFileItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_370646b7eab26467)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbFileItem__uget_logUtil(this), jgetf_EXCEPTION(AbFileItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_370646b7eab26467)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -139,7 +139,7 @@ AbFileItem__m_getString_0() {
     (( 0 )); return
 }
 functions -M AbFileItem__m_getString_0 1 1
-AbFileItem__m_write_1__pO() {
+AbFileItem__m_write_1__pO__xFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0
     (( l_file = p_file ))
@@ -149,8 +149,8 @@ AbFileItem__m_write_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AbFileItem__m_write_1__pO 2 2
-AbFileItem__m_write_1__pO() {
+functions -M AbFileItem__m_write_1__pO__xFile 2 2
+AbFileItem__m_write_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0
     (( l_file = p_file ))
@@ -160,7 +160,7 @@ AbFileItem__m_write_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AbFileItem__m_write_1__pO 2 2
+functions -M AbFileItem__m_write_1__pO__xAbFile 2 2
 AbFileItem__m_delete_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ForcedLogUtil__s_log_2__hSS(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this)), jr_str(jr_lit(jls_ca18c6b7ff7e0bf2))) ))
@@ -219,7 +219,7 @@ AbFileItem__m_getHeaders_0() {
     (( 0 )); return
 }
 functions -M AbFileItem__m_getHeaders_0 1 1
-AbFileItem__m_setHeaders_1__pO() {
+AbFileItem__m_setHeaders_1__pO__xFileItemHeaders() {
     local -i this=${1/#$jMIN/$jMINX} p_fih=${2/#$jMIN/$jMINX}
     local -i l_fih=0
     (( l_fih = p_fih ))
@@ -229,7 +229,7 @@ AbFileItem__m_setHeaders_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M AbFileItem__m_setHeaders_1__pO 2 2
+functions -M AbFileItem__m_setHeaders_1__pO__xFileItemHeaders 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_370646b7eab26467=(103 101 116 83 116 114 105 110 103)
 typeset -ga jls_ca18c6b7ff7e0bf2=(100 101 108 101 116 101 40 41)

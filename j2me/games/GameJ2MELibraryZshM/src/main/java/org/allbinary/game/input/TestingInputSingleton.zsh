@@ -89,7 +89,7 @@ TestingInputSingleton__m_initInputProcessors_0() {
     (( 0 )); return
 }
 functions -M TestingInputSingleton__m_initInputProcessors_0 1 1
-TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO() {
+TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_aTestInputInterface=${2/#$jMIN/$jMINX}
     local -i l_aTestInputInterface=0 l_testInputInterface=0
     (( l_aTestInputInterface = p_aTestInputInterface ))
@@ -125,10 +125,10 @@ TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO 2 2
-TestingInputSingleton__m_processInputList_2__pOO() {
+functions -M TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface 2 2
+TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_list=${3/#$jMIN/$jMINX}
-    local -i l_allbinaryLayerManager=0 l_list=0 l_key=0 l_gameKeyEvent=0 l_size=0 l_index=0 jfirst_N79115=0
+    local -i l_allbinaryLayerManager=0 l_list=0 l_key=0 l_gameKeyEvent=0 l_size=0 l_index=0 jfirst_N79235=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_list = p_list ))
     (( l_key = 0 ))
@@ -138,12 +138,12 @@ TestingInputSingleton__m_processInputList_2__pOO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N79115 = 1 ))
+    (( jfirst_N79235 = 1 ))
     while true; do
-        if (( (!jfirst_N79115) )); then
+        if (( (!jfirst_N79235) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79115 = 0 ))
+        (( jfirst_N79235 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -155,7 +155,7 @@ TestingInputSingleton__m_processInputList_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_processEvent_2__hOU(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE()) ))
+        (( jm_processEvent_2__hOU__xAllBinaryLayerManager_0(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -165,12 +165,12 @@ TestingInputSingleton__m_processInputList_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M TestingInputSingleton__m_processInputList_2__pOO 3 3
-TestingInputSingleton__m_processInput_1__pO() {
+functions -M TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList 3 3
+TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
-    (( jm_processInputList_2__hOU(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this)) ))
+    (( jm_processInputList_2__hOU__xAllBinaryLayerManager_0(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -180,18 +180,18 @@ TestingInputSingleton__m_processInput_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M TestingInputSingleton__m_processInput_1__pO 2 2
-TestingInputSingleton__m_paint_1__pO() {
+functions -M TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager 2 2
+TestingInputSingleton__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TestingInputSingleton__m_paint_1__pO 2 2
+functions -M TestingInputSingleton__m_paint_1__pO__xGraphics 2 2
 TestingInputSingleton__m_implmentsGameInputInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 1 )); return
@@ -227,7 +227,7 @@ TestingInputSingleton_1__new_2() {
     (( this )); return
 }
 functions -M TestingInputSingleton_1__new_2 2 2
-TestingInputSingleton_1__m_processEvent_2__pOO() {
+TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_gameKeyEvent=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -238,7 +238,7 @@ TestingInputSingleton_1__m_processEvent_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M TestingInputSingleton_1__m_processEvent_2__pOO 3 3
+functions -M TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
 # jclass TestingInputSingleton_2 extends GameInputProcessor
 # jfield TestingInputSingleton_2 jouter c_testInputInterface
 # jouter TestingInputSingleton_2 TestingInputSingleton
@@ -268,7 +268,7 @@ TestingInputSingleton_2__new_2() {
     (( this )); return
 }
 functions -M TestingInputSingleton_2__new_2 2 2
-TestingInputSingleton_2__m_processEvent_2__pOO() {
+TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_gameKeyEvent=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -279,7 +279,7 @@ TestingInputSingleton_2__m_processEvent_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M TestingInputSingleton_2__m_processEvent_2__pOO 3 3
+functions -M TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
 # jclass TestingInputSingleton_3 extends GameInputProcessor
 # jfield TestingInputSingleton_3 jouter c_testInputInterface
 # jouter TestingInputSingleton_3 TestingInputSingleton
@@ -309,7 +309,7 @@ TestingInputSingleton_3__new_2() {
     (( this )); return
 }
 functions -M TestingInputSingleton_3__new_2 2 2
-TestingInputSingleton_3__m_processEvent_2__pOO() {
+TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_gameKeyEvent=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -320,7 +320,7 @@ TestingInputSingleton_3__m_processEvent_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M TestingInputSingleton_3__m_processEvent_2__pOO 3 3
+functions -M TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
 # jclass TestingInputSingleton_4 extends GameInputProcessor
 # jfield TestingInputSingleton_4 jouter c_testInputInterface
 # jouter TestingInputSingleton_4 TestingInputSingleton
@@ -350,7 +350,7 @@ TestingInputSingleton_4__new_2() {
     (( this )); return
 }
 functions -M TestingInputSingleton_4__new_2 2 2
-TestingInputSingleton_4__m_processEvent_2__pOO() {
+TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_gameKeyEvent=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -361,7 +361,7 @@ TestingInputSingleton_4__m_processEvent_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M TestingInputSingleton_4__m_processEvent_2__pOO 3 3
+functions -M TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
 # jclass TestingInputSingleton_5 extends GameInputProcessor
 # jfield TestingInputSingleton_5 jouter c_testInputInterface
 # jouter TestingInputSingleton_5 TestingInputSingleton
@@ -391,7 +391,7 @@ TestingInputSingleton_5__new_2() {
     (( this )); return
 }
 functions -M TestingInputSingleton_5__new_2 2 2
-TestingInputSingleton_5__m_processEvent_2__pOO() {
+TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_gameKeyEvent=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -402,7 +402,7 @@ TestingInputSingleton_5__m_processEvent_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M TestingInputSingleton_5__m_processEvent_2__pOO 3 3
+functions -M TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
 # jclass TestingInputSingleton_6 extends GameInputProcessor
 # jfield TestingInputSingleton_6 jouter c_testInputInterface
 # jouter TestingInputSingleton_6 TestingInputSingleton
@@ -432,7 +432,7 @@ TestingInputSingleton_6__new_2() {
     (( this )); return
 }
 functions -M TestingInputSingleton_6__new_2 2 2
-TestingInputSingleton_6__m_processEvent_2__pOO() {
+TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_gameKeyEvent=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -443,5 +443,5 @@ TestingInputSingleton_6__m_processEvent_2__pOO() {
     fi
     (( 0 )); return
 }
-functions -M TestingInputSingleton_6__m_processEvent_2__pOO 3 3
+functions -M TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
 

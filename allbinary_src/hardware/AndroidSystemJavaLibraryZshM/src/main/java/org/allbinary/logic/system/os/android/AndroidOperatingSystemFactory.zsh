@@ -121,7 +121,7 @@ AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU(AndroidOperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_9a20e9e785fcedb9)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AndroidOperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_9a20e9e785fcedb9)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

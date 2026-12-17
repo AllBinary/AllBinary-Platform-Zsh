@@ -88,11 +88,11 @@ VectorAnimation__init_3() {
         (( 0 )); return
     fi
     (( VectorAnimation__initFields(this) ))
-    (( jm_setPoints_1__hA(this, l_currentPoints) ))
+    (( jm_setPoints_1__hA__xintAAA(this, l_currentPoints) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -111,7 +111,7 @@ VectorAnimation__new_3() {
     (( this )); return
 }
 functions -M VectorAnimation__new_3 3 3
-VectorAnimation__m_setBasicColorP_1__pO() {
+VectorAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0 l_changed=0
     (( l_basicColor = p_basicColor ))
@@ -119,7 +119,7 @@ VectorAnimation__m_setBasicColorP_1__pO() {
     if (( jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))))))) )); then
         (( l_changed = 1 ))
     fi
-    (( IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -131,8 +131,8 @@ VectorAnimation__m_setBasicColorP_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M VectorAnimation__m_setBasicColorP_1__pO 2 2
-VectorAnimation__m_changeBasicColor_1__pO() {
+functions -M VectorAnimation__m_setBasicColorP_1__pO__xBasicColor 2 2
+VectorAnimation__m_changeBasicColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0 l_changed=0
     (( l_basicColor = p_basicColor ))
@@ -140,7 +140,7 @@ VectorAnimation__m_changeBasicColor_1__pO() {
     if (( jt(jb((jt(jb((jm_getChangeBasicColor_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor))))))) )); then
         (( l_changed = 1 ))
     fi
-    (( IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor) ))
+    (( IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -152,7 +152,7 @@ VectorAnimation__m_changeBasicColor_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M VectorAnimation__m_changeBasicColor_1__pO 2 2
+functions -M VectorAnimation__m_changeBasicColor_1__pO__xBasicColor 2 2
 VectorAnimation__m_setAlpha_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_alpha=${2/#$jMIN/$jMINX}
     local -i l_alpha=0 l_changed=0
@@ -207,13 +207,13 @@ VectorAnimation__m_getSize_0() {
     (( 0 )); return
 }
 functions -M VectorAnimation__m_getSize_0 1 1
-VectorAnimation__m_setSequence_1__pA() {
+VectorAnimation__m_setSequence_1__pA__xintA() {
     local -i this=${1/#$jMIN/$jMINX} p_sequence=${2/#$jMIN/$jMINX}
     local -i l_sequence=0
     (( l_sequence = p_sequence ))
     (( 0 )); return
 }
-functions -M VectorAnimation__m_setSequence_1__pA 2 2
+functions -M VectorAnimation__m_setSequence_1__pA__xintA 2 2
 VectorAnimation__m_getSequence_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PrimitiveIntUtil__s_getArrayInstance_0() )); return
@@ -238,7 +238,7 @@ VectorAnimation__m_previousFrame_0() {
     (( 0 )); return
 }
 functions -M VectorAnimation__m_previousFrame_0 1 1
-VectorAnimation__m_paintVectors_3__pOII() {
+VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0 l_nextPointX=0 l_nextPointY=0 l_nextPoint=0 l_point=0 l_currentPointsFrame=0 l_size=0 l_index=0 l_e=0
     (( l_graphics = p_graphics ))
@@ -289,7 +289,7 @@ VectorAnimation__m_paintVectors_3__pOII() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(VectorAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorAnimation__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1364e55f4f22e7a5)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(VectorAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorAnimation__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1364e55f4f22e7a5)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -299,24 +299,24 @@ VectorAnimation__m_paintVectors_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M VectorAnimation__m_paintVectors_3__pOII 4 4
-VectorAnimation__m_paintXY_3__pOII() {
+functions -M VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int 4 4
+VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setBasicColorP_2__hOU(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this)) ))
+    (( jm_setBasicColorP_2__hOU__xGraphics_0(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y) ))
+    (( jm_paintVectors_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M VectorAnimation__m_paintXY_3__pOII 4 4
+functions -M VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 VectorAnimation__m_getFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_getIndex_0(VectorAnimation__uget_circularIndexUtil(this)) )); return
@@ -342,7 +342,7 @@ VectorAnimation__m_getPoints_1__pI() {
     (( 0 )); return
 }
 functions -M VectorAnimation__m_getPoints_1__pI 2 2
-VectorAnimation__m_setPoints_1__pA() {
+VectorAnimation__m_setPoints_1__pA__xintAAA() {
     local -i this=${1/#$jMIN/$jMINX} p_currentPoints=${2/#$jMIN/$jMINX}
     local -i l_currentPoints=0
     (( l_currentPoints = p_currentPoints ))
@@ -353,7 +353,7 @@ VectorAnimation__m_setPoints_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M VectorAnimation__m_setPoints_1__pA 2 2
+functions -M VectorAnimation__m_setPoints_1__pA__xintAAA 2 2
 VectorAnimation__m_getBasicColorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( IndexedAnimation__m_getBasicColorP_0(this) )); return

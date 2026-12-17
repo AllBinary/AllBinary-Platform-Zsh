@@ -78,22 +78,22 @@ PathAnimation__new_2() {
     (( this )); return
 }
 functions -M PathAnimation__new_2 2 2
-PathAnimation__m_setAllBinaryGameLayerManager_1__pO() {
+PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameLayerManager=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
     (( PathAnimation__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager) ))
     (( 0 )); return
 }
-functions -M PathAnimation__m_setAllBinaryGameLayerManager_1__pO 2 2
+functions -M PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2 2
 PathAnimation__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
 }
 functions -M PathAnimation__m_nextFrame_0 1 1
-PathAnimation__m_paintXY_3__pOII() {
+PathAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_waypointBehaviorBase=0 l_geographicMapCellHistory=0 l_list=0 l_size=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_tiledLayer=0 l_geographicMapCellPosition=0 l_nextPoint=0 l_point=0 l_start=0 l_index=0 jfirst_N76923=0 l_e=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_waypointBehaviorBase=0 l_geographicMapCellHistory=0 l_list=0 l_size=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_tiledLayer=0 l_geographicMapCellPosition=0 l_nextPoint=0 l_point=0 l_start=0 l_index=0 jfirst_N76938=0 l_e=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -130,12 +130,12 @@ PathAnimation__m_paintXY_3__pOII() {
                 (( l_point = 0 ))
                 (( l_start = ji((l_size - 2)) ))
                 (( l_index = 0 ))
-                (( jfirst_N76923 = 1 ))
+                (( jfirst_N76938 = 1 ))
                 while true; do
-                    if (( (!jfirst_N76923) )); then
+                    if (( (!jfirst_N76938) )); then
                         (( l_index = ji((l_index + 1)) ))
                     fi
-                    (( jfirst_N76923 = 0 ))
+                    (( jfirst_N76938 = 0 ))
                     if (( (!jt(jb((l_index < ji((l_size - 1)))))) )); then
                         break
                     fi
@@ -144,16 +144,16 @@ PathAnimation__m_paintXY_3__pOII() {
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        (( jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
+                        (( jm_setBasicColorP3_3__hOUI__xGraphics_0_int(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
-                    elif (( jt(jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition)) )); then
+                    elif (( jt(jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition)) )); then
                         (( jm_setBasicColorP_1__hO(this, PathAnimation__uget_endColor(this)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        (( jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
+                        (( jm_setBasicColorP3_3__hOUI__xGraphics_0_int(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
@@ -162,7 +162,7 @@ PathAnimation__m_paintXY_3__pOII() {
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        (( jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
+                        (( jm_setBasicColorP3_3__hOUI__xGraphics_0_int(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
@@ -183,7 +183,7 @@ PathAnimation__m_paintXY_3__pOII() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer) ))
+                    (( jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -198,7 +198,7 @@ PathAnimation__m_paintXY_3__pOII() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_putF_3__hSOS(PathAnimation__uget_logUtil(this), jr_str(jr_lit(jls_65ac08f5f878e644)), this, jgetf_PAINT(CanvasStrings__s_getInstance_0())) ))
+        (( jm_putF_3__hSOS__xString_0_String(PathAnimation__uget_logUtil(this), jr_str(jr_lit(jls_65ac08f5f878e644)), this, jgetf_PAINT(CanvasStrings__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -208,7 +208,7 @@ PathAnimation__m_paintXY_3__pOII() {
     fi
     (( 0 )); return
 }
-functions -M PathAnimation__m_paintXY_3__pOII 4 4
+functions -M PathAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_65ac08f5f878e644=(67 108 101 97 114 101 100 32 84 97 114 103 101 116)
 

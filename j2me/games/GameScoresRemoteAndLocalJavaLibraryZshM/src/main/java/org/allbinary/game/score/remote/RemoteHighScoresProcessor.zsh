@@ -64,13 +64,13 @@ RemoteHighScoresProcessor__new_0() {
     (( this )); return
 }
 functions -M RemoteHighScoresProcessor__new_0 0 0
-RemoteHighScoresProcessor__m_process_3__pOOO() {
+RemoteHighScoresProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_GameInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_remoteHighScores=${2/#$jMIN/$jMINX} p_abeClientInformation=${3/#$jMIN/$jMINX} p_gameInfo=${4/#$jMIN/$jMINX}
     local -i l_remoteHighScores=0 l_abeClientInformation=0 l_gameInfo=0 l_gameInfoData=0 l_hashtable=0 l_displayInfoSingleton=0 l_resultHashtable=0
     (( l_remoteHighScores = p_remoteHighScores ))
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_gameInfo = p_gameInfo ))
-    (( jm_putF_3__hSOS(RemoteHighScoresProcessor__uget_logUtil(this), jr_str(jr_lit(jls_830ce39b01dc554c)), this, jgetf_PROCESS(RemoteHighScoresProcessor__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_0_String(RemoteHighScoresProcessor__uget_logUtil(this), jr_str(jr_lit(jls_830ce39b01dc554c)), this, jgetf_PROCESS(RemoteHighScoresProcessor__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -82,7 +82,7 @@ RemoteHighScoresProcessor__m_process_3__pOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putAll_2__hUO(HashtableUtil__s_getInstance_0(), jm_toHashtable_0(l_gameInfo), l_hashtable) ))
+    (( jm_putAll_2__hUO__x0_ABHashtable(HashtableUtil__s_getInstance_0(), jm_toHashtable_0(l_gameInfo), l_hashtable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -98,7 +98,7 @@ RemoteHighScoresProcessor__m_process_3__pOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hUS(l_hashtable, jgetf_ORIENTATION(l_displayInfoSingleton), jm_toStringb_1__hZ(BooleanFactory__s_getInstance_0(), jm_isPortrait_0(l_displayInfoSingleton))) ))
+    (( jm_put_2__hUS__x0_String(l_hashtable, jgetf_ORIENTATION(l_displayInfoSingleton), jm_toStringb_1__hZ(BooleanFactory__s_getInstance_0(), jm_isPortrait_0(l_displayInfoSingleton))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -107,18 +107,18 @@ RemoteHighScoresProcessor__m_process_3__pOOO() {
         (( 0 )); return
     fi
     if (( jt(XmlRpcAbeClient__sget_isOnline()) )); then
-        (( l_resultHashtable = jm_get_2__hOO(XmlRpcRemoteHighScoresClient__new_3(l_abeClientInformation, jr_str(jr_lit(jls_f8b0040c0594cb95)), jr_str(jr_lit(jls_4e829c1ddf92c565))), l_hashtable, RemoteHighScoresProcessor__uget_noCrypt(this)) ))
+        (( l_resultHashtable = jm_get_2__hOO__xABHashtable_0(XmlRpcRemoteHighScoresClient__new_3(l_abeClientInformation, jr_str(jr_lit(jls_f8b0040c0594cb95)), jr_str(jr_lit(jls_4e829c1ddf92c565))), l_hashtable, RemoteHighScoresProcessor__uget_noCrypt(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_update_1__hO(l_remoteHighScores, l_resultHashtable) ))
+        (( jm_update_1__hO__xABHashtable(l_remoteHighScores, l_resultHashtable) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M RemoteHighScoresProcessor__m_process_3__pOOO 4 4
+functions -M RemoteHighScoresProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_GameInfo 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_830ce39b01dc554c=(66 101 103 105 110 32 82 101 109 111 116 101 32 72 105 103 104 83 99 111 114 101 115 32 82 101 116 114 105 101 118 97 108)
 typeset -ga jls_f8b0040c0594cb95=(104 105 103 104 115 99 111 114 101 115 115 101 114 118 105 99 101 115 115 108 46 112 104 112)

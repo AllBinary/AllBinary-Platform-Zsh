@@ -77,7 +77,7 @@ GameNotification__new_0() {
     (( this )); return
 }
 functions -M GameNotification__new_0 0 0
-GameNotification__m_add_3__pSOO() {
+GameNotification__m_add_3__pSOO__xString_Integer_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX} p_seconds=${3/#$jMIN/$jMINX} p_basicColor=${4/#$jMIN/$jMINX}
     local -i l_string=0 l_seconds=0 l_basicColor=0
     (( l_string = p_string ))
@@ -88,18 +88,18 @@ GameNotification__m_add_3__pSOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO(GameNotification__uget_timeList(this), l_seconds) ))
+        (( jm_add_1__hO__xInteger(GameNotification__uget_timeList(this), l_seconds) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO(GameNotification__uget_colorList(this), l_basicColor) ))
+        (( jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this), l_basicColor) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M GameNotification__m_add_3__pSOO 4 4
+functions -M GameNotification__m_add_3__pSOO__xString_Integer_BasicColor 4 4
 GameNotification__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_clear_0(GameNotification__uget_stringList(this)) ))

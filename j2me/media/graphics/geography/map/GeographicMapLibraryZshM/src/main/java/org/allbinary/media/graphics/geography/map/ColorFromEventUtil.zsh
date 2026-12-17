@@ -79,7 +79,7 @@ ColorFromEventUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ColorFromEventUtil__s_getInstance_0 0 0
-ColorFromEventUtil__m_getForegroundColor_1__pO() {
+ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_gameCanvasInterface=${2/#$jMIN/$jMINX}
     local -i l_gameCanvasInterface=0 l_color=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_foregroundBasicColor=0
     (( l_gameCanvasInterface = p_gameCanvasInterface ))
@@ -102,5 +102,5 @@ ColorFromEventUtil__m_getForegroundColor_1__pO() {
     (( l_color )); return
     (( 0 )); return
 }
-functions -M ColorFromEventUtil__m_getForegroundColor_1__pO 2 2
+functions -M ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas 2 2
 

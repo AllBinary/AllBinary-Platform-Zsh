@@ -50,12 +50,12 @@ AnalogControllerVisitor__new_0() {
     (( this )); return
 }
 functions -M AnalogControllerVisitor__new_0 0 0
-AnalogControllerVisitor__m_process_2__pOO() {
+AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_analogLocationInputProcessor=${3/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_analogLocationInputProcessor=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_analogLocationInputProcessor = p_analogLocationInputProcessor ))
     (( 0 )); return
 }
-functions -M AnalogControllerVisitor__m_process_2__pOO 3 3
+functions -M AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor 3 3
 

@@ -80,7 +80,7 @@ KeyCharDefaultComboBoxModelFactory__s_getInstance_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_keyChar = KeyStrokeMap__s_getChar_1__hO(l_keyStroke) ))
+        (( l_keyChar = KeyStrokeMap__s_getChar_1__hO__xKeyStroke(l_keyStroke) ))
         if (( (jexc != 0) )); then
             break
         fi

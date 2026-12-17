@@ -71,7 +71,7 @@ BasicProjectileWeaponPart__new_6() {
     (( this )); return
 }
 functions -M BasicProjectileWeaponPart__new_6 6 6
-BasicProjectileWeaponPart__m_processScore_5__pOIIOO() {
+BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX} p_weaponProperties=${5/#$jMIN/$jMINX} p_scoreableInterface=${6/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0 l_angle=0 l_otherAngle=0 l_weaponProperties=0 l_scoreableInterface=0 l_weaponLayer=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
@@ -79,7 +79,7 @@ BasicProjectileWeaponPart__m_processScore_5__pOIIOO() {
     (( l_otherAngle = p_otherAngle ))
     (( l_weaponProperties = p_weaponProperties ))
     (( l_scoreableInterface = p_scoreableInterface ))
-    (( l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface) ))
+    (( l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO__x0_int_int_int_int_int_WeaponProperties_ScoreableInterface(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -89,5 +89,5 @@ BasicProjectileWeaponPart__m_processScore_5__pOIIOO() {
     fi
     (( 0 )); return
 }
-functions -M BasicProjectileWeaponPart__m_processScore_5__pOIIOO 6 6
+functions -M BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface 6 6
 

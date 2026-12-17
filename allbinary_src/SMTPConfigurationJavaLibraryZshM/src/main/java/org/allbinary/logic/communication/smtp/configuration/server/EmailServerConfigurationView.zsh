@@ -44,15 +44,15 @@ EmailServerConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_server = DomNodeHelper__s_getTextNodeValue_2__hSO(EmailServerConfigurationData__sget_SERVER(), l_childNodeList) ))
+    (( l_server = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(EmailServerConfigurationData__sget_SERVER(), l_childNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_accountName = DomNodeHelper__s_getTextNodeValue_2__hSO(EmailServerConfigurationData__sget_ACCOUNT(), l_childNodeList) ))
+    (( l_accountName = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(EmailServerConfigurationData__sget_ACCOUNT(), l_childNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_password = DomNodeHelper__s_getTextNodeValue_2__hSO(EmailServerConfigurationData__sget_PASSWORD(), l_childNodeList) ))
+    (( l_password = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(EmailServerConfigurationData__sget_PASSWORD(), l_childNodeList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,7 +106,7 @@ EmailServerConfigurationView__m_getEmailConfigurationInterface_0() {
     (( 0 )); return
 }
 functions -M EmailServerConfigurationView__m_getEmailConfigurationInterface_0 1 1
-EmailServerConfigurationView__m_toXmlNode_1__pO() {
+EmailServerConfigurationView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_emailConfigurationMapping=0 l_hashMap=0 l_node=0
     (( l_document = p_document ))
@@ -118,12 +118,12 @@ EmailServerConfigurationView__m_toXmlNode_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_node = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, EmailServerConfigurationData__sget_NAME(), l_hashMap) ))
+    (( l_node = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, EmailServerConfigurationData__sget_NAME(), l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
 }
-functions -M EmailServerConfigurationView__m_toXmlNode_1__pO 2 2
+functions -M EmailServerConfigurationView__m_toXmlNode_1__pO__xDocument 2 2
 

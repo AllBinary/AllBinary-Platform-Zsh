@@ -50,7 +50,7 @@ VelocityBehaviorBase__new_0() {
     (( this )); return
 }
 functions -M VelocityBehaviorBase__new_0 0 0
-VelocityBehaviorBase__m_reduce_3__pOII() {
+VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX} p_nominator=${3/#$jMIN/$jMINX} p_denominator=${4/#$jMIN/$jMINX}
     local -i l_velocityProperties=0 l_nominator=0 l_denominator=0
     (( l_velocityProperties = p_velocityProperties ))
@@ -58,8 +58,8 @@ VelocityBehaviorBase__m_reduce_3__pOII() {
     (( l_denominator = p_denominator ))
     (( 0 )); return
 }
-functions -M VelocityBehaviorBase__m_reduce_3__pOII 4 4
-VelocityBehaviorBase__m_reduceX_3__pOII() {
+functions -M VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int 4 4
+VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX} p_nominator=${3/#$jMIN/$jMINX} p_denominator=${4/#$jMIN/$jMINX}
     local -i l_velocityProperties=0 l_nominator=0 l_denominator=0
     (( l_velocityProperties = p_velocityProperties ))
@@ -67,8 +67,8 @@ VelocityBehaviorBase__m_reduceX_3__pOII() {
     (( l_denominator = p_denominator ))
     (( 0 )); return
 }
-functions -M VelocityBehaviorBase__m_reduceX_3__pOII 4 4
-VelocityBehaviorBase__m_reduceY_3__pOII() {
+functions -M VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int 4 4
+VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX} p_nominator=${3/#$jMIN/$jMINX} p_denominator=${4/#$jMIN/$jMINX}
     local -i l_velocityProperties=0 l_nominator=0 l_denominator=0
     (( l_velocityProperties = p_velocityProperties ))
@@ -76,5 +76,5 @@ VelocityBehaviorBase__m_reduceY_3__pOII() {
     (( l_denominator = p_denominator ))
     (( 0 )); return
 }
-functions -M VelocityBehaviorBase__m_reduceY_3__pOII 4 4
+functions -M VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int 4 4
 

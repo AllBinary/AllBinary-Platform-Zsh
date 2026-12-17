@@ -69,12 +69,12 @@ OpenGLESGL11ExtImage__new_3() {
     (( this )); return
 }
 functions -M OpenGLESGL11ExtImage__new_3 3 3
-OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO() {
+OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_displayChangeEvent=${2/#$jMIN/$jMINX}
     local -i l_displayChangeEvent=0 l_e=0
     (( l_displayChangeEvent = p_displayChangeEvent ))
     while true; do
-        (( jm_putF_3__hSOS(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_START(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6f0d074cc9ee7961))) ))
+        (( jm_putF_3__hSOS__xString_0_String(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_START(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6f0d074cc9ee7961))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -87,7 +87,7 @@ OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_EXCEPTION(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6f0d074cc9ee7961)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_EXCEPTION(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6f0d074cc9ee7961)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -97,8 +97,8 @@ OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO 2 2
-OpenGLESGL11ExtImage__m_set_1__pO() {
+functions -M OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2 2
+OpenGLESGL11ExtImage__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0 l_gl11=0
     (( l_gl = p_gl ))
@@ -107,12 +107,12 @@ OpenGLESGL11ExtImage__m_set_1__pO() {
         (( 0 )); return
     fi
     (( l_gl11 = l_gl ))
-    if (( jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl11)) )); then
-        (( jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1) ))
+    if (( jt(OpenGLESImage__m_initTexture_1__hO__xGL11(this, l_gl11)) )); then
+        (( jm_load_6__hOIIOIZ__xGL11_int_int_0_int_boolean(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_glTexParameteriv_4__hIIAI(l_gl11, GL10__sget_GL_TEXTURE_2D(), GL11Ext__sget_GL_TEXTURE_CROP_RECT_OES(), OpenGLESGL11ExtImage__uget_rectangle(this), 0) ))
+        (( jm_glTexParameteriv_4__hIIAI__xint_int_0_int(l_gl11, GL10__sget_GL_TEXTURE_2D(), GL11Ext__sget_GL_TEXTURE_CROP_RECT_OES(), OpenGLESGL11ExtImage__uget_rectangle(this), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -120,15 +120,15 @@ OpenGLESGL11ExtImage__m_set_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_logError_2__hOO(OpenGLLogUtil__s_getInstance_0(), l_gl11, this) ))
+        (( jm_logError_2__hOO__xGL11_0(OpenGLLogUtil__s_getInstance_0(), l_gl11, this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     (( 0 )); return
 }
-functions -M OpenGLESGL11ExtImage__m_set_1__pO 2 2
-OpenGLESGL11ExtImage__m_draw_4__pOIII() {
+functions -M OpenGLESGL11ExtImage__m_set_1__pO__xGL 2 2
+OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
     local -i l_gl=0 l_x=0 l_y=0 l_z=0 l_gl11Ext=0
     (( l_gl = p_gl ))
@@ -154,7 +154,7 @@ OpenGLESGL11ExtImage__m_draw_4__pOIII() {
     fi
     (( 0 )); return
 }
-functions -M OpenGLESGL11ExtImage__m_draw_4__pOIII 5 5
+functions -M OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int 5 5
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_6f0d074cc9ee7961=(111 110 82 101 115 105 122 101)
 

@@ -70,18 +70,18 @@ WaypointRunnableLogHelper__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M WaypointRunnableLogHelper__s_getInstance_0 0 0
-WaypointRunnableLogHelper__m_start_1__pO() {
+WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( 0 )); return
 }
-functions -M WaypointRunnableLogHelper__m_start_1__pO 2 2
-WaypointRunnableLogHelper__m_end_1__pO() {
+functions -M WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface 2 2
+WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_pathFindingLayerInterface=0
     (( l_pathFindingLayerInterface = p_pathFindingLayerInterface ))
     (( 0 )); return
 }
-functions -M WaypointRunnableLogHelper__m_end_1__pO 2 2
+functions -M WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface 2 2
 

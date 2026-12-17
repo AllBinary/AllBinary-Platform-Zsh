@@ -83,7 +83,7 @@ ActivityFractureUtilAPI5__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ActivityFractureUtilAPI5__s_getInstance_0 0 0
-ActivityFractureUtilAPI5__m_process_1__pO() {
+ActivityFractureUtilAPI5__m_process_1__pO__xActivity() {
     local -i this=${1/#$jMIN/$jMINX} p_activity=${2/#$jMIN/$jMINX}
     local -i l_activity=0 l_touchScreenFactory=0 l_touchScreenTypeFactory=0 l_commonStrings=0
     (( l_activity = p_activity ))
@@ -95,19 +95,19 @@ ActivityFractureUtilAPI5__m_process_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTouch_1__hZ(l_touchScreenFactory, jm_isTouch_1__hO(this, l_activity)) ))
+    (( jm_setTouch_1__hZ(l_touchScreenFactory, jm_isTouch_1__hO__xActivity(this, l_activity)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMultiTouch_1__hZ(l_touchScreenFactory, jm_isMultiTouch_1__hO(this, l_activity)) ))
+    (( jm_setMultiTouch_1__hZ(l_touchScreenFactory, jm_isMultiTouch_1__hO__xActivity(this, l_activity)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMultiTouchDistinct_1__hZ(l_touchScreenFactory, jm_isMultiTouchDistinct_1__hO(this, l_activity)) ))
+    (( jm_setMultiTouchDistinct_1__hZ(l_touchScreenFactory, jm_isMultiTouchDistinct_1__hO__xActivity(this, l_activity)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_1__hO(l_touchScreenTypeFactory, l_activity) ))
+    (( jm_update_1__hO__xActivity(l_touchScreenTypeFactory, l_activity) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,38 +115,38 @@ ActivityFractureUtilAPI5__m_process_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS(jm_toString_0(l_touchScreenFactory), this, jgetf_PROCESS(l_commonStrings)) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_touchScreenFactory), this, jgetf_PROCESS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ActivityFractureUtilAPI5__m_process_1__pO 2 2
-ActivityFractureUtilAPI5__m_isTouch_1__pO() {
+functions -M ActivityFractureUtilAPI5__m_process_1__pO__xActivity 2 2
+ActivityFractureUtilAPI5__m_isTouch_1__pO__xActivity() {
     local -i this=${1/#$jMIN/$jMINX} p_activity=${2/#$jMIN/$jMINX}
     local -i l_activity=0
     (( l_activity = p_activity ))
-    (( jm_isFeature_2__hOS(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN(this)) )); return
+    (( jm_isFeature_2__hOS__xActivity_String(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN(this)) )); return
     (( 0 )); return
 }
-functions -M ActivityFractureUtilAPI5__m_isTouch_1__pO 2 2
-ActivityFractureUtilAPI5__m_isMultiTouch_1__pO() {
+functions -M ActivityFractureUtilAPI5__m_isTouch_1__pO__xActivity 2 2
+ActivityFractureUtilAPI5__m_isMultiTouch_1__pO__xActivity() {
     local -i this=${1/#$jMIN/$jMINX} p_activity=${2/#$jMIN/$jMINX}
     local -i l_activity=0
     (( l_activity = p_activity ))
-    (( jm_isFeature_2__hOS(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH(this)) )); return
+    (( jm_isFeature_2__hOS__xActivity_String(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH(this)) )); return
     (( 0 )); return
 }
-functions -M ActivityFractureUtilAPI5__m_isMultiTouch_1__pO 2 2
-ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO() {
+functions -M ActivityFractureUtilAPI5__m_isMultiTouch_1__pO__xActivity 2 2
+ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO__xActivity() {
     local -i this=${1/#$jMIN/$jMINX} p_activity=${2/#$jMIN/$jMINX}
     local -i l_activity=0
     (( l_activity = p_activity ))
-    (( jm_isFeature_2__hOS(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT(this)) )); return
+    (( jm_isFeature_2__hOS__xActivity_String(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT(this)) )); return
     (( 0 )); return
 }
-functions -M ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO 2 2
-ActivityFractureUtilAPI5__m_isFeature_2__pOS() {
+functions -M ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO__xActivity 2 2
+ActivityFractureUtilAPI5__m_isFeature_2__pOS__xActivity_String() {
     local -i this=${1/#$jMIN/$jMINX} p_activity=${2/#$jMIN/$jMINX} p_property=${3/#$jMIN/$jMINX}
     local -i l_activity=0 l_property=0
     (( l_activity = p_activity ))
@@ -154,7 +154,7 @@ ActivityFractureUtilAPI5__m_isFeature_2__pOS() {
     (( jm_hasSystemFeature_1__hS(jm_getPackageManager_0(l_activity), l_property) )); return
     (( 0 )); return
 }
-functions -M ActivityFractureUtilAPI5__m_isFeature_2__pOS 3 3
+functions -M ActivityFractureUtilAPI5__m_isFeature_2__pOS__xActivity_String 3 3
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_dfad03a55f9b7e85=(97 110 100 114 111 105 100 46 104 97 114 100 119 97 114 101 46 116 111 117 99 104 115 99 114 101 101 110 46 109 117 108 116 105 116 111 117 99 104)
 typeset -ga jls_4d996c847f488a2d=(97 110 100 114 111 105 100 46 104 97 114 100 119 97 114 101 46 116 111 117 99 104 115 99 114 101 101 110)

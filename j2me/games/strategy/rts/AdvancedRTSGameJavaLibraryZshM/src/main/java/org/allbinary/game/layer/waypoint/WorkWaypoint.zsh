@@ -68,9 +68,9 @@ WorkWaypoint__new_1() {
     (( this )); return
 }
 functions -M WorkWaypoint__new_1 1 1
-WorkWaypoint__m_visit_1__pO() {
+WorkWaypoint__m_visit_1__pO__xUnitLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_unitLayer=${2/#$jMIN/$jMINX}
-    local -i l_unitLayer=0 l_size=0 l_occupyList=0 l_outOfResources=0 l_geologicalGeographicMapCellPosition=0 l_geologicalResource=0 l_index=0 jfirst_N79331=0 l_maxResourceLoad=0 l_waypointInfoHudPaintable=0 l_unitWaypointBehavior=0 l_rtsLayer=0
+    local -i l_unitLayer=0 l_size=0 l_occupyList=0 l_outOfResources=0 l_geologicalGeographicMapCellPosition=0 l_geologicalResource=0 l_index=0 jfirst_N79346=0 l_maxResourceLoad=0 l_waypointInfoHudPaintable=0 l_unitWaypointBehavior=0 l_rtsLayer=0
     (( l_unitLayer = p_unitLayer ))
     if (( jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this)), 0)))) )); then
         (( 0 )); return
@@ -88,9 +88,9 @@ WorkWaypoint__m_visit_1__pO() {
         (( l_geologicalGeographicMapCellPosition = 0 ))
         (( l_geologicalResource = 0 ))
         (( l_index = jm_size_0(l_occupyList) ))
-        (( jfirst_N79331 = 1 ))
+        (( jfirst_N79346 = 1 ))
         while true; do
-            (( jfirst_N79331 = 0 ))
+            (( jfirst_N79346 = 0 ))
             if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
                 break
             fi
@@ -143,12 +143,12 @@ WorkWaypoint__m_visit_1__pO() {
                     break
                 fi
                 if (( jt(jm_isDestroyed_0(l_rtsLayer)) )); then
-                    (( jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer) ))
+                    (( jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 else
-                    (( jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer) ))
+                    (( jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior, 0, l_rtsLayer) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -162,7 +162,7 @@ WorkWaypoint__m_visit_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M WorkWaypoint__m_visit_1__pO 2 2
+functions -M WorkWaypoint__m_visit_1__pO__xUnitLayer 2 2
 WorkWaypoint__m_getType_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 2 )); return

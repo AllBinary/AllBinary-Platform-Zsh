@@ -82,7 +82,7 @@ SimpleTextPaintable__new_2() {
     (( this )); return
 }
 functions -M SimpleTextPaintable__new_2 2 2
-SimpleTextPaintable__m_updateMeasurement_1__pO() {
+SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_font=0
     (( l_graphics = p_graphics ))
@@ -104,12 +104,12 @@ SimpleTextPaintable__m_updateMeasurement_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M SimpleTextPaintable__m_updateMeasurement_1__pO 2 2
-SimpleTextPaintable__m_paint_1__pO() {
+functions -M SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
+SimpleTextPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_width=0
     (( l_graphics = p_graphics ))
-    (( jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics) ))
+    (( jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,15 +127,15 @@ SimpleTextPaintable__m_paint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M SimpleTextPaintable__m_paint_1__pO 2 2
-SimpleTextPaintable__m_setBasicColorP_1__pO() {
+functions -M SimpleTextPaintable__m_paint_1__pO__xGraphics 2 2
+SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
     (( SimpleTextPaintable__uset_basicColor(this, l_basicColor) ))
     (( 0 )); return
 }
-functions -M SimpleTextPaintable__m_setBasicColorP_1__pO 2 2
+functions -M SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor 2 2
 SimpleTextPaintable__m_getBasicColorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( SimpleTextPaintable__uget_basicColor(this) )); return

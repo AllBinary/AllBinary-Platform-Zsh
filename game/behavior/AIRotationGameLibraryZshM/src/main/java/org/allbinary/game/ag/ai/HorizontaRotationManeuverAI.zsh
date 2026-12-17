@@ -117,7 +117,7 @@ HorizontaRotationManeuverAI__m_transition_0() {
     (( 0 )); return
 }
 functions -M HorizontaRotationManeuverAI__m_transition_0 1 1
-HorizontaRotationManeuverAI__m_processAI_1__pO() {
+HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_rotationAnimationInterface=0 l_angleIncrementInfo=0 l_frame=0 l_ownerLayerInterface=0 l_displayInfo=0 l_index=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
@@ -193,7 +193,7 @@ HorizontaRotationManeuverAI__m_processAI_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M HorizontaRotationManeuverAI__m_processAI_1__pO 2 2
+functions -M HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 HorizontaRotationManeuverAI__m_reverse_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_rotationAnimationInterface=0 l_angleIncrementInfo=0 l_frame=0 l_rotationAnimationInterfaceCompositeInterface=0

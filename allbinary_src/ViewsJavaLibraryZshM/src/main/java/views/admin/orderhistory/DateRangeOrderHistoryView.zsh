@@ -162,7 +162,7 @@ DateRangeOrderHistoryView__m_getFormData_0() {
 functions -M DateRangeOrderHistoryView__m_getFormData_0 1 1
 DateRangeOrderHistoryView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addDomNodeInterface_1__hO(this, this) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -184,7 +184,7 @@ DateRangeOrderHistoryView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(DateRangeOrderHistoryView__uget_logUtil(this), jgetf_EXCEPTION(DateRangeOrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DateRangeOrderHistoryView__uget_logUtil(this), jgetf_EXCEPTION(DateRangeOrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -200,9 +200,9 @@ DateRangeOrderHistoryView__m_view_0() {
     (( 0 )); return
 }
 functions -M DateRangeOrderHistoryView__m_view_0 1 1
-DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
+DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_stringBuffer=0 l_node=0 l_orderHistoryVector=0 l_size=0 l_index=0 jfirst_N77399=0 l_orderHistory=0 jfirst_N77901=0 jfirst_N78399=0 jfirst_N78897=0 jfirst_N79395=0 l_e=0
+    local -i l_document=0 l_stringBuffer=0 l_node=0 l_orderHistoryVector=0 l_size=0 l_index=0 jfirst_N78527=0 l_orderHistory=0 jfirst_N79029=0 jfirst_N79527=0 jfirst_N80025=0 jfirst_N80523=0 l_e=0
     (( l_document = p_document ))
     while true; do
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
@@ -230,7 +230,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(DateRangeOrderHistoryView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_ff60c592e56c3339))) ))
+            (( jm_putF_3__hSOS__xString_0_String(DateRangeOrderHistoryView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_ff60c592e56c3339))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -241,7 +241,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
         fi
         if (( jt(jb((jt(jb((DateRangeOrderHistoryView__uget_preprocessing(this) != 0))) && jt(jb((jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_preprocessing(this), DateRangeOrderHistoryView__uget_ON(this)) == 0)))))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_bf43c630964ca401)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
+                (( jm_putF_3__hSOS__xString_0_String(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_bf43c630964ca401)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -255,12 +255,12 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
                 break
             fi
             (( l_index = 0 ))
-            (( jfirst_N77399 = 1 ))
+            (( jfirst_N78527 = 1 ))
             while true; do
-                if (( (!jfirst_N77399) )); then
+                if (( (!jfirst_N78527) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N77399 = 0 ))
+                (( jfirst_N78527 = 0 ))
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
@@ -268,7 +268,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document)) ))
+                (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -279,7 +279,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
         fi
         if (( jt(jb((jt(jb((DateRangeOrderHistoryView__uget_shipped(this) != 0))) && jt(jb((jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_shipped(this), DateRangeOrderHistoryView__uget_ON(this)) == 0)))))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_5e5a5a0ecf88ceb0)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
+                (( jm_putF_3__hSOS__xString_0_String(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_5e5a5a0ecf88ceb0)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -293,12 +293,12 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
                 break
             fi
             (( l_index = 0 ))
-            (( jfirst_N77901 = 1 ))
+            (( jfirst_N79029 = 1 ))
             while true; do
-                if (( (!jfirst_N77901) )); then
+                if (( (!jfirst_N79029) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N77901 = 0 ))
+                (( jfirst_N79029 = 0 ))
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
@@ -306,7 +306,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document)) ))
+                (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -317,7 +317,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
         fi
         if (( jt(jb((jt(jb((DateRangeOrderHistoryView__uget_partiallyShipped(this) != 0))) && jt(jb((jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_partiallyShipped(this), DateRangeOrderHistoryView__uget_ON(this)) == 0)))))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_c44ec5fdc6339d60)), this, jr_str(jr_lit(jls_8d40faa5a496a471))) ))
+                (( jm_putF_3__hSOS__xString_0_String(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_c44ec5fdc6339d60)), this, jr_str(jr_lit(jls_8d40faa5a496a471))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -331,12 +331,12 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
                 break
             fi
             (( l_index = 0 ))
-            (( jfirst_N78399 = 1 ))
+            (( jfirst_N79527 = 1 ))
             while true; do
-                if (( (!jfirst_N78399) )); then
+                if (( (!jfirst_N79527) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N78399 = 0 ))
+                (( jfirst_N79527 = 0 ))
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
@@ -344,7 +344,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document)) ))
+                (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -355,7 +355,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
         fi
         if (( jt(jb((jt(jb((DateRangeOrderHistoryView__uget_processing(this) != 0))) && jt(jb((jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_processing(this), DateRangeOrderHistoryView__uget_ON(this)) == 0)))))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_3ae336053fde3c54)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
+                (( jm_putF_3__hSOS__xString_0_String(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_3ae336053fde3c54)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -369,12 +369,12 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
                 break
             fi
             (( l_index = 0 ))
-            (( jfirst_N78897 = 1 ))
+            (( jfirst_N80025 = 1 ))
             while true; do
-                if (( (!jfirst_N78897) )); then
+                if (( (!jfirst_N80025) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N78897 = 0 ))
+                (( jfirst_N80025 = 0 ))
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
@@ -382,7 +382,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document)) ))
+                (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -393,7 +393,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
         fi
         if (( jt(jb((jt(jb((DateRangeOrderHistoryView__uget_cancelled(this) != 0))) && jt(jb((jm_compareTo_1__hS(DateRangeOrderHistoryView__uget_cancelled(this), DateRangeOrderHistoryView__uget_ON(this)) == 0)))))) )); then
             if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-                (( jm_putF_3__hSOS(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_d01bd5f07ff592f7)), this, jr_str(jr_lit(jls_ff60c592e56c3339))) ))
+                (( jm_putF_3__hSOS__xString_0_String(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_d01bd5f07ff592f7)), this, jr_str(jr_lit(jls_ff60c592e56c3339))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -407,12 +407,12 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
                 break
             fi
             (( l_index = 0 ))
-            (( jfirst_N79395 = 1 ))
+            (( jfirst_N80523 = 1 ))
             while true; do
-                if (( (!jfirst_N79395) )); then
+                if (( (!jfirst_N80523) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N79395 = 0 ))
+                (( jfirst_N80523 = 0 ))
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
@@ -420,7 +420,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document)) ))
+                (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -429,27 +429,27 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
                 break
             fi
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING())) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING())) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED())) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED())) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED())) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW())) ))
+        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU__xDocument_String_0(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -460,7 +460,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(DateRangeOrderHistoryView__uget_logUtil(this), jgetf_FAILURE(DateRangeOrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DateRangeOrderHistoryView__uget_logUtil(this), jgetf_FAILURE(DateRangeOrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -472,7 +472,7 @@ DateRangeOrderHistoryView__m_toXmlNode_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M DateRangeOrderHistoryView__m_toXmlNode_1__pO 2 2
+functions -M DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument 2 2
 DateRangeOrderHistoryView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_isValid=0 l_calendar=0 l_currentTime=0 l_rangeDate=0 l_oneHour=0 l_oneDay=0 l_oneWeek=0 l_thirtyDays=0 l_rangeDateLong=0 l_time=0 l_stringBuffer=0 l_e=0
@@ -543,7 +543,7 @@ DateRangeOrderHistoryView__m_isValid_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setCalendar_5__hOSSSS(TimeUtil__s_getInstance_0(), l_calendar, DateRangeOrderHistoryView__uget_fromYear(this), DateRangeOrderHistoryView__uget_fromMonth(this), DateRangeOrderHistoryView__uget_fromDay(this), DateRangeOrderHistoryView__uget_fromHour(this)) ))
+                (( jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String(TimeUtil__s_getInstance_0(), l_calendar, DateRangeOrderHistoryView__uget_fromYear(this), DateRangeOrderHistoryView__uget_fromMonth(this), DateRangeOrderHistoryView__uget_fromDay(this), DateRangeOrderHistoryView__uget_fromHour(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -551,7 +551,7 @@ DateRangeOrderHistoryView__m_isValid_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setCalendar_5__hOSSSS(TimeUtil__s_getInstance_0(), l_calendar, DateRangeOrderHistoryView__uget_toYear(this), DateRangeOrderHistoryView__uget_toMonth(this), DateRangeOrderHistoryView__uget_toDay(this), DateRangeOrderHistoryView__uget_toHour(this)) ))
+                (( jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String(TimeUtil__s_getInstance_0(), l_calendar, DateRangeOrderHistoryView__uget_toYear(this), DateRangeOrderHistoryView__uget_toMonth(this), DateRangeOrderHistoryView__uget_toDay(this), DateRangeOrderHistoryView__uget_toHour(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -592,7 +592,7 @@ DateRangeOrderHistoryView__m_isValid_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS(DateRangeOrderHistoryView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(DateRangeOrderHistoryView__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_0_String(DateRangeOrderHistoryView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(DateRangeOrderHistoryView__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -604,7 +604,7 @@ DateRangeOrderHistoryView__m_isValid_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_ba9b3206e42a927e)), this, jgetf_IS_VALID(DateRangeOrderHistoryView__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_ba9b3206e42a927e)), this, jgetf_IS_VALID(DateRangeOrderHistoryView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -623,14 +623,14 @@ DateRangeOrderHistoryView__m_toValidationInfoDoc_0() {
     (( 0 )); return
 }
 functions -M DateRangeOrderHistoryView__m_toValidationInfoDoc_0 1 1
-DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO() {
+DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
     (( 0 )); return
     (( 0 )); return
 }
-functions -M DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO 2 2
+functions -M DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument 2 2
 DateRangeOrderHistoryView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_result=0 l_e=0
@@ -664,7 +664,7 @@ DateRangeOrderHistoryView__m_validationInfo_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DateRangeOrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

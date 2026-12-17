@@ -76,22 +76,22 @@ BasicColorCacheFactory__new_0() {
     (( this )); return
 }
 functions -M BasicColorCacheFactory__new_0 0 0
-BasicColorCacheFactory__m_add_1__pO() {
+BasicColorCacheFactory__m_add_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicDefaultColor=${2/#$jMIN/$jMINX}
     local -i l_basicDefaultColor=0
     (( l_basicDefaultColor = p_basicDefaultColor ))
-    (( jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor) ))
+    (( jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M BasicColorCacheFactory__m_add_1__pO 2 2
-BasicColorCacheFactory__m_getAndOrCreate_1__pO() {
+functions -M BasicColorCacheFactory__m_add_1__pO__xBasicColor 2 2
+BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_integer=${2/#$jMIN/$jMINX}
     local -i l_integer=0 l_basicColor=0
     (( l_integer = p_integer ))
-    (( l_basicColor = jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(this), l_integer) ))
+    (( l_basicColor = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this), l_integer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -100,7 +100,7 @@ BasicColorCacheFactory__m_getAndOrCreate_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor) ))
+        (( jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -108,5 +108,5 @@ BasicColorCacheFactory__m_getAndOrCreate_1__pO() {
     (( l_basicColor )); return
     (( 0 )); return
 }
-functions -M BasicColorCacheFactory__m_getAndOrCreate_1__pO 2 2
+functions -M BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger 2 2
 

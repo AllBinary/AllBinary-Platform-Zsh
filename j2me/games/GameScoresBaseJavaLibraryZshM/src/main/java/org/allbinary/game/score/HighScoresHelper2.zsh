@@ -59,25 +59,25 @@ HighScoresHelper2__new_0() {
     (( this )); return
 }
 functions -M HighScoresHelper2__new_0 0 0
-HighScoresHelper2__m_setSelectedHighScores_1__pO() {
+HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores() {
     local -i this=${1/#$jMIN/$jMINX} p_selectedHighScores=${2/#$jMIN/$jMINX}
     local -i l_selectedHighScores=0
     (( l_selectedHighScores = p_selectedHighScores ))
     (( HighScoresHelper2__uset_selectedHighScores(this, l_selectedHighScores) ))
     (( 0 )); return
 }
-functions -M HighScoresHelper2__m_setSelectedHighScores_1__pO 2 2
+functions -M HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores 2 2
 HighScoresHelper2__m_getSelectedHighScores_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( HighScoresHelper2__uget_selectedHighScores(this) )); return
     (( 0 )); return
 }
 functions -M HighScoresHelper2__m_getSelectedHighScores_0 1 1
-HighScoresHelper2__m_setHighScoresArray_1__pA() {
+HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA() {
     local -i this=${1/#$jMIN/$jMINX} p_highScoresArrayP=${2/#$jMIN/$jMINX}
     local -i l_highScoresArrayP=0
     (( l_highScoresArrayP = p_highScoresArrayP ))
-    (( HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP) ))
+    (( HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,7 +91,7 @@ HighScoresHelper2__m_setHighScoresArray_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M HighScoresHelper2__m_setHighScoresArray_1__pA 2 2
+functions -M HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA 2 2
 HighScoresHelper2__m_selectHighScores_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_highScores=0 l_index=0
@@ -121,7 +121,7 @@ HighScoresHelper2__m_selectHighScores_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSelectedHighScores_1__hO(this, l_highScores) ))
+    (( jm_setSelectedHighScores_1__hO__xHighScores(this, l_highScores) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

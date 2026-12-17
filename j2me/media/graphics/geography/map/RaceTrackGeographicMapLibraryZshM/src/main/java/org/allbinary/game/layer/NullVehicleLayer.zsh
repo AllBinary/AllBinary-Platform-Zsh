@@ -308,7 +308,7 @@ NullVehicleLayer__m_getRotationAnimationInterface_0() {
     (( 0 )); return
 }
 functions -M NullVehicleLayer__m_getRotationAnimationInterface_0 1 1
-NullVehicleLayer__m_setRotationAnimationInterface_1__pO() {
+NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX}
     local -i l_animationInterface=0
     (( l_animationInterface = p_animationInterface ))
@@ -318,7 +318,7 @@ NullVehicleLayer__m_setRotationAnimationInterface_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullVehicleLayer__m_setRotationAnimationInterface_1__pO 2 2
+functions -M NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation 2 2
 NullVehicleLayer__m_isDestroyed_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))
@@ -373,7 +373,7 @@ NullVehicleLayer__m_getGeographicMapCellHistoryArray_0() {
     (( 0 )); return
 }
 functions -M NullVehicleLayer__m_getGeographicMapCellHistoryArray_0 1 1
-NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA() {
+NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellHistory=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellHistory=0
     (( l_geographicMapCellHistory = p_geographicMapCellHistory ))
@@ -383,19 +383,19 @@ NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA() {
     fi
     (( 0 )); return
 }
-functions -M NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA 2 2
-NullVehicleLayer__m_paint_1__pO() {
+functions -M NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA 2 2
+NullVehicleLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M NullVehicleLayer__m_paint_1__pO 2 2
-NullVehicleLayer__m_paintThreed_1__pO() {
+functions -M NullVehicleLayer__m_paint_1__pO__xGraphics 2 2
+NullVehicleLayer__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M NullVehicleLayer__m_paintThreed_1__pO 2 2
+functions -M NullVehicleLayer__m_paintThreed_1__pO__xGraphics 2 2
 

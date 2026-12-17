@@ -116,43 +116,43 @@ TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, jr_concat(l_viewName, l_SPACE)), l_ONE_EMPTY_STRING_ARRAY) ))
+    (( jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, jr_concat(l_viewName, l_SPACE)), l_ONE_EMPTY_STRING_ARRAY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, jr_concat(l_storeName, l_SPACE)), l_ONE_EMPTY_STRING_ARRAY) ))
+    (( jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, jr_concat(l_storeName, l_SPACE)), l_ONE_EMPTY_STRING_ARRAY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this)), l_ONE_EMPTY_STRING_ARRAY) ))
+    (( jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this)), l_ONE_EMPTY_STRING_ARRAY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this)), l_ONE_EMPTY_STRING_ARRAY) ))
+    (( jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this)), l_ONE_EMPTY_STRING_ARRAY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this)), l_ONE_EMPTY_STRING_ARRAY) ))
+    (( jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this)), l_ONE_EMPTY_STRING_ARRAY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this)), l_ONE_EMPTY_STRING_ARRAY) ))
+    (( jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this)), l_ONE_EMPTY_STRING_ARRAY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this)), l_ONE_EMPTY_STRING_ARRAY) ))
+    (( jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this)), l_ONE_EMPTY_STRING_ARRAY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this)), l_ONE_EMPTY_STRING_ARRAY) ))
+    (( jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this)), l_ONE_EMPTY_STRING_ARRAY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this)), l_ONE_EMPTY_STRING_ARRAY) ))
+    (( jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this)), l_ONE_EMPTY_STRING_ARRAY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this)), l_ONE_EMPTY_STRING_ARRAY) ))
+    (( jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this)), l_ONE_EMPTY_STRING_ARRAY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -162,7 +162,7 @@ TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS() {
         (( 0 )); return
     fi
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(TransformTemplateCustomizerUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b542285e0b4f535e)), l_rootViewName), this, jr_str(jr_lit(jls_db92ec94de042f49))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TransformTemplateCustomizerUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b542285e0b4f535e)), l_rootViewName), this, jr_str(jr_lit(jls_db92ec94de042f49))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

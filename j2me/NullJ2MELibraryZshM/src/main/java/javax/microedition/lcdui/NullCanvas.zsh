@@ -75,7 +75,7 @@ NullCanvas__m_getCommandStack_0() {
     (( 0 )); return
 }
 functions -M NullCanvas__m_getCommandStack_0 1 1
-NullCanvas__m_isCommand_1__pO() {
+NullCanvas__m_isCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0
     (( l_command = p_command ))
@@ -85,33 +85,33 @@ NullCanvas__m_isCommand_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M NullCanvas__m_isCommand_1__pO 2 2
-NullCanvas__m_addCommand_1__pO() {
+functions -M NullCanvas__m_isCommand_1__pO__xCommand 2 2
+NullCanvas__m_addCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0
     (( l_command = p_command ))
     (( 0 )); return
 }
-functions -M NullCanvas__m_addCommand_1__pO 2 2
-NullCanvas__m_removeCommand_1__pO() {
+functions -M NullCanvas__m_addCommand_1__pO__xCommand 2 2
+NullCanvas__m_removeCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0
     (( l_command = p_command ))
     (( 0 )); return
 }
-functions -M NullCanvas__m_removeCommand_1__pO 2 2
+functions -M NullCanvas__m_removeCommand_1__pO__xCommand 2 2
 NullCanvas__m_removeAllCommands_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return
 }
 functions -M NullCanvas__m_removeAllCommands_0 1 1
-NullCanvas__m_setCommandListener_1__pO() {
+NullCanvas__m_setCommandListener_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_l=${2/#$jMIN/$jMINX}
     local -i l_l=0
     (( l_l = p_l ))
     (( 0 )); return
 }
-functions -M NullCanvas__m_setCommandListener_1__pO 2 2
+functions -M NullCanvas__m_setCommandListener_1__pO__xCommandListener 2 2
 NullCanvas__m_getCustomCommandListener_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jthrow(RuntimeException__new_0()) ))
@@ -150,13 +150,13 @@ NullCanvas__m_process_0() {
     (( 0 )); return
 }
 functions -M NullCanvas__m_process_0 1 1
-NullCanvas__m_paint_1__pO() {
+NullCanvas__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M NullCanvas__m_paint_1__pO 2 2
+functions -M NullCanvas__m_paint_1__pO__xGraphics 2 2
 NullCanvas__m_destroy_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( 0 )); return

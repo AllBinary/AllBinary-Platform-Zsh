@@ -40,7 +40,7 @@ TimeLastModifiedView__init_1() {
         (( 0 )); return
     fi
     (( TimeLastModifiedView__initFields(this) ))
-    (( jm_setTimeLastModified_1__hO(this, l_timeLastModified) ))
+    (( jm_setTimeLastModified_1__hO__xTimeLastModified(this, l_timeLastModified) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -68,7 +68,7 @@ TimeLastModifiedView__init_b_1() {
         (( 0 )); return
     fi
     (( TimeLastModifiedView__initFields(this) ))
-    (( jm_setTimeLastModified_1__hO(this, TimeLastModified__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node))) ))
+    (( jm_setTimeLastModified_1__hO__xTimeLastModified(this, TimeLastModified__new_1(DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,26 +87,26 @@ TimeLastModifiedView__new_b_1() {
     (( this )); return
 }
 functions -M TimeLastModifiedView__new_b_1 1 1
-TimeLastModifiedView__m_toXmlNode_1__pO() {
+TimeLastModifiedView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
-    (( ModDomHelper__s_createTextNode_3__hOSS(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeLastModified_0(this))) )); return
+    (( ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeLastModified_0(this))) )); return
     (( 0 )); return
 }
-functions -M TimeLastModifiedView__m_toXmlNode_1__pO 2 2
+functions -M TimeLastModifiedView__m_toXmlNode_1__pO__xDocument 2 2
 TimeLastModifiedView__m_getTimeLastModified_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TimeLastModifiedView__uget_timeLastModified(this) )); return
     (( 0 )); return
 }
 functions -M TimeLastModifiedView__m_getTimeLastModified_0 1 1
-TimeLastModifiedView__m_setTimeLastModified_1__pO() {
+TimeLastModifiedView__m_setTimeLastModified_1__pO__xTimeLastModified() {
     local -i this=${1/#$jMIN/$jMINX} p_timeLastModified=${2/#$jMIN/$jMINX}
     local -i l_timeLastModified=0
     (( l_timeLastModified = p_timeLastModified ))
     (( TimeLastModifiedView__uset_timeLastModified(this, l_timeLastModified) ))
     (( 0 )); return
 }
-functions -M TimeLastModifiedView__m_setTimeLastModified_1__pO 2 2
+functions -M TimeLastModifiedView__m_setTimeLastModified_1__pO__xTimeLastModified 2 2
 

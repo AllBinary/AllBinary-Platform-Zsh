@@ -77,7 +77,7 @@ GameInitializedEvent__m_getLevel_0() {
     (( 0 )); return
 }
 functions -M GameInitializedEvent__m_getLevel_0 1 1
-GameInitializedEvent__m_setResourceLoadingLevel_1__pO() {
+GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel() {
     local -i this=${1/#$jMIN/$jMINX} p_resourceLoadingLevel=${2/#$jMIN/$jMINX}
     local -i l_resourceLoadingLevel=0
     (( l_resourceLoadingLevel = p_resourceLoadingLevel ))
@@ -88,7 +88,7 @@ GameInitializedEvent__m_setResourceLoadingLevel_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GameInitializedEvent__m_setResourceLoadingLevel_1__pO 2 2
+functions -M GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel 2 2
 GameInitializedEvent__m_getResourceLoadingLevel_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( GameInitializedEvent__uget_resourceLoadingLevel(this) )); return

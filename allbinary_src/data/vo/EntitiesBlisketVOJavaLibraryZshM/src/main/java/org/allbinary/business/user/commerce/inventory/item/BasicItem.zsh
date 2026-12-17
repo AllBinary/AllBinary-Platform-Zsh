@@ -53,7 +53,7 @@ BasicItem__init_1() {
     fi
     (( BasicItem__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_74178ac7034ba3f7))) ))
+        (( jm_putF_3__hSOS__xString_0_String(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_74178ac7034ba3f7))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -154,7 +154,7 @@ BasicItem__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDownloads_1__hO(this, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this)))) ))
+    (( jm_setDownloads_1__hO__xString(this, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -198,7 +198,7 @@ BasicItem__init_0() {
     fi
     (( BasicItem__initFields(this) ))
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicItem__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicItem__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -422,14 +422,14 @@ BasicItem__m_setLastModified_1__pS() {
     (( 0 )); return
 }
 functions -M BasicItem__m_setLastModified_1__pS 2 2
-BasicItem__m_setPrice_1__pO() {
+BasicItem__m_setPrice_1__pO__xMoney() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
     (( BasicItem__uset_price(this, l_value) ))
     (( 0 )); return
 }
-functions -M BasicItem__m_setPrice_1__pO 2 2
+functions -M BasicItem__m_setPrice_1__pO__xMoney 2 2
 BasicItem__m_setComment_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
@@ -713,7 +713,7 @@ BasicItem__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_calendar=0 l_time=0
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_510e21a280cb92c4))) ))
+        (( jm_putF_3__hSOS__xString_0_String(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_510e21a280cb92c4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -778,7 +778,7 @@ BasicItem__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hUS(l_hashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this)), BasicItem__uget_category(this)) ))
+    (( jm_put_2__hUS__x0_String(l_hashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this)), BasicItem__uget_category(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -822,7 +822,7 @@ BasicItem__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO(l_hashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this)), jm_getDownloads_0(this)) ))
+    (( jm_put_2__hSO__xString_0(l_hashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this)), jm_getDownloads_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -850,7 +850,7 @@ BasicItem__m_toVector_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_values=0 l_calendar=0 l_time=0
     if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1961768a6124a510))) ))
+        (( jm_putF_3__hSOS__xString_0_String(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1961768a6124a510))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

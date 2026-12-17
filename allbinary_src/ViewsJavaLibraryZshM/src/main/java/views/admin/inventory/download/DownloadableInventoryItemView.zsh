@@ -141,12 +141,12 @@ DownloadableInventoryItemView__m_addDomNodeInterfaces_0() {
         (( 0 )); return
     fi
     if (( jt(jb((DownloadableInventoryItemView__uget_downloadableItem(this) != 0))) )); then
-        (( jm_add_1__hO(l_vector, DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(this))) ))
+        (( jm_add_1__hO__xDownloadableItemView(l_vector, DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_addDomNodeInterface_1__hO(this, BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(this), l_vector)) ))
+    (( jm_addDomNodeInterface_1__hO__xBasicItemView(this, BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(this), l_vector)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -168,7 +168,7 @@ DownloadableInventoryItemView__m_view_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU(DownloadableInventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(DownloadableInventoryItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(DownloadableInventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(DownloadableInventoryItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -184,7 +184,7 @@ DownloadableInventoryItemView__m_view_0() {
     (( 0 )); return
 }
 functions -M DownloadableInventoryItemView__m_view_0 1 1
-DownloadableInventoryItemView__m_processFile_1__pO() {
+DownloadableInventoryItemView__m_processFile_1__pO__xFileItem() {
     local -i this=${1/#$jMIN/$jMINX} p_fileItem=${2/#$jMIN/$jMINX}
     local -i l_fileItem=0 l_fileName=0 l_fullPath=0 l_itemResourceFile=0 l_stringBuffer=0 l_file=0 l_byteArray=0
     (( l_fileItem = p_fileItem ))
@@ -216,7 +216,7 @@ DownloadableInventoryItemView__m_processFile_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_99282aa243116317)), l_fileName), this, jr_str(jr_lit(jls_8a79287398246d07))) ))
+    (( jm_putF_3__hSOS__xString_0_String(DownloadableInventoryItemView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_99282aa243116317)), l_fileName), this, jr_str(jr_lit(jls_8a79287398246d07))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -224,7 +224,7 @@ DownloadableInventoryItemView__m_processFile_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(this), jm_getPath_0(l_file), this, jr_str(jr_lit(jls_e1bf5922c9c8e4a9))) ))
+    (( jm_putF_3__hSOS__xString_0_String(DownloadableInventoryItemView__uget_logUtil(this), jm_getPath_0(l_file), this, jr_str(jr_lit(jls_e1bf5922c9c8e4a9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -236,14 +236,14 @@ DownloadableInventoryItemView__m_processFile_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_write_2__hOO(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file) ))
+    (( jm_write_2__hOO__xByteArrayInputStream_AbFile(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DownloadableInventoryItemView__m_processFile_1__pO 2 2
-DownloadableInventoryItemView__m_unzip_1__pO() {
+functions -M DownloadableInventoryItemView__m_processFile_1__pO__xFileItem 2 2
+DownloadableInventoryItemView__m_unzip_1__pO__xFileItem() {
     local -i this=${1/#$jMIN/$jMINX} p_fileItem=${2/#$jMIN/$jMINX}
     local -i l_fileItem=0 l_fileName=0 l_fullPath=0 l_stringBuffer=0 l_file=0
     (( l_fileItem = p_fileItem ))
@@ -267,7 +267,7 @@ DownloadableInventoryItemView__m_unzip_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_99282aa243116317)), l_fileName), this, jr_str(jr_lit(jls_bb797ce7125e9ba7))) ))
+    (( jm_putF_3__hSOS__xString_0_String(DownloadableInventoryItemView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_99282aa243116317)), l_fileName), this, jr_str(jr_lit(jls_bb797ce7125e9ba7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -275,17 +275,17 @@ DownloadableInventoryItemView__m_unzip_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS(DownloadableInventoryItemView__uget_logUtil(this), jm_getPath_0(l_file), this, jr_str(jr_lit(jls_bb797ce7125e9ba7))) ))
+    (( jm_putF_3__hSOS__xString_0_String(DownloadableInventoryItemView__uget_logUtil(this), jm_getPath_0(l_file), this, jr_str(jr_lit(jls_bb797ce7125e9ba7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_unzip_3__hSOS(ZipFileUtil__s_getInstance_0(), l_fullPath, l_file, l_fileName) ))
+    (( jm_unzip_3__hSOS__xString_AbFile_String(ZipFileUtil__s_getInstance_0(), l_fullPath, l_file, l_fileName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M DownloadableInventoryItemView__m_unzip_1__pO 2 2
+functions -M DownloadableInventoryItemView__m_unzip_1__pO__xFileItem 2 2
 DownloadableInventoryItemView__m_getItemFilePath_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_storeFrontInterface=0 l_filePathData=0 l_stringBuffer=0
@@ -337,14 +337,14 @@ DownloadableInventoryItemView__m_getItemFilePath_0() {
     (( 0 )); return
 }
 functions -M DownloadableInventoryItemView__m_getItemFilePath_0 1 1
-DownloadableInventoryItemView__m_setRequestHashMap_1__pO() {
+DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_requestHashMap=${2/#$jMIN/$jMINX}
     local -i l_requestHashMap=0
     (( l_requestHashMap = p_requestHashMap ))
     (( DownloadableInventoryItemView__uset_requestHashMap(this, l_requestHashMap) ))
     (( 0 )); return
 }
-functions -M DownloadableInventoryItemView__m_setRequestHashMap_1__pO 2 2
+functions -M DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap 2 2
 DownloadableInventoryItemView__m_getRequestHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( DownloadableInventoryItemView__uget_requestHashMap(this) )); return

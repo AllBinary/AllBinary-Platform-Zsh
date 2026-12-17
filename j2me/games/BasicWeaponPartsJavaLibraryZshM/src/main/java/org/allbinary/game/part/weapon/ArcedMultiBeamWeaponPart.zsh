@@ -67,9 +67,9 @@ ArcedMultiBeamWeaponPart__new_7() {
     (( this )); return
 }
 functions -M ArcedMultiBeamWeaponPart__new_7 7 7
-ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO() {
+ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_angle=${3/#$jMIN/$jMINX} p_otherAngle=${4/#$jMIN/$jMINX} p_weaponProperties=${5/#$jMIN/$jMINX} p_scoreableInterface=${6/#$jMIN/$jMINX}
-    local -i l_allbinaryLayerManager=0 l_angle=0 l_otherAngle=0 l_weaponProperties=0 l_scoreableInterface=0 l_increment=0 l_minAngle=0 l_next=0 l_weaponLayer=0 l_index=0 jfirst_N73847=0
+    local -i l_allbinaryLayerManager=0 l_angle=0 l_otherAngle=0 l_weaponProperties=0 l_scoreableInterface=0 l_increment=0 l_minAngle=0 l_next=0 l_weaponLayer=0 l_index=0 jfirst_N73862=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_angle = p_angle ))
     (( l_otherAngle = p_otherAngle ))
@@ -80,16 +80,16 @@ ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO() {
     (( l_next = 0 ))
     (( l_weaponLayer = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N73847 = 1 ))
+    (( jfirst_N73862 = 1 ))
     while true; do
-        if (( (!jfirst_N73847) )); then
+        if (( (!jfirst_N73862) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73847 = 0 ))
+        (( jfirst_N73862 = 0 ))
         if (( (!jt(jb((l_index < ArcedMultiBeamWeaponPart__uget_total(this))))) )); then
             break
         fi
-        (( l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji((l_minAngle + l_increment))), l_otherAngle, l_weaponProperties, l_scoreableInterface) ))
+        (( l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO__x0_int_int_int_int_int_WeaponProperties_ScoreableInterface(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji((l_minAngle + l_increment))), l_otherAngle, l_weaponProperties, l_scoreableInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -104,5 +104,5 @@ ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO() {
     fi
     (( 0 )); return
 }
-functions -M ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO 6 6
+functions -M ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface 6 6
 

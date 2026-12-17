@@ -126,7 +126,7 @@ LicenseInitInfo__m_getServerList_0() {
     (( 0 )); return
 }
 functions -M LicenseInitInfo__m_getServerList_0 1 1
-LicenseInitInfo__m_setServerList_1__pO() {
+LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_servers=${2/#$jMIN/$jMINX}
     local -i l_servers=0
     (( l_servers = p_servers ))
@@ -135,5 +135,5 @@ LicenseInitInfo__m_setServerList_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M LicenseInitInfo__m_setServerList_1__pO 2 2
+functions -M LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList 2 2
 

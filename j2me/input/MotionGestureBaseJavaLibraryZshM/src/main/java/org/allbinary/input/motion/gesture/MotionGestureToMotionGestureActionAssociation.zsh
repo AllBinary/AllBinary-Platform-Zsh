@@ -64,29 +64,29 @@ MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0() {
     (( 0 )); return
 }
 functions -M MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0 1 1
-MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO() {
+MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0
     (( l_list = p_list ))
     (( MotionGestureToMotionGestureActionAssociation__uset_list(this, l_list) ))
     (( 0 )); return
 }
-functions -M MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO 2 2
+functions -M MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList 2 2
 MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction(this) )); return
     (( 0 )); return
 }
 functions -M MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0 1 1
-MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO() {
+MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_commandAction=${2/#$jMIN/$jMINX}
     local -i l_commandAction=0
     (( l_commandAction = p_commandAction ))
     (( MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this, l_commandAction) ))
     (( 0 )); return
 }
-functions -M MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO 2 2
-MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO() {
+functions -M MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent 2 2
+MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_aList=${2/#$jMIN/$jMINX}
     local -i l_aList=0 l_size=0 l_i=0 jfirst_N67100=0
     (( l_aList = p_aList ))
@@ -117,5 +117,5 @@ MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__p
     (( 1 )); return
     (( 0 )); return
 }
-functions -M MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO 2 2
+functions -M MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList 2 2
 

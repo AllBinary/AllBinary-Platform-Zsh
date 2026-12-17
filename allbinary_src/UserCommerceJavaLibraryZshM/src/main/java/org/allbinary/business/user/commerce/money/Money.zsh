@@ -156,7 +156,7 @@ Money__m_isValid_0() {
     (( 0 )); return
 }
 functions -M Money__m_isValid_0 1 1
-Money__m_add_1__pO() {
+Money__m_add_1__pO__xMoney() {
     local -i this=${1/#$jMIN/$jMINX} p_moreMoney=${2/#$jMIN/$jMINX}
     local -i l_moreMoney=0
     (( l_moreMoney = p_moreMoney ))
@@ -166,7 +166,7 @@ Money__m_add_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M Money__m_add_1__pO 2 2
+functions -M Money__m_add_1__pO__xMoney 2 2
 Money__m_add_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_usDollarStr=${2/#$jMIN/$jMINX}
     local -i l_usDollarStr=0
@@ -189,7 +189,7 @@ Money__m_subtract_1__pS() {
     (( 0 )); return
 }
 functions -M Money__m_subtract_1__pS 2 2
-Money__m_multiply_1__pO() {
+Money__m_multiply_1__pO__xFloat() {
     local -i this=${1/#$jMIN/$jMINX} p_multiplier=${2/#$jMIN/$jMINX}
     local -i l_multiplier=0
     (( l_multiplier = p_multiplier ))
@@ -199,7 +199,7 @@ Money__m_multiply_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M Money__m_multiply_1__pO 2 2
+functions -M Money__m_multiply_1__pO__xFloat 2 2
 Money__m_multiply_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_multiplier=${2/#$jMIN/$jMINX}
     local -i l_multiplier=0

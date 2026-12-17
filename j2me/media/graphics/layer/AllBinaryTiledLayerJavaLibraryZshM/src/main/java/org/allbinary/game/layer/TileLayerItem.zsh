@@ -61,13 +61,13 @@ TileLayerItem__new_6() {
     (( this )); return
 }
 functions -M TileLayerItem__new_6 6 6
-TileLayerItem__m_setOwner_1__pO() {
+TileLayerItem__m_setOwner_1__pO__xScreen() {
     local -i this=${1/#$jMIN/$jMINX} p_owner=${2/#$jMIN/$jMINX}
     local -i l_owner=0
     (( l_owner = p_owner ))
     (( 0 )); return
 }
-functions -M TileLayerItem__m_setOwner_1__pO 2 2
+functions -M TileLayerItem__m_setOwner_1__pO__xScreen 2 2
 TileLayerItem__m_getMinimumWidth_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jm_getWidth_0(TileLayerItem__uget_tiledLayer(this)) )); return
@@ -108,7 +108,7 @@ TileLayerItem__m_getPrefContentWidth_1__pI() {
     (( 0 )); return
 }
 functions -M TileLayerItem__m_getPrefContentWidth_1__pI 2 2
-TileLayerItem__m_paintXY_3__pOII() {
+TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -118,14 +118,14 @@ TileLayerItem__m_paintXY_3__pOII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paint_1__hO(TileLayerItem__uget_tiledLayer(this), l_graphics) ))
+    (( jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TileLayerItem__m_paintXY_3__pOII 4 4
-TileLayerItem__m_paintUnselected_3__pOII() {
+functions -M TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int 4 4
+TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
     local -i l_graphics=0 l_x=0 l_y=0
     (( l_graphics = p_graphics ))
@@ -133,7 +133,7 @@ TileLayerItem__m_paintUnselected_3__pOII() {
     (( l_y = p_y ))
     (( 0 )); return
 }
-functions -M TileLayerItem__m_paintUnselected_3__pOII 4 4
+functions -M TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int 4 4
 TileLayerItem__m_getLabel_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ABCustomItem__m_getLabel_0(this) )); return

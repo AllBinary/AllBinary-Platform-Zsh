@@ -76,12 +76,12 @@ BasicTerrainInfo__m_getAngle_0() {
     (( 0 )); return
 }
 functions -M BasicTerrainInfo__m_getAngle_0 1 1
-BasicTerrainInfo__m_setAngle_1__pO() {
+BasicTerrainInfo__m_setAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
     (( l_angle = p_angle ))
     (( BasicTerrainInfo__uset_angle(this, l_angle) ))
     (( 0 )); return
 }
-functions -M BasicTerrainInfo__m_setAngle_1__pO 2 2
+functions -M BasicTerrainInfo__m_setAngle_1__pO__xAngle 2 2
 

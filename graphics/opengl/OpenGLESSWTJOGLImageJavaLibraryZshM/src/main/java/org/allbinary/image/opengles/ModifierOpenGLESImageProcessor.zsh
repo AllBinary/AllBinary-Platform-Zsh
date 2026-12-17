@@ -70,7 +70,7 @@ ModifierOpenGLESImageProcessor__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ModifierOpenGLESImageProcessor__s_getInstance_0 0 0
-ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD() {
+ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_red=${3/#$jMIN/$jMINX} p_green=${4/#$jMIN/$jMINX} p_blue=${5/#$jMIN/$jMINX} p_alpha=${6/#$jMIN/$jMINX}
     local -i l_gl=0 l_red=0 l_green=0 l_blue=0 l_alpha=0
     (( l_gl = p_gl ))
@@ -84,5 +84,5 @@ ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD() {
     fi
     (( 0 )); return
 }
-functions -M ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD 6 6
+functions -M ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float 6 6
 

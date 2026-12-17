@@ -91,7 +91,7 @@ UniqueIdGenerator__m_initialize_1__pI() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_insert_1__hO(UniqueIdGenerator__uget_idGeneratorEntity(this), l_vector) ))
+        (( jm_insert_1__hO__xBasicArrayList(UniqueIdGenerator__uget_idGeneratorEntity(this), l_vector) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -105,7 +105,7 @@ UniqueIdGenerator__m_initialize_1__pI() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_1eae30236159109e)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_1eae30236159109e)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -138,7 +138,7 @@ UniqueIdGenerator__m_getNext_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_update_2__hSO(UniqueIdGenerator__uget_idGeneratorEntity(this), UniqueIdGenerator__uget_name(this), l_newValue) ))
+        (( jm_update_2__hSO__xString_Long(UniqueIdGenerator__uget_idGeneratorEntity(this), UniqueIdGenerator__uget_name(this), l_newValue) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -153,7 +153,7 @@ UniqueIdGenerator__m_getNext_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_ea16df8e8d94d016)), l_e) ))
+            (( jm_put_4__hSOSU__xString_0_String_0(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_ea16df8e8d94d016)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

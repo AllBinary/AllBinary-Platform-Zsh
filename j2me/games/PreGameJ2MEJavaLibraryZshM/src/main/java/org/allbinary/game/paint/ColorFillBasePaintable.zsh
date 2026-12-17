@@ -44,7 +44,7 @@ ColorFillBasePaintable__init_1() {
         (( 0 )); return
     fi
     (( ColorFillBasePaintable__initFields(this) ))
-    (( jm_setBasicColorP_1__hO(this, l_basicColor) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -63,7 +63,7 @@ ColorFillBasePaintable__new_1() {
     (( this )); return
 }
 functions -M ColorFillBasePaintable__new_1 1 1
-ColorFillBasePaintable__m_setBasicColorP_1__pO() {
+ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
@@ -74,7 +74,7 @@ ColorFillBasePaintable__m_setBasicColorP_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ColorFillBasePaintable__m_setBasicColorP_1__pO 2 2
+functions -M ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor 2 2
 ColorFillBasePaintable__m_getBasicColorP_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ColorFillBasePaintable__uget_basicColor(this) )); return
@@ -95,11 +95,11 @@ ColorFillBasePaintable__m_setColor_1__pI() {
     (( 0 )); return
 }
 functions -M ColorFillBasePaintable__m_setColor_1__pI 2 2
-ColorFillBasePaintable__m_paint_1__pO() {
+ColorFillBasePaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M ColorFillBasePaintable__m_paint_1__pO 2 2
+functions -M ColorFillBasePaintable__m_paint_1__pO__xGraphics 2 2
 

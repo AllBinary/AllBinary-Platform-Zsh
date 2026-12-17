@@ -75,7 +75,7 @@ MediaPlayerUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M MediaPlayerUtil__s_getInstance_0 0 0
-MediaPlayerUtil__m_waitForMediaPlayer_1__pO() {
+MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer() {
     local -i this=${1/#$jMIN/$jMINX} p_mediaPlayer=${2/#$jMIN/$jMINX}
     local -i l_mediaPlayer=0 l_MESSAGE=0 l_METHOD_NAME=0 l_index=0
     (( l_mediaPlayer = p_mediaPlayer ))
@@ -83,7 +83,7 @@ MediaPlayerUtil__m_waitForMediaPlayer_1__pO() {
     (( l_METHOD_NAME = jr_str(jr_lit(jls_489d9a42ff4d9e11)) ))
     (( l_index = 0 ))
     while (( jt(jb((jt(jm_isPlaying_0(l_mediaPlayer)) && jt(jb((l_index < 50)))))) )); do
-        (( jm_putF_3__hSOS(MediaPlayerUtil__uget_logUtil(this), l_MESSAGE, this, l_METHOD_NAME) ))
+        (( jm_putF_3__hSOS__xString_0_String(MediaPlayerUtil__uget_logUtil(this), l_MESSAGE, this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -98,7 +98,7 @@ MediaPlayerUtil__m_waitForMediaPlayer_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M MediaPlayerUtil__m_waitForMediaPlayer_1__pO 2 2
+functions -M MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_d340786e39727fd2=(78 111 116 32 83 116 111 112 112 101 100 32 87 97 105 116 105 110 103)
 typeset -ga jls_489d9a42ff4d9e11=(119 97 105 116)

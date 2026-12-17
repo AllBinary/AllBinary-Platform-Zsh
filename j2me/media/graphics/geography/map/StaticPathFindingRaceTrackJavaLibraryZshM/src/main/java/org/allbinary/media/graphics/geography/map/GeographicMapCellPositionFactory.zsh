@@ -69,7 +69,7 @@ GeographicMapCellPositionFactory__new_0() {
     (( this )); return
 }
 functions -M GeographicMapCellPositionFactory__new_0 0 0
-GeographicMapCellPositionFactory__m_getInstance_1__pO() {
+GeographicMapCellPositionFactory__m_getInstance_1__pO__xBasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_commonStrings=0 l_allBinaryTiledLayer=0 l_geographicMapCellPositionFactoryCanBeNull=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -86,7 +86,7 @@ GeographicMapCellPositionFactory__m_getInstance_1__pO() {
         (( 0 )); return
     fi
     if (( jt(jb((l_geographicMapCellPositionFactoryCanBeNull == 0))) )); then
-        (( jm_putF_3__hSOS(GeographicMapCellPositionFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a5fc2dbe48e5c091))), jm_intValue_0(jm_getDataId_0(l_allBinaryTiledLayer)))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(GeographicMapCellPositionFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a5fc2dbe48e5c091))), jm_intValue_0(jm_getDataId_0(l_allBinaryTiledLayer)))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -94,13 +94,13 @@ GeographicMapCellPositionFactory__m_getInstance_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hUO(GeographicMapCellPositionFactory__sget_hashtable(), jm_getDataId_0(l_allBinaryTiledLayer), l_geographicMapCellPositionFactoryCanBeNull) ))
+        (( jm_put_2__hUO__x0_Any(GeographicMapCellPositionFactory__sget_hashtable(), jm_getDataId_0(l_allBinaryTiledLayer), l_geographicMapCellPositionFactoryCanBeNull) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_geographicMapCellPositionFactoryCanBeNull )); return
     else
-        (( jm_putF_3__hSOS(GeographicMapCellPositionFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6dbfcb237b50be2e))), jm_intValue_0(jm_getDataId_0(l_allBinaryTiledLayer)))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_0_String(GeographicMapCellPositionFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6dbfcb237b50be2e))), jm_intValue_0(jm_getDataId_0(l_allBinaryTiledLayer)))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -108,7 +108,7 @@ GeographicMapCellPositionFactory__m_getInstance_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GeographicMapCellPositionFactory__m_getInstance_1__pO 2 2
+functions -M GeographicMapCellPositionFactory__m_getInstance_1__pO__xBasicGeographicMap 2 2
 GeographicMapCellPositionFactory__s_getHashtable_0() {
     (( GeographicMapCellPositionFactory__clinit() ))
     (( GeographicMapCellPositionFactory__sget_hashtable() )); return

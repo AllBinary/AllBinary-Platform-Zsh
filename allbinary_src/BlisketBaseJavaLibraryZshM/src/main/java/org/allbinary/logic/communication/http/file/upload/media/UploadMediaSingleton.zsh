@@ -180,7 +180,7 @@ UploadMediaSingleton__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS(UploadMediaSingleton__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_CONSTRUCTOR(UploadMediaSingleton__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(UploadMediaSingleton__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_CONSTRUCTOR(UploadMediaSingleton__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -249,7 +249,7 @@ UploadMediaSingleton__m_isReaderMedia_2__pSS() {
     local -i l_mediaFileType=0 l_aMediaType=0
     (( l_mediaFileType = p_mediaFileType ))
     (( l_aMediaType = p_aMediaType ))
-    (( jm_isMedia_3__hSSO(this, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_readerFileTypesHashMap(this)) )); return
+    (( jm_isMedia_3__hSSO__xString_String_0(this, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_readerFileTypesHashMap(this)) )); return
     (( 0 )); return
 }
 functions -M UploadMediaSingleton__m_isReaderMedia_2__pSS 3 3
@@ -258,11 +258,11 @@ UploadMediaSingleton__m_isWriterMedia_2__pSS() {
     local -i l_mediaFileType=0 l_aMediaType=0
     (( l_mediaFileType = p_mediaFileType ))
     (( l_aMediaType = p_aMediaType ))
-    (( jm_isMedia_3__hSSO(this, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_writerFileTypesHashMap(this)) )); return
+    (( jm_isMedia_3__hSSO__xString_String_0(this, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_writerFileTypesHashMap(this)) )); return
     (( 0 )); return
 }
 functions -M UploadMediaSingleton__m_isWriterMedia_2__pSS 3 3
-UploadMediaSingleton__m_isMedia_3__pSSO() {
+UploadMediaSingleton__m_isMedia_3__pSSO__xString_String_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_mediaFileType=${2/#$jMIN/$jMINX} p_aMediaType=${3/#$jMIN/$jMINX} p_hashMap=${4/#$jMIN/$jMINX}
     local -i l_mediaFileType=0 l_aMediaType=0 l_hashMap=0 l_mediaType=0
     (( l_mediaFileType = p_mediaFileType ))
@@ -283,7 +283,7 @@ UploadMediaSingleton__m_isMedia_3__pSSO() {
     fi
     (( 0 )); return
 }
-functions -M UploadMediaSingleton__m_isMedia_3__pSSO 4 4
+functions -M UploadMediaSingleton__m_isMedia_3__pSSO__xString_String_HashMap 4 4
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_b492c38c56a84513=(83 117 112 112 111 114 116 101 100 32 77 101 100 105 97 32 82 101 97 100 101 114 115 58 32)
 typeset -ga jls_226138538870d124=(32 87 114 105 116 101 114 115 58 32)

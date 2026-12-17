@@ -59,7 +59,7 @@ PathFindingNodeCostInfoFactory__new_1() {
     (( this )); return
 }
 functions -M PathFindingNodeCostInfoFactory__new_1 1 1
-PathFindingNodeCostInfoFactory__m_create_5__pOOOLL() {
+PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_goingToGeographicMapCellPosition=${3/#$jMIN/$jMINX} p_geographicMapCellPosition=${4/#$jMIN/$jMINX} p_costFromStart=${5/#$jMIN/$jMINX} p_costToEnd=${6/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_goingToGeographicMapCellPosition=0 l_geographicMapCellPosition=0 l_costFromStart=0 l_costToEnd=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
@@ -67,21 +67,21 @@ PathFindingNodeCostInfoFactory__m_create_5__pOOOLL() {
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
     (( l_costFromStart = p_costFromStart ))
     (( l_costToEnd = p_costToEnd ))
-    (( jm_getInstance_4__hOOLL(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd) ))
+    (( jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M PathFindingNodeCostInfoFactory__m_create_5__pOOOLL 6 6
-PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL() {
+functions -M PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long 6 6
+PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long() {
     local -i this=${1/#$jMIN/$jMINX} p_goingToGeographicMapCellPosition=${2/#$jMIN/$jMINX} p_geographicMapCellPosition=${3/#$jMIN/$jMINX} p_costFromStart=${4/#$jMIN/$jMINX} p_costToEnd=${5/#$jMIN/$jMINX}
     local -i l_goingToGeographicMapCellPosition=0 l_geographicMapCellPosition=0 l_costFromStart=0 l_costToEnd=0 l_pathFindingNodeCostInfo=0
     (( l_goingToGeographicMapCellPosition = p_goingToGeographicMapCellPosition ))
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
     (( l_costFromStart = p_costFromStart ))
     (( l_costToEnd = p_costToEnd ))
-    (( l_pathFindingNodeCostInfo = jm_getInstance_2__hOO(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition) ))
+    (( l_pathFindingNodeCostInfo = jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,8 +115,8 @@ PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL() {
     (( l_pathFindingNodeCostInfo )); return
     (( 0 )); return
 }
-functions -M PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL 5 5
-PathFindingNodeCostInfoFactory__m_getInstance_2__pOO() {
+functions -M PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long 5 5
+PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_goingToFromGeographicMapCellPosition=${2/#$jMIN/$jMINX} p_geographicMapCellPosition=${3/#$jMIN/$jMINX}
     local -i l_goingToFromGeographicMapCellPosition=0 l_geographicMapCellPosition=0
     (( l_goingToFromGeographicMapCellPosition = p_goingToFromGeographicMapCellPosition ))
@@ -124,15 +124,15 @@ PathFindingNodeCostInfoFactory__m_getInstance_2__pOO() {
     (( jr_aget(jr_aget(PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList(this), jm_getId_0(l_geographicMapCellPosition)), jm_getId_0(l_goingToFromGeographicMapCellPosition)) )); return
     (( 0 )); return
 }
-functions -M PathFindingNodeCostInfoFactory__m_getInstance_2__pOO 3 3
-PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO() {
+functions -M PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition 3 3
+PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_comingFromGeographicMapCellPosition=${3/#$jMIN/$jMINX} p_geographicMapCellPosition=${4/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0 l_comingFromGeographicMapCellPosition=0 l_geographicMapCellPosition=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
     (( l_comingFromGeographicMapCellPosition = p_comingFromGeographicMapCellPosition ))
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
-    (( jgetf_totalCostP(jm_getInstance_2__hOO(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition)) )); return
+    (( jgetf_totalCostP(jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition)) )); return
     (( 0 )); return
 }
-functions -M PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO 4 4
+functions -M PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition 4 4
 

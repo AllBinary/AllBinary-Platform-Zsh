@@ -255,7 +255,7 @@ WindowsHardware__m_getComponent_1__pI() {
 functions -M WindowsHardware__m_getComponent_1__pI 2 2
 WindowsHardware__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hardwareBuffer=0 l_size=0 l_index=0 jfirst_N72061=0 l_componentInterface=0
+    local -i l_hardwareBuffer=0 l_size=0 l_index=0 jfirst_N72104=0 l_componentInterface=0
     (( l_hardwareBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -265,12 +265,12 @@ WindowsHardware__m_toString_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72061 = 1 ))
+    (( jfirst_N72104 = 1 ))
     while true; do
-        if (( (!jfirst_N72061) )); then
+        if (( (!jfirst_N72104) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72061 = 0 ))
+        (( jfirst_N72104 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -294,22 +294,22 @@ WindowsHardware__m_toString_0() {
     (( 0 )); return
 }
 functions -M WindowsHardware__m_toString_0 1 1
-WindowsHardware__m_compareTo_1__pO() {
+WindowsHardware__m_compareTo_1__pO__xHardwareInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_hardwareInterface=${2/#$jMIN/$jMINX}
     local -i l_hardwareInterface=0
     (( l_hardwareInterface = p_hardwareInterface ))
     (( 1 )); return
     (( 0 )); return
 }
-functions -M WindowsHardware__m_compareTo_1__pO 2 2
-WindowsHardware__m_difference_1__pO() {
+functions -M WindowsHardware__m_compareTo_1__pO__xHardwareInterface 2 2
+WindowsHardware__m_difference_1__pO__xHardwareInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_hardwareInterface=${2/#$jMIN/$jMINX}
     local -i l_hardwareInterface=0
     (( l_hardwareInterface = p_hardwareInterface ))
     (( jgetf_NULL_TABLE(StdUtil__s_getInstance_0()) )); return
     (( 0 )); return
 }
-functions -M WindowsHardware__m_difference_1__pO 2 2
+functions -M WindowsHardware__m_difference_1__pO__xHardwareInterface 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_e7c296f63169020d=(87 105 110 100 111 119 115 32 72 97 114 100 119 97 114 101 32 80 114 111 102 105 108 101)
 typeset -ga jls_452f731c7edf000f=(78 111 116 32 69 110 111 117 103 104 32 68 97 116 97 32 70 111 114 32 65 32 86 97 108 105 100 32 76 105 99 101 110 115 101 32 79 110 32 87 105 110 100 111 119 115)

@@ -71,7 +71,7 @@ LogFormatUtil__new_0() {
     (( this )); return
 }
 functions -M LogFormatUtil__new_0 0 0
-LogFormatUtil__m_get_4__pSSSO() {
+LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any() {
     local -i this=${1/#$jMIN/$jMINX} p_className=${2/#$jMIN/$jMINX} p_functionName=${3/#$jMIN/$jMINX} p_specialMessage=${4/#$jMIN/$jMINX} p_exception=${5/#$jMIN/$jMINX}
     local -i l_className=0 l_functionName=0 l_specialMessage=0 l_exception=0
     (( l_className = p_className ))
@@ -84,7 +84,7 @@ LogFormatUtil__m_get_4__pSSSO() {
     fi
     (( 0 )); return
 }
-functions -M LogFormatUtil__m_get_4__pSSSO 5 5
+functions -M LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any 5 5
 LogFormatUtil__m_getS_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_className=${2/#$jMIN/$jMINX} p_functionName=${3/#$jMIN/$jMINX} p_specialMessage=${4/#$jMIN/$jMINX}
     local -i l_className=0 l_functionName=0 l_specialMessage=0
@@ -98,7 +98,7 @@ LogFormatUtil__m_getS_3__pSSS() {
     (( 0 )); return
 }
 functions -M LogFormatUtil__m_getS_3__pSSS 4 4
-LogFormatUtil__m_getO_1__pO() {
+LogFormatUtil__m_getO_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_exception=${2/#$jMIN/$jMINX}
     local -i l_exception=0
     (( l_exception = p_exception ))
@@ -108,5 +108,5 @@ LogFormatUtil__m_getO_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M LogFormatUtil__m_getO_1__pO 2 2
+functions -M LogFormatUtil__m_getO_1__pO__xAny 2 2
 

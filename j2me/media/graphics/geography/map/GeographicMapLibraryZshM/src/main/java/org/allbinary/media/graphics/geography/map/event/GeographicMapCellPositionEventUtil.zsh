@@ -63,7 +63,7 @@ GeographicMapCellPositionEventUtil__new_1() {
     (( this )); return
 }
 functions -M GeographicMapCellPositionEventUtil__new_1 1 1
-GeographicMapCellPositionEventUtil__m_update_1__pO() {
+GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPositionTracking=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPositionTracking=0
     (( l_geographicMapCellPositionTracking = p_geographicMapCellPositionTracking ))
@@ -77,8 +77,8 @@ GeographicMapCellPositionEventUtil__m_update_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GeographicMapCellPositionEventUtil__m_update_1__pO 2 2
-GeographicMapCellPositionEventUtil__m_remove_1__pO() {
+functions -M GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking 2 2
+GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPositionTracking=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPositionTracking=0
     (( l_geographicMapCellPositionTracking = p_geographicMapCellPositionTracking ))
@@ -92,5 +92,5 @@ GeographicMapCellPositionEventUtil__m_remove_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M GeographicMapCellPositionEventUtil__m_remove_1__pO 2 2
+functions -M GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking 2 2
 

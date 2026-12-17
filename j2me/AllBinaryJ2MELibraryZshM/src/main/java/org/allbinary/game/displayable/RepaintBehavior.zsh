@@ -79,14 +79,14 @@ RepaintBehavior__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M RepaintBehavior__s_getInstance_0 0 0
-RepaintBehavior__m_repaint_1__pO() {
+RepaintBehavior__m_repaint_1__pO__xCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_canvas=${2/#$jMIN/$jMINX}
     local -i l_canvas=0
     (( l_canvas = p_canvas ))
     (( 0 )); return
 }
-functions -M RepaintBehavior__m_repaint_1__pO 2 2
-RepaintBehavior__m_onChangeRepaint_1__pO() {
+functions -M RepaintBehavior__m_repaint_1__pO__xCanvas 2 2
+RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_canvas=${2/#$jMIN/$jMINX}
     local -i l_canvas=0 l_features=0 l_openGLFeatureFactory=0 l_thread=0
     (( l_canvas = p_canvas ))
@@ -115,7 +115,7 @@ RepaintBehavior__m_onChangeRepaint_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M RepaintBehavior__m_onChangeRepaint_1__pO 2 2
+functions -M RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas 2 2
 # String literals (UTF-16 code units) of this file
 typeset -ga jls_870635d4a52c7487=(82 101 112 97 105 110 116 66 101 104 97 118 105 111 114)
 

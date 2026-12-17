@@ -61,7 +61,7 @@ ThreadObjectUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ThreadObjectUtil__s_getInstance_0 0 0
-ThreadObjectUtil__m_notifyObject_1__pO() {
+ThreadObjectUtil__m_notifyObject_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
@@ -71,8 +71,8 @@ ThreadObjectUtil__m_notifyObject_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ThreadObjectUtil__m_notifyObject_1__pO 2 2
-ThreadObjectUtil__m_waitObject_1__pO() {
+functions -M ThreadObjectUtil__m_notifyObject_1__pO__xAny 2 2
+ThreadObjectUtil__m_waitObject_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
@@ -82,20 +82,20 @@ ThreadObjectUtil__m_waitObject_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ThreadObjectUtil__m_waitObject_1__pO 2 2
-ThreadObjectUtil__m_waitObjectFor_2__pOL() {
+functions -M ThreadObjectUtil__m_waitObject_1__pO__xAny 2 2
+ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX} p_delay=${3/#$jMIN/$jMINX}
     local -i l_anyType=0 l_delay=0
     (( l_anyType = p_anyType ))
     (( l_delay = p_delay ))
-    (( jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), l_anyType, l_delay) ))
+    (( jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M ThreadObjectUtil__m_waitObjectFor_2__pOL 3 3
-ThreadObjectUtil__m_processThread_1__pO() {
+functions -M ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long 3 3
+ThreadObjectUtil__m_processThread_1__pO__xRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_runnable=${2/#$jMIN/$jMINX}
     local -i l_runnable=0 l_thread=0
     (( l_runnable = p_runnable ))
@@ -109,5 +109,5 @@ ThreadObjectUtil__m_processThread_1__pO() {
     fi
     (( 0 )); return
 }
-functions -M ThreadObjectUtil__m_processThread_1__pO 2 2
+functions -M ThreadObjectUtil__m_processThread_1__pO__xRunnable 2 2
 

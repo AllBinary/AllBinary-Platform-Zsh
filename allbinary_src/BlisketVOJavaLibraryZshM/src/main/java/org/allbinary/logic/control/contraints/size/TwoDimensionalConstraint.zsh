@@ -67,20 +67,20 @@ TwoDimensionalConstraint__m_getWidth_0() {
     (( 0 )); return
 }
 functions -M TwoDimensionalConstraint__m_getWidth_0 1 1
-TwoDimensionalConstraint__m_setHeight_1__pO() {
+TwoDimensionalConstraint__m_setHeight_1__pO__xSizeConstraintInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_heightSizeConstraintInterface=${2/#$jMIN/$jMINX}
     local -i l_heightSizeConstraintInterface=0
     (( l_heightSizeConstraintInterface = p_heightSizeConstraintInterface ))
     (( TwoDimensionalConstraint__uset_heightSizeConstraintInterface(this, l_heightSizeConstraintInterface) ))
     (( 0 )); return
 }
-functions -M TwoDimensionalConstraint__m_setHeight_1__pO 2 2
-TwoDimensionalConstraint__m_setWidth_1__pO() {
+functions -M TwoDimensionalConstraint__m_setHeight_1__pO__xSizeConstraintInterface 2 2
+TwoDimensionalConstraint__m_setWidth_1__pO__xSizeConstraintInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_widthSizeConstraintInterface=${2/#$jMIN/$jMINX}
     local -i l_widthSizeConstraintInterface=0
     (( l_widthSizeConstraintInterface = p_widthSizeConstraintInterface ))
     (( TwoDimensionalConstraint__uset_widthSizeConstraintInterface(this, l_widthSizeConstraintInterface) ))
     (( 0 )); return
 }
-functions -M TwoDimensionalConstraint__m_setWidth_1__pO 2 2
+functions -M TwoDimensionalConstraint__m_setWidth_1__pO__xSizeConstraintInterface 2 2
 

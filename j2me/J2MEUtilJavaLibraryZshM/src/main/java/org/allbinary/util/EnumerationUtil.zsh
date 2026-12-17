@@ -70,23 +70,23 @@ EnumerationUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M EnumerationUtil__s_getInstance_0 0 0
-EnumerationUtil__m_hasMoreElements_1__pO() {
+EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration() {
     local -i this=${1/#$jMIN/$jMINX} p_enumeration=${2/#$jMIN/$jMINX}
     local -i l_enumeration=0
     (( l_enumeration = p_enumeration ))
     (( jm_hasMoreElements_0(l_enumeration) )); return
     (( 0 )); return
 }
-functions -M EnumerationUtil__m_hasMoreElements_1__pO 2 2
-EnumerationUtil__m_nextElement_1__pO() {
+functions -M EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration 2 2
+EnumerationUtil__m_nextElement_1__pO__xEnumeration() {
     local -i this=${1/#$jMIN/$jMINX} p_enumeration=${2/#$jMIN/$jMINX}
     local -i l_enumeration=0
     (( l_enumeration = p_enumeration ))
     (( jm_nextElement_0(l_enumeration) )); return
     (( 0 )); return
 }
-functions -M EnumerationUtil__m_nextElement_1__pO 2 2
-EnumerationUtil__m_getAsArray_1__pO() {
+functions -M EnumerationUtil__m_nextElement_1__pO__xEnumeration 2 2
+EnumerationUtil__m_getAsArray_1__pO__xEnumeration() {
     local -i this=${1/#$jMIN/$jMINX} p_enumeration=${2/#$jMIN/$jMINX}
     local -i l_enumeration=0 l_basicArrayList=0
     (( l_enumeration = p_enumeration ))
@@ -94,8 +94,8 @@ EnumerationUtil__m_getAsArray_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    while (( jt(jm_hasMoreElements_1__hO(this, l_enumeration)) )); do
-        (( jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration)) ))
+    while (( jt(jm_hasMoreElements_1__hO__xEnumeration(this, l_enumeration)) )); do
+        (( jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this, l_enumeration)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -106,5 +106,5 @@ EnumerationUtil__m_getAsArray_1__pO() {
     (( jm_toArray_0(l_basicArrayList) )); return
     (( 0 )); return
 }
-functions -M EnumerationUtil__m_getAsArray_1__pO 2 2
+functions -M EnumerationUtil__m_getAsArray_1__pO__xEnumeration 2 2
 

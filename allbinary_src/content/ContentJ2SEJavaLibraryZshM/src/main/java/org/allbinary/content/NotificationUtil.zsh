@@ -75,7 +75,7 @@ NotificationUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M NotificationUtil__s_getInstance_0 0 0
-NotificationUtil__m_notify_3__pOSS() {
+NotificationUtil__m_notify_3__pOSS__xCommand_String_String() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX} p_resource=${3/#$jMIN/$jMINX} p_message=${4/#$jMIN/$jMINX}
     local -i l_command=0 l_resource=0 l_message=0 l_context=0 l_intent=0 l_integer=0 l_notification=0 l_pendingIntent=0
     (( l_command = p_command ))
@@ -85,7 +85,7 @@ NotificationUtil__m_notify_3__pOSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_intent = jm_getIntent_1__hO(CommandUriAction__s_getInstance_0(), l_command) ))
+    (( l_intent = jm_getIntent_1__hO__xCommand(CommandUriAction__s_getInstance_0(), l_command) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,19 +97,19 @@ NotificationUtil__m_notify_3__pOSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_pendingIntent = PendingIntent__s_getActivity_4__hOIOI(l_context, 0, l_intent, 0) ))
+    (( l_pendingIntent = PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int(l_context, 0, l_intent, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLatestEventInfo_4__hOSSO(l_notification, l_context, jm_getLabel_0(l_command), l_message, l_pendingIntent) ))
+    (( jm_setLatestEventInfo_4__hOSSO__xContext_String_String_PendingIntent(l_notification, l_context, jm_getLabel_0(l_command), l_message, l_pendingIntent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_notify_2__hIO(NotificationUtil__uget_notificationManager(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_command), l_notification) ))
+    (( jm_notify_2__hIO__xint_Notification(NotificationUtil__uget_notificationManager(this), jm_hashCode_1__hO__xCommand(TsUtil__s_getInstance_0(), l_command), l_notification) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M NotificationUtil__m_notify_3__pOSS 4 4
+functions -M NotificationUtil__m_notify_3__pOSS__xCommand_String_String 4 4
 

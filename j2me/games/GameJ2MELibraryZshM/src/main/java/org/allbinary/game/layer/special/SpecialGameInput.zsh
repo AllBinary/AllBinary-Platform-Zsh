@@ -80,66 +80,66 @@ SpecialGameInput__m_strafeRight_0() {
     (( 0 )); return
 }
 functions -M SpecialGameInput__m_strafeRight_0 1 1
-SpecialGameInput__m_fire_2__pOO() {
+SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0
     (( l_layerManager = p_layerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M SpecialGameInput__m_fire_2__pOO 3 3
-SpecialGameInput__m_special1_2__pOO() {
+functions -M SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0
     (( l_layerManager = p_layerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M SpecialGameInput__m_special1_2__pOO 3 3
-SpecialGameInput__m_special2_2__pOO() {
+functions -M SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0
     (( l_layerManager = p_layerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M SpecialGameInput__m_special2_2__pOO 3 3
-SpecialGameInput__m_special3_2__pOO() {
+functions -M SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0
     (( l_layerManager = p_layerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M SpecialGameInput__m_special3_2__pOO 3 3
-SpecialGameInput__m_special4_2__pOO() {
+functions -M SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0
     (( l_layerManager = p_layerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M SpecialGameInput__m_special4_2__pOO 3 3
-SpecialGameInput__m_special5_2__pOO() {
+functions -M SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_gameKeyEvent=${3/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_gameKeyEvent=0
     (( l_layerManager = p_layerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( 0 )); return
 }
-functions -M SpecialGameInput__m_special5_2__pOO 3 3
-SpecialGameInput__m_paint_1__pO() {
+functions -M SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent 3 3
+SpecialGameInput__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M SpecialGameInput__m_paint_1__pO 2 2
-SpecialGameInput__m_paintThreed_1__pO() {
+functions -M SpecialGameInput__m_paint_1__pO__xGraphics 2 2
+SpecialGameInput__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
     (( 0 )); return
 }
-functions -M SpecialGameInput__m_paintThreed_1__pO 2 2
+functions -M SpecialGameInput__m_paintThreed_1__pO__xGraphics 2 2
 

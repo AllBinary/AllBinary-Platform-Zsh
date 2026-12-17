@@ -59,7 +59,7 @@ BasicArrayListResetablePool__m_clear_0() {
     (( 0 )); return
 }
 functions -M BasicArrayListResetablePool__m_clear_0 1 1
-BasicArrayListResetablePool__m_remove_1__pO() {
+BasicArrayListResetablePool__m_remove_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0 l_size=0
     (( l_key = p_key ))
@@ -70,9 +70,9 @@ BasicArrayListResetablePool__m_remove_1__pO() {
     if (( jt(jb((l_size > 0))) )); then
         (( jm_removeAt_1__hI(BasicArrayListResetablePool__uget_buffers(this), ji((l_size - 1))) )); return
     else
-        (( jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key) )); return
+        (( jm_getInstance_1__hO__xAny(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key) )); return
     fi
     (( 0 )); return
 }
-functions -M BasicArrayListResetablePool__m_remove_1__pO 2 2
+functions -M BasicArrayListResetablePool__m_remove_1__pO__xAny 2 2
 

@@ -70,7 +70,7 @@ ColorUtil__s_getInstance_0() {
     (( 0 )); return
 }
 functions -M ColorUtil__s_getInstance_0 0 0
-ColorUtil__m_isGreyishOrWhiteLike_1__pO() {
+ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor() {
     local -i this=${1/#$jMIN/$jMINX} p_color=${2/#$jMIN/$jMINX}
     local -i l_color=0
     (( l_color = p_color ))
@@ -80,8 +80,8 @@ ColorUtil__m_isGreyishOrWhiteLike_1__pO() {
     (( 1 )); return
     (( 0 )); return
 }
-functions -M ColorUtil__m_isGreyishOrWhiteLike_1__pO 2 2
-ColorUtil__m_isDark_1__pO() {
+functions -M ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor 2 2
+ColorUtil__m_isDark_1__pO__xColor() {
     local -i this=${1/#$jMIN/$jMINX} p_color=${2/#$jMIN/$jMINX}
     local -i l_color=0
     (( l_color = p_color ))
@@ -91,5 +91,5 @@ ColorUtil__m_isDark_1__pO() {
     (( 0 )); return
     (( 0 )); return
 }
-functions -M ColorUtil__m_isDark_1__pO 2 2
+functions -M ColorUtil__m_isDark_1__pO__xColor 2 2
 

@@ -70,7 +70,7 @@ TestInputForMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0() {
     (( 0 )); return
 }
 functions -M TestInputForMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0 1 1
-TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO() {
+TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionRectanglesImageComparisonResultsEvent=${2/#$jMIN/$jMINX}
     local -i l_motionRectanglesImageComparisonResultsEvent=0
     (( l_motionRectanglesImageComparisonResultsEvent = p_motionRectanglesImageComparisonResultsEvent ))
@@ -84,18 +84,18 @@ TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonRe
     fi
     (( 0 )); return
 }
-functions -M TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO 2 2
-TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO() {
+functions -M TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent 2 2
+TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryEventObject=${2/#$jMIN/$jMINX}
     local -i l_allBinaryEventObject=0
     (( l_allBinaryEventObject = p_allBinaryEventObject ))
-    (( jm_onMotionRectanglesImageComparisonResultsEvent_1__hO(this, l_allBinaryEventObject) ))
+    (( jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent(this, l_allBinaryEventObject) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 0 )); return
 }
-functions -M TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO 2 2
+functions -M TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 TestInputForMotionRectanglesResultsWorker__m_isRunning_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TestInputForMotionRectanglesResultsWorker__uget_running(this) )); return
@@ -112,9 +112,9 @@ TestInputForMotionRectanglesResultsWorker__m_setRunning_1__pZ() {
 functions -M TestInputForMotionRectanglesResultsWorker__m_setRunning_1__pZ 2 2
 TestInputForMotionRectanglesResultsWorker__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_timeHelper=0 l_motionRectangles=0 l_motionRectangleVector=0 l_rectangle=0 l_robotHashtable=0 l_inputTypeNameArray=0 l_size=0 l_index=0 jfirst_N72789=0 l_inputTypeNameString=0 l_inputRobotInterface=0 l_e=0
+    local -i l_timeHelper=0 l_motionRectangles=0 l_motionRectangleVector=0 l_rectangle=0 l_robotHashtable=0 l_inputTypeNameArray=0 l_size=0 l_index=0 jfirst_N72859=0 l_inputTypeNameString=0 l_inputRobotInterface=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS(TestInputForMotionRectanglesResultsWorker__uget_logUtil(this), jgetf_START(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this)), this, jgetf_RUN(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TestInputForMotionRectanglesResultsWorker__uget_logUtil(this), jgetf_START(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this)), this, jgetf_RUN(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -153,12 +153,12 @@ TestInputForMotionRectanglesResultsWorker__m_run_0() {
             fi
             (( l_size = jr_alen(l_inputTypeNameArray) ))
             (( l_index = 0 ))
-            (( jfirst_N72789 = 1 ))
+            (( jfirst_N72859 = 1 ))
             while true; do
-                if (( (!jfirst_N72789) )); then
+                if (( (!jfirst_N72859) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N72789 = 0 ))
+                (( jfirst_N72859 = 0 ))
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
@@ -170,7 +170,7 @@ TestInputForMotionRectanglesResultsWorker__m_run_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_mouseMoveToTarget_1__hO(l_inputRobotInterface, l_rectangle) ))
+                (( jm_mouseMoveToTarget_1__hO__xRectangle(l_inputRobotInterface, l_rectangle) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -278,15 +278,15 @@ TestInputForMotionRectanglesResultsWorker__m_run_0() {
             fi
         fi
         (( TestInputForMotionRectanglesResultsWorker__uset_index(this, jladd(TestInputForMotionRectanglesResultsWorker__uget_index(this), 1)) ))
-        (( jm_remove_1__hO(jm_getMotionRectanglesVector_0(this), l_motionRectangles) ))
+        (( jm_remove_1__hO__xMotionRectangles(jm_getMotionRectanglesVector_0(this), l_motionRectangles) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(TestInputForMotionRectanglesResultsWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TestInputForMotionRectanglesResultsWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS(TestInputForMotionRectanglesResultsWorker__uget_logUtil(this), jgetf_END(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this)), this, jgetf_RUN(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(TestInputForMotionRectanglesResultsWorker__uget_logUtil(this), jgetf_END(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this)), this, jgetf_RUN(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -295,7 +295,7 @@ TestInputForMotionRectanglesResultsWorker__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU(TestInputForMotionRectanglesResultsWorker__uget_logUtil(this), jgetf_EXCEPTION(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this)), this, jgetf_RUN(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(TestInputForMotionRectanglesResultsWorker__uget_logUtil(this), jgetf_EXCEPTION(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this)), this, jgetf_RUN(TestInputForMotionRectanglesResultsWorker__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
