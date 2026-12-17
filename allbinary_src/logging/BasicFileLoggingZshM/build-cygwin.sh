@@ -189,6 +189,9 @@ if [ "$errors" = "0" ]; then
         last="$(grep -v -E '^[[:space:]]*$' run_clinits.txt | tail -2)"
         keyline="$(echo "$last" | head -1)"
         countline="$(echo "$last" | tail -1)"
+        # The run's last two lines in the build log (the initializer totals are read from the count lines)
+        echo "$keyline"
+        echo "$countline"
         if [ "$keyline" != "Zsh static initializers key: $key" ]; then
             errors=$((errors + 1))
             reasons="$reasons; the line before the count line is not this run's key line"
