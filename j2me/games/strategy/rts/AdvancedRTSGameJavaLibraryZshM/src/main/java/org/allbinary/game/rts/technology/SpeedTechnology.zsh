@@ -111,8 +111,10 @@ SpeedTechnology__m_getUpgradeCost_0() {
 functions -M SpeedTechnology__m_getUpgradeCost_0 1 1
 SpeedTechnology__m_isUpgradeable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getLevel_0(this) < jm_getMaxLevel_0(this)))) )); then
+    if (( (jt(jb((jm_getLevel_0(this) < jm_getMaxLevel_0(this)))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

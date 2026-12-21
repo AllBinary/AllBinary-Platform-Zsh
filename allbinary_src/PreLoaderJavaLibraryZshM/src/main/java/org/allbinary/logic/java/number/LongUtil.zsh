@@ -60,7 +60,7 @@ LongUtil__s_fillIn_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_length_0(l_frameStringBuffer) < LongData__sget_MAX_LONG_LENGTH()))) )); then
+    if (( (jt(jb((jm_length_0(l_frameStringBuffer) < LongData__sget_MAX_LONG_LENGTH()))) && (jexc == 0)) )); then
         (( l_commonPhoneStrings = CommonPhoneStrings__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -87,6 +87,8 @@ LongUtil__s_fillIn_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_append_1__hS(l_frameStringBuffer, l_end) ))
     if (( (jexc != 0) )); then

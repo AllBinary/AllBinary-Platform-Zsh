@@ -59,24 +59,30 @@ GenericOperatingSystem__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getName_0(l_systemProperties))) )); then
+    if (( (jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getName_0(l_systemProperties))) && (jexc == 0)) )); then
         (( GenericOperatingSystem__uset_osName(this, l_EMPTY_STRING) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( GenericOperatingSystem__uset_osName(this, jm_getName_0(l_systemProperties)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    if (( jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties))) )); then
+    if (( (jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getArch_0(l_systemProperties))) && (jexc == 0)) )); then
         (( GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( GenericOperatingSystem__uset_osArch(this, jm_getArch_0(l_systemProperties)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    if (( jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties))) )); then
+    if (( (jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getVersion_0(l_systemProperties))) && (jexc == 0)) )); then
         (( GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( GenericOperatingSystem__uset_osVersion(this, jm_getVersion_0(l_systemProperties)) ))
         if (( (jexc != 0) )); then
@@ -174,7 +180,7 @@ GenericOperatingSystem__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this))) ))
+    (( jm_append_1__hS(l_osBuffer, jm_getArch_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -182,7 +188,7 @@ GenericOperatingSystem__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this))) ))
+    (( jm_append_1__hS(l_osBuffer, jm_getVersion_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

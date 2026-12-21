@@ -111,7 +111,7 @@ CategoryHierarchy__init_b_3() {
         (( 0 )); return
     fi
     (( CategoryHierarchy__initFields(this) ))
-    (( l_levelString = jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0()))) ))
+    (( l_levelString = jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

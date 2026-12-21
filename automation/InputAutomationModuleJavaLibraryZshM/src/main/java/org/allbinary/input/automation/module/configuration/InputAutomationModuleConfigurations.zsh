@@ -77,7 +77,7 @@ InputAutomationModuleConfigurations__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getLength_0(l_nodeList) > 0))) )); then
+    if (( (jt(jb((jm_getLength_0(l_nodeList) > 0))) && (jexc == 0)) )); then
         (( l_nameNodeList = jm_getElementsByTagName_1__hS(l_document, InputAutomationModuleData__sget_NAME()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -93,7 +93,7 @@ InputAutomationModuleConfigurations__init_2() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N78409 = 0 ))
-            if (( (!jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) )); then
+            if (( ((!jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_node = jm_item_1__hI(l_nameNodeList, l_index) ))
@@ -108,6 +108,8 @@ InputAutomationModuleConfigurations__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -153,7 +155,7 @@ InputAutomationModuleConfigurations__init_b_2() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N78845 = 0 ))
-        if (( (!jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) )); then
+        if (( ((!jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) || (jexc != 0)) )); then
             break
         fi
         (( l_node = jm_item_1__hI(l_nameNodeList, l_index) ))

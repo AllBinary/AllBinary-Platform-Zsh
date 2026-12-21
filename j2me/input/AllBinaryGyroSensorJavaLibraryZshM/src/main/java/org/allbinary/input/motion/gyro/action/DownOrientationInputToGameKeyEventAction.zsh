@@ -46,11 +46,13 @@ DownOrientationInputToGameKeyEventAction__initFields() {
 functions -M DownOrientationInputToGameKeyEventAction__initFields 1 1
 DownOrientationInputToGameKeyEventAction__s_getInstance_0() {
     (( DownOrientationInputToGameKeyEventAction__clinit() ))
-    if (( jt(jb((DownOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((DownOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( DownOrientationInputToGameKeyEventAction__sset_instance(DownOrientationInputToGameKeyEventAction__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( DownOrientationInputToGameKeyEventAction__sget_instance() )); return
     (( 0 )); return

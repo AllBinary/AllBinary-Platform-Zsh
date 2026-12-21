@@ -252,6 +252,9 @@ BasicDecimal__m_divideint_1__pI() {
     local -i l_value=0
     (( l_value = p_value ))
     (( BasicDecimal__uset_units(this, jldiv(BasicDecimal__uget_units(this), l_value)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_updateScaled_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -264,6 +267,9 @@ BasicDecimal__m_dividelong_1__pL() {
     local -i l_value=0
     (( l_value = p_value ))
     (( BasicDecimal__uset_units(this, jldiv(BasicDecimal__uget_units(this), l_value)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_updateScaled_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -295,6 +301,9 @@ functions -M BasicDecimal__m_getUnscaled_0 1 1
 BasicDecimal__m_updateScaled_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( BasicDecimal__uset_scaled(this, ji((jldiv(BasicDecimal__uget_units(this), BasicDecimal__uget_factorValue(this))))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M BasicDecimal__m_updateScaled_0 1 1

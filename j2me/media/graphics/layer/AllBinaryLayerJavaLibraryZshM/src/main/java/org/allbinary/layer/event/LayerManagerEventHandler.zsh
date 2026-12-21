@@ -88,11 +88,13 @@ LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManagerEventListener=${2/#$jMIN/$jMINX}
     local -i l_layerManagerEventListener=0
     (( l_layerManagerEventListener = p_layerManagerEventListener ))
-    if (( jt(jnot(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -127,13 +129,13 @@ LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N68378=0 l_layerManagerEventListener=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N68384=0 l_layerManagerEventListener=0 l_e=0
     (( l_eventObject = p_eventObject ))
     (( l_index = jm_size_0(LayerManagerEventHandler__uget_list(this)) ))
-    (( jfirst_N68378 = 1 ))
+    (( jfirst_N68384 = 1 ))
     while true; do
-        (( jfirst_N68378 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        (( jfirst_N68384 = 0 ))
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         while true; do
@@ -171,13 +173,13 @@ LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
 functions -M LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject 2 2
 LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N68870=0 l_layerManagerEventListener=0 l_e=0 l_eventListenerInterfaceList=0 l_eventListenerInterface=0 l_layerManagerEventListenerInterface=0 l_listenerIndex=0
+    local -i l_eventObject=0 l_index=0 jfirst_N68876=0 l_layerManagerEventListener=0 l_e=0 l_eventListenerInterfaceList=0 l_eventListenerInterface=0 l_layerManagerEventListenerInterface=0 l_listenerIndex=0
     (( l_eventObject = p_eventObject ))
     (( l_index = jm_size_0(LayerManagerEventHandler__uget_list(this)) ))
-    (( jfirst_N68870 = 1 ))
+    (( jfirst_N68876 = 1 ))
     while true; do
-        (( jfirst_N68870 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        (( jfirst_N68876 = 0 ))
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         while true; do
@@ -210,9 +212,9 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject() {
     (( l_eventListenerInterface = 0 ))
     (( l_layerManagerEventListenerInterface = 0 ))
     (( l_listenerIndex = 0 ))
-    while (( jt(jb((l_listenerIndex < jm_size_0(l_eventListenerInterfaceList)))) )); do
+    while (( (jt(jb((l_listenerIndex < jm_size_0(l_eventListenerInterfaceList)))) && (jexc == 0)) )); do
         while true; do
-            (( l_eventListenerInterface = jr_aget(jgetf_objectArray(l_eventListenerInterfaceList), l_listenerIndex) ))
+            (( l_eventListenerInterface = jr_keep(jr_aget(jgetf_objectArray(l_eventListenerInterfaceList), l_listenerIndex), l_eventListenerInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi

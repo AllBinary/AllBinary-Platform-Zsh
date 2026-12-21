@@ -82,7 +82,7 @@ EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_userEmailEventNameData = p_userEmailEventNameData ))
     (( l_userVector = p_userVector ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -103,6 +103,8 @@ EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_userEmailEventHandler = UserEmailEventHandler__new_0() ))
     if (( (jexc != 0) )); then

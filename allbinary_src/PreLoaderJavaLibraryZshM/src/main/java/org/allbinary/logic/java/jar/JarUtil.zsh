@@ -78,12 +78,12 @@ JarUtil__m_show_0() {
                 break
             fi
             if (( jt(jb((l_entry != 0))) )); then
-                if (( jt(jnot(jm_isDirectory_0(l_entry))) )); then
+                if (( (jt(jnot(jm_isDirectory_0(l_entry))) && (jexc == 0)) )); then
                     (( l_offset = 0 ))
                     (( l_i = 0 ))
-                    while (( jt(jb((((l_i = jm_read_3__hAII__xbyteA_int_int(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset))))) != ((-1))))) )); do
+                    while (( (jt(jb((((l_i = jr_keep(jm_read_3__hAII__xbyteA_int_int(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset))), l_i))) != ((-1))))) && (jexc == 0)) )); do
                         (( l_offset = ji((l_offset + l_i)) ))
-                        if (( jt(jb((l_offset >= jr_alen(l_cache)))) )); then
+                        if (( (jt(jb((l_offset >= jr_alen(l_cache)))) && (jexc == 0)) )); then
                             (( l_newcache = jr_newArray(ji((jr_alen(l_cache) + 1024))) ))
                             if (( (jexc != 0) )); then
                                 break
@@ -93,6 +93,8 @@ JarUtil__m_show_0() {
                                 break
                             fi
                             (( l_cache = l_newcache ))
+                        elif (( (jexc != 0) )); then
+                            break
                         fi
                     done
                     if (( (jexc != 0) )); then
@@ -110,6 +112,8 @@ JarUtil__m_show_0() {
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             else
                 break

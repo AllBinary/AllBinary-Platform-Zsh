@@ -269,11 +269,13 @@ TransactionResult__m_getValues_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_containsKey_1__hS(TransactionResult__uget_keyValuePairs(this), l_key)) )); then
+        if (( (jt(jm_containsKey_1__hS(TransactionResult__uget_keyValuePairs(this), l_key)) && (jexc == 0)) )); then
             (( jm_add_1__hU(l_valueVector, jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), l_key)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( l_stringUtil = StringUtil__s_getInstance_0() ))
             if (( (jexc != 0) )); then

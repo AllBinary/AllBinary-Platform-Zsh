@@ -369,7 +369,7 @@ ResizeImageJPanel_1__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_percent = Integer__s_valueOf_1__hO__xString(jm_getSelectedItem_0(ResizeImageJPanel_1__uget_jComboBox1(this))) ))
+        (( l_percent = Integer__s_valueOfString_1(jm_getSelectedItem_0(ResizeImageJPanel_1__uget_jComboBox1(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -386,26 +386,30 @@ ResizeImageJPanel_1__m_run_0() {
             break
         fi
         (( l_generatedBufferedImageArray = 0 ))
-        if (( jt(jb((jm_intValue_0(l_percentAsFloat) != ((-1))))) )); then
-            (( l_generatedBufferedImageArray = jm_createBufferedImage2_3__hUOZ__x0_Float_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_percentAsFloat, 1) ))
+        if (( (jt(jb((jm_intValue_0(l_percentAsFloat) != ((-1))))) && (jexc == 0)) )); then
+            (( l_generatedBufferedImageArray = jr_keep(jm_createBufferedImage2_3__hUOZ__x0_Float_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_percentAsFloat, 1), l_generatedBufferedImageArray) ))
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((jm_intValue_0(l_percent) != ((-1))))) )); then
-            (( l_generatedBufferedImageArray = jm_createBufferedImageForResize_3__hUOZ__x0_Integer_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_percent, 1) ))
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_intValue_0(l_percent) != ((-1))))) && (jexc == 0)) )); then
+            (( l_generatedBufferedImageArray = jr_keep(jm_createBufferedImageForResize_3__hUOZ__x0_Integer_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_percent, 1), l_generatedBufferedImageArray) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
-            (( l_width = Integer__s_valueOf_1__hO__xString(jm_getText_0(ResizeImageJPanel_1__uget_jTextField1(this))) ))
+            (( l_width = Integer__s_valueOfString_1(jm_getText_0(ResizeImageJPanel_1__uget_jTextField1(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_height = Integer__s_valueOf_1__hO__xString(jm_getText_0(ResizeImageJPanel_1__uget_jTextField2(this))) ))
+            (( l_height = Integer__s_valueOfString_1(jm_getText_0(ResizeImageJPanel_1__uget_jTextField2(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_generatedBufferedImageArray = jm_createBufferedImage3_4__hUOOZ__x0_Integer_Integer_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_width, l_height, 1) ))
+            (( l_generatedBufferedImageArray = jr_keep(jm_createBufferedImage3_4__hUOOZ__x0_Integer_Integer_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_width, l_height, 1), l_generatedBufferedImageArray) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -436,7 +440,7 @@ ResizeImageJPanel_1__m_run_0() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N74331 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_generatedBufferedImageArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_generatedBufferedImageArray))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_saveWithBatik_2__hUO(l_imagePersistanceUtil, FileWrapperUtil__s_wrapFile_1__hO(jr_aget(l_files, l_index)), jr_aget(l_generatedBufferedImageArray, l_index)) ))
@@ -526,7 +530,7 @@ ResizeImageJPanel_2__m_run_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_bufferedImage = jr_aget(l_bufferedImageArray, 0) ))
+            (( l_bufferedImage = jr_keep(jr_aget(l_bufferedImageArray, 0), l_bufferedImage) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -621,7 +625,7 @@ ResizeImageJPanel_3__m_run_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_bufferedImage = jr_aget(l_bufferedImageArray, 0) ))
+            (( l_bufferedImage = jr_keep(jr_aget(l_bufferedImageArray, 0), l_bufferedImage) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -716,7 +720,7 @@ ResizeImageJPanel_4__m_run_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_bufferedImage = jr_aget(l_bufferedImageArray, 0) ))
+            (( l_bufferedImage = jr_keep(jr_aget(l_bufferedImageArray, 0), l_bufferedImage) ))
             if (( (jexc != 0) )); then
                 break
             fi

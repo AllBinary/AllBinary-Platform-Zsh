@@ -58,21 +58,27 @@ OrderItemsHelperFactory__new_0() {
 functions -M OrderItemsHelperFactory__new_0 0 0
 OrderItemsHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_pageContext=0 l_e=0
+    local -i l_hashMap=0 l_pageContext=0 jret_N68555=0 l_e=0
     (( l_hashMap = p_hashMap ))
     (( l_pageContext = p_pageContext ))
     while true; do
-        (( OrderItemsHelper__new_2(l_hashMap, l_pageContext) )); return
+        (( jret_N68555 = OrderItemsHelper__new_2(l_hashMap, l_pageContext) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N68555 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(OrderItemsHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(OrderItemsHelperFactory__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

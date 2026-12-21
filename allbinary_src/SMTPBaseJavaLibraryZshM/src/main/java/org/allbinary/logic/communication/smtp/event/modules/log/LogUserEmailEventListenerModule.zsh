@@ -60,7 +60,7 @@ LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_userEmailInfoEvent=${2/#$jMIN/$jMINX}
     local -i l_userEmailInfoEvent=0 l_message=0
     (( l_userEmailInfoEvent = p_userEmailInfoEvent ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_message = jr_concat(jr_str(jr_lit(jls_b03d614fbc870d8f)), jm_toString_0(l_userEmailInfoEvent)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -69,6 +69,8 @@ LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

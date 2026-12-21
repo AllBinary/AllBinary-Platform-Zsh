@@ -69,7 +69,7 @@ KeyCharDefaultComboBoxModelFactory__s_getInstance_0() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N66921 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_keyArray))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_keyArray))))) || (jexc != 0)) )); then
             break
         fi
         (( l_nextKey = jr_aget(l_keyArray, l_index) ))

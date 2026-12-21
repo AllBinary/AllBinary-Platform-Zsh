@@ -32,11 +32,13 @@ AndroidAPI9KeyFactory__initFields() {
 functions -M AndroidAPI9KeyFactory__initFields 1 1
 AndroidAPI9KeyFactory__s_getInstance_0() {
     (( AndroidAPI9KeyFactory__clinit() ))
-    if (( jt(jb((AndroidAPI9KeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((AndroidAPI9KeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( AndroidAPI9KeyFactory__sset_instance(AndroidAPI9KeyFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( AndroidAPI9KeyFactory__sget_instance() )); return
     (( 0 )); return

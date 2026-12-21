@@ -46,7 +46,7 @@ StoreEmailInfo__init_3() {
         (( 0 )); return
     fi
     (( StoreEmailInfo__initFields(this) ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_commonStrings = CommonStrings__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -55,6 +55,8 @@ StoreEmailInfo__init_3() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( StoreEmailInfo__uset_storeFrontInterface(this, l_storeFrontInterface) ))
     (( jm_init_0(this) ))

@@ -52,11 +52,13 @@ BasicItem__init_1() {
         (( 0 )); return
     fi
     (( BasicItem__initFields(this) ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_74178ac7034ba3f7))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( BasicItem__uset_itemId(this, jm_get_1__hS(l_itemHashMap, jgetf_ID(BasicItem__uget_basicItemData(this)))) ))
     if (( (jexc != 0) )); then
@@ -114,7 +116,7 @@ BasicItem__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicItem__uset_category(this, jm_get_1__hU(l_itemHashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this)))) ))
+    (( BasicItem__uset_category(this, jm_get_1__hS(l_itemHashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -154,7 +156,7 @@ BasicItem__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDownloads_1__hO__xString(this, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this)))) ))
+    (( jm_setDownloads_1__hS(this, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -197,11 +199,13 @@ BasicItem__init_0() {
         (( 0 )); return
     fi
     (( BasicItem__initFields(this) ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicItem__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_EMPTY = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
@@ -451,17 +455,21 @@ BasicItem__m_setDownloads_1__pS() {
     local -i l_value=0 l_downloadInteger=0
     (( l_value = p_value ))
     (( BasicItem__uset_downloads(this, l_value) ))
-    if (( jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), BasicItem__uget_downloads(this)))) )); then
+    if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), BasicItem__uget_downloads(this)))) && (jexc == 0)) )); then
         (( l_downloadInteger = Integer__s_valueOfString_1(BasicItem__uget_downloads(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jm_intValue_0(l_downloadInteger) != 0))) )); then
+        if (( (jt(jb((jm_intValue_0(l_downloadInteger) != 0))) && (jexc == 0)) )); then
             (( jm_setDownloadable_1__hZ(this, 1) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -712,11 +720,13 @@ functions -M BasicItem__m_getTotal_0 1 1
 BasicItem__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_calendar=0 l_time=0
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_510e21a280cb92c4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
@@ -778,7 +788,7 @@ BasicItem__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hUS__x0_String(l_hashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this)), BasicItem__uget_category(this)) ))
+    (( jm_put_2__hSS(l_hashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this)), BasicItem__uget_category(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -822,7 +832,7 @@ BasicItem__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(l_hashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this)), jm_getDownloads_0(this)) ))
+    (( jm_put_2__hSS(l_hashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this)), jm_getDownloads_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -849,11 +859,13 @@ functions -M BasicItem__m_toHashMap_0 1 1
 BasicItem__m_toVector_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_values=0 l_calendar=0 l_time=0
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1961768a6124a510))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_values = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -923,15 +935,15 @@ BasicItem__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, jm_getSmallImage_0(this)) ))
+    (( jm_add_1__hS(l_values, jm_getSmallImage_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, jm_getMediumImage_0(this)) ))
+    (( jm_add_1__hS(l_values, jm_getMediumImage_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, jm_getLargeImage_0(this)) ))
+    (( jm_add_1__hS(l_values, jm_getLargeImage_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -963,7 +975,7 @@ BasicItem__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, jm_getDownloads_0(this)) ))
+    (( jm_add_1__hS(l_values, jm_getDownloads_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

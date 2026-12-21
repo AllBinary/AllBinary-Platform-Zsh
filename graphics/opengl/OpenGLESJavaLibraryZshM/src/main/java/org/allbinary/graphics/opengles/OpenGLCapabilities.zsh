@@ -212,9 +212,12 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10() {
         fi
         if (( jt(jb((OpenGLCapabilities__uget_glShaderVersionString(this) == 0))) )); then
             (( OpenGLCapabilities__uset_glShaderVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
         while true; do
-            if (( jt(jb((jt(jb((OpenGLCapabilities__uget_glShaderVersionString(this) != 0))) && jt(jb((String__m_indexOfChar_1(OpenGLCapabilities__uget_glShaderVersionString(this), 46) >= 0)))))) )); then
+            if (( (jt(jb((jt(jb((OpenGLCapabilities__uget_glShaderVersionString(this) != 0))) && jt(jb((String__m_indexOfChar_1(OpenGLCapabilities__uget_glShaderVersionString(this), 46) >= 0)))))) && (jexc == 0)) )); then
                 (( l_startIndex = String__m_lastIndexOfChar_1(OpenGLCapabilities__uget_glShaderVersionString(this), 32) ))
                 if (( (jexc != 0) )); then
                     break
@@ -229,6 +232,8 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             break
         done
@@ -259,22 +264,31 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), OpenGLCapabilities__uget_GL_EXT_GPU_SHADER_100(this)) >= 0))) )); then
+        if (( (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), OpenGLCapabilities__uget_GL_EXT_GPU_SHADER_100(this)) >= 0))) && (jexc == 0)) )); then
             (( OpenGLCapabilities__uset_glExtensionGPUShader100(this, 1) ))
+        elif (( (jexc != 0) )); then
+            break
         else
             (( OpenGLCapabilities__uset_glExtensionGPUShader100(this, 0) ))
         fi
-        if (( jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), OpenGLCapabilities__uget_GL_EXT_GPU_SHADER4(this)) >= 0))) )); then
+        if (( (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), OpenGLCapabilities__uget_GL_EXT_GPU_SHADER4(this)) >= 0))) && (jexc == 0)) )); then
             (( OpenGLCapabilities__uset_glExtensionGPUShader4(this, 1) ))
+        elif (( (jexc != 0) )); then
+            break
         else
             (( OpenGLCapabilities__uset_glExtensionGPUShader4(this, 0) ))
         fi
         if (( jt(jb((OpenGLCapabilities__uget_glRenderer(this) == 0))) )); then
             (( OpenGLCapabilities__uset_glRenderer(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-        if (( jt(jb((jm_indexOf_1__hS(jm_toLowerCase_0(OpenGLCapabilities__uget_glRenderer(this)), jr_str(jr_lit(jls_b4e38f62a7d6c1b1))) >= 0))) )); then
+        if (( (jt(jb((jm_indexOf_1__hS(jm_toLowerCase_0(OpenGLCapabilities__uget_glRenderer(this)), jr_str(jr_lit(jls_b4e38f62a7d6c1b1))) >= 0))) && (jexc == 0)) )); then
             (( OpenGLCapabilities__uset_acceleratedString(this, jr_concat(jr_str(jr_lit(jls_14093f6a314f3fd6)), OpenGLCapabilities__uget_glRenderer(this))) ))
             (( OpenGLCapabilities__uset_possiblyAccelerated(this, 0) ))
+        elif (( (jexc != 0) )); then
+            break
         else
             (( OpenGLCapabilities__uset_acceleratedString(this, jr_concat(jr_str(jr_lit(jls_4b295e30ef867a43)), OpenGLCapabilities__uget_glRenderer(this))) ))
             (( OpenGLCapabilities__uset_possiblyAccelerated(this, 1) ))
@@ -282,11 +296,18 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10() {
         (( OpenGLCapabilities__uset_glExtensionDrawTexture(this, 0) ))
         if (( jt(jb((OpenGLCapabilities__uget_glVersionString(this) == 0))) )); then
             (( OpenGLCapabilities__uset_glVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this)) ))
-        elif (( jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_dabf99f263223979))) >= 0))) )); then
+        elif (( (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_dabf99f263223979))) >= 0))) && (jexc == 0)) )); then
             (( OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_0(this)) ))
-        elif (( jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_6c339dfbce2c15dd))) >= 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_6c339dfbce2c15dd))) >= 0))) && (jexc == 0)) )); then
             (( OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this)) ))
+        elif (( (jexc != 0) )); then
+            break
         else
             (( OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this)) ))
         fi
@@ -297,34 +318,44 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10() {
         fi
         if (( jt(jb((OpenGLCapabilities__uget_glVendor(this) == 0))) )); then
             (( OpenGLCapabilities__uset_glVendor(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
         if (( jt(jb((OpenGLCapabilities__uget_glExtensions(this) == 0))) )); then
             (( OpenGLCapabilities__uset_glExtensions(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
         if (( jt(OpenGLCapabilities__uget_possiblyAccelerated(this)) )); then
             (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_7eb9a49f3e31ed87))), (jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this))))), jr_str(jr_lit(jls_c1fcfbc1bafaf689))), jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))), this, l_METHOD_NAME) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt((jb((jt(jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this)))) || jt(jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory))))))) )); then
-                if (( jt(AndroidUtil__s_isAndroid_0()) )); then
+            if (( (jt((jb((jt(jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this)))) || jt(jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory))))))) && (jexc == 0)) )); then
+                if (( (jt(AndroidUtil__s_isAndroid_0()) && (jexc == 0)) )); then
                     (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_abf0d5bc728599a8)), this, l_METHOD_NAME) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 else
                     (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_0e7294ef0056c5c8)), this, l_METHOD_NAME) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
         (( l_stringUtil = StringUtil__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))) )); then
+        if (( (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))) && (jexc == 0)) )); then
             if (( jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(this)) )); then
                 (( jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0()) ))
                 if (( (jexc != 0) )); then
@@ -352,6 +383,8 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10() {
                     break
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(l_stringUtil, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))) ))
             if (( (jexc != 0) )); then

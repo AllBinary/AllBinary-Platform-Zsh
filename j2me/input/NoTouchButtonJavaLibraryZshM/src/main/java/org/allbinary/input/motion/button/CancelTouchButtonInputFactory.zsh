@@ -51,11 +51,13 @@ CancelTouchButtonInputFactory__initFields() {
 functions -M CancelTouchButtonInputFactory__initFields 1 1
 CancelTouchButtonInputFactory__s_getInstance_0() {
     (( CancelTouchButtonInputFactory__clinit() ))
-    if (( jt(jb((CancelTouchButtonInputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((CancelTouchButtonInputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( CancelTouchButtonInputFactory__sset_instance(CancelTouchButtonInputFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( CancelTouchButtonInputFactory__sget_instance() )); return
     (( 0 )); return
@@ -80,7 +82,7 @@ CancelTouchButtonInputFactory__init_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N67580 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), l_index, jgetf_NONE(l_basicTouchInputFactory)) ))

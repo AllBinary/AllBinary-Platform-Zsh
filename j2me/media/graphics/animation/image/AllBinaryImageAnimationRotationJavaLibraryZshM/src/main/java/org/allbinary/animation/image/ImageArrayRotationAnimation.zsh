@@ -87,11 +87,13 @@ ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((ImageArrayRotationAnimation__uget_expectedTotalFrames(this) != jm_getSize_0(this)))) )); then
+    if (( (jt(jb((ImageArrayRotationAnimation__uget_expectedTotalFrames(this) != jm_getSize_0(this)))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_645ef9a5e656f58a)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

@@ -98,24 +98,30 @@ ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jnot(jm_isReady_0(l_playnCoreImage))) || jt(jb((jladd(jm_width_0(l_playnCoreImage), jm_height_0(l_playnCoreImage)) <= 0)))))) )); then
+    if (( (jt(jb((jt(jnot(jm_isReady_0(l_playnCoreImage))) || jt(jb((jladd(jm_width_0(l_playnCoreImage), jm_height_0(l_playnCoreImage)) <= 0)))))) && (jexc == 0)) )); then
         (( jm_handleTimeout_1__hS(this, l_name) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( 0 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jnot(jm_isReady_0(l_image))) )); then
+    if (( (jt(jnot(jm_isReady_0(l_image))) && (jexc == 0)) )); then
         (( jm_init_1__hU(l_image, jm_getImage_0(l_image)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jnot(jm_isReady_0(l_image))) )); then
+        if (( (jt(jnot(jm_isReady_0(l_image))) && (jexc == 0)) )); then
             (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_ce94157c2954803a)), jm_getName_0(l_image)), this, ImageCompleteUtil__uget_ISREADY(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
     if (( (jexc != 0) )); then

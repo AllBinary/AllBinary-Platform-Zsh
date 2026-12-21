@@ -118,7 +118,7 @@ functions -M MusicManager__new_2 2 2
 MusicManager__m_startNewSong_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_randomSongSound=0
-    if (( jt(jb((MusicManager__uget_nextSongSound(this) == NoSound__s_getInstance_0()))) )); then
+    if (( (jt(jb((MusicManager__uget_nextSongSound(this) == NoSound__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_randomSongSound = jm_getRandom_1__hO(MusicManager__uget_basicArrayListUtil(this), MusicManager__uget_songList(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -127,6 +127,8 @@ MusicManager__m_startNewSong_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_process_0(this) ))
     if (( (jexc != 0) )); then
@@ -167,10 +169,12 @@ MusicManager__m_process_0() {
         if (( jt(MusicManager__uget_stopped(this)) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jm_size_0(MusicManager__uget_songList(this)) == 0))) )); then
+        if (( (jt(jb((jm_size_0(MusicManager__uget_songList(this)) == 0))) && (jexc == 0)) )); then
             (( 0 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt((jb((jt(jm_isTime_1__hL(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this)))) && jt(jnot(MusicManager__uget_noDuration(this))))))) || jt(MusicManager__uget_reset(this))))) )); then
+        if (( (jt(jb((jt((jb((jt(jm_isTime_1__hL(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this)))) && jt(jnot(MusicManager__uget_noDuration(this))))))) || jt(MusicManager__uget_reset(this))))) && (jexc == 0)) )); then
             (( MusicManager__uset_reset(this, 0) ))
             (( MusicManager__uset_noDuration(this, 0) ))
             (( l_endingCurrentSongSound = MusicManager__uget_currentSongSound(this) ))
@@ -179,11 +183,13 @@ MusicManager__m_process_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((l_nextSongSound == NoSound__s_getInstance_0()))) )); then
+            if (( (jt(jb((l_nextSongSound == NoSound__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( MusicManager__uset_currentSongSound(this, jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), MusicManager__uget_songList(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( MusicManager__uset_currentSongSound(this, l_nextSongSound) ))
             fi
@@ -193,6 +199,9 @@ MusicManager__m_process_0() {
                 break
             fi
             (( jsetf_delay(MusicManager__uget_timeDelayHelper(this), ji(l_duration)) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             if (( jt(jb((l_duration <= 0))) )); then
                 (( l_NO_DURATION_FOR = jr_str(jr_lit(jls_b37a46deaca4bd44)) ))
                 (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NO_DURATION_FOR), jm_getResource_0(MusicManager__uget_currentSongSound(this)))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this))) ))
@@ -205,8 +214,8 @@ MusicManager__m_process_0() {
                 fi
                 (( MusicManager__uset_noDuration(this, 1) ))
             fi
-            if (( jt(jb((l_endingCurrentSongSound != NoSound__s_getInstance_0()))) )); then
-                if (( jt(jb((jt(jb((l_endingCurrentSongSound == l_startingCurrentSongSound))) && jt(jb((jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED())))))) )); then
+            if (( (jt(jb((l_endingCurrentSongSound != NoSound__s_getInstance_0()))) && (jexc == 0)) )); then
+                if (( (jt(jb((jt(jb((l_endingCurrentSongSound == l_startingCurrentSongSound))) && jt(jb((jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED())))))) && (jexc == 0)) )); then
                     (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_ALREADY_PLAYING(this)), jm_getResource_0(l_endingCurrentSongSound))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
@@ -223,8 +232,10 @@ MusicManager__m_process_0() {
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 else
-                    if (( jt(jb((jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED()))) )); then
+                    if (( (jt(jb((jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED()))) && (jexc == 0)) )); then
                         (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_STOPPING(this)), jm_getResource_0(l_endingCurrentSongSound)), MusicManager__uget_SONG(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this))) ))
                         if (( (jexc != 0) )); then
                             break
@@ -237,12 +248,14 @@ MusicManager__m_process_0() {
                         if (( (jexc != 0) )); then
                             break
                         fi
+                    elif (( (jexc != 0) )); then
+                        break
                     else
                         (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_ALREADY_ENDED(this)), MusicManager__uget_PLAY(this)), jm_getResource_0(l_startingCurrentSongSound))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this))) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        if (( jt(AvianUtil__s_isAvian_0()) )); then
+                        if (( (jt(AvianUtil__s_isAvian_0()) && (jexc == 0)) )); then
                             (( jm_stop_0(jm_getPlayerP_0(l_endingCurrentSongSound)) ))
                             if (( (jexc != 0) )); then
                                 break
@@ -251,6 +264,8 @@ MusicManager__m_process_0() {
                             if (( (jexc != 0) )); then
                                 break
                             fi
+                        elif (( (jexc != 0) )); then
+                            break
                         fi
                         (( jm_start_0(jm_getPlayerP_0(l_startingCurrentSongSound)) ))
                         if (( (jexc != 0) )); then
@@ -258,6 +273,8 @@ MusicManager__m_process_0() {
                         fi
                     fi
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_PLAY(this)), jm_getResource_0(MusicManager__uget_currentSongSound(this))), MusicManager__uget_SONG(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
@@ -268,6 +285,8 @@ MusicManager__m_process_0() {
                     break
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -278,11 +297,13 @@ MusicManager__m_process_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0()))) )); then
+        if (( (jt(jb((MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_resource = jm_getResource_0(MusicManager__uget_currentSongSound(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
@@ -300,7 +321,7 @@ MusicManager__m_waitForStateChange_2__pOO__xSound_Sound() {
     local -i l_endingCurrentSongSound=0 l_startingCurrentSongSound=0
     (( l_endingCurrentSongSound = p_endingCurrentSongSound ))
     (( l_startingCurrentSongSound = p_startingCurrentSongSound ))
-    while (( jt(jb((jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED()))) )); do
+    while (( (jt(jb((jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) == Player__sget_STARTED()))) && (jexc == 0)) )); do
         (( PreLogUtil__s_put_3__hSOS__xString_0_String(MusicManager__uget_WAITING_FOR_MEDIA_TO_END(this), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
@@ -329,7 +350,7 @@ MusicManager__m_stop_0() {
     local -i l_currentSongSound=0 l_e=0 l_resource=0
     while true; do
         (( l_currentSongSound = MusicManager__uget_currentSongSound(this) ))
-        if (( jt(jb((l_currentSongSound != NoSound__s_getInstance_0()))) )); then
+        if (( (jt(jb((l_currentSongSound != NoSound__s_getInstance_0()))) && (jexc == 0)) )); then
             (( MusicManager__uset_stopped(this, 1) ))
             (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_ENDING(this)), jm_getResource_0(l_currentSongSound))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
@@ -339,6 +360,8 @@ MusicManager__m_stop_0() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_setStartTime_1__hI(MusicManager__uget_timeDelayHelper(this), 0) ))
         if (( (jexc != 0) )); then
@@ -357,11 +380,13 @@ MusicManager__m_stop_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0()))) )); then
+        if (( (jt(jb((MusicManager__uget_currentSongSound(this) != NoSound__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_resource = jm_getResource_0(MusicManager__uget_currentSongSound(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_END(MusicManager__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then

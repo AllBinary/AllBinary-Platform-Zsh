@@ -78,10 +78,14 @@ NullGameCanvas__initFields() {
 }
 functions -M NullGameCanvas__initFields 1 1
 NullGameCanvas__s_createNull_0() {
-    local -i l_e=0
+    local -i jret_N83391=0 l_e=0
     (( NullGameCanvas__clinit() ))
     while true; do
-        (( NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0()) )); return
+        (( jret_N83391 = NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0()) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N83391 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -104,11 +108,13 @@ NullGameCanvas__s_createNull_0() {
 functions -M NullGameCanvas__s_createNull_0 0 0
 NullGameCanvas__s_getInstance_0() {
     (( NullGameCanvas__clinit() ))
-    if (( jt(jb((NullGameCanvas__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((NullGameCanvas__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( NullGameCanvas__sset_instance(NullGameCanvas__s_createNull_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( NullGameCanvas__sget_instance() )); return
     (( 0 )); return

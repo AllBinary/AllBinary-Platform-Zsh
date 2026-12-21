@@ -82,7 +82,7 @@ RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasePatrolAI__m_processKeyAI_1__hU(this, RandomPatrolAI__uget_keyDirection(this)) ))
+    (( BasePatrolAI__m_processKeyAI_1__hI(this, RandomPatrolAI__uget_keyDirection(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

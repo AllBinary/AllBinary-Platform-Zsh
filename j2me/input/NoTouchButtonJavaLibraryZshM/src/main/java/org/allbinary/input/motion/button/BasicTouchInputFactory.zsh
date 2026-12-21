@@ -123,11 +123,13 @@ BasicTouchInputFactory__new_0() {
 functions -M BasicTouchInputFactory__new_0 0 0
 BasicTouchInputFactory__s_getInstance_0() {
     (( BasicTouchInputFactory__clinit() ))
-    if (( jt(jb((BasicTouchInputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((BasicTouchInputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( BasicTouchInputFactory__sset_instance(BasicTouchInputFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( BasicTouchInputFactory__sget_instance() )); return
     (( 0 )); return
@@ -214,7 +216,7 @@ BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMa
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N71159 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_touchButtonInput = jm_get_1__hI(l_list, l_index) ))

@@ -86,7 +86,7 @@ HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable() {
     fi
     (( l_keyCanBeNull = 0 ))
     (( l_valueCanBeNull = 0 ))
-    while (( jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) )); do
+    while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
         (( l_keyCanBeNull = jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) ))
         if (( (jexc != 0) )); then
             break
@@ -123,7 +123,7 @@ HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    while (( jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) )); do
+    while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
         (( jr_aset(l_objectArray, ((l_index = ((((l_index + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_index - 1), jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) ))
         if (( (jexc != 0) )); then
             break
@@ -148,7 +148,7 @@ HashtableUtil__m_getKeysAsList_1__pO__xABHashtable() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    while (( jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) )); do
+    while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
         (( jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) ))
         if (( (jexc != 0) )); then
             break

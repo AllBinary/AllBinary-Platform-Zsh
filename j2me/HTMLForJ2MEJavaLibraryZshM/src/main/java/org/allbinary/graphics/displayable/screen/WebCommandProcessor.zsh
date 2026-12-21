@@ -90,7 +90,7 @@ WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas() {
     (( l_command = p_command ))
     (( l_canvas = p_canvas ))
     while true; do
-        (( PlayN__s_openURL_1__hO__xString(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)) ))
+        (( PlayN__s_openURL_1__hS(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)) ))
         if (( (jexc != 0) )); then
             break
         fi

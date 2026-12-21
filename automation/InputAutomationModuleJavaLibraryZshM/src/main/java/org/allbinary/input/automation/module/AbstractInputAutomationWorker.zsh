@@ -86,8 +86,10 @@ AbstractInputAutomationWorker__m_setRunning_1__pZ() {
 functions -M AbstractInputAutomationWorker__m_setRunning_1__pZ 2 2
 AbstractInputAutomationWorker__m_isAnyDataWorkerRunning_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jt(jb((AbstractInputAutomationWorker__uget_captureThread(this) != 0))) && jt((jb((jt(jb((jt(jb((jt(jm_isAlive_0(AbstractInputAutomationWorker__uget_captureThread(this))) || jt(jm_isRunning_0(jm_getCaptureWorker_0(this)))))) || jt(jm_isRunning_0(jm_getMotionRectanglesWorker_0(this)))))) || jt(jm_isRunning_0(jm_getImageComparisonWorker_0(this)))))))))) )); then
+    if (( (jt(jb((jt(jb((AbstractInputAutomationWorker__uget_captureThread(this) != 0))) && jt((jb((jt(jb((jt(jb((jt(jm_isAlive_0(AbstractInputAutomationWorker__uget_captureThread(this))) || jt(jm_isRunning_0(jm_getCaptureWorker_0(this)))))) || jt(jm_isRunning_0(jm_getMotionRectanglesWorker_0(this)))))) || jt(jm_isRunning_0(jm_getImageComparisonWorker_0(this)))))))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return
@@ -95,7 +97,7 @@ AbstractInputAutomationWorker__m_isAnyDataWorkerRunning_0() {
 functions -M AbstractInputAutomationWorker__m_isAnyDataWorkerRunning_0 1 1
 AbstractInputAutomationWorker__m_startDataWorkers_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jnot(AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this))) )); then
+    if (( (jt(jnot(AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this))) && (jexc == 0)) )); then
         (( AbstractInputAutomationWorker__uset_captureThread(this, Thread__new_1(jm_getCaptureWorker_0(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -108,13 +110,15 @@ AbstractInputAutomationWorker__m_startDataWorkers_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M AbstractInputAutomationWorker__m_startDataWorkers_0 1 1
 AbstractInputAutomationWorker__m_waitForDataWorkers_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    while (( jt(AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this)) )); do
+    while (( (jt(AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this)) && (jexc == 0)) )); do
         (( jm_putF_3__hSOS__xString_0_String(AbstractInputAutomationWorker__uget_logUtil(this), jr_str(jr_lit(jls_dc8d0944b401f619)), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
@@ -164,7 +168,7 @@ AbstractInputAutomationWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_isRunning_0(this)) )); do
+        while (( (jt(jm_isRunning_0(this)) && (jexc == 0)) )); do
             (( jm_setStartTimeTNT_0(l_timeHelper) ))
             if (( (jexc != 0) )); then
                 break

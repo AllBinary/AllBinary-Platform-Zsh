@@ -96,6 +96,9 @@ DisplaysUtil__m_getScreenSizesAsRectangleArray_0() {
     (( l_displayMode = 0 ))
     (( l_rectangle = 0 ))
     (( l_size = jr_alen(l_graphicsDeviceArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_rectangleArray = jr_newArray(l_size) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

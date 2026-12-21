@@ -96,7 +96,7 @@ ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_formType == jgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory)))) )); then
+    if (( (jt(jb((l_formType == jgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory)))) && (jexc == 0)) )); then
         (( ScrollCurrentSelectionForm__uset_processor(this, TempHorizontalFormProcessor__new_1(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -105,7 +105,9 @@ ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((l_formType == jgetf_HORIZONTAL_FORM(l_formTypeFactory)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_formType == jgetf_HORIZONTAL_FORM(l_formTypeFactory)))) && (jexc == 0)) )); then
         (( ScrollCurrentSelectionForm__uset_processor(this, HorizontalFormProcessor__new_1(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -114,7 +116,9 @@ ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((l_formType == jgetf_VERTICAL_CENTER_FORM(l_formTypeFactory)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_formType == jgetf_VERTICAL_CENTER_FORM(l_formTypeFactory)))) && (jexc == 0)) )); then
         (( ScrollCurrentSelectionForm__uset_processor(this, VerticalFormProcessor__new_1(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -123,8 +127,12 @@ ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((l_formType == jgetf_NULL_FORM_TYPE(l_formTypeFactory)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_formType == jgetf_NULL_FORM_TYPE(l_formTypeFactory)))) && (jexc == 0)) )); then
         :
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSOS__xString_0_String(ScrollCurrentSelectionForm__uget_logUtil(this), jgetf_UNK(l_formTypeFactory), this, jgetf_INIT(ScrollCurrentSelectionForm__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
@@ -227,11 +235,13 @@ ScrollCurrentSelectionForm__m_processVerticalForm_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((ScrollCurrentSelectionForm__uget_maxWidth(this) < jm_getMinimumWidth_0(l_item2)))) )); then
+        if (( (jt(jb((ScrollCurrentSelectionForm__uget_maxWidth(this) < jm_getMinimumWidth_0(l_item2)))) && (jexc == 0)) )); then
             (( ScrollCurrentSelectionForm__uset_maxWidth(this, jm_getMinimumWidth_0(l_item2)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_totalHeight = ji((l_totalHeight + ji((jm_getMinimumHeight_0(l_item2) + ScrollCurrentSelectionForm__uget_border(this))))) ))
         if (( (jexc != 0) )); then
@@ -245,7 +255,7 @@ ScrollCurrentSelectionForm__m_processVerticalForm_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(this) > 0))) )); then
+    if (( (jt(jb((jm_size_0(this) > 0))) && (jexc == 0)) )); then
         (( ScrollCurrentSelectionForm__uset_dy(this, ji((ScrollCurrentSelectionForm__uget_y(this) + (jidiv((ji((jm_getHeight_0(ScrollCurrentSelectionForm__uget_rectangle(this)) - l_totalHeight))), 2))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -256,6 +266,8 @@ ScrollCurrentSelectionForm__m_processVerticalForm_0() {
                 (( ScrollCurrentSelectionForm__uset_dy(this, l_maxTitleHeight) ))
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( ScrollCurrentSelectionForm__uset_dy(this, ScrollCurrentSelectionForm__uget_y(this)) ))
     fi
@@ -352,7 +364,7 @@ ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_item = jm_get_1__hI(this, l_index) ))
+            (( l_item = jr_keep(jm_get_1__hI(this, l_index), l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -360,8 +372,8 @@ ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((l_index == jm_getSelectedIndex_0(this)))) )); then
-                (( l_delta = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY) ))
+            if (( (jt(jb((l_index == jm_getSelectedIndex_0(this)))) && (jexc == 0)) )); then
+                (( l_delta = jr_keep(jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY), l_delta) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -369,8 +381,10 @@ ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
-                (( l_delta = jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY) ))
+                (( l_delta = jr_keep(jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY), l_delta) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -379,12 +393,18 @@ ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics() {
                     break
                 fi
             fi
-            if (( jt(jb((ScrollCurrentSelectionForm__uget_formType(this) == jgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory)))) )); then
+            if (( (jt(jb((ScrollCurrentSelectionForm__uget_formType(this) == jgetf_TEMP_HORIZONTAL_FORM(l_formTypeFactory)))) && (jexc == 0)) )); then
                 :
-            elif (( jt(jb((ScrollCurrentSelectionForm__uget_formType(this) == jgetf_HORIZONTAL_FORM(l_formTypeFactory)))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((ScrollCurrentSelectionForm__uget_formType(this) == jgetf_HORIZONTAL_FORM(l_formTypeFactory)))) && (jexc == 0)) )); then
                 (( l_deltaX = l_delta ))
-            elif (( jt(jb((ScrollCurrentSelectionForm__uget_formType(this) == jgetf_VERTICAL_CENTER_FORM(l_formTypeFactory)))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((ScrollCurrentSelectionForm__uget_formType(this) == jgetf_VERTICAL_CENTER_FORM(l_formTypeFactory)))) && (jexc == 0)) )); then
                 (( l_deltaY = l_delta ))
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jthrow(Exception__new_1(jgetf_UNK(l_formTypeFactory))) ))
                 if (( (jexc != 0) )); then

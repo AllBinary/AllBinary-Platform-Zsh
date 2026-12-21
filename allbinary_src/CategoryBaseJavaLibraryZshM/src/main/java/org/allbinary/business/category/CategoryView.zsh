@@ -78,11 +78,13 @@ CategoryView__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(CategoryView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_47e197f7f40b0c9c)), jr_strOfLong(jm_size_0(l_childCategoryVector))), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_size = jm_size_0(l_childCategoryVector) ))
     if (( (jexc != 0) )); then
@@ -103,14 +105,18 @@ CategoryView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
         (( l_categoryPropertiesInterface = 0 ))
-        if (( jt(InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str(jr_lit(jls_c630fd44f434214f)), l_anyType)) )); then
+        if (( (jt(InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str(jr_lit(jls_c630fd44f434214f)), l_anyType)) && (jexc == 0)) )); then
             (( l_categoryPropertiesInterface = l_anyType ))
-        elif (( jt(InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str(jr_lit(jls_a34438917ad78ab2)), l_anyType)) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str(jr_lit(jls_a34438917ad78ab2)), l_anyType)) && (jexc == 0)) )); then
             (( l_categoryInterface = l_anyType ))
             (( l_categoryPropertiesInterface = jm_getProperties_0(l_categoryInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( l_isImpl = InterfaceUtil__s_viewAll_2__hUS__x0_String(jr_classNameOf(l_anyType), jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
             if (( (jexc != 0) )); then

@@ -88,7 +88,7 @@ LocalPlayerInputIdFactory__init_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N67697 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this), l_index, ((-1))) ))
@@ -151,8 +151,10 @@ LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI() {
             if (( (!jt(jb((l_index >= 0)))) )); then
                 break
             fi
-            if (( jt(jb((jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this), l_index) == l_deviceId))) )); then
+            if (( (jt(jb((jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this), l_index) == l_deviceId))) && (jexc == 0)) )); then
                 (( l_index )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -202,8 +204,10 @@ LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0() {
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        if (( jt(jb((jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this), l_index) == 1))) )); then
+        if (( (jt(jb((jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this), l_index) == 1))) && (jexc == 0)) )); then
             (( l_total = ji((l_total + 1)) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

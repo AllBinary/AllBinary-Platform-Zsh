@@ -78,16 +78,20 @@ BillingAddressesEntityFactory__new_0() {
 functions -M BillingAddressesEntityFactory__new_0 0 0
 BillingAddressesEntityFactory__m_getInstance_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_userName=${2/#$jMIN/$jMINX}
-    local -i l_userName=0 l_e=0 l_commonStrings=0
+    local -i l_userName=0 jret_N71465=0 l_e=0 l_commonStrings=0
     (( l_userName = p_userName ))
     while true; do
-        (( BillingAddressesEntity__new_1(l_userName) )); return
+        (( jret_N71465 = BillingAddressesEntity__new_1(l_userName) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N71465 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -96,6 +100,8 @@ BillingAddressesEntityFactory__m_getInstance_1__pS() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

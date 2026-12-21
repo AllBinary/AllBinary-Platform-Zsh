@@ -133,7 +133,7 @@ functions -M SmallLongFactory__m_initWithRange_2__pII 3 3
 SmallLongFactory__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_index=0 jfirst_N67075=0 jfirst_N67239=0
-    if (( jt(jb((jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), 0) == 0))) )); then
+    if (( (jt(jb((jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), 0) == 0))) && (jexc == 0)) )); then
         if (( jt(jb((jt(jb((SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this)))) || jt(jb((SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this))))))) )); then
             (( l_index = ji((SmallLongFactory__uget_POSITIVE_MAX(this) - 1)) ))
             (( jfirst_N67075 = 1 ))
@@ -174,6 +174,8 @@ SmallLongFactory__m_init_0() {
             (( SmallLongFactory__uset_lastMin(this, SmallLongFactory__uget_POSITIVE_MAX(this)) ))
             (( SmallLongFactory__uset_lastNegativeMin(this, SmallLongFactory__uget_NEGATIVE_MAX(this)) ))
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -215,11 +217,13 @@ SmallLongFactory__m_getString_1__pI() {
     local -i l_index=0 l_i=0
     (( l_index = p_index ))
     (( l_i = ji((l_index + SmallLongFactory__uget_NEGATIVE_MAX(this))) ))
-    if (( jt(jb((jr_aget(SmallLongFactory__uget_STRING_ARRAY(this), l_i) == 0))) )); then
+    if (( (jt(jb((jr_aget(SmallLongFactory__uget_STRING_ARRAY(this), l_i) == 0))) && (jexc == 0)) )); then
         (( jr_aset(SmallLongFactory__uget_STRING_ARRAY(this), l_i, jm_toString_0(jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), l_i))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jr_aget(SmallLongFactory__uget_STRING_ARRAY(this), l_i) )); return
     (( 0 )); return

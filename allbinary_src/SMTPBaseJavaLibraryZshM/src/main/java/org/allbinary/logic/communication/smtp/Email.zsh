@@ -221,7 +221,7 @@ Email__m_init_7__pSSSSSSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_htmlAttachment))) )); then
+        if (( (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_htmlAttachment))) && (jexc == 0)) )); then
             (( l_internetHeaders = InternetHeaders__new_0() ))
             if (( (jexc != 0) )); then
                 break
@@ -230,16 +230,20 @@ Email__m_init_7__pSSSSSSS() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_contentBase))) )); then
+            if (( (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_contentBase))) && (jexc == 0)) )); then
                 (( jm_addHeader_2__hSS(l_internetHeaders, jr_str(jr_lit(jls_64ad0bc620e98a4c)), l_contentBase) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( jr_aset(l_mimeBodyParts, 1, MimeBodyPart__new_2(l_internetHeaders, jm_getBytes_0(l_htmlAttachment))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_init_8__hSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddressA_0_0_String_MimeBodyPartA(this, l_server, 0, jr_arrayOfN(1, InternetAddress__new_1(l_from)), jr_arrayOfN(1, InternetAddress__new_1(l_to)), 0, 0, l_subject, l_mimeBodyParts) ))
         if (( (jexc != 0) )); then
@@ -250,7 +254,7 @@ Email__m_init_7__pSSSSSSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -259,6 +263,8 @@ Email__m_init_7__pSSSSSSS() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then
@@ -295,28 +301,34 @@ Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddre
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_hostName)) )); then
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_hostName)) && (jexc == 0)) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(Email__uget_logUtil(this), jr_str(jr_lit(jls_4dac60a62ebbb3b3)), this, jr_str(jr_lit(jls_a089df1990628c84))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( jm_put_2__hSS(Email__uget_properties(this), Email__sget_SMTP_LOCAL_HOST(), jr_str(jr_lit(jls_81694397d051a817))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(Email__uget_logUtil(this), jr_str(jr_lit(jls_166f4870cb6626ab)), this, jr_str(jr_lit(jls_a089df1990628c84)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jm_put_2__hSS(Email__uget_properties(this), Email__sget_SMTP_LOCAL_HOST(), jr_str(jr_lit(jls_81694397d051a817))) ))
         if (( (jexc != 0) )); then
@@ -362,15 +374,15 @@ Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddre
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRecipients_2__hSA__xString_InternetAddressA(Email__uget_msg(this), jgetf_TO(Message__sget_RecipientType()), l_addresses_to) ))
+    (( jm_setRecipients_2__hUA__x0_InternetAddressA(Email__uget_msg(this), jgetf_TO(Message__sget_RecipientType()), l_addresses_to) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRecipients_2__hSA__xString_InternetAddressA(Email__uget_msg(this), jgetf_CC(Message__sget_RecipientType()), l_addresses_cc) ))
+    (( jm_setRecipients_2__hUA__x0_InternetAddressA(Email__uget_msg(this), jgetf_CC(Message__sget_RecipientType()), l_addresses_cc) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRecipients_2__hSA__xString_InternetAddressA(Email__uget_msg(this), jgetf_BCC(Message__sget_RecipientType()), l_addresses_bcc) ))
+    (( jm_setRecipients_2__hUA__x0_InternetAddressA(Email__uget_msg(this), jgetf_BCC(Message__sget_RecipientType()), l_addresses_bcc) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -389,7 +401,7 @@ Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddre
             (( l_i = ji((l_i + 1)) ))
         fi
         (( jfirst_N76150 = 0 ))
-        if (( (!jt(jb((l_i < jr_alen(l_mimeBodyParts))))) )); then
+        if (( ((!jt(jb((l_i < jr_alen(l_mimeBodyParts))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_addBodyPart_1__hO(l_mimeMultipart, jr_aget(l_mimeBodyParts, l_i)) ))
@@ -416,7 +428,7 @@ functions -M Email__m_getMimeMessage_0 1 1
 Email__m_getDebugInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(Email__uget_isDebug(this)) )); then
-        (( jr_concat(jr_str(jr_lit(jls_7844d16e80cd3528)), jr_strOf(jr_newString1(jm_toString_0(Email__uget_bs(this))))) )); return
+        (( jr_concat(jr_str(jr_lit(jls_7844d16e80cd3528)), jr_newString1(jm_toString_0(Email__uget_bs(this)))) )); return
     else
         (( jr_str(jr_lit(jls_c9c6d316ab4f2c1a)) )); return
     fi
@@ -437,7 +449,7 @@ Email__m_toHashMap_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_2__hSO__xString_String(l_hashMap, EmailData__sget_SERVER(), jm_get_1__hS(Email__uget_properties(this), Email__sget_SMTP_HOST())) ))
+        (( jm_put_2__hSS(l_hashMap, EmailData__sget_SERVER(), jm_get_1__hS(Email__uget_properties(this), Email__sget_SMTP_HOST())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -453,7 +465,7 @@ Email__m_toHashMap_0() {
                     (( l_index = ji((l_index + 1)) ))
                 fi
                 (( jfirst_N76968 = 0 ))
-                if (( (!jt(jb((l_index < jr_alen(l_addresses))))) )); then
+                if (( ((!jt(jb((l_index < jr_alen(l_addresses))))) || (jexc != 0)) )); then
                     break
                 fi
                 (( jm_put_2__hSS(l_hashMap, EmailData__sget_FROM(), jm_toString_0(jr_aget(l_addresses, l_index))) ))
@@ -465,7 +477,7 @@ Email__m_toHashMap_0() {
                 break
             fi
         fi
-        (( l_addresses = jm_getRecipients_1__hS(Email__uget_msg(this), jgetf_TO(Message__sget_RecipientType())) ))
+        (( l_addresses = jr_keep(jm_getRecipients_1__hU(Email__uget_msg(this), jgetf_TO(Message__sget_RecipientType())), l_addresses) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -477,7 +489,7 @@ Email__m_toHashMap_0() {
                     (( l_index = ji((l_index + 1)) ))
                 fi
                 (( jfirst_N77207 = 0 ))
-                if (( (!jt(jb((l_index < jr_alen(l_addresses))))) )); then
+                if (( ((!jt(jb((l_index < jr_alen(l_addresses))))) || (jexc != 0)) )); then
                     break
                 fi
                 (( jm_put_2__hSS(l_hashMap, EmailData__sget_TO(), jm_toString_0(jr_aget(l_addresses, l_index))) ))
@@ -489,7 +501,7 @@ Email__m_toHashMap_0() {
                 break
             fi
         fi
-        (( l_addresses = jm_getRecipients_1__hS(Email__uget_msg(this), jgetf_CC(Message__sget_RecipientType())) ))
+        (( l_addresses = jr_keep(jm_getRecipients_1__hU(Email__uget_msg(this), jgetf_CC(Message__sget_RecipientType())), l_addresses) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -501,7 +513,7 @@ Email__m_toHashMap_0() {
                     (( l_index = ji((l_index + 1)) ))
                 fi
                 (( jfirst_N77446 = 0 ))
-                if (( (!jt(jb((l_index < jr_alen(l_addresses))))) )); then
+                if (( ((!jt(jb((l_index < jr_alen(l_addresses))))) || (jexc != 0)) )); then
                     break
                 fi
                 (( jm_put_2__hSS(l_hashMap, EmailData__sget_CC(), jm_toString_0(jr_aget(l_addresses, l_index))) ))
@@ -513,7 +525,7 @@ Email__m_toHashMap_0() {
                 break
             fi
         fi
-        (( l_addresses = jm_getRecipients_1__hS(Email__uget_msg(this), jgetf_BCC(Message__sget_RecipientType())) ))
+        (( l_addresses = jr_keep(jm_getRecipients_1__hU(Email__uget_msg(this), jgetf_BCC(Message__sget_RecipientType())), l_addresses) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -525,7 +537,7 @@ Email__m_toHashMap_0() {
                     (( l_index = ji((l_index + 1)) ))
                 fi
                 (( jfirst_N77685 = 0 ))
-                if (( (!jt(jb((l_index < jr_alen(l_addresses))))) )); then
+                if (( ((!jt(jb((l_index < jr_alen(l_addresses))))) || (jexc != 0)) )); then
                     break
                 fi
                 (( jm_put_2__hSS(l_hashMap, EmailData__sget_BCC(), jm_toString_0(jr_aget(l_addresses, l_index))) ))
@@ -553,7 +565,7 @@ Email__m_toHashMap_0() {
                     (( l_index = ji((l_index + 1)) ))
                 fi
                 (( jfirst_N77974 = 0 ))
-                if (( (!jt(jb((l_index < jm_getCount_0(l_mimeMultipart))))) )); then
+                if (( ((!jt(jb((l_index < jm_getCount_0(l_mimeMultipart))))) || (jexc != 0)) )); then
                     break
                 fi
                 (( l_content = jm_getContent_0(jm_getBodyPart_1__hI(l_mimeMultipart, l_index)) ))
@@ -575,11 +587,13 @@ Email__m_toHashMap_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(Email__uget_logUtil(this), jgetf_EXCEPTION(Email__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

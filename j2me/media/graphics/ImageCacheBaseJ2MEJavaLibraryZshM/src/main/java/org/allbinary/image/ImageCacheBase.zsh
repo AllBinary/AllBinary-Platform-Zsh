@@ -73,20 +73,20 @@ ImageCacheBase__initFields() {
 functions -M ImageCacheBase__initFields 1 1
 ImageCacheBase__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N74894=0 jfirst_N75036=0
+    local -i l_index=0 jfirst_N74935=0 jfirst_N75077=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( ImageCacheBase__initFields(this) ))
     (( l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1)) ))
-    (( jfirst_N74894 = 1 ))
+    (( jfirst_N74935 = 1 ))
     while true; do
-        if (( (!jfirst_N74894) )); then
+        if (( (!jfirst_N74935) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N74894 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        (( jfirst_N74935 = 0 ))
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jr_aset(ImageCacheBase__uget_listOfList(this), l_index, BasicArrayListD__new_0()) ))
@@ -98,13 +98,13 @@ ImageCacheBase__init_0() {
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1)) ))
-    (( jfirst_N75036 = 1 ))
+    (( jfirst_N75077 = 1 ))
     while true; do
-        if (( (!jfirst_N75036) )); then
+        if (( (!jfirst_N75077) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N75036 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        (( jfirst_N75077 = 0 ))
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jr_aset(ImageCacheBase__uget_availableListOfList(this), l_index, BasicArrayListD__new_0()) ))
@@ -146,15 +146,15 @@ ImageCacheBase__m_getImage_1__pO__xAny() {
 functions -M ImageCacheBase__m_getImage_1__pO__xAny 2 2
 ImageCacheBase__m_releaseAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N75392=0
+    local -i l_index=0 jfirst_N75433=0
     (( l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1)) ))
-    (( jfirst_N75392 = 1 ))
+    (( jfirst_N75433 = 1 ))
     while true; do
-        if (( (!jfirst_N75392) )); then
+        if (( (!jfirst_N75433) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N75392 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        (( jfirst_N75433 = 0 ))
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_clear_0(jr_aget(ImageCacheBase__uget_availableListOfList(this), l_index)) ))
@@ -178,24 +178,29 @@ ImageCacheBase__m_releaseAll_0() {
 functions -M ImageCacheBase__m_releaseAll_0 1 1
 ImageCacheBase__m_getIndexWH_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX} p_height=${3/#$jMIN/$jMINX}
-    local -i l_width=0 l_height=0 l_foundIndex=0 l_size=0 l_index=0 jfirst_N75771=0
+    local -i l_width=0 l_height=0 l_foundIndex=0 l_size=0 l_index=0 jfirst_N75812=0
     (( l_width = p_width ))
     (( l_height = p_height ))
     (( l_foundIndex = ((-1)) ))
     (( l_size = jr_alen(ImageCacheBase__uget_widths(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
-    (( jfirst_N75771 = 1 ))
+    (( jfirst_N75812 = 1 ))
     while true; do
-        if (( (!jfirst_N75771) )); then
+        if (( (!jfirst_N75812) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75771 = 0 ))
+        (( jfirst_N75812 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jb((jt(jb((jr_aget(ImageCacheBase__uget_widths(this), l_index) == l_width))) && jt(jb((jr_aget(ImageCacheBase__uget_heights(this), l_index) == l_height)))))) )); then
+        if (( (jt(jb((jt(jb((jr_aget(ImageCacheBase__uget_widths(this), l_index) == l_width))) && jt(jb((jr_aget(ImageCacheBase__uget_heights(this), l_index) == l_height)))))) && (jexc == 0)) )); then
             (( l_foundIndex = l_index ))
             (( l_foundIndex )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -212,12 +217,14 @@ ImageCacheBase__m_getFromAvailable_3__pIII() {
     (( l_width = p_width ))
     (( l_height = p_height ))
     if (( jt(jb((l_foundIndex != ((-1))))) )); then
-        if (( jt(jb((jm_size_0(jr_aget(ImageCacheBase__uget_availableListOfList(this), l_foundIndex)) > 0))) )); then
+        if (( (jt(jb((jm_size_0(jr_aget(ImageCacheBase__uget_availableListOfList(this), l_foundIndex)) > 0))) && (jexc == 0)) )); then
             (( l_list = jr_aget(ImageCacheBase__uget_availableListOfList(this), l_foundIndex) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
             (( jm_removeAt_1__hI(l_list, ji((jm_size_0(l_list) - 1))) )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     (( NullImage__sget_NULL_IMAGE() )); return
@@ -269,18 +276,18 @@ ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream() {
 functions -M ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream 3 3
 ImageCacheBase__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_index=0 jfirst_N76912=0 l_width=0 l_height=0 l_total=0 l_totalAvailable=0
+    local -i l_stringBuffer=0 l_index=0 jfirst_N76953=0 l_width=0 l_height=0 l_total=0 l_totalAvailable=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((ImageCacheBase__uget_nextIndex(this) - 1)) ))
-    (( jfirst_N76912 = 1 ))
+    (( jfirst_N76953 = 1 ))
     while true; do
-        if (( (!jfirst_N76912) )); then
+        if (( (!jfirst_N76953) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N76912 = 0 ))
+        (( jfirst_N76953 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi

@@ -82,7 +82,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int() {
     (( l_originalImage = p_originalImage ))
     (( l_image = p_image ))
     (( l_totalAngle = p_totalAngle ))
-    if (( jt(jm_isMutable_0(l_image)) )); then
+    if (( (jt(jm_isMutable_0(l_image)) && (jexc == 0)) )); then
         (( l_htmlImage = l_image ))
         (( l_canvasImage = jm_getImage_0(l_htmlImage) ))
         if (( (jexc != 0) )); then
@@ -117,6 +117,8 @@ ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int() {
             (( 0 )); return
         fi
         (( l_image2 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -130,7 +132,7 @@ ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_Canvas
     (( l_image = p_image ))
     (( l_canvasSurface = p_canvasSurface ))
     (( l_totalAngle = p_totalAngle ))
-    if (( jt(jm_isMutable_0(l_image)) )); then
+    if (( (jt(jm_isMutable_0(l_image)) && (jexc == 0)) )); then
         (( jm_translate_2__hII(l_canvasSurface, jidiv(ji((0 - jm_getWidth_0(l_originalImage))), 2), jidiv(ji((0 - jm_getHeight_0(l_originalImage))), 2)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -144,6 +146,8 @@ ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_Canvas
             (( 0 )); return
         fi
         (( jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_Canvas_int(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -157,12 +161,14 @@ ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_Canvas_int(
     (( l_image = p_image ))
     (( l_canvasSurface = p_canvasSurface ))
     (( l_totalAngle = p_totalAngle ))
-    if (( jt(jm_isMutable_0(l_image)) )); then
+    if (( (jt(jm_isMutable_0(l_image)) && (jexc == 0)) )); then
         (( jm_rotate_1__hD(l_canvasSurface, jd2f(Math__s_toRadians_1(jl2d(l_totalAngle)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_image )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -176,12 +182,14 @@ ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_Canvas() {
     (( l_image = p_image ))
     (( l_canvasSurface = p_canvasSurface ))
     (( l_originalPlayNImage = 0 ))
-    if (( jt(jm_isMutable_0(l_originalImage)) )); then
+    if (( (jt(jm_isMutable_0(l_originalImage)) && (jexc == 0)) )); then
         (( l_originalHTMLImage = l_originalImage ))
         (( l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_originalHTMLImage = l_originalImage ))
         (( l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage) ))

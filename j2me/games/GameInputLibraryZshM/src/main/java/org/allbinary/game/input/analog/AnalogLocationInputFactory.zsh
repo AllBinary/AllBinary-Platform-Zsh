@@ -67,11 +67,13 @@ AnalogLocationInputFactory__m_addPlayer_1__pI() {
     local -i l_playerInputId=0 l_analogLocationInput=0
     (( l_playerInputId = p_playerInputId ))
     (( l_analogLocationInput = AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT() ))
-    if (( jt(jb((l_playerInputId < jm_size_0(AnalogLocationInputFactory__uget_list(this))))) )); then
+    if (( (jt(jb((l_playerInputId < jm_size_0(AnalogLocationInputFactory__uget_list(this))))) && (jexc == 0)) )); then
         (( l_analogLocationInput = jm_get_1__hI(AnalogLocationInputFactory__uget_list(this), l_playerInputId) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     if (( jt(jb((l_analogLocationInput == AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT()))) )); then
         (( l_analogLocationInput = AnalogLocationInput__new_1(l_playerInputId) ))

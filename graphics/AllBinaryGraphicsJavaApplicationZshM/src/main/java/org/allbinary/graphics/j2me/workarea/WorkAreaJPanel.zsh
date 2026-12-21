@@ -194,11 +194,13 @@ WorkAreaJPanel__init_2() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(LOGGING__s_contains_1__hU(LOGGING__sget_LOADINGERROR())) )); then
+        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_LOADINGERROR())) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(WorkAreaJPanel__uget_logUtil(this), jr_str(jr_lit(jls_4ff7b0af4b8a2ff5)), this, jr_str(jr_lit(jls_3a45746c164a26fe)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then
@@ -264,11 +266,29 @@ WorkAreaJPanel__m_initMyComponents_1__pO__xDimension() {
         (( 0 )); return
     fi
     (( jsetf_gridx(l_gridBagConstraints, 0) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_gridy(l_gridBagConstraints, 0) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_gridwidth(l_gridBagConstraints, 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_fill(l_gridBagConstraints, GridBagConstraints__sget_BOTH()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_weightx(l_gridBagConstraints, jd(0.05)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_weighty(l_gridBagConstraints, jd(0.05)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_toolJPanel = ToolJPanel__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -286,11 +306,29 @@ WorkAreaJPanel__m_initMyComponents_1__pO__xDimension() {
         (( 0 )); return
     fi
     (( jsetf_gridx(l_gridBagConstraints, 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_gridy(l_gridBagConstraints, 0) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_gridwidth(l_gridBagConstraints, 6) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_fill(l_gridBagConstraints, GridBagConstraints__sget_BOTH()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_weightx(l_gridBagConstraints, 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_weighty(l_gridBagConstraints, 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_setConstraints_2__hOO__x0_GridBagConstraints(l_gridBagLayout, WorkAreaJPanel__uget_canvasHolderJPanel(this), l_gridBagConstraints) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -304,11 +342,29 @@ WorkAreaJPanel__m_initMyComponents_1__pO__xDimension() {
         (( 0 )); return
     fi
     (( jsetf_gridx(l_gridBagConstraints, 8) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_gridy(l_gridBagConstraints, 0) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_gridwidth(l_gridBagConstraints, GridBagConstraints__sget_REMAINDER()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_fill(l_gridBagConstraints, GridBagConstraints__sget_BOTH()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_weightx(l_gridBagConstraints, jd(0.1)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_weighty(l_gridBagConstraints, jd(0.1)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( WorkAreaJPanel__uset_propertiesJPanel(this, PropertiesJPanel__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -431,7 +487,7 @@ WorkAreaJPanel__m_select_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getComponentCount_0(WorkAreaJPanel__uget_canvasHolderJPanel(this)) == 1))) )); then
+    if (( (jt(jb((jm_getComponentCount_0(WorkAreaJPanel__uget_canvasHolderJPanel(this)) == 1))) && (jexc == 0)) )); then
         (( l_component = jm_getComponent_1__hI(WorkAreaJPanel__uget_canvasHolderJPanel(this), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -442,6 +498,8 @@ WorkAreaJPanel__m_select_0() {
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -510,7 +568,7 @@ WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_containsKey_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode)) )); then
+    if (( (jt(jm_containsKey_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode)) && (jexc == 0)) )); then
         (( l_frameInteger = jm_get_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -523,6 +581,8 @@ WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -533,6 +593,9 @@ WorkAreaJPanel__m_autoRotate_2__pII() {
     (( l_increments = p_increments ))
     (( l_totalAngle = p_totalAngle ))
     (( l_incrementAngle = (jidiv(l_totalAngle, l_increments)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 1 ))
     (( jfirst_N79352 = 1 ))
     while true; do
@@ -644,7 +707,7 @@ WorkAreaJPanel__m_select_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0 l_canvasJPanel=0
     (( l_index = p_index ))
-    if (( jt(jb((l_index < jm_size_0(WorkAreaJPanel__uget_canvasJPanelList(this))))) )); then
+    if (( (jt(jb((l_index < jm_size_0(WorkAreaJPanel__uget_canvasJPanelList(this))))) && (jexc == 0)) )); then
         (( l_canvasJPanel = jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), l_index) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -672,6 +735,8 @@ WorkAreaJPanel__m_select_1__pI() {
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -859,7 +924,7 @@ WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_containsKey_1__hU(l_canvasJPanelHashMap, jm_getTreeNode_0(l_evt))) )); then
+    if (( (jt(jm_containsKey_1__hU(l_canvasJPanelHashMap, jm_getTreeNode_0(l_evt))) && (jexc == 0)) )); then
         (( jm_removeAll_0(WorkAreaJPanel__uget_canvasHolderJPanel(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -876,6 +941,8 @@ WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -995,7 +1062,7 @@ WorkAreaJPanel__m_run_0() {
     local -i l_size=0 l_index=0 jfirst_N83776=0 l_e=0
     while true; do
         while (( jt(1) )); do
-            if (( jt(jm_isPlaying_0(this)) )); then
+            if (( (jt(jm_isPlaying_0(this)) && (jexc == 0)) )); then
                 (( l_size = jm_size_0(WorkAreaJPanel__uget_canvasJPanelList(this)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -1010,7 +1077,9 @@ WorkAreaJPanel__m_run_0() {
                     if (( (!jt(jb((l_index < l_size)))) )); then
                         break
                     fi
-                    if (( jt(jnot(jm_isPlaying_0(this))) )); then
+                    if (( (jt(jnot(jm_isPlaying_0(this))) && (jexc == 0)) )); then
+                        break
+                    elif (( (jexc != 0) )); then
                         break
                     fi
                     (( jm_select_1__hI(this, l_index) ))
@@ -1025,6 +1094,8 @@ WorkAreaJPanel__m_run_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( Thread__s_sleep_1__hI(500) ))
                 if (( (jexc != 0) )); then

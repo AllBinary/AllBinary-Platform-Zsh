@@ -96,6 +96,9 @@ TestInputAutomationActionWorker__m_process_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_inputTypeNameArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N71592 = 1 ))
     while true; do

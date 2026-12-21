@@ -94,7 +94,7 @@ WholesaleUser__m_updateSession_1__pO__xWeblisketSessionInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_weblisketSession=${2/#$jMIN/$jMINX}
     local -i l_weblisketSession=0
     (( l_weblisketSession = p_weblisketSession ))
-    (( jm_setStoreName_1__hU(l_weblisketSession, jm_getPermissions_0(this)) ))
+    (( jm_setStoreName_1__hS(l_weblisketSession, jm_getPermissions_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

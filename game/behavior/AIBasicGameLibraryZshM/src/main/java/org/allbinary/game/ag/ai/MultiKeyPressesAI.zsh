@@ -78,21 +78,24 @@ MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager() {
 functions -M MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 MultiKeyPressesAI__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_gameInput=0 l_keys=0 l_size=0 l_index=0 jfirst_N71843=0 l_key=0 jfirst_N71622=0
+    local -i l_gameInput=0 l_keys=0 l_size=0 l_index=0 jfirst_N71849=0 l_key=0 jfirst_N71628=0
     (( l_gameInput = jm_getGameInput_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_keys = MultiKeyPressesAI__uget_keys(this) ))
     (( l_size = jr_alen(l_keys) ))
-    if (( jt(jm_isOn_0(this)) )); then
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( (jt(jm_isOn_0(this)) && (jexc == 0)) )); then
         (( l_index = 0 ))
-        (( jfirst_N71843 = 1 ))
+        (( jfirst_N71849 = 1 ))
         while true; do
-            if (( (!jfirst_N71843) )); then
+            if (( (!jfirst_N71849) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71843 = 0 ))
+            (( jfirst_N71849 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -110,14 +113,16 @@ MultiKeyPressesAI__m_update_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_index = 0 ))
-        (( jfirst_N71622 = 1 ))
+        (( jfirst_N71628 = 1 ))
         while true; do
-            if (( (!jfirst_N71622) )); then
+            if (( (!jfirst_N71628) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71622 = 0 ))
+            (( jfirst_N71628 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -141,7 +146,7 @@ MultiKeyPressesAI__m_update_0() {
 functions -M MultiKeyPressesAI__m_update_0 1 1
 MultiKeyPressesAI__m_toggle_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) )); then
+    if (( (jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
         (( KeyPressesAI__m_toggle_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -150,13 +155,15 @@ MultiKeyPressesAI__m_toggle_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M MultiKeyPressesAI__m_toggle_0 1 1
 MultiKeyPressesAI__m_disable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) )); then
+    if (( (jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
         (( KeyPressesAI__m_disable_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -165,13 +172,15 @@ MultiKeyPressesAI__m_disable_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M MultiKeyPressesAI__m_disable_0 1 1
 MultiKeyPressesAI__m_enable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) )); then
+    if (( (jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
         (( KeyPressesAI__m_enable_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -180,6 +189,8 @@ MultiKeyPressesAI__m_enable_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

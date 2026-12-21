@@ -73,8 +73,10 @@ AllBinaryVibration__s_getInstance_0() {
 functions -M AllBinaryVibration__s_getInstance_0 0 0
 AllBinaryVibration__s_init_0() {
     (( AllBinaryVibration__clinit() ))
-    if (( jt(jb((jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) == 0))) )); then
+    if (( (jt(jb((jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) == 0))) && (jexc == 0)) )); then
         (( AllBinaryVibration__sset_VIBRATION(AllBinaryNoVibration__sget_NO_VIBRATION()) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( AllBinaryVibration__sset_VIBRATION(AllBinaryVibration__new_0()) ))
         if (( (jexc != 0) )); then

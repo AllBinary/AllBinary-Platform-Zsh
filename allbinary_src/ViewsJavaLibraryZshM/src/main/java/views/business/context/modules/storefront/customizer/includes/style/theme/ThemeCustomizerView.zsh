@@ -70,23 +70,29 @@ ThemeCustomizerView__m_addDomNodeInterfaces_0() {
 functions -M ThemeCustomizerView__m_addDomNodeInterfaces_0 1 1
 ThemeCustomizerView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N69915=0 l_e=0
     while true; do
         (( jm_addDomNodeInterfaces_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( HttpStoreComponentView__m_view_0(this) )); return
+        (( jret_N69915 = HttpStoreComponentView__m_view_0(this) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N69915 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(ThemeCustomizerView__uget_logUtil(this), jgetf_EXCEPTION(ThemeCustomizerView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

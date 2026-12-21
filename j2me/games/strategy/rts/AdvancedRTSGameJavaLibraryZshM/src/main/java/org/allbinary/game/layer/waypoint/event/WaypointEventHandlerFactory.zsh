@@ -87,7 +87,7 @@ WaypointEventHandlerFactory__s_removeAll_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N69105 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_removeAllListeners_0(jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_index)) ))

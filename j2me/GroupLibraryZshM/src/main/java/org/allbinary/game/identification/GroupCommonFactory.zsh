@@ -87,11 +87,13 @@ GroupCommonFactory__new_0() {
 functions -M GroupCommonFactory__new_0 0 0
 GroupCommonFactory__s_getInstance_0() {
     (( GroupCommonFactory__clinit() ))
-    if (( jt(jb((GroupCommonFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((GroupCommonFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( GroupCommonFactory__sset_instance(GroupCommonFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( GroupCommonFactory__sget_instance() )); return
     (( 0 )); return

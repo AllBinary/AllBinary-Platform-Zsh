@@ -53,7 +53,7 @@ OrderTag__new_0() {
 functions -M OrderTag__new_0 0 0
 OrderTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N67605=0 l_e=0
     while true; do
         (( jm_setName_1__hS(this, jr_str(jr_lit(jls_1845cdd37ff31bf8))) ))
         if (( (jexc != 0) )); then
@@ -63,16 +63,24 @@ OrderTag__m_doStartTag_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getCommand_0(this) != 0))) )); then
-            if (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0))) )); then
+        if (( (jt(jb((jm_getCommand_0(this) != 0))) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0))) && (jexc == 0)) )); then
                 :
+            elif (( (jexc != 0) )); then
+                break
             else
-                (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_2a429857243b2311)), jr_strOf(jm_getCommand_0(this))))) ))
+                (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_2a429857243b2311)), jm_getCommand_0(this)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
-            (( StoreValidationTransformTag__m_doStartTag_0(this) )); return
+            (( jret_N67605 = StoreValidationTransformTag__m_doStartTag_0(this) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N67605 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_f4a326b5ac1faccd)))) ))
         if (( (jexc != 0) )); then

@@ -137,7 +137,7 @@ DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManage
     (( l_analogLocationInput = p_analogLocationInput ))
     while true; do
         (( l_customGPoint = 0 ))
-        (( l_customGPoint = jm_getCustomGPoint_0(l_analogLocationInput) ))
+        (( l_customGPoint = jr_keep(jm_getCustomGPoint_0(l_analogLocationInput), l_customGPoint) ))
         if (( (jexc != 0) )); then
             break
         fi

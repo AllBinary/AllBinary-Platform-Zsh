@@ -100,14 +100,18 @@ WeblisketFinder__new_0() {
 functions -M WeblisketFinder__new_0 0 0
 WeblisketFinder__m_findAll_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX}
-    local -i l_path=0 l_e=0
+    local -i l_path=0 jret_N70465=0 l_e=0
     (( l_path = p_path ))
     while true; do
         (( jm_putF_3__hSOS__xString_0_String(WeblisketFinder__uget_logUtil(this), jgetf_START(WeblisketFinder__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0fd8f4f7a373727e))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_search_2__hSU__xString_0(WeblisketFinder__uget_subDirectory(this), WeblisketFinder__sget_KEY(), AbFile__s_createAbFile_1__hS(l_path)) )); return
+        (( jret_N70465 = jm_search_2__hSU__xString_0(WeblisketFinder__uget_subDirectory(this), WeblisketFinder__sget_KEY(), AbFile__s_createAbFile_1__hS(l_path)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N70465 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -117,11 +121,13 @@ WeblisketFinder__m_findAll_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(WeblisketFinder__uget_logUtil(this), jgetf_EXCEPTION(WeblisketFinder__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0fd8f4f7a373727e)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -133,7 +139,7 @@ WeblisketFinder__m_findAll_1__pS() {
 functions -M WeblisketFinder__m_findAll_1__pS 2 2
 WeblisketFinder__m_getInstallationPath_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
-    local -i l_file=0 l_filePath=0 l_end=0 l_e=0
+    local -i l_file=0 l_filePath=0 l_end=0 jret_N70951=0 l_e=0
     (( l_file = p_file ))
     while true; do
         (( l_filePath = jm_getPath_0(l_file) ))
@@ -147,17 +153,23 @@ WeblisketFinder__m_getInstallationPath_1__pO__xAbFile() {
         if (( jt(jb((l_end < 0))) )); then
             (( 0 )); return
         fi
-        (( jm_substring_2__hII(l_filePath, 0, l_end) )); return
+        (( jret_N70951 = jm_substring_2__hII(l_filePath, 0, l_end) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N70951 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(WeblisketFinder__uget_logUtil(this), jgetf_EXCEPTION(WeblisketFinder__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c25fae0b0514e5d5)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

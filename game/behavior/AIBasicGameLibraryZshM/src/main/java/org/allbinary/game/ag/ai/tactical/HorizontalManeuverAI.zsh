@@ -73,7 +73,7 @@ HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((ji((jm_getXP_0(l_ownerLayerInterface) - HorizontalManeuverAI__uget_currentSpeed(this))) <= 0))) )); then
+    if (( (jt(jb((ji((jm_getXP_0(l_ownerLayerInterface) - HorizontalManeuverAI__uget_currentSpeed(this))) <= 0))) && (jexc == 0)) )); then
         (( jm_reverse_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -82,8 +82,10 @@ HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((ji((jm_getX2_0(l_ownerLayerInterface) + HorizontalManeuverAI__uget_currentSpeed(this))) > jm_getLastWidth_0(DisplayInfoSingleton__s_getInstance_0())))) )); then
+    if (( (jt(jb((ji((jm_getX2_0(l_ownerLayerInterface) + HorizontalManeuverAI__uget_currentSpeed(this))) > jm_getLastWidth_0(DisplayInfoSingleton__s_getInstance_0())))) && (jexc == 0)) )); then
         (( jm_reverse_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -96,6 +98,8 @@ HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     if (( jt(jb((HorizontalManeuverAI__uget_currentRelativeAngle(this) == 0))) )); then
         (( l_x = ji((l_x + HorizontalManeuverAI__uget_currentSpeed(this))) ))
@@ -149,8 +153,10 @@ HorizontalManeuverAI__m_drop_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((ji((jm_getY2_0(l_ownerLayerInterface) + jm_getHeight_0(l_ownerLayerInterface))) > jm_getLastHeight_0(DisplayInfoSingleton__s_getInstance_0())))) )); then
+    if (( (jt(jb((ji((jm_getY2_0(l_ownerLayerInterface) + jm_getHeight_0(l_ownerLayerInterface))) > jm_getLastHeight_0(DisplayInfoSingleton__s_getInstance_0())))) && (jexc == 0)) )); then
         (( l_y = 0 ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_y = ji((l_y + ji((jm_getHeight_0(l_ownerLayerInterface) + 1)))) ))
         if (( (jexc != 0) )); then

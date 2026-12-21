@@ -107,11 +107,13 @@ BasicTextEmailTag__m_send_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_cfc249561f698a20)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(BasicTextEmailTag__uget_logUtil(this), jgetf_EXCEPTION(BasicTextEmailTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_88c14458169ee8ff)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_error )); return
     fi
@@ -125,7 +127,7 @@ BasicTextEmailTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        (( jm_print_1(jm_getOut_0(BasicTextEmailTag__uget_pageContext(this)), jr_strOf(jm_send_0(this))) ))
+        (( jm_print_1__hS(jm_getOut_0(BasicTextEmailTag__uget_pageContext(this)), jm_send_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -111,8 +111,10 @@ GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) )); then
+    if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
         :
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_index = 0 ))
     (( jfirst_N71269 = 1 ))

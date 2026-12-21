@@ -57,7 +57,7 @@ RTSFormInput__initFields() {
 functions -M RTSFormInput__initFields 1 1
 RTSFormInput__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_groupInterfaceArray=${2/#$jMIN/$jMINX}
-    local -i l_groupInterfaceArray=0 l_size=0 l_index=0 jfirst_N84405=0
+    local -i l_groupInterfaceArray=0 l_size=0 l_index=0 jfirst_N84411=0
     (( l_groupInterfaceArray = p_groupInterfaceArray ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -65,13 +65,16 @@ RTSFormInput__init_1() {
     fi
     (( RTSFormInput__initFields(this) ))
     (( l_size = jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
-    (( jfirst_N84405 = 1 ))
+    (( jfirst_N84411 = 1 ))
     while true; do
-        if (( (!jfirst_N84405) )); then
+        if (( (!jfirst_N84411) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N84405 = 0 ))
+        (( jfirst_N84411 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

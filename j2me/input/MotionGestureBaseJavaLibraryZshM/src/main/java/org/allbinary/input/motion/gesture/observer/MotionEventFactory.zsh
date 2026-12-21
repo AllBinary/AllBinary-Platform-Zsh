@@ -87,8 +87,10 @@ MotionEventFactory__m_getInstance_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_input == jgetf_NO_INPUT(l_inputFactory)))) )); then
+    if (( (jt(jb((l_input == jgetf_NO_INPUT(l_inputFactory)))) && (jexc == 0)) )); then
         (( MotionGestureEvent__new_3(MotionEventFactory__uget_source(this), MotionEventFactory__uget_id(this), jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0())) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( MotionGestureEvent__new_3(MotionEventFactory__uget_source(this), MotionEventFactory__uget_id(this), l_input) )); return
     fi

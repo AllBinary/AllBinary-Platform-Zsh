@@ -96,11 +96,13 @@ ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int() {
     (( l_image = p_image ))
     (( l_imageIndex = p_imageIndex ))
     (( l_alphaInt = p_alphaInt ))
-    if (( jt(jb((l_alphaInt != jm_getAlpha_0(ImageModifierUtil__uget_paint(this))))) )); then
+    if (( (jt(jb((l_alphaInt != jm_getAlpha_0(ImageModifierUtil__uget_paint(this))))) && (jexc == 0)) )); then
         (( jm_setAlpha_1__hI(ImageModifierUtil__uget_paint(this), l_alphaInt) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

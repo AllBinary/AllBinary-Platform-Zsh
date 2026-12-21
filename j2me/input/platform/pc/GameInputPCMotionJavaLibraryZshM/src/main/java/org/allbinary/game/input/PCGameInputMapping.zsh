@@ -79,7 +79,7 @@ PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jm_getTotalMapped_0(this) == 0))) || jt(jm_isDefaultNew_0(this))))) )); then
+    if (( (jt(jb((jt(jb((jm_getTotalMapped_0(this) == 0))) || jt(jm_isDefaultNew_0(this))))) && (jexc == 0)) )); then
         (( jm_addMapping_1__hU(jm_getInputMapping_0(this), jm_getDefault_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -88,6 +88,8 @@ PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -96,8 +98,10 @@ PCGameInputMapping__m_isDelete_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
-    if (( jt(jb((l_input == jgetf_DEL(PCKeyFactory__s_getInstance_0())))) )); then
+    if (( (jt(jb((l_input == jgetf_DEL(PCKeyFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

@@ -156,7 +156,7 @@ ShippingMethodsFactory__init_2() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N73852 = 0 ))
-        if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+        if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
         (( l_node = jm_item_1__hI(l_nodeList, l_index) ))
@@ -195,14 +195,16 @@ ShippingMethodsFactory__init_2() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((l_defaultShippingMethodNameNodeValue != 0))) && jt(jb((jm_compareTo_1__hS(l_defaultShippingMethodNameNodeValue, ShippingMethodData__sget_DEFAULT()) == 0)))))) )); then
+        if (( (jt(jb((jt(jb((l_defaultShippingMethodNameNodeValue != 0))) && jt(jb((jm_compareTo_1__hS(l_defaultShippingMethodNameNodeValue, ShippingMethodData__sget_DEFAULT()) == 0)))))) && (jexc == 0)) )); then
             (( ShippingMethodsFactory__uset_defaultShippingMethodInterface(this, l_shippingMethodInterface) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(ShippingMethodsFactory__uget_shippingVector(this)) < 1))) )); then
+    if (( (jt(jb((jm_size_0(ShippingMethodsFactory__uget_shippingVector(this)) < 1))) && (jexc == 0)) )); then
         (( ShippingMethodsFactory__uset_defaultShippingMethodInterface(this, BasicWeightShippingModuleView__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -215,6 +217,8 @@ ShippingMethodsFactory__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

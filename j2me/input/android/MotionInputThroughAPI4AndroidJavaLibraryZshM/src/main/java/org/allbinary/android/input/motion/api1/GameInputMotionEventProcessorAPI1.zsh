@@ -55,11 +55,13 @@ GameInputMotionEventProcessorAPI1__initFields() {
 functions -M GameInputMotionEventProcessorAPI1__initFields 1 1
 GameInputMotionEventProcessorAPI1__s_getInstance_0() {
     (( GameInputMotionEventProcessorAPI1__clinit() ))
-    if (( jt(jb((GameInputMotionEventProcessorAPI1__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((GameInputMotionEventProcessorAPI1__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( GameInputMotionEventProcessorAPI1__sset_instance(GameInputMotionEventProcessorAPI1__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( GameInputMotionEventProcessorAPI1__sget_instance() )); return
     (( 0 )); return

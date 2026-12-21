@@ -92,9 +92,9 @@ BasicEventHandler__m_toString_0() {
     fi
     (( l_eventListenerInterface = 0 ))
     (( l_index = 0 ))
-    while (( jt(jb((l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))))) )); do
+    while (( (jt(jb((l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))))) && (jexc == 0)) )); do
         while true; do
-            (( l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index) ))
+            (( l_eventListenerInterface = jr_keep(jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index), l_eventListenerInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -145,11 +145,13 @@ BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface() 
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    if (( jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -158,11 +160,13 @@ BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    if (( jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -195,9 +199,9 @@ BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     (( l_eventObject = p_eventObject ))
     (( l_index = 0 ))
     (( l_eventListenerInterface = 0 ))
-    while (( jt(jb((l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))))) )); do
+    while (( (jt(jb((l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))))) && (jexc == 0)) )); do
         while true; do
-            (( l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index) ))
+            (( l_eventListenerInterface = jr_keep(jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index), l_eventListenerInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi

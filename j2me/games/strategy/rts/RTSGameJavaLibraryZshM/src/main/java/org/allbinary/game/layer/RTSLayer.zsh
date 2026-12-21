@@ -201,7 +201,7 @@ RTSLayer__init_16() {
     (( RTSLayer__uset_rootName(this, l_rootName) ))
     (( RTSLayer__uset_healthInterface(this, l_healthInterface) ))
     (( RTSLayer__uset_rtsFormInput(this, l_rtsFormInput) ))
-    (( jm_setPosition_3__hIIU__xint_int_0(this, l_x, l_y, RTSLayer__uget_z(this)) ))
+    (( jm_setPosition_3__hIII(this, l_x, l_y, RTSLayer__uget_z(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -389,11 +389,13 @@ RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i l_allBinaryLayerManager=0 l_e=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     while true; do
-        if (( jt(jm_isCompleted_0(this)) )); then
+        if (( (jt(jm_isCompleted_0(this)) && (jexc == 0)) )); then
             (( jm_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_build_0(this) ))
             if (( (jexc != 0) )); then
@@ -513,15 +515,20 @@ RTSLayer__m_isCompleted_0() {
 functions -M RTSLayer__m_isCompleted_0 1 1
 RTSLayer__m_build_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jm_isTimeTNT_0(RTSLayer__uget_buildFrameTimeHelper(this))) )); then
+    if (( (jt(jm_isTimeTNT_0(RTSLayer__uget_buildFrameTimeHelper(this))) && (jexc == 0)) )); then
         (( RTSLayer__uset_animationInterface(this, RTSLayer__uget_buildAnimationInterface(this)) ))
         (( jm_nextFrame_0(RTSLayer__uget_verticleBuildAnimationInterface(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( RTSLayer__uset_hackVerticleBuild(this, ji((RTSLayer__uget_hackVerticleBuild(this) + 1))) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( RTSLayer__uset_percentCompleteP(this, jidiv(ji((100 * RTSLayer__uget_hackVerticleBuild(this))), RTSLayer__uget_BUILD_VALUE(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_updateInfo_0(jm_getHudPaintable_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -555,8 +562,10 @@ RTSLayer__m_getUpgradeCost_0() {
 functions -M RTSLayer__m_getUpgradeCost_0 1 1
 RTSLayer__m_isUpgradeable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getLevel_0(this) < jm_getMaxLevel_0(this)))) )); then
+    if (( (jt(jb((jm_getLevel_0(this) < jm_getMaxLevel_0(this)))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -565,8 +574,10 @@ RTSLayer__m_isUpgradeable_0() {
 functions -M RTSLayer__m_isUpgradeable_0 1 1
 RTSLayer__m_isDowngradeable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getLevel_0(this) > 1))) )); then
+    if (( (jt(jb((jm_getLevel_0(this) > 1))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -689,7 +700,7 @@ RTSLayer__m_setDestroyed_1__pZ() {
     local -i l_destroyed=0
     (( l_destroyed = p_destroyed ))
     (( RTSLayer__uset_destroyed(this, l_destroyed) ))
-    if (( jt(jm_isDestroyed_0(this)) )); then
+    if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
         (( jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -698,6 +709,8 @@ RTSLayer__m_setDestroyed_1__pZ() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -918,8 +931,10 @@ RTSLayer__s_isRTSLayer_1__pO() {
     local -i l_layerInterface=0
     (( RTSLayer__clinit() ))
     (( l_layerInterface = p_layerInterface ))
-    if (( jt(jb((jt(jb((jm_getType_0(l_layerInterface) >= RTSLayer__s_getMinStaticType_0()))) && jt(jb((jm_getType_0(l_layerInterface) <= RTSLayer__s_getMaxStaticType_0())))))) )); then
+    if (( (jt(jb((jt(jb((jm_getType_0(l_layerInterface) >= RTSLayer__s_getMinStaticType_0()))) && jt(jb((jm_getType_0(l_layerInterface) <= RTSLayer__s_getMaxStaticType_0())))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

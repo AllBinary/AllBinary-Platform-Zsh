@@ -69,15 +69,17 @@ RectangleCollisionPointUtil__s_allPointsInside_5__pIIIIO() {
     (( jfirst_N66480 = 1 ))
     while true; do
         (( jfirst_N66480 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_point = jr_aget(jgetf_objectArray(l_list), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_isInside_6__hIIIIII(l_rectangleCollisionUtil, l_rectX1, l_rectY1, l_rectX2, l_rectY2, jm_getX_0(l_point), jm_getY_0(l_point)))) )); then
+        if (( (jt(jnot(jm_isInside_6__hIIIIII(l_rectangleCollisionUtil, l_rectX1, l_rectY1, l_rectX2, l_rectY2, jm_getX_0(l_point), jm_getY_0(l_point)))) && (jexc == 0)) )); then
             (( 0 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -107,15 +109,17 @@ RectangleCollisionPointUtil__s_allPointsInsideCell_7__pIIIIOII() {
     (( jfirst_N66902 = 1 ))
     while true; do
         (( jfirst_N66902 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_point = jr_aget(jgetf_objectArray(l_list), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_isInside_6__hIIIIII(l_rectangleCollisionUtil, l_rectX1, l_rectY1, l_rectX2, l_rectY2, ji((jm_getX_0(l_point) * l_xCellSize)), ji((jm_getY_0(l_point) * l_yCellSize))))) )); then
+        if (( (jt(jnot(jm_isInside_6__hIIIIII(l_rectangleCollisionUtil, l_rectX1, l_rectY1, l_rectX2, l_rectY2, ji((jm_getX_0(l_point) * l_xCellSize)), ji((jm_getY_0(l_point) * l_yCellSize))))) && (jexc == 0)) )); then
             (( 0 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

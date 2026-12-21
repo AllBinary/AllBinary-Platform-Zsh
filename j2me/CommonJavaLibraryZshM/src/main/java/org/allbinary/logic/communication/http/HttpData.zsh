@@ -68,8 +68,17 @@ HttpData__init_0() {
         (( 0 )); return
     fi
     (( HttpData__uset_EQUALS(this, jgetf_EQUALS(l_commonSeps)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( HttpData__uset_PARAM_SEP(this, jgetf_AMPERSAND(l_commonSeps)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( HttpData__uset_URL_PARAM_SEP(this, jgetf_QUESTION(l_commonSeps)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M HttpData__init_0 1 1

@@ -107,7 +107,7 @@ RemoteHighScoresSubmissionProcessor__m_process_3__pOOO__xRemoteHighScores_AbeCli
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_2__hUS__x0_String(l_hashtable, jgetf_ORIENTATION(l_displayInfoSingleton), jm_toStringb_1__hZ(BooleanFactory__s_getInstance_0(), jm_isPortrait_0(l_displayInfoSingleton))) ))
+        (( jm_put_2__hSS(l_hashtable, jgetf_ORIENTATION(l_displayInfoSingleton), jm_toStringb_1__hZ(BooleanFactory__s_getInstance_0(), jm_isPortrait_0(l_displayInfoSingleton))) ))
         if (( (jexc != 0) )); then
             break
         fi

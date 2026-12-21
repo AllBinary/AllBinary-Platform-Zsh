@@ -74,7 +74,7 @@ BasicPlatormGeographicMapCellTypeFactory__init_2() {
     (( l_idsWithTypeList = 0 ))
     (( l_key = 0 ))
     (( l_basicPlatormGeographicMapCellType = 0 ))
-    while (( jt(jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)) )); do
+    while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
         (( l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration) ))
         if (( (jexc != 0) )); then
             break
@@ -91,14 +91,20 @@ BasicPlatormGeographicMapCellTypeFactory__init_2() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_equals_1__hS(l_key, l_PLATFORM)) )); then
+        if (( (jt(jm_equals_1__hS(l_key, l_PLATFORM)) && (jexc == 0)) )); then
             (( l_BLOCK_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jm_equals_1__hS(l_key, l_JUMP_TRHU)) )); then
+        if (( (jt(jm_equals_1__hS(l_key, l_JUMP_TRHU)) && (jexc == 0)) )); then
             (( l_JUMP_THRU_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jm_equals_1__hS(l_key, l_LADDER)) )); then
+        if (( (jt(jm_equals_1__hS(l_key, l_LADDER)) && (jexc == 0)) )); then
             (( l_LADDER_CELL_TYPE = l_basicPlatormGeographicMapCellType ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -152,8 +158,10 @@ BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType
     local -i this=${1/#$jMIN/$jMINX} p_cellType=${2/#$jMIN/$jMINX}
     local -i l_cellType=0
     (( l_cellType = p_cellType ))
-    if (( jt(jb((jm_getType_0(l_cellType) == 0))) )); then
+    if (( (jt(jb((jm_getType_0(l_cellType) == 0))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

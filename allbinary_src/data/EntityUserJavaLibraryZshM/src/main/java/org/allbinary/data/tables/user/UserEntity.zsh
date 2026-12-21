@@ -101,22 +101,26 @@ UserEntity__m_insert_1__pO__xBasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOU__xString_0_0(UserEntity__uget_logUtil(this), jgetf_SUCCESS(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this)) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_0_String(UserEntity__uget_logUtil(this), jgetf_SUCCESS(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOUU__xString_0_0_0(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -331,22 +335,26 @@ UserEntity__m_deleteWhere_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(UserEntity__uget_logUtil(this), jgetf_SUCCESS(UserEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f9b11ef48107ad4b))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f9b11ef48107ad4b)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -370,22 +378,26 @@ UserEntity__m_login_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((l_encryption != 0))) && jt(jb((jm_compareTo_1__hS(l_encryption, jgetf_EMPTY_STRING(UserEntity__uget_stringUtil(this))) != 0)))))) )); then
-            (( l_isUserNameAndPasswordCorrect = jm_compareTo_1__hU(l_result, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password)) ))
+        if (( (jt(jb((jt(jb((l_encryption != 0))) && jt(jb((jm_compareTo_1__hS(l_encryption, jgetf_EMPTY_STRING(UserEntity__uget_stringUtil(this))) != 0)))))) && (jexc == 0)) )); then
+            (( l_isUserNameAndPasswordCorrect = jr_keep(jm_compareTo_1__hS(l_result, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password)), l_isUserNameAndPasswordCorrect) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(UserEntity__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_6a585dd81aaf40e4)), l_userName), jr_str(jr_lit(jls_e966facd014386d2))), this, jr_str(jr_lit(jls_cc8b24c002d6b980))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( GLOBALS2__sget_LOGINFAILED() )); return
         fi
         if (( jt(jb((l_isUserNameAndPasswordCorrect == 0))) )); then
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( l_stringBuffer = StringMaker__new_0() ))
                 if (( (jexc != 0) )); then
                     break
@@ -418,10 +430,12 @@ UserEntity__m_login_2__pSS() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( GLOBALS2__sget_LOGINSUCCESS() )); return
         else
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( l_stringBuffer = StringMaker__new_0() ))
                 if (( (jexc != 0) )); then
                     break
@@ -438,7 +452,7 @@ UserEntity__m_login_2__pSS() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hU(l_stringBuffer, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password)) ))
+                (( jm_append_1__hS(l_stringBuffer, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -458,6 +472,8 @@ UserEntity__m_login_2__pSS() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( GLOBALS2__sget_LOGINFAILED() )); return
         fi
@@ -466,11 +482,13 @@ UserEntity__m_login_2__pSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_cc8b24c002d6b980)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jr_str(jr_lit(jls_af57223e36cdc7bf)) )); return
     fi
@@ -519,7 +537,7 @@ UserEntity__m_createTableStatement_0() {
 functions -M UserEntity__m_createTableStatement_0 1 1
 UserEntity__m_createTable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this)) )); return
+    (( AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this)) )); return
     (( 0 )); return
 }
 functions -M UserEntity__m_createTable_0 1 1

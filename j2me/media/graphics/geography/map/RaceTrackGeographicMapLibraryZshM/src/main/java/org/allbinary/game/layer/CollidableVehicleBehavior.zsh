@@ -72,17 +72,21 @@ CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_Collidabl
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory)))) )); then
+    if (( (jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory)))) && (jexc == 0)) )); then
         (( l_collidableDestroyableDamageableLayer = (l_ownerLayer) ))
         (( jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory)))) && (jexc == 0)) )); then
         (( CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(this, l_ownerLayer, l_collidableInterfaceCompositeInterface) ))
         if (( (jexc != 0) )); then

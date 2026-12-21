@@ -125,12 +125,17 @@ AndroidServicesUtil__m_isServiceRunning_1__pS() {
             break
         fi
         (( l_serviceComponent = jgetf_service(l_runningServiceInfo) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_serviceName = jm_toString_0(l_serviceComponent) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_indexOf_1__hS(l_serviceName, l_name) >= 0))) )); then
+        if (( (jt(jb((jm_indexOf_1__hS(l_serviceName, l_name) >= 0))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

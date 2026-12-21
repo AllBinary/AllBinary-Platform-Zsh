@@ -97,7 +97,7 @@ InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterfac
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFile_0(l_file)) )); then
+    if (( (jt(jm_isFile_0(l_file)) && (jexc == 0)) )); then
         (( jm_putF_3__hSSS(l_logUtil, jr_str(jr_lit(jls_90db73969626f88e)), l_INPUT_AUTOMATION_CONFIGURATION, jgetf_INIT(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -159,6 +159,8 @@ InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterfac
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSSS(l_logUtil, jr_str(jr_lit(jls_9e6be77a21f5eaf2)), l_INPUT_AUTOMATION_CONFIGURATION, jgetf_INIT(l_commonStrings)) ))
         if (( (jexc != 0) )); then

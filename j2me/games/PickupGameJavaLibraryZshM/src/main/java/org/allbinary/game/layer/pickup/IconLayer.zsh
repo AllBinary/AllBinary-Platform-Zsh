@@ -76,7 +76,7 @@ IconLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paintXY_3__hOUU__xGraphics_0_0(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this)) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,7 +87,7 @@ IconLayer__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paintThreedXYZ_4__hOUUU__xGraphics_0_0_0(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this)) ))
+    (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

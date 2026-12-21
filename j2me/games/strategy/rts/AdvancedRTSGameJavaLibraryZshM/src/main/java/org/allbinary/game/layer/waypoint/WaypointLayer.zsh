@@ -91,11 +91,13 @@ WaypointLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    if (( jt(jm_isVisible_0(this)) )); then
+    if (( (jt(jm_isVisible_0(this)) && (jexc == 0)) )); then
         (( AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -149,11 +151,13 @@ WaypointLayer__m_setDestroyed_1__pZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isDestroyed_0(this)) )); then
+    if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
         (( jm_removeLayer_1__hO(WaypointCellPositionHistory__s_getInstance_0(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

@@ -147,7 +147,7 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0() {
                 (( l_i = ji((l_i + 1)) ))
             fi
             (( jfirst_N69662 = 0 ))
-            if (( (!jt(jb((l_i < jm_size_0(l_vector))))) )); then
+            if (( ((!jt(jb((l_i < jm_size_0(l_vector))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_motionRectangle2 = jm_get_1__hI(l_vector, l_i) ))
@@ -163,14 +163,28 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0() {
                 break
             fi
             (( l_x2 = ji((jgetf_x(l_rectangle) + jgetf_width(l_rectangle))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( l_y2 = ji((jgetf_y(l_rectangle) + jgetf_height(l_rectangle))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( l_rightX = ji((jgetf_x(l_rectangle2) + jgetf_width(l_rectangle2))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( l_bottomY = ji((jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2))) ))
-            if (( jt(jb((jt(jb((jt(jb((jt(jb((jgetf_x(l_rectangle) <= jgetf_x(l_rectangle2)))) && jt(jb((jgetf_y(l_rectangle) <= jgetf_y(l_rectangle2))))))) && jt(jb((l_x2 >= l_rightX)))))) && jt(jb((l_y2 >= l_bottomY)))))) )); then
+            if (( (jexc != 0) )); then
+                break
+            fi
+            if (( (jt(jb((jt(jb((jt(jb((jt(jb((jgetf_x(l_rectangle) <= jgetf_x(l_rectangle2)))) && jt(jb((jgetf_y(l_rectangle) <= jgetf_y(l_rectangle2))))))) && jt(jb((l_x2 >= l_rightX)))))) && jt(jb((l_y2 >= l_bottomY)))))) && (jexc == 0)) )); then
                 (( jm_add_1__hO__xMotionRectangle(l_removeVector, l_motionRectangle2) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then

@@ -76,7 +76,7 @@ XmlRpcRemoteLogClient__m_get_1__pO__xAny() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_serverUrl = jr_concat(jm_substring_2__hII(l_serverUrl, 0, ji((l_index + 1))), jr_str(jr_lit(jls_ae3821ee5cdd6b8b))) ))
+        (( l_serverUrl = jr_keep(jr_concat(jm_substring_2__hII(l_serverUrl, 0, ji((l_index + 1))), jr_str(jr_lit(jls_ae3821ee5cdd6b8b))), l_serverUrl) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -97,7 +97,7 @@ XmlRpcRemoteLogClient__m_get_1__pO__xAny() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_executeWithCrypt_3__hUOO__x0_BasicArrayList_0(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, XmlRpcRemoteLogClient__uget_noCrypt(this)) ))
+        (( l_result = jm_executeWithCrypt_3__hSOO__xString_BasicArrayList_0(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, XmlRpcRemoteLogClient__uget_noCrypt(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -115,8 +115,10 @@ XmlRpcRemoteLogClient__m_get_1__pO__xAny() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this)))) )); then
+        if (( (jt(jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this)))) && (jexc == 0)) )); then
             (( jm_tryAnother_1__hO__xAny(this, l_anyType) )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jthrow(Exception__new_1(XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG(this))) ))
             if (( (jexc != 0) )); then

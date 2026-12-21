@@ -82,14 +82,14 @@ MouseActionScriptInput__init_1() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N72221 = 0 ))
-            if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+            if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_childNode = jm_item_1__hI(l_nodeList, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_BUTTONS()) == 0))) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_BUTTONS()) == 0))) && (jexc == 0)) )); then
                 (( l_buttons = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
@@ -98,7 +98,9 @@ MouseActionScriptInput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_MOVE()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_MOVE()) == 0))) && (jexc == 0)) )); then
                 (( l_mouseXNode = DomSearchHelper__s_getNode_2__hSU__xString_0(MouseActionScriptInputData__sget_MOVE_X(), jm_getChildNodes_0(l_childNode)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -131,6 +133,8 @@ MouseActionScriptInput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jthrow(Exception__new_1(jr_str(jr_lit(jls_67bd83a7ba98ec31)))) ))
                 if (( (jexc != 0) )); then
@@ -321,11 +325,13 @@ MouseActionScriptInput__m_log_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb(((((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON1_MASK()))) != 0))) )); then
+    if (( (jt(jb(((((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON1_MASK()))) != 0))) && (jexc == 0)) )); then
         (( jm_append_1__hS(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_append_1__hS(l_buttonStringBuffer, jgetf_FALSE_STRING(l_booleanFactory)) ))
         if (( (jexc != 0) )); then
@@ -336,11 +342,13 @@ MouseActionScriptInput__m_log_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb(((((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON2_MASK()))) != 0))) )); then
+    if (( (jt(jb(((((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON2_MASK()))) != 0))) && (jexc == 0)) )); then
         (( jm_append_1__hS(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_append_1__hS(l_buttonStringBuffer, jgetf_FALSE_STRING(l_booleanFactory)) ))
         if (( (jexc != 0) )); then
@@ -351,11 +359,13 @@ MouseActionScriptInput__m_log_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb(((((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON3_MASK()))) != 0))) )); then
+    if (( (jt(jb(((((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON3_MASK()))) != 0))) && (jexc == 0)) )); then
         (( jm_append_1__hS(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_append_1__hS(l_buttonStringBuffer, jgetf_FALSE_STRING(l_booleanFactory)) ))
         if (( (jexc != 0) )); then

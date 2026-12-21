@@ -111,7 +111,7 @@ PaymentGatewayPrimaryKey__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_stringBuffer, jr_strOf(jm_getStoreName_0(this))) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getStoreName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

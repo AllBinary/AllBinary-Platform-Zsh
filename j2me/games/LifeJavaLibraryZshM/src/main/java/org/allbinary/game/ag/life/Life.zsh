@@ -46,10 +46,14 @@ Life__initFields() {
 }
 functions -M Life__initFields 1 1
 Life__s_createLife_0() {
-    local -i l_e=0
+    local -i jret_N66089=0 l_e=0
     (( Life__clinit() ))
     while true; do
-        (( Life__new_2(jr_i16(0), jr_i16(0)) )); return
+        (( jret_N66089 = Life__new_2(jr_i16(0), jr_i16(0)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N66089 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -124,15 +128,19 @@ Life__m_add_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_lives=${2/#$jMIN/$jMINX}
     local -i l_lives=0
     (( l_lives = p_lives ))
-    if (( jt(jnot(jm_reachedLimit_0(this))) )); then
-        if (( jt(jb((ji((Life__uget_lives(this) + l_lives)) <= jm_getMaxlives_0(this)))) )); then
+    if (( (jt(jnot(jm_reachedLimit_0(this))) && (jexc == 0)) )); then
+        if (( (jt(jb((ji((Life__uget_lives(this) + l_lives)) <= jm_getMaxlives_0(this)))) && (jexc == 0)) )); then
             (( Life__uset_lives(this, jr_i16((ji((Life__uget_lives(this) + l_lives))))) ))
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( Life__uset_lives(this, jm_getMaxlives_0(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -167,12 +175,14 @@ Life__m_deaths_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_lives=${2/#$jMIN/$jMINX}
     local -i l_lives=0
     (( l_lives = p_lives ))
-    if (( jt(jnot(jm_reachedLimit_0(this))) )); then
+    if (( (jt(jnot(jm_reachedLimit_0(this))) && (jexc == 0)) )); then
         if (( jt(jb((ji((Life__uget_lives(this) - l_lives)) >= 0))) )); then
             (( Life__uset_lives(this, jr_i16((ji((Life__uget_lives(this) - l_lives))))) ))
         else
             (( Life__uset_lives(this, 0) ))
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

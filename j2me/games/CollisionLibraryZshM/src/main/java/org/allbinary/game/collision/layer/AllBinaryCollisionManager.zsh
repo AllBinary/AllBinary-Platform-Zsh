@@ -73,7 +73,7 @@ AllBinaryCollisionManager__s_getInstance_0() {
 functions -M AllBinaryCollisionManager__s_getInstance_0 0 0
 AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX} p_startIndex=${4/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_collidableInterfaceCompositeInterface=0 l_startIndex=0 l_size=0 l_index=0 jfirst_N69978=0 l_collidableInterfaceCompositeInterface2=0
+    local -i l_layerManager=0 l_collidableInterfaceCompositeInterface=0 l_startIndex=0 l_size=0 l_index=0 jfirst_N69984=0 l_collidableInterfaceCompositeInterface2=0
     (( l_layerManager = p_layerManager ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
     (( l_startIndex = p_startIndex ))
@@ -82,12 +82,12 @@ AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceC
         (( 0 )); return
     fi
     (( l_index = ji((l_startIndex + 1)) ))
-    (( jfirst_N69978 = 1 ))
+    (( jfirst_N69984 = 1 ))
     while true; do
-        if (( (!jfirst_N69978) )); then
+        if (( (!jfirst_N69984) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69978 = 0 ))
+        (( jfirst_N69984 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -120,8 +120,8 @@ AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceC
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface)) )); then
-        if (( jt(jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)) )); then
+    if (( (jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface)) && (jexc == 0)) )); then
+        if (( (jt(jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)) && (jexc == 0)) )); then
             (( jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -130,7 +130,11 @@ AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceC
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

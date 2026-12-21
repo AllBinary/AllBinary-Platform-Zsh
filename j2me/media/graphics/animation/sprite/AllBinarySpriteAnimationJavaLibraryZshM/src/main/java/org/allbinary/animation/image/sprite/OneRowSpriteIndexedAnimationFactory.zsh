@@ -132,7 +132,13 @@ OneRowSpriteIndexedAnimationFactory__m_init_2__pII() {
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
     (( jsetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dx) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_dy(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dy) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M OneRowSpriteIndexedAnimationFactory__m_init_2__pII 3 3
@@ -145,6 +151,9 @@ OneRowSpriteIndexedAnimationFactory__m_initW_1__pI() {
         (( 0 )); return
     fi
     (( jsetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this), ji((jgetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)) + ji((0 - (jishr(jgetf_width(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), 2))))))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M OneRowSpriteIndexedAnimationFactory__m_initW_1__pI 2 2
@@ -156,8 +165,10 @@ OneRowSpriteIndexedAnimationFactory__m_getInstance_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jgetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0))) || jt(jb((jgetf_dy(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)))))) )); then
+    if (( (jt(jb((jt(jb((jgetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0))) || jt(jb((jgetf_dy(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)))))) && (jexc == 0)) )); then
         (( AdjustedSpriteIndexedAnimation__new_6(l_sprite, jm_getImage_0(this), jgetf_ZERO_ARRAY(BasicColorUtil__s_getInstance_0()), jgetf_dx(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(OneRowSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this))) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this), jgetf_ZERO_ARRAY(BasicColorUtil__s_getInstance_0()), jm_getOrCreateInstance_0(OneRowSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this))) )); return
     fi

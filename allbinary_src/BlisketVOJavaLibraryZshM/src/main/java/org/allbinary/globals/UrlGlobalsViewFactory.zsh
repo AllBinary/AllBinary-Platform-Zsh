@@ -52,14 +52,18 @@ UrlGlobalsViewFactory__new_0() {
 }
 functions -M UrlGlobalsViewFactory__new_0 0 0
 UrlGlobalsViewFactory__s_getInstance_0() {
-    local -i l_logUtil=0 l_e=0 l_commonStrings=0
+    local -i l_logUtil=0 jret_N68490=0 l_e=0 l_commonStrings=0
     (( UrlGlobalsViewFactory__clinit() ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     while true; do
-        (( UrlGlobalsView__new_0() )); return
+        (( jret_N68490 = UrlGlobalsView__new_0() ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N68490 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -69,11 +73,13 @@ UrlGlobalsViewFactory__s_getInstance_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_41982637e0ed7fdd)), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

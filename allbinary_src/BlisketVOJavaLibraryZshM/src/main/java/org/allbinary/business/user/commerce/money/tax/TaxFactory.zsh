@@ -152,7 +152,7 @@ TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInter
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N74206 = 0 ))
-        if (( (!jt(jb((l_index < jm_getLength_0(l_taxNameNodeList))))) )); then
+        if (( ((!jt(jb((l_index < jm_getLength_0(l_taxNameNodeList))))) || (jexc != 0)) )); then
             break
         fi
         (( l_node = jm_item_1__hI(l_taxNameNodeList, l_index) ))
@@ -175,19 +175,23 @@ TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInter
                 fi
                 (( jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className) )); return
             else
-                if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) )); then
+                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                     (( jm_putF_3__hSOS__xString_0_String(TaxFactory__uget_logUtil(this), jr_str(jr_lit(jls_6cc8399f78cc23ac)), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             fi
         else
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(TaxFactory__uget_logUtil(this), jr_str(jr_lit(jls_dfb7dce34da72883)), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
     done

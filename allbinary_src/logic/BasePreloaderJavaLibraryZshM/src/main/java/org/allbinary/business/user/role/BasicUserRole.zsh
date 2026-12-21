@@ -119,8 +119,10 @@ BasicUserRole__m_equals_1__pO__xBasicUserRole() {
     local -i this=${1/#$jMIN/$jMINX} p_basicUserRole=${2/#$jMIN/$jMINX}
     local -i l_basicUserRole=0
     (( l_basicUserRole = p_basicUserRole ))
-    if (( jt(jb((jm_getRoleId_0(this) == jm_getRoleId_0(l_basicUserRole)))) )); then
+    if (( (jt(jb((jm_getRoleId_0(this) == jm_getRoleId_0(l_basicUserRole)))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

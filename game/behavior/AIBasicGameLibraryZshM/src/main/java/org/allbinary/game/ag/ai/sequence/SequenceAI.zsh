@@ -90,12 +90,14 @@ SequenceAI__m_next_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getId_0(l_artificialIntelligenceInterface) == ArtificialIntelligence__sget_AI_ID()))) )); then
+    if (( (jt(jb((jm_getId_0(l_artificialIntelligenceInterface) == ArtificialIntelligence__sget_AI_ID()))) && (jexc == 0)) )); then
         (( l_artificialIntelligenceTransitionInterface = l_artificialIntelligenceInterface ))
         (( jm_transition_0(l_artificialIntelligenceTransitionInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

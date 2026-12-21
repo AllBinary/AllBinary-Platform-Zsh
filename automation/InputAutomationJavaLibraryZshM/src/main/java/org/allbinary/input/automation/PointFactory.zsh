@@ -76,8 +76,7 @@ PointFactory__s_getInstance_2__pII() {
         (( 0 )); return
     fi
     if (( jt(jb((l_point == 0))) )); then
-        (( jr_aset(jr_aget(PointFactory__sget_pointArray(), l_x), l_y, Point__new_2(l_x, l_y)) ))
-        (( l_point = jr_aget(jr_aget(PointFactory__sget_pointArray(), l_x), l_y) ))
+        (( l_point = jr_aset(jr_aget(PointFactory__sget_pointArray(), l_x), l_y, Point__new_2(l_x, l_y)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

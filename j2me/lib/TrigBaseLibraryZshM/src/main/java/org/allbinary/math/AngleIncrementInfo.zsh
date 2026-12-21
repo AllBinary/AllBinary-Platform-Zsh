@@ -126,17 +126,25 @@ AngleIncrementInfo__m_getClosestGeneralDirection_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((ji((jm_intValue_0(AngleIncrementInfo__uget_UP_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))))) )); then
+    if (( (jt(jb((ji((jm_intValue_0(AngleIncrementInfo__uget_UP_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))))) && (jexc == 0)) )); then
         (( l_closestDirection = AngleIncrementInfo__uget_UP_FRAME(this) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((ji((jm_intValue_0(AngleIncrementInfo__uget_DOWN_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))))) )); then
+    if (( (jt(jb((ji((jm_intValue_0(AngleIncrementInfo__uget_DOWN_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))))) && (jexc == 0)) )); then
         (( l_closestDirection = AngleIncrementInfo__uget_DOWN_FRAME(this) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((ji((jm_intValue_0(AngleIncrementInfo__uget_LEFT_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))))) )); then
+    if (( (jt(jb((ji((jm_intValue_0(AngleIncrementInfo__uget_LEFT_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))))) && (jexc == 0)) )); then
         (( l_closestDirection = AngleIncrementInfo__uget_LEFT_FRAME(this) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((ji((jm_intValue_0(AngleIncrementInfo__uget_RIGHT_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))))) )); then
+    if (( (jt(jb((ji((jm_intValue_0(AngleIncrementInfo__uget_RIGHT_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))))) && (jexc == 0)) )); then
         (( l_closestDirection = AngleIncrementInfo__uget_RIGHT_FRAME(this) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_intValue_0(l_closestDirection) )); return
     (( 0 )); return

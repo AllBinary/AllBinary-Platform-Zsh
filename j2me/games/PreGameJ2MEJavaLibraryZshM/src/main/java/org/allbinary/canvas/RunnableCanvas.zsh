@@ -169,8 +169,10 @@ RunnableCanvas__m_initCommands_1__pO__xCommandListener() {
 functions -M RunnableCanvas__m_initCommands_1__pO__xCommandListener 2 2
 RunnableCanvas__m_isMainCanvas_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getCustomCommandListener_0(this) != 0))) )); then
+    if (( (jt(jb((jm_getCustomCommandListener_0(this) != 0))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -254,6 +256,9 @@ RunnableCanvas__m_setWait_1__pI() {
     local -i l_wait=0
     (( l_wait = p_wait ))
     (( jsetf_delay(RunnableCanvas__uget_loopTimeHelper(this), l_wait) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( RunnableCanvas__uset_pauseWait(this, jlmul(l_wait, 3)) ))
     (( jm_putF_3__hSOS__xString_0_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_deebb63d4c8eab3e))), jgetf_delay(RunnableCanvas__uget_loopTimeHelper(this)))), this, jgetf_CONSTRUCTOR(RunnableCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
@@ -374,12 +379,12 @@ RunnableCanvas__m_processLoopSleep_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isPaused_0(this)) )); then
+    if (( (jt(jm_isPaused_0(this)) && (jexc == 0)) )); then
         (( l_stringMaker = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jt(jm_isRunning_0(this)) && jt(jnot(jm_isSingleThread_0(this)))))) )); then
+        if (( (jt(jb((jt(jm_isRunning_0(this)) && jt(jnot(jm_isSingleThread_0(this)))))) && (jexc == 0)) )); then
             (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -392,12 +397,12 @@ RunnableCanvas__m_processLoopSleep_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            while (( jt(jb((jt(jb((jt(jm_isPaused_0(this)) && jt(jm_isRunning_0(this))))) && jt(jnot(jm_isSingleThread_0(this)))))) )); do
+            while (( (jt(jb((jt(jb((jt(jm_isPaused_0(this)) && jt(jm_isRunning_0(this))))) && jt(jnot(jm_isSingleThread_0(this)))))) && (jexc == 0)) )); do
                 (( jm_processSleep_0(this) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jnot(jm_isPausable_0(this))) )); then
+                if (( (jt(jnot(jm_isPausable_0(this))) && (jexc == 0)) )); then
                     (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                     if (( (jexc != 0) )); then
                         break
@@ -407,18 +412,27 @@ RunnableCanvas__m_processLoopSleep_0() {
                         break
                     fi
                     (( 0 )); return
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             done
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_elapsedTime = jm_getElapsedTNT_0(RunnableCanvas__uget_loopTimeHelper(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_wait = jgetf_delay(RunnableCanvas__uget_loopTimeHelper(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     if (( jt(jb((l_elapsedTime > l_wait))) )); then
         (( l_elapsedTime = l_wait ))
     else

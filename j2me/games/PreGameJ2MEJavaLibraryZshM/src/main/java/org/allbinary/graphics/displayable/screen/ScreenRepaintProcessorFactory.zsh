@@ -75,8 +75,10 @@ ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable() {
     local -i this=${1/#$jMIN/$jMINX} p_displayable=${2/#$jMIN/$jMINX}
     local -i l_displayable=0
     (( l_displayable = p_displayable ))
-    if (( jt(jnot(J2MEUtil__s_isJ2ME_0())) )); then
+    if (( (jt(jnot(J2MEUtil__s_isJ2ME_0())) && (jexc == 0)) )); then
         (( ScreenRepaintProcessor__new_1(l_displayable) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( Processor__s_getInstance_0() )); return
     fi

@@ -58,10 +58,10 @@ SelectAdvancedRTSLayerVisitor__new_1() {
 functions -M SelectAdvancedRTSLayerVisitor__new_1 1 1
 SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_selectedLayer=0 l_rtsGameLayer=0 l_assignWaypointsUtil=0 l_list=0 l_currentRTSLayer=0 l_unitLayer=0 l_index=0 jfirst_N78937=0
+    local -i l_anyType=0 l_selectedLayer=0 l_rtsGameLayer=0 l_assignWaypointsUtil=0 l_list=0 l_currentRTSLayer=0 l_unitLayer=0 l_index=0 jfirst_N78943=0
     (( l_anyType = p_anyType ))
     (( l_selectedLayer = l_anyType ))
-    if (( jt(jb((jt(jb((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && jt(jb((jm_getType_0(l_selectedLayer) == BuildingLayer__s_getStaticType_0())))))) )); then
+    if (( (jt(jb((jt(jb((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && jt(jb((jm_getType_0(l_selectedLayer) == BuildingLayer__s_getStaticType_0())))))) && (jexc == 0)) )); then
         (( l_rtsGameLayer = l_selectedLayer ))
         (( l_assignWaypointsUtil = AssignWaypointsUtil__s_getInstance_0() ))
         if (( (jexc != 0) )); then
@@ -74,20 +74,20 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny() {
         (( l_currentRTSLayer = 0 ))
         (( l_unitLayer = 0 ))
         (( l_index = ji((jm_size_0(l_list) - 1)) ))
-        (( jfirst_N78937 = 1 ))
+        (( jfirst_N78943 = 1 ))
         while true; do
-            if (( (!jfirst_N78937) )); then
+            if (( (!jfirst_N78943) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N78937 = 0 ))
-            if (( (!jt(jb((l_index >= 0)))) )); then
+            (( jfirst_N78943 = 0 ))
+            if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
             (( l_currentRTSLayer = jm_get_1__hI(l_list, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_getType_0(l_currentRTSLayer) == UnitLayer__s_getStaticType_0()))) )); then
+            if (( (jt(jb((jm_getType_0(l_currentRTSLayer) == UnitLayer__s_getStaticType_0()))) && (jexc == 0)) )); then
                 (( l_unitLayer = l_currentRTSLayer ))
                 (( jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(l_unitLayer, l_rtsGameLayer) ))
                 if (( (jexc != 0) )); then
@@ -97,11 +97,15 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) )); return
     (( 0 )); return

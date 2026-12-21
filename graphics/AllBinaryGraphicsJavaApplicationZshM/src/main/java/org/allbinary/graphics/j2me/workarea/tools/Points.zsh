@@ -84,8 +84,10 @@ Points__m_addPoints_1__pO__xBasicArrayList() {
 functions -M Points__m_addPoints_1__pO__xBasicArrayList 2 2
 Points__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_size_0(Points__uget_pointVector(this)) > 1))) )); then
+    if (( (jt(jb((jm_size_0(Points__uget_pointVector(this)) > 1))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

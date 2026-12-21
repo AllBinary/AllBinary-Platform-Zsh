@@ -179,11 +179,13 @@ WeaponLayer__m_setGroupInterfaces_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jr_aget(jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this)), 0) == jgetf_ENEMY(l_basicGroupFactory)))) )); then
+    if (( (jt(jb((jr_aget(jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this)), 0) == jgetf_ENEMY(l_basicGroupFactory)))) && (jexc == 0)) )); then
         (( jm_setGroupInterface_1__hU(this, jgetf_ENEMY_ARRAY(l_basicGroupFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setGroupInterface_1__hU(this, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this))) ))
         if (( (jexc != 0) )); then
@@ -197,8 +199,8 @@ WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_indexedAnimationInterface=0 l_currentFrame=0 l_collidableWeaponBehavior=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
-    if (( jt(jb((jt(jm_isExhausted_0(this)) && jt(jnot(jm_isDestroyed_0(this)))))) )); then
-        if (( jt(jm_isReadyForExplosion_0(this)) )); then
+    if (( (jt(jb((jt(jm_isExhausted_0(this)) && jt(jnot(jm_isDestroyed_0(this)))))) && (jexc == 0)) )); then
+        if (( (jt(jm_isReadyForExplosion_0(this)) && (jexc == 0)) )); then
             (( l_indexedAnimationInterface = jm_getAnimationInterface_0(this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -207,23 +209,27 @@ WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( jt(jb((l_currentFrame < ji((jm_getAnimationSize_0(l_indexedAnimationInterface) - 1))))) )); then
+            if (( (jt(jb((l_currentFrame < ji((jm_getAnimationSize_0(l_indexedAnimationInterface) - 1))))) && (jexc == 0)) )); then
                 (( jm_nextFrame_0(l_indexedAnimationInterface) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             else
                 (( jm_setDestroyed_1__hZ(this, 1) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_collidableWeaponBehavior = jm_getCollidableInferface_0(this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( jt(jm_isCollided_0(l_collidableWeaponBehavior)) )); then
+            if (( (jt(jm_isCollided_0(l_collidableWeaponBehavior)) && (jexc == 0)) )); then
                 (( jm_setAnimationInterface_1__hO(this, WeaponLayer__uget_destroyedAnimationInterface(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
@@ -236,6 +242,8 @@ WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             else
                 (( jm_setDestroyed_1__hZ(this, 1) ))
                 if (( (jexc != 0) )); then
@@ -243,6 +251,8 @@ WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
                 fi
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_process_1__hO(WeaponLayer__uget_movement(this), this) ))
     if (( (jexc != 0) )); then
@@ -283,8 +293,10 @@ WeaponLayer__m_givePoints_1__pI() {
 functions -M WeaponLayer__m_givePoints_1__pI 2 2
 WeaponLayer__m_isExhausted_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jt(jb((WeaponLayer__uget_totalDamage(this) > jm_getInitDamage_0(this)))) || jt(jb((WeaponLayer__uget_totalDamage(this) < 0)))))) )); then
+    if (( (jt(jb((jt(jb((WeaponLayer__uget_totalDamage(this) > jm_getInitDamage_0(this)))) || jt(jb((WeaponLayer__uget_totalDamage(this) < 0)))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -295,7 +307,7 @@ WeaponLayer__m_getDamage_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_damageType=${2/#$jMIN/$jMINX}
     local -i l_damageType=0 l_total=0
     (( l_damageType = p_damageType ))
-    if (( jt(jnot(jm_isExhausted_0(this))) )); then
+    if (( (jt(jnot(jm_isExhausted_0(this))) && (jexc == 0)) )); then
         (( l_total = ji((jm_getInitDamage_0(this) - WeaponLayer__uget_totalDamage(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -305,6 +317,8 @@ WeaponLayer__m_getDamage_1__pI() {
             (( 0 )); return
         fi
         (( l_total )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return
@@ -315,7 +329,7 @@ WeaponLayer__m_setDestroyed_1__pZ() {
     local -i l_destroyed=0
     (( l_destroyed = p_destroyed ))
     (( WeaponLayer__uset_destroyed(this, l_destroyed) ))
-    if (( jt(jm_isDestroyed_0(this)) )); then
+    if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
         (( WeaponLayer__uset_scoreableInterface(this, NoScoreable__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -324,6 +338,8 @@ WeaponLayer__m_setDestroyed_1__pZ() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

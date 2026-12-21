@@ -64,7 +64,7 @@ PaymentView__m_toXmlNode_1__pO__xDocument() {
     local -i l_document=0 l_paymentNode=0 l_paymentVector=0 l_size=0 l_index=0 jfirst_N72935=0 l_payment=0 l_e=0
     (( l_document = p_document ))
     while true; do
-        (( l_paymentNode = jm_createElement_1__hU(l_document, PaymentData__sget_PAYMENT()) ))
+        (( l_paymentNode = jm_createElement_1__hS(l_document, PaymentData__sget_PAYMENT()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -108,11 +108,13 @@ PaymentView__m_toXmlNode_1__pO__xDocument() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(PaymentView__uget_logUtil(this), jgetf_FAILURE(PaymentView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then
@@ -136,24 +138,30 @@ PaymentView__m_addDomNodeInterfaces_0() {
 functions -M PaymentView__m_addDomNodeInterfaces_0 1 1
 PaymentView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0 l_error=0
+    local -i jret_N73447=0 l_e=0 l_error=0
     while true; do
         (( jm_addDomNodeInterfaces_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( HttpStoreComponentView__m_view_0(this) )); return
+        (( jret_N73447 = HttpStoreComponentView__m_view_0(this) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N73447 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_b720a0f678996af0)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(PaymentView__uget_logUtil(this), jgetf_EXCEPTION(PaymentView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_error )); return
     fi

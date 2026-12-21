@@ -60,30 +60,38 @@ BasicProfileActionScriptCondition__init_2() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N73433 = 0 ))
-        if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+        if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
         (( l_actionItemNode = jm_item_1__hI(l_nodeList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getNodeType_0(l_actionItemNode) == Node__sget_ELEMENT_NODE()))) )); then
-            if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode), GenericProfileActionScriptConditionData__sget_NAME()) == 0))) )); then
+        if (( (jt(jb((jm_getNodeType_0(l_actionItemNode) == Node__sget_ELEMENT_NODE()))) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode), GenericProfileActionScriptConditionData__sget_NAME()) == 0))) && (jexc == 0)) )); then
                 (( jm_addCondition_1__hU(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionItemNode)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode), GenericProfileActionScriptInputData__sget_NAME()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode), GenericProfileActionScriptInputData__sget_NAME()) == 0))) && (jexc == 0)) )); then
                 (( jm_addProcessor_1__hU(this, ProfileActionScriptInputFactory__s_getInstance_1__hO__xNode(l_actionItemNode)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode), GenericProfileActionScriptOutputData__sget_NAME()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode), GenericProfileActionScriptOutputData__sget_NAME()) == 0))) && (jexc == 0)) )); then
                 (( jm_addProcessor_1__hU(this, ProfileActionScriptOutputFactory__s_getInstance_1__hO__xNode(l_actionItemNode)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -119,23 +127,27 @@ BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO__xNode() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N74058 = 0 ))
-        if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+        if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
         (( l_processorActionItemNode = jm_item_1__hI(l_nodeList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_processorActionItemNode), GenericProfileActionScriptInputData__sget_NAME()) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_processorActionItemNode), GenericProfileActionScriptInputData__sget_NAME()) == 0))) && (jexc == 0)) )); then
             (( jm_addProcessor_1__hU(this, ProfileActionScriptInputFactory__s_getInstance_1__hO__xNode(l_processorActionItemNode)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_processorActionItemNode), GenericProfileActionScriptOutputData__sget_NAME()) == 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_processorActionItemNode), GenericProfileActionScriptOutputData__sget_NAME()) == 0))) && (jexc == 0)) )); then
             (( jm_addProcessor_1__hU(this, ProfileActionScriptOutputFactory__s_getInstance_1__hO__xNode(l_processorActionItemNode)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -485,8 +497,8 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO__xActionEvent() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_DELETE(this)) == 0))) )); then
-            if (( jt(jb(jisa(jclass(jm_getParent_0(this)), jcid_ProfileActionScriptNodeInterface))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_DELETE(this)) == 0))) && (jexc == 0)) )); then
+            if (( (jt(jb(jisa(jclass(jm_getParent_0(this)), jcid_ProfileActionScriptNodeInterface))) && (jexc == 0)) )); then
                 (( l_profileActionScriptNodeInterface = jm_getParent_0(this) ))
                 if (( (jexc != 0) )); then
                     break
@@ -499,8 +511,12 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO__xActionEvent() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
-        elif (( jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_COLOR_AT(this)) == 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_COLOR_AT(this)) == 0))) && (jexc == 0)) )); then
             (( jm_addCondition_1__hO__xColorAtActionScriptCondition(this, ColorAtActionScriptCondition__new_0()) ))
             if (( (jexc != 0) )); then
                 break
@@ -509,7 +525,9 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO__xActionEvent() {
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_ALWAYS(this)) == 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_ALWAYS(this)) == 0))) && (jexc == 0)) )); then
             (( jm_addCondition_1__hO__xAlwaysActionScriptCondition(this, AlwaysActionScriptCondition__new_0()) ))
             if (( (jexc != 0) )); then
                 break
@@ -518,7 +536,9 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO__xActionEvent() {
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_TIME_INTERVAL(this)) == 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_TIME_INTERVAL(this)) == 0))) && (jexc == 0)) )); then
             (( jm_addCondition_1__hO__xTimeIntervalActionScriptCondition(this, TimeIntervalActionScriptCondition__new_0()) ))
             if (( (jexc != 0) )); then
                 break
@@ -527,7 +547,9 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO__xActionEvent() {
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_KEY_INPUT(this)) == 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_KEY_INPUT(this)) == 0))) && (jexc == 0)) )); then
             (( jm_addProcessor_1__hO__xKeyboardActionScriptInput(this, KeyboardActionScriptInput__new_0()) ))
             if (( (jexc != 0) )); then
                 break
@@ -536,7 +558,9 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO__xActionEvent() {
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_MOUSE_INPUT(this)) == 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_MOUSE_INPUT(this)) == 0))) && (jexc == 0)) )); then
             (( jm_addProcessor_1__hO__xMouseActionScriptInput(this, MouseActionScriptInput__new_0()) ))
             if (( (jexc != 0) )); then
                 break
@@ -545,7 +569,9 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO__xActionEvent() {
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_IMAGE_OUTPUT(this)) == 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_IMAGE_OUTPUT(this)) == 0))) && (jexc == 0)) )); then
             (( jm_addProcessor_1__hO__xImageActionScriptOutput(this, ImageActionScriptOutput__new_0()) ))
             if (( (jexc != 0) )); then
                 break
@@ -554,6 +580,8 @@ BasicProfileActionScriptCondition__m_actionPerformed_1__pO__xActionEvent() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -629,8 +657,10 @@ BasicProfileActionScriptCondition__m_shouldProcess_1__pO__xLong() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_shouldProcess_1__hO__xLong(l_profileActionScriptConditionInterface, l_frame))) )); then
+        if (( (jt(jnot(jm_shouldProcess_1__hO__xLong(l_profileActionScriptConditionInterface, l_frame))) && (jexc == 0)) )); then
             (( 0 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

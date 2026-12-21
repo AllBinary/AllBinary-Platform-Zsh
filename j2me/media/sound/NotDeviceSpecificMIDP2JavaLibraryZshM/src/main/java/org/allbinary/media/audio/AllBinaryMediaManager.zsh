@@ -138,9 +138,11 @@ AllBinaryMediaManager__s_createPlayer_1__pS() {
     local -i l_resource=0 l_inputStream=0
     (( AllBinaryMediaManager__clinit() ))
     (( l_resource = p_resource ))
-    if (( jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) )); then
-        if (( jt(jb((jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) == 0))) )); then
+    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jb((jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) == 0))) && (jexc == 0)) )); then
             (( Manager__s_createPlayer_1__hS(l_resource) )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_inputStream = jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_resource) ))
             if (( (jexc != 0) )); then
@@ -148,6 +150,8 @@ AllBinaryMediaManager__s_createPlayer_1__pS() {
             fi
             (( jm_createPlayerFromInputStream_2__hOS__xInputStream_String(MIDPUtil__s_getInstance_0(), l_inputStream, jm_getName_0(jgetf_MIME_AUDIO_WAV(AudioContentTypeDataFactory__s_getInstance_0()))) )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( NoPlayer__sget_NO_PLAYER() )); return
     fi
@@ -161,11 +165,13 @@ AllBinaryMediaManager__s_playTone_3__pIII() {
     (( l_frequency = p_frequency ))
     (( l_time = p_time ))
     (( l_volume = p_volume ))
-    if (( jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( Manager__s_playTone_3__hIII(l_frequency, l_time, l_volume) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

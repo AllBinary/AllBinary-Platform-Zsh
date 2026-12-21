@@ -149,11 +149,13 @@ LogUtil__m_put_4__pSOSO__xString_Any_String_Any() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getName_0(l_clazz) != 0))) )); then
-            (( l_className = jm_getName_0(l_clazz) ))
+        if (( (jt(jb((jm_getName_0(l_clazz) != 0))) && (jexc == 0)) )); then
+            (( l_className = jr_keep(jm_getName_0(l_clazz), l_className) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_message = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage) ))
         if (( (jexc != 0) )); then

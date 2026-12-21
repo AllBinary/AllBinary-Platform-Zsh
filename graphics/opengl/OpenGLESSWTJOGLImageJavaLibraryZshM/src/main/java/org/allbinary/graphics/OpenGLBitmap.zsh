@@ -51,9 +51,11 @@ functions -M OpenGLBitmap__m_getImage_0 1 1
 OpenGLBitmap__m_getDepth_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_mutableImage=0 l_immutableImage=0
-    if (( jt(jm_isMutable_0(OpenGLBitmap__uget_image(this))) )); then
+    if (( (jt(jm_isMutable_0(OpenGLBitmap__uget_image(this))) && (jexc == 0)) )); then
         (( l_mutableImage = OpenGLBitmap__uget_image(this) ))
         (( jm_getDepth_0(l_mutableImage) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_immutableImage = OpenGLBitmap__uget_image(this) ))
         (( jm_getDepth_0(l_immutableImage) )); return
@@ -71,12 +73,14 @@ OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int() {
     (( l_y = p_y ))
     (( l_width = p_width ))
     (( l_height = p_height ))
-    if (( jt(jm_isMutable_0(OpenGLBitmap__uget_image(this))) )); then
+    if (( (jt(jm_isMutable_0(OpenGLBitmap__uget_image(this))) && (jexc == 0)) )); then
         (( l_mutableImage = OpenGLBitmap__uget_image(this) ))
         (( jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_mutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_immutableImage = OpenGLBitmap__uget_image(this) ))
         (( jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_immutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height) ))

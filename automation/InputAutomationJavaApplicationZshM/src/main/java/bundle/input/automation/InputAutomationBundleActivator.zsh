@@ -167,11 +167,13 @@ InputAutomationBundleActivator__m_stop_1__pO__xBundleContext() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((InputAutomationJFrame__s_getInstance_0() != 0))) )); then
+    if (( (jt(jb((InputAutomationJFrame__s_getInstance_0() != 0))) && (jexc == 0)) )); then
         (( InputAutomationJFrame__s_destroy_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSOS__xString_0_String(InputAutomationBundleActivator__uget_logUtil(this), jr_str(jr_lit(jls_73b85e73de91fba5)), this, jr_str(jr_lit(jls_b907083bd5ad1fd2))) ))
         if (( (jexc != 0) )); then

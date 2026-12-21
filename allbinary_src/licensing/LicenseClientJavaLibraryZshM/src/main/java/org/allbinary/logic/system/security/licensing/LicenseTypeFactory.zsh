@@ -87,10 +87,14 @@ LicenseTypeFactory__m_getInstance_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
     local -i l_name=0
     (( l_name = p_name ))
-    if (( jt(jb((jm_compareTo_1__hS(jm_getName_0(LicenseTypeFactory__uget_DEMO(this)), l_name) == 0))) )); then
+    if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(LicenseTypeFactory__uget_DEMO(this)), l_name) == 0))) && (jexc == 0)) )); then
         (( LicenseTypeFactory__uget_DEMO(this) )); return
-    elif (( jt(jb((jm_compareTo_1__hS(jm_getName_0(LicenseTypeFactory__uget_NORMAL(this)), l_name) == 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(LicenseTypeFactory__uget_NORMAL(this)), l_name) == 0))) && (jexc == 0)) )); then
         (( LicenseTypeFactory__uget_NORMAL(this) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( LicenseTypeFactory__uget_UNKNOWN(this) )); return
     (( 0 )); return

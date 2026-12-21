@@ -99,8 +99,10 @@ FormTypeFactory__m_getFormType_0() {
         (( 0 )); return
     fi
     (( l_formType = 0 ))
-    if (( jt(jm_isPortrait_0(l_displayInfo)) )); then
+    if (( (jt(jm_isPortrait_0(l_displayInfo)) && (jexc == 0)) )); then
         (( l_formType = FormTypeFactory__uget_VERTICAL_CENTER_FORM(this) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_formType = FormTypeFactory__uget_HORIZONTAL_FORM(this) ))
     fi

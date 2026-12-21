@@ -354,7 +354,7 @@ AllBinaryGameCanvas__init_5() {
         (( 0 )); return
     fi
     (( AllBinaryGameCanvas__uset_highScoresFactoryInterface(this, l_highScoresFactoryInterface) ))
-    if (( jt(jb((jt(jb((jm_getGameType_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) == jgetf_BOT(AllBinaryGameCanvas__uget_gameTypeFactory(this))))) || jt(jb((jm_getGameType_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) == jgetf_NONE(AllBinaryGameCanvas__uget_gameTypeFactory(this)))))))) )); then
+    if (( (jt(jb((jt(jb((jm_getGameType_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) == jgetf_BOT(AllBinaryGameCanvas__uget_gameTypeFactory(this))))) || jt(jb((jm_getGameType_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) == jgetf_NONE(AllBinaryGameCanvas__uget_gameTypeFactory(this)))))))) && (jexc == 0)) )); then
         (( AllBinaryGameCanvas__uset_gameBehavior(this, DemoGameBehavior__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -363,6 +363,8 @@ AllBinaryGameCanvas__init_5() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( AllBinaryGameCanvas__uset_gameBehavior(this, BaseGameBehavior__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
@@ -437,7 +439,7 @@ AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getPopupMenuInputProcessor_0(this) != NoMenuInputProcessor__s_getInstance_0()))) )); then
+        if (( (jt(jb((jm_getPopupMenuInputProcessor_0(this) != NoMenuInputProcessor__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_popupMenuInputProcessor = (jm_getPopupMenuInputProcessor_0(this)) ))
             if (( (jexc != 0) )); then
                 break
@@ -446,6 +448,8 @@ AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( AllBinaryGameCanvas__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
@@ -475,11 +479,13 @@ AllBinaryGameCanvas__m_getInGameMenuBehavior_0() {
 functions -M AllBinaryGameCanvas__m_getInGameMenuBehavior_0 1 1
 AllBinaryGameCanvas__m_setCurrentThread_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(J2MEUtil__s_isHTML_0()) )); then
+    if (( (jt(J2MEUtil__s_isHTML_0()) && (jexc == 0)) )); then
         (( RunnableCanvas__m_setCurrentThreadFake_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( RunnableCanvas__m_setCurrentThread_0(this) ))
         if (( (jexc != 0) )); then
@@ -546,11 +552,13 @@ AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((AllBinaryGameCanvas__uget_currentTouchInputFactory(this) != NoButtonsTouchInputFactory__s_getInstance_0()))) )); then
+    if (( (jt(jb((AllBinaryGameCanvas__uget_currentTouchInputFactory(this) != NoButtonsTouchInputFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_toggle_2__hZU__xboolean_0(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getList_0(AllBinaryGameCanvas__uget_currentTouchInputFactory(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( AllBinaryGameCanvas__uset_myFontProcessor(this, AllBinaryGameCanvas__uget_updateMyFontProcessor(this)) ))
     (( 0 )); return
@@ -562,19 +570,25 @@ AllBinaryGameCanvas__m_processSleep_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(AllBinaryMediaManager__s_update_0()) )); then
-        if (( jt(jnot(jm_process_0(AllBinaryGameCanvas__uget_primaryPlayerQueue(this)))) )); then
+    if (( (jt(AllBinaryMediaManager__s_update_0()) && (jexc == 0)) )); then
+        if (( (jt(jnot(jm_process_0(AllBinaryGameCanvas__uget_primaryPlayerQueue(this)))) && (jexc == 0)) )); then
             (( jm_process_0(AllBinaryGameCanvas__uget_secondaryPlayerQueue(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_processInputList_0(AllBinaryGameCanvas__uget_menuInputProcessor(this)) != ((-1))))) )); then
+    if (( (jt(jb((jm_processInputList_0(AllBinaryGameCanvas__uget_menuInputProcessor(this)) != ((-1))))) && (jexc == 0)) )); then
         (( jm_process_0(AllBinaryGameCanvas__uget_runnableCanvasRefreshHelper(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -582,7 +596,7 @@ functions -M AllBinaryGameCanvas__m_processSleep_0 1 1
 AllBinaryGameCanvas__m_initPopupMenu_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_features=0 l_popupMenuRectangle=0
-    if (( jt(jb((AllBinaryGameCanvas__uget_popupMenuInputProcessor(this) == NoMenuInputProcessor__s_getInstance_0()))) )); then
+    if (( (jt(jb((AllBinaryGameCanvas__uget_popupMenuInputProcessor(this) == NoMenuInputProcessor__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_features = Features__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -591,7 +605,7 @@ AllBinaryGameCanvas__m_initPopupMenu_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isFeature_1__hU(l_features, jgetf_TOUCH_ENABLED(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) )); then
+        if (( (jt(jm_isFeature_1__hU(l_features, jgetf_TOUCH_ENABLED(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) && (jexc == 0)) )); then
             (( jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable(this, BasicPopupMenuPaintable__new_3(l_popupMenuRectangle, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -600,7 +614,11 @@ AllBinaryGameCanvas__m_initPopupMenu_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         :
     fi
@@ -670,11 +688,13 @@ AllBinaryGameCanvas__m_initMenu2_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFeature_1__hU(l_features, jgetf_TOUCH_ENABLED(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) )); then
+    if (( (jt(jm_isFeature_1__hU(l_features, jgetf_TOUCH_ENABLED(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) && (jexc == 0)) )); then
         (( AllBinaryGameCanvas__uset_mainMenuInputProcessor(this, PopupCommandFormInputProcessor__new_5(BasicArrayListD__new_0(), ((-1)), this, l_scrollSelectionForm, jm_getPopupMenuInputProcessor_0(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         :
     fi
@@ -682,11 +702,13 @@ AllBinaryGameCanvas__m_initMenu2_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_scrollSelectionForm != ScrollSelectionFormNoneFactory__s_getInstance_0()))) )); then
+    if (( (jt(jb((l_scrollSelectionForm != ScrollSelectionFormNoneFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_setFormPaintable_1__hO__xFormPaintable(this, FormPaintable__new_1(l_scrollSelectionForm)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         :
     fi
@@ -745,6 +767,9 @@ AllBinaryGameCanvas__m_updateMenu2_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_items) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N112161 = 1 ))
     while true; do
@@ -834,8 +859,10 @@ AllBinaryGameCanvas__m_unPause_0() {
 functions -M AllBinaryGameCanvas__m_unPause_0 1 1
 AllBinaryGameCanvas__m_isPausable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getUsedRunnable_0(CurrentDisplayableFactory__s_getInstance_0()) == NullWaitGameRunnable__s_getInstance_0()))) )); then
+    if (( (jt(jb((jm_getUsedRunnable_0(CurrentDisplayableFactory__s_getInstance_0()) == NullWaitGameRunnable__s_getInstance_0()))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -882,7 +909,7 @@ AllBinaryGameCanvas__m_toggleMenu_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getMenuPaintable_0(this) == jm_getOpenMenuPaintable_0(this)))) )); then
+    if (( (jt(jb((jm_getMenuPaintable_0(this) == jm_getOpenMenuPaintable_0(this)))) && (jexc == 0)) )); then
         (( jm_pause_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -895,7 +922,9 @@ AllBinaryGameCanvas__m_toggleMenu_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((jm_getMenuPaintable_0(this) == jm_getFormPaintable_0(this)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_getMenuPaintable_0(this) == jm_getFormPaintable_0(this)))) && (jexc == 0)) )); then
         (( jm_add_1__hU(AllBinaryGameCanvas__uget_primaryPlayerQueue(this), SelectSound__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -904,6 +933,8 @@ AllBinaryGameCanvas__m_toggleMenu_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -1040,7 +1071,7 @@ AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFeature_1__hU(l_features, jgetf_CHEATING(GameFeatureFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isFeature_1__hU(l_features, jgetf_CHEATING(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( AllBinaryGameCanvas__uset_isCheating(this, 1) ))
         (( AllBinaryGameCanvas__uset_cheatProcessor(this, CheatGameInputProcessor__new_1(this)) ))
         if (( (jexc != 0) )); then
@@ -1050,6 +1081,8 @@ AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( AllBinaryGameCanvas__uset_isCheating(this, 0) ))
         (( AllBinaryGameCanvas__uset_cheatProcessor(this, NoPlayerGameInput__s_getInstance_0()) ))
@@ -1151,7 +1184,7 @@ AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface() 
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_SOUND(l_gameFeatureFactory))) )); then
+    if (( (jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_SOUND(l_gameFeatureFactory))) && (jexc == 0)) )); then
         (( l_features = Features__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -1168,12 +1201,14 @@ AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface() 
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_sensorFeatureFactory = SensorFeatureFactory__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) || jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_NO_ORIENTATION(l_sensorFeatureFactory)))))) || jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory)))))) )); then
+    if (( (jt(jb((jt(jb((jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) || jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_NO_ORIENTATION(l_sensorFeatureFactory)))))) || jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory)))))) && (jexc == 0)) )); then
         (( jm_remove_1__hU(l_changedGameFeatureListener, jgetf_NO_ORIENTATION(l_sensorFeatureFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -1186,6 +1221,8 @@ AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface() 
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -1293,13 +1330,17 @@ AllBinaryGameCanvas__m_updateTouch2_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFeature_1__hU(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) )); then
-        if (( jt(jb((ji((jm_getCurrentLevel_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) - jm_getStartLevel_0(this))) == 1))) )); then
+    if (( (jt(jm_isFeature_1__hU(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) && (jexc == 0)) )); then
+        if (( (jt(jb((ji((jm_getCurrentLevel_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) - jm_getStartLevel_0(this))) == 1))) && (jexc == 0)) )); then
             (( jm_setTouchPaintableP_1__hU(this, NullPaintable__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -1347,11 +1388,13 @@ AllBinaryGameCanvas__m_addCommands_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0()))) )); then
+    if (( (jt(jb((DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_addCommand_1__hU(this, jgetf_START_TRACE(l_gameCommandsFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_addCommand_1__hU(this, jgetf_RESTART_COMMAND(l_gameCommandsFactory)) ))
     if (( (jexc != 0) )); then
@@ -1369,16 +1412,20 @@ AllBinaryGameCanvas__m_addCommands_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(J2MEUtil__s_isHTML_0()) )); then
+    if (( (jt(J2MEUtil__s_isHTML_0()) && (jexc == 0)) )); then
         :
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     elif (( jt(SWTUtil__sget_isSWT()) )); then
         :
     elif (( jt(jnot(l_isOverScan)) )); then
-        if (( jt(jb((jt(jm_isTouch_0(TouchScreenFactory__s_getInstance_0())) && jt(jm_isAny_0(InGameFeatures__new_0()))))) )); then
+        if (( (jt(jb((jt(jm_isTouch_0(TouchScreenFactory__s_getInstance_0())) && jt(jm_isAny_0(InGameFeatures__new_0()))))) && (jexc == 0)) )); then
             (( jm_addCommand_1__hU(this, InGameOptionsForm__sget_DISPLAY()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jm_addCommand_1__hU(this, jgetf_SAVE(l_gameCommandsFactory)) ))
         if (( (jexc != 0) )); then
@@ -1410,11 +1457,13 @@ AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) )); then
+            if (( (jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) && (jexc == 0)) )); then
                 (( jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item) ))
                 if (( (jexc != 0) )); then
@@ -1470,7 +1519,7 @@ AllBinaryGameCanvas__m_updateScreenButtonPaintable2_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFeature_1__hU(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) )); then
+    if (( (jt(jm_isFeature_1__hU(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) && (jexc == 0)) )); then
         (( jm_setTouchPaintableP_1__hO(this, jm_getTouchButtonsPaintable_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -1479,16 +1528,22 @@ AllBinaryGameCanvas__m_updateScreenButtonPaintable2_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jm_isFeature_1__hU(l_features, jgetf_SHOW_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jm_isFeature_1__hU(l_features, jgetf_SHOW_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) && (jexc == 0)) )); then
         (( jm_setTouchPaintableP_1__hO(this, jm_getTouchButtonsPaintable_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jm_isFeature_1__hU(l_features, jgetf_HIDE_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jm_isFeature_1__hU(l_features, jgetf_HIDE_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) && (jexc == 0)) )); then
         (( jm_setTouchPaintableP_1__hU(this, NullPaintable__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setTouchPaintableP_1__hU(this, NullPaintable__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
@@ -1620,19 +1675,23 @@ AllBinaryGameCanvas__m_updateGameState_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((AllBinaryGameCanvas__uget_gameState(this) != jgetf_PLAYING_GAME_STATE(AllBinaryGameCanvas__uget_gameStateFactory(this))))) )); then
+    if (( (jt(jb((AllBinaryGameCanvas__uget_gameState(this) != jgetf_PLAYING_GAME_STATE(AllBinaryGameCanvas__uget_gameStateFactory(this))))) && (jexc == 0)) )); then
         (( jm_processPageAdState_0(l_gameAdState) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M AllBinaryGameCanvas__m_updateGameState_0 1 1
 AllBinaryGameCanvas__m_updateGameKeyEventProcessor_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jt(jb((jm_getGameState_0(this) != jgetf_PLAYING_GAME_STATE(AllBinaryGameCanvas__uget_gameStateFactory(this))))) || jt(AllBinaryGameCanvas__uget_isCheating(this))))) )); then
+    if (( (jt(jb((jt(jb((jm_getGameState_0(this) != jgetf_PLAYING_GAME_STATE(AllBinaryGameCanvas__uget_gameStateFactory(this))))) || jt(AllBinaryGameCanvas__uget_isCheating(this))))) && (jexc == 0)) )); then
         :
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         :
     fi
@@ -1671,7 +1730,7 @@ AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N121002 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index) ))
@@ -1715,11 +1774,13 @@ AllBinaryGameCanvas__m_updateEndGameProcessor_0() {
 functions -M AllBinaryGameCanvas__m_updateEndGameProcessor_0 1 1
 AllBinaryGameCanvas__m_updateEndGameProcessor2_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jt(jb((jm_getGameState_0(this) == jgetf_SHOW_END_RESULT_GAME_STATE(AllBinaryGameCanvas__uget_gameStateFactory(this))))) || jt(jb((jm_getGameState_0(this) == jgetf_SHOW_HIGH_SCORE_GAME_STATE(AllBinaryGameCanvas__uget_gameStateFactory(this)))))))) )); then
+    if (( (jt(jb((jt(jb((jm_getGameState_0(this) == jgetf_SHOW_END_RESULT_GAME_STATE(AllBinaryGameCanvas__uget_gameStateFactory(this))))) || jt(jb((jm_getGameState_0(this) == jgetf_SHOW_HIGH_SCORE_GAME_STATE(AllBinaryGameCanvas__uget_gameStateFactory(this)))))))) && (jexc == 0)) )); then
         (( jm_setEndGameProcessor_1__hO(this, AllBinaryGameCanvas__uget_realEndGameProcessor(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setEndGameProcessor_1__hU(this, Processor__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
@@ -1881,21 +1942,27 @@ AllBinaryGameCanvas__m_buildGame_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isRunningInAnotherThread_0(this))) )); then
+    if (( (jt(jnot(jm_isRunningInAnotherThread_0(this))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( jm_addNormalPortion_2__hIS(l_progressCanvas, l_portion, jr_str(jr_lit(jls_caaac48837015ec0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jm_isMainCanvas_0(this)) || jt(jnot(jm_isInitialized_0(this)))))) )); then
-        if (( jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()))) )); then
-            if (( jt(jb((jm_getCustomCommandListener_0(this) != 0))) )); then
+    if (( (jt(jb((jt(jm_isMainCanvas_0(this)) || jt(jnot(jm_isInitialized_0(this)))))) && (jexc == 0)) )); then
+        if (( (jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_getCustomCommandListener_0(this) != 0))) && (jexc == 0)) )); then
                 (( jm_end_0(l_progressCanvas) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jm_end_0(l_progressCanvas) ))
             if (( (jexc != 0) )); then
@@ -1906,8 +1973,10 @@ AllBinaryGameCanvas__m_buildGame_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getCustomCommandListener_0(this) == NullCommandListener__sget_NULL_COMMAND_LISTENER()))) )); then
+    if (( (jt(jb((jm_getCustomCommandListener_0(this) == NullCommandListener__sget_NULL_COMMAND_LISTENER()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit(jls_584bb76d2b493d00)), this, AllBinaryGameCanvas__uget_BUILD_GAME(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -1916,6 +1985,8 @@ AllBinaryGameCanvas__m_buildGame_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit(jls_cb8b16349052f630)), this, AllBinaryGameCanvas__uget_BUILD_GAME(this)) ))
         if (( (jexc != 0) )); then
@@ -1948,7 +2019,7 @@ AllBinaryGameCanvas__m_buildGame2_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N123598 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index) ))
@@ -2004,7 +2075,7 @@ AllBinaryGameCanvas__m_loadState_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((l_hashtable != 0))) && jt(jb((jm_size_0(l_hashtable) > 0)))))) )); then
+    if (( (jt(jb((jt(jb((l_hashtable != 0))) && jt(jb((jm_size_0(l_hashtable) > 0)))))) && (jexc == 0)) )); then
         (( l_levelAsString = jm_get_1__hO__xAny(l_hashtable, GameInfo__sget_LEVEL_NAME()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -2021,6 +2092,8 @@ AllBinaryGameCanvas__m_loadState_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -2265,7 +2338,7 @@ AllBinaryGameCanvas__m_endProgress_1__pZ() {
     local -i l_isProgress=0 l_portion=0 l_myCommandsFactory=0 l_progressCanvas=0
     (( l_isProgress = p_isProgress ))
     (( l_portion = 30 ))
-    if (( jt(jb((jt(l_isProgress) && jt(jm_isMainCanvas_0(this))))) )); then
+    if (( (jt(jb((jt(l_isProgress) && jt(jm_isMainCanvas_0(this))))) && (jexc == 0)) )); then
         (( l_myCommandsFactory = MyCommandsFactory__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -2283,6 +2356,8 @@ AllBinaryGameCanvas__m_endProgress_1__pZ() {
             (( 0 )); return
         fi
         (( l_portion = 4 ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_portion )); return
     (( 0 )); return
@@ -2324,13 +2399,17 @@ AllBinaryGameCanvas__m_processGame_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(AllBinaryMediaManager__s_update_0()) )); then
-        if (( jt(jnot(jm_process_0(AllBinaryGameCanvas__uget_primaryPlayerQueue(this)))) )); then
+    if (( (jt(AllBinaryMediaManager__s_update_0()) && (jexc == 0)) )); then
+        if (( (jt(jnot(jm_process_0(AllBinaryGameCanvas__uget_primaryPlayerQueue(this)))) && (jexc == 0)) )); then
             (( jm_process_0(AllBinaryGameCanvas__uget_secondaryPlayerQueue(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_process_0(AllBinaryGameCanvas__uget_mainStateProcessor(this)) ))
     if (( (jexc != 0) )); then
@@ -2367,17 +2446,21 @@ AllBinaryGameCanvas__m_shouldWait_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(AndroidUtil__s_isAndroid_0()) )); then
+    if (( (jt(AndroidUtil__s_isAndroid_0()) && (jexc == 0)) )); then
         :
-    elif (( jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
         :
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
-        if (( jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) )); then
+        if (( (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
             (( l_openGLImageSpecificFactory = OpenGLImageSpecificFactory__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            while (( jt(jgetf_updating(l_openGLImageSpecificFactory)) )); do
+            while (( (jt(jgetf_updating(l_openGLImageSpecificFactory)) && (jexc == 0)) )); do
                 (( Thread__s_sleep_1__hL(AllBinaryGameCanvas__uget_YIELD_SLEEP(this)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -2386,6 +2469,8 @@ AllBinaryGameCanvas__m_shouldWait_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     (( 0 )); return
@@ -2415,11 +2500,13 @@ AllBinaryGameCanvas__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getCustomCommandListener_0(this) == NullCommandListener__sget_NULL_COMMAND_LISTENER()))) )); then
+        if (( (jt(jb((jm_getCustomCommandListener_0(this) == NullCommandListener__sget_NULL_COMMAND_LISTENER()))) && (jexc == 0)) )); then
             (( Thread__s_sleep_1__hL(AllBinaryGameCanvas__uget_YIELD_SLEEP(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_shouldWait_0(this) ))
         if (( (jexc != 0) )); then
@@ -2429,11 +2516,13 @@ AllBinaryGameCanvas__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getCustomCommandListener_0(this) == NullCommandListener__sget_NULL_COMMAND_LISTENER()))) )); then
+        if (( (jt(jb((jm_getCustomCommandListener_0(this) == NullCommandListener__sget_NULL_COMMAND_LISTENER()))) && (jexc == 0)) )); then
             (( Thread__s_sleep_1__hL(AllBinaryGameCanvas__uget_YIELD_SLEEP(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_open_0(this) ))
         if (( (jexc != 0) )); then
@@ -2482,18 +2571,22 @@ AllBinaryGameCanvas__m_run2_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) || jt(J2MEUtil__s_isHTML_0())))) )); then
-        if (( jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) )); then
+    if (( (jt(jb((jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) || jt(J2MEUtil__s_isHTML_0())))) && (jexc == 0)) )); then
+        if (( (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_getName_0(jgetf_OPENGL_AS_GAME_THREAD(AllBinaryGameCanvas__uget_openGLFeatureFactory(this))), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
-        if (( jt(J2MEUtil__s_isHTML_0()) )); then
+        if (( (jt(J2MEUtil__s_isHTML_0()) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jgetf_HTML(GraphicsStrings__s_getInstance_0()), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0() ))
         if (( (jexc != 0) )); then
@@ -2511,7 +2604,9 @@ AllBinaryGameCanvas__m_run2_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jm_getName_0(jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(AllBinaryGameCanvas__uget_openGLFeatureFactory(this))), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -2520,7 +2615,7 @@ AllBinaryGameCanvas__m_run2_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        while (( jt(jm_isRunning_0(this)) )); do
+        while (( (jt(jm_isRunning_0(this)) && (jexc == 0)) )); do
             (( jm_run3_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -2533,12 +2628,14 @@ AllBinaryGameCanvas__m_run2_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSOS__xString_0_String(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit(jls_0360e7caa81cba3f)), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        while (( jt(jm_isRunning_0(this)) )); do
+        while (( (jt(jm_isRunning_0(this)) && (jexc == 0)) )); do
             (( jm_run3_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -2592,8 +2689,8 @@ AllBinaryGameCanvas__m_setRunning_1__pZ() {
         if (( jt(l_running) )); then
             :
         else
-            if (( jt(jb((jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) || jt(SWTUtil__sget_isSWT())))) )); then
-                if (( jt(jb((jm_getGameType_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) != jgetf_BOT(AllBinaryGameCanvas__uget_gameTypeFactory(this))))) )); then
+            if (( (jt(jb((jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) || jt(SWTUtil__sget_isSWT())))) && (jexc == 0)) )); then
+                if (( (jt(jb((jm_getGameType_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) != jgetf_BOT(AllBinaryGameCanvas__uget_gameTypeFactory(this))))) && (jexc == 0)) )); then
                     (( l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0() ))
                     if (( (jexc != 0) )); then
                         break
@@ -2602,11 +2699,15 @@ AllBinaryGameCanvas__m_setRunning_1__pZ() {
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
                 (( jm_end_0(this) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
         break
@@ -2614,7 +2715,7 @@ AllBinaryGameCanvas__m_setRunning_1__pZ() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOUU__xString_0_0_0(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, AllBinaryGameCanvas__uget_SET_RUNNING(this), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(AllBinaryGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(AllBinaryGameCanvas__uget_commonStrings(this)), this, AllBinaryGameCanvas__uget_SET_RUNNING(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -2863,7 +2964,7 @@ AllBinaryGameCanvas__m_clearPlayerGameInputList_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N132997 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index) ))
@@ -3169,8 +3270,10 @@ AllBinaryGameCanvas__m_isRunningInAnotherThread_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))) )); then
+    if (( (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_isRunning_0(this) )); return
     fi

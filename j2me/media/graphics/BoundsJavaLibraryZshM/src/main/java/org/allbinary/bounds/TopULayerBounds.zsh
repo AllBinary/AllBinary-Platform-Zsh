@@ -58,23 +58,29 @@ TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_boundsVisitorInterface=${2/#$jMIN/$jMINX}
     local -i l_boundsVisitorInterface=0
     (( l_boundsVisitorInterface = p_boundsVisitorInterface ))
-    if (( jt(jb((jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(TopULayerBounds__uget_rectangle(this))))) )); then
+    if (( (jt(jb((jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(TopULayerBounds__uget_rectangle(this))))) && (jexc == 0)) )); then
         (( jm_maxX_0(l_boundsVisitorInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getX_0(l_boundsVisitorInterface) < jm_getX_0(jm_getPoint_0(TopULayerBounds__uget_rectangle(this)))))) )); then
+    if (( (jt(jb((jm_getX_0(l_boundsVisitorInterface) < jm_getX_0(jm_getPoint_0(TopULayerBounds__uget_rectangle(this)))))) && (jexc == 0)) )); then
         (( jm_minX_0(l_boundsVisitorInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getY_0(l_boundsVisitorInterface) < jm_getY_0(jm_getPoint_0(TopULayerBounds__uget_rectangle(this)))))) )); then
+    if (( (jt(jb((jm_getY_0(l_boundsVisitorInterface) < jm_getY_0(jm_getPoint_0(TopULayerBounds__uget_rectangle(this)))))) && (jexc == 0)) )); then
         (( jm_minY_0(l_boundsVisitorInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

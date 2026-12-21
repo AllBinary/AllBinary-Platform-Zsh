@@ -67,7 +67,7 @@ AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocat
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N68345 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_analogLocationInput = jm_get_1__hI(l_analogLocationInputList, l_index) ))

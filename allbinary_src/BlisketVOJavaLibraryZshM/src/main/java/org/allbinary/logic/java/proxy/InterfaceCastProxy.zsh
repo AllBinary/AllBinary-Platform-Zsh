@@ -79,11 +79,13 @@ InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isAccessible_0(l_realMethod))) )); then
+    if (( (jt(jnot(jm_isAccessible_0(l_realMethod))) && (jexc == 0)) )); then
         (( jm_setAccessible_1__hZ(l_realMethod, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_invoke_2__hOA__x0_AnyA(l_proxyMethod, InterfaceCastProxy__uget_anyType(this), l_proxyArgs) )); return
     (( 0 )); return

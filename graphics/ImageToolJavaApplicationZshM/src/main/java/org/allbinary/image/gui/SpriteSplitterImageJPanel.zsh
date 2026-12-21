@@ -390,11 +390,11 @@ SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO__xActionEv
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setText_1__hU(SpriteSplitterImageJPanel__uget_jLabel1(this), jr_aget(jgetf_ANIMATIONS_LABELS(l_spriteSplitterUtil), jm_getSelectedIndex_0(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this)))) ))
+    (( jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel1(this), jr_aget(jgetf_ANIMATIONS_LABELS(l_spriteSplitterUtil), jm_getSelectedIndex_0(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setText_1__hU(SpriteSplitterImageJPanel__uget_jLabel2(this), jr_aget(jgetf_ANIMATIONS_LABELS(l_spriteSplitterUtil), ji((jm_getSelectedIndex_0(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this)) + 1)))) ))
+    (( jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel2(this), jr_aget(jgetf_ANIMATIONS_LABELS(l_spriteSplitterUtil), ji((jm_getSelectedIndex_0(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this)) + 1)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -462,7 +462,7 @@ SpriteSplitterImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isSelected_0(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this)))) )); then
+    if (( (jt(jnot(jm_isSelected_0(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this)))) && (jexc == 0)) )); then
         (( l_filePath = jm_getAbsolutePath_0(l_file) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -479,6 +479,8 @@ SpriteSplitterImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_isWritten = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(SpriteSplitterImageJPanel__uget_result(this), jgetf_PNG(SpriteSplitterImageJPanel__uget_imageStrings(this)), l_file) ))
     if (( (jexc != 0) )); then
@@ -535,11 +537,11 @@ SpriteSplitterImageJPanel_1__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_totalFrames = Integer__s_valueOf_1__hO__xString(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalFramesJComboBox(this))) ))
+        (( l_totalFrames = Integer__s_valueOfString_1(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalFramesJComboBox(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_totalAnimations = Integer__s_valueOf_1__hO__xString(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalAnimationsJComboBox(this))) ))
+        (( l_totalAnimations = Integer__s_valueOfString_1(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalAnimationsJComboBox(this))) ))
         if (( (jexc != 0) )); then
             break
         fi

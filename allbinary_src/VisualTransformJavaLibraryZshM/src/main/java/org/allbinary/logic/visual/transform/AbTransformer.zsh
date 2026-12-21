@@ -106,46 +106,58 @@ AbTransformer__m_getStreamSource_0() {
 functions -M AbTransformer__m_getStreamSource_0 1 1
 AbTransformer__m_translate_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_xmlDocumentStr=${2/#$jMIN/$jMINX}
-    local -i l_xmlDocumentStr=0 l_result=0 l_transformInfoObjectConfigGeneratorInterface=0 l_e=0
+    local -i l_xmlDocumentStr=0 l_result=0 l_transformInfoObjectConfigGeneratorInterface=0 jret_N71928=0 l_e=0
     (( l_xmlDocumentStr = p_xmlDocumentStr ))
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AbTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_61cd0d6225ac8030)), l_xmlDocumentStr), this, jr_str(jr_lit(jls_9dc965cb2b9d83cd))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jm_getURIResolver_0(this) == 0))) )); then
+        if (( (jt(jb((jm_getURIResolver_0(this) == 0))) && (jexc == 0)) )); then
             (( jthrow(Exception__new_1(jr_str(jr_lit(jls_da23eea0863cffeb)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_result = jm_translate_3__hOOO__x0_StreamSource_StreamSource(XslHelper__s_getInstance_0(), jm_getURIResolver_0(this), StreamSource__new_1(jm_getInputStream_0(this)), StreamSource__new_1(StringBufferInputStream__new_1(l_xmlDocumentStr))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AbTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b1706b7ad4893a7a)), l_result), this, jr_str(jr_lit(jls_9dc965cb2b9d83cd))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_transformInfoObjectConfigGeneratorInterface = jm_getInstance_1__hO(TransformInfoObjectConfigGeneratorFactory__s_getInstance_0(), jm_getTransformInfoInterface_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_process_1__hS(l_transformInfoObjectConfigGeneratorInterface, l_result) )); return
+        (( jret_N71928 = jm_process_1__hS(l_transformInfoObjectConfigGeneratorInterface, l_result) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N71928 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(AbTransformer__uget_logUtil(this), jm_log_0(AbTransformer__uget_transformInfoInterface(this)), this, jr_str(jr_lit(jls_3f6845dc337da14f)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

@@ -33,7 +33,7 @@ ImageHealthGraphic__initFields() {
 functions -M ImageHealthGraphic__initFields 1 1
 ImageHealthGraphic__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX} p_healthInterface=${3/#$jMIN/$jMINX} p_location=${4/#$jMIN/$jMINX} p_direction=${5/#$jMIN/$jMINX}
-    local -i l_animationInterface=0 l_healthInterface=0 l_location=0 l_direction=0 l_imageCacheFactory=0 l_numOfHealth=0 jfirst_N71206=0 jfirst_N71364=0 l_index=0 jfirst_N71372=0
+    local -i l_animationInterface=0 l_healthInterface=0 l_location=0 l_direction=0 l_imageCacheFactory=0 l_numOfHealth=0 jfirst_N71247=0 jfirst_N71405=0 l_index=0 jfirst_N71413=0
     (( l_animationInterface = p_animationInterface ))
     (( l_healthInterface = p_healthInterface ))
     (( l_location = p_location ))
@@ -52,12 +52,12 @@ ImageHealthGraphic__init_4() {
         (( 0 )); return
     fi
     (( l_numOfHealth = 0 ))
-    (( jfirst_N71206 = 1 ))
+    (( jfirst_N71247 = 1 ))
     while true; do
-        if (( (!jfirst_N71206) )); then
+        if (( (!jfirst_N71247) )); then
             (( l_numOfHealth = ji((l_numOfHealth + 1)) ))
         fi
-        (( jfirst_N71206 = 0 ))
+        (( jfirst_N71247 = 0 ))
         if (( (!jt(jb((l_numOfHealth <= ImageHealthGraphic__uget_max(this))))) )); then
             break
         fi
@@ -70,22 +70,22 @@ ImageHealthGraphic__init_4() {
         (( 0 )); return
     fi
     (( l_numOfHealth = 0 ))
-    (( jfirst_N71364 = 1 ))
+    (( jfirst_N71405 = 1 ))
     while true; do
-        if (( (!jfirst_N71364) )); then
+        if (( (!jfirst_N71405) )); then
             (( l_numOfHealth = ji((l_numOfHealth + 1)) ))
         fi
-        (( jfirst_N71364 = 0 ))
+        (( jfirst_N71405 = 0 ))
         if (( (!jt(jb((l_numOfHealth <= ImageHealthGraphic__uget_max(this))))) )); then
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N71372 = 1 ))
+        (( jfirst_N71413 = 1 ))
         while true; do
-            if (( (!jfirst_N71372) )); then
+            if (( (!jfirst_N71413) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71372 = 0 ))
+            (( jfirst_N71413 = 0 ))
             if (( (!jt(jb((l_index < l_numOfHealth)))) )); then
                 break
             fi

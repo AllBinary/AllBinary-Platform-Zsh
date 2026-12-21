@@ -64,13 +64,15 @@ KeylessBasicArrayListCache__m_get_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_list=0 l_e=0
     while true; do
-        if (( jt(jb((KeylessBasicArrayListCache__uget_index(this) >= jm_size_0(KeylessBasicArrayListCache__uget_list(this))))) )); then
+        if (( (jt(jb((KeylessBasicArrayListCache__uget_index(this) >= jm_size_0(KeylessBasicArrayListCache__uget_list(this))))) && (jexc == 0)) )); then
             (( jm_addDefault_0(this) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        (( l_list = jm_getAt_1__hU(this, ji((KeylessBasicArrayListCache__uset_index(this, ji((KeylessBasicArrayListCache__uget_index(this) + 1))) - 1))) ))
+        (( l_list = jm_getAt_1__hI(this, ji((KeylessBasicArrayListCache__uset_index(this, ji((KeylessBasicArrayListCache__uget_index(this) + 1))) - 1))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -107,7 +109,7 @@ KeylessBasicArrayListCache__m_clear_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N68422 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index)) ))
@@ -149,7 +151,7 @@ KeylessBasicArrayListCache__m_log_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N68816 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_append_1__hS(l_stringBuffer, l_S_LABEL) ))

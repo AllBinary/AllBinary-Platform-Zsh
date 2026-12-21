@@ -137,11 +137,13 @@ DownloadableItem__init_b_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_value))) )); then
+    if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_value))) && (jexc == 0)) )); then
         (( DownloadableItem__uset_size(this, Long__s_valueOf_1__hS(l_value)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( DownloadableItem__uset_size(this, Long__new_1(0)) ))
         if (( (jexc != 0) )); then
@@ -152,11 +154,13 @@ DownloadableItem__init_b_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_validTime))) )); then
+    if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_validTime))) && (jexc == 0)) )); then
         (( DownloadableItem__uset_validTime(this, Long__s_valueOf_1__hS(l_validTime)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_totalYears = jm_get_1__hS(l_hashMap, DownloadItemData__sget_VALID_TIME_YEARS()) ))
         if (( (jexc != 0) )); then
@@ -225,7 +229,7 @@ DownloadableItem__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, DownloadableItem__u_getId_0(this)) ))
+    (( jm_add_1__hS(l_values, DownloadableItem__u_getId_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -237,31 +241,31 @@ DownloadableItem__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, jm_getSpecialName_0(this)) ))
+    (( jm_add_1__hS(l_values, jm_getSpecialName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, jm_getVersion_0(this)) ))
+    (( jm_add_1__hS(l_values, jm_getVersion_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, jm_getChanges_0(this)) ))
+    (( jm_add_1__hS(l_values, jm_getChanges_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, jm_getSystem_0(this)) ))
+    (( jm_add_1__hS(l_values, jm_getSystem_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, jm_getPlatform_0(this)) ))
+    (( jm_add_1__hS(l_values, jm_getPlatform_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, jm_getLicenseFile_0(this)) ))
+    (( jm_add_1__hS(l_values, jm_getLicenseFile_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, jm_getFile_0(this)) ))
+    (( jm_add_1__hS(l_values, jm_getFile_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -273,7 +277,7 @@ DownloadableItem__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_values, jm_getRetries_0(this)) ))
+    (( jm_add_1__hS(l_values, jm_getRetries_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -296,7 +300,7 @@ DownloadableItem__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_ID(), jm_getId_0(this)) ))
+    (( jm_put_2__hSS(l_values, DownloadItemData__sget_ID(), jm_getId_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -308,31 +312,31 @@ DownloadableItem__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_SYSTEM(), jm_getSystem_0(this)) ))
+    (( jm_put_2__hSS(l_values, DownloadItemData__sget_SYSTEM(), jm_getSystem_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_PLATFORM(), jm_getPlatform_0(this)) ))
+    (( jm_put_2__hSS(l_values, DownloadItemData__sget_PLATFORM(), jm_getPlatform_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_SPECIAL_NAME(), jm_getSpecialName_0(this)) ))
+    (( jm_put_2__hSS(l_values, DownloadItemData__sget_SPECIAL_NAME(), jm_getSpecialName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_VERSION(), jm_getVersion_0(this)) ))
+    (( jm_put_2__hSS(l_values, DownloadItemData__sget_VERSION(), jm_getVersion_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_CHANGES(), jm_getChanges_0(this)) ))
+    (( jm_put_2__hSS(l_values, DownloadItemData__sget_CHANGES(), jm_getChanges_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_LICENSE_FILE(), jm_getLicenseFile_0(this)) ))
+    (( jm_put_2__hSS(l_values, DownloadItemData__sget_LICENSE_FILE(), jm_getLicenseFile_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_FILE(), jm_getFile_0(this)) ))
+    (( jm_put_2__hSS(l_values, DownloadItemData__sget_FILE(), jm_getFile_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -344,7 +348,7 @@ DownloadableItem__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(l_values, DownloadItemData__sget_RETRIES(), jm_getRetries_0(this)) ))
+    (( jm_put_2__hSS(l_values, DownloadItemData__sget_RETRIES(), jm_getRetries_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -98,11 +98,11 @@ AbeClientLicense__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSpecial_1__hS(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_SPECIAL(l_abeClientInformationData)))) ))
+    (( jm_setSpecial_1__hS(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_SPECIAL(l_abeClientInformationData)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_licenseTypeString = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData))) ))
+    (( l_licenseTypeString = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -134,8 +134,10 @@ AbeClientLicense__s_hasRequiredKeys_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jt(jb((jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSEID(l_abeClientInformationData))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSESERVERS(l_abeClientInformationData)))))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_KEY(l_abeClientInformationData)))))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData)))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSEID(l_abeClientInformationData))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSESERVERS(l_abeClientInformationData)))))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_KEY(l_abeClientInformationData)))))) && jt(jm_containsKey_1__hS(l_resultHashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData)))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -175,8 +177,10 @@ AbeClientLicense__m_isValid_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isEmpty_1__hO(l_stringValidationUtil, jm_getKey_1__hS(this, jgetf_KEY(AbeClientInformationData__s_getInstance_0()))))) )); then
+    if (( (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getKey_1__hS(this, jgetf_KEY(AbeClientInformationData__s_getInstance_0()))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return
@@ -194,7 +198,7 @@ AbeClientLicense__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_stringBuffer, jr_strOf(jm_getLicenseId_0(this))) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getLicenseId_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

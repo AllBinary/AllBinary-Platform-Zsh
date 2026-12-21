@@ -74,10 +74,16 @@ HighScoreRunnable__m_run_0() {
             break
         fi
         if (( jt(jnot(l_isHTML)) )); then
-            while (( jt(jnot(jgetf_hasPainted(l_highScoresCanvas))) )); do
+            while (( (jt(jnot(jgetf_hasPainted(l_highScoresCanvas))) && (jexc == 0)) )); do
                 :
             done
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( jsetf_hasPainted(l_highScoresCanvas, 0) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
         (( l_stringMaker = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
@@ -100,9 +106,12 @@ HighScoreRunnable__m_run_0() {
             break
         fi
         if (( jt(jnot(l_isHTML)) )); then
-            while (( jt(jnot(jgetf_hasPainted(l_highScoresCanvas))) )); do
+            while (( (jt(jnot(jgetf_hasPainted(l_highScoresCanvas))) && (jexc == 0)) )); do
                 :
             done
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
         (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
         if (( (jexc != 0) )); then

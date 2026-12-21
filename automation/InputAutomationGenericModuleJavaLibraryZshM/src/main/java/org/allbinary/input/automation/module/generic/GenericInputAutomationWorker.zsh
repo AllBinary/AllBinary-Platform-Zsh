@@ -154,7 +154,7 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jr_alen(l_keyArray) > 0))) )); then
+    if (( (jt(jb((jr_alen(l_keyArray) > 0))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(GenericInputAutomationWorker__uget_logUtil(this), jr_str(jr_lit(jls_9e39b094f7fbb2ad)), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -163,7 +163,7 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((GenericInputAutomationWorker__u_getFrame_0(this) > GenericInputAutomationWorker__uget_lastFrame(this)))) )); then
+        if (( (jt(jb((GenericInputAutomationWorker__u_getFrame_0(this) > GenericInputAutomationWorker__uget_lastFrame(this)))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ee7d164602e1c49e)), jr_strOf(GenericInputAutomationWorker__u_getFrame_0(this))), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -185,6 +185,9 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
                 (( 0 )); return
             fi
             (( l_size = jr_alen(l_actionNameArray) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
             (( l_index = 0 ))
             (( jfirst_N72197 = 1 ))
             while true; do
@@ -227,7 +230,11 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSOS__xString_0_String(GenericInputAutomationWorker__uget_logUtil(this), jr_str(jr_lit(jls_eed5a31ab55e3ec4)), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
         if (( (jexc != 0) )); then

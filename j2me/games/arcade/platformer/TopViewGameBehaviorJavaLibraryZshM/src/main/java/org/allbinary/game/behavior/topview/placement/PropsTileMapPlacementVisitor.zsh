@@ -74,6 +74,9 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_mapData) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_size2 = jr_alen(jr_aget(l_mapData, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -98,8 +101,10 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA() {
             if (( (!jt(jb((l_index2 < l_size2)))) )); then
                 break
             fi
-            if (( jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 14))) )); then
+            if (( (jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 14))) && (jexc == 0)) )); then
                 :
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jm_visit2_4__hAAII__xintAA_intAA_int_int(this, l_mapArray, l_mapData, l_index, l_index2) ))
                 if (( (jexc != 0) )); then
@@ -107,7 +112,7 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA() {
                 fi
             fi
             if (( jt(jb((jirem(l_index, 7) == 0))) )); then
-                if (( jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 19))) )); then
+                if (( (jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 19))) && (jexc == 0)) )); then
                     (( l_randomInt = jm_getAbsoluteNextIntAllowZero_1__hI(PropsTileMapPlacementVisitor__uget_randomFactory(this), 3) ))
                     if (( (jexc != 0) )); then
                         break
@@ -128,7 +133,9 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA() {
                             break
                         fi
                     fi
-                elif (( jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 17))) )); then
+                elif (( (jexc != 0) )); then
+                    break
+                elif (( (jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 17))) && (jexc == 0)) )); then
                     (( l_randomInt = jm_getAbsoluteNextIntAllowZero_1__hI(PropsTileMapPlacementVisitor__uget_randomFactory(this), 3) ))
                     if (( (jexc != 0) )); then
                         break
@@ -149,10 +156,12 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA() {
                             break
                         fi
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             fi
             if (( jt(jb((jirem(l_index2, 7) == 0))) )); then
-                if (( jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 34))) )); then
+                if (( (jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 34))) && (jexc == 0)) )); then
                     (( l_randomInt = jm_getAbsoluteNextIntAllowZero_1__hI(PropsTileMapPlacementVisitor__uget_randomFactory(this), 4) ))
                     if (( (jexc != 0) )); then
                         break
@@ -178,6 +187,8 @@ PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA() {
                             break
                         fi
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             fi
         done
@@ -219,7 +230,7 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int() {
         if (( jt(jb((jt(jb((l_index3 < 0))) || jt(jb((l_index4 < 0)))))) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jt(jb((jr_aget(jr_aget(l_mapArray, l_index3), l_index4) != 14))) || jt(jb((jr_aget(jr_aget(l_mapData, l_index3), l_index4) != 0)))))) )); then
+        if (( (jt(jb((jt(jb((jr_aget(jr_aget(l_mapArray, l_index3), l_index4) != 14))) || jt(jb((jr_aget(jr_aget(l_mapData, l_index3), l_index4) != 0)))))) && (jexc == 0)) )); then
             if (( jt(jb((jt(jb((l_countX > 10))) && jt(jb((l_countY > 10)))))) )); then
                 (( l_index5 = ji((l_index3 + 1)) ))
                 (( jfirst_N72209 = 1 ))
@@ -241,8 +252,10 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int() {
                         if (( (!jt(jb((l_index6 < ji((l_index2 - 1)))))) )); then
                             break
                         fi
-                        if (( jt(jb((jt(jb((jr_aget(jr_aget(l_mapArray, l_index5), l_index6) != 14))) || jt(jb((jr_aget(jr_aget(l_mapData, l_index5), l_index6) != 0)))))) )); then
+                        if (( (jt(jb((jt(jb((jr_aget(jr_aget(l_mapArray, l_index5), l_index6) != 14))) || jt(jb((jr_aget(jr_aget(l_mapData, l_index5), l_index6) != 0)))))) && (jexc == 0)) )); then
                             (( 0 )); return
+                        elif (( (jexc != 0) )); then
+                            break
                         fi
                     done
                     if (( (jexc != 0) )); then
@@ -254,11 +267,15 @@ PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int() {
                 fi
                 (( l_x = ji((l_index - (jidiv(l_countX, 2)))) ))
                 (( l_y = ji((l_index2 - (jidiv(l_countY, 2)))) ))
-                if (( jt(jb((jt(jb((jt(jb((jt(jb((l_x >= 0))) && jt(jb((l_y >= 0)))))) && jt(jb((l_x < jr_alen(l_mapData))))))) && jt(jb((l_y < jr_alen(jr_aget(l_mapData, 0)))))))) )); then
+                if (( (jt(jb((jt(jb((jt(jb((jt(jb((l_x >= 0))) && jt(jb((l_y >= 0)))))) && jt(jb((l_x < jr_alen(l_mapData))))))) && jt(jb((l_y < jr_alen(jr_aget(l_mapData, 0)))))))) && (jexc == 0)) )); then
                     :
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             fi
             (( 0 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_countY = ji((l_countY + 1)) ))
         (( l_countX = ji((l_countX + 1)) ))

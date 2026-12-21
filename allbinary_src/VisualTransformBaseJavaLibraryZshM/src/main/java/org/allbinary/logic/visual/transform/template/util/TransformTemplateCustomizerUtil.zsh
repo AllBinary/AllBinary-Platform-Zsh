@@ -82,9 +82,18 @@ TransformTemplateCustomizerUtil__init_0() {
     fi
     (( TransformTemplateCustomizerUtil__uset_GLOBALS_NEW(this, jr_concat(GLOBALS2__sget_NEW(), l_SPACE)) ))
     (( TransformTemplateCustomizerUtil__uset_GLOBALS_INSERT(this, jr_concat(jgetf_INSERT(l_commonStrings), l_SPACE)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( TransformTemplateCustomizerUtil__uset_GLOBALS_DELETE(this, jr_concat(jgetf_DELETE(l_commonStrings), l_SPACE)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( TransformTemplateCustomizerUtil__uset_GLOBALS_EDIT(this, jr_concat(GLOBALS2__sget_EDIT(), l_SPACE)) ))
     (( TransformTemplateCustomizerUtil__uset_GLOBALS_UPDATE(this, jr_concat(jgetf_UPDATE(l_commonStrings), l_SPACE)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M TransformTemplateCustomizerUtil__init_0 1 1
@@ -161,11 +170,13 @@ TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(TransformTemplateCustomizerUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b542285e0b4f535e)), l_rootViewName), this, jr_str(jr_lit(jls_db92ec94de042f49))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_rootViewName )); return
     (( 0 )); return

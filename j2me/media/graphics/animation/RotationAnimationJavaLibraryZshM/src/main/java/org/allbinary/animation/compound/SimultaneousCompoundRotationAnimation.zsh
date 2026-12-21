@@ -65,7 +65,7 @@ SimultaneousCompoundRotationAnimation__m_setFrame_1__pI() {
     (( jfirst_N69077 = 1 ))
     while true; do
         (( jfirst_N69077 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_setFrame_1__hI(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_frameIndex) ))
@@ -104,7 +104,7 @@ SimultaneousCompoundRotationAnimation__m_previousFrame_0() {
     (( jfirst_N69471 = 1 ))
     while true; do
         (( jfirst_N69471 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_previousFrame_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index)) ))
@@ -125,7 +125,7 @@ SimultaneousCompoundRotationAnimation__m_nextFrame_0() {
     (( jfirst_N69616 = 1 ))
     while true; do
         (( jfirst_N69616 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_nextFrame_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index)) ))
@@ -146,7 +146,7 @@ SimultaneousCompoundRotationAnimation__m_previousRotation_0() {
     (( jfirst_N69772 = 1 ))
     while true; do
         (( jfirst_N69772 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_previousRotation_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index)) ))
@@ -167,7 +167,7 @@ SimultaneousCompoundRotationAnimation__m_nextRotation_0() {
     (( jfirst_N69917 = 1 ))
     while true; do
         (( jfirst_N69917 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_nextRotation_0(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index)) ))
@@ -204,7 +204,7 @@ SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( jfirst_N70184 = 1 ))
     while true; do
         (( jfirst_N70184 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y) ))
@@ -229,7 +229,7 @@ SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_
     (( jfirst_N70423 = 1 ))
     while true; do
         (( jfirst_N70423 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z) ))
@@ -251,7 +251,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection()
     (( jfirst_N70690 = 1 ))
     while true; do
         (( jfirst_N70690 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_setFrameByDirection_1__hO__xDirection(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_direction) ))
@@ -273,7 +273,7 @@ SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle() {
     (( jfirst_N70873 = 1 ))
     while true; do
         (( jfirst_N70873 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_setFrameToAngle_1__hO__xAngle(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle) ))
@@ -306,7 +306,7 @@ SimultaneousCompoundRotationAnimation__m_adjustFrame_1__pI() {
     (( jfirst_N71153 = 1 ))
     while true; do
         (( jfirst_N71153 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_adjustFrame_1__hI(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_angle) ))
@@ -348,7 +348,7 @@ SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL() {
     (( jfirst_N71547 = 1 ))
     while true; do
         (( jfirst_N71547 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl) ))

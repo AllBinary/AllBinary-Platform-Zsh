@@ -61,7 +61,13 @@ CustomTextAnimationFactory__s_createDXY_5__pSIIIO() {
         (( 0 )); return
     fi
     (( jsetf_dx(l_customTextAnimationFactory, l_dx) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_dy(l_customTextAnimationFactory, l_dy) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_customTextAnimationFactory )); return
     (( 0 )); return
 }
@@ -83,7 +89,13 @@ CustomTextAnimationFactory__init_3() {
     fi
     (( CustomTextAnimationFactory__uset_text(this, l_text) ))
     (( jsetf_scaleHeight(CustomTextAnimationFactory__uget_scaleProperties(this), ji((l_fontSize - (jidiv(l_fontSize, 4))))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( CustomTextAnimationFactory__uset_initScaleHeight(this, jgetf_scaleHeight(CustomTextAnimationFactory__uget_scaleProperties(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( CustomTextAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory) ))
     (( CustomTextAnimationFactory__uset_font(this, Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), CustomTextAnimationFactory__uget_initScaleHeight(this))) ))
     if (( (jexc != 0) )); then

@@ -86,7 +86,13 @@ AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(
     (( l_scaledImage = 0 ))
     if (( jt(jb((jt(jb((l_scaleWidth != 0))) && jt(jb((l_scaleHeight != 0)))))) )); then
         (( l_scaleX = jd2f(jd((jf((jd2f(jl2d(l_scaleWidth)))) / jf((jd2f(jl2d(l_width))))))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( l_scaleY = jd2f(jd((jf((jd2f(jl2d(l_scaleHeight)))) / jf((jd2f(jl2d(l_height))))))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         if (( jt(jb((jt((jb((jt(jb((jf(l_scaleX) == jf(jd(1.0))))) && jt(jb((jf(l_scaleY) == jf(jd(1.0))))))))) || jt((jb((jt(jb((jf(l_scaleX) == jf(jd(0.0))))) || jt(jb((jf(l_scaleY) == jf(jd(0.0)))))))))))) )); then
             (( l_scaledImage = l_image ))
         else
@@ -112,19 +118,33 @@ AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactor
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jgetf_scaleWidth(l_scaleProperties) != 0))) && jt(jb((jgetf_scaleHeight(l_scaleProperties) != 0)))))) )); then
+    if (( (jt(jb((jt(jb((jgetf_scaleWidth(l_scaleProperties) != 0))) && jt(jb((jgetf_scaleHeight(l_scaleProperties) != 0)))))) && (jexc == 0)) )); then
         (( l_animationFactoryInitializationVisitor = jm_getAnimationFactoryInitializationVisitorP_0(l_baseImageAnimationFactory) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_scaleX = jd2f(jd((jf((jd2f(jl2d(jgetf_scaleWidth(l_scaleProperties))))) / jf((jd2f(jl2d(jgetf_width(l_animationFactoryInitializationVisitor)))))))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( l_scaleY = jd2f(jd((jf((jd2f(jl2d(jgetf_scaleHeight(l_scaleProperties))))) / jf((jd2f(jl2d(jgetf_height(l_animationFactoryInitializationVisitor)))))))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         if (( jt(jb((jt((jb((jt(jb((jf(l_scaleX) == jf(jd(1.0))))) && jt(jb((jf(l_scaleY) == jf(jd(1.0))))))))) || jt((jb((jt(jb((jf(l_scaleX) == jf(jd(0.0))))) || jt(jb((jf(l_scaleY) == jf(jd(0.0)))))))))))) )); then
             :
         else
             (( jsetf_dx(l_animationFactoryInitializationVisitor, jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_originalDx(l_animationFactoryInitializationVisitor)))) * jf(l_scaleX))))))) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
             (( jsetf_dy(l_animationFactoryInitializationVisitor, jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_originalDy(l_animationFactoryInitializationVisitor)))) * jf(l_scaleY))))))) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         :
     fi

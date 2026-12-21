@@ -70,11 +70,13 @@ RegistrationConfiguration__init_0() {
     fi
     (( RegistrationConfiguration__initFields(this) ))
     while true; do
-        if (( jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), RegistrationConfiguration__uget_FILE(this))) )); then
+        if (( (jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), RegistrationConfiguration__uget_FILE(this))) && (jexc == 0)) )); then
             (( jm_read_0(this) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_write_0(this) ))
             if (( (jexc != 0) )); then
@@ -161,11 +163,11 @@ RegistrationConfiguration__m_write_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_dataOutputStream = AbDataOutputStream__new_1(l_fileOutputStream) ))
+        (( l_dataOutputStream = jr_keep(AbDataOutputStream__new_1(l_fileOutputStream), l_dataOutputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_writeUTF_1__hO(l_dataOutputStream, jm_getRegistrationCode_0(this)) ))
+        (( jm_writeUTF_1__hS(l_dataOutputStream, jm_getRegistrationCode_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -192,7 +194,7 @@ RegistrationConfiguration__m_write_0() {
 functions -M RegistrationConfiguration__m_write_0 1 1
 RegistrationConfiguration__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_3b63dd50e795ef73))), jr_strOf(jm_getRegistrationCode_0(this)))) )); return
+    (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_3b63dd50e795ef73))), jm_getRegistrationCode_0(this))) )); return
     (( 0 )); return
 }
 functions -M RegistrationConfiguration__m_toString_0 1 1

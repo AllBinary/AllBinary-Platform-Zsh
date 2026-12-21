@@ -78,9 +78,13 @@ StoreFrontsEntityFactory__new_0() {
 functions -M StoreFrontsEntityFactory__new_0 0 0
 StoreFrontsEntityFactory__m_getStoreFrontsEntityInstance_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0 l_commonStrings=0
+    local -i jret_N72253=0 l_e=0 l_commonStrings=0
     while true; do
-        (( StoreFrontsEntity__new_0() )); return
+        (( jret_N72253 = StoreFrontsEntity__new_0() ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N72253 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -90,11 +94,13 @@ StoreFrontsEntityFactory__m_getStoreFrontsEntityInstance_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(StoreFrontsEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

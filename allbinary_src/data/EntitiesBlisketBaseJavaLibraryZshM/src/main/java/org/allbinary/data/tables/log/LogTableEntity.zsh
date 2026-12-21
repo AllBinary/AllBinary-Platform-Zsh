@@ -81,7 +81,7 @@ LogTableEntity__m_createTableStatement_0() {
 functions -M LogTableEntity__m_createTableStatement_0 1 1
 LogTableEntity__m_createTable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this)) )); return
+    (( AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this)) )); return
     (( 0 )); return
 }
 functions -M LogTableEntity__m_createTable_0 1 1

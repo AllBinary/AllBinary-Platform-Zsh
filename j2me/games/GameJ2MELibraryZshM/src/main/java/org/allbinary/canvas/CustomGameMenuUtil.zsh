@@ -59,10 +59,14 @@ CustomGameMenuUtil__s_add_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas)) )); then
+    if (( (jt(AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas)) && (jexc == 0)) )); then
         :
-    elif (( jt(J2MEUtil__s_isHTML_0()) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(J2MEUtil__s_isHTML_0()) && (jexc == 0)) )); then
         :
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory)) ))
         if (( (jexc != 0) )); then

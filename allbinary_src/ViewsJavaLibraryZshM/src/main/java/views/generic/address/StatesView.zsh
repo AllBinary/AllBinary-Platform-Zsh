@@ -77,7 +77,7 @@ StatesView__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_hasNext_0(l_lineReader)) )); do
+        while (( (jt(jm_hasNext_0(l_lineReader)) && (jexc == 0)) )); do
             (( l_option = jm_next_0(l_lineReader) ))
             if (( (jexc != 0) )); then
                 break
@@ -96,11 +96,13 @@ StatesView__m_toXmlNode_1__pO__xDocument() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(StatesView__uget_logUtil(this), jgetf_FAILURE(StatesView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

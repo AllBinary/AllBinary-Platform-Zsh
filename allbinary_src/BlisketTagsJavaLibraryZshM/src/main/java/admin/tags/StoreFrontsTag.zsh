@@ -94,11 +94,13 @@ StoreFrontsTag__m_generateSelect_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_9d95357f6e5e7630)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(StoreFrontsTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_215aa7a7d76c65c1)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_error )); return
     fi
@@ -138,11 +140,13 @@ StoreFrontsTag__m_install_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_9d95357f6e5e7630)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(StoreFrontsTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_215aa7a7d76c65c1)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_error )); return
     fi
@@ -182,11 +186,13 @@ StoreFrontsTag__m_sendStoreCreatedEmails_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_d5037afa3376564b)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(StoreFrontsTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4882f8327f2c8ef6)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_error )); return
     fi
@@ -198,20 +204,22 @@ StoreFrontsTag__m_sendStoreCreatedEmails_0() {
 functions -M StoreFrontsTag__m_sendStoreCreatedEmails_0 1 1
 StoreFrontsTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_storeFrontData=0 l_e=0
+    local -i l_storeFrontData=0 jret_N71567=0 l_e=0
     while true; do
-        if (( jt(jm_isEnabled_0(this)) )); then
-            if (( jt(jb((jm_getCommand_0(this) != 0))) )); then
+        if (( (jt(jm_isEnabled_0(this)) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_getCommand_0(this) != 0))) && (jexc == 0)) )); then
                 (( l_storeFrontData = StoreFrontData__s_getInstance_0() ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_SELECT(l_storeFrontData)) == 0))) )); then
-                    (( jm_print_1(jm_getOut_0(StoreFrontsTag__uget_pageContext(this)), jr_strOf(jm_generateSelect_0(this))) ))
+                if (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_SELECT(l_storeFrontData)) == 0))) && (jexc == 0)) )); then
+                    (( jm_print_1__hS(jm_getOut_0(StoreFrontsTag__uget_pageContext(this)), jm_generateSelect_0(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSTALL(l_storeFrontData)) == 0))) )); then
+                elif (( (jexc != 0) )); then
+                    break
+                elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSTALL(l_storeFrontData)) == 0))) && (jexc == 0)) )); then
                     (( jm_put_2__hSU__xString_0(jm_getPropertiesHashMap_0(this), jr_str(jr_lit(jls_ce8687863a7e9163)), jm_getCurrent_0(this)) ))
                     if (( (jexc != 0) )); then
                         break
@@ -220,22 +228,36 @@ StoreFrontsTag__m_doStartTag_0() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    if (( jt(jb((jm_intValue_0(jm_getCurrent_0(this)) == jm_intValue_0(jm_getTotal_0(this))))) )); then
+                    if (( (jt(jb((jm_intValue_0(jm_getCurrent_0(this)) == jm_intValue_0(jm_getTotal_0(this))))) && (jexc == 0)) )); then
                         (( TagSupport__sget_EVAL_BODY_INCLUDE() )); return
+                    elif (( (jexc != 0) )); then
+                        break
                     fi
                     (( jm_install_0(this) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSTALL_COMPLETE(l_storeFrontData)) == 0))) )); then
+                elif (( (jexc != 0) )); then
+                    break
+                elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSTALL_COMPLETE(l_storeFrontData)) == 0))) && (jexc == 0)) )); then
                     (( jm_sendStoreCreatedEmails_0(this) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 else
-                    (( TableTag__m_doStartTag_0(this) )); return
+                    (( jret_N71567 = TableTag__m_doStartTag_0(this) ))
+                    if (( (jexc != 0) )); then
+                        break
+                    fi
+                    (( jret_N71567 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( StoreFrontsTag__uget_SKIP_BODY(this) )); return
         break

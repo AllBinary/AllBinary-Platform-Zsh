@@ -53,11 +53,15 @@ DomDocumentFileHelper__new_0() {
 functions -M DomDocumentFileHelper__new_0 0 0
 DomDocumentFileHelper__s_createDocument_1__pO() {
     local -i p_xmlFile=${1/#$jMIN/$jMINX}
-    local -i l_xmlFile=0 l_e=0
+    local -i l_xmlFile=0 jret_N71271=0 l_e=0
     (( DomDocumentFileHelper__clinit() ))
     (( l_xmlFile = p_xmlFile ))
     while true; do
-        (( DomDocumentHelper__s_create_1__hU(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_xmlFile)) )); return
+        (( jret_N71271 = DomDocumentHelper__s_create_1__hU(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_xmlFile)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N71271 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -94,17 +98,19 @@ DomDocumentFileHelper__s_save_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isFile_0(l_file)) )); then
+        if (( (jt(jm_isFile_0(l_file)) && (jexc == 0)) )); then
             (( jm_delete_0(l_file) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_createNewFile_0(l_file) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_dataOutputStream = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file) ))
+        (( l_dataOutputStream = jr_keep(jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file), l_dataOutputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -122,14 +128,17 @@ DomDocumentFileHelper__s_save_2__pOO() {
         fi
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        (( jthrow(l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jthrow(l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-    fi
+        break
+    done
     (( jsave_N71470 = jexc ))
     (( jexc = 0 ))
     (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))

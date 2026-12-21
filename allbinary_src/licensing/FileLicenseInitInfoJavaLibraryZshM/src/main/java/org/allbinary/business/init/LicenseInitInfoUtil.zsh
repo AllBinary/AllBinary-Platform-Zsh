@@ -107,11 +107,13 @@ LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_initData=${2/#$jMIN/$jMINX}
     local -i l_initData=0 l_tsUtil=0 l_dataOutputStream=0 l_licenseIdCrypted=0 l_numberOfLicenseServers=0 l_licenseServerCrypted=0 l_index=0 jfirst_N71648=0 l_e=0
     (( l_initData = p_initData ))
-    if (( jt(jb((LicenseInitInfoUtil__uget_filePath(this) == jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this))))) )); then
+    if (( (jt(jb((LicenseInitInfoUtil__uget_filePath(this) == jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this))))) && (jexc == 0)) )); then
         (( LicenseInitInfoUtil__uset_filePath(this, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     while true; do
         (( l_tsUtil = TsUtil__s_getInstance_0() ))
@@ -122,7 +124,7 @@ LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_licenseIdCrypted = jm_getByteArray_1__hU(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(1), jm_getLicenseId_0(l_initData))) ))
+        (( l_licenseIdCrypted = jm_getByteArray_1__hS(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(1), jm_getLicenseId_0(l_initData))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -149,7 +151,7 @@ LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo() {
             if (( (!jt(jb((l_index < l_numberOfLicenseServers)))) )); then
                 break
             fi
-            (( l_licenseServerCrypted = jm_getByteArray_1__hU(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(3), jm_getServer_1__hI(l_initData, l_index))) ))
+            (( l_licenseServerCrypted = jr_keep(jm_getByteArray_1__hS(l_tsUtil, jm_encrypt_1__hS(WeakCrypt__new_1(3), jm_getServer_1__hI(l_initData, l_index))), l_licenseServerCrypted) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -196,11 +198,13 @@ LicenseInitInfoUtil__m_readAgain_1__pI() {
     local -i l_initializeCounter=0 l_METHOD_NAME=0 l_fileStreamFactory=0 l_iFile=0 l_iData=0 l_initInfo=0 l_decodedByteArray=0 l_licenseIdDecoded=0 l_numberOfLicenseServers=0 l_NEXT_FILE=0 l_licenseServerDecoded=0 l_index=0 jfirst_N73031=0 l_e=0 l_e2=0
     (( l_initializeCounter = p_initializeCounter ))
     (( l_METHOD_NAME = jr_str(jr_lit(jls_68a525982e204dcf)) ))
-    if (( jt(jb((LicenseInitInfoUtil__uget_filePath(this) == jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this))))) )); then
+    if (( (jt(jb((LicenseInitInfoUtil__uget_filePath(this) == jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this))))) && (jexc == 0)) )); then
         (( LicenseInitInfoUtil__uset_filePath(this, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     while true; do
         (( jm_putF_3__hSOS__xString_0_String(LicenseInitInfoUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_515a00c71bee3bca)), LicenseInitInfoUtil__uget_INITFILENAME(this)), this, l_METHOD_NAME) ))
@@ -232,7 +236,7 @@ LicenseInitInfoUtil__m_readAgain_1__pI() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setLicenseId_1__hU(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_licenseIdDecoded)) ))
+            (( jm_setLicenseId_1__hS(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_licenseIdDecoded)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -255,15 +259,15 @@ LicenseInitInfoUtil__m_readAgain_1__pI() {
                 if (( (!jt(jb((l_index < l_numberOfLicenseServers)))) )); then
                     break
                 fi
-                (( l_decodedByteArray = DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData)) ))
+                (( l_decodedByteArray = jr_keep(DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData)), l_decodedByteArray) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_licenseServerDecoded = jr_newString1(l_decodedByteArray) ))
+                (( l_licenseServerDecoded = jr_keep(jr_newString1(l_decodedByteArray), l_licenseServerDecoded) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setServer_2__hUI__x0_int(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(3), l_licenseServerDecoded), l_index) ))
+                (( jm_setServer_2__hSI(l_initInfo, jm_decrypt_1__hS(WeakCrypt__new_1(3), l_licenseServerDecoded), l_index) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

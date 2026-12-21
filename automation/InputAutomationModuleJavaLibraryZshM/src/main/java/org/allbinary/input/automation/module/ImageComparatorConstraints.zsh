@@ -110,8 +110,10 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle()
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_Rectangle(l_avoidRectangle, l_rectangle)) )); then
+        if (( (jt(RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_Rectangle(l_avoidRectangle, l_rectangle)) && (jexc == 0)) )); then
             (( l_isCollsionWithAvoidRectangles = 1 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -148,8 +150,10 @@ ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_GPoint(l_avoidRectangle, l_point)) )); then
+        if (( (jt(RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_GPoint(l_avoidRectangle, l_point)) && (jexc == 0)) )); then
             (( l_isCollsionWithAvoidRectangles = 1 ))
+            break
+        elif (( (jexc != 0) )); then
             break
         fi
     done
@@ -187,6 +191,9 @@ ImageComparatorConstraints__m_isFrameAllowed_1__pI() {
     local -i l_frame=0 l_remainder=0
     (( l_frame = p_frame ))
     (( l_remainder = (jirem((ji((l_frame + 1))), ImageComparatorConstraints__uget_doImageComparisonEveryNthFrame(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_putF_3__hSOS__xString_0_String(ImageComparatorConstraints__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_fba78a80810c6ddb)), jr_strOfLong(l_frame)), jr_str(jr_lit(jls_e73cdfbcc8c0a0a2))), jr_strOfLong(l_remainder)), jr_str(jr_lit(jls_bf879fb0f039e451))), jr_strOfLong(ImageComparatorConstraints__uget_doImageComparisonEveryNthFrame(this))), this, jr_str(jr_lit(jls_09d37914b2caa47b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

@@ -100,6 +100,9 @@ HelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(HelpPaintable__uget_inputInfo(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N70491 = 1 ))
     while true; do
@@ -159,6 +162,9 @@ HelpPaintable__m_paint_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(HelpPaintable__uget_inputInfo(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N71179 = 1 ))
     while true; do

@@ -96,6 +96,9 @@ MyRandomFactory__m_getNextInt_1__pI() {
     local -i l_range=0 l_div=0
     (( l_range = p_range ))
     (( l_div = ji(((jidiv(Integer__sget_MAX_VALUE(), l_range)) + 1)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( (jidiv(jm_nextInt_0(MyRandomFactory__uget_rand(this)), l_div)) )); return
     (( 0 )); return
 }
@@ -137,6 +140,9 @@ MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int() {
     (( l_intArray = p_intArray ))
     (( l_shuffleTotal = p_shuffleTotal ))
     (( l_size = jr_alen(l_intArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_randomIndex = 0 ))
     (( l_randomIndex2 = 0 ))
     (( l_value = 0 ))
@@ -196,6 +202,9 @@ MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int() {
     (( l_intArray2 = p_intArray2 ))
     (( l_shuffleTotal = p_shuffleTotal ))
     (( l_size = jr_alen(l_intArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_randomIndex = 0 ))
     (( l_randomIndex2 = 0 ))
     (( l_value = 0 ))
@@ -302,6 +311,9 @@ MyRandomFactory__s_main_1__pA() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_intArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N69761 = 1 ))
     while true; do
@@ -398,8 +410,10 @@ MyRandomFactory__s_main_1__pA() {
             if (( (!jt(jb((l_index2 < l_size)))) )); then
                 break
             fi
-            if (( jt(jb((jr_aget(l_intArray, l_index2) == l_index))) )); then
+            if (( (jt(jb((jr_aget(l_intArray, l_index2) == l_index))) && (jexc == 0)) )); then
                 (( l_found = 1 ))
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then

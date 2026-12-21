@@ -46,11 +46,13 @@ UpTouchInputToGameKeyEventAction__initFields() {
 functions -M UpTouchInputToGameKeyEventAction__initFields 1 1
 UpTouchInputToGameKeyEventAction__s_getInstance_0() {
     (( UpTouchInputToGameKeyEventAction__clinit() ))
-    if (( jt(jb((UpTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((UpTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( UpTouchInputToGameKeyEventAction__sset_instance(UpTouchInputToGameKeyEventAction__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( UpTouchInputToGameKeyEventAction__sget_instance() )); return
     (( 0 )); return

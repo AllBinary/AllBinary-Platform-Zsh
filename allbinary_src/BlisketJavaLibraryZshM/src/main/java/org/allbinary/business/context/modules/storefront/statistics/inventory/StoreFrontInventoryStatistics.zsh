@@ -70,7 +70,7 @@ StoreFrontInventoryStatistics__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_numberInStock = jm_intValue_0(Integer__s_valueOf_1__hU(jm_getNumber_0(l_itemInterface))) ))
+        (( l_numberInStock = jm_intValue_0(Integer__s_valueOfString_1(jm_getNumber_0(l_itemInterface))) ))
         if (( (jexc != 0) )); then
             break
         fi

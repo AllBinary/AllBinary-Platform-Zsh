@@ -141,7 +141,7 @@ AllBinaryMediaManager__s_init_1__pO() {
 functions -M AllBinaryMediaManager__s_init_1__pO 1 1
 AllBinaryMediaManager__s_shutdown_1__pO() {
     local -i p_soundsFactoryInterface=${1/#$jMIN/$jMINX}
-    local -i l_soundsFactoryInterface=0 l_logUtil=0 l_commonString=0 l_soundInterfaceArray=0 l_player=0 l_player2=0 l_androidMediaPlayerWrapper=0 l_i=0 jfirst_N76307=0
+    local -i l_soundsFactoryInterface=0 l_logUtil=0 l_commonString=0 l_soundInterfaceArray=0 l_player=0 l_player2=0 l_androidMediaPlayerWrapper=0 l_i=0 jfirst_N76318=0
     (( AllBinaryMediaManager__clinit() ))
     (( l_soundsFactoryInterface = p_soundsFactoryInterface ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
@@ -156,7 +156,7 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isInitialized_0(l_soundsFactoryInterface)) )); then
+    if (( (jt(jm_isInitialized_0(l_soundsFactoryInterface)) && (jexc == 0)) )); then
         (( jm_stopAll_0(Sounds__new_1(l_soundsFactoryInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -169,16 +169,16 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
         (( l_player2 = 0 ))
         (( l_androidMediaPlayerWrapper = 0 ))
         (( l_i = 0 ))
-        (( jfirst_N76307 = 1 ))
+        (( jfirst_N76318 = 1 ))
         while true; do
-            if (( (!jfirst_N76307) )); then
+            if (( (!jfirst_N76318) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N76307 = 0 ))
-            if (( (!jt(jb((l_i < jr_alen(l_soundInterfaceArray))))) )); then
+            (( jfirst_N76318 = 0 ))
+            if (( ((!jt(jb((l_i < jr_alen(l_soundInterfaceArray))))) || (jexc != 0)) )); then
                 break
             fi
-            if (( jt(jb((jr_aget(l_soundInterfaceArray, l_i) != 0))) )); then
+            if (( (jt(jb((jr_aget(l_soundInterfaceArray, l_i) != 0))) && (jexc == 0)) )); then
                 (( l_player = jm_getPlayerP_0(jr_aget(l_soundInterfaceArray, l_i)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -201,6 +201,8 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
                         fi
                     fi
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -219,6 +221,8 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
             (( 0 )); return
         fi
         (( AllBinaryMediaManager__sset_mostUsedTotal(0) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jr_str(jr_lit(jls_aa08f4c243a0cad2))) ))
     if (( (jexc != 0) )); then
@@ -229,7 +233,7 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
 functions -M AllBinaryMediaManager__s_shutdown_1__pO 1 1
 AllBinaryMediaManager__s_createPlayer_1__pS() {
     local -i p_resource=${1/#$jMIN/$jMINX}
-    local -i l_resource=0 l_logUtil=0 l_e=0
+    local -i l_resource=0 l_logUtil=0 jret_N77151=0 l_e=0
     (( AllBinaryMediaManager__clinit() ))
     (( l_resource = p_resource ))
     (( AllBinaryMediaManager__sset_mostUsedTotal(ji((AllBinaryMediaManager__sget_mostUsedTotal() + 1))) ))
@@ -237,9 +241,13 @@ AllBinaryMediaManager__s_createPlayer_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         while true; do
-            (( AndroidMediaPlayerWrapper__new_1(l_resource) )); return
+            (( jret_N77151 = AndroidMediaPlayerWrapper__new_1(l_resource) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N77151 )); return
             break
         done
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -254,6 +262,8 @@ AllBinaryMediaManager__s_createPlayer_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( NoPlayer__sget_NO_PLAYER() )); return
     fi

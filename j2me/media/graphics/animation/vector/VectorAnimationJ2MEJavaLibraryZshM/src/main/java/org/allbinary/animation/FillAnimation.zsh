@@ -52,8 +52,10 @@ FillAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i l_basicColor=0 l_changed=0
     (( l_basicColor = p_basicColor ))
     (( l_changed = 0 ))
-    if (( jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))))))) )); then
+    if (( (jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))))))) && (jexc == 0)) )); then
         (( l_changed = 1 ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then
@@ -73,8 +75,10 @@ FillAnimation__m_changeBasicColor_1__pO__xBasicColor() {
     local -i l_basicColor=0 l_changed=0
     (( l_basicColor = p_basicColor ))
     (( l_changed = 0 ))
-    if (( jt(jb((jt(jb((jm_getChangeBasicColor_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor))))))) )); then
+    if (( (jt(jb((jt(jb((jm_getChangeBasicColor_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor))))))) && (jexc == 0)) )); then
         (( l_changed = 1 ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor) ))
     if (( (jexc != 0) )); then

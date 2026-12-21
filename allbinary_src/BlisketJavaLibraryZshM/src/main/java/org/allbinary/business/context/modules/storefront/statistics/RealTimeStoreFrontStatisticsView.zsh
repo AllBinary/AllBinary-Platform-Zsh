@@ -102,7 +102,7 @@ RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((RealTimeStoreFrontStatisticsView__uget_userRole(this) == jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0())))) )); then
+    if (( (jt(jb((RealTimeStoreFrontStatisticsView__uget_userRole(this) == jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( l_storeFrontUsersStatisticsInterface = jm_getUsers_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -115,6 +115,8 @@ RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return

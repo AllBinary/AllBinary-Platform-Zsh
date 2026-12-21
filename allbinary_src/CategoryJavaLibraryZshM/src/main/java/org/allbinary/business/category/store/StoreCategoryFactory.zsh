@@ -44,11 +44,13 @@ StoreCategoryFactory__init_1() {
         (( 0 )); return
     fi
     (( StoreCategoryFactory__initFields(this) ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(StoreCategoryFactory__uget_logUtil(this), jgetf_START(StoreCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_eb3fb5d6b5477731))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( StoreCategoryFactory__uset_transformInfoInterface(this, l_transformInfoInterface) ))
     (( 0 )); return
@@ -68,23 +70,29 @@ StoreCategoryFactory__new_1() {
 functions -M StoreCategoryFactory__new_1 1 1
 StoreCategoryFactory__m_getRootInstance_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_categoryPropertiesFactoryInterface=0 l_e=0
+    local -i l_categoryPropertiesFactoryInterface=0 jret_N72152=0 l_e=0
     while true; do
         (( l_categoryPropertiesFactoryInterface = RootStoreCategoryPropertiesFactory__new_1(StoreCategoryFactory__uget_transformInfoInterface(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( Category__new_1(l_categoryPropertiesFactoryInterface) )); return
+        (( jret_N72152 = Category__new_1(l_categoryPropertiesFactoryInterface) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N72152 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(StoreCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_88d3573b647a24f3)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -96,7 +104,7 @@ StoreCategoryFactory__m_getRootInstance_0() {
 functions -M StoreCategoryFactory__m_getRootInstance_0 1 1
 StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryPath=${2/#$jMIN/$jMINX}
-    local -i l_categoryPath=0 l_level=0 l_categoryPropertiesFactoryInterface=0 l_e=0
+    local -i l_categoryPath=0 l_level=0 l_categoryPropertiesFactoryInterface=0 jret_N72519=0 l_e=0
     (( l_categoryPath = p_categoryPath ))
     while true; do
         (( l_level = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath) ))
@@ -107,17 +115,23 @@ StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( Category__new_2(l_categoryPropertiesFactoryInterface, l_level) )); return
+        (( jret_N72519 = Category__new_2(l_categoryPropertiesFactoryInterface, l_level) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N72519 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(StoreCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_88d3573b647a24f3)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -129,7 +143,7 @@ StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath() {
 functions -M StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath 2 2
 StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_categoryPropertiesFactoryInterface=0 l_categoryPath=0 l_level=0 l_e=0
+    local -i l_node=0 l_categoryPropertiesFactoryInterface=0 l_categoryPath=0 l_level=0 jret_N73004=0 l_e=0
     (( l_node = p_node ))
     while true; do
         (( l_categoryPropertiesFactoryInterface = RootStoreCategoryPropertiesFactory__new_2(StoreCategoryFactory__uget_transformInfoInterface(this), l_node) ))
@@ -144,17 +158,23 @@ StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( Category__new_2(l_categoryPropertiesFactoryInterface, l_level) )); return
+        (( jret_N73004 = Category__new_2(l_categoryPropertiesFactoryInterface, l_level) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N73004 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(StoreCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_88d3573b647a24f3)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

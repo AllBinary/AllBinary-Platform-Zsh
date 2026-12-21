@@ -83,8 +83,10 @@ ThreadUtil__m_isRunning_1__pO__xThread() {
     local -i this=${1/#$jMIN/$jMINX} p_thread=${2/#$jMIN/$jMINX}
     local -i l_thread=0
     (( l_thread = p_thread ))
-    if (( jt(jb((jt(jb((l_thread != 0))) && jt(jm_isAlive_0(l_thread))))) )); then
+    if (( (jt(jb((jt(jb((l_thread != 0))) && jt(jm_isAlive_0(l_thread))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -95,7 +97,7 @@ ThreadUtil__m_join_1__pO__xThread() {
     local -i this=${1/#$jMIN/$jMINX} p_thread=${2/#$jMIN/$jMINX}
     local -i l_thread=0
     (( l_thread = p_thread ))
-    if (( jt(jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread)) )); then
+    if (( (jt(jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread)) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(ThreadUtil__uget_logUtil(this), jr_str(jr_lit(jls_2c3e22031e8f6cc5)), this, ThreadUtil__uget_JOIN(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -104,6 +106,8 @@ ThreadUtil__m_join_1__pO__xThread() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

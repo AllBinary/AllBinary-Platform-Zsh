@@ -122,11 +122,13 @@ InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_aParentViewName=${2/#$jMIN/$jMINX}
     local -i l_aParentViewName=0 l_document=0 l_parentComponentsNodeList=0 l_componentNode=0 l_objectConfigNode=0 l_parentComponentsNode=0 l_transformInfoDomNodeView=0
     (( l_aParentViewName = p_aParentViewName ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(InsertTemplateCustomizerTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_48673b8a06b4fde5)), l_aParentViewName), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_document = jm_toXmlDoc_0(this) ))
     if (( (jexc != 0) )); then
@@ -136,12 +138,14 @@ InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((l_parentComponentsNodeList != 0))) && jt(jb((jm_getLength_0(l_parentComponentsNodeList) > 0)))))) )); then
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jb((jt(jb((l_parentComponentsNodeList != 0))) && jt(jb((jm_getLength_0(l_parentComponentsNodeList) > 0)))))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(InsertTemplateCustomizerTransformInfoObjectConfig__uget_logUtil(this), jr_str(jr_lit(jls_200fbdc1c89064f4)), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_componentNode = jm_item_1__hI(jm_getChildNodes_0(jm_item_1__hI(l_parentComponentsNodeList, 0)), 0) ))
         if (( (jexc != 0) )); then
@@ -157,12 +161,16 @@ InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(InsertTemplateCustomizerTransformInfoObjectConfig__uget_logUtil(this), jr_str(jr_lit(jls_a020dbb9f30b30bf)), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_objectConfigNode = jm_item_1__hI(jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(TransformInfoObjectConfigData__s_getInstance_0())), 0) ))
         if (( (jexc != 0) )); then

@@ -244,7 +244,7 @@ CompoundIndexedAnimation__m_set_1__pO__xGL() {
     (( jfirst_N70214 = 1 ))
     while true; do
         (( jfirst_N70214 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_set_1__hO__xGL(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl) ))

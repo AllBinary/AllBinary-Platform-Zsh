@@ -67,18 +67,20 @@ IntArrayUtil__s_toString_1__pA__xintA() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N66099 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_array))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_array))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_appendint_1__hI(l_stringBuffer, jr_aget(l_array, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((l_index < jr_alen(l_array)))) )); then
+        if (( (jt(jb((l_index < jr_alen(l_array)))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7e5b7db3e0de85a2))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -104,7 +106,7 @@ IntArrayUtil__s_toString_1__pA__xintAA() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N66405 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_array))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_array))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c0dbca29cc1164c4))) ))
@@ -118,18 +120,20 @@ IntArrayUtil__s_toString_1__pA__xintAA() {
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
             (( jfirst_N66440 = 0 ))
-            if (( (!jt(jb((l_index2 < jr_alen(jr_aget(l_array, l_index)))))) )); then
+            if (( ((!jt(jb((l_index2 < jr_alen(jr_aget(l_array, l_index)))))) || (jexc != 0)) )); then
                 break
             fi
-            (( jm_appendint_1__hU(l_stringBuffer, ji(jr_aget(jr_aget(l_array, l_index), l_index2))) ))
+            (( jm_appendint_1__hI(l_stringBuffer, jr_aget(jr_aget(l_array, l_index), l_index2)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((l_index2 < ji((jr_alen(jr_aget(l_array, l_index)) - 1))))) )); then
+            if (( (jt(jb((l_index2 < ji((jr_alen(jr_aget(l_array, l_index)) - 1))))) && (jexc == 0)) )); then
                 (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7e5b7db3e0de85a2))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -139,11 +143,13 @@ IntArrayUtil__s_toString_1__pA__xintAA() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((l_index < ji((jr_alen(l_array) - 1))))) )); then
+        if (( (jt(jb((l_index < ji((jr_alen(l_array) - 1))))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5b924370c355a33d))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -169,7 +175,7 @@ IntArrayUtil__s_toString_1__pA__xintAAA() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N66973 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_array))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_array))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c0dbca29cc1164c4))) ))
@@ -183,7 +189,7 @@ IntArrayUtil__s_toString_1__pA__xintAAA() {
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
             (( jfirst_N67008 = 0 ))
-            if (( (!jt(jb((l_index2 < jr_alen(jr_aget(l_array, l_index)))))) )); then
+            if (( ((!jt(jb((l_index2 < jr_alen(jr_aget(l_array, l_index)))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c0dbca29cc1164c4))) ))
@@ -197,18 +203,20 @@ IntArrayUtil__s_toString_1__pA__xintAAA() {
                     (( l_index3 = ji((l_index3 + 1)) ))
                 fi
                 (( jfirst_N67043 = 0 ))
-                if (( (!jt(jb((l_index3 < jr_alen(jr_aget(jr_aget(l_array, l_index), l_index2)))))) )); then
+                if (( ((!jt(jb((l_index3 < jr_alen(jr_aget(jr_aget(l_array, l_index), l_index2)))))) || (jexc != 0)) )); then
                     break
                 fi
-                (( jm_appendint_1__hU(l_stringBuffer, ji(jr_aget(jr_aget(jr_aget(l_array, l_index), l_index2), l_index3))) ))
+                (( jm_appendint_1__hI(l_stringBuffer, jr_aget(jr_aget(jr_aget(l_array, l_index), l_index2), l_index3)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jb((l_index3 < ji((jr_alen(jr_aget(jr_aget(l_array, l_index), l_index2)) - 1))))) )); then
+                if (( (jt(jb((l_index3 < ji((jr_alen(jr_aget(jr_aget(l_array, l_index), l_index2)) - 1))))) && (jexc == 0)) )); then
                     (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7e5b7db3e0de85a2))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             done
             if (( (jexc != 0) )); then
@@ -218,11 +226,13 @@ IntArrayUtil__s_toString_1__pA__xintAAA() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((l_index2 < ji((jr_alen(jr_aget(l_array, l_index)) - 1))))) )); then
+            if (( (jt(jb((l_index2 < ji((jr_alen(jr_aget(l_array, l_index)) - 1))))) && (jexc == 0)) )); then
                 (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7e5b7db3e0de85a2))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -232,11 +242,13 @@ IntArrayUtil__s_toString_1__pA__xintAAA() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((l_index < ji((jr_alen(l_array) - 1))))) )); then
+        if (( (jt(jb((l_index < ji((jr_alen(l_array) - 1))))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5b924370c355a33d))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

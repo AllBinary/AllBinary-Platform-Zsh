@@ -55,11 +55,13 @@ GameInputMotionEventProcessorAPI5__initFields() {
 functions -M GameInputMotionEventProcessorAPI5__initFields 1 1
 GameInputMotionEventProcessorAPI5__s_getInstance_0() {
     (( GameInputMotionEventProcessorAPI5__clinit() ))
-    if (( jt(jb((GameInputMotionEventProcessorAPI5__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((GameInputMotionEventProcessorAPI5__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( GameInputMotionEventProcessorAPI5__sset_instance(GameInputMotionEventProcessorAPI5__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( GameInputMotionEventProcessorAPI5__sget_instance() )); return
     (( 0 )); return
@@ -141,11 +143,16 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
             break
         fi
         (( l_total = jr_alen(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this)) ))
-        if (( jt(jb((l_total > jm_getPointerCount_0(l_motionEvent)))) )); then
-            (( l_total = jm_getPointerCount_0(l_motionEvent) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        if (( (jt(jb((l_total > jm_getPointerCount_0(l_motionEvent)))) && (jexc == 0)) )); then
+            (( l_total = jr_keep(jm_getPointerCount_0(l_motionEvent), l_total) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( l_message = jr_str(jr_lit(jls_57f7ae477cd8d6a7)) ))
             (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_concat(l_message, jr_strOf(jm_getPointerCount_0(l_motionEvent))), this) ))
@@ -169,7 +176,7 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jm_isValid_1__hI(this, l_pointerId)) )); then
+                if (( (jt(jm_isValid_1__hI(this, l_pointerId)) && (jexc == 0)) )); then
                     (( l_scalableListener = jm_getScalableListener_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)) ))
                     if (( (jexc != 0) )); then
                         break
@@ -186,6 +193,8 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             done
             if (( (jexc != 0) )); then
@@ -206,7 +215,7 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jm_isValid_1__hI(this, l_pointerId)) )); then
+                if (( (jt(jm_isValid_1__hI(this, l_pointerId)) && (jexc == 0)) )); then
                     (( l_scalableListener = jm_getScalableListener_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)) ))
                     if (( (jexc != 0) )); then
                         break
@@ -223,6 +232,8 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             done
             if (( (jexc != 0) )); then
@@ -243,7 +254,7 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jm_isValid_1__hI(this, l_pointerId)) )); then
+                if (( (jt(jm_isValid_1__hI(this, l_pointerId)) && (jexc == 0)) )); then
                     (( l_scalableListener = jm_getScalableListener_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)) ))
                     if (( (jexc != 0) )); then
                         break
@@ -260,6 +271,8 @@ GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent() {
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             done
             if (( (jexc != 0) )); then

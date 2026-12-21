@@ -89,7 +89,7 @@ InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N68955 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_inputRobotInterfaceArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_inputRobotInterfaceArray))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_putF_3__hSOS__xString_0_String(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4532221ac64acce7)), jm_getName_0(jr_aget(l_inputRobotInterfaceArray, l_index))), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))

@@ -66,7 +66,7 @@ PrimitiveArrayToString__s_toString_1__pA() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N66068 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_floats))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_floats))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_appendfloat_1__hD(l_stringBuffer, jr_aget(l_floats, l_index)) ))

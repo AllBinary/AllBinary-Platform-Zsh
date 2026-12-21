@@ -155,11 +155,13 @@ RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    if (( jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -168,11 +170,13 @@ RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    if (( jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -207,9 +211,9 @@ RawKeyEventHandler__m_fireEvent_3__pIIZ() {
     (( l_repeated = p_repeated ))
     (( l_eventListenerInterface = 0 ))
     (( l_index = 0 ))
-    while (( jt(jb((l_index < jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this))))) )); do
+    while (( (jt(jb((l_index < jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this))))) && (jexc == 0)) )); do
         while true; do
-            (( l_eventListenerInterface = jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index) ))
+            (( l_eventListenerInterface = jr_keep(jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index), l_eventListenerInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -279,9 +283,9 @@ RawKeyEventHandler__m_toString_0() {
     fi
     (( l_eventListenerInterface = 0 ))
     (( l_index = 0 ))
-    while (( jt(jb((l_index < jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this))))) )); do
+    while (( (jt(jb((l_index < jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this))))) && (jexc == 0)) )); do
         while true; do
-            (( l_eventListenerInterface = jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index) ))
+            (( l_eventListenerInterface = jr_keep(jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index), l_eventListenerInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi

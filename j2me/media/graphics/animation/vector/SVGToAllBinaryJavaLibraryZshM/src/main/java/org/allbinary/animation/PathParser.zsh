@@ -56,7 +56,7 @@ PathParser__s_tokenize_1__pS() {
             (( l_i = ji((l_i + 1)) ))
         fi
         (( jfirst_N67749 = 0 ))
-        if (( (!jt(jb((l_i < jm_length_0(l_d))))) )); then
+        if (( ((!jt(jb((l_i < jm_length_0(l_d))))) || (jexc != 0)) )); then
             break
         fi
         (( l_c = jm_charAt_1__hI(l_d, l_i) ))
@@ -64,7 +64,7 @@ PathParser__s_tokenize_1__pS() {
             break
         fi
         if (( jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((l_c == 32))) || jt(jb((l_c == 44)))))) || jt(jb((l_c == 9)))))) || jt(jb((l_c == 10)))))) || jt(jb((l_c == 13)))))) )); then
-            if (( jt(jb((jm_length_0(l_sb) > 0))) )); then
+            if (( (jt(jb((jm_length_0(l_sb) > 0))) && (jexc == 0)) )); then
                 (( jm_add_1__hS(l_tokens, jm_toString_0(l_sb)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -73,9 +73,11 @@ PathParser__s_tokenize_1__pS() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         elif (( jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((l_c == 77))) || jt(jb((l_c == 109)))))) || jt(jb((l_c == 76)))))) || jt(jb((l_c == 108)))))) || jt(jb((l_c == 86)))))) || jt(jb((l_c == 118)))))) || jt(jb((l_c == 67)))))) || jt(jb((l_c == 99)))))) || jt(jb((l_c == 90)))))) || jt(jb((l_c == 122)))))) )); then
-            if (( jt(jb((jm_length_0(l_sb) > 0))) )); then
+            if (( (jt(jb((jm_length_0(l_sb) > 0))) && (jexc == 0)) )); then
                 (( jm_add_1__hS(l_tokens, jm_toString_0(l_sb)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -84,6 +86,8 @@ PathParser__s_tokenize_1__pS() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( jm_add_1__hS(l_tokens, jr_strOfChar(l_c)) ))
             if (( (jexc != 0) )); then
@@ -99,11 +103,13 @@ PathParser__s_tokenize_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_length_0(l_sb) > 0))) )); then
+    if (( (jt(jb((jm_length_0(l_sb) > 0))) && (jexc == 0)) )); then
         (( jm_add_1__hS(l_tokens, jm_toString_0(l_sb)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_res = jr_newArray(jm_size_0(l_tokens)) ))
     if (( (jexc != 0) )); then
@@ -142,7 +148,7 @@ PathParser__s_parsePath_4__pSAAI() {
     (( l_startX = 0 ))
     (( l_startY = 0 ))
     (( l_idx = 0 ))
-    while (( jt(jb((l_idx < jr_alen(l_tokens)))) )); do
+    while (( (jt(jb((l_idx < jr_alen(l_tokens)))) && (jexc == 0)) )); do
         (( l_tok = jr_aget(l_tokens, ((l_idx = ((((l_idx + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_idx - 1)) ))
         if (( (jexc != 0) )); then
             break
@@ -283,7 +289,7 @@ PathParser__s_parsePath_4__pSAAI() {
                 break
             fi
         fi
-        while (( jt(jb((jt(jb((l_idx < jr_alen(l_tokens)))) && jt(jnot(PathParser__s_isCommand_1__hS(jr_aget(l_tokens, l_idx))))))) )); do
+        while (( (jt(jb((jt(jb((l_idx < jr_alen(l_tokens)))) && jt(jnot(PathParser__s_isCommand_1__hS(jr_aget(l_tokens, l_idx))))))) && (jexc == 0)) )); do
             if (( jt(jb((jt(jb((jt(jb((jt(jb((l_cmd == 77))) || jt(jb((l_cmd == 109)))))) || jt(jb((l_cmd == 76)))))) || jt(jb((l_cmd == 108)))))) )); then
                 (( l_x = jm_toFixed_1__hD(l_fixedPoint, Double__s_parseDouble_1__hS(jr_aget(l_tokens, ((l_idx = ((((l_idx + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_idx - 1)))) ))
                 if (( (jexc != 0) )); then

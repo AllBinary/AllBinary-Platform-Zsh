@@ -174,7 +174,7 @@ BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPosition
                 if (( (!jt(jb((l_row < l_rows)))) )); then
                     break
                 fi
-                (( l_cellPosition = jm_getAt_2__hII(this, l_column, l_row) ))
+                (( l_cellPosition = jr_keep(jm_getAt_2__hII(this, l_column, l_row), l_cellPosition) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

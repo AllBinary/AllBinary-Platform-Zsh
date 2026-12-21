@@ -81,11 +81,13 @@ CollidableDestroyableDamageableLayer__initFields() {
 functions -M CollidableDestroyableDamageableLayer__initFields 1 1
 CollidableDestroyableDamageableLayer__s_getNullInstance_0() {
     (( CollidableDestroyableDamageableLayer__clinit() ))
-    if (( jt(jb((CollidableDestroyableDamageableLayer__sget_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((CollidableDestroyableDamageableLayer__sget_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( CollidableDestroyableDamageableLayer__sset_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER(CollidableDestroyableDamageableLayer__new_4(jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPositionBase__sget_NULL_VIEW_POSITION())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( CollidableDestroyableDamageableLayer__sget_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER() )); return
     (( 0 )); return
@@ -429,7 +431,7 @@ CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0() {
 functions -M CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0 1 1
 CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_stringBuffer=${2/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_commonSeps=0 l_positionStrings=0 l_groupInterfaceArray=0 l_size=0 l_index=0 jfirst_N82082=0 l_pickupBehavior=0
+    local -i l_stringBuffer=0 l_commonSeps=0 l_positionStrings=0 l_groupInterfaceArray=0 l_size=0 l_index=0 jfirst_N82088=0 l_pickupBehavior=0
     (( l_stringBuffer = p_stringBuffer ))
     (( l_commonSeps = CommonSeps__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -452,13 +454,16 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_groupInterfaceArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
-    (( jfirst_N82082 = 1 ))
+    (( jfirst_N82088 = 1 ))
     while true; do
-        if (( (!jfirst_N82082) )); then
+        if (( (!jfirst_N82088) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N82082 = 0 ))
+        (( jfirst_N82088 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

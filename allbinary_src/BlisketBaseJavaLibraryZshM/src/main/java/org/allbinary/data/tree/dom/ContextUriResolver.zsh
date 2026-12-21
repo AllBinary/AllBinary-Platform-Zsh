@@ -66,7 +66,7 @@ ContextUriResolver__new_1() {
 functions -M ContextUriResolver__new_1 1 1
 ContextUriResolver__m_resolve_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_href=${2/#$jMIN/$jMINX} p_base=${3/#$jMIN/$jMINX}
-    local -i l_href=0 l_base=0 l_stringBuffer=0 l_fileAbPath=0 l_e=0
+    local -i l_href=0 l_base=0 l_stringBuffer=0 l_fileAbPath=0 jret_N70673=0 l_e=0
     (( l_href = p_href ))
     (( l_base = p_base ))
     while true; do
@@ -98,7 +98,7 @@ ContextUriResolver__m_resolve_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
@@ -151,8 +151,14 @@ ContextUriResolver__m_resolve_2__pSS() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        (( StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath)) )); return
+        (( jret_N70673 = StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N70673 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_TransformerException))) )); then
@@ -178,9 +184,13 @@ ContextUriResolver__m_resolve_2__pSS() {
 functions -M ContextUriResolver__m_resolve_2__pSS 3 3
 ContextUriResolver__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N70961=0 l_e=0
     while true; do
-        (( jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INSTALLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jgetf_IMPORT_URL(ContextUriResolver__uget_uriResolverStrings(this))) )); return
+        (( jret_N70961 = jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INSTALLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jgetf_IMPORT_URL(ContextUriResolver__uget_uriResolverStrings(this))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N70961 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

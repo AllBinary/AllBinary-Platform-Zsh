@@ -126,11 +126,13 @@ MineLayer__m_setDestroyed_1__pZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isDestroyed_0(this)) )); then
+    if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
         (( jm_removeListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

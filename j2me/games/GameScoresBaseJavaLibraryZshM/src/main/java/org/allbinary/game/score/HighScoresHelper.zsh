@@ -82,7 +82,7 @@ HighScoresHelper__m_getNextHighScores_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    while (( jt(jb((jt((jb((jt(jb((jm_getTotal_0(l_highScores) < 1))) || jt(jb((HighScoresHelper__uget_lastIndex(this) == jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this))))))))) && jt(jb((l_index < jr_alen(HighScoresHelper__uget_highScoresArrayP(this)))))))) )); do
+    while (( (jt(jb((jt((jb((jt(jb((jm_getTotal_0(l_highScores) < 1))) || jt(jb((HighScoresHelper__uget_lastIndex(this) == jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this))))))))) && jt(jb((l_index < jr_alen(HighScoresHelper__uget_highScoresArrayP(this)))))))) && (jexc == 0)) )); do
         (( jm_next_0(HighScoresHelper__uget_circularIndexUtil(this)) ))
         if (( (jexc != 0) )); then
             break
@@ -107,7 +107,9 @@ functions -M HighScoresHelper__m_getNextHighScores_0 1 1
 HighScoresHelper__m_isAnyHighScores_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_anyScores=0 l_highScores=0 l_index=0 jfirst_N67266=0
-    if (( jt(jb((jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) < 1))) )); then
+    if (( (jt(jb((jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) < 1))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_anyScores = 0 ))
@@ -119,15 +121,17 @@ HighScoresHelper__m_isAnyHighScores_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N67266 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_highScores = jr_aget(HighScoresHelper__uget_highScoresArrayP(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getTotal_0(l_highScores) > 0))) )); then
+        if (( (jt(jb((jm_getTotal_0(l_highScores) > 0))) && (jexc == 0)) )); then
             (( l_anyScores = 1 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

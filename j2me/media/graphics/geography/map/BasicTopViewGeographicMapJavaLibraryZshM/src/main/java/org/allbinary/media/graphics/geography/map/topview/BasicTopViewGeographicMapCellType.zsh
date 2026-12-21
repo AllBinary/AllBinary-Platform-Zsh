@@ -93,11 +93,13 @@ BasicTopViewGeographicMapCellType__init_3() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jr_aget(jm_getGeographicMapCellTypeArray_0(GeographicMapCellTypeFactory__s_getInstance_0()), l_type) == 0))) )); then
+        if (( (jt(jb((jr_aget(jm_getGeographicMapCellTypeArray_0(GeographicMapCellTypeFactory__s_getInstance_0()), l_type) == 0))) && (jexc == 0)) )); then
             (( RaceTrackGeographicMapCellType__new_4(l_name, l_type, l_cost, 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             :
         fi
@@ -140,6 +142,9 @@ BasicTopViewGeographicMapCellType__m_hasType_1__pI() {
     local -i l_type=0 l_size=0 l_index=0 jfirst_N68949=0
     (( l_type = p_type ))
     (( l_size = jr_alen(BasicTopViewGeographicMapCellType__uget_types(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N68949 = 1 ))
     while true; do
@@ -150,8 +155,10 @@ BasicTopViewGeographicMapCellType__m_hasType_1__pI() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jb((jr_aget(BasicTopViewGeographicMapCellType__uget_types(this), l_index) == l_type))) )); then
+        if (( (jt(jb((jr_aget(BasicTopViewGeographicMapCellType__uget_types(this), l_index) == l_type))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -175,6 +182,9 @@ BasicTopViewGeographicMapCellType__m_toString_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(BasicTopViewGeographicMapCellType__uget_types(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N69276 = 1 ))
     while true; do

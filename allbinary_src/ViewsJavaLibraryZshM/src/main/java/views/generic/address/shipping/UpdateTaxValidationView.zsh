@@ -65,7 +65,9 @@ UpdateTaxValidationView__m_isValid_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_isValid_2__hUO__x0_StoreFrontInterface(jm_getInstance_2__hUO__x0_StoreFrontInterface(TaxFactory__s_getInstance_0(), UpdateTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface), UpdateTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0))) )); then
+    if (( (jt(jb((jm_isValid_2__hUO__x0_StoreFrontInterface(jm_getInstance_2__hUO__x0_StoreFrontInterface(TaxFactory__s_getInstance_0(), UpdateTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface), UpdateTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_billingAddressesEntity = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this))) ))
@@ -98,8 +100,10 @@ UpdateTaxValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0))) && (jexc == 0)) )); then
             (( l_count = ji((l_count + 1)) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

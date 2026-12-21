@@ -46,11 +46,13 @@ DiagonalDownLeftTouchInputToGameKeyEventAction__initFields() {
 functions -M DiagonalDownLeftTouchInputToGameKeyEventAction__initFields 1 1
 DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0() {
     (( DiagonalDownLeftTouchInputToGameKeyEventAction__clinit() ))
-    if (( jt(jb((DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( DiagonalDownLeftTouchInputToGameKeyEventAction__sset_instance(DiagonalDownLeftTouchInputToGameKeyEventAction__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance() )); return
     (( 0 )); return

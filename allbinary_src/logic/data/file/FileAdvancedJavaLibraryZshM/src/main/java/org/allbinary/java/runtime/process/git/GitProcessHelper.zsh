@@ -136,21 +136,25 @@ GitProcessHelper__m_trackedFiles_3__pSSS() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N78436 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_output))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_output))))) || (jexc != 0)) )); then
             break
         fi
-        if (( jt(jb((jr_aget(l_output, l_index) == 0))) )); then
+        if (( (jt(jb((jr_aget(l_output, l_index) == 0))) && (jexc == 0)) )); then
             (( l_relativePath = jr_newString1(l_output) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_endsWith_1__hS(l_relativePath, l_suffix)) )); then
+            if (( (jt(jm_endsWith_1__hS(l_relativePath, l_suffix)) && (jexc == 0)) )); then
                 (( jm_add_1__hS(l_files, l_relativePath) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( l_start = ji((l_index + 1)) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -162,7 +166,7 @@ GitProcessHelper__m_trackedFiles_3__pSSS() {
 functions -M GitProcessHelper__m_trackedFiles_3__pSSS 4 4
 GitProcessHelper__m_isTracked_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
-    local -i l_file=0 l_nativeFile=0 l_parentFile=0 l_process=0 l_e=0
+    local -i l_file=0 l_nativeFile=0 l_parentFile=0 l_process=0 jret_N79239=0 l_e=0
     (( l_file = p_file ))
     while true; do
         (( l_nativeFile = AbFileNativeUtil__s_get_1__hO__xAbFile(l_file) ))
@@ -181,7 +185,11 @@ GitProcessHelper__m_isTracked_1__pO__xAbFile() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jb((jm_waitFor_0(l_process) == 0)) )); return
+        (( jret_N79239 = jb((jm_waitFor_0(l_process) == 0)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N79239 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

@@ -158,7 +158,7 @@ functions -M CustomTextAnimation__m_getText_0 1 1
 CustomTextAnimation__m_getWidth_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(CustomTextAnimation__uget_hasChanged(this)) )); then
-        (( CustomTextAnimation__uset_textWidth(this, jm_stringWidth_1__hU(CustomTextAnimation__uget_font(this), jr_aget(CustomTextAnimation__uget_textArrayP(this), 0))) ))
+        (( CustomTextAnimation__uset_textWidth(this, jm_stringWidth_1__hS(CustomTextAnimation__uget_font(this), jr_aget(CustomTextAnimation__uget_textArrayP(this), 0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

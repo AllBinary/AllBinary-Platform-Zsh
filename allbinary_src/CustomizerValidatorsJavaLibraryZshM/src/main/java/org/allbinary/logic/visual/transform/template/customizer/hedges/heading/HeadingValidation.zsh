@@ -158,31 +158,41 @@ HeadingValidation__m_isValid_0() {
         (( l_valid = 1 ))
         (( l_titleValid = 1 ))
         (( l_logoValid = 1 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(HeadingValidation__uget_logUtil(this), jgetf_START(HeadingValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(HeadingValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_title(this))))) )); then
+        if (( (jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_title(this))))) && (jexc == 0)) )); then
             (( l_titleValid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_logo(this))))) )); then
+        if (( (jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_logo(this))))) && (jexc == 0)) )); then
             (( l_logoValid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_processLogoFile_0(HeadingValidation__uget_logo(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        if (( jt(jb((jt(jnot(jm_booleanValue_0(l_titleValid))) && jt(jnot(jm_booleanValue_0(l_logoValid)))))) )); then
+        if (( (jt(jb((jt(jnot(jm_booleanValue_0(l_titleValid))) && jt(jnot(jm_booleanValue_0(l_logoValid)))))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(HeadingValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e88eb3ef4b60f21a)), jr_strOf(l_valid)), this, jgetf_IS_VALID(HeadingValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_valid )); return
         break
@@ -190,11 +200,13 @@ HeadingValidation__m_isValid_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(HeadingValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(HeadingValidation__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -206,7 +218,7 @@ HeadingValidation__m_isValid_0() {
 functions -M HeadingValidation__m_isValid_0 1 1
 HeadingValidation__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_valid=0 l_titleValid=0 l_logoValid=0 l_stringBuffer=0 l_e=0
+    local -i l_valid=0 l_titleValid=0 l_logoValid=0 l_stringBuffer=0 jret_N73163=0 l_e=0
     while true; do
         (( l_valid = 1 ))
         (( l_titleValid = 1 ))
@@ -215,32 +227,46 @@ HeadingValidation__m_validationInfo_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_title(this))))) )); then
+        if (( (jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_title(this))))) && (jexc == 0)) )); then
             (( l_titleValid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_logo(this))))) )); then
+        if (( (jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_logo(this))))) && (jexc == 0)) )); then
             (( l_logoValid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jnot(jm_booleanValue_0(l_titleValid))) && jt(jnot(jm_booleanValue_0(l_logoValid)))))) )); then
+        if (( (jt(jb((jt(jnot(jm_booleanValue_0(l_titleValid))) && jt(jnot(jm_booleanValue_0(l_logoValid)))))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jnot(jm_booleanValue_0(l_valid))) )); then
+        if (( (jt(jnot(jm_booleanValue_0(l_valid))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c086d8be8ea56235))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        (( jm_toString_0(l_stringBuffer) )); return
+        (( jret_N73163 = jm_toString_0(l_stringBuffer) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N73163 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(HeadingValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jr_str(jr_lit(jls_131cb1af1cee80be)) )); return
     fi

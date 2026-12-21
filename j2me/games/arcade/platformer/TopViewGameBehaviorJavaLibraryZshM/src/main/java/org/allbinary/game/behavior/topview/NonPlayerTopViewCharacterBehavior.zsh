@@ -73,22 +73,26 @@ NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_D
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jm_getColumn_0(l_geographicMapCellPosition) > 0))) && jt(jb((jm_getColumn_0(l_geographicMapCellPosition) < l_maxColumns)))))) )); then
+    if (( (jt(jb((jt(jb((jm_getColumn_0(l_geographicMapCellPosition) > 0))) && jt(jb((jm_getColumn_0(l_geographicMapCellPosition) < l_maxColumns)))))) && (jexc == 0)) )); then
         (( l_nextTerrainGeographicMapCellPosition = SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() ))
         (( l_geographicMapCellPositionFactory = jm_getGeographicMapCellPositionFactory_0(jr_aget(l_geographicMapInterfaceArray, 0)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((l_direction == jgetf_LEFT(DirectionFactory__s_getInstance_0())))) )); then
+        if (( (jt(jb((l_direction == jgetf_LEFT(DirectionFactory__s_getInstance_0())))) && (jexc == 0)) )); then
             (( l_nextTerrainGeographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, ji((jm_getColumn_0(l_geographicMapCellPosition) - 1)), jm_getRow_0(l_geographicMapCellPosition)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-        elif (( jt(jb((l_direction == jgetf_RIGHT(DirectionFactory__s_getInstance_0())))) )); then
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
+        elif (( (jt(jb((l_direction == jgetf_RIGHT(DirectionFactory__s_getInstance_0())))) && (jexc == 0)) )); then
             (( l_nextTerrainGeographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, ji((jm_getColumn_0(l_geographicMapCellPosition) + 1)), jm_getRow_0(l_geographicMapCellPosition)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then
@@ -108,6 +112,8 @@ NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_D
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

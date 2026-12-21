@@ -148,11 +148,13 @@ VelocityWidget__m_set_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) )); then
+        if (( (jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) && (jexc == 0)) )); then
             (( VelocityWidget__uset_totalDigits(this, ji((jm_getCurrentTotalDigits_0(VelocityWidget__uget_primitiveLongUtil(this)) + 1))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( VelocityWidget__uset_totalDigits(this, jm_getCurrentTotalDigits_0(VelocityWidget__uget_primitiveLongUtil(this))) ))
             if (( (jexc != 0) )); then

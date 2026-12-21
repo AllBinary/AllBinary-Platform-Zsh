@@ -94,7 +94,9 @@ MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__p
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(MotionGestureToMotionGestureActionAssociation__uget_list(this)) != l_size))) )); then
+    if (( (jt(jb((jm_size_0(MotionGestureToMotionGestureActionAssociation__uget_list(this)) != l_size))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_i = ji((l_size - 1)) ))
@@ -107,8 +109,10 @@ MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__p
         if (( (!jt(jb((l_i >= 0)))) )); then
             break
         fi
-        if (( jt(jb((jr_aget(jgetf_objectArray(l_aList), l_i) != jr_aget(jgetf_objectArray(MotionGestureToMotionGestureActionAssociation__uget_list(this)), l_i)))) )); then
+        if (( (jt(jb((jr_aget(jgetf_objectArray(l_aList), l_i) != jr_aget(jgetf_objectArray(MotionGestureToMotionGestureActionAssociation__uget_list(this)), l_i)))) && (jexc == 0)) )); then
             (( 0 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

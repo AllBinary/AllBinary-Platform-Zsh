@@ -132,7 +132,7 @@ BasicEmailQueue__m_post_1__pO__xEmailInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_emailInterface=${2/#$jMIN/$jMINX}
     local -i l_emailInterface=0
     (( l_emailInterface = p_emailInterface ))
-    if (( jt(jm_send_1__hO__xEmailInterface(this, l_emailInterface)) )); then
+    if (( (jt(jm_send_1__hO__xEmailInterface(this, l_emailInterface)) && (jexc == 0)) )); then
         (( jm_remove_1__hO__xEmailInterface(this, l_emailInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -141,6 +141,8 @@ BasicEmailQueue__m_post_1__pO__xEmailInterface() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -166,7 +168,7 @@ BasicEmailQueue__m_processAllUnsent_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_send_1__hO__xEmailInterface(this, l_emailInterface)) )); then
+        if (( (jt(jm_send_1__hO__xEmailInterface(this, l_emailInterface)) && (jexc == 0)) )); then
             (( jm_remove_1__hO__xEmailInterface(this, l_emailInterface) ))
             if (( (jexc != 0) )); then
                 break
@@ -175,6 +177,8 @@ BasicEmailQueue__m_processAllUnsent_0() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -188,21 +192,25 @@ BasicEmailQueue__m_send_1__pO__xEmailInterface() {
     local -i l_emailInterface=0 l_e=0
     (( l_emailInterface = p_emailInterface ))
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(BasicEmailQueue__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_15fd725a5b9d73ae)), jm_log_0(l_emailInterface)), this, jr_str(jr_lit(jls_a735617fc33db8dd))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( Transport__s_send_1__hU(jm_getMimeMessage_0(l_emailInterface)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(BasicEmailQueue__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b038549472edf3ed)), jm_getDebugInfo_0(l_emailInterface)), this, jr_str(jr_lit(jls_a735617fc33db8dd))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( 1 )); return
         break
@@ -210,11 +218,13 @@ BasicEmailQueue__m_send_1__pO__xEmailInterface() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(BasicEmailQueue__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c6437a97359e5ccf)), jm_getDebugInfo_0(l_emailInterface)), this, jr_str(jr_lit(jls_a735617fc33db8dd)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

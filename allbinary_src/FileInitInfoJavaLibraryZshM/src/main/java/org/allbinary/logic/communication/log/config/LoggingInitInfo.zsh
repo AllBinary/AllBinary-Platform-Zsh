@@ -315,11 +315,13 @@ LoggingInitInfo__s_getTypeNameList_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isEnabled_0(l_logConfigInfo)) )); then
+        if (( (jt(jm_isEnabled_0(l_logConfigInfo)) && (jexc == 0)) )); then
             (( jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -362,11 +364,13 @@ LoggingInitInfo__s_getTypeList_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isEnabled_0(l_logConfigInfo)) )); then
+        if (( (jt(jm_isEnabled_0(l_logConfigInfo)) && (jexc == 0)) )); then
             (( jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -384,13 +388,17 @@ LoggingInitInfo__m_getNumberOfLogConfigs_0() {
 functions -M LoggingInitInfo__m_getNumberOfLogConfigs_0 1 1
 LoggingInitInfo__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_document=0 l_e=0
+    local -i l_document=0 jret_N74953=0 l_e=0
     while true; do
         (( l_document = LoggingInitInfo__s_getDoc_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( XmlDocumentHelper__s_toString_1__hO__xDocument(l_document) )); return
+        (( jret_N74953 = XmlDocumentHelper__s_toString_1__hO__xDocument(l_document) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N74953 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

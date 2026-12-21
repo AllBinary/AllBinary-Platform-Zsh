@@ -54,7 +54,7 @@ AdvancedRTSLayerFormFactory__init_2() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA(l_label, l_items) ))
+        (( l_scrollSelectionForm = jr_keep(RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA(l_label, l_items), l_scrollSelectionForm) ))
         if (( (jexc != 0) )); then
             break
         fi

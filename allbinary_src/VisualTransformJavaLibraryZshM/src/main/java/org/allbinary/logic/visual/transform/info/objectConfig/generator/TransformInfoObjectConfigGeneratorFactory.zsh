@@ -84,7 +84,7 @@ TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoIn
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_commonStrings = CommonStrings__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -93,11 +93,17 @@ TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoIn
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jt(jb((l_type == 0))) || jt(jb((jm_compareTo_1__hS(l_type, jgetf_RESPONSE(InputOutputTypeData__s_getInstance_0())) == 0)))))) || jt(jm_isChild_0(l_transformInfoInterface))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((l_type == 0))) || jt(jb((jm_compareTo_1__hS(l_type, jgetf_RESPONSE(InputOutputTypeData__s_getInstance_0())) == 0)))))) || jt(jm_isChild_0(l_transformInfoInterface))))) && (jexc == 0)) )); then
         (( BasicGenerator__new_0() )); return
-    elif (( jt(jb((jm_compareTo_1__hS(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) == 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_compareTo_1__hS(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) == 0))) && (jexc == 0)) )); then
         (( StoreFileGenerator__new_1(l_transformInfoInterface) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_55d2310d9dda6c6d)))) ))
         if (( (jexc != 0) )); then

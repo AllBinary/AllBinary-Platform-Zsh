@@ -155,11 +155,13 @@ GameCommandsFactory__initFields() {
 functions -M GameCommandsFactory__initFields 1 1
 GameCommandsFactory__s_getInstance_0() {
     (( GameCommandsFactory__clinit() ))
-    if (( jt(jb((GameCommandsFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((GameCommandsFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( GameCommandsFactory__sset_instance(GameCommandsFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( GameCommandsFactory__sget_instance() )); return
     (( 0 )); return

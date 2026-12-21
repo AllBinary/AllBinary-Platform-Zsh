@@ -1150,7 +1150,7 @@ MyFrame__m_onFiles_1__pA__xFileA() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N89371 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_files))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_files))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_document = jm_createDocument_1__hO(DomHelper__s_getInstance_0(), jr_aget(l_files, l_index)) ))
@@ -1211,11 +1211,13 @@ MyFrame__m_newGraphics_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) )); then
+        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3c0fe3603e5f6b5d)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -1241,11 +1243,13 @@ MyFrame__m_openGraphics_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) )); then
+        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -1283,11 +1287,13 @@ MyFrame__m_export_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) )); then
+        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e2d68f5240c76ff7)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -1313,11 +1319,13 @@ MyFrame__m_save_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) )); then
+        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jgetf_SAVE(MyFrame__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -1430,11 +1438,13 @@ MyFrame__m_add_1__pO__xWorkAreaJPanelInterface() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(LOGGING__s_contains_1__hU(LOGGING__sget_GRAPHICSCREATION())) )); then
+        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_GRAPHICSCREATION())) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e2dab58c3ebb48b4)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then

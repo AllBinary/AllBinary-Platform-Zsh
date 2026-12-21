@@ -107,8 +107,10 @@ AbFileSystem__m_getFilesAsStringArrayForPath_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_exists_0(l_file)) )); then
+    if (( (jt(jm_exists_0(l_file)) && (jexc == 0)) )); then
         (( jm_list_0(l_file) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_getArrayInstance_0(StringUtil__s_getInstance_0()) )); return
     fi
@@ -129,7 +131,7 @@ AbFileSystem__m_readAsString_1__pS() {
 functions -M AbFileSystem__m_readAsString_1__pS 2 2
 AbFileSystem__m_readAsString_2__pSA__xString_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_fileName=${2/#$jMIN/$jMINX} p_bytes=${3/#$jMIN/$jMINX}
-    local -i l_fileName=0 l_bytes=0 l_closeable=0 l_idFile=0 l_size=0 l_e=0 jsave_N70261=0
+    local -i l_fileName=0 l_bytes=0 l_closeable=0 l_idFile=0 l_size=0 jretv=0 jretf=0 l_e=0 jsave_N70261=0
     (( l_fileName = p_fileName ))
     (( l_bytes = p_bytes ))
     (( l_closeable = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) ))
@@ -147,18 +149,26 @@ AbFileSystem__m_readAsString_2__pSA__xString_byteA() {
             break
         fi
         if (( jt(jb((l_size > 0))) )); then
-            (( jr_newString3(l_bytes, 0, l_size) )); return
+            (( jretv = jr_newString3(l_bytes, 0, l_size) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jretf = 1 ))
+            break
         fi
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_44caf6cd209b48f2)), l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_44caf6cd209b48f2)), l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-    fi
+        break
+    done
     (( jsave_N70261 = jexc ))
     (( jexc = 0 ))
     (( jm_close_1__hO__xAny(this, l_closeable) ))
@@ -170,6 +180,9 @@ AbFileSystem__m_readAsString_2__pSA__xString_byteA() {
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
+    fi
+    if (( jretf )); then
+        (( jretv )); return
     fi
     (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return
     (( 0 )); return

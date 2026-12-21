@@ -46,11 +46,13 @@ RollRightOrientationInputToGameKeyEventAction__initFields() {
 functions -M RollRightOrientationInputToGameKeyEventAction__initFields 1 1
 RollRightOrientationInputToGameKeyEventAction__s_getInstance_0() {
     (( RollRightOrientationInputToGameKeyEventAction__clinit() ))
-    if (( jt(jb((RollRightOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((RollRightOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( RollRightOrientationInputToGameKeyEventAction__sset_instance(RollRightOrientationInputToGameKeyEventAction__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( RollRightOrientationInputToGameKeyEventAction__sget_instance() )); return
     (( 0 )); return

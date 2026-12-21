@@ -87,10 +87,14 @@ CollidableDamageWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_
     local -i l_ownerLayer=0 l_collisionLayer=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collisionLayer = p_collisionLayer ))
-    if (( jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collisionLayer)) )); then
-        if (( jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)))) )); then
+    if (( (jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collisionLayer)) && (jexc == 0)) )); then
+        if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)))) && (jexc == 0)) )); then
             (( CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer) )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return
@@ -114,13 +118,19 @@ CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompos
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0 l_layerInterface=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
-    if (( jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)) )); then
+    if (( (jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)) && (jexc == 0)) )); then
         (( l_layerInterface = l_collidableInterfaceCompositeInterface ))
-        if (( jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0)))) )); then
-            if (( jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)) )); then
+        if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0)))) && (jexc == 0)) )); then
+            if (( (jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)) && (jexc == 0)) )); then
                 (( 1 )); return
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

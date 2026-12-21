@@ -112,54 +112,70 @@ CheatGameInputProcessor__m_update_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((l_key == jm_getId_0(jgetf_LEVEL_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) )); then
+            if (( (jt(jb((l_key == jm_getId_0(jgetf_LEVEL_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) && (jexc == 0)) )); then
                 (( jm_strafeLeft_0(CheatGameInputProcessor__sget_inputProcessor()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 break
-            elif (( jt(jb((l_key == jm_getId_0(jgetf_LEVEL_UP(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((l_key == jm_getId_0(jgetf_LEVEL_UP(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) && (jexc == 0)) )); then
                 (( jm_strafeRight_0(CheatGameInputProcessor__sget_inputProcessor()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 break
+            elif (( (jexc != 0) )); then
+                break
             fi
-            if (( jt(jb((l_key == jm_getId_0(jgetf_LEFT(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) )); then
+            if (( (jt(jb((l_key == jm_getId_0(jgetf_LEFT(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) && (jexc == 0)) )); then
                 (( jm_left_0(CheatGameInputProcessor__sget_inputProcessor()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 break
-            elif (( jt(jb((l_key == jm_getId_0(jgetf_RIGHT(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((l_key == jm_getId_0(jgetf_RIGHT(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) && (jexc == 0)) )); then
                 (( jm_right_0(CheatGameInputProcessor__sget_inputProcessor()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 break
-            elif (( jt(jb((l_key == jm_getId_0(jgetf_UP(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((l_key == jm_getId_0(jgetf_UP(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) && (jexc == 0)) )); then
                 (( jm_up_0(CheatGameInputProcessor__sget_inputProcessor()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 break
-            elif (( jt(jb((l_key == jm_getId_0(jgetf_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((l_key == jm_getId_0(jgetf_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) && (jexc == 0)) )); then
                 (( jm_down_0(CheatGameInputProcessor__sget_inputProcessor()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 break
-            elif (( jt(jb((l_key == jm_getId_0(jgetf_KEY_NUM1(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((l_key == jm_getId_0(jgetf_KEY_NUM1(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) && (jexc == 0)) )); then
                 (( jm_special1_2__hOU__xAllBinaryGameLayerManager_0(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 break
-            elif (( jt(jb((l_key == jm_getId_0(jgetf_KEY_NUM3(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((l_key == jm_getId_0(jgetf_KEY_NUM3(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) && (jexc == 0)) )); then
                 (( jm_special2_2__hOU__xAllBinaryGameLayerManager_0(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+                break
+            elif (( (jexc != 0) )); then
                 break
             fi
         done

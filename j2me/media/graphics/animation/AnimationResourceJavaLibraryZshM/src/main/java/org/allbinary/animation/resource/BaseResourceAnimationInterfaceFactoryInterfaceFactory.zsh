@@ -108,11 +108,13 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_Bas
     local -i l_resource=0 l_animationInterfaceFactoryInterface=0
     (( l_resource = p_resource ))
     (( l_animationInterfaceFactoryInterface = p_animationInterfaceFactoryInterface ))
-    if (( jt(jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource)) )); then
+    if (( (jt(jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource)) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6b489aa3cb1cbc56))), l_resource)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface) ))
     if (( (jexc != 0) )); then
@@ -206,8 +208,10 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI() 
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))))) )); then
+    if (( (jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

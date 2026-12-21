@@ -78,11 +78,13 @@ HttpFilePermissionsUtil__m_create_1__pO__xAbPath() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isFile_0(l_file))) )); then
+    if (( (jt(jnot(jm_isFile_0(l_file))) && (jexc == 0)) )); then
         (( jm_createNewFile_0(l_file) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

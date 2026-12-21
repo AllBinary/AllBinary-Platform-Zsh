@@ -44,11 +44,13 @@ TrackingEvent__init_1() {
         (( 0 )); return
     fi
     (( TrackingEvent__initFields(this) ))
-    if (( jt(jb((l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0()))) )); then
+    if (( (jt(jb((l_allBinaryLayerInterface != TrackingEventHandler__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_setLayerInterface_1__hO__xAllBinaryLayer(this, l_allBinaryLayerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

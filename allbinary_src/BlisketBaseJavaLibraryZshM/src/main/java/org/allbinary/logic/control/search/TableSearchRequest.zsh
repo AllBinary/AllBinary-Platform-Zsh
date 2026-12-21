@@ -142,7 +142,7 @@ TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
-    (( ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_0(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this)) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this)) )); return
     (( 0 )); return
 }
 functions -M TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument 2 2

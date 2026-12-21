@@ -82,7 +82,7 @@ TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoInterface = p_transformInfoInterface ))
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 break
@@ -91,6 +91,8 @@ TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_params = jr_newArray(1) ))
         if (( (jexc != 0) )); then
@@ -158,7 +160,7 @@ TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface
                 (( 0 )); return
             fi
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -167,6 +169,8 @@ TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then
@@ -182,7 +186,7 @@ TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface
                 (( 0 )); return
             fi
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -191,6 +195,8 @@ TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

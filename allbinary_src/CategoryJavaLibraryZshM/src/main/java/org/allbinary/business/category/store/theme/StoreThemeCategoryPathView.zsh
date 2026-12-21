@@ -71,6 +71,9 @@ StoreThemeCategoryPathView__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_themeArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_i = 0 ))
     (( jfirst_N69909 = 1 ))
     while true; do

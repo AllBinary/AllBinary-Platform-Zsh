@@ -79,6 +79,9 @@ SpecialAnimation__m_nextFrame_0() {
     local -i l_indexedAnimationBehavior=0
     (( l_indexedAnimationBehavior = (SpecialAnimation__uget_animationBehaviorP(this)) ))
     (( jsetf_loopIndex(l_indexedAnimationBehavior, ji((jgetf_loopIndex(l_indexedAnimationBehavior) + 1))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M SpecialAnimation__m_nextFrame_0 1 1

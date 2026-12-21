@@ -80,11 +80,13 @@ CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGest
     local -i this=${1/#$jMIN/$jMINX} p_completeMotionGestureInputEventListener=${2/#$jMIN/$jMINX}
     local -i l_completeMotionGestureInputEventListener=0
     (( l_completeMotionGestureInputEventListener = p_completeMotionGestureInputEventListener ))
-    if (( jt(jnot(jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -125,7 +127,7 @@ CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject
     (( jfirst_N67801 = 1 ))
     while true; do
         (( jfirst_N67801 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         while true; do

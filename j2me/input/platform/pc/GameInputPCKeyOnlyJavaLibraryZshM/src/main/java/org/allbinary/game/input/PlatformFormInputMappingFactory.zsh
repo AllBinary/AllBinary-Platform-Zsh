@@ -75,11 +75,13 @@ PlatformFormInputMappingFactory__new_0() {
 functions -M PlatformFormInputMappingFactory__new_0 0 0
 PlatformFormInputMappingFactory__s_getInstance_0() {
     (( PlatformFormInputMappingFactory__clinit() ))
-    if (( jt(jb((PlatformFormInputMappingFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((PlatformFormInputMappingFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( PlatformFormInputMappingFactory__sset_instance(PlatformFormInputMappingFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( PlatformFormInputMappingFactory__sget_instance() )); return
     (( 0 )); return
@@ -89,7 +91,7 @@ PlatformFormInputMappingFactory__m_getOrCreate_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_pcKeyFactory=0 l_inputToGameKeyMapping=0 l_gameKeyFactory=0 l_e=0 l_commonStrings=0
     while true; do
-        if (( jt(jb((PlatformFormInputMappingFactory__uget_inputToGameKeyMapping(this) == InputToGameKeyMapping__s_getNullInstance_0()))) )); then
+        if (( (jt(jb((PlatformFormInputMappingFactory__uget_inputToGameKeyMapping(this) == InputToGameKeyMapping__s_getNullInstance_0()))) && (jexc == 0)) )); then
             (( l_pcKeyFactory = PCKeyFactory__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 break
@@ -123,6 +125,8 @@ PlatformFormInputMappingFactory__m_getOrCreate_0() {
                 break
             fi
             (( PlatformFormInputMappingFactory__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done

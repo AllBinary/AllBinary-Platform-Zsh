@@ -87,6 +87,9 @@ OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferen
     fi
     if (( jt(jb((l_serviceReferences != 0))) )); then
         (( l_size = jr_alen(l_serviceReferences) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( jm_putF_3__hSOS__xString_0_String(OSGIServiceUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_17db914505f70d5e)), jr_strOfLong(l_size)), this, jr_str(jr_lit(jls_dc06652e49c3b5af))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

@@ -133,11 +133,13 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) )); then
+        if (( (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) && (jexc == 0)) )); then
             (( jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 1) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

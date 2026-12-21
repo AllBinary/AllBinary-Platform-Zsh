@@ -85,12 +85,18 @@ PooledThread__m_run_0() {
     fi
     while (( jt(1) )); do
         (( l_task2 = jgetf_NULL_PRIORITY_RUNNABLE(PooledThread__uget_threadObjectUtil(this)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         while true; do
-            (( l_task2 = jm_getTask_0(PooledThread__uget_threadPool(this)) ))
+            (( l_task2 = jr_keep(jm_getTask_0(PooledThread__uget_threadPool(this)), l_task2) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( jsetf_runningTask(PooledThread__uget_threadPool(this), 1) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( jm_startTask_1__hO__xRunnable(PooledThread__uget_threadPool(this), l_task2) ))
             if (( (jexc != 0) )); then
                 break
@@ -113,7 +119,9 @@ PooledThread__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((l_task2 == jgetf_NULL_PRIORITY_RUNNABLE(PooledThread__uget_threadObjectUtil(this))))) )); then
+        if (( (jt(jb((l_task2 == jgetf_NULL_PRIORITY_RUNNABLE(PooledThread__uget_threadObjectUtil(this))))) && (jexc == 0)) )); then
+            break
+        elif (( (jexc != 0) )); then
             break
         fi
         while true; do
@@ -126,6 +134,9 @@ PooledThread__m_run_0() {
                 break
             fi
             (( jsetf_runningTask(PooledThread__uget_threadPool(this), 0) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             break
         done
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

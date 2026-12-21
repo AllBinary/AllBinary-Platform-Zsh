@@ -53,11 +53,11 @@ PCClipWavPlayer__init_1() {
         (( 0 )); return
     fi
     while true; do
-        (( l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream) ))
+        (( l_audioInputStream = jr_keep(AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream), l_audioInputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_clip = jm_create_1__hO__xAudioInputStream(this, l_audioInputStream) ))
+        (( l_clip = jr_keep(jm_create_1__hO__xAudioInputStream(this, l_audioInputStream), l_clip) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -271,20 +271,20 @@ PCClipWavPlayer__m_getDuration_0() {
 functions -M PCClipWavPlayer__m_getDuration_0 1 1
 PCClipWavPlayer__m_update_1__pO__xLineEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_event=${2/#$jMIN/$jMINX}
-    local -i l_event=0 l_size=0 l_index=0 jfirst_N85412=0 l_listener=0
+    local -i l_event=0 l_size=0 l_index=0 jfirst_N85540=0 l_listener=0
     (( l_event = p_event ))
-    if (( jt(jm_equals_1__hU(jm_getType_0(l_event), LineEvent_Type__sget_STOP())) )); then
+    if (( (jt(jm_equals_1__hU(jm_getType_0(l_event), LineEvent_Type__sget_STOP())) && (jexc == 0)) )); then
         (( l_size = jm_size_0(PCClipWavPlayer__uget_listenersList(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N85412 = 1 ))
+        (( jfirst_N85540 = 1 ))
         while true; do
-            if (( (!jfirst_N85412) )); then
+            if (( (!jfirst_N85540) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N85412 = 0 ))
+            (( jfirst_N85540 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -300,6 +300,8 @@ PCClipWavPlayer__m_update_1__pO__xLineEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

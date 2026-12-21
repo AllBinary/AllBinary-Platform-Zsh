@@ -97,11 +97,13 @@ Money__init_b_1() {
         (( 0 )); return
     fi
     (( Money__initFields(this) ))
-    if (( jt(jb((jt(jb((l_usDollarStr != 0))) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_usDollarStr))))) )); then
+    if (( (jt(jb((jt(jb((l_usDollarStr != 0))) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_usDollarStr))))) && (jexc == 0)) )); then
         (( Money__uset_units(this, Long__new_1(Money__u_convertUsdToUnits_1__hS(this, l_usDollarStr))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -148,8 +150,10 @@ Money__new_c_1() {
 functions -M Money__new_c_1 1 1
 Money__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jt(jb((jt(jb((Money__uget_units(this) != 0))) && jt(jb((jm_longValue_0(Money__uget_units(this)) > 0)))))) && jt(jb((jm_longValue_0(Money__uget_units(this)) < Long__sget_MAX_VALUE())))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((Money__uget_units(this) != 0))) && jt(jb((jm_longValue_0(Money__uget_units(this)) > 0)))))) && jt(jb((jm_longValue_0(Money__uget_units(this)) < Long__sget_MAX_VALUE())))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -219,7 +223,7 @@ Money__m_convertUnitsTo_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_compareTo_1__hS(l_currency, Money__uget_DEFAULT_CURRENCY(this)) == 0))) )); then
+    if (( (jt(jb((jm_compareTo_1__hS(l_currency, Money__uget_DEFAULT_CURRENCY(this)) == 0))) && (jexc == 0)) )); then
         (( l_dollar = jldiv(jm_longValue_0(Money__uget_units(this)), 100) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -246,6 +250,8 @@ Money__m_convertUnitsTo_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
@@ -265,7 +271,13 @@ Money__m_convertUsdToUnits_1__pS() {
         (( 0 )); return
     fi
     (( l_dollarStr = jgetf_EMPTY_STRING(l_stringUtil) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_centsStr = jgetf_EMPTY_STRING(l_stringUtil) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     if (( jt(jb((l_index < 1))) )); then
         (( l_dollarStr = jr_newString1(l_usDollarStr) ))
         if (( (jexc != 0) )); then

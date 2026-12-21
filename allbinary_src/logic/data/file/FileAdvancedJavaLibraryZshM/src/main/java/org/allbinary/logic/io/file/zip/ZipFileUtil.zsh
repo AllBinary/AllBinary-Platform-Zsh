@@ -89,11 +89,13 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_exists_0(l_zipFile)) )); then
+        if (( (jt(jm_exists_0(l_zipFile)) && (jexc == 0)) )); then
             (( jm_delete_0(l_zipFile) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_createNewFile_0(l_zipFile) ))
         if (( (jexc != 0) )); then
@@ -135,9 +137,11 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_isDirectory_0(l_file)) )); then
+            if (( (jt(jm_isDirectory_0(l_file)) && (jexc == 0)) )); then
                 :
-            elif (( jt(jm_isFile_0(l_file)) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jm_isFile_0(l_file)) && (jexc == 0)) )); then
                 (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -159,7 +163,7 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
                     break
                 fi
                 while true; do
-                    (( l_fileInputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file) ))
+                    (( l_fileInputStream = jr_keep(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file), l_fileInputStream) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -192,6 +196,8 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( l_current = ji((l_current + 1)) ))
         done
@@ -230,7 +236,7 @@ ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String() {
     fi
     (( l_inputStream = 0 ))
     while true; do
-        (( l_inputStream = ZipInputStream__new_1(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_zipFile)) ))
+        (( l_inputStream = jr_keep(ZipInputStream__new_1(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_zipFile)), l_inputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -243,13 +249,15 @@ ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jb((((l_zipEntry = jm_getNextEntry_0(l_inputStream))) != 0))) )); do
+        while (( (jt(jb((((l_zipEntry = jr_keep(jm_getNextEntry_0(l_inputStream), l_zipEntry))) != 0))) && (jexc == 0)) )); do
             (( l_entryName = jm_getName_0(l_zipEntry) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_isDirectory_0(l_zipEntry)) )); then
+            if (( (jt(jm_isDirectory_0(l_zipEntry)) && (jexc == 0)) )); then
                 :
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( l_entryFile = AbFile__s_createAbFile_1__hS(jr_concat(l_path, l_entryName)) ))
                 if (( (jexc != 0) )); then

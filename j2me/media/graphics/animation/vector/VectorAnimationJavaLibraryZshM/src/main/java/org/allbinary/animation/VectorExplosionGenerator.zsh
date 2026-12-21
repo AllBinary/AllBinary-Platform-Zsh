@@ -175,11 +175,11 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExp
         (( l_tempBasicArrayList = 0 ))
         (( l_pointBasicArrayList = 0 ))
         while (( jt(jb((l_frameIndex < l_howMuch))) )); do
-            (( l_tempBasicArrayList = jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_frameIndex) ))
+            (( l_tempBasicArrayList = jr_keep(jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_frameIndex), l_tempBasicArrayList) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_tempBasicArrayList, l_points, l_howMuch, l_type) ))
+            (( l_pointBasicArrayList = jr_keep(jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_tempBasicArrayList, l_points, l_howMuch, l_type), l_pointBasicArrayList) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -228,18 +228,20 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA
         (( 0 )); return
     fi
     (( l_sectionBasicArrayList = 0 ))
-    while (( jt(jb((l_index < jr_alen(l_points)))) )); do
+    while (( (jt(jb((l_index < jr_alen(l_points)))) && (jexc == 0)) )); do
         (( l_sectionBasicArrayList = BasicArrayListD__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jb((jr_aget(jr_aget(l_points, l_index), 0) != 1000))) )); do
+        while (( (jt(jb((jr_aget(jr_aget(l_points, l_index), 0) != 1000))) && (jexc == 0)) )); do
             (( jm_add_1__hU(l_sectionBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( l_index = ji((l_index + 1)) ))
-            if (( jt(jb((l_index >= jr_alen(l_points)))) )); then
+            if (( (jt(jb((l_index >= jr_alen(l_points)))) && (jexc == 0)) )); then
+                break
+            elif (( (jexc != 0) )); then
                 break
             fi
         done
@@ -278,14 +280,18 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((l_index >= jr_alen(l_points)))) )); then
+        if (( (jt(jb((l_index >= jr_alen(l_points)))) && (jexc == 0)) )); then
             break
-        elif (( jt(jb((jr_aget(jr_aget(l_points, l_index), 0) == 1000))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jr_aget(jr_aget(l_points, l_index), 0) == 1000))) && (jexc == 0)) )); then
             (( jm_add_1__hU(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( l_index = ji((l_index + 1)) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -299,11 +305,13 @@ VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX}
     local -i l_points=0 l_firstPointBasicArrayList=0 l_pointFactory=0 l_index=0 jfirst_N70022=0
     (( l_points = p_points ))
-    if (( jt(jb((jr_alen(l_points) == 0))) )); then
+    if (( (jt(jb((jr_alen(l_points) == 0))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_58a03327d6d5f1c8)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_firstPointBasicArrayList = BasicArrayListS__new_1(jr_alen(l_points)) ))
     if (( (jexc != 0) )); then
@@ -320,10 +328,10 @@ VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N70022 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_points))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_points))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_add_1__hU(l_firstPointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1))) ))
+        (( jm_add_1__hU(l_firstPointBasicArrayList, jm_createXY_2__hII(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1))) ))
         if (( (jexc != 0) )); then
             break
         fi

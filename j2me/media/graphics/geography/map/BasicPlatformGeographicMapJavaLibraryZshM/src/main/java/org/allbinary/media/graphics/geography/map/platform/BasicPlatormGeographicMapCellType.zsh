@@ -130,6 +130,9 @@ BasicPlatormGeographicMapCellType__m_hasType_1__pI() {
     local -i l_type=0 l_size=0 l_index=0 jfirst_N67657=0
     (( l_type = p_type ))
     (( l_size = jr_alen(BasicPlatormGeographicMapCellType__uget_types(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N67657 = 1 ))
     while true; do
@@ -140,8 +143,10 @@ BasicPlatormGeographicMapCellType__m_hasType_1__pI() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jb((jr_aget(BasicPlatormGeographicMapCellType__uget_types(this), l_index) == l_type))) )); then
+        if (( (jt(jb((jr_aget(BasicPlatormGeographicMapCellType__uget_types(this), l_index) == l_type))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

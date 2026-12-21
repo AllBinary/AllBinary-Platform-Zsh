@@ -89,8 +89,17 @@ AdvancedRTSGameLayer__init_18() {
         (( 0 )); return
     fi
     (( AdvancedRTSGameLayer__uset_shakeListener(this, jgetf_shakeListener(l_advancedRTSProperties)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( AdvancedRTSGameLayer__uset_vibration(this, jgetf_vibration(l_advancedRTSProperties)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( AdvancedRTSGameLayer__uset_duration(this, jgetf_duration(l_advancedRTSProperties)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_setParentLayer_1__hO__xPathFindingLayerInterface(this, l_parentLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -130,11 +139,13 @@ AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface() {
     local -i l_rtsPlayerLayerInterface=0 l_advancedRTSPlayerLayerInterface=0
     (( l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface ))
     (( l_advancedRTSPlayerLayerInterface = l_rtsPlayerLayerInterface ))
-    if (( jt(jb((jt(jm_isLocalPlayer_0(l_advancedRTSPlayerLayerInterface)) || jt(jb((jm_getGameType_0(l_advancedRTSPlayerLayerInterface) == jgetf_BOT(GameTypeFactory__s_getInstance_0()))))))) )); then
+    if (( (jt(jb((jt(jm_isLocalPlayer_0(l_advancedRTSPlayerLayerInterface)) || jt(jb((jm_getGameType_0(l_advancedRTSPlayerLayerInterface) == jgetf_BOT(GameTypeFactory__s_getInstance_0()))))))) && (jexc == 0)) )); then
         (( jm_setVisible_1__hZ(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setVisible_1__hZ(this, 0) ))
         if (( (jexc != 0) )); then
@@ -171,7 +182,7 @@ AdvancedRTSGameLayer__m_setDestroyed_1__pZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isDestroyed_0(this)) )); then
+    if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
         (( jm_removeListener_1__hU(BuildingEventHandler__s_getInstance_0(), jm_getWaypoint_0(jm_getWaypointBehavior_0(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -188,6 +199,8 @@ AdvancedRTSGameLayer__m_setDestroyed_1__pZ() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -243,8 +256,10 @@ AdvancedRTSGameLayer__m_shouldAddWaypointFromBuilding_0() {
     local -i l_parentAdvancedRTSGameLayer=0
     if (( jt(jb((AdvancedRTSGameLayer__uget_parentLayer(this) != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()))) )); then
         (( l_parentAdvancedRTSGameLayer = AdvancedRTSGameLayer__uget_parentLayer(this) ))
-        if (( jt(jb((jm_getType_0(l_parentAdvancedRTSGameLayer) != 1))) )); then
+        if (( (jt(jb((jm_getType_0(l_parentAdvancedRTSGameLayer) != 1))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     (( 0 )); return
@@ -253,8 +268,10 @@ AdvancedRTSGameLayer__m_shouldAddWaypointFromBuilding_0() {
 functions -M AdvancedRTSGameLayer__m_shouldAddWaypointFromBuilding_0 1 1
 AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getType_0(this) != 1))) )); then
+    if (( (jt(jb((jm_getType_0(this) != 1))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return
@@ -285,7 +302,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_buildingDirection == jgetf_UP(DirectionFactory__s_getInstance_0())))) )); then
+    if (( (jt(jb((l_buildingDirection == jgetf_UP(DirectionFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( jm_buildingAbove_1__hO(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -295,7 +312,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT())) ))
+            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__x0_int(l_gameKeyEventFactory, this, Canvas__sget_LEFT())) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -307,7 +324,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT())) ))
+            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__x0_int(l_gameKeyEventFactory, this, Canvas__sget_RIGHT())) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -315,7 +332,9 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
                 (( 1 )); return
             fi
         fi
-    elif (( jt(jb((l_buildingDirection == jgetf_DOWN(DirectionFactory__s_getInstance_0())))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_buildingDirection == jgetf_DOWN(DirectionFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( jm_buildingDown_1__hO(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -325,7 +344,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT())) ))
+            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__x0_int(l_gameKeyEventFactory, this, Canvas__sget_RIGHT())) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -337,7 +356,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT())) ))
+            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__x0_int(l_gameKeyEventFactory, this, Canvas__sget_LEFT())) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -345,7 +364,9 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
                 (( 1 )); return
             fi
         fi
-    elif (( jt(jb((l_buildingDirection == jgetf_LEFT(DirectionFactory__s_getInstance_0())))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_buildingDirection == jgetf_LEFT(DirectionFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( jm_buildingLeft_0(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -355,7 +376,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT())) ))
+            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__x0_int(l_gameKeyEventFactory, this, Canvas__sget_LEFT())) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -367,7 +388,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT())) ))
+            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__x0_int(l_gameKeyEventFactory, this, Canvas__sget_RIGHT())) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -375,7 +396,9 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
                 (( 1 )); return
             fi
         fi
-    elif (( jt(jb((l_buildingDirection == jgetf_RIGHT(DirectionFactory__s_getInstance_0())))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_buildingDirection == jgetf_RIGHT(DirectionFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( jm_buildingRight_0(AdvancedRTSGameLayer__uget_rtsLayer2LogHelper(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -385,7 +408,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT())) ))
+            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__x0_int(l_gameKeyEventFactory, this, Canvas__sget_RIGHT())) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -397,7 +420,7 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT())) ))
+            (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__x0_int(l_gameKeyEventFactory, this, Canvas__sget_LEFT())) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -405,6 +428,8 @@ AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellP
                 (( 1 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 1 )); return
     fi

@@ -194,7 +194,7 @@ BasicStoreFront__new_1() {
 functions -M BasicStoreFront__new_1 1 1
 BasicStoreFront__m_getTestHtmlPath_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jladd(URLGLOBALS__s_getTestHtmlPath_0(), jm_getCurrentHostNamePath_0(this)) )); return
+    (( jr_concat(URLGLOBALS__s_getTestHtmlPath_0(), jm_getCurrentHostNamePath_0(this)) )); return
     (( 0 )); return
 }
 functions -M BasicStoreFront__m_getTestHtmlPath_0 1 1
@@ -202,11 +202,13 @@ BasicStoreFront__m_getCurrentHostName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_location=0
     (( l_location = 0 ))
-    if (( jt(URLGLOBALS__s_isTestingMode_0()) )); then
+    if (( (jt(URLGLOBALS__s_isTestingMode_0()) && (jexc == 0)) )); then
         (( l_location = jm_getTestHostName_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_location = jm_getHostName_0(this) ))
         if (( (jexc != 0) )); then
@@ -221,11 +223,13 @@ BasicStoreFront__m_getCurrentHostNamePath_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_location=0
     (( l_location = 0 ))
-    if (( jt(URLGLOBALS__s_isTestingMode_0()) )); then
+    if (( (jt(URLGLOBALS__s_isTestingMode_0()) && (jexc == 0)) )); then
         (( l_location = jm_getTestHostNamePath_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_location = jm_getHostNamePath_0(this) ))
         if (( (jexc != 0) )); then
@@ -240,11 +244,13 @@ BasicStoreFront__m_getCurrentHomeHostName_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_location=0
     (( l_location = 0 ))
-    if (( jt(URLGLOBALS__s_isTestingMode_0()) )); then
+    if (( (jt(URLGLOBALS__s_isTestingMode_0()) && (jexc == 0)) )); then
         (( l_location = jm_getTestHomeHostName_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_location = jm_getHomeHostName_0(this) ))
         if (( (jexc != 0) )); then
@@ -259,11 +265,13 @@ BasicStoreFront__m_getCurrentHomeHostNamePath_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_location=0
     (( l_location = 0 ))
-    if (( jt(URLGLOBALS__s_isTestingMode_0()) )); then
+    if (( (jt(URLGLOBALS__s_isTestingMode_0()) && (jexc == 0)) )); then
         (( l_location = jm_getTestHomeHostNamePath_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_location = jm_getHomeHostNamePath_0(this) ))
         if (( (jexc != 0) )); then

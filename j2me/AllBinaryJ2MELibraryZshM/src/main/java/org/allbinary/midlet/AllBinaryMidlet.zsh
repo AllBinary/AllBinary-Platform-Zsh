@@ -75,11 +75,13 @@ AllBinaryMidlet__initFields() {
 functions -M AllBinaryMidlet__initFields 1 1
 AllBinaryMidlet__s_getNullInstance_0() {
     (( AllBinaryMidlet__clinit() ))
-    if (( jt(jb((AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( AllBinaryMidlet__sset_NULL_ALLBINARY_MIDLET(AllBinaryMidlet__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( AllBinaryMidlet__sget_NULL_ALLBINARY_MIDLET() )); return
     (( 0 )); return

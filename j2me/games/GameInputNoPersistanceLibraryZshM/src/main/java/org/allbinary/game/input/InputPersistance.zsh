@@ -63,7 +63,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0 l_recordStore=0 l_recordEnum=0 l_hashtable=0 l_stringBuffer=0 l_smallIntegerSingletonFactory=0 l_id=0
     (( l_abeClientInformation = p_abeClientInformation ))
-    (( l_recordStore = RecordStore__s_openRecordStore_2__hUZ__x0_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1) ))
+    (( l_recordStore = RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -81,7 +81,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
         (( 0 )); return
     fi
     (( l_id = 0 ))
-    while (( jt(jm_hasNextElement_0(l_recordEnum)) )); do
+    while (( (jt(jm_hasNextElement_0(l_recordEnum)) && (jexc == 0)) )); do
         (( l_id = jm_nextRecordId_0(l_recordEnum) ))
         if (( (jexc != 0) )); then
             break
@@ -126,7 +126,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_recordStore = RecordStore__s_openRecordStore_2__hUZ__x0_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1) ))
+    (( l_recordStore = RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -138,6 +138,9 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_inputObjectArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N71338 = 1 ))
     while true; do
@@ -163,7 +166,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
             (( jfirst_N71463 = 0 ))
-            if (( (!jt(jb((l_index2 < jm_size_0(l_list))))) )); then
+            if (( ((!jt(jb((l_index2 < jm_size_0(l_list))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_input = jm_get_1__hI(l_list, l_index2) ))

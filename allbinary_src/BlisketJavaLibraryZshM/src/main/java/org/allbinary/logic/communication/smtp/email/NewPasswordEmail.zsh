@@ -85,11 +85,13 @@ NewPasswordEmail__m_notifyStoreAdmin_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_emailSubject=0 l_emailBody=0 l_basicEmailInfo=0 l_emailInfo=0 l_adminUserEmailEventHandler=0 l_e=0
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(NewPasswordEmail__uget_logUtil(this), jr_str(jr_lit(jls_7ebf1a94024b0b48)), this, jr_str(jr_lit(jls_7ebf1a94024b0b48))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_emailSubject = jr_concat(jr_str(jr_lit(jls_f9731785957b249c)), jm_getUserName_0(NewPasswordEmail__uget_userInterface(this))) ))
         if (( (jexc != 0) )); then
@@ -117,11 +119,13 @@ NewPasswordEmail__m_notifyStoreAdmin_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU__x0_0_String_0(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c88b6b5c55adaa02)), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c88b6b5c55adaa02)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -134,11 +138,13 @@ NewPasswordEmail__m_notifyUser_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_subject=0 l_body=0 l_basicEmailInfo=0 l_emailInfo=0 l_userEmailEventHandler=0 l_e=0
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(NewPasswordEmail__uget_logUtil(this), jr_str(jr_lit(jls_078dbd110742c542)), this, jr_str(jr_lit(jls_bc143f796158b15d))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_subject = jr_str(jr_lit(jls_0b83139d85dc5a6c)) ))
         (( l_body = jr_concat(jr_str(jr_lit(jls_a538353837b2a1a9)), NewPasswordEmail__uget_newPassword(this)) ))
@@ -163,11 +169,13 @@ NewPasswordEmail__m_notifyUser_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU__x0_0_String_0(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b0bb67df0f805b54)), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b0bb67df0f805b54)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

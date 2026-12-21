@@ -99,23 +99,31 @@ ImageArraySpecialAnimation__m_reset_0() {
 functions -M ImageArraySpecialAnimation__m_reset_0 1 1
 ImageArraySpecialAnimation__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getFrame_0(this) > 0))) )); then
-        if (( jt(jm_isTime_1__hL(ImageArraySpecialAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) )); then
+    if (( (jt(jb((jm_getFrame_0(this) > 0))) && (jexc == 0)) )); then
+        if (( (jt(jm_isTime_1__hL(ImageArraySpecialAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_previousFrame_0(this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( jt(jb((jm_getFrame_0(this) == 0))) )); then
+            if (( (jt(jb((jm_getFrame_0(this) == 0))) && (jexc == 0)) )); then
                 (( ImageArraySpecialAnimation__uset_loopCount(this, ji((ImageArraySpecialAnimation__uget_loopCount(this) + 1))) ))
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M ImageArraySpecialAnimation__m_nextFrame_0 1 1
 ImageArraySpecialAnimation__m_isComplete_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jt(jb((ImageArraySpecialAnimation__uget_loopCount(this) < ImageArraySpecialAnimation__uget_loopCountTotal(this)))) || jt(jb((jm_getFrame_0(this) != 0)))))) )); then
+    if (( (jt(jb((jt(jb((ImageArraySpecialAnimation__uget_loopCount(this) < ImageArraySpecialAnimation__uget_loopCountTotal(this)))) || jt(jb((jm_getFrame_0(this) != 0)))))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     else
         (( 1 )); return

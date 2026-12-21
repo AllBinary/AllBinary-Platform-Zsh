@@ -75,11 +75,13 @@ InGameOptionsFormFactory__new_0() {
 functions -M InGameOptionsFormFactory__new_0 0 0
 InGameOptionsFormFactory__s_getInstance_0() {
     (( InGameOptionsFormFactory__clinit() ))
-    if (( jt(jb((InGameOptionsFormFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((InGameOptionsFormFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( InGameOptionsFormFactory__sset_instance(InGameOptionsFormFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( InGameOptionsFormFactory__sget_instance() )); return
     (( 0 )); return
@@ -94,7 +96,7 @@ InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicCo
     (( l_backgrounBasicColor = p_backgrounBasicColor ))
     (( l_foregroundBasicColor = p_foregroundBasicColor ))
     while true; do
-        if (( jt(jb((InGameOptionsFormFactory__uget_SINGLETON(this) == CommandForm__s_getNullCommandForm_0()))) )); then
+        if (( (jt(jb((InGameOptionsFormFactory__uget_SINGLETON(this) == CommandForm__s_getNullCommandForm_0()))) && (jexc == 0)) )); then
             (( jm_init_0(l_initInterface) ))
             if (( (jexc != 0) )); then
                 break
@@ -103,6 +105,8 @@ InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicCo
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done

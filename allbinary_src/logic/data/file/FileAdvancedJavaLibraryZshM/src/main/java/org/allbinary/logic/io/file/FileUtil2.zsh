@@ -92,7 +92,7 @@ FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA() {
     (( l_byteArray1 = p_byteArray1 ))
     (( l_inputStream = 0 ))
     while true; do
-        (( l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file) ))
+        (( l_inputStream = jr_keep(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file), l_inputStream) ))
         if (( (jexc != 0) )); then
             break
         fi

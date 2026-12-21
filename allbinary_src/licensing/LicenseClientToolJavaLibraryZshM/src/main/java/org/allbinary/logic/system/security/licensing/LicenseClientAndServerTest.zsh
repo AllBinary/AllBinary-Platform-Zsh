@@ -59,7 +59,7 @@ LicenseClientAndServerTest__init_1() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N69568 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_options))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_options))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_add_1__hS(LicenseClientAndServerTest__uget_vector(this), jr_aget(l_options, l_index)) ))
@@ -70,7 +70,7 @@ LicenseClientAndServerTest__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jr_alen(l_options) < 2))) )); then
+    if (( (jt(jb((jr_alen(l_options) < 2))) && (jexc == 0)) )); then
         (( l_file = File__new_1(jr_concat(PrintLicenseInitInfo__sget_PATH(), jr_str(jr_lit(jls_b9264004a460d3e7)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -83,7 +83,7 @@ LicenseClientAndServerTest__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        while (( jt(jm_ready_0(l_lineNumberReader)) )); do
+        while (( (jt(jm_ready_0(l_lineNumberReader)) && (jexc == 0)) )); do
             (( jm_add_1__hU(LicenseClientAndServerTest__uget_vector(this), jm_readLine_0(l_lineNumberReader)) ))
             if (( (jexc != 0) )); then
                 break
@@ -92,6 +92,8 @@ LicenseClientAndServerTest__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

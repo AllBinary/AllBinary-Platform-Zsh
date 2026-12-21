@@ -85,11 +85,13 @@ GameFrameRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jnot(jm_isRunning_0(l_allBinaryGameCanvas))) || jt(jm_isPaused_0(l_allBinaryGameCanvas))))) )); then
+        if (( (jt(jb((jt(jnot(jm_isRunning_0(l_allBinaryGameCanvas))) || jt(jm_isPaused_0(l_allBinaryGameCanvas))))) && (jexc == 0)) )); then
             (( jm_notifyDonePainting_0(l_allBinaryGameCanvas) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done

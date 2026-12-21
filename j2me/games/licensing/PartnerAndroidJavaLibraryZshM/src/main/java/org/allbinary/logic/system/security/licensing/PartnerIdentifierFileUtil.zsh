@@ -108,7 +108,7 @@ PartnerIdentifierFileUtil__m_get_0() {
             break
         fi
         if (( jt(jb((l_size > 0))) )); then
-            (( l_partnerString = jr_newString3(l_chars, 0, l_size) ))
+            (( l_partnerString = jr_keep(jr_newString3(l_chars, 0, l_size), l_partnerString) ))
             if (( (jexc != 0) )); then
                 break
             fi

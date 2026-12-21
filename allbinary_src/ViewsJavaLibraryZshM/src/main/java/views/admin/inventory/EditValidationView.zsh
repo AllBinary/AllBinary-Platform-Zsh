@@ -82,7 +82,9 @@ functions -M EditValidationView__m_getFormData_0 1 1
 EditValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_downloadable=0 l_downloadItemsEntity=0
-    if (( jt(jb((jt(jb((EditValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this))))))) )); then
+    if (( (jt(jb((jt(jb((EditValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this))))))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( EditValidationView__uset_itemInterface(this, jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this))) ))
@@ -131,17 +133,21 @@ EditValidationView__m_validationInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((EditValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this))))))) )); then
+    if (( (jt(jb((jt(jb((EditValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this))))))) && (jexc == 0)) )); then
         (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5a4fe8e98c6cc97f))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)) == 0))) )); then
+    if (( (jt(jb((jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)) == 0))) && (jexc == 0)) )); then
         (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_cec479ff5852a886))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return

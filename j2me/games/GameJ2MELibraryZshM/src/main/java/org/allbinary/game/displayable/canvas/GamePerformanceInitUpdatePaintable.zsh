@@ -121,6 +121,9 @@ GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics() {
     (( l_size2 = 0 ))
     (( l_size3 = 0 ))
     (( l_size = ji((jr_alen(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this)) - 2)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = l_size ))
     (( jfirst_N71240 = 1 ))
     while true; do
@@ -140,7 +143,13 @@ GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics() {
             break
         fi
         (( l_size2 = jr_alen(l_charArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_size3 = jr_alen(l_charArray2) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), l_index), 0) ))
         if (( (jexc != 0) )); then
             break

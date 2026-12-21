@@ -124,11 +124,13 @@ BaseChangedGameFeatureListener__m_setChanged_1__pZ() {
     local -i l_initialized=0
     (( l_initialized = p_initialized ))
     (( BaseChangedGameFeatureListener__uset_changed(this, l_initialized) ))
-    if (( jt(jnot(jm_isChanged_0(this))) )); then
+    if (( (jt(jnot(jm_isChanged_0(this))) && (jexc == 0)) )); then
         (( jm_clear_0(BaseChangedGameFeatureListener__uget_list(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

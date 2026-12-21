@@ -170,11 +170,13 @@ GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(l_list) > 0))) )); then
+    if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
         (( jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_appendItem_2__hOO__x0_ChoiceGroup(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup) ))
     if (( (jexc != 0) )); then

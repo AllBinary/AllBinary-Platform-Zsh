@@ -60,8 +60,10 @@ TenderType__m_isEqual_1__pO__xTenderType() {
     local -i this=${1/#$jMIN/$jMINX} p_tenderType=${2/#$jMIN/$jMINX}
     local -i l_tenderType=0
     (( l_tenderType = p_tenderType ))
-    if (( jt(jb((jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_tenderType)) == 0))) )); then
+    if (( (jt(jb((jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_tenderType)) == 0))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

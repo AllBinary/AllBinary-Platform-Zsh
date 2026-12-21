@@ -95,11 +95,13 @@ functions -M HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA 2 2
 HighScoresHelper2__m_selectHighScores_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_highScores=0 l_index=0
-    if (( jt(jb((jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)) == 0))) )); then
+    if (( (jt(jb((jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)) == 0))) && (jexc == 0)) )); then
         (( jm_setSelectedHighScores_1__hU(this, NullHighScoresSingletonFactory__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( jm_next_0(HighScoresHelper2__uget_circularIndexUtil(this)) ))
@@ -111,7 +113,7 @@ HighScoresHelper2__m_selectHighScores_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    while (( jt(jb((jt(jb((jm_getTotal_0(l_highScores) < 1))) && jt(jb((l_index < jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)))))))) )); do
+    while (( (jt(jb((jt(jb((jm_getTotal_0(l_highScores) < 1))) && jt(jb((l_index < jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)))))))) && (jexc == 0)) )); do
         (( l_highScores = jr_aget(HighScoresHelper2__uget_highScoresArrayP(this), jm_next_0(HighScoresHelper2__uget_circularIndexUtil(this))) ))
         if (( (jexc != 0) )); then
             break

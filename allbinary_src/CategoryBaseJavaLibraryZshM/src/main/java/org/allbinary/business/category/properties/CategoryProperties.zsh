@@ -174,28 +174,34 @@ CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((this != jm_getProperties_0(l_nextParentCategoryInterface)))) )); then
+    if (( (jt(jb((this != jm_getProperties_0(l_nextParentCategoryInterface)))) && (jexc == 0)) )); then
         (( l_depthIndex = 0 ))
         while (( jt(jb((l_nextParentCategoryInterface != 0))) )); do
-            if (( jt(jm_isRealRoot_0(jm_getProperties_0(l_nextParentCategoryInterface))) )); then
+            if (( (jt(jm_isRealRoot_0(jm_getProperties_0(l_nextParentCategoryInterface))) && (jexc == 0)) )); then
+                break
+            elif (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_isRoot_0(jm_getProperties_0(l_nextParentCategoryInterface))) )); then
+            if (( (jt(jm_isRoot_0(jm_getProperties_0(l_nextParentCategoryInterface))) && (jexc == 0)) )); then
                 (( jm_addAt_2__hIS(l_list, 0, jm_toString_0(jm_getPath_0(l_nextParentCategoryInterface))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jm_delete_2__hII(l_pathStringBuffer, 0, jm_length_0(l_pathStringBuffer)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_addAt_2__hIS(l_list, 0, jm_toString_0(jm_append_1__hU(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jm_getValue_0(jm_getProperties_0(l_nextParentCategoryInterface))))) ))
+                (( jm_addAt_2__hIS(l_list, 0, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jm_getValue_0(jm_getProperties_0(l_nextParentCategoryInterface))))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
-            if (( jt(jb((l_nextParentCategoryInterface == jm_getParent_0(jm_getHierarchy_0(l_nextParentCategoryInterface))))) )); then
+            if (( (jt(jb((l_nextParentCategoryInterface == jm_getParent_0(jm_getHierarchy_0(l_nextParentCategoryInterface))))) && (jexc == 0)) )); then
+                break
+            elif (( (jexc != 0) )); then
                 break
             fi
             (( l_nextParentCategoryInterface = jm_getParent_0(jm_getHierarchy_0(l_nextParentCategoryInterface)) ))
@@ -213,12 +219,14 @@ CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_delete_2__hII(l_pathStringBuffer, 0, jm_length_0(l_pathStringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jr_strOf(jm_getValue_0(this))) ))
+    (( jm_append_1__hS(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jm_getValue_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -236,7 +244,7 @@ CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_append_1(l_pathStringBuffer, jr_strOf(jm_get_1__hI(l_list, l_index))) ))
+        (( jm_append_1__hS(l_pathStringBuffer, jm_get_1__hI(l_list, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -248,11 +256,13 @@ CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(CategoryProperties__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_60dc505490f73d50)), jm_toString_0(l_pathStringBuffer)), this, jr_str(jr_lit(jls_04a3d78cfe089f9d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( AbPath__new_2(jm_toString_0(l_pathStringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) )); return
     (( 0 )); return
@@ -260,7 +270,7 @@ CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface() {
 functions -M CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface 2 2
 CategoryProperties__m_getFileName_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jr_concat(jr_concat(jr_strOf(jm_getValue_0(this)), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0())) )); return
+    (( jr_concat(jr_concat(jm_getValue_0(this), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0())) )); return
     (( 0 )); return
 }
 functions -M CategoryProperties__m_getFileName_0 1 1
@@ -285,8 +295,10 @@ CategoryProperties__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_returnBoolean=0
     (( l_returnBoolean = 0 ))
-    if (( jt(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), CategoryProperties__uget_category(this), 1, AbSqlData__sget_MAXSTRING())) )); then
+    if (( (jt(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), CategoryProperties__uget_category(this), 1, AbSqlData__sget_MAXSTRING())) && (jexc == 0)) )); then
         (( l_returnBoolean = 1 ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_returnBoolean )); return
     (( 0 )); return

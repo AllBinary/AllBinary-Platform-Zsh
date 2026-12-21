@@ -479,7 +479,7 @@ LazyImageRotationAnimation__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), RotationAnimation__m_toString_0(this)), jgetf_SPACE(l_commonSeps)), jm_getName_0(l_image)), jgetf_SPACE(l_commonSeps)), ji(jm_getWidth_0(l_image))), jgetf_SPACE(l_commonSeps)), jm_getHeight_0(l_image))) )); return
+    (( jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), RotationAnimation__m_toString_0(this)), jgetf_SPACE(l_commonSeps)), jm_getName_0(l_image)), jgetf_SPACE(l_commonSeps)), jm_getWidth_0(l_image)), jgetf_SPACE(l_commonSeps)), jm_getHeight_0(l_image))) )); return
     (( 0 )); return
 }
 functions -M LazyImageRotationAnimation__m_toString_0 1 1
@@ -561,6 +561,9 @@ ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
             break
         fi
         (( jsetf_animation(ActualRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(ActualRotationAnimation__uget_lazyImageRotationAnimation(this))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -594,6 +597,9 @@ ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int() {
             break
         fi
         (( jsetf_animation(ActualRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(ActualRotationAnimation__uget_lazyImageRotationAnimation(this))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

@@ -100,7 +100,7 @@ SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHeight_1__hU(this, ji((jgetf_STANDARD_BUTTON_SIZE(l_commonButtons) + jm_getHeight_0(l_font)))) ))
+    (( jm_setHeight_1__hI(this, ji((jgetf_STANDARD_BUTTON_SIZE(l_commonButtons) + jm_getHeight_0(l_font)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

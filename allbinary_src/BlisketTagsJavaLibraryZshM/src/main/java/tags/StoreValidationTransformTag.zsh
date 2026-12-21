@@ -70,15 +70,21 @@ StoreValidationTransformTag__m_setStoreName_1__pS() {
 functions -M StoreValidationTransformTag__m_setStoreName_1__pS 2 2
 StoreValidationTransformTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N69276=0 l_e=0
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(StoreValidationTransformTag__uget_logUtil(this), jr_str(jr_lit(jls_4992944a87aed862)), this, jgetf_DO_START_TAG(StoreValidationTransformTag__uget_tagStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        (( ValidationTransformTag__m_doStartTag_0(this) )); return
+        (( jret_N69276 = ValidationTransformTag__m_doStartTag_0(this) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N69276 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

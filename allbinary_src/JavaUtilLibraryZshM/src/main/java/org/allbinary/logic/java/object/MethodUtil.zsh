@@ -80,7 +80,7 @@ MethodUtil__s_viewAll_2__pOS() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N67170 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_method))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_method))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getReturnType_0(jr_aget(l_method, l_index)))) ))

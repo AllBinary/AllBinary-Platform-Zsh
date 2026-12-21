@@ -106,8 +106,10 @@ PrimitiveLongSingleton__m_getNumberFromChar_1__pC() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jb((jr_aget(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this), l_index) == l_numberAsChar))) )); then
+        if (( (jt(jb((jr_aget(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this), l_index) == l_numberAsChar))) && (jexc == 0)) )); then
             (( jr_aget(PrimitiveLongSingleton__uget_NUMBER_ARRAY(this), l_index) )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

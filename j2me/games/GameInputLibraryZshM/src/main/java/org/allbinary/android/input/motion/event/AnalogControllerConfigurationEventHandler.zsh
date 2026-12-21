@@ -80,11 +80,13 @@ AnalogControllerConfigurationEventHandler__m_addListener_1__pO__xAnalogControlle
     local -i this=${1/#$jMIN/$jMINX} p_analogControllerConfigurationEventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_analogControllerConfigurationEventListenerInterface=0
     (( l_analogControllerConfigurationEventListenerInterface = p_analogControllerConfigurationEventListenerInterface ))
-    if (( jt(jnot(jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -125,7 +127,7 @@ AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObj
     (( jfirst_N67668 = 1 ))
     while true; do
         (( jfirst_N67668 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         while true; do

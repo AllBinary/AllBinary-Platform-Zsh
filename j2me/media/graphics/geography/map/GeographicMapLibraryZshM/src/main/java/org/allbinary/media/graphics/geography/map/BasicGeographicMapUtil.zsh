@@ -186,6 +186,9 @@ BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicM
     (( l_startIndex = p_startIndex ))
     (( l_geographicMapInterface = 0 ))
     (( l_size = jr_alen(l_geographicMapInterfaceArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_count = 0 ))
     (( l_index = ji((l_size + l_startIndex)) ))
     (( jfirst_N70989 = 1 ))
@@ -218,6 +221,9 @@ BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int() {
     (( l_dy = p_dy ))
     (( l_geographicMapInterface = 0 ))
     (( l_size = jr_alen(l_geographicMapInterfaceArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = l_size ))
     (( jfirst_N71357 = 1 ))
     while true; do
@@ -248,6 +254,9 @@ BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int() {
     (( l_y = p_y ))
     (( l_geographicMapInterface = 0 ))
     (( l_size = jr_alen(l_geographicMapInterfaceArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = l_size ))
     (( jfirst_N71678 = 1 ))
     while true; do

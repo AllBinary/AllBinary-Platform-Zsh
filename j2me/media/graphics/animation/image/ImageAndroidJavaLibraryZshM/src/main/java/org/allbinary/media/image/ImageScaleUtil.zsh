@@ -126,7 +126,13 @@ ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float
     (( l_cached = p_cached ))
     (( l_mutable = p_mutable ))
     (( l_scaleX = jd2f(jd((jf(l_scaleNominatorX) / jf(l_scaleDenominatorX)))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_scaleY = jd2f(jd((jf(l_scaleNominatorY) / jf(l_scaleDenominatorY)))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_createImage_5__hOODDZ__xImageCache_Image_float_float_boolean(this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached) )); return
     (( 0 )); return
 }
@@ -228,7 +234,7 @@ ImageScaleUtil__m_getScaledImage_7__pOODDIIZ__xImageCache_Image_float_float_int_
             (( 0 )); return
         fi
     fi
-    if (( jt(jm_isMutable_0(l_image)) )); then
+    if (( (jt(jm_isMutable_0(l_image)) && (jexc == 0)) )); then
         (( l_matrix = Matrix__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -242,6 +248,8 @@ ImageScaleUtil__m_getScaledImage_7__pOODDIIZ__xImageCache_Image_float_float_int_
             (( 0 )); return
         fi
         (( l_image )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_dea9fd9f3fc99b3a)))) ))
         if (( (jexc != 0) )); then

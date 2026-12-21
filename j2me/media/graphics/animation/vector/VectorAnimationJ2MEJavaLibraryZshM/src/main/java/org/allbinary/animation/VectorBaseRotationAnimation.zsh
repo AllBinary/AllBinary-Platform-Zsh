@@ -150,21 +150,24 @@ VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
             break
         fi
         (( l_size = jr_alen(l_currentPointsFrame) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_index = ji((l_size - 2)) ))
-        while (( jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0))) )); do
-            (( l_nextPoint = jr_aget(l_currentPointsFrame, l_index) ))
+        while (( jt(jb(((l_index = jr_keep(ji((l_index - 1)), l_index)) >= 0))) )); do
+            (( l_nextPoint = jr_keep(jr_aget(l_currentPointsFrame, l_index), l_nextPoint) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_point = jr_aget(l_currentPointsFrame, ji((l_index + 1))) ))
+            (( l_point = jr_keep(jr_aget(l_currentPointsFrame, ji((l_index + 1))), l_point) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_nextPointX = jr_aget(l_nextPoint, 0) ))
+            (( l_nextPointX = jr_keep(jr_aget(l_nextPoint, 0), l_nextPointX) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_nextPointY = jr_aget(l_nextPoint, 1) ))
+            (( l_nextPointY = jr_keep(jr_aget(l_nextPoint, 1), l_nextPointY) ))
             if (( (jexc != 0) )); then
                 break
             fi

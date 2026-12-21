@@ -135,7 +135,7 @@ GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_value = jm_getAt_1__hU(l_smallIntegerSingletonFactory, ji((jm_getValue_0(l_gauge) + jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))))) ))
+    (( l_value = jm_getAt_1__hI(l_smallIntegerSingletonFactory, ji((jm_getValue_0(l_gauge) + jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -238,7 +238,7 @@ GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfigurat
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_gameConfiguration == jgetf_CHALLENGE_LEVEL(l_gameConfigurationCentral)))) )); then
+    if (( (jt(jb((l_gameConfiguration == jgetf_CHALLENGE_LEVEL(l_gameConfigurationCentral)))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(GameConfigurationUtil__uget_logUtil(this), jgetf_START(GameConfigurationUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f7afe02c9cabdc91))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -287,32 +287,42 @@ GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfigurat
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jb((l_nextGameConfiguration == jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral)))) )); then
+                if (( (jt(jb((l_nextGameConfiguration == jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral)))) && (jexc == 0)) )); then
                     (( jm_setValue_1__hI(l_gauge, ji((jm_intValue_0(jm_getValue_0(jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral))) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                elif (( jt(jb((l_nextGameConfiguration == jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral)))) )); then
+                elif (( (jexc != 0) )); then
+                    break
+                elif (( (jt(jb((l_nextGameConfiguration == jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral)))) && (jexc == 0)) )); then
                     (( jm_setValue_1__hI(l_gauge, ji((jm_intValue_0(jm_getValue_0(jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral))) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                elif (( jt(jb((l_nextGameConfiguration == jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral)))) )); then
+                elif (( (jexc != 0) )); then
+                    break
+                elif (( (jt(jb((l_nextGameConfiguration == jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral)))) && (jexc == 0)) )); then
                     (( jm_setValue_1__hI(l_gauge, ji((jm_intValue_0(jm_getValue_0(jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral))) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                elif (( jt(jb((l_nextGameConfiguration == jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral)))) )); then
+                elif (( (jexc != 0) )); then
+                    break
+                elif (( (jt(jb((l_nextGameConfiguration == jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral)))) && (jexc == 0)) )); then
                     (( jm_setValue_1__hI(l_gauge, ji((jm_intValue_0(jm_getValue_0(jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral))) - jm_intValue_0(jm_getMinValue_0(l_gameConfiguration))))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             fi
         done
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

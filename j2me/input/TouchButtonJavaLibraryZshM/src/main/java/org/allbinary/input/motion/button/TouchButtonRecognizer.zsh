@@ -62,11 +62,13 @@ TouchButtonRecognizer__init_0() {
         (( 0 )); return
     fi
     (( TouchButtonRecognizer__initFields(this) ))
-    if (( jt(jm_isMultiTouch_0(TouchScreenFactory__s_getInstance_0())) )); then
+    if (( (jt(jm_isMultiTouch_0(TouchScreenFactory__s_getInstance_0())) && (jexc == 0)) )); then
         (( TouchButtonRecognizer__uset_releaseHelper(this, MultitouchReleaseHelper__new_1(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( TouchButtonRecognizer__uset_releaseHelper(this, ReleaseHelper__new_1(this)) ))
         if (( (jexc != 0) )); then
@@ -122,7 +124,7 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII() {
     (( l_y = p_y ))
     (( l_deviceId = p_deviceId ))
     (( l_touchButtonInput = TouchButtonRecognizer__uget_lastPressedTouchButtonInput(this) ))
-    if (( jt(jm_contains_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput)) )); then
+    if (( (jt(jm_contains_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput)) && (jexc == 0)) )); then
         (( TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this, jgetf_NONE(BasicTouchInputFactory__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -132,6 +134,8 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII() {
             (( 0 )); return
         fi
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_list = jm_getList_0(TouchButtonFactory__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
@@ -147,7 +151,7 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII() {
                 (( l_index = ji((l_index - 1)) ))
             fi
             (( jfirst_N70825 = 0 ))
-            if (( (!jt(jb((l_index >= 0)))) )); then
+            if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
             (( l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index) ))
@@ -162,7 +166,7 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_isInside_6__hIIIIII(TouchButtonRecognizer__uget_rectangleCollisionUtil(this), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y)) )); then
+            if (( (jt(jm_isInside_6__hIIIIII(TouchButtonRecognizer__uget_rectangleCollisionUtil(this), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y)) && (jexc == 0)) )); then
                 (( l_touchButtonInput = jm_getTouchButtonInput_0(l_touchButton) ))
                 if (( (jexc != 0) )); then
                     break
@@ -172,6 +176,8 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII() {
                     break
                 fi
                 (( 1 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -204,7 +210,7 @@ TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N71623 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index) ))
@@ -219,12 +225,12 @@ TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isInside_6__hIIIIII(TouchButtonRecognizer__uget_rectangleCollisionUtil(this), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y)) )); then
+        if (( (jt(jm_isInside_6__hIIIIII(TouchButtonRecognizer__uget_rectangleCollisionUtil(this), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y)) && (jexc == 0)) )); then
             (( l_touchButtonInput = jm_getTouchButtonInput_0(l_touchButton) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jnot(jm_contains_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput))) )); then
+            if (( (jt(jnot(jm_contains_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this), l_touchButtonInput))) && (jexc == 0)) )); then
                 (( jm_release_2__hOI__xTouchButtonInput_int(TouchButtonRecognizer__uget_releaseHelper(this), l_touchButtonInput, l_deviceId) ))
                 if (( (jexc != 0) )); then
                     break
@@ -246,8 +252,12 @@ TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

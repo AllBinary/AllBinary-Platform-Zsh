@@ -80,7 +80,7 @@ GraphicsAnalysisUtil__s_getNominator_4__pOOOO() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N67176 = 0 ))
-        if (( (!jt(jb((l_index > jm_intValue_0(l_min_x))))) )); then
+        if (( ((!jt(jb((l_index > jm_intValue_0(l_min_x))))) || (jexc != 0)) )); then
             break
         fi
         (( l_colorInteger = Integer__s_valueOf_1__hU(jm_getRGB_2__hII(l_bufferedImage, l_index, jm_intValue_0(l_y))) ))
@@ -99,8 +99,10 @@ GraphicsAnalysisUtil__s_getNominator_4__pOOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) < GraphicsAnalysisUtil__sget_MAX()))) && jt(jb((jm_getGreen_0(l_color) < GraphicsAnalysisUtil__sget_MAX())))))) && jt(jb((jm_getBlue_0(l_color) < GraphicsAnalysisUtil__sget_MAX())))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) < GraphicsAnalysisUtil__sget_MAX()))) && jt(jb((jm_getGreen_0(l_color) < GraphicsAnalysisUtil__sget_MAX())))))) && jt(jb((jm_getBlue_0(l_color) < GraphicsAnalysisUtil__sget_MAX())))))) && (jexc == 0)) )); then
             :
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jl2d(ji((l_index - jm_intValue_0(l_min_x)))) )); return
         fi

@@ -107,11 +107,13 @@ BasicGroupFactory__new_0() {
 functions -M BasicGroupFactory__new_0 0 0
 BasicGroupFactory__s_getInstance_0() {
     (( BasicGroupFactory__clinit() ))
-    if (( jt(jb((BasicGroupFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((BasicGroupFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( BasicGroupFactory__sset_instance(BasicGroupFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( BasicGroupFactory__sget_instance() )); return
     (( 0 )); return

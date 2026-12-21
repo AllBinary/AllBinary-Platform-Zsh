@@ -102,13 +102,17 @@ ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper() {
     (( l_name = p_name ))
     (( l_timeDelayHelper = p_timeDelayHelper ))
     (( l_playnImage = l_image ))
-    if (( jt(jb((jt(jnot(jm_isReady_0(jm_getImage_0(l_playnImage)))) && jt(jb((jladd(jm_width_0(jm_getImage_0(l_playnImage)), jm_height_0(jm_getImage_0(l_playnImage))) == 0)))))) )); then
-        if (( jt(jm_isTime_0(l_timeDelayHelper)) )); then
+    if (( (jt(jb((jt(jnot(jm_isReady_0(jm_getImage_0(l_playnImage)))) && jt(jb((jladd(jm_width_0(jm_getImage_0(l_playnImage)), jm_height_0(jm_getImage_0(l_playnImage))) == 0)))))) && (jexc == 0)) )); then
+        if (( (jt(jm_isTime_0(l_timeDelayHelper)) && (jexc == 0)) )); then
             (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_01e42fd499d2d745)), l_name))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return
@@ -122,12 +126,14 @@ ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper() {
     (( l_name = p_name ))
     (( l_timeDelayHelper = p_timeDelayHelper ))
     (( l_playnImage = l_image ))
-    while (( jt(jb((jt(jnot(jm_isReady_0(jm_getImage_0(l_playnImage)))) && jt(jb((jladd(jm_width_0(jm_getImage_0(l_playnImage)), jm_height_0(jm_getImage_0(l_playnImage))) == 0)))))) )); do
-        if (( jt(jm_isTime_0(l_timeDelayHelper)) )); then
+    while (( (jt(jb((jt(jnot(jm_isReady_0(jm_getImage_0(l_playnImage)))) && jt(jb((jladd(jm_width_0(jm_getImage_0(l_playnImage)), jm_height_0(jm_getImage_0(l_playnImage))) == 0)))))) && (jexc == 0)) )); do
+        if (( (jt(jm_isTime_0(l_timeDelayHelper)) && (jexc == 0)) )); then
             (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_aa0d66a9c9ecbb82)), l_name))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -138,7 +144,7 @@ ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper() {
 functions -M ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper 4 4
 ImageCompleteUtil__m_waitForAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N72961=0
+    local -i l_hashtable=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N73002=0
     (( jm_setStartTime_0(ImageCompleteUtil__uget_allTimeDelayHelper(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -152,21 +158,24 @@ ImageCompleteUtil__m_waitForAll_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_objectArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_16f0c58fe8ab41fb)), jr_strOfLong(l_size)), this, jr_str(jr_lit(jls_236217299fed2b11))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72961 = 1 ))
+    (( jfirst_N73002 = 1 ))
     while true; do
-        if (( (!jfirst_N72961) )); then
+        if (( (!jfirst_N73002) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72961 = 0 ))
+        (( jfirst_N73002 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_waitForATime_3__hOOO__xImage_String_0(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageCompleteUtil__uget_allTimeDelayHelper(this)) ))
+        (( jm_waitForATime_3__hOSO__xImage_String_0(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageCompleteUtil__uget_allTimeDelayHelper(this)) ))
         if (( (jexc != 0) )); then
             break
         fi

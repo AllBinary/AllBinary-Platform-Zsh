@@ -75,7 +75,7 @@ HtmlLengthInput__m_setMaxLength_1__pO__xInteger() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_length(this)) ))
+    (( HtmlLengthInput__u_addAttribute_2__hSS(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_length(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -90,7 +90,7 @@ HtmlLengthInput__m_setSize_1__pO__xInteger() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( HtmlLengthInput__u_addAttribute_2__hSO__xString_0(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_size(this)) ))
+    (( HtmlLengthInput__u_addAttribute_2__hSS(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_size(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

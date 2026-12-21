@@ -83,20 +83,26 @@ Password__m_isValid_0() {
     fi
     while true; do
         (( l_valid = 1 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(Password__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4c3d8966df4da13e)), Password__uget_password(this)), this, jgetf_IS_VALID(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), Password__uget_password(this), 6, UserData__sget_MAXLEN()))) )); then
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), Password__uget_password(this), 6, UserData__sget_MAXLEN()))) && (jexc == 0)) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(Password__uget_logUtil(this), jr_str(jr_lit(jls_d3d33686c22fdf51)), this, jgetf_IS_VALID(l_commonStrings)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_valid )); return
         break
@@ -104,11 +110,13 @@ Password__m_isValid_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSSSU__xString_String_String_0(Password__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), jr_str(jr_lit(jls_58173b78b1661c0d)), jgetf_IS_VALID(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -121,8 +129,10 @@ functions -M Password__m_isValid_0 1 1
 Password__m_getValidationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringUtil=0
-    if (( jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), Password__uget_password(this), 6, UserData__sget_MAXLEN()))) )); then
+    if (( (jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), Password__uget_password(this), 6, UserData__sget_MAXLEN()))) && (jexc == 0)) )); then
         (( jr_str(jr_lit(jls_30c2de80c23aae49)) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_stringUtil = StringUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -156,7 +166,7 @@ Password__m_toVector_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hU(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), Password__uget_password(this))) ))
+    (( jm_add_1__hS(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), Password__uget_password(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -188,7 +198,7 @@ Password__m_toHashMap_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU__xString_0(l_values, UserData__sget_PASSWORD(), jm_encrypt_1__hS(SuperCrypt__new_1(l_random), Password__uget_password(this))) ))
+    (( jm_put_2__hSS(l_values, UserData__sget_PASSWORD(), jm_encrypt_1__hS(SuperCrypt__new_1(l_random), Password__uget_password(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

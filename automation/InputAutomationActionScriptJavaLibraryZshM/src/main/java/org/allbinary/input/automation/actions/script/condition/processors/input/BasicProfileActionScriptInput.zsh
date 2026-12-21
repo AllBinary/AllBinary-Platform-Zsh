@@ -124,7 +124,7 @@ BasicProfileActionScriptInput__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setInputRobotInterface_1__hU(this, jm_get_1__hO__xString(l_inputRobotFactory, jm_next_0(l_iterator))) ))
+    (( jm_setInputRobotInterface_1__hU(this, jm_get_1__hS(l_inputRobotFactory, jm_next_0(l_iterator))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -225,11 +225,13 @@ BasicProfileActionScriptInput__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getInputRobotInterface_0(this) != 0))) )); then
+    if (( (jt(jb((jm_getInputRobotInterface_0(this) != 0))) && (jexc == 0)) )); then
         (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getInputRobotInterface_0(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_append_1__hS(l_stringBuffer, jgetf_NULL_STRING(StringUtil__s_getInstance_0())) ))
         if (( (jexc != 0) )); then

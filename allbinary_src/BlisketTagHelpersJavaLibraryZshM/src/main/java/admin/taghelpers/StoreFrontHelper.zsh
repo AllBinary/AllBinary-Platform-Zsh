@@ -68,7 +68,13 @@ StoreFrontHelper__init_2() {
             (( 0 )); return
         fi
         (( StoreFrontHelper__uset_currentLocation(this, jgetf_EMPTY_STRING(l_stringUtil)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( StoreFrontHelper__uset_currentHomeLocation(this, jgetf_EMPTY_STRING(l_stringUtil)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     fi
     (( 0 )); return
 }

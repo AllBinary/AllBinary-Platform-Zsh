@@ -57,11 +57,13 @@ ProfileActionScriptOutputFactory__s_getInstance_1__pO() {
     (( ProfileActionScriptOutputFactory__clinit() ))
     (( l_node = p_node ))
     (( l_profileActionScriptOutputInterface = 0 ))
-    if (( jt(jb((DomSearchHelper__s_getNodeNoThrow_2__hSU__xString_0(ImageActionScriptOutputData__sget_NAME(), jm_getChildNodes_0(l_node)) != 0))) )); then
+    if (( (jt(jb((DomSearchHelper__s_getNodeNoThrow_2__hSU__xString_0(ImageActionScriptOutputData__sget_NAME(), jm_getChildNodes_0(l_node)) != 0))) && (jexc == 0)) )); then
         (( l_profileActionScriptOutputInterface = ImageActionScriptOutput__new_1(l_node) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_54b6d0e063c309e5)))) ))
         if (( (jexc != 0) )); then

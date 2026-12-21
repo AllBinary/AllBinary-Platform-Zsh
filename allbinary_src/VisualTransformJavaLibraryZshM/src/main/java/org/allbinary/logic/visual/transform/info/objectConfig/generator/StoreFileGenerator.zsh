@@ -81,7 +81,7 @@ StoreFileGenerator__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_fileName)) )); then
+    if (( (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_fileName)) && (jexc == 0)) )); then
         (( l_transformInfoHttpStoreInterface = l_transformInfoInterface ))
         (( l_fileName = jm_substring_1__hI(jm_getName_0(l_transformInfoInterface), ji((jm_length_0(jm_getStoreName_0(l_transformInfoHttpStoreInterface)) + 1))) ))
         if (( (jexc != 0) )); then
@@ -111,29 +111,37 @@ StoreFileGenerator__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_fileName)) )); then
+    if (( (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_fileName)) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_5f8a6c4023bcb649)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_tempOutput = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_NAME(InputOutputTypeData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_tempOutput)) )); then
+    if (( (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_tempOutput)) && (jexc == 0)) )); then
         (( l_tempOutput = jgetf_DEFAULT(InputOutputTypeData__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( StoreFileGenerator__uset_output(this, l_tempOutput) ))
-    if (( jt(jm_isEmpty_1__hS(l_stringValidationUtil, StoreFileGenerator__uget_output(this))) )); then
+    if (( (jt(jm_isEmpty_1__hS(l_stringValidationUtil, StoreFileGenerator__uget_output(this))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_b87c463126cf4b68)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -160,11 +168,13 @@ StoreFileGenerator__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(StoreFileGenerator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f7140518dbd0003e)), jm_toString_0(StoreFileGenerator__uget_fileAbPath(this))), this, jgetf_CONSTRUCTOR(StoreFileGenerator__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -185,19 +195,23 @@ StoreFileGenerator__m_process_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0 l_inputStream=0
     (( l_input = p_input ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(StoreFileGenerator__uget_logUtil(this), jr_str(jr_lit(jls_185f3de5ca119b56)), this, jgetf_PROCESS(StoreFileGenerator__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jnot(jm_exists_0(StoreFileGenerator__uget_file(this)))) )); then
+    if (( (jt(jnot(jm_exists_0(StoreFileGenerator__uget_file(this)))) && (jexc == 0)) )); then
         (( jm_createNewFile_0(StoreFileGenerator__uget_file(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jm_exists_0(StoreFileGenerator__uget_file(this))) )); then
+    if (( (jt(jm_exists_0(StoreFileGenerator__uget_file(this))) && (jexc == 0)) )); then
         (( l_inputStream = ByteArrayInputStream__new_1(jm_getBytes_0(l_input)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -206,17 +220,21 @@ StoreFileGenerator__m_process_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_8f8868afe9be5bd2)), jm_toString_0(StoreFileGenerator__uget_fileAbPath(this))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(StoreFileGenerator__uget_logUtil(this), jr_str(jr_lit(jls_365437b01a78df41)), this, jgetf_PROCESS(StoreFileGenerator__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return
     (( 0 )); return

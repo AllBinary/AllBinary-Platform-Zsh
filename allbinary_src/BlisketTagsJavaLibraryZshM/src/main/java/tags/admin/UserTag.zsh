@@ -66,10 +66,10 @@ UserTag__m_setRole_1__pS() {
 functions -M UserTag__m_setRole_1__pS 2 2
 UserTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N69254=0 l_e=0
     while true; do
-        if (( jt(jb((jm_getCommand_0(this) != 0))) )); then
-            if (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0))) )); then
+        if (( (jt(jb((jm_getCommand_0(this) != 0))) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0))) && (jexc == 0)) )); then
                 (( jm_setName_1__hS(this, jr_str(jr_lit(jls_26392aa599546210))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -78,7 +78,9 @@ UserTag__m_doStartTag_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(UserTag__uget_commonStrings(this))) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT_INTO(SqlStrings__s_getInstance_0())) == 0)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(UserTag__uget_commonStrings(this))) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT_INTO(SqlStrings__s_getInstance_0())) == 0)))))) && (jexc == 0)) )); then
                 (( jm_setName_1__hS(this, jr_str(jr_lit(jls_d0cbe6e0ff575797))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -87,7 +89,9 @@ UserTag__m_doStartTag_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0))) && (jexc == 0)) )); then
                 (( jm_setName_1__hS(this, jr_str(jr_lit(jls_d77e58c08d421c49))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -96,7 +100,9 @@ UserTag__m_doStartTag_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0))) && (jexc == 0)) )); then
                 (( jm_setName_1__hS(this, jr_str(jr_lit(jls_d77e58c08d421c49))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -105,7 +111,9 @@ UserTag__m_doStartTag_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(UserTag__uget_commonStrings(this))) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(SqlStrings__s_getInstance_0())) == 0)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(UserTag__uget_commonStrings(this))) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(SqlStrings__s_getInstance_0())) == 0)))))) && (jexc == 0)) )); then
                 (( jm_setName_1__hS(this, jr_str(jr_lit(jls_bd845714bc710243))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -114,7 +122,9 @@ UserTag__m_doStartTag_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(UserTag__uget_commonStrings(this))) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(UserTag__uget_commonStrings(this))) == 0))) && (jexc == 0)) )); then
                 (( jm_setName_1__hS(this, jr_str(jr_lit(jls_96127c0311b6430d))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -123,33 +133,49 @@ UserTag__m_doStartTag_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) == 0))) && (jexc == 0)) )); then
                 (( jthrow(Exception__new_1(jr_str(jr_lit(jls_1c8819a2be65933c)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) == 0))) && (jexc == 0)) )); then
                 (( jthrow(Exception__new_1(jr_str(jr_lit(jls_1c8819a2be65933c)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(UserTag__uget_commonStrings(this))) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(UserTag__uget_commonStrings(this))) == 0))) && (jexc == 0)) )); then
                 (( jthrow(Exception__new_1(jr_str(jr_lit(jls_1c8819a2be65933c)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(UserTag__uget_commonStrings(this))) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(UserTag__uget_commonStrings(this))) == 0))) && (jexc == 0)) )); then
                 (( jthrow(Exception__new_1(jr_str(jr_lit(jls_1c8819a2be65933c)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
-                (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_2a429857243b2311)), jr_strOf(jm_getCommand_0(this))))) ))
+                (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_2a429857243b2311)), jm_getCommand_0(this)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
-            (( StoreValidationTransformTag__m_doStartTag_0(this) )); return
+            (( jret_N69254 = StoreValidationTransformTag__m_doStartTag_0(this) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N69254 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_f4a326b5ac1faccd)))) ))
         if (( (jexc != 0) )); then

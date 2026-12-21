@@ -115,11 +115,13 @@ InputAutomationServiceConsumer__m_process_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_visit_1__hO__xOSGIServiceInterface(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this), l_osgiServiceInterface))) )); then
+        if (( (jt(jnot(jm_visit_1__hO__xOSGIServiceInterface(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this), l_osgiServiceInterface))) && (jexc == 0)) )); then
             (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_b5ddcdf170d00a98)), jr_strOf(l_osgiServiceInterface)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -130,7 +132,7 @@ InputAutomationServiceConsumer__m_process_0() {
 functions -M InputAutomationServiceConsumer__m_process_0 1 1
 InputAutomationServiceConsumer__m_getServiceReferences_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_getServiceReferences_2__hON(jm_getBundleContext_0(this), jm_getRegistryName_0(this), 0) )); return
+    (( jm_getServiceReferences_2__hSN(jm_getBundleContext_0(this), jm_getRegistryName_0(this), 0) )); return
     (( 0 )); return
 }
 functions -M InputAutomationServiceConsumer__m_getServiceReferences_0 1 1

@@ -189,16 +189,20 @@ BasicHighScoresFactory_1__m_run_0() {
             break
         fi
         (( l_gameInfo2 = BasicHighScoresFactory_1__uget_c_gameInfo(this) ))
-        if (( jt(jb((jt(jb((l_gameType == jgetf_SINGLE_PLAYER(l_gameTypeFactory)))) || jt(jb((l_gameType == jgetf_BOT(l_gameTypeFactory))))))) )); then
-            (( l_gameInfo2 = jgetf_SINGLE_PLAYER_SERVER(BasicHighScoresGameInfoFactory__s_getInstance_0()) ))
+        if (( (jt(jb((jt(jb((l_gameType == jgetf_SINGLE_PLAYER(l_gameTypeFactory)))) || jt(jb((l_gameType == jgetf_BOT(l_gameTypeFactory))))))) && (jexc == 0)) )); then
+            (( l_gameInfo2 = jr_keep(jgetf_SINGLE_PLAYER_SERVER(BasicHighScoresGameInfoFactory__s_getInstance_0()), l_gameInfo2) ))
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((l_gameType == jgetf_MULTI_PLAYER(l_gameTypeFactory)))) )); then
-            (( l_gameInfo2 = jgetf_MULTI_PLAYER_SERVER(BasicHighScoresGameInfoFactory__s_getInstance_0()) ))
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((l_gameType == jgetf_MULTI_PLAYER(l_gameTypeFactory)))) && (jexc == 0)) )); then
+            (( l_gameInfo2 = jr_keep(jgetf_MULTI_PLAYER_SERVER(BasicHighScoresGameInfoFactory__s_getInstance_0()), l_gameInfo2) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jr_aset(BasicHighScoresFactory_1__uget_highScoresArray(this), 1, RemoteHighScores__s_getInstancePreload_7__hOOOSSUZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_0_boolean(BasicHighScoresFactory_1__uget_abeClientInformation(this), BasicHighScoresFactory_1__uget_softwareInformation(this), l_gameInfo2, BasicHighScoresFactory_1__uget_WORLD_TOP_SCORES(this), BasicHighScoresFactory_1__uget_SCORES(this), jgetf_FALSE(BooleanFactory__s_getInstance_0()), BasicHighScoresFactory_1__uget_c_preload(this))) ))
         if (( (jexc != 0) )); then

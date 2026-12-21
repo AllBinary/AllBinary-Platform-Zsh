@@ -44,7 +44,7 @@ CapitalEventHandlerFactory__clinit() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N68855 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jr_aset(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index, CapitalEventHandler__new_0()) ))
@@ -106,7 +106,7 @@ CapitalEventHandlerFactory__s_removeAll_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N69154 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_removeAllListeners_0(jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index)) ))

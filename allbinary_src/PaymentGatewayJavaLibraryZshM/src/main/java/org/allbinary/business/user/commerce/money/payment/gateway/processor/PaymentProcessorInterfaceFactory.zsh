@@ -78,7 +78,7 @@ PaymentProcessorInterfaceFactory__new_0() {
 functions -M PaymentProcessorInterfaceFactory__new_0 0 0
 PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX}
-    local -i l_transformInfoInterface=0 l_paymentTransactionInterface=0 l_gatewayName=0 l_paymentType=0 l_paymentProcessorInterfaceFactoryInterface=0 l_e=0 l_commonStrings=0
+    local -i l_transformInfoInterface=0 l_paymentTransactionInterface=0 l_gatewayName=0 l_paymentType=0 l_paymentProcessorInterfaceFactoryInterface=0 jret_N71060=0 l_e=0 l_commonStrings=0
     (( l_transformInfoInterface = p_transformInfoInterface ))
     while true; do
         (( l_paymentTransactionInterface = jm_getInstance_1__hO__xTransformInfoInterface(PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface) ))
@@ -89,7 +89,7 @@ PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface()
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_gatewayName))) )); then
+        if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_gatewayName))) && (jexc == 0)) )); then
             (( l_paymentType = jm_get_1__hS(PaymentTypeUtil__s_getInstance_0(), l_gatewayName) ))
             if (( (jexc != 0) )); then
                 break
@@ -98,7 +98,13 @@ PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface()
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface) )); return
+            (( jret_N71060 = jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N71060 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_dd075ff39573b8bb)))) ))
         if (( (jexc != 0) )); then
@@ -109,7 +115,7 @@ PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface()
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -118,6 +124,8 @@ PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface()
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

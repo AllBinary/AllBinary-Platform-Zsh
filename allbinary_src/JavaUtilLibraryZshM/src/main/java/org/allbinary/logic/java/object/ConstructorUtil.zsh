@@ -80,10 +80,10 @@ ConstructorUtil__s_viewAll_2__pOS() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N66843 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_constructor))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_constructor))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_append_1__hU(l_stringBuffer, ConstructorUtil__s_view_2__hOS__x0_String(jr_aget(l_constructor, l_index), l_lineBreak)) ))
+        (( jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS__x0_String(jr_aget(l_constructor, l_index), l_lineBreak)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -125,7 +125,7 @@ ConstructorUtil__s_view_2__pOS() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N67322 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_classes))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_classes))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))

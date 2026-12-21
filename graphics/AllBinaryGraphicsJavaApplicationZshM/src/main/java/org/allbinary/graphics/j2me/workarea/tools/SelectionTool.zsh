@@ -219,6 +219,9 @@ SelectionTool__m_makeSelection_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_graphicItemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N78300 = 1 ))
     while true; do
@@ -233,8 +236,8 @@ SelectionTool__m_makeSelection_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0()))) )); then
-            if (( jt(RectangleCollisionPointUtil__s_allPointsInsideCell_7__hIIIIUII__xint_int_int_int_0_int_int(l_xRect, l_yRect, l_xRect2, l_yRect2, jm_getPoints_0(jm_getPointsInterface_0(l_item)), jm_getXPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)), jm_getYPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)))) )); then
+        if (( (jt(jb((jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0()))) && (jexc == 0)) )); then
+            if (( (jt(RectangleCollisionPointUtil__s_allPointsInsideCell_7__hIIIIUII__xint_int_int_int_0_int_int(l_xRect, l_yRect, l_xRect2, l_yRect2, jm_getPoints_0(jm_getPointsInterface_0(l_item)), jm_getXPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)), jm_getYPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)))) && (jexc == 0)) )); then
                 (( jm_setColor_1__hU(l_item, Color__sget_YELLOW()) ))
                 if (( (jexc != 0) )); then
                     break
@@ -243,6 +246,8 @@ SelectionTool__m_makeSelection_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             elif (( jt(jnot(SelectionTool__uget_controlIdDown(this))) )); then
                 (( jm_setColor_1__hU(l_item, Color__sget_WHITE()) ))
                 if (( (jexc != 0) )); then
@@ -253,6 +258,8 @@ SelectionTool__m_makeSelection_0() {
                     break
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -460,8 +467,10 @@ SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_keyEvent=${2/#$jMIN/$jMINX}
     local -i l_keyEvent=0
     (( l_keyEvent = p_keyEvent ))
-    if (( jt(jb((jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent)))) )); then
+    if (( (jt(jb((jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent)))) && (jexc == 0)) )); then
         (( SelectionTool__uset_controlIdDown(this, 1) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -470,8 +479,10 @@ SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_keyEvent=${2/#$jMIN/$jMINX}
     local -i l_keyEvent=0
     (( l_keyEvent = p_keyEvent ))
-    if (( jt(jb((jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent)))) )); then
+    if (( (jt(jb((jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent)))) && (jexc == 0)) )); then
         (( SelectionTool__uset_controlIdDown(this, 0) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

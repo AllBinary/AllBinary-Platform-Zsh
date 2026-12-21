@@ -142,11 +142,13 @@ LogUtil__m_put_4__pSOSO__xString_Any_String_Any() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jr_classNameOf(l_anyType) != 0))) )); then
+    if (( (jt(jb((jr_classNameOf(l_anyType) != 0))) && (jexc == 0)) )); then
         (( l_className = jr_newString1(jr_classNameOf(l_anyType)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_message = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception) ))
     if (( (jexc != 0) )); then

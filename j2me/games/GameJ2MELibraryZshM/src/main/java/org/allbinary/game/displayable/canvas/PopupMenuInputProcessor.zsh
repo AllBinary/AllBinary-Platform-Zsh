@@ -126,16 +126,18 @@ PopupMenuInputProcessor__m_processInputList_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index) ))
+            (( l_gameKeyEvent = jr_keep(jr_aget(jgetf_objectArray(l_list), l_index), l_gameKeyEvent) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_gameKeyEvent != 0))) )); then
-                (( l_key = jm_getKey_0(l_gameKeyEvent) ))
+                (( l_key = jr_keep(jm_getKey_0(l_gameKeyEvent), l_key) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jb((jm_processInput_1__hI(this, l_key) == 1))) )); then
+                if (( (jt(jb((jm_processInput_1__hI(this, l_key) == 1))) && (jexc == 0)) )); then
+                    break
+                elif (( (jexc != 0) )); then
                     break
                 fi
             fi
@@ -213,7 +215,7 @@ PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_motionGestureInput == jgetf_RELEASED(l_touchMotionGestureFactory)))) )); then
+    if (( (jt(jb((l_motionGestureInput == jgetf_RELEASED(l_touchMotionGestureFactory)))) && (jexc == 0)) )); then
         (( l_point = jm_getCurrentPoint_0(l_motionGestureEvent) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -222,8 +224,8 @@ PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isInside_6__hIIIIII(PopupMenuInputProcessor__uget_rectangleCollisionUtil(this), jm_getX_0(l_rectPoint), jm_getY_0(l_rectPoint), ji((jm_getMaxX_0(PopupMenuInputProcessor__uget_rectangle(this)) + 20)), jm_getMaxY_0(PopupMenuInputProcessor__uget_rectangle(this)), jm_getX_0(l_point), jm_getY_0(l_point))) )); then
-            if (( jt(jm_isTimeTNT_0(PopupMenuInputProcessor__uget_clickTimeHelper(this))) )); then
+        if (( (jt(jm_isInside_6__hIIIIII(PopupMenuInputProcessor__uget_rectangleCollisionUtil(this), jm_getX_0(l_rectPoint), jm_getY_0(l_rectPoint), ji((jm_getMaxX_0(PopupMenuInputProcessor__uget_rectangle(this)) + 20)), jm_getMaxY_0(PopupMenuInputProcessor__uget_rectangle(this)), jm_getX_0(l_point), jm_getY_0(l_point))) && (jexc == 0)) )); then
+            if (( (jt(jm_isTimeTNT_0(PopupMenuInputProcessor__uget_clickTimeHelper(this))) && (jexc == 0)) )); then
                 (( l_gameCanvas = jm_getCanvas_0(this) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
@@ -232,8 +234,14 @@ PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

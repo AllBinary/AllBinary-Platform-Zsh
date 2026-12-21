@@ -61,8 +61,10 @@ DemoGameMidlet__m_isContinue_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((l_hashtable != 0))) && jt(jb((jm_size_0(l_hashtable) > 0)))))) )); then
+    if (( (jt(jb((jt(jb((l_hashtable != 0))) && jt(jb((jm_size_0(l_hashtable) > 0)))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

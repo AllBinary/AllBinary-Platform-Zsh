@@ -163,7 +163,7 @@ AbBasicCrypt__m_encrypt_1__pA__xbyteA() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N67833 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_ivArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_ivArray))))) || (jexc != 0)) )); then
                 break
             fi
             (( jr_aset(l_result, l_index, jr_aget(l_ivArray, l_index)) ))
@@ -181,7 +181,7 @@ AbBasicCrypt__m_encrypt_1__pA__xbyteA() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N67968 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_encrypted))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_encrypted))))) || (jexc != 0)) )); then
                 break
             fi
             (( jr_aset(l_result, ji((l_index + jr_alen(l_ivArray))), jr_aget(l_encrypted, l_index)) ))
@@ -256,7 +256,7 @@ AbBasicCrypt__m_decrypt_1__pA__xbyteA() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N68642 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_array))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_array))))) || (jexc != 0)) )); then
                 break
             fi
             (( jr_aset(l_result, ji((l_index - jr_alen(l_ivArray))), jr_aget(l_array, l_index)) ))

@@ -101,7 +101,7 @@ AndroidNumberKeyToJ2MECanvasNumberKey__s_getKey_1__pI() {
     local -i l_key=0 l_value=0
     (( AndroidNumberKeyToJ2MECanvasNumberKey__clinit() ))
     (( l_key = p_key ))
-    if (( jt(jb((l_key < jr_alen(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap())))) )); then
+    if (( (jt(jb((l_key < jr_alen(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap())))) && (jexc == 0)) )); then
         (( l_value = jr_aget(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap(), l_key) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -109,6 +109,8 @@ AndroidNumberKeyToJ2MECanvasNumberKey__s_getKey_1__pI() {
         if (( jt(jb((l_value != 0))) )); then
             (( l_value )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_key )); return
     (( 0 )); return

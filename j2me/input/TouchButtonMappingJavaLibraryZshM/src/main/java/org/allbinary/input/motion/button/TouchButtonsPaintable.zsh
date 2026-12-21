@@ -85,7 +85,7 @@ TouchButtonsPaintable__m_paint_1__pO__xGraphics() {
     (( jfirst_N68982 = 1 ))
     while true; do
         (( jfirst_N68982 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index) ))
@@ -104,7 +104,7 @@ TouchButtonsPaintable__m_paint_1__pO__xGraphics() {
     (( jfirst_N69141 = 1 ))
     while true; do
         (( jfirst_N69141 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index) ))

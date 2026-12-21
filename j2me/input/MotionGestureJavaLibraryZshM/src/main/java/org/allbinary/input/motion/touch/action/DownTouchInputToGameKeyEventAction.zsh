@@ -46,11 +46,13 @@ DownTouchInputToGameKeyEventAction__initFields() {
 functions -M DownTouchInputToGameKeyEventAction__initFields 1 1
 DownTouchInputToGameKeyEventAction__s_getInstance_0() {
     (( DownTouchInputToGameKeyEventAction__clinit() ))
-    if (( jt(jb((DownTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((DownTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( DownTouchInputToGameKeyEventAction__sset_instance(DownTouchInputToGameKeyEventAction__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( DownTouchInputToGameKeyEventAction__sget_instance() )); return
     (( 0 )); return

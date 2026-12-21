@@ -44,11 +44,13 @@ OverrideObjectConfigRootContextView__init_1() {
         (( 0 )); return
     fi
     (( OverrideObjectConfigRootContextView__initFields(this) ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(OverrideObjectConfigRootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_d472e72e3dd8914b))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -67,13 +69,15 @@ OverrideObjectConfigRootContextView__new_1() {
 functions -M OverrideObjectConfigRootContextView__new_1 1 1
 OverrideObjectConfigRootContextView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_rootTransformInfoInterface=0 l_stringBuffer=0 l_nameStart=0 l_overrideObjectConfigDocument=0 l_transformFactory=0 l_rootComponentInterface=0 l_transformTemplateInterface=0 l_componentInterface=0 l_transformInfoObjectConfigInterface=0 l_e=0
+    local -i l_rootTransformInfoInterface=0 l_stringBuffer=0 l_nameStart=0 l_overrideObjectConfigDocument=0 l_transformFactory=0 l_rootComponentInterface=0 l_transformTemplateInterface=0 l_componentInterface=0 l_transformInfoObjectConfigInterface=0 jret_N73626=0 l_e=0
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(OverrideObjectConfigRootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(jm_getTransformInfoInterface_0(this))), this, jr_str(jr_lit(jls_6080306ba09febb0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_rootTransformInfoInterface = TransformInfoHttp__new_1(jm_getTransformInfoInterface_0(this)) ))
         if (( (jexc != 0) )); then
@@ -95,16 +99,20 @@ OverrideObjectConfigRootContextView__m_view_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_indexOf_1__hS(jm_getName_0(jm_getTransformInfoInterface_0(this)), GeneratorTransformInfoData__sget_NAME()) > 0))) )); then
+        if (( (jt(jb((jm_indexOf_1__hS(jm_getName_0(jm_getTransformInfoInterface_0(this)), GeneratorTransformInfoData__sget_NAME()) > 0))) && (jexc == 0)) )); then
             (( jm_setName_1__hS(l_rootTransformInfoInterface, jr_concat(l_nameStart, GeneratorTransformInfoData__sget_NAME())) ))
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((jm_indexOf_1__hS(jm_getName_0(jm_getTransformInfoInterface_0(this)), RootTransformInfoData__sget_NAME()) > 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_indexOf_1__hS(jm_getName_0(jm_getTransformInfoInterface_0(this)), RootTransformInfoData__sget_NAME()) > 0))) && (jexc == 0)) )); then
             (( jm_setName_1__hS(l_rootTransformInfoInterface, jr_concat(l_nameStart, RootTransformInfoData__sget_NAME())) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jthrow(Exception__new_1(jr_str(jr_lit(jls_09416d5e22d0e5bb)))) ))
             if (( (jexc != 0) )); then
@@ -115,11 +123,13 @@ OverrideObjectConfigRootContextView__m_view_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(OverrideObjectConfigRootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e91aac7c8607b101)), XmlDocumentHelper__s_toString_1__hO__xDocument(l_overrideObjectConfigDocument)), this, jr_str(jr_lit(jls_6080306ba09febb0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_transformFactory = TransformFactory__s_getInstance_0() ))
         if (( (jexc != 0) )); then
@@ -142,23 +152,31 @@ OverrideObjectConfigRootContextView__m_view_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(OverrideObjectConfigRootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_2292764543b9003e)), jm_toString_0(jm_getObjectConfigInterface_0(jm_getTransformInfoInterface_0(l_componentInterface)))), this, jr_str(jr_lit(jls_6080306ba09febb0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        (( jm_view_0(l_componentInterface) )); return
+        (( jret_N73626 = jm_view_0(l_componentInterface) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N73626 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(OverrideObjectConfigRootContextView__uget_logUtil(this), jgetf_EXCEPTION(OverrideObjectConfigRootContextView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

@@ -182,7 +182,7 @@ AbeClassLoader__m_loadClass_2__pSZ() {
                     break
                 fi
             fi
-            (( l_myClass = AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int(this, l_name, l_classBytes, 0, jr_alen(l_classBytes)) ))
+            (( l_myClass = jr_keep(AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int(this, l_name, l_classBytes, 0, jr_alen(l_classBytes)), l_myClass) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -212,7 +212,7 @@ AbeClassLoader__m_loadClass_2__pSZ() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_logAll_0(l_logBuffer) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -221,6 +221,8 @@ AbeClassLoader__m_loadClass_2__pSZ() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -240,11 +242,11 @@ AbeClassLoader__m_loadClassBytesFromFile_1__pS() {
         (( 0 )); return
     fi
     while true; do
-        (( l_cname = jr_concat(jr_concat(AbeClassLoader__sget_PATH(), String__m_replaceChar_2(l_name, 46, jgetf_SEPARATORCHAR(AbPathData__s_getInstance_0()))), AbeClassLoader__uget_ENCRYPTED_EXTENSION(this)) ))
+        (( l_cname = jr_keep(jr_concat(jr_concat(AbeClassLoader__sget_PATH(), String__m_replaceChar_2(l_name, 46, jgetf_SEPARATORCHAR(AbPathData__s_getInstance_0()))), AbeClassLoader__uget_ENCRYPTED_EXTENSION(this)), l_cname) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_in = FileInputStream__new_1(l_cname) ))
+        (( l_in = jr_keep(FileInputStream__new_1(l_cname), l_in) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -258,11 +260,13 @@ AbeClassLoader__m_loadClassBytesFromFile_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_IOException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSSSU__xString_String_String_0(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_22ebbd0a57d1c805)), l_name), jr_str(jr_lit(jls_ac70e8c2eb87f0b2))), l_cname), jr_str(jr_lit(jls_598fad958c1b34ab)), jr_str(jr_lit(jls_af33df3b3d74880b)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jm_close_1__hO__xFileInputStream(StreamUtil__s_getInstance_0(), l_in) ))
         if (( (jexc != 0) )); then
@@ -272,21 +276,25 @@ AbeClassLoader__m_loadClassBytesFromFile_1__pS() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_loadedWith = jr_str(jr_lit(jls_af33df3b3d74880b)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_dbe01e477b46c5dc)), l_name), jr_str(jr_lit(jls_ac70e8c2eb87f0b2))), l_cname), jr_str(jr_lit(jls_b475bce72d06cfc2))), l_loadedWith), this, jr_str(jr_lit(jls_af33df3b3d74880b)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     elif (( ((jexc != 0) && (jr_catch(jcid_NoClassDefFoundError))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_loadedWith = jr_str(jr_lit(jls_af33df3b3d74880b)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_00dafb6ca9afdf59)), l_name), jr_str(jr_lit(jls_ac70e8c2eb87f0b2))), l_cname), jr_str(jr_lit(jls_b475bce72d06cfc2))), l_loadedWith), this, jr_str(jr_lit(jls_af33df3b3d74880b))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -322,29 +330,35 @@ AbeClassLoader__m_oldLoadClass_2__pSZ() {
             if (( ((jexc != 0) && (jr_catch(jcid_ClassNotFoundException))) )); then
                 (( l_e = jexc ))
                 (( jexc = 0 ))
-                if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADER(LogConfigTypeFactory__s_getInstance_0()))) )); then
+                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                     (( jm_putF_3__hSOS__xString_0_String(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_a917a32e925f11d9)), l_name), jr_str(jr_lit(jls_8d186d2c85914c1e))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
                 (( l_e = jexc ))
                 (( jexc = 0 ))
-                if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADER(LogConfigTypeFactory__s_getInstance_0()))) )); then
+                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                     (( jm_putF_3__hSOS__xString_0_String(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_a917a32e925f11d9)), l_name), jr_str(jr_lit(jls_8d186d2c85914c1e))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             elif (( ((jexc != 0) && (jr_catch(jcid_NoClassDefFoundError))) )); then
                 (( l_e = jexc ))
                 (( jexc = 0 ))
-                if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADER(LogConfigTypeFactory__s_getInstance_0()))) )); then
+                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                     (( jm_putF_3__hSOS__xString_0_String(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_a917a32e925f11d9)), l_name), jr_str(jr_lit(jls_8d186d2c85914c1e))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             fi
             if (( (jexc != 0) )); then
@@ -361,7 +375,7 @@ AbeClassLoader__m_oldLoadClass_2__pSZ() {
                     break
                 fi
             fi
-            (( l_myClass = AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int(this, l_name, l_classBytes, 0, jr_alen(l_classBytes)) ))
+            (( l_myClass = jr_keep(AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int(this, l_name, l_classBytes, 0, jr_alen(l_classBytes)), l_myClass) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -376,11 +390,13 @@ AbeClassLoader__m_oldLoadClass_2__pSZ() {
                 break
             fi
         else
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADER(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_5245bf5f30524d9e)), l_name), jr_str(jr_lit(jls_8d186d2c85914c1e))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
         (( AbeClassLoader__u_resolveClass_1__hO__xClass(this, l_myClass) ))
@@ -393,11 +409,13 @@ AbeClassLoader__m_oldLoadClass_2__pSZ() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSSSU__xString_String_String_0(AbeClassLoader__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e0189e0a14316b3e)), l_name), jr_str(jr_lit(jls_598fad958c1b34ab)), AbeClassLoader__uget_LOAD_CLASS(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

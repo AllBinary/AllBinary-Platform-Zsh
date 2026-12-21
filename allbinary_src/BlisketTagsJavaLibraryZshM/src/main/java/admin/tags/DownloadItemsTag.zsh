@@ -61,11 +61,11 @@ DownloadItemsTag__new_0() {
 functions -M DownloadItemsTag__new_0 0 0
 DownloadItemsTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_parentTag=0 l_e=0
+    local -i l_parentTag=0 jret_N68737=0 l_e=0
     while true; do
-        if (( jt(jm_isEnabled_0(this)) )); then
-            if (( jt(jb((jm_getCommand_0(this) != 0))) )); then
-                if (( jt(jb((jt(jb((jt(jb((jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0))) && jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0)))))) && jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(DownloadItemsTag__uget_commonStrings(this))) != 0)))))) && jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(DownloadItemsTag__uget_commonStrings(this))) != 0)))))) )); then
+        if (( (jt(jm_isEnabled_0(this)) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_getCommand_0(this) != 0))) && (jexc == 0)) )); then
+                if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) != 0))) && jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) != 0)))))) && jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(DownloadItemsTag__uget_commonStrings(this))) != 0)))))) && jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(DownloadItemsTag__uget_commonStrings(this))) != 0)))))) && (jexc == 0)) )); then
                     (( l_parentTag = jm_getParent_0(this) ))
                     if (( (jexc != 0) )); then
                         break
@@ -78,9 +78,19 @@ DownloadItemsTag__m_doStartTag_0() {
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
-                (( TableTag__m_doStartTag_0(this) )); return
+                (( jret_N68737 = TableTag__m_doStartTag_0(this) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N68737 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( DownloadItemsTag__uget_SKIP_BODY(this) )); return
         break

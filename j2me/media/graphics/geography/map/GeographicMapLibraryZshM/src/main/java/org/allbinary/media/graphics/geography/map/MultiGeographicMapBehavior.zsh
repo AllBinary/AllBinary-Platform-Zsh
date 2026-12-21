@@ -57,6 +57,9 @@ MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_Geogra
     (( l_geographicMapCellTypeArray = p_geographicMapCellTypeArray ))
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
     (( l_size = jr_alen(l_geographicMapInterfaceArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_cellType = GeographicMapCellType__sget_NULL_GEOGRAPHIC_MAP_CELL_TYPE() ))
     (( l_index = l_size ))
     (( jfirst_N68073 = 1 ))

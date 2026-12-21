@@ -107,7 +107,13 @@ AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int
     (( l_scaledImage = 0 ))
     if (( jt(jb((jt(jb((l_scaleWidth != 0))) && jt(jb((l_scaleHeight != 0)))))) )); then
         (( l_scaleX = jd2f(jd((jf((jd2f(jl2d(l_scaleWidth)))) / jf((jd2f(jl2d(l_width))))))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( l_scaleY = jd2f(jd((jf((jd2f(jl2d(l_scaleHeight)))) / jf((jd2f(jl2d(l_height))))))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         if (( jt(jb((jt((jb((jt(jb((jf(l_scaleX) == jf(jd(1.0))))) && jt(jb((jf(l_scaleY) == jf(jd(1.0))))))))) || jt((jb((jt(jb((jf(l_scaleX) == jf(jd(0.0))))) || jt(jb((jf(l_scaleY) == jf(jd(0.0)))))))))))) )); then
             (( l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image) ))
             if (( (jexc != 0) )); then
@@ -118,7 +124,7 @@ AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int
                 (( 0 )); return
             fi
         else
-            if (( jt(jm_isCustomScaling_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this), l_image)) )); then
+            if (( (jt(jm_isCustomScaling_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this), l_image)) && (jexc == 0)) )); then
                 (( l_width2 = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd2f(jd((jf(jd2f(jl2d((l_scaleWidth)))) - jf(jd(0.5)))))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
@@ -130,15 +136,23 @@ AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int
                 (( l_multiplesOf16Width = jidiv(l_width2, 16) ))
                 (( l_by16Width = ji((l_multiplesOf16Width * 16)) ))
                 (( l_scaleX = jd2f(jd((jf((jd2f(jl2d(l_by16Width)))) / jf(jd2f(jl2d(l_width)))))) ))
+                if (( (jexc != 0) )); then
+                    (( 0 )); return
+                fi
                 (( l_multiplesOf16Height = jidiv(l_height2, 16) ))
                 (( l_by16Height = ji((l_multiplesOf16Height * 16)) ))
                 (( l_scaleY = jd2f(jd((jf((jd2f(jl2d(l_by16Height)))) / jf(jd2f(jl2d(l_height)))))) ))
+                if (( (jexc != 0) )); then
+                    (( 0 )); return
+                fi
                 if (( jt(jb((l_scaleWidth < l_width))) )); then
                     (( l_scaleX = jd2f(jd((jf(l_scaleX) * jf(jd(2.35))))) ))
                 fi
                 if (( jt(jb((l_scaleHeight < l_height))) )); then
                     (( l_scaleY = jd2f(jd((jf(l_scaleY) * jf(jd(2.35))))) ))
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
             (( l_scaledImage = jm_createImage2_7__hOODDDDZ__x0_Image_float_float_float_float_boolean(AnimationFactorySpriteScaleUtil__uget_imageScaleUtil(this), AnimationFactorySpriteScaleUtil__uget_imageCache(this), l_image, l_scaleX, jd(1.0), l_scaleY, jd(1.0), 1) ))
             if (( (jexc != 0) )); then

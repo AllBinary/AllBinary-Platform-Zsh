@@ -102,7 +102,7 @@ DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEv
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jnot(jm_isHolderCreated_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(this)))) )); do
+        while (( (jt(jnot(jm_isHolderCreated_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(this)))) && (jexc == 0)) )); do
             (( jm_putF_3__hSOS__xString_0_String(DefaultGameInitializationListener__uget_logUtil(this), jgetf_UPDATE(l_commonStrings), this, l_ON_GAME_INITIALIZED) ))
             if (( (jexc != 0) )); then
                 break

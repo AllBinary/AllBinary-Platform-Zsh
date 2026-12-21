@@ -103,11 +103,13 @@ AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)) )); then
+        if (( (jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)) && (jexc == 0)) )); then
             (( jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

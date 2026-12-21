@@ -78,6 +78,9 @@ TitleAnimation__init_7() {
     fi
     (( TitleAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
     (( TitleAnimation__uset_sizeP(this, jr_alen(TitleAnimation__uget_animationInterfaceArray(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( TitleAnimation__uset_basicColorArray(this, l_basicColorArray) ))
     (( TitleAnimation__uset_dxArray(this, l_dxArray) ))
     (( TitleAnimation__uset_dyArray(this, l_dyArray) ))
@@ -114,15 +117,22 @@ TitleAnimation__m_nextFrame_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_totalTimeElapsed > jgetf_frameDelayTime(l_indexedAnimationBehavior)))) )); then
+    if (( (jt(jb((l_totalTimeElapsed > jgetf_frameDelayTime(l_indexedAnimationBehavior)))) && (jexc == 0)) )); then
         (( jm_previousFrame_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( TitleAnimation__uset_lastFrameStartTime(this, l_currentTime) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getFrame_0(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), 0)) == 0))) )); then
+    if (( (jt(jb((jm_getFrame_0(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), 0)) == 0))) && (jexc == 0)) )); then
         (( jsetf_loopIndex(l_indexedAnimationBehavior, ji((jgetf_loopIndex(l_indexedAnimationBehavior) + 1))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -134,7 +144,9 @@ TitleAnimation__m_isComplete_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jt(jb((jgetf_loopTotal(l_indexedAnimationBehavior) == ((-1))))) || jt(jb((jgetf_loopIndex(l_indexedAnimationBehavior) < jgetf_loopTotal(l_indexedAnimationBehavior))))))) || jt(jb((jm_getFrame_0(this) != 0)))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jgetf_loopTotal(l_indexedAnimationBehavior) == ((-1))))) || jt(jb((jgetf_loopIndex(l_indexedAnimationBehavior) < jgetf_loopTotal(l_indexedAnimationBehavior))))))) || jt(jb((jm_getFrame_0(this) != 0)))))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     else
         (( 1 )); return
@@ -294,11 +306,13 @@ TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jr_aget(TitleAnimation__uget_basicColorArray(this), l_index) != TitleAnimation__uget_CLEAR_COLOR(this)))) )); then
+        if (( (jt(jb((jr_aget(TitleAnimation__uget_basicColorArray(this), l_index) != TitleAnimation__uget_CLEAR_COLOR(this)))) && (jexc == 0)) )); then
             (( jm_setBasicColorP_2__hOO__xGraphics_0(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY) ))
         if (( (jexc != 0) )); then

@@ -81,7 +81,7 @@ StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    while (( jt(jm_visitBool_1__hO__xVisitor(this, l_visitorInterface)) )); do
+    while (( (jt(jm_visitBool_1__hO__xVisitor(this, l_visitorInterface)) && (jexc == 0)) )); do
         if (( jt(jb((jirem(l_index, 10) == 0))) )); then
             (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), l_index)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
@@ -93,8 +93,10 @@ StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isTimeTNT_0(l_timeDelayHelper)) )); then
+        if (( (jt(jm_isTimeTNT_0(l_timeDelayHelper)) && (jexc == 0)) )); then
             (( l_tookTooLong = 1 ))
+            break
+        elif (( (jexc != 0) )); then
             break
         fi
     done

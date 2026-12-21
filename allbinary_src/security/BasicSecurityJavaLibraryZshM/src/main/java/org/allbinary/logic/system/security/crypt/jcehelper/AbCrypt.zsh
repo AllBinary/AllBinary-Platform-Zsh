@@ -133,10 +133,14 @@ AbCrypt__m_init_1__pS() {
 functions -M AbCrypt__m_init_1__pS 2 2
 AbCrypt__m_encrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
-    local -i l_array=0 l_e=0
+    local -i l_array=0 jret_N68212=0 l_e=0
     (( l_array = p_array ))
     while true; do
-        (( jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array) )); return
+        (( jret_N68212 = jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N68212 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -156,10 +160,14 @@ AbCrypt__m_encrypt_1__pA__xbyteA() {
 functions -M AbCrypt__m_encrypt_1__pA__xbyteA 2 2
 AbCrypt__m_decrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
-    local -i l_array=0 l_e=0
+    local -i l_array=0 jret_N68436=0 l_e=0
     (( l_array = p_array ))
     while true; do
-        (( jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array) )); return
+        (( jret_N68436 = jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N68436 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

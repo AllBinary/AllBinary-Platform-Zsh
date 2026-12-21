@@ -130,11 +130,13 @@ ResourceUtil__m_getResourceId_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0()))) )); then
+    if (( (jt(jb((DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0()))) && (jexc == 0)) )); then
         (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_resource), jgetf_COLON(CommonSeps__s_getInstance_0())), jm_toString_0(l_value))), this, jr_str(jr_lit(jls_7e2f8096119f105b))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_value )); return
     (( 0 )); return
@@ -145,17 +147,21 @@ ResourceUtil__m_addResource_2__pSO__xString_Integer() {
     local -i l_resource=0 l_value=0
     (( l_resource = p_resource ))
     (( l_value = p_value ))
-    if (( jt(jb((DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0()))) )); then
+    if (( (jt(jb((DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0()))) && (jexc == 0)) )); then
         (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_resource), jgetf_COLON(CommonSeps__s_getInstance_0())), jm_toString_0(l_value))), this, jr_str(jr_lit(jls_d75800b46eb79e79))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_containsDuplicate_2__hSO__xString_Integer(this, l_resource, l_value)) )); then
+        if (( (jt(jm_containsDuplicate_2__hSO__xString_Integer(this, l_resource, l_value)) && (jexc == 0)) )); then
             (( ForcedLogUtil__s_log_2__hSO__xString_0(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_14abb34095e2678c))), l_resource)), this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_put_2__hSO__xString_Integer(ResourceUtil__uget_hashMap(this), l_resource, l_value) ))
     if (( (jexc != 0) )); then
@@ -177,19 +183,23 @@ ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer() {
     (( jfirst_N73928 = 1 ))
     while true; do
         (( jfirst_N73928 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_integer = jm_get_1__hO__xAny(ResourceUtil__uget_hashMap(this), jr_aget(l_objectArray, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((l_resource != jr_aget(l_objectArray, l_index)))) )); then
+        if (( (jt(jb((l_resource != jr_aget(l_objectArray, l_index)))) && (jexc == 0)) )); then
             if (( jt(jb((l_value != l_integer))) )); then
-                if (( jt(jb((jm_intValue_0(l_value) == jm_intValue_0(l_integer)))) )); then
+                if (( (jt(jb((jm_intValue_0(l_value) == jm_intValue_0(l_integer)))) && (jexc == 0)) )); then
                     (( 1 )); return
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

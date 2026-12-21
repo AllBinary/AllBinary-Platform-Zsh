@@ -115,11 +115,13 @@ PathCacheFactory__m_removeAll_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(PathCacheFactory__uget_hashtable(this)) > 0))) )); then
+    if (( (jt(jb((jm_size_0(PathCacheFactory__uget_hashtable(this)) > 0))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_2303bf35c89679c5)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

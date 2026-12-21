@@ -154,11 +154,13 @@ AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManagerEvent=${2/#$jMIN/$jMINX}
     local -i l_layerManagerEvent=0
     (( l_layerManagerEvent = p_layerManagerEvent ))
-    if (( jt(GameLayerUtil__s_isOnScreen_1__hO(this)) )); then
+    if (( (jt(GameLayerUtil__s_isOnScreen_1__hO(this)) && (jexc == 0)) )); then
         (( jm_setVisible_1__hZ(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setVisible_1__hZ(this, 0) ))
         if (( (jexc != 0) )); then

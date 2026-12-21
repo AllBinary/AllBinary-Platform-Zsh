@@ -234,8 +234,10 @@ UnitGameResources__m_append_2__pSS() {
 functions -M UnitGameResources__m_append_2__pSS 3 3
 UnitGameResources__m_getString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(AndroidUtil__s_isAndroid_0()) )); then
+    if (( (jt(AndroidUtil__s_isAndroid_0()) && (jexc == 0)) )); then
         (( jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0())) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( BasicGameResources__m_getString_0(this) )); return
     fi

@@ -85,7 +85,7 @@ BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_Ba
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N68980 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_startPathFindingNode = jm_get_1__hI(l_startPathFindingNodeList, l_index) ))

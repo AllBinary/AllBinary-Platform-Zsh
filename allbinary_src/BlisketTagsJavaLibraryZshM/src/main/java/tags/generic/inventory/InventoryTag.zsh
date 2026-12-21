@@ -93,11 +93,13 @@ InventoryTag__m_search_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_076ab197a027a3c4)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(InventoryTag__uget_logUtil(this), jgetf_EXCEPTION(InventoryTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_994a50fb26ddef42)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         while true; do
             (( jm_print_1__hS(jm_getOut_0(InventoryTag__uget_pageContext(this)), jr_concat(l_error, jr_str(jr_lit(jls_54c396abea489dc9)))) ))
@@ -113,11 +115,13 @@ InventoryTag__m_search_0() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e2 = jexc ))
             (( jexc = 0 ))
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_put_4__hSOSU__xString_0_String_0(InventoryTag__uget_logUtil(this), jr_str(jr_lit(jls_52ad7df9ea3b9a51)), this, jr_str(jr_lit(jls_994a50fb26ddef42)), l_e) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
         fi
         if (( (jexc != 0) )); then
@@ -167,11 +171,13 @@ InventoryTag__m_viewSummary_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_66ac2beeb44dd319)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(InventoryTag__uget_logUtil(this), jgetf_EXCEPTION(InventoryTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_062ac7531a3611a3)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         while true; do
             (( jm_print_1__hS(jm_getOut_0(InventoryTag__uget_pageContext(this)), jr_concat(l_error, jr_str(jr_lit(jls_54c396abea489dc9)))) ))
@@ -187,11 +193,13 @@ InventoryTag__m_viewSummary_0() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e2 = jexc ))
             (( jexc = 0 ))
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_put_4__hSOSU__xString_0_String_0(InventoryTag__uget_logUtil(this), jr_str(jr_lit(jls_52ad7df9ea3b9a51)), this, jr_str(jr_lit(jls_5ab7783936295719)), l_e) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
         fi
         if (( (jexc != 0) )); then
@@ -206,10 +214,10 @@ InventoryTag__m_viewSummary_0() {
 functions -M InventoryTag__m_viewSummary_0 1 1
 InventoryTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N72373=0 l_e=0
     while true; do
-        if (( jt(jb((jm_getCommand_0(this) != 0))) )); then
-            if (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_SEARCH()) == 0))) )); then
+        if (( (jt(jb((jm_getCommand_0(this) != 0))) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_SEARCH()) == 0))) && (jexc == 0)) )); then
                 (( jm_setName_1__hS(this, jr_str(jr_lit(jls_ed5d7d87eb7bb88b))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -223,7 +231,9 @@ InventoryTag__m_doStartTag_0() {
                     break
                 fi
                 (( InventoryTag__uget_EVAL_BODY_INCLUDE(this) )); return
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEWSUMMARY()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEWSUMMARY()) == 0))) && (jexc == 0)) )); then
                 (( jm_setName_1__hS(this, jr_str(jr_lit(jls_790f48ddd8e56a46))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -237,7 +247,9 @@ InventoryTag__m_doStartTag_0() {
                     break
                 fi
                 (( InventoryTag__uget_EVAL_BODY_INCLUDE(this) )); return
-            elif (( jt(jb((jm_compareTo_1__hU(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0))) && (jexc == 0)) )); then
                 (( jm_setName_1__hS(this, jr_str(jr_lit(jls_790f48ddd8e56a46))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -246,13 +258,21 @@ InventoryTag__m_doStartTag_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( StoreValidationTransformTag__m_doStartTag_0(this) )); return
+                (( jret_N72373 = StoreValidationTransformTag__m_doStartTag_0(this) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N72373 )); return
+            elif (( (jexc != 0) )); then
+                break
             else
-                (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_2a429857243b2311)), jr_strOf(jm_getCommand_0(this))))) ))
+                (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_2a429857243b2311)), jm_getCommand_0(this)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_f4a326b5ac1faccd)))) ))
         if (( (jexc != 0) )); then

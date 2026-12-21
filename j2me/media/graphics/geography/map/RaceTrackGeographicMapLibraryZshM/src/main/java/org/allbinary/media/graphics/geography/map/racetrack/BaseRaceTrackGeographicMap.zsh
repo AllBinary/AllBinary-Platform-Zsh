@@ -57,7 +57,7 @@ BaseRaceTrackGeographicMap__init_7() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getColumns_0(l_miniTiledLayer) != jm_getColumns_0(jm_getGeographicMapCellPositionFactory_0(this))))) )); then
+    if (( (jt(jb((jm_getColumns_0(l_miniTiledLayer) != jm_getColumns_0(jm_getGeographicMapCellPositionFactory_0(this))))) && (jexc == 0)) )); then
         (( l_error = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a8e29e44da0fd7f6))), jm_getColumns_0(l_miniTiledLayer)), jr_str(jr_lit(jls_c41912f75657b271))), jm_getColumns_0(jm_getGeographicMapCellPositionFactory_0(this)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -74,8 +74,10 @@ BaseRaceTrackGeographicMap__init_7() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getRows_0(l_miniTiledLayer) != jm_getRows_0(jm_getGeographicMapCellPositionFactory_0(this))))) )); then
+    if (( (jt(jb((jm_getRows_0(l_miniTiledLayer) != jm_getRows_0(jm_getGeographicMapCellPositionFactory_0(this))))) && (jexc == 0)) )); then
         (( l_error = jr_str(jr_lit(jls_26b292acc01d0d74)) ))
         (( l_commonStrings = CommonStrings__s_getInstance_0() ))
         if (( (jexc != 0) )); then
@@ -89,6 +91,8 @@ BaseRaceTrackGeographicMap__init_7() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

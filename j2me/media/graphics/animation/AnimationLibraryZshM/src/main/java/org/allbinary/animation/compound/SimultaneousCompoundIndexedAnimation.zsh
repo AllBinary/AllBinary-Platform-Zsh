@@ -66,7 +66,7 @@ SimultaneousCompoundIndexedAnimation__m_setFrame_1__pI() {
     (( jfirst_N68138 = 1 ))
     while true; do
         (( jfirst_N68138 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_indexedAnimation = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index) ))
@@ -114,7 +114,7 @@ SimultaneousCompoundIndexedAnimation__m_previousFrame_0() {
     (( jfirst_N68625 = 1 ))
     while true; do
         (( jfirst_N68625 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_indexedAnimation = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index) ))
@@ -152,7 +152,7 @@ SimultaneousCompoundIndexedAnimation__m_nextFrame_0() {
     (( jfirst_N68929 = 1 ))
     while true; do
         (( jfirst_N68929 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_nextFrame_0(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index)) ))
@@ -173,6 +173,9 @@ SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_size = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N69127 = 1 ))
     while true; do
@@ -202,6 +205,9 @@ SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_i
     (( l_y = p_y ))
     (( l_z = p_z ))
     (( l_size = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N69408 = 1 ))
     while true; do

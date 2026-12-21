@@ -47,11 +47,13 @@ FileStreamFactory__initFields() {
 functions -M FileStreamFactory__initFields 1 1
 FileStreamFactory__s_getInstance_0() {
     (( FileStreamFactory__clinit() ))
-    if (( jt(jb((FileStreamFactory__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((FileStreamFactory__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( FileStreamFactory__sset_SINGLETON(FileStreamFactory__new_1(jm_getContext_0(ResourceUtil__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( FileStreamFactory__sget_SINGLETON() )); return
     (( 0 )); return

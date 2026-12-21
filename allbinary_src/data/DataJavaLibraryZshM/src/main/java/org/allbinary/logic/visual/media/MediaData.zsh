@@ -101,8 +101,10 @@ MediaData__m_isConvertableTo_1__pO__xMediaData() {
     local -i this=${1/#$jMIN/$jMINX} p_mediaData=${2/#$jMIN/$jMINX}
     local -i l_mediaData=0
     (( l_mediaData = p_mediaData ))
-    if (( jt(jb((jt(jb((this == jgetf_GIF(MediaDataFactory__s_getInstance_0())))) && jt(jb((l_mediaData == jgetf_JPG(MediaDataFactory__s_getInstance_0()))))))) )); then
+    if (( (jt(jb((jt(jb((this == jgetf_GIF(MediaDataFactory__s_getInstance_0())))) && jt(jb((l_mediaData == jgetf_JPG(MediaDataFactory__s_getInstance_0()))))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

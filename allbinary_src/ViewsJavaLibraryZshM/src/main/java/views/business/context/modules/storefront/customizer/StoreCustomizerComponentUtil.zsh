@@ -81,11 +81,13 @@ StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_
     local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_customizerUtil=0 l_allCustomizedViews=0 l_size=0 l_index=0 jfirst_N70659=0 l_nextTransformInfoInterface=0 l_allViewsToBeModified=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoInterface = p_transformInfoInterface ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_10fdcf08011e0425)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_customizerUtil = CustomizerUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -117,11 +119,13 @@ StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ce1c894d587bb54c)), jm_getName_0(l_nextTransformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList(this, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified) ))
         if (( (jexc != 0) )); then
@@ -167,11 +171,13 @@ StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_767702c7d2af2b39)), jm_getName_0(l_specifiedTransformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfo_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface) ))
         if (( (jexc != 0) )); then

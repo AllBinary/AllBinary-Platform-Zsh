@@ -119,8 +119,10 @@ SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI() {
         if (( (!jt(jb((l_index < SmallBasicColorCacheFactory__uget_SIZE(this))))) )); then
             break
         fi
-        if (( jt(jb((jr_aget(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this), l_index) == l_colorAsInt))) )); then
+        if (( (jt(jb((jr_aget(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this), l_index) == l_colorAsInt))) && (jexc == 0)) )); then
             (( jr_aget(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), l_index) )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

@@ -64,11 +64,15 @@ EditValidationStoreFrontView__m_isValid_0() {
     local -i l_valid=0 l_e=0
     while true; do
         (( l_valid = 1 ))
-        if (( jt(jb((jm_isNameValid_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0))) )); then
+        if (( (jt(jb((jm_isNameValid_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0))) )); then
+        if (( (jt(jb((StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( EditValidationStoreFrontView__uset_newStoreFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)))) ))
         if (( (jexc != 0) )); then
@@ -80,11 +84,13 @@ EditValidationStoreFrontView__m_isValid_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(EditValidationStoreFrontView__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(EditValidationStoreFrontView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -102,17 +108,21 @@ EditValidationStoreFrontView__m_validationInfo_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_isNameValid_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0))) )); then
+        if (( (jt(jb((jm_isNameValid_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jm_nameValidationInfo_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0))) )); then
+        if (( (jt(jb((StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_strOf(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)), jr_str(jr_lit(jls_dc899ba82260f6d2)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jr_str(jr_lit(jls_a0856ab047d75c8b)) )); return
         break
@@ -120,11 +130,13 @@ EditValidationStoreFrontView__m_validationInfo_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(EditValidationStoreFrontView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jr_str(jr_lit(jls_131cb1af1cee80be)) )); return
     fi

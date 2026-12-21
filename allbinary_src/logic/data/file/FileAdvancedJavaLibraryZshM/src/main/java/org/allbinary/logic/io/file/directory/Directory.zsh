@@ -99,14 +99,18 @@ Directory__m_create_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_isDirectory_0(l_directoryFile))) )); then
+        if (( (jt(jnot(jm_isDirectory_0(l_directoryFile))) && (jexc == 0)) )); then
             (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_389fe8166e8cfe6c)), l_directory), this, jr_str(jr_lit(jls_5063fe67fa58a8c7))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jnot(jm_mkdirs_0(l_directoryFile))) )); then
+            if (( (jt(jnot(jm_mkdirs_0(l_directoryFile))) && (jexc == 0)) )); then
                 (( 0 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( 1 )); return
         break
@@ -134,18 +138,24 @@ Directory__m_remove_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isDirectory_0(l_existingDirectoryFile)) )); then
-        if (( jt(jb((jr_alen(jm_list_0(l_existingDirectoryFile)) > 0))) )); then
+    if (( (jt(jm_isDirectory_0(l_existingDirectoryFile)) && (jexc == 0)) )); then
+        if (( (jt(jb((jr_alen(jm_list_0(l_existingDirectoryFile)) > 0))) && (jexc == 0)) )); then
             (( jthrow(Exception__new_1(jr_concat(jr_concat(jr_str(jr_lit(jls_0ec428036d62f354)), l_existingDirectory), jr_str(jr_lit(jls_c71fb164e68923a1))))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-        elif (( jt(jm_delete_0(l_existingDirectoryFile)) )); then
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
+        elif (( (jt(jm_delete_0(l_existingDirectoryFile)) && (jexc == 0)) )); then
             (( PreLogUtil__s_put_3__hSSS(jr_concat(jr_str(jr_lit(jls_584513f879540e96)), l_existingDirectory), jr_str(jr_lit(jls_5af46406ba1dd482)), jr_str(jr_lit(jls_4c644a517cef73f9))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_e9849fa22213664f)), l_existingDirectory))) ))
         if (( (jexc != 0) )); then
@@ -175,7 +185,7 @@ Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean() {
         (( 0 )); return
     fi
     (( l_recursiveFileList = 0 ))
-    if (( jt(jm_isDirectory_0(l_file)) )); then
+    if (( (jt(jm_isDirectory_0(l_file)) && (jexc == 0)) )); then
         (( l_fileArray = jm_listFilesFileFilter_1__hO__xFileFilter(l_file, l_fileFilter) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -191,6 +201,9 @@ Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean() {
             (( l_fileList )); return
         fi
         (( l_size = jr_alen(l_files) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( l_index = 0 ))
         (( jfirst_N69992 = 1 ))
         while true; do
@@ -219,6 +232,8 @@ Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_fileList )); return
     (( 0 )); return
@@ -242,7 +257,7 @@ Directory__m_search_2__pOZ__xAbFile_boolean() {
         (( 0 )); return
     fi
     (( l_recursiveFileList = 0 ))
-    if (( jt(jm_isDirectory_0(l_file)) )); then
+    if (( (jt(jm_isDirectory_0(l_file)) && (jexc == 0)) )); then
         (( l_fileArray = jm_listFiles_0(l_file) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -264,7 +279,7 @@ Directory__m_search_2__pOZ__xAbFile_boolean() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N70729 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_files))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_files))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_add_1__hO(l_fileList, jr_aget(l_files, l_index)) ))
@@ -285,6 +300,8 @@ Directory__m_search_2__pOZ__xAbFile_boolean() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_fileList )); return
     (( 0 )); return
@@ -310,7 +327,7 @@ Directory__m_search_3__pSOZ__xString_AbFile_boolean() {
         (( 0 )); return
     fi
     (( l_recursiveFileList = 0 ))
-    if (( jt(jm_isDirectory_0(l_file)) )); then
+    if (( (jt(jm_isDirectory_0(l_file)) && (jexc == 0)) )); then
         (( l_fileArray = jm_listFiles_0(l_file) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -332,14 +349,16 @@ Directory__m_search_3__pSOZ__xString_AbFile_boolean() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N71474 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_files))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_files))))) || (jexc != 0)) )); then
                 break
             fi
-            if (( jt(jb((jm_indexOf_1__hS(jm_getPath_0(jr_aget(l_files, l_index)), l_searchValue) >= 0))) )); then
+            if (( (jt(jb((jm_indexOf_1__hS(jm_getPath_0(jr_aget(l_files, l_index)), l_searchValue) >= 0))) && (jexc == 0)) )); then
                 (( jm_add_1__hO(l_fileList, jr_aget(l_files, l_index)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             if (( jt(l_isRecursiveSearch) )); then
                 (( l_recursiveFileList = jm_search_3__hSOZ__xString_0_boolean(this, l_searchValue, jr_aget(l_files, l_index), l_isRecursiveSearch) ))
@@ -355,6 +374,8 @@ Directory__m_search_3__pSOZ__xString_AbFile_boolean() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_fileList )); return
     (( 0 )); return
@@ -380,7 +401,7 @@ Directory__m_search_3__pIOZ__xint_AbFile_boolean() {
         (( 0 )); return
     fi
     (( l_recursiveFileList = 0 ))
-    if (( jt(jm_isDirectory_0(l_file)) )); then
+    if (( (jt(jm_isDirectory_0(l_file)) && (jexc == 0)) )); then
         (( l_fileArray = jm_listFiles_0(l_file) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -402,7 +423,7 @@ Directory__m_search_3__pIOZ__xint_AbFile_boolean() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N72314 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_files))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_files))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_add_1__hO(l_fileList, jr_aget(l_files, l_index)) ))
@@ -424,6 +445,8 @@ Directory__m_search_3__pIOZ__xint_AbFile_boolean() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_fileList )); return
     (( 0 )); return

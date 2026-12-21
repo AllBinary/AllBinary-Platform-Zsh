@@ -54,8 +54,10 @@ ImageFileFilter__m_accept_1__pO__xFile() {
     local -i this=${1/#$jMIN/$jMINX} p_f=${2/#$jMIN/$jMINX}
     local -i l_f=0 l_s=0 l_i=0 l_ext=0
     (( l_f = p_f ))
-    if (( jt(jm_isDirectory_0(l_f)) )); then
+    if (( (jt(jm_isDirectory_0(l_f)) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_s = jm_getName_0(l_f) ))
     if (( (jexc != 0) )); then
@@ -65,14 +67,18 @@ ImageFileFilter__m_accept_1__pO__xFile() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((l_i > 0))) && jt(jb((l_i < ji((jm_length_0(l_s) - 1)))))))) )); then
+    if (( (jt(jb((jt(jb((l_i > 0))) && jt(jb((l_i < ji((jm_length_0(l_s) - 1)))))))) && (jexc == 0)) )); then
         (( l_ext = jm_toLowerCase_0(jm_substring_1__hI(l_s, ji((l_i + 1)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jt(jm_equals_1__hS(l_ext, jr_str(jr_lit(jls_57da9b83d5fc90e4)))) || jt(jm_equals_1__hS(l_ext, jr_str(jr_lit(jls_056c0063afdc5546))))))) )); then
+        if (( (jt(jb((jt(jm_equals_1__hS(l_ext, jr_str(jr_lit(jls_57da9b83d5fc90e4)))) || jt(jm_equals_1__hS(l_ext, jr_str(jr_lit(jls_056c0063afdc5546))))))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

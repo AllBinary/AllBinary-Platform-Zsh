@@ -67,14 +67,14 @@ GenericProfile__init_1() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N72417 = 0 ))
-        if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+        if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
         (( l_profileNode = jm_item_1__hI(l_nodeList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_profileNode), GenericProfileDataWorkerData__sget_NAME()) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_profileNode), GenericProfileDataWorkerData__sget_NAME()) == 0))) && (jexc == 0)) )); then
             (( l_genericProfileDataWorkerType = GenericProfileDataWorkerType__s_getInstance_1__hO__xNode(l_profileNode) ))
             if (( (jexc != 0) )); then
                 break
@@ -87,6 +87,8 @@ GenericProfile__init_1() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -149,11 +151,13 @@ GenericProfile__m_add_1__pO__xGenericProfileDataWorkerType() {
     local -i this=${1/#$jMIN/$jMINX} p_genericProfileDataWorkerType=${2/#$jMIN/$jMINX}
     local -i l_genericProfileDataWorkerType=0
     (( l_genericProfileDataWorkerType = p_genericProfileDataWorkerType ))
-    if (( jt(jnot(jm_contains_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

@@ -149,12 +149,14 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
 functions -M AllBinaryMediaManager__s_shutdown_1__pO 1 1
 AllBinaryMediaManager__s_createPlayer_1__pS() {
     local -i p_resource=${1/#$jMIN/$jMINX}
-    local -i l_resource=0 l_inputStream=0 l_bufferedInputStream=0 l_e=0 l_logUtil=0 l_commonString=0
+    local -i l_resource=0 l_inputStream=0 l_bufferedInputStream=0 jret_N77211=0 l_e=0 l_logUtil=0 l_commonString=0
     (( AllBinaryMediaManager__clinit() ))
     (( l_resource = p_resource ))
-    if (( jt(jb((jt(jb((jt(jb((l_resource != 0))) && jt(jb((Manager__sget_TONE_DEVICE_LOCATOR() != 0)))))) && jt(jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((l_resource != 0))) && jt(jb((Manager__sget_TONE_DEVICE_LOCATOR() != 0)))))) && jt(jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()))))) && (jexc == 0)) )); then
         (( AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(AudioContentTypeDataFactory__s_getInstance_0()))) )); return
-    elif (( jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         while true; do
             (( l_inputStream = jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_resource) ))
             if (( (jexc != 0) )); then
@@ -164,7 +166,11 @@ AllBinaryMediaManager__s_createPlayer_1__pS() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( PCClipWavPlayer__new_1(l_bufferedInputStream) )); return
+            (( jret_N77211 = PCClipWavPlayer__new_1(l_bufferedInputStream) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N77211 )); return
             break
         done
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -187,6 +193,8 @@ AllBinaryMediaManager__s_createPlayer_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( NoPlayer__sget_NO_PLAYER() )); return
     fi

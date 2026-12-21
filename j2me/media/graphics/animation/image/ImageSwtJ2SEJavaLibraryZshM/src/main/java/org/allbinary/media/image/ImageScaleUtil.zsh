@@ -121,12 +121,14 @@ ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float
     (( l_scaleDenominatorY = p_scaleDenominatorY ))
     (( l_cached = p_cached ))
     (( l_mutable = p_mutable ))
-    if (( jt(jnot(jm_isFeature_1__hU(ImageScaleUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageScaleUtil__uget_gameFeatureFactory(this))))) )); then
+    if (( (jt(jnot(jm_isFeature_1__hU(ImageScaleUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageScaleUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(ImageScaleUtil__uget_logUtil(this), ImageScaleUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageScaleUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_originalImage )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_width = jm_getWidth_0(l_originalImage) ))
     if (( (jexc != 0) )); then
@@ -137,7 +139,13 @@ ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float
         (( 0 )); return
     fi
     (( l_scaleX = jd2f(jd((jf(l_scaleNominatorX) / jf(l_scaleDenominatorX)))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_scaleY = jd2f(jd((jf(l_scaleNominatorY) / jf(l_scaleDenominatorY)))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))))), jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))))), l_mutable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

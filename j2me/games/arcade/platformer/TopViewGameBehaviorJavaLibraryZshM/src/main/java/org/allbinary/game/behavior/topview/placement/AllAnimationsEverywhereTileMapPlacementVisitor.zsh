@@ -56,6 +56,9 @@ AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(
     (( l_lastMap = p_lastMap ))
     (( l_mapData = p_mapData ))
     (( l_size = jr_alen(l_mapData) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_size2 = ji((jr_alen(jr_aget(l_mapData, 0)) - 7)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

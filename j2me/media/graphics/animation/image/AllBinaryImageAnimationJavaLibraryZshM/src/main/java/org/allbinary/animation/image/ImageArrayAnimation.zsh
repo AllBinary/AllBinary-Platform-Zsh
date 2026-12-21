@@ -152,6 +152,9 @@ ImageArrayAnimation__m_setImageArray_1__pA__xImageA() {
     (( l_imageArray = p_imageArray ))
     (( ImageArrayAnimation__uset_imageArray(this, l_imageArray) ))
     (( ImageArrayAnimation__uset_totalFrames(this, jr_alen(l_imageArray)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( ImageArrayAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(ImageArrayAnimation__uget_totalFrames(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

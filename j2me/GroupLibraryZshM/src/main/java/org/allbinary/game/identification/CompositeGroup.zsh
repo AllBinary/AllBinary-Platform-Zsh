@@ -120,8 +120,10 @@ CompositeGroup__m_isInGroup_1__pO__xGroup() {
     local -i this=${1/#$jMIN/$jMINX} p_groupInterface=${2/#$jMIN/$jMINX}
     local -i l_groupInterface=0
     (( l_groupInterface = p_groupInterface ))
-    if (( jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)) )); then
+    if (( (jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

@@ -80,11 +80,13 @@ DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLaye
     local -i this=${1/#$jMIN/$jMINX} p_collidableDestroyableDamageableLayer=${2/#$jMIN/$jMINX}
     local -i l_collidableDestroyableDamageableLayer=0
     (( l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer ))
-    if (( jt(jnot(jm_contains_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -119,13 +121,13 @@ DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N74345=0 l_collidableDestroyableDamageableLayer=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N74351=0 l_collidableDestroyableDamageableLayer=0 l_e=0
     (( l_eventObject = p_eventObject ))
     (( l_index = jm_size_0(DestroyedEventHandler__uget_list(this)) ))
-    (( jfirst_N74345 = 1 ))
+    (( jfirst_N74351 = 1 ))
     while true; do
-        (( jfirst_N74345 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        (( jfirst_N74351 = 0 ))
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         while true; do

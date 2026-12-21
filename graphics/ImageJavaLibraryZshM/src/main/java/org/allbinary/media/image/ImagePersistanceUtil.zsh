@@ -128,7 +128,7 @@ ImagePersistanceUtil__m_saveWithImageIO_2__pSO__xString_BufferedImage() {
 functions -M ImagePersistanceUtil__m_saveWithImageIO_2__pSO__xString_BufferedImage 3 3
 ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_bufferedImage=${3/#$jMIN/$jMINX}
-    local -i l_file=0 l_bufferedImage=0 l_writer=0 l_ios=0 l_iter=0 l_iwp=0 l_e=0 jsave_N69812=0 l_e2=0
+    local -i l_file=0 l_bufferedImage=0 l_writer=0 l_ios=0 l_iter=0 jretv=0 jretf=0 l_iwp=0 l_e=0 jsave_N69812=0 l_e2=0
     (( l_file = p_file ))
     (( l_bufferedImage = p_bufferedImage ))
     (( l_writer = 0 ))
@@ -138,18 +138,22 @@ ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_hasNext_0(l_iter))) )); then
+        if (( (jt(jnot(jm_hasNext_0(l_iter))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(ImagePersistanceUtil__uget_logUtil(this), jr_str(jr_lit(jls_bbacf508bb2d4ce7)), this, jgetf_SAVE(ImagePersistanceUtil__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( 0 )); return
+            (( jretv = 0 ))
+            (( jretf = 1 ))
+            break
+        elif (( (jexc != 0) )); then
+            break
         fi
-        (( l_writer = jm_next_0(l_iter) ))
+        (( l_writer = jr_keep(jm_next_0(l_iter), l_writer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_ios = ImageIO__s_createImageOutputStream_1__hO__xFile(l_file) ))
+        (( l_ios = jr_keep(ImageIO__s_createImageOutputStream_1__hO__xFile(l_file), l_ios) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -179,14 +183,17 @@ ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage() {
         fi
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(ImagePersistanceUtil__uget_logUtil(this), jgetf_EXCEPTION(ImagePersistanceUtil__uget_commonStrings(this)), this, jgetf_SAVE(ImagePersistanceUtil__uget_commonStrings(this)), l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jm_put_4__hSOSU__xString_0_String_0(ImagePersistanceUtil__uget_logUtil(this), jgetf_EXCEPTION(ImagePersistanceUtil__uget_commonStrings(this)), this, jgetf_SAVE(ImagePersistanceUtil__uget_commonStrings(this)), l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-    fi
+        break
+    done
     (( jsave_N69812 = jexc ))
     (( jexc = 0 ))
     while true; do
@@ -244,6 +251,9 @@ ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage() {
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
+    fi
+    if (( jretf )); then
+        (( jretv )); return
     fi
     (( 0 )); return
 }

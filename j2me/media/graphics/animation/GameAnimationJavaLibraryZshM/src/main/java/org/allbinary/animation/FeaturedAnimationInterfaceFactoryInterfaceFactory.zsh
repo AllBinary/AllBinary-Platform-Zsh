@@ -115,7 +115,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isFeature_0(l_featureInterface)) )); then
+        if (( (jt(jm_isFeature_0(l_featureInterface)) && (jexc == 0)) )); then
             (( l_rectangle = jm_getRectangle_1__hS(l_featureInterface, l_resource) ))
             if (( (jexc != 0) )); then
                 break
@@ -123,6 +123,8 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII() {
             if (( jt(jb((l_rectangle != RectangleFactory__sget_SINGLETON()))) )); then
                 (( Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, l_x, l_y), (jishr((ji((jm_getWidth_0(l_rectangle) * l_scale))), 1)), (jishr((ji((jm_getHeight_0(l_rectangle) * l_scale))), 1))) )); return
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -183,7 +185,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isFeature_0(l_featureInterface)) )); then
+        if (( (jt(jm_isFeature_0(l_featureInterface)) && (jexc == 0)) )); then
             (( jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(l_resourceTypeAvailableList, l_featureInterface) ))
             if (( (jexc != 0) )); then
                 break
@@ -195,12 +197,14 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             if (( jt(jb((l_animationInterfaceFactoryInterface != NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY()))) )); then
                 (( l_animationInterfaceFactoryInterface )); return
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(l_resourceTypeAvailableList) > 0))) )); then
+    if (( (jt(jb((jm_size_0(l_resourceTypeAvailableList) > 0))) && (jexc == 0)) )); then
         (( l_NO_ANIMATION_AVAILABLE_FROM = jr_str(jr_lit(jls_ab3e0d6712a3b14b)) ))
         (( l_FOR_FACTORIES = jr_str(jr_lit(jls_95e7c45bdcb8a5db)) ))
         (( l_FOR_RESOURCE = jr_str(jr_lit(jls_0894972ffb621a1c)) ))
@@ -282,7 +286,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_isFeature_0(l_featureInterface)) )); then
+            if (( (jt(jm_isFeature_0(l_featureInterface)) && (jexc == 0)) )); then
                 (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(StringUtil__s_getInstance_0(), l_featureInterface)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -299,6 +303,8 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -308,6 +314,8 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then

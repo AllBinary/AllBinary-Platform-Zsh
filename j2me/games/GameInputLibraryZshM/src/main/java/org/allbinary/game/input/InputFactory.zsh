@@ -75,11 +75,13 @@ InputFactory__initFields() {
 functions -M InputFactory__initFields 1 1
 InputFactory__s_getInstance_0() {
     (( InputFactory__clinit() ))
-    if (( jt(jb((InputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((InputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( InputFactory__sset_instance(InputFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( InputFactory__sget_instance() )); return
     (( 0 )); return
@@ -94,6 +96,9 @@ InputFactory__init_0() {
     fi
     (( InputFactory__initFields(this) ))
     (( l_size = jr_alen(InputFactory__uget_inputIntegerArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N68488 = 1 ))
     while true; do
@@ -145,12 +150,14 @@ InputFactory__m_getInstanceById_1__pI() {
     if (( jt(jb((l_id < 0))) )); then
         (( l_id = ji((0 - l_id)) ))
     fi
-    if (( jt(jb((l_id > jr_alen(InputFactory__uget_inputIntegerArray(this))))) )); then
+    if (( (jt(jb((l_id > jr_alen(InputFactory__uget_inputIntegerArray(this))))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(InputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_40bf372778d346e5))), l_id)), this, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( InputFactory__uget_NO_INPUT(this) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jr_aget(InputFactory__uget_inputIntegerArray(this), l_id) )); return
     (( 0 )); return

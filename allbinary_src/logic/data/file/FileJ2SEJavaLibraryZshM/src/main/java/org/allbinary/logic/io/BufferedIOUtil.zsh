@@ -68,7 +68,7 @@ BufferedIOUtil__s_copy_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    while (( jt(jm_ready_0(l_tmpIn)) )); do
+    while (( (jt(jm_ready_0(l_tmpIn)) && (jexc == 0)) )); do
         (( l_line = jm_readLine_0(l_tmpIn) ))
         if (( (jexc != 0) )); then
             break

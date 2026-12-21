@@ -99,7 +99,7 @@ GameConfigurationTextInput__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hOO(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this), this) ))
+    (( jm_put_2__hSO__xString_0(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

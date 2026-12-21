@@ -64,8 +64,10 @@ CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompos
     local -i l_ownerLayer=0 l_collisionLayer=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collisionLayer = p_collisionLayer ))
-    if (( jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)))) )); then
+    if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)))) && (jexc == 0)) )); then
         (( CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

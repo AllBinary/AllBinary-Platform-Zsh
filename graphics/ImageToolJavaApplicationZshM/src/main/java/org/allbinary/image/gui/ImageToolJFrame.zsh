@@ -624,18 +624,20 @@ ImageToolJFrame__m_onFiles_1__pA__xFileA() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N82111 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_files))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_files))))) || (jexc != 0)) )); then
                 break
             fi
             (( jr_aset(l_bufferedImageArray, l_index, ImageIO__s_read_1__hO(jr_aget(l_files, l_index))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jr_aget(l_bufferedImageArray, l_index) == 0))) )); then
-                (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_2fb13e0e5f9682ed)), jr_strOf(jm_getPath_0(jr_aget(l_files, l_index)))))) ))
+            if (( (jt(jb((jr_aget(l_bufferedImageArray, l_index) == 0))) && (jexc == 0)) )); then
+                (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_2fb13e0e5f9682ed)), jm_getPath_0(jr_aget(l_files, l_index))))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -1771,7 +1773,7 @@ ImageToolJFrame_15__m_extractIndexNumberIfAnyFromFileName_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_i = Integer__s_parseInt_1__hS(l_number) ))
+        (( l_i = jr_keep(Integer__s_parseInt_1__hS(l_number), l_i) ))
         if (( (jexc != 0) )); then
             break
         fi

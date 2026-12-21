@@ -74,11 +74,13 @@ DisposalUtil__m_dispose_1__pO__xResource() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0
     (( l_resource = p_resource ))
-    if (( jt(jnot(jm_isDisposed_0(l_resource))) )); then
+    if (( (jt(jnot(jm_isDisposed_0(l_resource))) && (jexc == 0)) )); then
         (( jm_dispose_0(l_resource) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

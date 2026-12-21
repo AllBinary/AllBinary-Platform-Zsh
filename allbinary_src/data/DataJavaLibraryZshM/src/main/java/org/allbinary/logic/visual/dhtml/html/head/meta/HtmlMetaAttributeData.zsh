@@ -62,8 +62,10 @@ HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData() {
     local -i this=${1/#$jMIN/$jMINX} p_htmlMetaAttributeData=${2/#$jMIN/$jMINX}
     local -i l_htmlMetaAttributeData=0
     (( l_htmlMetaAttributeData = p_htmlMetaAttributeData ))
-    if (( jt(jb((jgetf_id(l_htmlMetaAttributeData) == HtmlMetaAttributeData__uget_id(this)))) )); then
+    if (( (jt(jb((jgetf_id(l_htmlMetaAttributeData) == HtmlMetaAttributeData__uget_id(this)))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

@@ -190,7 +190,7 @@ UpdateOrderHelper__m_getFormData_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( UpdateOrderHelper__uset_tax(this, jm_getParameter_1__hU(UpdateOrderHelper__uget_request(this), OrderHistoryData__sget_TAX())) ))
+    (( UpdateOrderHelper__uset_tax(this, jm_getParameter_1__hS(UpdateOrderHelper__uget_request(this), OrderHistoryData__sget_TAX())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -346,7 +346,7 @@ UpdateOrderHelper__m_update_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_2__hUS__x0_String(l_orderHashMap, OrderHistoryData__sget_TAX(), UpdateOrderHelper__uget_tax(this)) ))
+        (( jm_put_2__hSS(l_orderHashMap, OrderHistoryData__sget_TAX(), UpdateOrderHelper__uget_tax(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -382,11 +382,13 @@ UpdateOrderHelper__m_update_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(UpdateOrderHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_8d46c0eba03b9e90))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_success )); return
         break
@@ -395,11 +397,13 @@ UpdateOrderHelper__m_update_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_1fdb63eee63ab9d1)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(UpdateOrderHelper__uget_logUtil(this), jgetf_EXCEPTION(UpdateOrderHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_error )); return
     fi

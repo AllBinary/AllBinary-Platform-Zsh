@@ -126,26 +126,34 @@ BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosit
     while true; do
         (( jswitch_N70084 = l_direction ))
         if (( (jswitch_N70084 == 0) )); then
-            if (( jt(jb((ji((jm_getColumn_0(l_oldGeographicMapCellPosition) - 1)) >= 0))) )); then
+            if (( (jt(jb((ji((jm_getColumn_0(l_oldGeographicMapCellPosition) - 1)) >= 0))) && (jexc == 0)) )); then
                 (( jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), ji((jm_getColumn_0(l_oldGeographicMapCellPosition) - 1)), jm_getRow_0(l_oldGeographicMapCellPosition)) )); return
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() )); return
             fi
         elif (( (jswitch_N70084 == 1) )); then
-            if (( jt(jb((ji((jm_getColumn_0(l_oldGeographicMapCellPosition) + 1)) < jm_getColumns_0(jm_getAllBinaryTiledLayer_0(this))))) )); then
+            if (( (jt(jb((ji((jm_getColumn_0(l_oldGeographicMapCellPosition) + 1)) < jm_getColumns_0(jm_getAllBinaryTiledLayer_0(this))))) && (jexc == 0)) )); then
                 (( jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), ji((jm_getColumn_0(l_oldGeographicMapCellPosition) + 1)), jm_getRow_0(l_oldGeographicMapCellPosition)) )); return
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() )); return
             fi
         elif (( (jswitch_N70084 == 2) )); then
-            if (( jt(jb((ji((jm_getRow_0(l_oldGeographicMapCellPosition) - 1)) >= 0))) )); then
+            if (( (jt(jb((ji((jm_getRow_0(l_oldGeographicMapCellPosition) - 1)) >= 0))) && (jexc == 0)) )); then
                 (( jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), jm_getColumn_0(l_oldGeographicMapCellPosition), ji((jm_getRow_0(l_oldGeographicMapCellPosition) - 1))) )); return
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() )); return
             fi
         elif (( (jswitch_N70084 == 3) )); then
-            if (( jt(jb((ji((jm_getRow_0(l_oldGeographicMapCellPosition) + 1)) < jm_getRows_0(jm_getAllBinaryTiledLayer_0(this))))) )); then
+            if (( (jt(jb((ji((jm_getRow_0(l_oldGeographicMapCellPosition) + 1)) < jm_getRows_0(jm_getAllBinaryTiledLayer_0(this))))) && (jexc == 0)) )); then
                 (( jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), jm_getColumn_0(l_oldGeographicMapCellPosition), ji((jm_getRow_0(l_oldGeographicMapCellPosition) + 1))) )); return
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() )); return
             fi
@@ -175,8 +183,10 @@ BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_Geog
         if (( (!jt(jb((l_index < 4)))) )); then
             break
         fi
-        if (( jt(jb((l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition)))) )); then
+        if (( (jt(jb((l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition)))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -209,7 +219,7 @@ BasicGeographicMap__m_getCellPositionAtXY_2__pII() {
 functions -M BasicGeographicMap__m_getCellPositionAtXY_2__pII 3 3
 BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
-    local -i l_x=0 l_y=0 l_allBinaryTiledLayer=0 l_i_column=0 l_i_row=0 l_e=0
+    local -i l_x=0 l_y=0 l_allBinaryTiledLayer=0 l_i_column=0 l_i_row=0 jret_N71751=0 l_e=0
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_allBinaryTiledLayer = jm_getAllBinaryTiledLayer_0(this) ))
@@ -224,9 +234,13 @@ BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jm_getColumns_0(l_allBinaryTiledLayer) > l_i_column))) && jt(jb((jm_getRows_0(l_allBinaryTiledLayer) > l_i_row)))))) )); then
+    if (( (jt(jb((jt(jb((jm_getColumns_0(l_allBinaryTiledLayer) > l_i_column))) && jt(jb((jm_getRows_0(l_allBinaryTiledLayer) > l_i_row)))))) && (jexc == 0)) )); then
         while true; do
-            (( jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), l_i_column, l_i_row) )); return
+            (( jret_N71751 = jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), l_i_column, l_i_row) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N71751 )); return
             break
         done
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -237,6 +251,8 @@ BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() )); return
     fi
@@ -259,8 +275,10 @@ BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jm_getColumns_0(l_allBinaryTiledLayer) > l_i_column))) && jt(jb((jm_getRows_0(l_allBinaryTiledLayer) > l_i_row)))))) )); then
+    if (( (jt(jb((jt(jb((jm_getColumns_0(l_allBinaryTiledLayer) > l_i_column))) && jt(jb((jm_getRows_0(l_allBinaryTiledLayer) > l_i_row)))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -319,11 +337,13 @@ BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_Basic
             if (( (!jt(jb((l_rowIndex < l_i_rowMax)))) )); then
                 break
             fi
-            if (( jt(jb((jt(jb((jm_getColumns_0(l_allBinaryTiledLayer) > l_columnIndex))) && jt(jb((jm_getRows_0(l_allBinaryTiledLayer) > l_rowIndex)))))) )); then
+            if (( (jt(jb((jt(jb((jm_getColumns_0(l_allBinaryTiledLayer) > l_columnIndex))) && jt(jb((jm_getRows_0(l_allBinaryTiledLayer) > l_rowIndex)))))) && (jexc == 0)) )); then
                 (( jm_add_1__hU(l_geographicMapCellPositionList, jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), l_columnIndex, l_rowIndex)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -345,6 +365,9 @@ BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositi
     (( l_cellPositionArray = p_cellPositionArray ))
     (( l_hasChanged = 0 ))
     (( l_size = jr_alen(l_cellPositionArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_size2 = jr_alen(jr_aget(l_cellPositionArray, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -383,8 +406,10 @@ BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositi
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jr_aget(jr_aget(l_currentCellPositionArray, l_index), l_index2) != jr_aget(jr_aget(l_cellPositionArray, l_index), l_index2)))) )); then
+            if (( (jt(jb((jr_aget(jr_aget(l_currentCellPositionArray, l_index), l_index2) != jr_aget(jr_aget(l_cellPositionArray, l_index), l_index2)))) && (jexc == 0)) )); then
                 (( l_hasChanged = 1 ))
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then

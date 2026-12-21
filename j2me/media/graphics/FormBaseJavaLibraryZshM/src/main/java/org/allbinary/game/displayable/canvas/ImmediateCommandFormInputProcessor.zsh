@@ -72,7 +72,7 @@ ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent()
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) )); then
+        if (( (jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) && (jexc == 0)) )); then
             (( jm_processInputList_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -81,6 +81,8 @@ ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent()
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -107,7 +109,7 @@ ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent() 
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) )); then
+        if (( (jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) && (jexc == 0)) )); then
             (( jm_processInputList_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -116,6 +118,8 @@ ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent() 
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -142,7 +146,7 @@ ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) )); then
+        if (( (jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) && (jexc == 0)) )); then
             (( jm_processInputList_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -151,6 +155,8 @@ ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -177,7 +183,7 @@ ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGesture
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) )); then
+        if (( (jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) && (jexc == 0)) )); then
             (( jm_processInputList_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -186,6 +192,8 @@ ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGesture
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done

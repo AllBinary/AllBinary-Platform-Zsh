@@ -73,11 +73,23 @@ BaseImageAnimationFactory__init_7() {
     fi
     (( BaseImageAnimationFactory__uset_image(this, l_image) ))
     (( jsetf_width(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_width) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_height(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_height) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( BaseImageAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory) ))
     (( BaseImageAnimationFactory__uset_sequenceArray(this, l_sequenceArray) ))
     (( jsetf_dx(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dx) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_dy(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dy) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M BaseImageAnimationFactory__init_7 8 8
@@ -118,9 +130,17 @@ BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i l_scaleProperties=0
     (( l_scaleProperties = p_scaleProperties ))
     (( BaseImageAnimationFactory__uset_scaleProperties(this, l_scaleProperties) ))
-    if (( jt(jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(this))) )); then
+    if (( (jt(jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(this))) && (jexc == 0)) )); then
         (( jsetf_scaleWidth(BaseImageAnimationFactory__uget_scaleProperties(this), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_width(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this))))) * jf(jgetf_scaleX(BaseImageAnimationFactory__uget_scaleProperties(this))))))))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( jsetf_scaleHeight(BaseImageAnimationFactory__uget_scaleProperties(this), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_height(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this))))) * jf(jgetf_scaleY(BaseImageAnimationFactory__uget_scaleProperties(this))))))))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         :
     fi

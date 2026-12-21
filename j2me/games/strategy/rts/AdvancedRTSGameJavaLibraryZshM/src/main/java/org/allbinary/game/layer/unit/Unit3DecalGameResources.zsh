@@ -46,11 +46,13 @@ Unit3DecalGameResources__initFields() {
 functions -M Unit3DecalGameResources__initFields 1 1
 Unit3DecalGameResources__s_getInstance_0() {
     (( Unit3DecalGameResources__clinit() ))
-    if (( jt(jb((Unit3DecalGameResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((Unit3DecalGameResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( Unit3DecalGameResources__sset_instance(Unit3DecalGameResources__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( Unit3DecalGameResources__sget_instance() )); return
     (( 0 )); return
@@ -103,8 +105,10 @@ Unit3DecalGameResources__m_append_2__pSS() {
 functions -M Unit3DecalGameResources__m_append_2__pSS 3 3
 Unit3DecalGameResources__m_getString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(AndroidUtil__s_isAndroid_0()) )); then
+    if (( (jt(AndroidUtil__s_isAndroid_0()) && (jexc == 0)) )); then
         (( jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0())) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( BasicGameResources__m_getString_0(this) )); return
     fi

@@ -93,6 +93,9 @@ VectorCenterGenerator__m_calculate_1__pO__xHashMap() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_graphicItemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N70048 = 1 ))
     while true; do
@@ -107,11 +110,13 @@ VectorCenterGenerator__m_calculate_1__pO__xHashMap() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0()))) )); then
+        if (( (jt(jb((jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0()))) && (jexc == 0)) )); then
             (( jm_getInstance_1__hU(this, jm_getPoints_0(jm_getPointsInterface_0(l_item))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -133,11 +138,13 @@ VectorCenterGenerator__m_calculate_1__pO__xHashMap() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((VectorCenterGenerator__u_getHeight_0(this) > l_max))) )); then
+    if (( (jt(jb((VectorCenterGenerator__u_getHeight_0(this) > l_max))) && (jexc == 0)) )); then
         (( l_max = jm_getHeight_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_middle = jidiv(l_max, 2) ))
     (( l_commonLabels = CommonLabels__s_getInstance_0() ))
@@ -182,6 +189,9 @@ VectorCenterGenerator__m_transform_1__pO__xHashMap() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_graphicItemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N71514 = 1 ))
     while true; do
@@ -242,29 +252,37 @@ VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_getX_0(l_point) < VectorCenterGenerator__uget_minX(this)))) )); then
+            if (( (jt(jb((jm_getX_0(l_point) < VectorCenterGenerator__uget_minX(this)))) && (jexc == 0)) )); then
                 (( VectorCenterGenerator__uset_minX(this, jm_getX_0(l_point)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
-            if (( jt(jb((jm_getX_0(l_point) > VectorCenterGenerator__uget_maxX(this)))) )); then
+            if (( (jt(jb((jm_getX_0(l_point) > VectorCenterGenerator__uget_maxX(this)))) && (jexc == 0)) )); then
                 (( VectorCenterGenerator__uset_maxX(this, jm_getX_0(l_point)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
-            if (( jt(jb((jm_getY_0(l_point) < VectorCenterGenerator__uget_minY(this)))) )); then
+            if (( (jt(jb((jm_getY_0(l_point) < VectorCenterGenerator__uget_minY(this)))) && (jexc == 0)) )); then
                 (( VectorCenterGenerator__uset_minY(this, jm_getY_0(l_point)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
-            if (( jt(jb((jm_getY_0(l_point) > VectorCenterGenerator__uget_maxY(this)))) )); then
+            if (( (jt(jb((jm_getY_0(l_point) > VectorCenterGenerator__uget_maxY(this)))) && (jexc == 0)) )); then
                 (( VectorCenterGenerator__uset_maxY(this, jm_getY_0(l_point)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then

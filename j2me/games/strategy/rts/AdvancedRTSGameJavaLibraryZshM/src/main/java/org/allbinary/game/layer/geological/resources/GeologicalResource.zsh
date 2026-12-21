@@ -74,11 +74,13 @@ GeologicalResource__m_add_1__pI() {
     local -i l_value=0 l_max=0
     (( l_value = p_value ))
     (( l_max = Integer__sget_MAX_VALUE() ))
-    if (( jt(jb((ji((jm_getTotal_0(this) + l_value)) > l_max))) )); then
+    if (( (jt(jb((ji((jm_getTotal_0(this) + l_value)) > l_max))) && (jexc == 0)) )); then
         (( jm_setTotal_1__hI(this, l_max) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setTotal_1__hI(this, ji((jm_getTotal_0(this) + l_value))) ))
         if (( (jexc != 0) )); then
@@ -92,11 +94,13 @@ GeologicalResource__m_remove_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    if (( jt(jb((ji((jm_getTotal_0(this) - l_value)) < 0))) )); then
+    if (( (jt(jb((ji((jm_getTotal_0(this) - l_value)) < 0))) && (jexc == 0)) )); then
         (( jm_setTotal_1__hI(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setTotal_1__hI(this, ji((jm_getTotal_0(this) - l_value))) ))
         if (( (jexc != 0) )); then

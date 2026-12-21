@@ -78,7 +78,7 @@ StoreTagWorkFlowFactory__new_0() {
 functions -M StoreTagWorkFlowFactory__new_0 0 0
 StoreTagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_propertiesHashMap=${3/#$jMIN/$jMINX} p_pageContext=${4/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_propertiesHashMap=0 l_pageContext=0 l_workFlowClassName=0 l_stringBuffer=0 l_commonStrings=0 l_params=0 l_classes=0 l_e=0
+    local -i l_abeClientInformation=0 l_propertiesHashMap=0 l_pageContext=0 l_workFlowClassName=0 l_stringBuffer=0 l_commonStrings=0 l_params=0 l_classes=0 jret_N70435=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_propertiesHashMap = p_propertiesHashMap ))
     (( l_pageContext = p_pageContext ))
@@ -87,7 +87,7 @@ StoreTagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_H
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 break
@@ -116,6 +116,8 @@ StoreTagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_H
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_params = jr_newArray(2) ))
         if (( (jexc != 0) )); then
@@ -141,13 +143,17 @@ StoreTagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_H
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params) )); return
+        (( jret_N70435 = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N70435 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_workFlowClassName = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -180,6 +186,8 @@ StoreTagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_H
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then
@@ -188,7 +196,7 @@ StoreTagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_H
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_workFlowClassName = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -221,6 +229,8 @@ StoreTagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_H
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

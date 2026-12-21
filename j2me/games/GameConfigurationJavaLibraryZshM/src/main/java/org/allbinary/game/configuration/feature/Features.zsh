@@ -55,11 +55,13 @@ Features__initFields() {
 functions -M Features__initFields 1 1
 Features__s_getInstance_0() {
     (( Features__clinit() ))
-    if (( jt(jb((Features__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((Features__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( Features__sset_SINGLETON(Features__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( Features__sget_SINGLETON() )); return
     (( 0 )); return
@@ -106,11 +108,13 @@ Features__m_addDefault_1__pO__xFeature() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -119,7 +123,7 @@ Features__m_add_1__pO__xFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX}
     local -i l_gameFeature=0
     (( l_gameFeature = p_gameFeature ))
-    if (( jt(jnot(jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -132,6 +136,8 @@ Features__m_add_1__pO__xFeature() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -159,7 +165,7 @@ Features__m_remove_1__pO__xFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX}
     local -i l_gameFeature=0
     (( l_gameFeature = p_gameFeature ))
-    if (( jt(jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature)) )); then
+    if (( (jt(jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature)) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(Features__uget_logUtil(this), jgetf_START(Features__uget_commonStrings(this)), this, jgetf_REMOVE(Features__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -172,6 +178,8 @@ Features__m_remove_1__pO__xFeature() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -232,7 +240,7 @@ Features__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isOverScan_0(l_operatingSystemInterface)) )); then
+        if (( (jt(jm_isOverScan_0(l_operatingSystemInterface)) && (jexc == 0)) )); then
             (( jm_addDefault_1__hU(this, jgetf_NO_ORIENTATION(l_sensorFeatureFactory)) ))
             if (( (jexc != 0) )); then
                 break
@@ -241,6 +249,8 @@ Features__m_init_0() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_addDefault_1__hU(this, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory)) ))
             if (( (jexc != 0) )); then
@@ -299,11 +309,13 @@ Features__m_toggle_1__pO__xFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX}
     local -i l_gameFeature=0
     (( l_gameFeature = p_gameFeature ))
-    if (( jt(jm_isFeature_1__hO__xFeature(this, l_gameFeature)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(this, l_gameFeature)) && (jexc == 0)) )); then
         (( jm_remove_1__hO__xFeature(this, l_gameFeature) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_add_1__hO__xFeature(this, l_gameFeature) ))
         if (( (jexc != 0) )); then

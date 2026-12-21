@@ -156,7 +156,7 @@ AllBinaryTiledLayer__m_setCells_1__pA__xintAA() {
             if (( (!jt(jb((l_row < l_rows)))) )); then
                 break
             fi
-            (( jm_setCell_3__hIIU__xint_int_0(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)) ))
+            (( jm_setCell_3__hIII(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -205,15 +205,17 @@ AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int() {
             if (( (!jt(jb((l_row < l_rows)))) )); then
                 break
             fi
-            if (( jt(jb((l_fromTileId == jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)))) )); then
+            if (( (jt(jb((l_fromTileId == jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)))) && (jexc == 0)) )); then
                 (( jr_aset(jr_aget(l_mapTwoDArray, l_row), l_col, l_toTileId) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setCell_3__hIIU__xint_int_0(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)) ))
+                (( jm_setCell_3__hIII(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -341,8 +343,10 @@ AllBinaryTiledLayer__m_isOnTileLayer_2__pII() {
     local -i l_column=0 l_row=0
     (( l_column = p_column ))
     (( l_row = p_row ))
-    if (( jt(jb((jt(jb((jt(jb((jt(jb((jm_getColumns_0(this) > l_column))) && jt(jb((jm_getRows_0(this) > l_row)))))) && jt(jb((l_row >= 0)))))) && jt(jb((l_column >= 0)))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_getColumns_0(this) > l_column))) && jt(jb((jm_getRows_0(this) > l_row)))))) && jt(jb((l_row >= 0)))))) && jt(jb((l_column >= 0)))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

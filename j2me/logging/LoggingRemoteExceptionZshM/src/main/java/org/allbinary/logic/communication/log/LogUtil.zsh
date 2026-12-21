@@ -144,23 +144,29 @@ LogUtil__m_put_4__pSOSO__xString_Any_String_Any() {
     (( l_functionName = p_functionName ))
     (( l_exception = p_exception ))
     if (( jt(jb((l_exception != 0))) )); then
-        if (( jt(jb((jm_compareTo_1__hS(jr_classNameOf(l_exception), jm_getName_0(jr_str(jr_lit(jls_880b8eb30a401ebc)))) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jr_classNameOf(l_exception), jm_getName_0(jr_str(jr_lit(jls_880b8eb30a401ebc)))) == 0))) && (jexc == 0)) )); then
+            (( 0 )); return
+        elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jr_classNameOf(l_exception), jm_getName_0(jr_str(jr_lit(jls_32de58b15c3f2264)))) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jr_classNameOf(l_exception), jm_getName_0(jr_str(jr_lit(jls_32de58b15c3f2264)))) == 0))) && (jexc == 0)) )); then
+            (( 0 )); return
+        elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jt(LogUtil__uget_isFirstException(this)) || jt(jm_isTimeTNT_0(LogUtil__uget_timeDelayHelper(this)))))) )); then
+        if (( (jt(jb((jt(LogUtil__uget_isFirstException(this)) || jt(jm_isTimeTNT_0(LogUtil__uget_timeDelayHelper(this)))))) && (jexc == 0)) )); then
             (( l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
             (( LogUtil__uset_isFirstException(this, 0) ))
-            if (( jt(jb((jt(jb((l_anyType != 0))) && jt(jb((jr_classNameOf(l_anyType) != 0)))))) )); then
+            if (( (jt(jb((jt(jb((l_anyType != 0))) && jt(jb((jr_classNameOf(l_anyType) != 0)))))) && (jexc == 0)) )); then
                 (( l_className = jr_newString1(jr_classNameOf(l_anyType)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
             (( l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception) ))
             if (( (jexc != 0) )); then
@@ -222,6 +228,8 @@ LogUtil__m_put_4__pSOSO__xString_Any_String_Any() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     (( 0 )); return

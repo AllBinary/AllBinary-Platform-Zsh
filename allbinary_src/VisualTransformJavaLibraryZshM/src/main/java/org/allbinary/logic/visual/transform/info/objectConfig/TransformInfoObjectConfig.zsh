@@ -53,7 +53,7 @@ TransformInfoObjectConfig__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -85,6 +85,8 @@ TransformInfoObjectConfig__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -123,7 +125,7 @@ TransformInfoObjectConfig__init_2() {
             (( 0 )); return
         fi
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -155,6 +157,8 @@ TransformInfoObjectConfig__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -203,7 +207,7 @@ TransformInfoObjectConfig__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -235,6 +239,8 @@ TransformInfoObjectConfig__init_3() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -327,8 +333,10 @@ TransformInfoObjectConfig__m_containsView_1__pO__xTransformInfoInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hU(jm_getName_0(l_transformInfoInterface), jm_getValue_0(l_attrNode)) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hU(jm_getName_0(l_transformInfoInterface), jm_getValue_0(l_attrNode)) == 0))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -383,7 +391,7 @@ TransformInfoObjectConfig__m_getNodeVector_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((l_componentsNodeList != 0))) && jt(jb((jm_getLength_0(l_componentsNodeList) > 0)))))) )); then
+    if (( (jt(jb((jt(jb((l_componentsNodeList != 0))) && jt(jb((jm_getLength_0(l_componentsNodeList) > 0)))))) && (jexc == 0)) )); then
         (( l_viewNodeVector = DomSearchHelper__s_getAllNodes_2__hSU__xString_0(jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_getChildNodes_0(jm_item_1__hI(l_componentsNodeList, 0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -392,7 +400,7 @@ TransformInfoObjectConfig__m_getNodeVector_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -417,8 +425,12 @@ TransformInfoObjectConfig__m_getNodeVector_1__pS() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_viewNodeVector )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( BasicArrayListD__new_0() )); return
     (( 0 )); return
@@ -512,11 +524,13 @@ TransformInfoObjectConfig__m_getTransformsGroup_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_group=${2/#$jMIN/$jMINX}
     local -i l_group=0 l_viewVector=0 l_GROUP=0 l_componentsNodeList=0 l_componentsNode=0 l_length=0 l_index=0 jfirst_N77135=0 l_node=0 l_attributes=0 l_attrNode=0 l_value=0 l_viewNodeVector=0 l_numberOfViews=0 l_size=0 jfirst_N77773=0 l_viewNode=0
     (( l_group = p_group ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(TransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_13c66f4c79515cee)), l_group), this, jr_str(jr_lit(jls_39a626f2f67230c7))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_viewVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -530,7 +544,7 @@ TransformInfoObjectConfig__m_getTransformsGroup_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((l_componentsNodeList != 0))) && jt(jb((jm_getLength_0(l_componentsNodeList) > 0)))))) )); then
+    if (( (jt(jb((jt(jb((l_componentsNodeList != 0))) && jt(jb((jm_getLength_0(l_componentsNodeList) > 0)))))) && (jexc == 0)) )); then
         (( l_componentsNode = jm_item_1__hI(l_componentsNodeList, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -565,8 +579,10 @@ TransformInfoObjectConfig__m_getTransformsGroup_1__pS() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_compareTo_1__hS(l_value, l_group) == 0))) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(l_value, l_group) == 0))) && (jexc == 0)) )); then
                 (( l_componentsNode = l_node ))
+                break
+            elif (( (jexc != 0) )); then
                 break
             fi
         done
@@ -581,11 +597,13 @@ TransformInfoObjectConfig__m_getTransformsGroup_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(TransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_deb47706bd22c28c)), jr_strOfLong(l_numberOfViews)), this, jr_str(jr_lit(jls_39a626f2f67230c7))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_size = jm_size_0(l_viewNodeVector) ))
         if (( (jexc != 0) )); then
@@ -613,8 +631,10 @@ TransformInfoObjectConfig__m_getTransformsGroup_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             if (( jt(jb((l_componentsNodeList == 0))) )); then
                 (( jm_putF_3__hSOS__xString_0_String(TransformInfoObjectConfig__uget_logUtil(this), jr_str(jr_lit(jls_6d18f19d24a8ecba)), this, jr_str(jr_lit(jls_39a626f2f67230c7))) ))
                 if (( (jexc != 0) )); then
@@ -626,6 +646,8 @@ TransformInfoObjectConfig__m_getTransformsGroup_1__pS() {
                     (( 0 )); return
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     (( l_viewVector )); return
@@ -711,10 +733,14 @@ TransformInfoObjectConfig__m_getImportUriPath_0() {
 functions -M TransformInfoObjectConfig__m_getImportUriPath_0 1 1
 TransformInfoObjectConfig__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N79123=0 l_e=0
     while true; do
         if (( jt(jb((TransformInfoObjectConfig__uget_document(this) != 0))) )); then
-            (( XmlDocumentHelper__s_toString_1__hO(TransformInfoObjectConfig__uget_document(this)) )); return
+            (( jret_N79123 = XmlDocumentHelper__s_toString_1__hO(TransformInfoObjectConfig__uget_document(this)) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N79123 )); return
         else
             (( 0 )); return
         fi
@@ -723,11 +749,13 @@ TransformInfoObjectConfig__m_toString_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(TransformInfoObjectConfig__uget_logUtil(this), jr_str(jr_lit(jls_34ba7050af0e8ceb)), this, jgetf_TOSTRING(TransformInfoObjectConfig__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

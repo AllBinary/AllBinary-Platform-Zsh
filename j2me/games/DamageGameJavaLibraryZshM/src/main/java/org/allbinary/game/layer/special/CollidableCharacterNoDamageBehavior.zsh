@@ -67,12 +67,14 @@ CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory)))) )); then
+    if (( (jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory)))) && (jexc == 0)) )); then
         (( l_collidableDestroyableDamageableLayer = l_ownerLayer ))
         (( jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         :
     fi

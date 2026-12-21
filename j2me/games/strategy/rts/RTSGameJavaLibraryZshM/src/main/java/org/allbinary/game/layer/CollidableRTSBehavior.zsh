@@ -67,12 +67,18 @@ CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_Collidabl
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory)))) )); then
+    if (( (jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory)))) && (jexc == 0)) )); then
         :
-    elif (( jt(jb((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory)))) && (jexc == 0)) )); then
         (( CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
-        if (( jt(jb((jt(jb((jt(jb((jt(jb((jm_getX2_0(l_collidableInterfaceCompositeInterface) <= jm_getXP_0(l_ownerLayer)))) || jt(jb((jm_getY2_0(l_collidableInterfaceCompositeInterface) <= jm_getYP_0(l_ownerLayer))))))) || jt(jb((jm_getYP_0(l_collidableInterfaceCompositeInterface) >= jm_getY2_0(l_ownerLayer))))))) || jt(jb((jm_getXP_0(l_collidableInterfaceCompositeInterface) >= jm_getX2_0(l_ownerLayer))))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_getX2_0(l_collidableInterfaceCompositeInterface) <= jm_getXP_0(l_ownerLayer)))) || jt(jb((jm_getY2_0(l_collidableInterfaceCompositeInterface) <= jm_getYP_0(l_ownerLayer))))))) || jt(jb((jm_getYP_0(l_collidableInterfaceCompositeInterface) >= jm_getY2_0(l_ownerLayer))))))) || jt(jb((jm_getXP_0(l_collidableInterfaceCompositeInterface) >= jm_getX2_0(l_ownerLayer))))))) && (jexc == 0)) )); then
+            (( 0 )); return
+        elif (( (jexc != 0) )); then
             (( 0 )); return
         else
             (( 1 )); return
@@ -95,13 +101,17 @@ CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCom
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory)))) )); then
+    if (( (jt(jb((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory)))) && (jexc == 0)) )); then
         :
-    elif (( jt(jb((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory)))) && (jexc == 0)) )); then
         (( CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface) ))
         if (( (jexc != 0) )); then

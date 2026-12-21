@@ -69,14 +69,16 @@ DirectoryFileVisitor__m_visit_1__pO__xAny() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    while (( jt(jb((((l_aFile = jm_getParentFile_0(l_aFile))) != 0))) )); do
+    while (( (jt(jb((((l_aFile = jm_getParentFile_0(l_aFile))) != 0))) && (jexc == 0)) )); do
         (( l_index = ji((l_index + 1)) ))
     done
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jm_isDirectory_0(l_file)) && jt(jb((l_index < 5)))))) )); then
+    if (( (jt(jb((jt(jm_isDirectory_0(l_file)) && jt(jb((l_index < 5)))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

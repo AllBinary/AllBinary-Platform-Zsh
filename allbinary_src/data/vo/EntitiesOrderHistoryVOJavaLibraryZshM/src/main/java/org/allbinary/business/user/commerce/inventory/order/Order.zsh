@@ -98,7 +98,9 @@ Order__new_6() {
 functions -M Order__new_6 6 6
 Order__m_isIdValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jt(jb((jt(jb((jt(jb((jm_getId_0(this) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getId_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0)))))) || jt(jb((jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())))))) || jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this))))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_getId_0(this) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getId_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0)))))) || jt(jb((jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())))))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(this))))))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return
@@ -118,8 +120,10 @@ Order__m_getIdValidationInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jt(jb((jt(jb((jm_getId_0(this) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getId_0(this), l_EMPTY_STRING) == 0)))))) || jt(jb((jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())))))) || jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this))))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_getId_0(this) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getId_0(this), l_EMPTY_STRING) == 0)))))) || jt(jb((jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())))))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(this))))))) && (jexc == 0)) )); then
         (( jr_concat(jr_concat(jr_str(jr_lit(jls_2a5f83ba5fa4144c)), jr_strOfLong(OrderHistoryData__sget_MAXIDLEN())), jr_str(jr_lit(jls_73426286d74f14e5))) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_EMPTY_STRING )); return
     (( 0 )); return
@@ -347,6 +351,9 @@ Order__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_keyArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_node = jm_createElement_1__hS(l_document, OrderData__sget_ORDER()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

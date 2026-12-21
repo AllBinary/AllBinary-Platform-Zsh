@@ -107,7 +107,7 @@ StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA() {
 functions -M StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA 4 4
 StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_outputStream2=${3/#$jMIN/$jMINX} p_byteArray=${4/#$jMIN/$jMINX}
-    local -i l_inputStream=0 l_outputStream2=0 l_byteArray=0 l_outputStream=0 l_e=0 jsave_N69233=0
+    local -i l_inputStream=0 l_outputStream2=0 l_byteArray=0 l_outputStream=0 jretv=0 jretf=0 l_e=0 jsave_N69233=0
     (( l_inputStream = p_inputStream ))
     (( l_outputStream2 = p_outputStream2 ))
     (( l_byteArray = p_byteArray ))
@@ -117,17 +117,25 @@ StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toByteArray_0(l_outputStream) )); return
+        (( jretv = jm_toByteArray_0(l_outputStream) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jretf = 1 ))
+        break
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        (( jthrow(l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jthrow(l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-    fi
+        break
+    done
     (( jsave_N69233 = jexc ))
     (( jexc = 0 ))
     (( jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream) ))
@@ -139,6 +147,9 @@ StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA() {
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
+    fi
+    if (( jretf )); then
+        (( jretv )); return
     fi
     (( 0 )); return
 }

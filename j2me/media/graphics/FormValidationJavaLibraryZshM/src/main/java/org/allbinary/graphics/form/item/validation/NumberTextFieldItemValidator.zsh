@@ -166,7 +166,7 @@ NumberTextFieldItemValidator__m_toList_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_min(this)))) )); then
+            if (( (jt(jb((jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_min(this)))) && (jexc == 0)) )); then
                 (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -175,7 +175,9 @@ NumberTextFieldItemValidator__m_toList_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_max(this)))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_max(this)))) && (jexc == 0)) )); then
                 (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -184,6 +186,8 @@ NumberTextFieldItemValidator__m_toList_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             break
         done

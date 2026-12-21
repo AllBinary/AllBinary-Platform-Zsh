@@ -126,7 +126,7 @@ HtmlSelect__m_addOptions_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_hasNext_0(l_lineReader)) )); do
+        while (( (jt(jm_hasNext_0(l_lineReader)) && (jexc == 0)) )); do
             (( l_option = jm_next_0(l_lineReader) ))
             if (( (jexc != 0) )); then
                 break
@@ -185,11 +185,17 @@ HtmlSelect__m_getOptions_0() {
         (( 0 )); return
     fi
     (( l_result = jgetf_EMPTY_STRING(l_stringUtil) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_optionsArray = jm_toArray_0(HtmlSelect__uget_options(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_optionsSize = jr_alen(l_optionsArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_i = 0 ))
     (( jfirst_N70350 = 1 ))
     while true; do
@@ -204,11 +210,13 @@ HtmlSelect__m_getOptions_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) )); then
+        if (( (jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) && (jexc == 0)) )); then
             (( l_result = jr_concat(l_result, HtmlSelect__uget_STARTOPTION(this)) ))
             (( l_result = jr_concat(l_result, HtmlSelect__uget_END(this)) ))
             (( l_result = jr_concat(l_result, l_value) ))
             (( l_result = jr_concat(l_result, HtmlSelect__uget_ENDOPTION(this)) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -226,11 +234,17 @@ HtmlSelect__m_toString_0() {
         (( 0 )); return
     fi
     (( l_result = jgetf_EMPTY_STRING(l_stringUtil) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_attributeKeys = jm_toArray_0(jm_keySet_0(HtmlSelect__uget_otherAttributes(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_attributeSize = jr_alen(l_attributeKeys) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_result = HtmlSelect__uget_before(this) ))
     (( l_result = jr_concat(l_result, HtmlSelect__uget_STARTSELECT(this)) ))
     (( l_result = jr_concat(l_result, HtmlSelect__uget_NAME(this)) ))
@@ -257,21 +271,25 @@ HtmlSelect__m_toString_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) )); then
+        if (( (jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) && (jexc == 0)) )); then
             (( l_result = jr_concat(l_result, l_key) ))
             (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_0477fc9d21efa2ec))) ))
             (( l_result = jr_concat(l_result, l_value) ))
             (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_e40cccceb7367cbb))) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isMultiple_0(this)) )); then
+    if (( (jt(jm_isMultiple_0(this)) && (jexc == 0)) )); then
         (( l_result = jr_concat(l_result, jr_concat(jr_concat(jr_str(jr_lit(jls_9286618fe0b2c104)), HtmlSelect__uget_multiple(this)), jr_str(jr_lit(jls_9286618fe0b2c104)))) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_result = jr_concat(l_result, HtmlSelect__uget_END(this)) ))
-    (( l_result = jr_concat(l_result, jr_strOf(jm_getOptions_0(this))) ))
+    (( l_result = jr_concat(l_result, jm_getOptions_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

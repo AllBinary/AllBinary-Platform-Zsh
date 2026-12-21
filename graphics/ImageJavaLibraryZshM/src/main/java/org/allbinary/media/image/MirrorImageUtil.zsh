@@ -163,6 +163,9 @@ MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean() {
     (( l_cellHeight = l_height ))
     (( l_cellWidth = l_height ))
     (( l_numberOfFramesPerOrientation = jidiv(l_width, l_cellWidth) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_numberOfFrames = l_numberOfFramesPerOrientation ))
     if (( jt(l_verticle) )); then
         (( l_numberOfFrames = ji((l_numberOfFrames * 2)) ))

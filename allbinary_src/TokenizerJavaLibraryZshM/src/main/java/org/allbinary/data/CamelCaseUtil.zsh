@@ -119,7 +119,7 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_word = (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) ? l_word : jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1))))) ))
+        (( l_word = (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) ? l_word : jm_toString_0(jm_append_1__hS(jm_appendchar_1__hC(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1))))) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -123,11 +123,13 @@ VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_booleanValue_0(l_isShow)) )); then
+    if (( (jt(jm_booleanValue_0(l_isShow)) && (jexc == 0)) )); then
         (( jm_showVirtualKeyboard_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_hideVirtualKeyboard_0(this) ))
         if (( (jexc != 0) )); then

@@ -83,26 +83,34 @@ ImageCache__m_addListener_1__pO__xAny() {
 functions -M ImageCache__m_addListener_1__pO__xAny 2 2
 ImageCache__m_getIndex_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
-    local -i l_key=0 l_gdResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N75556=0
+    local -i l_key=0 l_gdResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N75597=0
     (( l_key = p_key ))
     (( l_gdResources = GDResources__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_resourceStringArray = jgetf_resourceStringArray(l_gdResources) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_size = jr_alen(l_resourceStringArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
-    (( jfirst_N75556 = 1 ))
+    (( jfirst_N75597 = 1 ))
     while true; do
-        if (( (!jfirst_N75556) )); then
+        if (( (!jfirst_N75597) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75556 = 0 ))
+        (( jfirst_N75597 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jb((jr_aget(l_resourceStringArray, l_index) == l_key))) )); then
+        if (( (jt(jb((jr_aget(l_resourceStringArray, l_index) == l_key))) && (jexc == 0)) )); then
             (( l_index )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -134,7 +142,7 @@ ImageCache__m_get_3__pSII() {
         (( 0 )); return
     fi
     if (( jt(jb((l_image == NullImage__sget_NULL_IMAGE()))) )); then
-        (( ImageCache__uset_volume(this, jladd(ImageCache__uget_volume(this), ji((l_width * l_height)))) ))
+        (( ImageCache__uset_volume(this, ji((ImageCache__uget_volume(this) + ji((l_width * l_height))))) ))
         if (( jt(jb((ImageCache__uget_volume(this) > 32000))) )); then
             (( jm_gc_0(ImageCache__uget_tsUtil(this)) ))
             if (( (jexc != 0) )); then
@@ -147,7 +155,7 @@ ImageCache__m_get_3__pSII() {
             (( 0 )); return
         fi
         (( l_widths = ImageCache__uget_widths(this) ))
-        if (( jt(jb((ImageCache__uget_nextIndex(this) > ji((jr_alen(l_widths) - 1))))) )); then
+        if (( (jt(jb((ImageCache__uget_nextIndex(this) > ji((jr_alen(l_widths) - 1))))) && (jexc == 0)) )); then
             if (( jt(jb((l_foundIndex == ((-1))))) )); then
                 (( l_foundIndex = ImageCache__uget_nextIndex(this) ))
                 (( jr_aset(l_widths, ImageCache__uget_nextIndex(this), l_width) ))
@@ -164,6 +172,8 @@ ImageCache__m_get_3__pSII() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     (( l_image )); return
@@ -183,7 +193,7 @@ ImageCache__m_getWithKey_1__pO__xAny() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_resourceInputStream = jm_getResourceAsStream_1__hO__xString(l_resourceUtil, l_key) ))
+        (( l_resourceInputStream = jm_getResourceAsStream_1__hS(l_resourceUtil, l_key) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -194,7 +204,7 @@ ImageCache__m_getWithKey_1__pO__xAny() {
             fi
         fi
         while true; do
-            (( l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream) ))
+            (( l_image = jr_keep(jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream), l_image) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -235,8 +245,10 @@ ImageCache__m_getWithKey_1__pO__xAny() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(J2MEUtil__s_isHTML_0()) )); then
+        if (( (jt(J2MEUtil__s_isHTML_0()) && (jexc == 0)) )); then
             :
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jm_close_0(l_resourceInputStream) ))
             if (( (jexc != 0) )); then

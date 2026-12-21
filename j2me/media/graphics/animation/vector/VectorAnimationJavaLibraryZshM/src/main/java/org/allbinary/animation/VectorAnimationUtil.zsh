@@ -111,7 +111,7 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__
                 (( l_pointIndex = ji((l_pointIndex + 1)) ))
             fi
             (( jfirst_N66784 = 0 ))
-            if (( (!jt(jb((l_pointIndex < jr_alen(l_framePoints))))) )); then
+            if (( ((!jt(jb((l_pointIndex < jr_alen(l_framePoints))))) || (jexc != 0)) )); then
                 break
             fi
             (( jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 0, jr_aget(jr_aget(l_framePoints, l_pointIndex), 0)) ))
@@ -177,7 +177,7 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayLis
                 (( l_pointIndex = ji((l_pointIndex + 1)) ))
             fi
             (( jfirst_N67548 = 0 ))
-            if (( (!jt(jb((l_pointIndex < jr_alen(l_framePoints))))) )); then
+            if (( ((!jt(jb((l_pointIndex < jr_alen(l_framePoints))))) || (jexc != 0)) )); then
                 break
             fi
             (( jr_aset(jr_aget(jr_aget(l_points, l_index), l_pointIndex), 0, jr_aget(jr_aget(l_framePoints, l_pointIndex), 0)) ))

@@ -132,11 +132,13 @@ CanvasJPanel__init_4() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(LOGGING__s_contains_1__hU(LOGGING__sget_GRAPHICSCREATION())) )); then
+        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_GRAPHICSCREATION())) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(CanvasJPanel__uget_guiLog(this), jr_str(jr_lit(jls_4ff7b0af4b8a2ff5)), this, jr_str(jr_lit(jls_59d9cc926885d453)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -199,6 +201,9 @@ CanvasJPanel__init_3() {
             break
         fi
         (( l_size = jr_alen(l_graphicItemArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_index = 0 ))
         (( jfirst_N81375 = 1 ))
         while true; do
@@ -225,7 +230,7 @@ CanvasJPanel__init_3() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setAngle_1__hU(this, jm_getAngle_0(l_canvasDom)) ))
+        (( jm_setAngle_1__hD(this, jm_getAngle_0(l_canvasDom)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -246,11 +251,13 @@ CanvasJPanel__init_3() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(LOGGING__s_contains_1__hU(LOGGING__sget_GRAPHICSCREATION())) )); then
+        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_GRAPHICSCREATION())) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(CanvasJPanel__uget_guiLog(this), jr_str(jr_lit(jls_4ff7b0af4b8a2ff5)), this, jr_str(jr_lit(jls_59d9cc926885d453)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -339,8 +346,14 @@ CanvasJPanel__m_setCanvasSize_2__pII() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( jsetf_isGridPossible(CanvasJPanel__uget_grid(this), 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     if (( jt(jb((l_x <= 0))) )); then
         (( jsetf_isGridPossible(CanvasJPanel__uget_grid(this), 0) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( jthrow(GraphicsException__new_3(jr_concat(jr_str(jr_lit(jls_25732730535e3dd7)), jr_strOfLong(l_x)), this, jr_str(jr_lit(jls_0cf0f008e2131f51)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -348,22 +361,38 @@ CanvasJPanel__m_setCanvasSize_2__pII() {
     fi
     if (( jt(jb((l_y <= 0))) )); then
         (( jsetf_isGridPossible(CanvasJPanel__uget_grid(this), 0) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( jthrow(GraphicsException__new_3(jr_concat(jr_str(jr_lit(jls_3510d68943fb9ffc)), jr_strOfLong(l_y)), this, jr_str(jr_lit(jls_0cf0f008e2131f51)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    if (( jt(jb((l_x > jm_getWidth_0(this)))) )); then
+    if (( (jt(jb((l_x > jm_getWidth_0(this)))) && (jexc == 0)) )); then
         (( jsetf_isGridPossible(CanvasJPanel__uget_grid(this), 0) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((l_y > jm_getHeight_0(this)))) )); then
+    if (( (jt(jb((l_y > jm_getHeight_0(this)))) && (jexc == 0)) )); then
         (( jsetf_isGridPossible(CanvasJPanel__uget_grid(this), 0) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_setCanvasDimension_1__hO__xIntegerDimension(this, IntegerDimension__new_2(l_x, l_y)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( jsetf_isChanged(CanvasJPanel__uget_grid(this), 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M CanvasJPanel__m_setCanvasSize_2__pII 3 3
@@ -384,23 +413,30 @@ CanvasJPanel__m_setGrid_2__pII() {
     (( l_xSize = p_xSize ))
     (( l_ySize = p_ySize ))
     while true; do
-        if (( jt(jb((jt(jb((l_xSize >= jidiv(jm_getWidth_0(CanvasJPanel__u_getCanvasDimension_0(this)), 2)))) || jt(jb((l_xSize < 1)))))) )); then
+        if (( (jt(jb((jt(jb((l_xSize >= jidiv(jm_getWidth_0(CanvasJPanel__u_getCanvasDimension_0(this)), 2)))) || jt(jb((l_xSize < 1)))))) && (jexc == 0)) )); then
             (( jthrow(GraphicsException__new_3(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_25732730535e3dd7)), jr_strOfLong(l_xSize)), jr_str(jr_lit(jls_314532fdf81724e5))), jr_strOfLong(jm_getWidth_0(CanvasJPanel__u_getCanvasDimension_0(this)))), this, jr_str(jr_lit(jls_65a77fbaebd1df8a)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jb((l_ySize >= jidiv(jm_getHeight_0(CanvasJPanel__u_getCanvasDimension_0(this)), 2)))) || jt(jb((l_ySize < 1)))))) )); then
+        if (( (jt(jb((jt(jb((l_ySize >= jidiv(jm_getHeight_0(CanvasJPanel__u_getCanvasDimension_0(this)), 2)))) || jt(jb((l_ySize < 1)))))) && (jexc == 0)) )); then
             (( jthrow(GraphicsException__new_3(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_ec6240fb456bd133)), jr_strOfLong(l_ySize)), jr_str(jr_lit(jls_5b4f24bc38ee0a4b))), jr_strOfLong(jm_getHeight_0(CanvasJPanel__u_getCanvasDimension_0(this)))), this, jr_str(jr_lit(jls_65a77fbaebd1df8a)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jsetf_grid(CanvasJPanel__uget_grid(this), jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_xSize, l_ySize)) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( jsetf_isChanged(CanvasJPanel__uget_grid(this), 1) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -429,6 +465,9 @@ CanvasJPanel__m_setDefaultGrid_0() {
         (( 0 )); return
     fi
     (( jsetf_isChanged(CanvasJPanel__uget_grid(this), 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M CanvasJPanel__m_setDefaultGrid_0 1 1
@@ -469,6 +508,9 @@ CanvasJPanel__m_explodeAll_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_graphicItemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N84132 = 1 ))
     while true; do
@@ -487,8 +529,8 @@ CanvasJPanel__m_explodeAll_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getName_0(l_graphicItem) == LinesGraphicItem__s_getStaticName_0()))) )); then
-            while (( jt(jb((jm_getSize_0(jm_getPointsInterface_0(l_graphicItem)) > 2))) )); do
+        if (( (jt(jb((jm_getName_0(l_graphicItem) == LinesGraphicItem__s_getStaticName_0()))) && (jexc == 0)) )); then
+            while (( (jt(jb((jm_getSize_0(jm_getPointsInterface_0(l_graphicItem)) > 2))) && (jexc == 0)) )); do
                 (( l_newGraphicItem = jm_getInstance_1__hO(jm_getInstance_1__hS(GraphicItemFactory__s_getInstance_0(), jm_getName_0(l_graphicItem)), this) ))
                 if (( (jexc != 0) )); then
                     break
@@ -519,6 +561,8 @@ CanvasJPanel__m_explodeAll_0() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -579,6 +623,9 @@ CanvasJPanel__m_explode_2__pII() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_graphicItemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N85271 = 1 ))
     while true; do
@@ -640,6 +687,9 @@ CanvasJPanel__m_mirror_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_graphicItemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N85968 = 1 ))
     while true; do
@@ -718,11 +768,13 @@ CanvasJPanel__m_setNewTool_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getSelectedTool_0(this) == 0))) )); then
+        if (( (jt(jb((jm_getSelectedTool_0(this) == 0))) && (jexc == 0)) )); then
             (( jthrow(GraphicsException__new_3(jr_str(jr_lit(jls_a56302555e24b792)), this, jr_str(jr_lit(jls_66602fca05a34abe)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -764,6 +816,9 @@ CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO__xHashMap() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_mutableTreeNodeArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N87107 = 1 ))
     while true; do
@@ -806,8 +861,10 @@ CanvasJPanel__m_getXPixelsPerWorkAreaPixel_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getZoom_0(jm_getGrid_0(this)) == 1))) )); then
+    if (( (jt(jb((jm_getZoom_0(jm_getGrid_0(this)) == 1))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_x )); return
     fi
@@ -821,8 +878,10 @@ CanvasJPanel__m_getYPixelsPerWorkAreaPixel_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getZoom_0(jm_getGrid_0(this)) == 1))) )); then
+    if (( (jt(jb((jm_getZoom_0(jm_getGrid_0(this)) == 1))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_y )); return
     fi
@@ -848,6 +907,9 @@ CanvasJPanel__m_drawItems_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_graphicItemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N88041 = 1 ))
     while true; do
@@ -906,7 +968,7 @@ CanvasJPanel__m_drawGrid_1__pO__xGraphics() {
             (( l_value = ji((l_value + jm_getYPixelsPerWorkAreaPixel_0(this))) ))
         fi
         (( jfirst_N88634 = 0 ))
-        if (( (!jt(jb((l_value <= ji((jm_getHeight_0(this) - l_yAdjust)))))) )); then
+        if (( ((!jt(jb((l_value <= ji((jm_getHeight_0(this) - l_yAdjust)))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_drawLine_4__hIIII(l_graphics, l_xLeft, l_value, l_xRight, l_value) ))
@@ -924,7 +986,7 @@ CanvasJPanel__m_drawGrid_1__pO__xGraphics() {
             (( l_value = ji((l_value + jm_getYPixelsPerWorkAreaPixel_0(this))) ))
         fi
         (( jfirst_N88794 = 0 ))
-        if (( (!jt(jb((l_value <= ji((jm_getWidth_0(this) - l_xAdjust)))))) )); then
+        if (( ((!jt(jb((l_value <= ji((jm_getWidth_0(this) - l_xAdjust)))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_drawLine_4__hIIII(l_graphics, l_value, l_yUpper, l_value, l_yLower) ))
@@ -943,7 +1005,7 @@ CanvasJPanel__m_paint_1__pO__xGraphics() {
     local -i l_graphics=0 l_e=0
     (( l_graphics = p_graphics ))
     while true; do
-        if (( jt(jgetf_isChanged(jm_getGrid_0(this))) )); then
+        if (( (jt(jgetf_isChanged(jm_getGrid_0(this))) && (jexc == 0)) )); then
             (( jm_setColor_1__hO(l_graphics, CanvasJPanel__sget_backgroundColor()) ))
             if (( (jexc != 0) )); then
                 break
@@ -952,7 +1014,7 @@ CanvasJPanel__m_paint_1__pO__xGraphics() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jt(jb((jt(jb((jm_getZoom_0(jm_getGrid_0(this)) > 2))) && jt(jgetf_isGridOn(jm_getGrid_0(this)))))) && jt(jgetf_isGridPossible(jm_getGrid_0(this)))))) )); then
+            if (( (jt(jb((jt(jb((jt(jb((jm_getZoom_0(jm_getGrid_0(this)) > 2))) && jt(jgetf_isGridOn(jm_getGrid_0(this)))))) && jt(jgetf_isGridPossible(jm_getGrid_0(this)))))) && (jexc == 0)) )); then
                 (( jm_setDefaultGrid_0(this) ))
                 if (( (jexc != 0) )); then
                     break
@@ -961,6 +1023,8 @@ CanvasJPanel__m_paint_1__pO__xGraphics() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( jm_drawItems_1__hO__xGraphics(this, l_graphics) ))
             if (( (jexc != 0) )); then
@@ -971,6 +1035,11 @@ CanvasJPanel__m_paint_1__pO__xGraphics() {
                 break
             fi
             (( jsetf_isChanged(CanvasJPanel__uget_grid(this), 0) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -988,6 +1057,9 @@ CanvasJPanel__m_repaint_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((CanvasJPanel__uget_grid(this) != 0))) )); then
         (( jsetf_isChanged(CanvasJPanel__uget_grid(this), 1) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     fi
     (( JPanel__m_repaint_0(this) ))
     if (( (jexc != 0) )); then
@@ -1005,6 +1077,9 @@ functions -M CanvasJPanel__m_toDom_0 1 1
 CanvasJPanel__m_changed_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jsetf_isChanged(CanvasJPanel__uget_grid(this), 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M CanvasJPanel__m_changed_0 1 1
@@ -1012,11 +1087,11 @@ CanvasJPanel__m_mouseClicked_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX}
     local -i l_mouseEvent=0 l_graphicItem=0
     (( l_mouseEvent = p_mouseEvent ))
-    (( jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_CLICKED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent)))) ))
+    (( jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_CLICKED_LABEL(MouseStrings__s_getInstance_0()), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jm_getSelectedTool_0(this) != 0))) && jt(jm_isActive_0(jm_getSelectedTool_0(this)))))) )); then
+    if (( (jt(jb((jt(jb((jm_getSelectedTool_0(this) != 0))) && jt(jm_isActive_0(jm_getSelectedTool_0(this)))))) && (jexc == 0)) )); then
         (( l_graphicItem = jm_getSelectedTool_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -1025,6 +1100,8 @@ CanvasJPanel__m_mouseClicked_1__pO__xMouseEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setNewTool_0(this) ))
         if (( (jexc != 0) )); then
@@ -1042,6 +1119,9 @@ CanvasJPanel__m_mouseClicked_1__pO__xMouseEvent() {
         fi
     fi
     (( jsetf_isChanged(CanvasJPanel__uget_grid(this), 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_repaint_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -1065,7 +1145,7 @@ CanvasJPanel__m_mouseEntered_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX}
     local -i l_mouseEvent=0
     (( l_mouseEvent = p_mouseEvent ))
-    (( jm_setStatusNoLog_1__hO(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent)) ))
+    (( jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1076,7 +1156,7 @@ CanvasJPanel__m_mouseExited_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX}
     local -i l_mouseEvent=0
     (( l_mouseEvent = p_mouseEvent ))
-    (( jm_setStatusNoLog_1__hO(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent)) ))
+    (( jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1087,11 +1167,11 @@ CanvasJPanel__m_mousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX}
     local -i l_mouseEvent=0 l_graphicItem=0
     (( l_mouseEvent = p_mouseEvent ))
-    (( jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_PRESSED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent)))) ))
+    (( jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_PRESSED_LABEL(MouseStrings__s_getInstance_0()), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getSelectedTool_0(this) != 0))) )); then
+    if (( (jt(jb((jm_getSelectedTool_0(this) != 0))) && (jexc == 0)) )); then
         (( l_graphicItem = jm_getSelectedTool_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -1100,12 +1180,17 @@ CanvasJPanel__m_mousePressed_1__pO__xMouseEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_requestFocus_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( jsetf_isChanged(CanvasJPanel__uget_grid(this), 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_repaint_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -1117,7 +1202,7 @@ CanvasJPanel__m_mouseReleased_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX}
     local -i l_mouseEvent=0 l_graphicItem=0
     (( l_mouseEvent = p_mouseEvent ))
-    (( jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_RELEASED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent)))) ))
+    (( jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_RELEASED_LABEL(MouseStrings__s_getInstance_0()), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1136,6 +1221,9 @@ CanvasJPanel__m_mouseReleased_1__pO__xMouseEvent() {
         (( 0 )); return
     fi
     (( jsetf_isChanged(CanvasJPanel__uget_grid(this), 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_repaint_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -1147,7 +1235,7 @@ CanvasJPanel__m_mouseDragged_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX}
     local -i l_mouseEvent=0 l_graphicItem=0
     (( l_mouseEvent = p_mouseEvent ))
-    (( jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_DRAGGED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent)))) ))
+    (( jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_DRAGGED_LABEL(MouseStrings__s_getInstance_0()), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1166,6 +1254,9 @@ CanvasJPanel__m_mouseDragged_1__pO__xMouseEvent() {
         (( 0 )); return
     fi
     (( jsetf_isChanged(CanvasJPanel__uget_grid(this), 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_repaint_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -1177,11 +1268,11 @@ CanvasJPanel__m_mouseMoved_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_mouseEvent=${2/#$jMIN/$jMINX}
     local -i l_mouseEvent=0 l_graphicItem=0
     (( l_mouseEvent = p_mouseEvent ))
-    (( jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_MOVED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent)))) ))
+    (( jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_MOVED_LABEL(MouseStrings__s_getInstance_0()), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jm_getSelectedTool_0(this) != 0))) && jt(jm_isActive_0(jm_getSelectedTool_0(this)))))) )); then
+    if (( (jt(jb((jt(jb((jm_getSelectedTool_0(this) != 0))) && jt(jm_isActive_0(jm_getSelectedTool_0(this)))))) && (jexc == 0)) )); then
         (( l_graphicItem = jm_getSelectedTool_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -1190,12 +1281,17 @@ CanvasJPanel__m_mouseMoved_1__pO__xMouseEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_requestFocus_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( jsetf_isChanged(CanvasJPanel__uget_grid(this), 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_repaint_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -1249,6 +1345,9 @@ CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent() {
             break
         fi
         (( l_size = jr_alen(l_graphicItemArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_index = 0 ))
         (( jfirst_N92250 = 1 ))
         while true; do
@@ -1267,28 +1366,38 @@ CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_isActive_0(l_graphicItemInterface)) )); then
-                if (( jt(jb((l_keyCode == jgetf_VK_UP(l_keyEvent)))) )); then
+            if (( (jt(jm_isActive_0(l_graphicItemInterface)) && (jexc == 0)) )); then
+                if (( (jt(jb((l_keyCode == jgetf_VK_UP(l_keyEvent)))) && (jexc == 0)) )); then
                     (( jm_translate_2__hII(l_graphicItemInterface, 0, ((-1))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                elif (( jt(jb((l_keyCode == jgetf_VK_DOWN(l_keyEvent)))) )); then
+                elif (( (jexc != 0) )); then
+                    break
+                elif (( (jt(jb((l_keyCode == jgetf_VK_DOWN(l_keyEvent)))) && (jexc == 0)) )); then
                     (( jm_translate_2__hII(l_graphicItemInterface, 0, 1) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                elif (( jt(jb((l_keyCode == jgetf_VK_LEFT(l_keyEvent)))) )); then
+                elif (( (jexc != 0) )); then
+                    break
+                elif (( (jt(jb((l_keyCode == jgetf_VK_LEFT(l_keyEvent)))) && (jexc == 0)) )); then
                     (( jm_translate_2__hII(l_graphicItemInterface, ((-1)), 0) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                elif (( jt(jb((l_keyCode == jgetf_VK_RIGHT(l_keyEvent)))) )); then
+                elif (( (jexc != 0) )); then
+                    break
+                elif (( (jt(jb((l_keyCode == jgetf_VK_RIGHT(l_keyEvent)))) && (jexc == 0)) )); then
                     (( jm_translate_2__hII(l_graphicItemInterface, 1, 0) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -1303,7 +1412,7 @@ CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOUU__xString_0_0_0(CanvasJPanel__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_KEY_PRESSED(CanvasJPanel__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(CanvasJPanel__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_KEY_PRESSED(CanvasJPanel__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1311,7 +1420,7 @@ CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jm_getSelectedTool_0(this) != 0))) && jt(jm_isActive_0(jm_getSelectedTool_0(this)))))) )); then
+    if (( (jt(jb((jt(jb((jm_getSelectedTool_0(this) != 0))) && jt(jm_isActive_0(jm_getSelectedTool_0(this)))))) && (jexc == 0)) )); then
         (( jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str(jr_lit(jls_620ceb78982e0759))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -1324,6 +1433,8 @@ CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setNewTool_0(this) ))
         if (( (jexc != 0) )); then
@@ -1331,6 +1442,9 @@ CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent() {
         fi
     fi
     (( jsetf_isChanged(CanvasJPanel__uget_grid(this), 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_repaint_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -1506,7 +1620,7 @@ CanvasJPanel__m_rotate_1__pO__xMyGraphicItemEvent() {
         (( 0 )); return
     fi
     if (( jt(jb((l_graphicItem != 0))) )); then
-        (( jm_addAngle_1__hU(l_graphicItem, jm_getAngle_0(l_event)) ))
+        (( jm_addAngle_1__hD(l_graphicItem, jm_getAngle_0(l_event)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -62,7 +62,7 @@ CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO() {
     (( l_moveForSmallScreen = p_moveForSmallScreen ))
     (( l_backgroundBasicColor = p_backgroundBasicColor ))
     (( l_foregroundBasicColor = p_foregroundBasicColor ))
-    if (( jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_TOUCH_ENABLED(TouchFeatureFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_TOUCH_ENABLED(TouchFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_scrollSelectionForm = CommandCurrentSelectionForm__new_6(l_title, l_items, l_border, l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -72,6 +72,8 @@ CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO() {
             (( 0 )); return
         fi
         (( l_scrollSelectionForm )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( ScrollSelectionFormNoneFactory__s_getInstance_0() )); return
     fi

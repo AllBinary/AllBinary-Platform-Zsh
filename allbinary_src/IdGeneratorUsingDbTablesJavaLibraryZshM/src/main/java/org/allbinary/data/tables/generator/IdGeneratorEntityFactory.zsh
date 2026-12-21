@@ -52,10 +52,14 @@ IdGeneratorEntityFactory__new_0() {
 }
 functions -M IdGeneratorEntityFactory__new_0 0 0
 IdGeneratorEntityFactory__s_getInstance_0() {
-    local -i l_e=0 l_logUtil=0 l_commonStrings=0
+    local -i jret_N70363=0 l_e=0 l_logUtil=0 l_commonStrings=0
     (( IdGeneratorEntityFactory__clinit() ))
     while true; do
-        (( IdGeneratorEntity__new_0() )); return
+        (( jret_N70363 = IdGeneratorEntity__new_0() ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N70363 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

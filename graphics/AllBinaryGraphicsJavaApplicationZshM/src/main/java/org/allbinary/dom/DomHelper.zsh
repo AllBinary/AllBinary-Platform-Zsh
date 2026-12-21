@@ -142,7 +142,7 @@ DomHelper__m_createDocument_1__pO__xFile() {
 functions -M DomHelper__m_createDocument_1__pO__xFile 2 2
 DomHelper__m_toString_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_domSource=0 l_byteArrayOutputStream=0 l_streamResult=0 l_copyTransformerFactory=0 l_copyTransformer=0 l_e=0
+    local -i l_document=0 l_domSource=0 l_byteArrayOutputStream=0 l_streamResult=0 l_copyTransformerFactory=0 l_copyTransformer=0 jret_N70976=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_domSource = DOMSource__new_1(l_document) ))
@@ -169,7 +169,11 @@ DomHelper__m_toString_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toString_0(l_byteArrayOutputStream) )); return
+        (( jret_N70976 = jm_toString_0(l_byteArrayOutputStream) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N70976 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -255,8 +259,10 @@ DomHelper__m_getChildNodeList_2__pSO__xString_NodeList() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0))) && (jexc == 0)) )); then
             (( jm_getChildNodes_0(l_node) )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -300,11 +306,13 @@ DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getNodeType_0(l_node) != Node__sget_TEXT_NODE()))) )); then
+        if (( (jt(jb((jm_getNodeType_0(l_node) != Node__sget_TEXT_NODE()))) && (jexc == 0)) )); then
             (( jm_add_1__hO__xNode(l_list, l_node) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -340,11 +348,13 @@ DomHelper__m_getWithoutTextNodes_1__pO__xNodeList() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getNodeType_0(l_node) != Node__sget_TEXT_NODE()))) )); then
+        if (( (jt(jb((jm_getNodeType_0(l_node) != Node__sget_TEXT_NODE()))) && (jexc == 0)) )); then
             (( jm_add_1__hO__xNode(l_list, l_node) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -381,8 +391,10 @@ DomHelper__m_searchNodeList_2__pSO__xString_NodeList() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0))) && (jexc == 0)) )); then
             (( l_node )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -422,8 +434,10 @@ DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0))) && (jexc == 0)) )); then
             (( l_node )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

@@ -126,7 +126,7 @@ NativeLibraryHelperWrapper__m_unload_0() {
 functions -M NativeLibraryHelperWrapper__m_unload_0 1 1
 NativeLibraryHelperWrapper__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jr_concat(jr_str(jr_lit(jls_c5d203ce41939527)), jr_strOf(jm_getLibraryName_0(this))) )); return
+    (( jr_concat(jr_str(jr_lit(jls_c5d203ce41939527)), jm_getLibraryName_0(this)) )); return
     (( 0 )); return
 }
 functions -M NativeLibraryHelperWrapper__m_toString_0 1 1

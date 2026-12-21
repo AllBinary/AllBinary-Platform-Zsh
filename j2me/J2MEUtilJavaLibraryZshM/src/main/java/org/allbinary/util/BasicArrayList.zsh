@@ -191,7 +191,7 @@ BasicArrayList__m_remove_1__pO__xAny() {
             if (( (!jt(jb((l_index < BasicArrayList__uget_currentIndex(this))))) )); then
                 break
             fi
-            if (( jt(jb((jr_aget(BasicArrayList__uget_objectArray(this), l_index) == 0))) )); then
+            if (( (jt(jb((jr_aget(BasicArrayList__uget_objectArray(this), l_index) == 0))) && (jexc == 0)) )); then
                 (( l_numMoved = ji((ji((BasicArrayList__uget_currentIndex(this) - l_index)) - 1)) ))
                 if (( jt(jb((l_numMoved > 0))) )); then
                     (( jr_arraycopy(BasicArrayList__uget_objectArray(this), ji((l_index + 1)), BasicArrayList__uget_objectArray(this), l_index, l_numMoved) ))
@@ -204,6 +204,8 @@ BasicArrayList__m_remove_1__pO__xAny() {
                     break
                 fi
                 (( 1 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -220,7 +222,7 @@ BasicArrayList__m_remove_1__pO__xAny() {
             if (( (!jt(jb((l_index < BasicArrayList__uget_currentIndex(this))))) )); then
                 break
             fi
-            if (( jt(jb((jt(jb((l_anyType == jr_aget(BasicArrayList__uget_objectArray(this), l_index)))) || jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_index)))))) )); then
+            if (( (jt(jb((jt(jb((l_anyType == jr_aget(BasicArrayList__uget_objectArray(this), l_index)))) || jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_index)))))) && (jexc == 0)) )); then
                 (( l_numMoved = ji((ji((BasicArrayList__uget_currentIndex(this) - l_index)) - 1)) ))
                 if (( jt(jb((l_numMoved > 0))) )); then
                     (( jr_arraycopy(BasicArrayList__uget_objectArray(this), ji((l_index + 1)), BasicArrayList__uget_objectArray(this), l_index, l_numMoved) ))
@@ -233,6 +235,8 @@ BasicArrayList__m_remove_1__pO__xAny() {
                     break
                 fi
                 (( 1 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -262,8 +266,10 @@ BasicArrayList__m_removeAll2_1__pO__xBasicArrayList() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jm_remove_1__hO(this, jm_get_1__hI(l_list, l_index))) )); then
+        if (( (jt(jm_remove_1__hO(this, jm_get_1__hI(l_list, l_index))) && (jexc == 0)) )); then
             :
+        elif (( (jexc != 0) )); then
+            break
         else
             (( l_result = 0 ))
         fi
@@ -279,11 +285,14 @@ BasicArrayList__m_addAll2_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0 l_listSize=0 l_index=0 jfirst_N70110=0
     (( l_list = p_list ))
-    (( jm_ensureCapacity_1__hU(this, ji((BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list)))) ))
+    (( jm_ensureCapacity_1__hI(this, ji((BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_listSize = jgetf_currentIndex(l_list) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N70110 = 1 ))
     while true; do
@@ -323,6 +332,9 @@ BasicArrayList__m_addAll_1__pA__xAnyA() {
     local -i l_newObjectArray=0 l_numSize=0
     (( l_newObjectArray = p_newObjectArray ))
     (( l_numSize = jr_alen(l_newObjectArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_ensureCapacity_1__hI(this, ji((BasicArrayList__uget_currentIndex(this) + l_numSize))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -341,6 +353,9 @@ BasicArrayList__m_ensureCapacity_1__pI() {
     local -i l_minSize=0 l_oldCapacity=0 l_newCapacity=0
     (( l_minSize = p_minSize ))
     (( l_oldCapacity = jr_alen(BasicArrayList__uget_objectArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     if (( jt(jb((l_minSize > l_oldCapacity))) )); then
         (( l_newCapacity = ji(((jishr((ji((l_oldCapacity * 3))), 1)) + 1)) ))
         if (( jt(jb((l_newCapacity < l_minSize))) )); then
@@ -358,6 +373,9 @@ BasicArrayList__m_trimToSize_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_oldCapacity=0
     (( l_oldCapacity = jr_alen(BasicArrayList__uget_objectArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     if (( jt(jb((BasicArrayList__uget_currentIndex(this) < l_oldCapacity))) )); then
         (( BasicArrayList__uset_objectArray(this, jm_copyOf_2__hAI__x0_int(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this))) ))
         if (( (jexc != 0) )); then
@@ -382,8 +400,10 @@ BasicArrayList__m_indexOf_1__pO__xAny() {
             if (( (!jt(jb((l_i < BasicArrayList__uget_currentIndex(this))))) )); then
                 break
             fi
-            if (( jt(jb((jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0))) )); then
+            if (( (jt(jb((jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0))) && (jexc == 0)) )); then
                 (( l_i )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -400,8 +420,10 @@ BasicArrayList__m_indexOf_1__pO__xAny() {
             if (( (!jt(jb((l_i < BasicArrayList__uget_currentIndex(this))))) )); then
                 break
             fi
-            if (( jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i))) )); then
+            if (( (jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i))) && (jexc == 0)) )); then
                 (( l_i )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -427,8 +449,10 @@ BasicArrayList__m_lastIndexOf_1__pO__xAny() {
             if (( (!jt(jb((l_i >= 0)))) )); then
                 break
             fi
-            if (( jt(jb((jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0))) )); then
+            if (( (jt(jb((jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0))) && (jexc == 0)) )); then
                 (( l_i )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -445,8 +469,10 @@ BasicArrayList__m_lastIndexOf_1__pO__xAny() {
             if (( (!jt(jb((l_i >= 0)))) )); then
                 break
             fi
-            if (( jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i))) )); then
+            if (( (jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i))) && (jexc == 0)) )); then
                 (( l_i )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -589,18 +615,22 @@ BasicArrayList__m_toArrayType_1__pA__xAnyA() {
     local -i this=${1/#$jMIN/$jMINX} p_objectArray=${2/#$jMIN/$jMINX}
     local -i l_objectArray=0
     (( l_objectArray = p_objectArray ))
-    if (( jt(jb((jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this)))) )); then
+    if (( (jt(jb((jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this)))) && (jexc == 0)) )); then
         (( jm_copyOfType_3__hAIU__x0_int_0(BasicArrayList__uget_arrayUtil(this), BasicArrayList__uget_objectArray(this), BasicArrayList__uget_currentIndex(this), jr_classNameOf(l_objectArray)) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jr_arraycopy(BasicArrayList__uget_objectArray(this), 0, l_objectArray, 0, BasicArrayList__uget_currentIndex(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jr_alen(l_objectArray) > BasicArrayList__uget_currentIndex(this)))) )); then
+    if (( (jt(jb((jr_alen(l_objectArray) > BasicArrayList__uget_currentIndex(this)))) && (jexc == 0)) )); then
         (( jr_aset(l_objectArray, BasicArrayList__uget_currentIndex(this), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_objectArray )); return
     (( 0 )); return

@@ -86,17 +86,21 @@ ValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_isValid_0(l_streetAddress) == 0))) )); then
+        if (( (jt(jb((jm_isValid_0(l_streetAddress) == 0))) && (jexc == 0)) )); then
             (( jm_remove_1__hO__xStreetAddress(ValidationView__uget_streetAddressList(this), l_streetAddress) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(ValidationView__uget_streetAddressList(this)) < 1))) )); then
+    if (( (jt(jb((jm_size_0(ValidationView__uget_streetAddressList(this)) < 1))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return

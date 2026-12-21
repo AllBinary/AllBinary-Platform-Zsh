@@ -64,7 +64,7 @@ PaintableLayerComposite__m_paint_1__pO__xGraphics() {
     (( jfirst_N67620 = 1 ))
     while true; do
         (( jfirst_N67620 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_paint_1__hO__xGraphics(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics) ))
@@ -87,7 +87,7 @@ PaintableLayerComposite__m_paintThreed_1__pO__xGraphics() {
     (( jfirst_N67830 = 1 ))
     while true; do
         (( jfirst_N67830 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_paintableInterface = jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index) ))

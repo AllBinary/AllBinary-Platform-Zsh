@@ -135,7 +135,7 @@ FrameLog__m_addActions_1__pO__xBasicArrayList() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_addAction_1__hO__xString(this, jm_get_1__hI(l_vectorOfStrings, l_index)) ))
+        (( jm_addAction_1__hS(this, jm_get_1__hI(l_vectorOfStrings, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi

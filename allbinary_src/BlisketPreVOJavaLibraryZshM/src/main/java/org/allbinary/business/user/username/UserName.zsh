@@ -106,19 +106,25 @@ UserName__new_1() {
 functions -M UserName__new_1 1 1
 UserName__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N69096=0 l_e=0
     while true; do
-        (( jm_isValid_1__hS(this, UserName__uget_userName(this)) )); return
+        (( jret_N69096 = jm_isValid_1__hS(this, UserName__uget_userName(this)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N69096 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(UserName__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jr_str(jr_lit(jls_1c427b9ecbfbbf18)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -148,20 +154,32 @@ UserName__m_isValid_1__pS() {
             break
         fi
         (( l_valid = jgetf_TRUE(l_booleanFactory) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jexc != 0) )); then
+            break
+        fi
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(UserName__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a57ea5199df30ba3)), l_aUserName), this, jgetf_IS_VALID(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()))) )); then
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()))) && (jexc == 0)) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(UserName__uget_logUtil(this), jr_str(jr_lit(jls_90f896ede7aadc96)), this, jgetf_IS_VALID(l_commonStrings)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
-            (( l_valid = jgetf_FALSE(l_booleanFactory) ))
+            (( l_valid = jr_keep(jgetf_FALSE(l_booleanFactory), l_valid) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_valid )); return
         break
@@ -169,11 +187,13 @@ UserName__m_isValid_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(UserName__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -188,8 +208,10 @@ UserName__s_getValidationInfo_1__pS() {
     local -i l_aUserName=0
     (( UserName__clinit() ))
     (( l_aUserName = p_aUserName ))
-    if (( jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()))) )); then
+    if (( (jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()))) && (jexc == 0)) )); then
         (( jr_str(jr_lit(jls_22990cd45207ba17)) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return
     (( 0 )); return

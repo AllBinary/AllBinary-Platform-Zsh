@@ -155,7 +155,7 @@ MyCanvas__m_addCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0
     (( l_command = p_command ))
-    if (( jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command))) && (jexc == 0)) )); then
         (( jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -164,6 +164,8 @@ MyCanvas__m_addCommand_1__pO__xCommand() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

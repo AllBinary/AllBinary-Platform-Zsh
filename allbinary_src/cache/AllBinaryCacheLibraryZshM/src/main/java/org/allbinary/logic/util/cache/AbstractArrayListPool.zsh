@@ -106,7 +106,7 @@ AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N67341 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_cacheableInterfaces))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_cacheableInterfaces))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), jr_aget(l_cacheableInterfaces, l_index)) ))

@@ -59,11 +59,13 @@ AllBinarySensorManager__initFields() {
 functions -M AllBinarySensorManager__initFields 1 1
 AllBinarySensorManager__s_getInstance_0() {
     (( AllBinarySensorManager__clinit() ))
-    if (( jt(jb((AllBinarySensorManager__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((AllBinarySensorManager__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( AllBinarySensorManager__sset_instance(AllBinarySensorManager__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( AllBinarySensorManager__sget_instance() )); return
     (( 0 )); return

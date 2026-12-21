@@ -93,17 +93,21 @@ AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_2__hSS(AndroidOperatingSystemFactory__uget_tsUtil(this), l_osName, jgetf_ANDROID(OperatingSystems__s_getInstance_0())) == 0))) )); then
-            (( l_GenericOperatingSystem = AndroidOS__new_0() ))
+        if (( (jt(jb((jm_compareTo_2__hSS(AndroidOperatingSystemFactory__uget_tsUtil(this), l_osName, jgetf_ANDROID(OperatingSystems__s_getInstance_0())) == 0))) && (jexc == 0)) )); then
+            (( l_GenericOperatingSystem = jr_keep(AndroidOS__new_0(), l_GenericOperatingSystem) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
-            if (( jt(jm_isUnknownSpecificOSAllowed_0(OperatingSystems__s_getInstance_0())) )); then
-                (( l_GenericOperatingSystem = AndroidOS__new_0() ))
+            if (( (jt(jm_isUnknownSpecificOSAllowed_0(OperatingSystems__s_getInstance_0())) && (jexc == 0)) )); then
+                (( l_GenericOperatingSystem = jr_keep(AndroidOS__new_0(), l_GenericOperatingSystem) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_98879ae2b1549e40)), l_osName))) ))
                 if (( (jexc != 0) )); then

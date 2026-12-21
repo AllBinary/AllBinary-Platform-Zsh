@@ -121,7 +121,7 @@ XmlRpcAbeClient__init_2() {
     (( XmlRpcAbeClient__initFields(this) ))
     (( XmlRpcAbeClient__uset_remoteMethod(this, l_remoteMethod) ))
     (( XmlRpcAbeClient__uset_clientInfo(this, l_clientInfo) ))
-    if (( jt(jb((jm_getNumberOfLicenseServers_0(l_clientInfo) > 1))) )); then
+    if (( (jt(jb((jm_getNumberOfLicenseServers_0(l_clientInfo) > 1))) && (jexc == 0)) )); then
         (( XmlRpcAbeClient__uset_maxServers(this, ji((jm_getNumberOfLicenseServers_0(l_clientInfo) - 2))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -130,9 +130,13 @@ XmlRpcAbeClient__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((jm_getNumberOfLicenseServers_0(l_clientInfo) == 1))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_getNumberOfLicenseServers_0(l_clientInfo) == 1))) && (jexc == 0)) )); then
         (( XmlRpcAbeClient__uset_maxServers(this, 0) ))
         (( XmlRpcAbeClient__uset_start(this, 0) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( XmlRpcAbeClient__uset_isDone(this, 0) ))
     (( XmlRpcAbeClient__uset_server(this, XmlRpcAbeClient__uget_start(this)) ))
@@ -191,19 +195,23 @@ XmlRpcAbeClient__m_tryAnother_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    if (( jt(jb((XmlRpcAbeClient__u_getServer_0(this) < XmlRpcAbeClient__u_getMaxServers_0(this)))) )); then
+    if (( (jt(jb((XmlRpcAbeClient__u_getServer_0(this) < XmlRpcAbeClient__u_getMaxServers_0(this)))) && (jexc == 0)) )); then
         (( jm_setServer_1__hI(this, ji((XmlRpcAbeClient__u_getServer_0(this) + 1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setServer_1__hI(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    if (( jt(jb((jt(jb((XmlRpcAbeClient__u_getServer_0(this) != XmlRpcAbeClient__u_getStart_0(this)))) && jt(jnot(XmlRpcAbeClient__u_isIsDone_0(this)))))) )); then
+    if (( (jt(jb((jt(jb((XmlRpcAbeClient__u_getServer_0(this) != XmlRpcAbeClient__u_getStart_0(this)))) && jt(jnot(XmlRpcAbeClient__u_isIsDone_0(this)))))) && (jexc == 0)) )); then
         (( jm_get_1__hO__xAny(this, l_anyType) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setIsDone_1__hZ(this, 1) ))
         if (( (jexc != 0) )); then

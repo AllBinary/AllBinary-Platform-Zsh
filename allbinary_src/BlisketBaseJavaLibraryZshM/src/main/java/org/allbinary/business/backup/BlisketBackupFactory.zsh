@@ -211,7 +211,7 @@ BlisketBackupFactory__m_backupViews_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_nextStore = jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index) ))
+            (( l_nextStore = jr_keep(jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index), l_nextStore) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -231,7 +231,7 @@ BlisketBackupFactory__m_backupViews_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_viewsPath = jm_toString_0(l_stringBuffer) ))
+            (( l_viewsPath = jr_keep(jm_toString_0(l_stringBuffer), l_viewsPath) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -344,11 +344,11 @@ BlisketBackupFactory__m_backupResources_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_nextStore = jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index) ))
+            (( l_nextStore = jr_keep(jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index), l_nextStore) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_storeFrontInterface = jm_getStoreFrontInterface_1__hS(l_storeFrontsEntity, l_nextStore) ))
+            (( l_storeFrontInterface = jr_keep(jm_getStoreFrontInterface_1__hS(l_storeFrontsEntity, l_nextStore), l_storeFrontInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -368,7 +368,7 @@ BlisketBackupFactory__m_backupResources_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_resourcesPath = jm_toString_0(l_stringBuffer) ))
+            (( l_resourcesPath = jr_keep(jm_toString_0(l_stringBuffer), l_resourcesPath) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -479,7 +479,7 @@ BlisketBackupFactory__m_backupJsps_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_nextStore = jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index) ))
+            (( l_nextStore = jr_keep(jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index), l_nextStore) ))
             if (( (jexc != 0) )); then
                 break
             fi

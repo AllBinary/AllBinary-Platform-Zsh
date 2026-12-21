@@ -90,7 +90,7 @@ AbXslHelper__m_translate_2__pOO__xAbPath_AbPath() {
 functions -M AbXslHelper__m_translate_2__pOO__xAbPath_AbPath 3 3
 AbXslHelper__m_translate_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_xsltFilePath=${2/#$jMIN/$jMINX} p_xmlFilePath=${3/#$jMIN/$jMINX}
-    local -i l_xsltFilePath=0 l_xmlFilePath=0 l_outputStream=0 l_e=0
+    local -i l_xsltFilePath=0 l_xmlFilePath=0 l_outputStream=0 jret_N68524=0 l_e=0
     (( l_xsltFilePath = p_xsltFilePath ))
     (( l_xmlFilePath = p_xmlFilePath ))
     while true; do
@@ -98,7 +98,11 @@ AbXslHelper__m_translate_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream))) )); return
+        (( jret_N68524 = jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N68524 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

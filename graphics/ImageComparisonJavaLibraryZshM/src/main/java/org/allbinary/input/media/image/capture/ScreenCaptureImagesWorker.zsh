@@ -118,7 +118,7 @@ ScreenCaptureImagesWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(ScreenCaptureImagesWorker__u_isRunning_0(this)) )); do
+        while (( (jt(ScreenCaptureImagesWorker__u_isRunning_0(this)) && (jexc == 0)) )); do
             (( jm_setStartTimeTNT_0(l_timeHelper) ))
             if (( (jexc != 0) )); then
                 break

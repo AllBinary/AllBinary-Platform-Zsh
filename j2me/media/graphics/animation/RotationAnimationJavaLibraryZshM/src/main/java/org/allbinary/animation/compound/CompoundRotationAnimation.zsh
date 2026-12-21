@@ -299,7 +299,7 @@ CompoundRotationAnimation__m_set_1__pO__xGL() {
     (( jfirst_N71590 = 1 ))
     while true; do
         (( jfirst_N71590 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_set_1__hO__xGL(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl) ))

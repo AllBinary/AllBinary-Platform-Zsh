@@ -226,7 +226,7 @@ InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_isDirectory_0(l_file))) )); then
+        if (( (jt(jnot(jm_isDirectory_0(l_file))) && (jexc == 0)) )); then
             (( l_fileInputStream = FileInputStream__new_1(l_file) ))
             if (( (jexc != 0) )); then
                 break
@@ -253,6 +253,8 @@ InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0() {
                     fi
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -273,11 +275,13 @@ InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_startsWith_1__hS(l_baseJarPath, InputAutomationNewBundleRunnable__sget_FILE())) )); then
+    if (( (jt(jm_startsWith_1__hS(l_baseJarPath, InputAutomationNewBundleRunnable__sget_FILE())) && (jexc == 0)) )); then
         (( l_baseJarPath = jm_substring_1__hI(l_baseJarPath, jm_length_0(InputAutomationNewBundleRunnable__sget_FILE())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_jarFileFilter = BasicFileFilterUtil__s_getInstance_1__hS(jr_str(jr_lit(jls_a0ec39d49010fc74))) ))
     if (( (jexc != 0) )); then
@@ -331,7 +335,7 @@ InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayList_0(
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N75623 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_bundleArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_bundleArray))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_bundle = jr_aget(l_bundleArray, l_index) ))
@@ -382,8 +386,10 @@ InputAutomationNewBundleRunnable__m_isInstalled_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(l_nextSymbolicName, l_symbolicName) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(l_nextSymbolicName, l_symbolicName) == 0))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -421,6 +427,9 @@ InputAutomationNewBundleRunnable__m_findNewModules_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_symbolicNameArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N76608 = 1 ))
     while true; do
@@ -435,11 +444,13 @@ InputAutomationNewBundleRunnable__m_findNewModules_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_isInstalled_1__hS(this, l_symbolicName))) )); then
+        if (( (jt(jnot(jm_isInstalled_1__hS(this, l_symbolicName))) && (jexc == 0)) )); then
             (( jm_add_1__hU(l_vector, jm_get_1__hS(l_hashMap, l_symbolicName)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -481,7 +492,7 @@ InputAutomationNewBundleRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_isRunning_0(this)) )); do
+        while (( (jt(jm_isRunning_0(this)) && (jexc == 0)) )); do
             (( jm_setStartTimeTNT_0(l_timeHelper) ))
             if (( (jexc != 0) )); then
                 break

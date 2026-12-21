@@ -147,8 +147,10 @@ TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX}
     local -i l_velocityProperties=0
     (( l_velocityProperties = p_velocityProperties ))
-    if (( jt(jb((jt(jb((TopViewGameLayerBehavior__uget_gravityActionIndex(this) > 0))) && jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) > 0)))))) )); then
+    if (( (jt(jb((jt(jb((TopViewGameLayerBehavior__uget_gravityActionIndex(this) > 0))) && jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) > 0)))))) && (jexc == 0)) )); then
         (( TopViewGameLayerBehavior__uset_isJumpOver(this, 1) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

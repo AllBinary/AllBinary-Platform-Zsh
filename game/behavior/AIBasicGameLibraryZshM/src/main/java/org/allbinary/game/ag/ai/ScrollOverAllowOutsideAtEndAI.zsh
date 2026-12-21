@@ -83,17 +83,21 @@ ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_x > jm_getLastWidth_0(l_displayInfo)))) )); then
+    if (( (jt(jb((l_x > jm_getLastWidth_0(l_displayInfo)))) && (jexc == 0)) )); then
         (( jm_setPosition_3__hIII(l_ownerLayerInterface, ji((0 - l_width)), l_y, jm_getZP_0(l_ownerLayerInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((l_y > jm_getLastHeight_0(l_displayInfo)))) )); then
+    if (( (jt(jb((l_y > jm_getLastHeight_0(l_displayInfo)))) && (jexc == 0)) )); then
         (( jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, ji((0 - l_height)), jm_getZP_0(l_ownerLayerInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     if (( jt(jb((l_x < ji((0 - l_width))))) )); then
         (( jm_setPosition_3__hIII(l_ownerLayerInterface, ji((jm_getLastWidth_0(l_displayInfo) + l_width)), l_y, jm_getZP_0(l_ownerLayerInterface)) ))

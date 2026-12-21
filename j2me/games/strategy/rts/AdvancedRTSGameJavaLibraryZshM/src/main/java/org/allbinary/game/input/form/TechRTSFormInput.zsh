@@ -116,7 +116,7 @@ TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamagea
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isUpgradeable_0(l_rtsInterface)) )); then
+    if (( (jt(jm_isUpgradeable_0(l_rtsInterface)) && (jexc == 0)) )); then
         (( l_cost = jm_getUpgradeCost_0(l_rtsInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -133,7 +133,7 @@ TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamagea
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((l_cost <= jm_getTotalMoney_0(l_capital)))) )); then
+        if (( (jt(jb((l_cost <= jm_getTotalMoney_0(l_capital)))) && (jexc == 0)) )); then
             (( jm_add_1__hU(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -154,18 +154,24 @@ TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamagea
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) )); then
+            if (( (jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) && (jexc == 0)) )); then
                 (( jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), TechRTSFormInput__uget_noMoneyGameNotificationEvent(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

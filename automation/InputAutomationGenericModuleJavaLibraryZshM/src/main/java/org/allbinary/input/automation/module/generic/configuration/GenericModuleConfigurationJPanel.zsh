@@ -423,7 +423,7 @@ GenericModuleConfigurationJPanel__m_savedCaptureJRadioButtonActionPerformed_1__p
     local -i l_evt=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        if (( jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this))) )); then
+        if (( (jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(GenericModuleConfigurationJPanel__uget_logUtil(this), jr_str(jr_lit(jls_c2a8deaf6039501a)), this, jr_str(jr_lit(jls_b4c0f6f3b5b4f5e4))) ))
             if (( (jexc != 0) )); then
                 break
@@ -444,6 +444,8 @@ GenericModuleConfigurationJPanel__m_savedCaptureJRadioButtonActionPerformed_1__p
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -466,7 +468,7 @@ GenericModuleConfigurationJPanel__m_screenCaptureJRadioButtonActionPerformed_1__
     local -i l_evt=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        if (( jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this))) )); then
+        if (( (jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(GenericModuleConfigurationJPanel__uget_logUtil(this), jr_str(jr_lit(jls_c2a8deaf6039501a)), this, jr_str(jr_lit(jls_8e6b7f3fec5344ee))) ))
             if (( (jexc != 0) )); then
                 break
@@ -487,6 +489,8 @@ GenericModuleConfigurationJPanel__m_screenCaptureJRadioButtonActionPerformed_1__
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -509,11 +513,13 @@ GenericModuleConfigurationJPanel__m_captureMotionAnalysisJCheckBoxActionPerforme
     local -i l_evt=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        if (( jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this))) )); then
+        if (( (jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this))) && (jexc == 0)) )); then
             (( jm_add_1__hU(jm_getSelectedGenericProfile_0(this), GenericProfileDataWorkerType__sget_MOTION()) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_remove_1__hU(jm_getSelectedGenericProfile_0(this), GenericProfileDataWorkerType__sget_MOTION()) ))
             if (( (jexc != 0) )); then
@@ -545,11 +551,13 @@ GenericModuleConfigurationJPanel__m_captureComparisonJCheckBoxActionPerformed_1_
     local -i l_evt=0 l_e=0
     (( l_evt = p_evt ))
     while true; do
-        if (( jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this))) )); then
+        if (( (jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this))) && (jexc == 0)) )); then
             (( jm_add_1__hU(jm_getSelectedGenericProfile_0(this), GenericProfileDataWorkerType__sget_COMPARISON()) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_remove_1__hU(jm_getSelectedGenericProfile_0(this), GenericProfileDataWorkerType__sget_COMPARISON()) ))
             if (( (jexc != 0) )); then
@@ -640,15 +648,17 @@ GenericModuleConfigurationJPanel__m_selectFirstElement_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getSize_0(jm_getModel_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this))) > 0))) )); then
+    if (( (jt(jb((jm_getSize_0(jm_getModel_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this))) > 0))) && (jexc == 0)) )); then
         (( jm_setSelectedValue_2__hUZ__x0_boolean(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this), jm_getElementAt_1__hI(jm_getModel_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this)), 0), 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_updateProfileUI_1__hO__xString(this, jm_getElementAt_1__hI(jm_getModel_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this)), 0)) ))
+        (( jm_updateProfileUI_1__hS(this, jm_getElementAt_1__hI(jm_getModel_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this)), 0)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -747,7 +757,7 @@ GenericModuleConfigurationJPanel__m_updateProfileOptions_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jnot(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this)))) && jt(jnot(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this))))))) )); then
+    if (( (jt(jb((jt(jnot(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this)))) && jt(jnot(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this))))))) && (jexc == 0)) )); then
         (( jm_setSelected_1__hZ(GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this), 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -756,8 +766,10 @@ GenericModuleConfigurationJPanel__m_updateProfileOptions_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    (( jm_putF_3__hUOS__x0_0_String(GenericModuleConfigurationJPanel__uget_logUtil(this), jgetf_END(GenericModuleConfigurationJPanel__uget_commonStrings(this)), this, jr_str(jr_lit(jls_49e972019b6c4917))) ))
+    (( jm_putF_3__hSOS__xString_0_String(GenericModuleConfigurationJPanel__uget_logUtil(this), jgetf_END(GenericModuleConfigurationJPanel__uget_commonStrings(this)), this, jr_str(jr_lit(jls_49e972019b6c4917))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -851,7 +863,7 @@ GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed_1__pO__x
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N82130 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_anyType))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_anyType))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_nextSelectedValueString = jr_aget(l_anyType, l_index) ))

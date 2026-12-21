@@ -50,11 +50,13 @@ UserEmailEventConfiguration__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(UserEmailEventConfiguration__uget_logUtil(this), jr_str(jr_lit(jls_9cb5b7fc1038ce26)), this, jr_str(jr_lit(jls_f00e3887fb98af38))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -79,19 +81,21 @@ UserEmailEventConfiguration__init_1() {
         (( 0 )); return
     fi
     (( UserEmailEventConfiguration__initFields(this) ))
-    (( jm_setName_1__hO__xString(this, jm_get_1__hS(l_hashMap, UserEmailEventConfigurationData__sget_NAME())) ))
+    (( jm_setName_1__hS(this, jm_get_1__hS(l_hashMap, UserEmailEventConfigurationData__sget_NAME())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setEventListenerClassPath_1__hO__xString(this, jm_get_1__hS(l_hashMap, UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH())) ))
+    (( jm_setEventListenerClassPath_1__hS(this, jm_get_1__hS(l_hashMap, UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-        (( jm_putF_3__hSOS__xString_0_String(UserEmailEventConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4f4f61639380a340)), jr_strOf(jm_log_0(this))), this, jr_str(jr_lit(jls_f00e3887fb98af38))) ))
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_0_String(UserEmailEventConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4f4f61639380a340)), jm_log_0(this)), this, jr_str(jr_lit(jls_f00e3887fb98af38))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -138,7 +142,7 @@ UserEmailEventConfiguration__m_setEventListenerClassPath_1__pS() {
 functions -M UserEmailEventConfiguration__m_setEventListenerClassPath_1__pS 2 2
 UserEmailEventConfiguration__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_668c64547178f531)), jr_str(jr_lit(jls_2830cbe4e99d7620))), jm_getName_0(this)), jr_str(jr_lit(jls_ee3f7863eff070ff))), jr_strOf(jm_getEventListenerClassPath_0(this))) )); return
+    (( jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_668c64547178f531)), jr_str(jr_lit(jls_2830cbe4e99d7620))), jm_getName_0(this)), jr_str(jr_lit(jls_ee3f7863eff070ff))), jm_getEventListenerClassPath_0(this)) )); return
     (( 0 )); return
 }
 functions -M UserEmailEventConfiguration__m_log_0 1 1

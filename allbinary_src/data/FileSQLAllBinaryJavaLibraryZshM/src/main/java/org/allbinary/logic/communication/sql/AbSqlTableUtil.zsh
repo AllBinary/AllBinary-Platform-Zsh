@@ -182,11 +182,13 @@ AbSqlTableUtil__m_getOutputStream_2__pSS() {
     (( l_tableName = p_tableName ))
     while true; do
         (( l_fileName = jr_concat(l_tableName, AbSqlTableUtil__uget_EXTENSION(this)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AbSqlTableUtil__uget_logUtil(this), jr_concat(AbSqlTableUtil__uget_SAVING(this), l_tableName), this, AbSqlTableUtil__uget_METHOD_GET_OUTPUT_STREAM(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_backupFilePath = AbPath__new_2(l_backupPath, l_fileName) ))
         if (( (jexc != 0) )); then
@@ -196,7 +198,7 @@ AbSqlTableUtil__m_getOutputStream_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_exists_0(l_backupFile)) )); then
+        if (( (jt(jm_exists_0(l_backupFile)) && (jexc == 0)) )); then
             (( jm_backupFile_3__hOSS__xAbPath_String_String(this, l_backupFilePath, l_backupPath, l_tableName) ))
             if (( (jexc != 0) )); then
                 break
@@ -205,6 +207,8 @@ AbSqlTableUtil__m_getOutputStream_2__pSS() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_createNewFile_0(l_backupFile) ))
         if (( (jexc != 0) )); then
@@ -220,11 +224,13 @@ AbSqlTableUtil__m_getOutputStream_2__pSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(AbSqlTableUtil__uget_logUtil(this), jr_str(jr_lit(jls_eb141bff0dc23a70)), this, AbSqlTableUtil__uget_METHOD_GET_OUTPUT_STREAM(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -274,7 +280,7 @@ AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
@@ -299,6 +305,8 @@ AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( Directory__s_create_1__hO__xAbPath(l_backupAbPath) ))
         if (( (jexc != 0) )); then
@@ -322,11 +330,13 @@ AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(AbSqlTableUtil__uget_logUtil(this), jgetf_EXCEPTION(AbSqlTableUtil__uget_commonStrings(this)), this, AbSqlTableUtil__uget_METHOD_BACKUP_FILE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -346,7 +356,7 @@ AbSqlTableUtil__m_convertNewLines_1__pS() {
     fi
     (( l_index = 0 ))
     (( l_lastIndex = 0 ))
-    while (( jt(jb((l_index < jm_length_0(l_value)))) )); do
+    while (( (jt(jb((l_index < jm_length_0(l_value)))) && (jexc == 0)) )); do
         (( l_index = String__m_indexOfChar_2(l_value, jr_aget(AbSqlTableUtil__uget_specialCharArray(this), 0), l_lastIndex) ))
         if (( (jexc != 0) )); then
             break
@@ -372,11 +382,13 @@ AbSqlTableUtil__m_convertNewLines_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_lastIndex < jm_length_0(l_value)))) )); then
+    if (( (jt(jb((l_lastIndex < jm_length_0(l_value)))) && (jexc == 0)) )); then
         (( jm_append_1__hS(l_stringBuffer, jm_substring_2__hII(l_value, l_lastIndex, jm_length_0(l_value))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return
@@ -393,17 +405,24 @@ AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
     while true; do
         (( l_count = 0 ))
         (( l_sqlStatement = jr_concat(jgetf_SELECT_ALL_FROM(AbSqlTableUtil__uget_sqlStrings(this)), l_tableName) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_path = jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(Directory__s_create_1__hO__xAbPath(AbPath__new_1(l_path)))) )); then
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jnot(Directory__s_create_1__hO__xAbPath(AbPath__new_1(l_path)))) && (jexc == 0)) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(AbSqlTableUtil__uget_logUtil(this), jr_concat(AbSqlTableUtil__uget_ERROR_CREATING(this), l_path), this, AbSqlTableUtil__uget_METHOD_BACKUP_TABLE(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_rset = jm_executeSQLStatement_1__hS(l_abSqlTable, l_sqlStatement) ))
         if (( (jexc != 0) )); then
@@ -417,7 +436,7 @@ AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_QUERY_START = jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringBuilder__new_0(), jgetf_INSERT_INTO(AbSqlTableUtil__uget_sqlStrings(this))), l_tableName), jgetf_VALUES(AbSqlTableUtil__uget_sqlStrings(this)))) ))
+        (( l_QUERY_START = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringBuilder__new_0(), jgetf_INSERT_INTO(AbSqlTableUtil__uget_sqlStrings(this))), l_tableName), jgetf_VALUES(AbSqlTableUtil__uget_sqlStrings(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -429,7 +448,7 @@ AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_next_0(l_rset)) )); do
+        while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
             (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
@@ -452,7 +471,7 @@ AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1(l_stringBuffer, jr_strOf(jm_convertNewLines_1__hS(this, l_value))) ))
+                (( jm_append_1__hS(l_stringBuffer, jm_convertNewLines_1__hS(this, l_value)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -476,11 +495,13 @@ AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(AbSqlTableUtil__uget_logUtil(this), jr_concat(AbSqlTableUtil__uget_APPENDING(this), l_sqlStatementLine), this, AbSqlTableUtil__uget_METHOD_BACKUP_TABLE(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( jm_write_1__hU(l_outputStream, jm_getBytes_0(l_sqlStatementLine)) ))
             if (( (jexc != 0) )); then
@@ -500,11 +521,13 @@ AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(AbSqlTableUtil__uget_logUtil(this), jr_str(jr_lit(jls_b07f197030a97ad0)), this, AbSqlTableUtil__uget_METHOD_BACKUP_TABLE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jr_concat(jr_concat(AbSqlTableUtil__uget_TABLE_LABEL(this), l_tableName), jr_str(jr_lit(jls_dfba89ccfda13af7))) )); return
     fi
@@ -516,7 +539,7 @@ AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable() {
 functions -M AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable 2 2
 AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion() {
     local -i this=${1/#$jMIN/$jMINX} p_abSqlTable=${2/#$jMIN/$jMINX} p_portion=${3/#$jMIN/$jMINX}
-    local -i l_abSqlTable=0 l_portion=0 l_tableName=0 l_path=0 l_current=0 l_backupFile=0 l_bufferedLineReader=0 l_size=0 l_section=0 l_start=0 l_end=0 l_stringBuffer=0 l_line=0 l_e=0
+    local -i l_abSqlTable=0 l_portion=0 l_tableName=0 l_path=0 l_current=0 l_backupFile=0 l_bufferedLineReader=0 l_size=0 l_section=0 l_start=0 l_end=0 l_stringBuffer=0 l_line=0 jret_N80747=0 l_e=0
     (( l_abSqlTable = p_abSqlTable ))
     (( l_portion = p_portion ))
     (( l_tableName = jm_getTableName_0(l_abSqlTable) ))
@@ -533,13 +556,17 @@ AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion() {
             break
         fi
         if (( jt(jb((l_current == 0))) )); then
-            if (( jt(Directory__s_create_1__hO__xAbPath(AbPath__new_1(l_path))) )); then
-                if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(Directory__s_create_1__hO__xAbPath(AbPath__new_1(l_path))) && (jexc == 0)) )); then
+                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                     (( jm_putF_3__hSOS__xString_0_String(AbSqlTableUtil__uget_logUtil(this), jr_concat(AbSqlTableUtil__uget_ERROR_CREATING(this), l_path), this, AbSqlTableUtil__uget_METHOD_RESTORE_TABLE(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
         (( l_backupFile = AbFile__s_createAbFile_2__hSS(l_path, jr_concat(l_tableName, AbSqlTableUtil__uget_EXTENSION(this))) ))
@@ -591,27 +618,34 @@ AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AbSqlTableUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, AbSqlTableUtil__uget_METHOD_RESTORE_TABLE(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_readUpToLines_1__hL(l_bufferedLineReader, l_start) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_line = jgetf_EMPTY_STRING(AbSqlTableUtil__uget_stringUtil(this)) ))
-        while (( jt(jb((jt(jb((jm_getCurrent_0(l_bufferedLineReader) < l_end))) && jt(jm_ready_0(l_bufferedLineReader))))) )); do
-            (( l_line = jm_readLine_0(l_bufferedLineReader) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        while (( (jt(jb((jt(jb((jm_getCurrent_0(l_bufferedLineReader) < l_end))) && jt(jm_ready_0(l_bufferedLineReader))))) && (jexc == 0)) )); do
+            (( l_line = jr_keep(jm_readLine_0(l_bufferedLineReader), l_line) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_length_0(l_line) > 1))) )); then
+            if (( (jt(jb((jm_length_0(l_line) > 1))) && (jexc == 0)) )); then
                 (( jm_executeSQLStatement_1__hS(l_abSqlTable, l_line) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -633,17 +667,23 @@ AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toString_0(l_stringBuffer) )); return
+        (( jret_N80747 = jm_toString_0(l_stringBuffer) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N80747 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(AbSqlTableUtil__uget_logUtil(this), jr_str(jr_lit(jls_4d80ebda15d3afa7)), this, AbSqlTableUtil__uget_METHOD_RESTORE_TABLE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then

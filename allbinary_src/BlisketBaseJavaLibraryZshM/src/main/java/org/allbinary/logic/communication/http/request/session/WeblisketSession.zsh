@@ -68,11 +68,13 @@ WeblisketSession__init_b_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getStoreName_0(this) == 0))) )); then
-        (( jm_setStoreName_1__hO__xString(this, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))) ))
+    if (( (jt(jb((jm_getStoreName_0(this) == 0))) && (jexc == 0)) )); then
+        (( jm_setStoreName_1__hS(this, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -163,7 +165,7 @@ WeblisketSession__m_setTimeout_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( jm_setAttribute_2__hUS__x0_String(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT(), l_value) ))
+    (( jm_setAttribute_2__hSS(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT(), l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -219,7 +221,7 @@ WeblisketSession__m_getAttempts_0() {
 functions -M WeblisketSession__m_getAttempts_0 1 1
 WeblisketSession__m_getTimeout_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_getAttribute_1__hU(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT()) )); return
+    (( jm_getAttribute_1__hS(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT()) )); return
     (( 0 )); return
 }
 functions -M WeblisketSession__m_getTimeout_0 1 1
@@ -237,7 +239,7 @@ WeblisketSession__m_getRole_0() {
         (( 0 )); return
     fi
     if (( jt(jb((l_userRole != 0))) )); then
-        (( UserRoleB__s_getRole_1__hU(jm_getRole_0(jm_getBasicUserRole_0(l_userRole))) )); return
+        (( UserRoleB__s_getRole_1__hS(jm_getRole_0(jm_getBasicUserRole_0(l_userRole))) )); return
     else
         (( 0 )); return
     fi
@@ -247,7 +249,7 @@ functions -M WeblisketSession__m_getRole_0 1 1
 WeblisketSession__m_getOrder_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_storeFrontInterface=0 l_basketName=0 l_orderInterface=0
-    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hO(jm_getStoreName_0(this)) ))
+    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -255,7 +257,7 @@ WeblisketSession__m_getOrder_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_basketName))) )); then
+    if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_basketName))) && (jexc == 0)) )); then
         (( l_orderInterface = jm_getAttribute_1__hS(WeblisketSession__uget_session(this), l_basketName) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -271,6 +273,8 @@ WeblisketSession__m_getOrder_0() {
             (( 0 )); return
         fi
         (( l_orderInterface )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_a62e786ba7421565)))) ))
         if (( (jexc != 0) )); then
@@ -297,7 +301,7 @@ WeblisketSession__m_clear_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_removeAttribute_1__hU(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT()) ))
+    (( jm_removeAttribute_1__hS(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -327,7 +331,7 @@ functions -M WeblisketSession__m_getLastAccessedTime_0 1 1
 WeblisketSession__m_removeBasket_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_storeFrontInterface=0 l_basketName=0
-    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hO(jm_getStoreName_0(this)) ))
+    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -335,11 +339,13 @@ WeblisketSession__m_removeBasket_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_basketName))) )); then
+    if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_basketName))) && (jexc == 0)) )); then
         (( jm_removeAttribute_1__hS(WeblisketSession__uget_session(this), l_basketName) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

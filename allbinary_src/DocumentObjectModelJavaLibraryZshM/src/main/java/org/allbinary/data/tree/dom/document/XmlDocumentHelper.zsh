@@ -129,7 +129,7 @@ XmlDocumentHelper__m_createTransformer_2__pIZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setOutputProperty_2__hUU(l_transformer, OutputKeys__sget_OMIT_XML_DECLARATION(), (jt(l_ignoreDeclaration) ? jgetf_YES(l_booleanFactory) : jgetf_NO(l_booleanFactory))) ))
+    (( jm_setOutputProperty_2__hUS__x0_String(l_transformer, OutputKeys__sget_OMIT_XML_DECLARATION(), (jt(l_ignoreDeclaration) ? jgetf_YES(l_booleanFactory) : jgetf_NO(l_booleanFactory))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -187,7 +187,7 @@ XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer() {
 functions -M XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer 3 3
 XmlDocumentHelper__s_toString_1__pO() {
     local -i p_document=${1/#$jMIN/$jMINX}
-    local -i l_document=0 l_domSource=0 l_byteArrayOutputStream=0 l_streamResult=0 l_copyTransformerFactory=0 l_copyTransformer=0 l_e=0
+    local -i l_document=0 l_domSource=0 l_byteArrayOutputStream=0 l_streamResult=0 l_copyTransformerFactory=0 l_copyTransformer=0 jret_N71952=0 l_e=0
     (( XmlDocumentHelper__clinit() ))
     (( l_document = p_document ))
     while true; do
@@ -215,7 +215,11 @@ XmlDocumentHelper__s_toString_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toString_0(l_byteArrayOutputStream) )); return
+        (( jret_N71952 = jm_toString_0(l_byteArrayOutputStream) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N71952 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

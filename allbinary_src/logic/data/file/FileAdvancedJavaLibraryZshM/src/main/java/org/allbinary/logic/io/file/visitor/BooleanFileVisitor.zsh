@@ -102,8 +102,10 @@ BooleanFileVisitor__m_visit_1__pO__xAbFile() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_booleanValue_0(jm_visit_2__hOS__xAbFile_String(this, l_file, l_nextFileFilterString))) )); then
+        if (( (jt(jm_booleanValue_0(jm_visit_2__hOS__xAbFile_String(this, l_file, l_nextFileFilterString))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

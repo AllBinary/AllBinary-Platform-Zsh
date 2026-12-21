@@ -166,7 +166,7 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList(
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jb((l_index < jm_size_0(l_stringVector)))) )); do
+        while (( (jt(jb((l_index < jm_size_0(l_stringVector)))) && (jexc == 0)) )); do
             (( l_keywords = jm_get_1__hI(l_stringVector, l_index) ))
             if (( (jexc != 0) )); then
                 break
@@ -186,28 +186,30 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList(
                     (( l_forIndex = ji((l_forIndex + 1)) ))
                 fi
                 (( jfirst_N69998 = 0 ))
-                if (( (!jt(jb((l_forIndex < jm_size_0(l_keywordVector))))) )); then
+                if (( ((!jt(jb((l_forIndex < jm_size_0(l_keywordVector))))) || (jexc != 0)) )); then
                     break
                 fi
                 (( l_cleanString = jm_get_1__hI(l_keywordVector, l_forIndex) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_cleanString = jm_trim_0(l_cleanString) ))
+                (( l_cleanString = jr_keep(jm_trim_0(l_cleanString), l_cleanString) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jb((String__m_indexOfChar_1(l_cleanString, 45) != ((-1))))) )); then
-                    (( l_cleanString = jm_all_1__hS(Replace__new_2(jr_str(jr_lit(jls_910f29381ac9dd24)), jgetf_SPACE(l_commonSeps)), l_cleanString) ))
+                if (( (jt(jb((String__m_indexOfChar_1(l_cleanString, 45) != ((-1))))) && (jexc == 0)) )); then
+                    (( l_cleanString = jr_keep(jm_all_1__hS(Replace__new_2(jr_str(jr_lit(jls_910f29381ac9dd24)), jgetf_SPACE(l_commonSeps)), l_cleanString), l_cleanString) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
                 (( jm_add_1__hS(l_hashSet, l_cleanString) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jb((String__m_indexOfChar_1(l_cleanString, 32) != ((-1))))) )); then
+                if (( (jt(jb((String__m_indexOfChar_1(l_cleanString, 32) != ((-1))))) && (jexc == 0)) )); then
                     (( l_spaceTokenizer = Tokenizer__new_1(jgetf_SPACE(l_commonSeps)) ))
                     if (( (jexc != 0) )); then
                         break
@@ -223,23 +225,27 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList(
                             (( l_spaceIndex = ji((l_spaceIndex + 1)) ))
                         fi
                         (( jfirst_N70417 = 0 ))
-                        if (( (!jt(jb((l_spaceIndex < jm_size_0(l_subKeywordVector))))) )); then
+                        if (( ((!jt(jb((l_spaceIndex < jm_size_0(l_subKeywordVector))))) || (jexc != 0)) )); then
                             break
                         fi
                         (( l_subCleanString = jm_get_1__hI(l_subKeywordVector, l_spaceIndex) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        if (( jt(jb((jt(jnot(UniqueTokens__u_isSpecialCharacter_1__hS(this, l_subCleanString))) && jt(jnot(UniqueTokens__u_numberOnly_1__hS(this, l_subCleanString)))))) )); then
+                        if (( (jt(jb((jt(jnot(UniqueTokens__u_isSpecialCharacter_1__hS(this, l_subCleanString))) && jt(jnot(UniqueTokens__u_numberOnly_1__hS(this, l_subCleanString)))))) && (jexc == 0)) )); then
                             (( jm_add_1__hS(l_hashSet, l_subCleanString) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
+                        elif (( (jexc != 0) )); then
+                            break
                         fi
                     done
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             done
             if (( (jexc != 0) )); then
@@ -301,11 +307,13 @@ UniqueTokens__m_isSpecialCharacter_1__pS() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N71047 = 0 ))
-        if (( (!jt(jb((l_index < jm_size_0(UniqueTokens__uget_specialCharacters(this)))))) )); then
+        if (( ((!jt(jb((l_index < jm_size_0(UniqueTokens__uget_specialCharacters(this)))))) || (jexc != 0)) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hO__xString(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) == 0))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

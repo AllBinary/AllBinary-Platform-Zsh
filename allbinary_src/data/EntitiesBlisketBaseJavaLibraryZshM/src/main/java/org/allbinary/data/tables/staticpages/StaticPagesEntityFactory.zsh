@@ -78,9 +78,13 @@ StaticPagesEntityFactory__new_0() {
 functions -M StaticPagesEntityFactory__new_0 0 0
 StaticPagesEntityFactory__m_getStaticPagesEntityInstance_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0 l_commonStrings=0
+    local -i jret_N71302=0 l_e=0 l_commonStrings=0
     while true; do
-        (( StaticPagesEntity__new_0() )); return
+        (( jret_N71302 = StaticPagesEntity__new_0() ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N71302 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -90,11 +94,13 @@ StaticPagesEntityFactory__m_getStaticPagesEntityInstance_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(StaticPagesEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

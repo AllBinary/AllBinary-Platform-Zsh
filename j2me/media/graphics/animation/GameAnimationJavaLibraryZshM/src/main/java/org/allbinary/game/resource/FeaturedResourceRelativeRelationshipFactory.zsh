@@ -78,7 +78,7 @@ FeaturedResourceRelativeRelationshipFactory__s_getInstance_0() {
 functions -M FeaturedResourceRelativeRelationshipFactory__s_getInstance_0 0 0
 FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_layer=${3/#$jMIN/$jMINX}
-    local -i l_resource=0 l_layer=0 l_featureReleaseList=0 l_size=0 l_index=0 jfirst_N69859=0 l_featureInterface=0 l_list=0
+    local -i l_resource=0 l_layer=0 l_featureReleaseList=0 l_size=0 l_index=0 jfirst_N69865=0 l_featureInterface=0 l_list=0
     (( l_resource = p_resource ))
     (( l_layer = p_layer ))
     (( l_featureReleaseList = jm_getList_0(this) ))
@@ -90,12 +90,12 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69859 = 1 ))
+    (( jfirst_N69865 = 1 ))
     while true; do
-        if (( (!jfirst_N69859) )); then
+        if (( (!jfirst_N69865) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69859 = 0 ))
+        (( jfirst_N69865 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -103,14 +103,18 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isFeature_0(l_featureInterface)) )); then
+        if (( (jt(jm_isFeature_0(l_featureInterface)) && (jexc == 0)) )); then
             (( l_list = jm_getResourceRelativeRelationshipList_1__hS(l_featureInterface, l_resource) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((l_list != jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))))) )); then
+            if (( (jt(jb((l_list != jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))))) && (jexc == 0)) )); then
                 (( jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(this, l_list, l_layer) )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -125,7 +129,7 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
 functions -M FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer 3 3
 FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_layer=${3/#$jMIN/$jMINX}
-    local -i l_list=0 l_layer=0 l_pointFactory=0 l_newList=0 l_size=0 l_index=0 jfirst_N70451=0 l_relativeRelationship=0
+    local -i l_list=0 l_layer=0 l_pointFactory=0 l_newList=0 l_size=0 l_index=0 jfirst_N70457=0 l_relativeRelationship=0
     (( l_list = p_list ))
     (( l_layer = p_layer ))
     (( l_pointFactory = PointFactory__s_getInstance_0() ))
@@ -141,12 +145,12 @@ FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70451 = 1 ))
+    (( jfirst_N70457 = 1 ))
     while true; do
-        if (( (!jfirst_N70451) )); then
+        if (( (!jfirst_N70457) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70451 = 0 ))
+        (( jfirst_N70457 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

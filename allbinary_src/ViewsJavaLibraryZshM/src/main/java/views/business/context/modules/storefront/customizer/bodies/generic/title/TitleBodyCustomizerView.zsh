@@ -94,8 +94,10 @@ TitleBodyCustomizerView__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_pageName)) )); then
+    if (( (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_pageName)) && (jexc == 0)) )); then
         (( l_pageName = TitleBodyCustomizerView__sget_NAME() ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName) )); return
     (( 0 )); return
@@ -103,7 +105,7 @@ TitleBodyCustomizerView__m_toXmlNode_1__pO__xDocument() {
 functions -M TitleBodyCustomizerView__m_toXmlNode_1__pO__xDocument 2 2
 TitleBodyCustomizerView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_success=0 l_result=0 l_e=0
+    local -i l_success=0 l_result=0 jret_N73446=0 l_e=0
     while true; do
         (( l_success = XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(this)) ))
         if (( (jexc != 0) )); then
@@ -113,17 +115,23 @@ TitleBodyCustomizerView__m_view_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( StringEscapeUtils__s_unescapeHtml3_1__hS(l_result) )); return
+        (( jret_N73446 = StringEscapeUtils__s_unescapeHtml3_1__hS(l_result) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N73446 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(TitleBodyCustomizerView__uget_logUtil(this), jgetf_EXCEPTION(TitleBodyCustomizerView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

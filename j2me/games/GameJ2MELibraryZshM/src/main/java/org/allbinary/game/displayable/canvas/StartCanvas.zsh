@@ -223,11 +223,13 @@ StartCanvas__init_7() {
             (( 0 )); return
         fi
     fi
-    if (( jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_mediaInit_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
@@ -309,12 +311,14 @@ StartCanvas__m_getCustomCommands_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(J2MEUtil__s_isHTML_0()) )); then
+    if (( (jt(J2MEUtil__s_isHTML_0()) && (jexc == 0)) )); then
         (( l_commandArray = jr_arrayOfN(4, jgetf_START_COMMAND(l_gameCommandsFactory), jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()), GameInputMappingCanvas__sget_DISPLAY(), jgetf_DISPLAY_ABOUT(l_gameCommandsFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_commandArray )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_commandList = BasicArrayListD__new_0() ))
         if (( (jexc != 0) )); then
@@ -328,17 +332,21 @@ StartCanvas__m_getCustomCommands_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isEnabled_0(l_inApplicationPurchaseFactory)) )); then
+        if (( (jt(jm_isEnabled_0(l_inApplicationPurchaseFactory)) && (jexc == 0)) )); then
             (( l_list = jm_getList_0(LockableFeatureFactory__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( jt(jb((jt(jb((jm_size_0(l_list) > 0))) && jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0))))))) )); then
+            if (( (jt(jb((jt(jb((jm_size_0(l_list) > 0))) && jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0))))))) && (jexc == 0)) )); then
                 (( jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jm_add_1__hU(l_commandList, jgetf_DISPLAY(HighScoreCommands__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
@@ -403,6 +411,9 @@ StartCanvas__m_initCommands_1__pO__xCommandListener() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_commandArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N100342 = 1 ))
     while true; do
@@ -683,8 +694,10 @@ StartCanvas__m_unPause_0() {
 functions -M StartCanvas__m_unPause_0 1 1
 StartCanvas__m_isPausable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getUsedRunnable_0(CurrentDisplayableFactory__s_getInstance_0()) == NullWaitGameRunnable__s_getInstance_0()))) )); then
+    if (( (jt(jb((jm_getUsedRunnable_0(CurrentDisplayableFactory__s_getInstance_0()) == NullWaitGameRunnable__s_getInstance_0()))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -801,15 +814,19 @@ StartCanvas__m_demoStateChange_0() {
     if (( jt(jb((l_newState > 2))) )); then
         (( l_newState = 0 ))
     elif (( jt(jb((l_newState == 2))) )); then
-        if (( jt(jnot(jm_isAnyHighScores_0(StartCanvas__uget_highScoresHelper(this)))) )); then
+        if (( (jt(jnot(jm_isAnyHighScores_0(StartCanvas__uget_highScoresHelper(this)))) && (jexc == 0)) )); then
             (( l_newState = 0 ))
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_highScores = jm_getNextHighScores_0(StartCanvas__uget_highScoresHelper(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( jt(jb((l_highScores == NullHighScoresSingletonFactory__s_getInstance_0()))) )); then
+            if (( (jt(jb((l_highScores == NullHighScoresSingletonFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( l_newState = 0 ))
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             else
                 (( jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this), l_highScores) ))
                 if (( (jexc != 0) )); then
@@ -950,11 +967,13 @@ StartCanvas__m_process_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jgetf_loopIndex(l_indexedAnimationBehavior) < 1))) )); then
+        if (( (jt(jb((jgetf_loopIndex(l_indexedAnimationBehavior) < 1))) && (jexc == 0)) )); then
             (( jm_setStartTimeTNT_0(StartCanvas__uget_timeDelayHelper(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_demoGameMidlet = jm_getCustomCommandListener_0(this) ))
         if (( (jexc != 0) )); then
@@ -1010,11 +1029,13 @@ StartCanvas__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isFeature_1__hU(StartCanvas__uget_features(this), jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_isFeature_1__hU(StartCanvas__uget_features(this), jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_end_0(l_progressCanvas) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit(jls_1ca40ed1d4754ec1))) ))
             if (( (jexc != 0) )); then
@@ -1037,16 +1058,20 @@ StartCanvas__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isDefault_1__hU(StartCanvas__uget_features(this), jgetf_OPENGL_AS_GAME_THREAD(StartCanvas__uget_openGLFeatureFactory(this)))) )); then
+        if (( (jt(jm_isDefault_1__hU(StartCanvas__uget_features(this), jgetf_OPENGL_AS_GAME_THREAD(StartCanvas__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
             (( jm_onResume_0(OpenGLThreadUtil__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jm_isDefault_1__hU(StartCanvas__uget_features(this), jgetf_OPENGL_AS_GAME_THREAD(StartCanvas__uget_openGLFeatureFactory(this)))) || jt(J2MEUtil__s_isHTML_0())))) )); then
+        if (( (jt(jb((jt(jm_isDefault_1__hU(StartCanvas__uget_features(this), jgetf_OPENGL_AS_GAME_THREAD(StartCanvas__uget_openGLFeatureFactory(this)))) || jt(J2MEUtil__s_isHTML_0())))) && (jexc == 0)) )); then
             :
+        elif (( (jexc != 0) )); then
+            break
         else
-            while (( jt(jm_isRunning_0(this)) )); do
+            while (( (jt(jm_isRunning_0(this)) && (jexc == 0)) )); do
                 (( jm_setStartTimeTNT_0(StartCanvas__uget_loopTimeHelper(this)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -1097,7 +1122,7 @@ StartCanvas__m_setRunning_1__pZ() {
         (( 0 )); return
     fi
     while true; do
-        if (( jt(jb((jt((jb((jt(jm_isDefault_1__hU(StartCanvas__uget_features(this), jgetf_OPENGL(StartCanvas__uget_openGLFeatureFactory(this)))) || jt(J2MEUtil__s_isHTML_0()))))) && jt(jnot(l_running))))) )); then
+        if (( (jt(jb((jt((jb((jt(jm_isDefault_1__hU(StartCanvas__uget_features(this), jgetf_OPENGL(StartCanvas__uget_openGLFeatureFactory(this)))) || jt(J2MEUtil__s_isHTML_0()))))) && jt(jnot(l_running))))) && (jexc == 0)) )); then
             (( l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 break
@@ -1110,13 +1135,15 @@ StartCanvas__m_setRunning_1__pZ() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOUU__xString_0_0_0(StartCanvas__uget_logUtil(this), jgetf_EXCEPTION(StartCanvas__uget_commonStrings(this)), this, StartCanvas__uget_SET_RUNNING(this), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(StartCanvas__uget_logUtil(this), jgetf_EXCEPTION(StartCanvas__uget_commonStrings(this)), this, StartCanvas__uget_SET_RUNNING(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1142,11 +1169,13 @@ StartCanvas__m_end_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFeature_1__hU(StartCanvas__uget_features(this), jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isFeature_1__hU(StartCanvas__uget_features(this), jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_start_0(l_progressCanvas) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_putF_3__hSOS__xString_0_String(StartCanvas__uget_logUtil(this), jr_str(jr_lit(jls_d7f234e1a0885c80)), this, jgetf_RUN(StartCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
@@ -1343,8 +1372,10 @@ StartCanvas__m_isRunningInAnotherThread_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))) )); then
+    if (( (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_isRunning_0(this) )); return
     fi

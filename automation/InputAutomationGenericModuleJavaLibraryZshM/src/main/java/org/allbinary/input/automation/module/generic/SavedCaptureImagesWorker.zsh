@@ -122,7 +122,7 @@ SavedCaptureImagesWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_isRunning_0(this)) )); do
+        while (( (jt(jm_isRunning_0(this)) && (jexc == 0)) )); do
             (( jm_setStartTimeTNT_0(l_timeHelper) ))
             if (( (jexc != 0) )); then
                 break
@@ -159,7 +159,7 @@ SavedCaptureImagesWorker__m_run_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_isFile_0(l_file)) )); then
+            if (( (jt(jm_isFile_0(l_file)) && (jexc == 0)) )); then
                 (( l_bufferedImage = ImageIO__s_read_1__hO__xFile(l_file) ))
                 if (( (jexc != 0) )); then
                     break
@@ -177,6 +177,8 @@ SavedCaptureImagesWorker__m_run_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jm_putF_3__hSOS__xString_0_String(SavedCaptureImagesWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_856adb16d4b6ed9d)), l_filePath), this, jgetf_RUN(SavedCaptureImagesWorker__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then

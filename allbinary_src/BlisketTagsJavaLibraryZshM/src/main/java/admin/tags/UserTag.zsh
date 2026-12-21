@@ -86,10 +86,16 @@ UserTag__m_setEnable_1__pS() {
 functions -M UserTag__m_setEnable_1__pS 2 2
 UserTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N67566=0 l_e=0
     while true; do
-        if (( jt(jm_isEnabled_0(this)) )); then
-            (( TableTag__m_doStartTag_0(this) )); return
+        if (( (jt(jm_isEnabled_0(this)) && (jexc == 0)) )); then
+            (( jret_N67566 = TableTag__m_doStartTag_0(this) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N67566 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( UserTag__uget_SKIP_BODY(this) )); return
         break

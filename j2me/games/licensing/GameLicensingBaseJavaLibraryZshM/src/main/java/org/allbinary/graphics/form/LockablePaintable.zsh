@@ -67,11 +67,13 @@ LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int() {
     (( l_currentIndex = p_currentIndex ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    if (( jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jb((l_currentIndex >= jm_getLockedIndex_0(this))))))) )); then
+    if (( (jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && jt(jb((l_currentIndex >= jm_getLockedIndex_0(this))))))) && (jexc == 0)) )); then
         (( jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, l_x, l_y) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

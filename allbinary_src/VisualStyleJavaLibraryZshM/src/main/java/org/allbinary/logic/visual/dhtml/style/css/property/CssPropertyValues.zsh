@@ -81,11 +81,13 @@ CssPropertyValues__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(CssPropertyValues__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c9d464f396d0d9ba)), jr_strOfLong(jm_size_0(l_cssPropertyNodeVector))), this, jr_str(jr_lit(jls_98111ed262c2c10c))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_size = jm_size_0(l_cssPropertyNodeVector) ))
     if (( (jexc != 0) )); then
@@ -113,11 +115,13 @@ CssPropertyValues__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(CssPropertyValues__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_186def5ccaeddf1b)), l_propertyValue), this, jr_str(jr_lit(jls_98111ed262c2c10c))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_indexNode = DomSearchHelper__s_getNode_2__hSU__xString_0(DomData__sget_INDEX(), jm_getChildNodes_0(l_cssPropertyValueNode)) ))
         if (( (jexc != 0) )); then
@@ -254,7 +258,7 @@ CssPropertyValues__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_hashMap=0
     (( l_document = p_document ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_hashMap = jm_toHashMap_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -263,6 +267,8 @@ CssPropertyValues__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( ModDomHelper__s_createNameValueIndexNodes_4__hOSSO__xDocument_String_String_0(l_document, jgetf_VALUES(CssPropertyData__s_getInstance_0()), jgetf_NAME(CssPropertyValueData__s_getInstance_0()), CssPropertyValues__uget_propertyValueVector(this)) )); return
     (( 0 )); return

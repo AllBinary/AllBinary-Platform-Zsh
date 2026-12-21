@@ -78,7 +78,7 @@ AbKeys__new_0() {
 functions -M AbKeys__new_0 0 0
 AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_keyName=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_keyName=0 l_e=0
+    local -i l_abeClientInformation=0 l_keyName=0 jret_N68558=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_keyName = p_keyName ))
     while true; do
@@ -86,10 +86,16 @@ AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((jt(jb((jt(jb((jm_compareTo_1__hS(l_keyName, jr_str(jr_lit(jls_a404d7356eec8c9b))) == 0))) || jt(jb((jm_compareTo_1__hS(l_keyName, jr_str(jr_lit(jls_5dacd3db68402318))) == 0)))))) || jt(jb((jm_compareTo_1__hS(l_keyName, jr_str(jr_lit(jls_3d0979f1b942dfa0))) == 0)))))) || jt(jb((jm_compareTo_1__hS(l_keyName, jr_str(jr_lit(jls_fb3fc766ae3f89f2))) == 0)))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_compareTo_1__hS(l_keyName, jr_str(jr_lit(jls_a404d7356eec8c9b))) == 0))) || jt(jb((jm_compareTo_1__hS(l_keyName, jr_str(jr_lit(jls_5dacd3db68402318))) == 0)))))) || jt(jb((jm_compareTo_1__hS(l_keyName, jr_str(jr_lit(jls_3d0979f1b942dfa0))) == 0)))))) || jt(jb((jm_compareTo_1__hS(l_keyName, jr_str(jr_lit(jls_fb3fc766ae3f89f2))) == 0)))))) && (jexc == 0)) )); then
             (( jr_str(jr_lit(jls_9bf0386ba0bcc269)) )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
-        (( jm_getKey_1__hS(jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName) )); return
+        (( jret_N68558 = jm_getKey_1__hS(jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N68558 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then

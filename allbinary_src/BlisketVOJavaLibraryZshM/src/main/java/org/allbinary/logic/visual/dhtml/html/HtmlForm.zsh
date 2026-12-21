@@ -134,11 +134,17 @@ HtmlForm__m_toString_0() {
         (( 0 )); return
     fi
     (( l_result = jgetf_EMPTY_STRING(l_stringUtil) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_inputArray = jm_toArray_0(HtmlForm__uget_inputs(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_inputSize = jr_alen(l_inputArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_result = HtmlForm__uget_FORMBEGIN(this) ))
     (( l_result = jr_concat(l_result, HtmlForm__uget_METHOD(this)) ))
     (( l_result = jr_concat(l_result, HtmlForm__uget_method(this)) ))

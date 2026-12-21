@@ -101,15 +101,21 @@ DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String() {
         (( 0 )); return
     fi
     (( DrawVerticalStringUtil__uset_offsetY(this, 0) ))
-    if (( jt(J2MEUtil__s_isHTML_0()) )); then
+    if (( (jt(J2MEUtil__s_isHTML_0()) && (jexc == 0)) )); then
         (( DrawVerticalStringUtil__uset_charHeight(this, ji((DrawVerticalStringUtil__uget_charHeight(this) + 1))) ))
-    elif (( jt(jm_isAnyThreed_0(l_openGLFeatureUtil)) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jm_isAnyThreed_0(l_openGLFeatureUtil)) && (jexc == 0)) )); then
         (( DrawVerticalStringUtil__uset_charHeight(this, ji((DrawVerticalStringUtil__uget_charHeight(this) + 2))) ))
-        if (( jt(AndroidUtil__s_isAndroid_0()) )); then
+        if (( (jt(AndroidUtil__s_isAndroid_0()) && (jexc == 0)) )); then
             :
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( DrawVerticalStringUtil__uset_offsetY(this, ji((2 + (jidiv(ji((DrawVerticalStringUtil__uget_charHeight(this) * 2)), 3))))) ))
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_size = jm_length_0(l_string) ))
     if (( (jexc != 0) )); then
@@ -134,11 +140,13 @@ DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isAnyThreed_0(l_openGLFeatureUtil)) )); then
+        if (( (jt(jm_isAnyThreed_0(l_openGLFeatureUtil)) && (jexc == 0)) )); then
             (( jr_aset(l_offsetXArray, l_index, jidiv(jm_charWidth_1__hC(l_font, l_aChar), 2)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -236,7 +244,7 @@ DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N70517 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_stringArray))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_stringArray))))) || (jexc != 0)) )); then
             break
         fi
         (( l_string = jr_aget(l_stringArray, l_index) ))
@@ -251,6 +259,9 @@ DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int
             (( l_minTotalLines = 1 ))
             if (( jt(jb((l_width > l_maxWidth))) )); then
                 (( l_minTotalLines = ji(((jidiv(l_width, l_maxWidth)) + 1)) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
             fi
             (( l_linePortion = jidiv(jm_length_0(l_string), l_minTotalLines) ))
             if (( (jexc != 0) )); then
@@ -267,7 +278,7 @@ DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int
                     (( l_currentLength = ji((l_size - l_offset)) ))
                 fi
                 if (( jt(jb((ji((l_offset + l_currentLength)) != l_size))) )); then
-                    while (( jt(jb((jt(jb((l_currentLength > 0))) && jt(jb((jm_charAt_1__hI(jr_aget(l_stringArray, l_index), ji((l_offset + l_currentLength))) != 32)))))) )); do
+                    while (( (jt(jb((jt(jb((l_currentLength > 0))) && jt(jb((jm_charAt_1__hI(jr_aget(l_stringArray, l_index), ji((l_offset + l_currentLength))) != 32)))))) && (jexc == 0)) )); do
                         (( l_currentLength = ji((l_currentLength - 1)) ))
                     done
                     if (( (jexc != 0) )); then

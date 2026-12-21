@@ -74,7 +74,7 @@ CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_Command
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jnot(jm_isGameInitialized_0(this))) && jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))))))) )); then
+    if (( (jt(jb((jt(jnot(jm_isGameInitialized_0(this))) && jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))))))) && (jexc == 0)) )); then
         (( jm_setGameInitialized_1__hZ(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -115,6 +115,8 @@ CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_Command
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( BaseGameInitialization__m_resourceInitialization_1__hI(this, l_level) ))
     if (( (jexc != 0) )); then

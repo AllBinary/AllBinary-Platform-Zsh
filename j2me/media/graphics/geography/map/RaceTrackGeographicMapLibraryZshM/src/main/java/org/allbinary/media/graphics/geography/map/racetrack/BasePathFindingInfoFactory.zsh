@@ -215,11 +215,13 @@ RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinary
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isPath_1__hU(l_raceTrackGeographicMapCellTypeFactory, jm_get_1__hI(l_geographicMapCellTypeFactory, l_geographicCellType))) )); then
+        if (( (jt(jm_isPath_1__hU(l_raceTrackGeographicMapCellTypeFactory, jm_get_1__hI(l_geographicMapCellTypeFactory, l_geographicCellType))) && (jexc == 0)) )); then
             (( jm_track_1__hO__xGeographicMapCellPosition(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             :
         fi

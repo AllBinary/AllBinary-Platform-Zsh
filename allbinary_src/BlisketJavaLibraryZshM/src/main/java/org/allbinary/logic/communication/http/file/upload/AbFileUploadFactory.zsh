@@ -93,7 +93,7 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_hasNext_0(l_iterator)) )); do
+        while (( (jt(jm_hasNext_0(l_iterator)) && (jexc == 0)) )); do
             (( l_fileItemStream = jm_next_0(l_iterator) ))
             if (( (jexc != 0) )); then
                 break
@@ -120,7 +120,7 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -129,6 +129,8 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then
@@ -143,14 +145,18 @@ AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest() {
 functions -M AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest 2 2
 AbFileUploadFactory__m_getFileItemList_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_httpServletRequest=${2/#$jMIN/$jMINX}
-    local -i l_httpServletRequest=0 l_abFileUpload=0 l_e=0 l_commonStrings=0
+    local -i l_httpServletRequest=0 l_abFileUpload=0 jret_N78495=0 l_e=0 l_commonStrings=0
     (( l_httpServletRequest = p_httpServletRequest ))
     while true; do
         (( l_abFileUpload = AbFileUpload__new_1(AbFileItemFactory__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_parseRequest_1__hO__xHttpServletRequest(l_abFileUpload, l_httpServletRequest) )); return
+        (( jret_N78495 = jm_parseRequest_1__hO__xHttpServletRequest(l_abFileUpload, l_httpServletRequest) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N78495 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -160,11 +166,13 @@ AbFileUploadFactory__m_getFileItemList_1__pO__xHttpServletRequest() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2ed604f302e577dd)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

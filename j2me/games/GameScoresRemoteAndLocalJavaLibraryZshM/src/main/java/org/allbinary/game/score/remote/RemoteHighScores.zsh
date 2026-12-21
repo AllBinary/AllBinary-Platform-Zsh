@@ -134,7 +134,7 @@ RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ() {
             break
         fi
         if (( jt(jb((l_highScores == 0))) )); then
-            (( l_highScores = RemoteHighScores__new_7(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, l_preload) ))
+            (( l_highScores = jr_keep(RemoteHighScores__new_7(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, l_preload), l_highScores) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -245,7 +245,7 @@ RemoteHighScores__m_update_1__pO__xABHashtable() {
             (( 0 )); return
         fi
         (( l_nextElement = 0 ))
-        while (( jt(jm_hasMoreElements_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this), l_enumeration)) )); do
+        while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
             (( l_nextElement = jm_nextElement_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this), l_enumeration) ))
             if (( (jexc != 0) )); then
                 break

@@ -82,6 +82,9 @@ GeographicMapCellHistoryProgress__m_isAnyProgress_0() {
     local -i l_isProgressing=0 l_size=0 l_currentTotalVisited=0 l_totalVisited=0 l_index=0 jfirst_N67496=0
     (( l_isProgressing = 0 ))
     (( l_size = jr_alen(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_currentTotalVisited = 0 ))
     (( l_totalVisited = 0 ))
     (( l_index = 0 ))

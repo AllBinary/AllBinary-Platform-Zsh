@@ -101,12 +101,14 @@ ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int() {
     local -i l_bufferedImage=0 l_totalAngle=0
     (( l_bufferedImage = p_bufferedImage ))
     (( l_totalAngle = p_totalAngle ))
-    if (( jt(jnot(jm_isFeature_1__hU(ImageSwtRotationUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this))))) )); then
+    if (( (jt(jnot(jm_isFeature_1__hU(ImageSwtRotationUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(ImageSwtRotationUtil__uget_logUtil(this), ImageSwtRotationUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageSwtRotationUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_bufferedImage )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_bufferedImage )); return
     (( 0 )); return
@@ -119,12 +121,14 @@ ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphics
     (( l_newBufferedImage = p_newBufferedImage ))
     (( l_gc = p_gc ))
     (( l_angle = p_angle ))
-    if (( jt(jnot(jm_isFeature_1__hU(ImageSwtRotationUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this))))) )); then
+    if (( (jt(jnot(jm_isFeature_1__hU(ImageSwtRotationUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(ImageSwtRotationUtil__uget_logUtil(this), ImageSwtRotationUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageSwtRotationUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_bufferedImage )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_bufferedImage )); return
     (( 0 )); return
@@ -154,7 +158,7 @@ ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphi
 functions -M ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int 5 5
 ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX} p_numberOfFrames=${3/#$jMIN/$jMINX} p_totalAngle=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_numberOfFrames=0 l_totalAngle=0 l_bufferedImageArray=0 l_angle=0 l_size=0 l_index=0 jfirst_N76429=0
+    local -i l_bufferedImage=0 l_numberOfFrames=0 l_totalAngle=0 l_bufferedImageArray=0 l_angle=0 l_size=0 l_index=0 jfirst_N76603=0
     (( l_bufferedImage = p_bufferedImage ))
     (( l_numberOfFrames = p_numberOfFrames ))
     (( l_totalAngle = p_totalAngle ))
@@ -164,17 +168,23 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int() {
     fi
     (( l_angle = 0 ))
     (( l_size = jr_alen(l_bufferedImageArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
-    (( jfirst_N76429 = 1 ))
+    (( jfirst_N76603 = 1 ))
     while true; do
-        if (( (!jfirst_N76429) )); then
+        if (( (!jfirst_N76603) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N76429 = 0 ))
+        (( jfirst_N76603 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
         (( l_angle = ji(((jidiv(l_totalAngle, l_size)) * l_index)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle)) ))
         if (( (jexc != 0) )); then
             break
@@ -189,17 +199,25 @@ ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int() {
 functions -M ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int 4 4
 ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_columns=0 l_rows=0 l_size=0 l_firstBufferedImage=0 l_imageData=0 l_bufferedImage=0 l_gc=0 l_columnIndex=0 l_rowIndex=0 l_nextBufferedImage=0 l_index=0 jfirst_N77419=0
+    local -i l_bufferedImageArray=0 l_columns=0 l_rows=0 l_size=0 l_firstBufferedImage=0 l_imageData=0 l_bufferedImage=0 l_gc=0 l_columnIndex=0 l_rowIndex=0 l_nextBufferedImage=0 l_index=0 jfirst_N77593=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_columns = 9 ))
     (( l_rows = 0 ))
     (( l_size = jr_alen(l_bufferedImageArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     if (( jt(jb((l_size < l_columns))) )); then
         (( l_columns = l_size ))
     fi
     (( l_rows = (jidiv(l_size, l_columns)) ))
-    if (( jt(jb((jirem(l_size, l_columns) != 0))) )); then
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( (jt(jb((jirem(l_size, l_columns) != 0))) && (jexc == 0)) )); then
         (( l_rows = ji((l_rows + 1)) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_firstBufferedImage = jr_aget(l_bufferedImageArray, 0) ))
     if (( (jexc != 0) )); then
@@ -229,12 +247,12 @@ ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA() {
     (( l_rowIndex = 0 ))
     (( l_nextBufferedImage = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N77419 = 1 ))
+    (( jfirst_N77593 = 1 ))
     while true; do
-        if (( (!jfirst_N77419) )); then
+        if (( (!jfirst_N77593) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77419 = 0 ))
+        (( jfirst_N77593 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

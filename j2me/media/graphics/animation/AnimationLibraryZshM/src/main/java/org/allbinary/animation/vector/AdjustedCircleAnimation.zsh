@@ -112,10 +112,12 @@ AdjustedCircleAnimation__m_init_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_innerWidth=${2/#$jMIN/$jMINX}
     local -i l_innerWidth=0 l_widthPortion=0
     (( l_innerWidth = p_innerWidth ))
-    if (( jt(AndroidUtil__s_isAndroid_0()) )); then
+    if (( (jt(AndroidUtil__s_isAndroid_0()) && (jexc == 0)) )); then
         (( l_widthPortion = (jidiv((ji(((jidiv(l_innerWidth, 3)) * 10))), 7)) ))
         (( AdjustedCircleAnimation__uset_xAdjustment(this, ji((0 - (ji(((jishr(AdjustedCircleAnimation__uget_width(this), 1)) - l_widthPortion)))))) ))
         (( AdjustedCircleAnimation__uset_yAdjustment(this, AdjustedCircleAnimation__uget_xAdjustment(this)) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( AdjustedCircleAnimation__uset_xAdjustment(this, ji((0 - (ji(((jishr(AdjustedCircleAnimation__uget_width(this), 1)) - l_innerWidth)))))) ))
         (( AdjustedCircleAnimation__uset_yAdjustment(this, AdjustedCircleAnimation__uget_xAdjustment(this)) ))
@@ -133,7 +135,7 @@ AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawArc_6__hIIUUIU__xint_int_0_0_int_0(l_graphics, ji((l_x + AdjustedCircleAnimation__uget_xAdjustment(this))), ji((l_y + AdjustedCircleAnimation__uget_yAdjustment(this))), AdjustedCircleAnimation__uget_width(this), AdjustedCircleAnimation__uget_height(this), 0, AdjustedCircleAnimation__uget_TOTAL_ANGLE(this)) ))
+    (( jm_drawArc_6__hIIIIII(l_graphics, ji((l_x + AdjustedCircleAnimation__uget_xAdjustment(this))), ji((l_y + AdjustedCircleAnimation__uget_yAdjustment(this))), AdjustedCircleAnimation__uget_width(this), AdjustedCircleAnimation__uget_height(this), 0, AdjustedCircleAnimation__uget_TOTAL_ANGLE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

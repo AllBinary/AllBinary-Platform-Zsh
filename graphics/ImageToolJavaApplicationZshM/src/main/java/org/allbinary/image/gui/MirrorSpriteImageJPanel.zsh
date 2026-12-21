@@ -331,10 +331,10 @@ MirrorSpriteImageJPanel_1__m_run_0() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N71631 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_generatedBufferedImageArray = jm_getImages_3__hOUU(MirrorImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_isSelected_0(MirrorSpriteImageJPanel_1__uget_verticleJCheckBox(this)), jm_isSelected_0(MirrorSpriteImageJPanel_1__uget_horizontalJCheckBox(this))) ))
+            (( l_generatedBufferedImageArray = jr_keep(jm_getImages_3__hOUU(MirrorImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_isSelected_0(MirrorSpriteImageJPanel_1__uget_verticleJCheckBox(this)), jm_isSelected_0(MirrorSpriteImageJPanel_1__uget_horizontalJCheckBox(this))), l_generatedBufferedImageArray) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -350,7 +350,7 @@ MirrorSpriteImageJPanel_1__m_run_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jnot(jm_isSelected_0(MirrorSpriteImageJPanel_1__uget_writeOverOriginalJCheckBox(this)))) )); then
+            if (( (jt(jnot(jm_isSelected_0(MirrorSpriteImageJPanel_1__uget_writeOverOriginalJCheckBox(this)))) && (jexc == 0)) )); then
                 (( l_filePath = jm_getAbsolutePath_0(l_file) ))
                 if (( (jexc != 0) )); then
                     break
@@ -359,7 +359,7 @@ MirrorSpriteImageJPanel_1__m_run_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_filePath = jr_concat(jr_concat(jm_substring_2__hII(l_filePath, 0, l_extensionIndex), jr_str(jr_lit(jls_f7bad3797e26d7d3))), jgetf_PNG_EXTENSION(MirrorSpriteImageJPanel_1__uget_imageStrings(this))) ))
+                (( l_filePath = jr_keep(jr_concat(jr_concat(jm_substring_2__hII(l_filePath, 0, l_extensionIndex), jr_str(jr_lit(jls_f7bad3797e26d7d3))), jgetf_PNG_EXTENSION(MirrorSpriteImageJPanel_1__uget_imageStrings(this))), l_filePath) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -367,10 +367,12 @@ MirrorSpriteImageJPanel_1__m_run_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_file = File__new_1(l_filePath) ))
+                (( l_file = jr_keep(File__new_1(l_filePath), l_file) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( l_isWritten = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(MirrorSpriteImageJPanel_1__uget_result(this), jgetf_PNG(MirrorSpriteImageJPanel_1__uget_imageStrings(this)), l_file) ))
             if (( (jexc != 0) )); then

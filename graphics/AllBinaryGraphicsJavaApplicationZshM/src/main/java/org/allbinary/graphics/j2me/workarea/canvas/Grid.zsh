@@ -78,11 +78,17 @@ Grid__init_1() {
     fi
     (( Grid__initFields(this) ))
     (( Grid__uset_grid(this, jgetf_grid(l_grid)) ))
-    (( jm_showGrid_1__hU(this, jgetf_isGridOn(l_grid)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_showGrid_1__hZ(this, jgetf_isGridOn(l_grid)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( Grid__uset_isGridPossible(this, jgetf_isGridPossible(l_grid)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_setZoom_1__hI(this, jm_getZoom_0(l_grid)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

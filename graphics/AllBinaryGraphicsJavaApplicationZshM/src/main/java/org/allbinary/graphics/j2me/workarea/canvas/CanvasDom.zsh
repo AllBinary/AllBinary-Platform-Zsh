@@ -214,7 +214,7 @@ CanvasDom__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_compareTo_1__hS(l_name, CanvasDom__sget_FRAME()) == 0))) )); then
+    if (( (jt(jb((jm_compareTo_1__hS(l_name, CanvasDom__sget_FRAME()) == 0))) && (jexc == 0)) )); then
         (( CanvasDom__uset_graphicItemHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -349,6 +349,8 @@ CanvasDom__init_1() {
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_c4cdc98561d4be86)), l_name))) ))
         if (( (jexc != 0) )); then
@@ -663,6 +665,9 @@ CanvasDom__m_toDom_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_graphicItemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N79764 = 1 ))
     while true; do
@@ -677,13 +682,17 @@ CanvasDom__m_toDom_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0()))) )); then
-            if (( jt(jm_isValid_0(l_item)) )); then
+        if (( (jt(jb((jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0()))) && (jexc == 0)) )); then
+            if (( (jt(jm_isValid_0(l_item)) && (jexc == 0)) )); then
                 (( jm_appendChild_1__hU(l_graphicItemNode, jm_toDom_1__hO(l_item, this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

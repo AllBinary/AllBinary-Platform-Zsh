@@ -182,6 +182,9 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable() {
         fi
         (( l_runnable = 0 ))
         (( l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( l_index = 0 ))
         (( jfirst_N71167 = 1 ))
         while true; do
@@ -196,19 +199,23 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_getPriority_0(l_runnable) > jm_getPriority_0(l_task)))) )); then
+            if (( (jt(jb((jm_getPriority_0(l_runnable) > jm_getPriority_0(l_task)))) && (jexc == 0)) )); then
                 (( l_lowerPriorityRunnable = l_runnable ))
+                break
+            elif (( (jexc != 0) )); then
                 break
             fi
         done
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((l_lowerPriorityRunnable == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))))) )); then
+        if (( (jt(jb((l_lowerPriorityRunnable == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))))) && (jexc == 0)) )); then
             (( jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_task) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_index = jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable) ))
             if (( (jexc != 0) )); then
@@ -253,7 +260,7 @@ functions -M ThreadPool__m_runTask_1__pO__xRunnable 2 2
 ThreadPool__m_getTask_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_runnable=0
-    while (( jt(jb((jm_size_0(ThreadPool__uget_taskQueue(this)) == 0))) )); do
+    while (( (jt(jb((jm_size_0(ThreadPool__uget_taskQueue(this)) == 0))) && (jexc == 0)) )); do
         if (( jt(jnot(ThreadPool__uget_isAlive(this))) )); then
             (( ThreadPool__uget_NULL_RUNNABLE(this) )); return
         fi
@@ -315,8 +322,10 @@ ThreadPool__m_isBusy_0() {
     if (( jt(jnot(ThreadPool__uget_isAlive(this))) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(ThreadPool__uget_taskQueue(this)) > 0))) )); then
+    if (( (jt(jb((jm_size_0(ThreadPool__uget_taskQueue(this)) > 0))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     if (( jt(ThreadPool__uget_runningTask(this)) )); then
         (( 1 )); return

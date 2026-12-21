@@ -75,8 +75,10 @@ DomSearchHelper__s_getNodeNoThrow_2__pSO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0))) && (jexc == 0)) )); then
             (( l_node )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -170,11 +172,13 @@ DomSearchHelper__s_getAllNodesNoThrow_2__pSO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0))) && (jexc == 0)) )); then
             (( jm_add_1__hO__xNode(l_nodeVector, l_node) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

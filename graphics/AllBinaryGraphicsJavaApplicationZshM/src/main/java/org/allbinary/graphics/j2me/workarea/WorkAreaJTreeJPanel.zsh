@@ -131,7 +131,7 @@ WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N73773 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_treePathArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_treePathArray))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_add_1__hO(l_basicArrayList, jm_getNode_1__hO(this, jr_aget(l_treePathArray, l_index))) ))
@@ -254,11 +254,13 @@ WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath() {
         (( 0 )); return
     fi
     if (( jt(jb((l_node != 0))) )); then
-        if (( jt(jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel))) )); then
+        if (( (jt(jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel))) && (jexc == 0)) )); then
             (( jm_removeCanvas_1__hO__xDefaultMutableTreeNode(this, l_node) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jm_removeGraphicItem_1__hO__xDefaultMutableTreeNode(this, l_node) ))
             if (( (jexc != 0) )); then
@@ -312,11 +314,13 @@ WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath() {
         (( 0 )); return
     fi
     if (( jt(jb((l_node != 0))) )); then
-        if (( jt(jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel))) )); then
+        if (( (jt(jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel))) && (jexc == 0)) )); then
             (( MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_DUPLICATE(), l_node))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DUPLICATE(), l_node))) ))
             if (( (jexc != 0) )); then
@@ -337,11 +341,13 @@ WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double() {
         (( 0 )); return
     fi
     if (( jt(jb((l_node != 0))) )); then
-        if (( jt(jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel))) )); then
+        if (( (jt(jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel))) && (jexc == 0)) )); then
             (( MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_3(MyCanvasEventService__sget_ROTATE(), l_angle, l_node))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_3(MyGraphicItemEventService__sget_ROTATE(), l_angle, l_node))) ))
             if (( (jexc != 0) )); then
@@ -525,8 +531,8 @@ WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_size_0(l_list) > 0))) )); then
-            if (( jt(jb(((((jm_getModifiers_0(l_evt) & jgetf_BUTTON3_MASK(l_evt)))) == jgetf_BUTTON3_MASK(l_evt)))) )); then
+        if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
+            if (( (jt(jb(((((jm_getModifiers_0(l_evt) & jgetf_BUTTON3_MASK(l_evt)))) == jgetf_BUTTON3_MASK(l_evt)))) && (jexc == 0)) )); then
                 (( l_index = 0 ))
                 (( jfirst_N78221 = 1 ))
                 while true; do
@@ -534,18 +540,20 @@ WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent() {
                         (( l_index = ji((l_index + 1)) ))
                     fi
                     (( jfirst_N78221 = 0 ))
-                    if (( (!jt(jb((l_index < jr_alen(l_selectedTreePathArray))))) )); then
+                    if (( ((!jt(jb((l_index < jr_alen(l_selectedTreePathArray))))) || (jexc != 0)) )); then
                         break
                     fi
                     (( l_defaultMutableTreeNode = jm_get_1__hI(l_list, l_index) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    if (( jt(jb(jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode)), jcid_CanvasTreeLabel))) )); then
+                    if (( (jt(jb(jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode)), jcid_CanvasTreeLabel))) && (jexc == 0)) )); then
                         (( jm_show_3__hOUU(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), this, jm_getX_0(l_evt), jm_getY_0(l_evt)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
+                    elif (( (jexc != 0) )); then
+                        break
                     else
                         (( jm_show_3__hOUU(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), this, jm_getX_0(l_evt), jm_getY_0(l_evt)) ))
                         if (( (jexc != 0) )); then
@@ -556,8 +564,10 @@ WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
-            if (( jt(jb(((((jm_getModifiers_0(l_evt) & jgetf_BUTTON1_MASK(l_evt)))) == jgetf_BUTTON1_MASK(l_evt)))) )); then
+            if (( (jt(jb(((((jm_getModifiers_0(l_evt) & jgetf_BUTTON1_MASK(l_evt)))) == jgetf_BUTTON1_MASK(l_evt)))) && (jexc == 0)) )); then
                 (( jm_deselectAll_0(this) ))
                 if (( (jexc != 0) )); then
                     break
@@ -569,18 +579,20 @@ WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent() {
                         (( l_index = ji((l_index + 1)) ))
                     fi
                     (( jfirst_N78625 = 0 ))
-                    if (( (!jt(jb((l_index < jr_alen(l_selectedTreePathArray))))) )); then
+                    if (( ((!jt(jb((l_index < jr_alen(l_selectedTreePathArray))))) || (jexc != 0)) )); then
                         break
                     fi
                     (( l_defaultMutableTreeNode = jm_get_1__hI(l_list, l_index) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    if (( jt(jb(jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode)), jcid_CanvasTreeLabel))) )); then
+                    if (( (jt(jb(jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode)), jcid_CanvasTreeLabel))) && (jexc == 0)) )); then
                         (( MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_SELECT(), l_defaultMutableTreeNode))) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
+                    elif (( (jexc != 0) )); then
+                        break
                     else
                         (( jm_selectGraphicItem_1__hO__xDefaultMutableTreeNode(this, l_defaultMutableTreeNode) ))
                         if (( (jexc != 0) )); then
@@ -591,7 +603,11 @@ WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -664,7 +680,7 @@ WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N79462 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_selectedTreePathArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_selectedTreePathArray))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_treePath = jr_aget(l_selectedTreePathArray, l_index) ))

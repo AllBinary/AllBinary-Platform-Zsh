@@ -82,11 +82,16 @@ AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_in
     (( l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer ))
     (( l_xAnalogValue = p_xAnalogValue ))
     (( jsetf_delay(AnalogControllerHelper__uget_rightTimeElapsedHelper(this), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this) - l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this)))) ))
-    if (( jt(jm_isTimeTNT_0(AnalogControllerHelper__uget_rightTimeElapsedHelper(this))) )); then
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( (jt(jm_isTimeTNT_0(AnalogControllerHelper__uget_rightTimeElapsedHelper(this))) && (jexc == 0)) )); then
         (( jm_right_0(l_collidableDestroyableDamageableLayer) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -97,11 +102,16 @@ AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int
     (( l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer ))
     (( l_xAnalogValue = p_xAnalogValue ))
     (( jsetf_delay(AnalogControllerHelper__uget_leftTimeElapsedHelper(this), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this) + l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this)))) ))
-    if (( jt(jm_isTimeTNT_0(AnalogControllerHelper__uget_leftTimeElapsedHelper(this))) )); then
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( (jt(jm_isTimeTNT_0(AnalogControllerHelper__uget_leftTimeElapsedHelper(this))) && (jexc == 0)) )); then
         (( jm_left_0(l_collidableDestroyableDamageableLayer) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -112,11 +122,16 @@ AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int()
     (( l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer ))
     (( l_xAnalogValue = p_xAnalogValue ))
     (( jsetf_delay(AnalogControllerHelper__uget_upTimeElapsedHelper(this), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this) - l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this)))) ))
-    if (( jt(jm_isTimeTNT_0(AnalogControllerHelper__uget_upTimeElapsedHelper(this))) )); then
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( (jt(jm_isTimeTNT_0(AnalogControllerHelper__uget_upTimeElapsedHelper(this))) && (jexc == 0)) )); then
         (( jm_up_0(l_collidableDestroyableDamageableLayer) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -127,11 +142,16 @@ AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int
     (( l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer ))
     (( l_xAnalogValue = p_xAnalogValue ))
     (( jsetf_delay(AnalogControllerHelper__uget_downTimeElapsedHelper(this), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this) + l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this)))) ))
-    if (( jt(jm_isTimeTNT_0(AnalogControllerHelper__uget_downTimeElapsedHelper(this))) )); then
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( (jt(jm_isTimeTNT_0(AnalogControllerHelper__uget_downTimeElapsedHelper(this))) && (jexc == 0)) )); then
         (( jm_down_0(l_collidableDestroyableDamageableLayer) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

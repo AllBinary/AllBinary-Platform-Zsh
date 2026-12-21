@@ -93,7 +93,7 @@ InitializeCloud__m_initialize_5__pSZZII() {
     (( l_current = p_current ))
     (( l_total = p_total ))
     while true; do
-        if (( jt(jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str(jr_lit(jls_25545529c6a4d72e)))) )); then
+        if (( (jt(jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str(jr_lit(jls_25545529c6a4d72e)))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 break
@@ -159,6 +159,9 @@ InitializeCloud__m_initialize_5__pSZZII() {
                 break
             fi
             (( l_portion = ji((jidiv(l_size, l_total) + 1)) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( l_start = ji((l_portion * l_current)) ))
             (( l_end = ji((l_start + l_portion)) ))
             if (( jt(jb((l_end > l_size))) )); then
@@ -195,12 +198,14 @@ InitializeCloud__m_initialize_5__pSZZII() {
                 if (( (!jt(jb((l_index < l_end)))) )); then
                     break
                 fi
-                (( l_nextFile = jm_get_1__hI(l_fileBasicArrayList, l_index) ))
+                (( l_nextFile = jr_keep(jm_get_1__hI(l_fileBasicArrayList, l_index), l_nextFile) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jm_isDirectory_0(l_nextFile)) )); then
+                if (( (jt(jm_isDirectory_0(l_nextFile)) && (jexc == 0)) )); then
                     :
+                elif (( (jexc != 0) )); then
+                    break
                 else
                     (( jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll) ))
                     if (( (jexc != 0) )); then
@@ -215,6 +220,8 @@ InitializeCloud__m_initialize_5__pSZZII() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( 1 )); return
         break

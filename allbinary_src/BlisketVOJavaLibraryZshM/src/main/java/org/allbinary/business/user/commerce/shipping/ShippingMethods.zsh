@@ -101,19 +101,23 @@ ShippingMethods__m_getShippingInterface_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(l_name, jm_getName_0(l_shipping)) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(l_name, jm_getName_0(l_shipping)) == 0))) && (jexc == 0)) )); then
             (( l_shipping )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_error = jr_concat(jr_str(jr_lit(jls_da558afb5a53924d)), l_name) ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SHIPPINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SHIPPINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(ShippingMethods__uget_logUtil(this), jgetf_EXCEPTION(ShippingMethods__uget_commonStrings(this)), this, jr_str(jr_lit(jls_704f0042342c9707))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jthrow(Exception__new_1(l_error)) ))
     if (( (jexc != 0) )); then

@@ -87,9 +87,11 @@ SmallIntegerSingletonFactory__m_getMin_0() {
         (( 0 )); return
     fi
     if (( jt(jb((SmallIntegerSingletonFactory__uget_MIN(this) <= l_minAllowed))) )); then
-        if (( jt(J2MEUtil__s_isJ2ME_0()) )); then
+        if (( (jt(J2MEUtil__s_isJ2ME_0()) && (jexc == 0)) )); then
             :
-        elif (( jt(AndroidUtil__s_isAndroid_0()) )); then
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
+        elif (( (jt(AndroidUtil__s_isAndroid_0()) && (jexc == 0)) )); then
             (( l_logUtil = LogUtil__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -102,6 +104,8 @@ SmallIntegerSingletonFactory__m_getMin_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_logUtil = LogUtil__s_getInstance_0() ))
             if (( (jexc != 0) )); then
@@ -133,11 +137,15 @@ SmallIntegerSingletonFactory__m_getMin_0() {
 functions -M SmallIntegerSingletonFactory__m_getMin_0 1 1
 SmallIntegerSingletonFactory__m_getMinAllowed_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(J2MEUtil__s_isJ2ME_0()) )); then
+    if (( (jt(J2MEUtil__s_isJ2ME_0()) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        if (( jt(AndroidUtil__s_isAndroid_0()) )); then
+        if (( (jt(AndroidUtil__s_isAndroid_0()) && (jexc == 0)) )); then
             (( 257 )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( 23 )); return
         fi
@@ -310,11 +318,13 @@ SmallIntegerSingletonFactory__m_getString_1__pI() {
     local -i l_index=0 l_i=0
     (( l_index = p_index ))
     (( l_i = ji((l_index + SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))) ))
-    if (( jt(jb((jr_aget(SmallIntegerSingletonFactory__uget_STRING_ARRAY(this), l_i) == 0))) )); then
+    if (( (jt(jb((jr_aget(SmallIntegerSingletonFactory__uget_STRING_ARRAY(this), l_i) == 0))) && (jexc == 0)) )); then
         (( jr_aset(SmallIntegerSingletonFactory__uget_STRING_ARRAY(this), l_i, jm_toString_0(jr_aget(SmallIntegerSingletonFactory__uget_INTEGER_ARRAY(this), l_i))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jr_aget(SmallIntegerSingletonFactory__uget_STRING_ARRAY(this), l_i) )); return
     (( 0 )); return

@@ -130,8 +130,10 @@ LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_servers=${2/#$jMIN/$jMINX}
     local -i l_servers=0
     (( l_servers = p_servers ))
-    if (( jt(jb((DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0()))) )); then
+    if (( (jt(jb((DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0()))) && (jexc == 0)) )); then
         (( LicenseInitInfo__uset_serverVector(this, l_servers) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

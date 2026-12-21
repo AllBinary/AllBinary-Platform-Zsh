@@ -71,11 +71,13 @@ NumberStringHudFactory__new_0() {
 functions -M NumberStringHudFactory__new_0 0 0
 NumberStringHudFactory__s_getInstance_0() {
     (( NumberStringHudFactory__clinit() ))
-    if (( jt(jb((NumberStringHudFactory__sget_instance() == NullUtil__s_getInstance_0()))) )); then
+    if (( (jt(jb((NumberStringHudFactory__sget_instance() == NullUtil__s_getInstance_0()))) && (jexc == 0)) )); then
         (( NumberStringHudFactory__sset_instance(NumberStringHudFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( NumberStringHudFactory__sget_instance() )); return
     (( 0 )); return
@@ -83,9 +85,13 @@ NumberStringHudFactory__s_getInstance_0() {
 functions -M NumberStringHudFactory__s_getInstance_0 0 0
 NumberStringHudFactory__m_createHud_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0 l_logUtil=0 l_commonStrings=0
+    local -i jret_N69440=0 l_e=0 l_logUtil=0 l_commonStrings=0
     while true; do
-        (( NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0())) )); return
+        (( jret_N69440 = NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0())) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N69440 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

@@ -100,11 +100,13 @@ FullScreenUtil__m_init_1__pO__xCanvas() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory))) )); then
+    if (( (jt(jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory))) && (jexc == 0)) )); then
         (( jm_setFullScreenMode_1__hZ(l_fullScreenInterface, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setFullScreenMode_1__hZ(l_fullScreenInterface, 0) ))
         if (( (jexc != 0) )); then
@@ -126,8 +128,10 @@ FullScreenUtil__m_isScreenChange_1__pZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen))) )); then
+    if (( (jt(jb((jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

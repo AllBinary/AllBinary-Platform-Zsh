@@ -138,12 +138,15 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(
         (( l_stringList )); return
     fi
     (( l_byteArray = jgetf_NULL_BYTE_ARRAY(SimpleFileUtil__uget_nullUtil(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     while true; do
         (( l_outputStream2 = ByteArrayOutputStream__new_1(l_max) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_byteArray = jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1) ))
+        (( l_byteArray = jr_keep(jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1), l_byteArray) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -172,20 +175,25 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(
         (( l_stringList )); return
     fi
     (( l_size = jr_alen(l_byteArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( l_startIndex = 0 ))
     (( l_returnLine = 0 ))
     while (( jt(jb((l_index < l_size))) )); do
         (( l_startIndex = l_index ))
-        while (( jt(jb((jt(jb((l_index < ji((l_size - 1))))) && jt(jb((jr_aget(l_byteArray, l_index) != jr_i8(10))))))) )); do
+        while (( (jt(jb((jt(jb((l_index < ji((l_size - 1))))) && jt(jb((jr_aget(l_byteArray, l_index) != jr_i8(10))))))) && (jexc == 0)) )); do
             (( l_index = ji((l_index + 1)) ))
         done
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_includeReturnLine == 0))) )); then
-            if (( jt(jb((jt(jb((l_index > 0))) && jt(jb((jr_aget(l_byteArray, ji((l_index - 1))) == jr_i8(13))))))) )); then
+            if (( (jt(jb((jt(jb((l_index > 0))) && jt(jb((jr_aget(l_byteArray, ji((l_index - 1))) == jr_i8(13))))))) && (jexc == 0)) )); then
                 (( l_returnLine = 1 ))
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( l_returnLine = 0 ))
             fi
@@ -216,6 +224,9 @@ SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_stringArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N73413 = 1 ))
     while true; do

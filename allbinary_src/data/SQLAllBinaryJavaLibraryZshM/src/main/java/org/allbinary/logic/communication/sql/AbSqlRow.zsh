@@ -119,8 +119,10 @@ AbSqlRow__m_getValue_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    if (( jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_value)) )); then
+    if (( (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_value)) && (jexc == 0)) )); then
         (( jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this)) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_value )); return
     fi
@@ -141,7 +143,7 @@ AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -155,6 +157,9 @@ AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap() {
             break
         fi
         (( l_size = jr_alen(l_keyArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_i = 0 ))
         (( jfirst_N72687 = 1 ))
         while true; do
@@ -186,14 +191,17 @@ AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap() {
                 break
             fi
             if (( jt(jb((l_columnValue == 0))) )); then
-                (( l_columnValue = jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this)) ))
+                (( l_columnValue = jr_keep(jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this)), l_columnValue) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
             else
-                (( l_columnValue = jm_all_1__hS(Replace__new_2(jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)), AbSqlRow__uget_ESCAPE_QUOTES(this)), l_columnValue) ))
+                (( l_columnValue = jr_keep(jm_all_1__hS(Replace__new_2(jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)), AbSqlRow__uget_ESCAPE_QUOTES(this)), l_columnValue), l_columnValue) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
-            (( jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_columnValue))) ))
+            (( jm_append_1__hS(l_stringBuffer, jm_getValue_1__hS(this, l_columnValue)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -223,7 +231,7 @@ AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value))) ))
+        (( jm_append_1__hS(l_stringBuffer, jm_getValue_1__hS(this, l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -239,22 +247,26 @@ AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this)) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU__x0_0_String_0(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -276,7 +288,7 @@ AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -290,6 +302,9 @@ AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap() {
             break
         fi
         (( l_size = jr_alen(l_keyArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_i = 0 ))
         (( jfirst_N74271 = 1 ))
         while true; do
@@ -316,25 +331,30 @@ AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_COLUMN_NAME_LABEL(this), l_columnName), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( l_columnValue = jm_get_1__hS(l_updatedKeyValuePairs, l_columnName) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_columnValue == 0))) )); then
-                (( l_columnValue = jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this)) ))
+                (( l_columnValue = jr_keep(jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this)), l_columnValue) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
             else
-                (( l_columnValue = jm_all_1__hS(Replace__new_2(jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)), AbSqlRow__uget_ESCAPE_QUOTES(this)), l_columnValue) ))
+                (( l_columnValue = jr_keep(jm_all_1__hS(Replace__new_2(jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)), AbSqlRow__uget_ESCAPE_QUOTES(this)), l_columnValue), l_columnValue) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
-            (( jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_columnValue))) ))
+            (( jm_append_1__hS(l_stringBuffer, jm_getValue_1__hS(this, l_columnValue)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -365,6 +385,9 @@ AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap() {
             break
         fi
         (( l_size2 = jr_alen(l_keyArray2) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_i = 0 ))
         (( jfirst_N75220 = 1 ))
         while true; do
@@ -391,7 +414,7 @@ AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value))) ))
+            (( jm_append_1__hS(l_stringBuffer, jm_getValue_1__hS(this, l_value)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -417,22 +440,26 @@ AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this)) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU__x0_0_String_0(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then
@@ -462,7 +489,7 @@ AbSqlRow__m_deleteWhere_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -495,22 +522,26 @@ AbSqlRow__m_deleteWhere_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this)) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_FAILED_SQL_STATEMENT(this)), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -535,7 +566,7 @@ AbSqlRow__m_deleteWhere_1__pO__xHashMap() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -553,6 +584,9 @@ AbSqlRow__m_deleteWhere_1__pO__xHashMap() {
             break
         fi
         (( l_size = jr_alen(l_keyArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_i = 0 ))
         (( jfirst_N77340 = 1 ))
         while true; do
@@ -579,7 +613,7 @@ AbSqlRow__m_deleteWhere_1__pO__xHashMap() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value))) ))
+            (( jm_append_1__hS(l_stringBuffer, jm_getValue_1__hS(this, l_value)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -605,22 +639,26 @@ AbSqlRow__m_deleteWhere_1__pO__xHashMap() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this)) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_FAILED_SQL_STATEMENT(this)), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -641,7 +679,7 @@ AbSqlRow__m_insert_1__pO__xBasicArrayList() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -657,14 +695,14 @@ AbSqlRow__m_insert_1__pO__xBasicArrayList() {
                 (( l_i = ji((l_i + 1)) ))
             fi
             (( jfirst_N78403 = 0 ))
-            if (( (!jt(jb((l_i < ji((jm_size_0(l_values) - 1)))))) )); then
+            if (( ((!jt(jb((l_i < ji((jm_size_0(l_values) - 1)))))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_value = jm_getValue_1__hO__xString(this, jm_get_1__hI(l_values, l_i)) ))
+            (( l_value = jm_getValue_1__hS(this, jm_get_1__hI(l_values, l_i)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_value = jm_all_1__hS(Replace__new_2(jgetf_ESCAPE(AbSqlRow__uget_sqlStrings(this)), jgetf_DOUBLE_ESCAPE(AbSqlRow__uget_sqlStrings(this))), l_value) ))
+            (( l_value = jr_keep(jm_all_1__hS(Replace__new_2(jgetf_ESCAPE(AbSqlRow__uget_sqlStrings(this)), jgetf_DOUBLE_ESCAPE(AbSqlRow__uget_sqlStrings(this))), l_value), l_value) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -680,11 +718,11 @@ AbSqlRow__m_insert_1__pO__xBasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_value = jm_getValue_1__hO__xString(this, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1)))) ))
+        (( l_value = jm_getValue_1__hS(this, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1)))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_value = jm_all_1__hS(Replace__new_2(jgetf_ESCAPE(AbSqlRow__uget_sqlStrings(this)), jgetf_DOUBLE_ESCAPE(AbSqlRow__uget_sqlStrings(this))), l_value) ))
+        (( l_value = jr_keep(jm_all_1__hS(Replace__new_2(jgetf_ESCAPE(AbSqlRow__uget_sqlStrings(this)), jgetf_DOUBLE_ESCAPE(AbSqlRow__uget_sqlStrings(this))), l_value), l_value) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -704,22 +742,26 @@ AbSqlRow__m_insert_1__pO__xBasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOU__xString_0_0(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_INSERT(this)) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlRow__uget_INSERT(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOUU__xString_0_0_0(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_FAILED_SQL_STATEMENT(this)), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_INSERT(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_INSERT(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -740,7 +782,7 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -759,6 +801,9 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
             break
         fi
         (( l_size = jr_alen(l_keyArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_index = 0 ))
         (( jfirst_N79760 = 1 ))
         while true; do
@@ -785,7 +830,7 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value))) ))
+            (( jm_append_1__hS(l_stringBuffer, jm_getValue_1__hS(this, l_value)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -807,11 +852,13 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_GET_ROW(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_rset = jm_executeSQLStatement_1__hS(this, l_sqlStatement) ))
         if (( (jexc != 0) )); then
@@ -821,8 +868,8 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_next_0(l_rset)) )); do
-            (( l_result = jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)) ))
+        while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
+            (( l_result = jr_keep(jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)), l_result) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -856,22 +903,26 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_ROW_VALUE_LABEL(this), jm_toString_0(l_result)), this, AbSqlRow__uget_METHOD_GET_ROW(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( l_result )); return
         done
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), AbSqlRow__uget_NO_RESULTS_IN_RESULT_SET(this), this, AbSqlRow__uget_METHOD_GET_ROW(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( 0 )); return
         break
@@ -879,11 +930,13 @@ AbSqlRow__m_getRow_1__pO__xHashMap() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU__x0_0_String_0(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROW(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ROW(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -914,7 +967,7 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -936,6 +989,9 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
             break
         fi
         (( l_size = jr_alen(l_keyArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_index = 0 ))
         (( jfirst_N81822 = 1 ))
         while true; do
@@ -962,7 +1018,7 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value))) ))
+            (( jm_append_1__hS(l_stringBuffer, jm_getValue_1__hS(this, l_value)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -980,11 +1036,13 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ROWS(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_append_1__hS(l_stringBuffer, l_more) ))
         if (( (jexc != 0) )); then
@@ -1002,7 +1060,7 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_next_0(l_rset)) )); do
+        while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
             (( l_result = jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)) ))
             if (( (jexc != 0) )); then
                 break
@@ -1041,11 +1099,13 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_GET_ROW(this), l_resultAsString), this, AbSqlRow__uget_METHOD_GET_ROWS(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( jm_add_1__hO__xHashMap(l_rows, l_result) ))
             if (( (jexc != 0) )); then
@@ -1061,11 +1121,13 @@ AbSqlRow__m_getRows_2__pOS__xHashMap_String() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU__x0_0_String_0(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ROWS(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -1086,16 +1148,18 @@ AbSqlRow__m_getAllRows_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_rows = BasicArrayListD__new_0() ))
         if (( (jexc != 0) )); then
@@ -1113,7 +1177,7 @@ AbSqlRow__m_getAllRows_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_next_0(l_rset)) )); do
+        while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
             (( l_result = jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)) ))
             if (( (jexc != 0) )); then
                 break
@@ -1148,11 +1212,13 @@ AbSqlRow__m_getAllRows_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_ROW_VALUES_LABEL(this), jm_toString_0(l_result)), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( jm_add_1__hO__xHashMap(l_rows, l_result) ))
             if (( (jexc != 0) )); then
@@ -1168,11 +1234,13 @@ AbSqlRow__m_getAllRows_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU__x0_0_String_0(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -1197,7 +1265,7 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1221,6 +1289,9 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
             break
         fi
         (( l_size = jr_alen(l_keyArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_index = 0 ))
         (( jfirst_N85087 = 1 ))
         while true; do
@@ -1231,11 +1302,11 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_key = jr_aget(l_keyArray, l_index) ))
+            (( l_key = jr_keep(jr_aget(l_keyArray, l_index), l_key) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_value = jm_get_1__hS(l_whereKeyValuePairs, l_key) ))
+            (( l_value = jr_keep(jm_get_1__hS(l_whereKeyValuePairs, l_key), l_value) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1247,7 +1318,7 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value))) ))
+            (( jm_append_1__hS(l_stringBuffer, jm_getValue_1__hS(this, l_value)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1303,11 +1374,13 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_rset = jm_executeSQLStatement_1__hS(this, l_sqlStatement) ))
         if (( (jexc != 0) )); then
@@ -1322,16 +1395,16 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
         (( l_columnCount = 0 ))
         (( l_columnName = 0 ))
         (( l_field = 0 ))
-        while (( jt(jm_next_0(l_rset)) )); do
-            (( l_result = jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)) ))
+        while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
+            (( l_result = jr_keep(jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)), l_result) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_columnNames = BasicArrayListD__new_0() ))
+            (( l_columnNames = jr_keep(BasicArrayListD__new_0(), l_columnNames) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_columnCount = jm_getColumnCount_0(l_resultSetMetaData) ))
+            (( l_columnCount = jr_keep(jm_getColumnCount_0(l_resultSetMetaData), l_columnCount) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1345,11 +1418,11 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
                 if (( (!jt(jb((l_index <= l_columnCount)))) )); then
                     break
                 fi
-                (( l_columnName = jm_getColumnName_1__hI(l_resultSetMetaData, l_index) ))
+                (( l_columnName = jr_keep(jm_getColumnName_1__hI(l_resultSetMetaData, l_index), l_columnName) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_field = jm_getString_1__hS(l_rset, l_columnName) ))
+                (( l_field = jr_keep(jm_getString_1__hS(l_rset, l_columnName), l_field) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -1361,11 +1434,13 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_ROW_VALUE_LABEL(this), jm_toString_0(l_result)), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( jm_add_1__hO__xHashMap(l_rows, l_result) ))
             if (( (jexc != 0) )); then
@@ -1381,11 +1456,13 @@ AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU__x0_0_String_0(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -1409,7 +1486,7 @@ AbSqlRow__m_getRowsWhereBetween_3__pSSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1462,11 +1539,13 @@ AbSqlRow__m_getRowsWhereBetween_3__pSSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_rset = jm_executeSQLStatement_1__hS(this, l_sqlStatement) ))
         if (( (jexc != 0) )); then
@@ -1481,16 +1560,16 @@ AbSqlRow__m_getRowsWhereBetween_3__pSSS() {
         (( l_result = 0 ))
         (( l_columnNames = 0 ))
         (( l_columnCount = 0 ))
-        while (( jt(jm_next_0(l_rset)) )); do
-            (( l_result = jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)) ))
+        while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
+            (( l_result = jr_keep(jm_createHashMap_0(AbSqlRow__uget_stdUtil(this)), l_result) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_columnNames = BasicArrayListD__new_0() ))
+            (( l_columnNames = jr_keep(BasicArrayListD__new_0(), l_columnNames) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_columnCount = jm_getColumnCount_0(l_resultSetMetaData) ))
+            (( l_columnCount = jr_keep(jm_getColumnCount_0(l_resultSetMetaData), l_columnCount) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1504,11 +1583,11 @@ AbSqlRow__m_getRowsWhereBetween_3__pSSS() {
                 if (( (!jt(jb((l_index <= l_columnCount)))) )); then
                     break
                 fi
-                (( l_columnName = jm_getColumnName_1__hI(l_resultSetMetaData, l_index) ))
+                (( l_columnName = jr_keep(jm_getColumnName_1__hI(l_resultSetMetaData, l_index), l_columnName) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_field = jm_getString_1__hS(l_rset, l_columnName) ))
+                (( l_field = jr_keep(jm_getString_1__hS(l_rset, l_columnName), l_field) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -1520,11 +1599,13 @@ AbSqlRow__m_getRowsWhereBetween_3__pSSS() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_ROW_VALUE_LABEL(this), jm_toString_0(l_result)), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( jm_add_1__hO__xHashMap(l_rows, l_result) ))
             if (( (jexc != 0) )); then
@@ -1540,11 +1621,13 @@ AbSqlRow__m_getRowsWhereBetween_3__pSSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hUOSU__x0_0_String_0(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

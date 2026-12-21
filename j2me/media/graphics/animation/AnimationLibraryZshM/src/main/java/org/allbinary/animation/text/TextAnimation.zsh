@@ -144,7 +144,7 @@ TextAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
 functions -M TextAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_size=0 l_index=0 jfirst_N77363=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_size=0 l_index=0 jfirst_N77461=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -153,13 +153,16 @@ TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(TextAnimation__uget_textArrayP(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
-    (( jfirst_N77363 = 1 ))
+    (( jfirst_N77461 = 1 ))
     while true; do
-        if (( (!jfirst_N77363) )); then
+        if (( (!jfirst_N77461) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77363 = 0 ))
+        (( jfirst_N77461 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -189,13 +192,13 @@ TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener() {
 functions -M TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener 3 3
 TextAnimation__m_setText_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_text=${2/#$jMIN/$jMINX}
-    local -i l_text=0 l_list=0 l_index=0 l_startIndex=0 l_endIndex=0 l_textArray=0 l_size=0 jfirst_N78436=0
+    local -i l_text=0 l_list=0 l_index=0 l_startIndex=0 l_endIndex=0 l_textArray=0 l_size=0 jfirst_N78534=0
     (( l_text = p_text ))
     (( l_list = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_length_0(l_text) > 0))) )); then
+    if (( (jt(jb((jm_length_0(l_text) > 0))) && (jexc == 0)) )); then
         (( l_index = 0 ))
         (( l_startIndex = 0 ))
         (( l_endIndex = 0 ))
@@ -224,8 +227,10 @@ TextAnimation__m_setText_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(l_list) > 0))) )); then
+    if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
         (( l_textArray = jr_newArray(jm_size_0(l_list)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -235,12 +240,12 @@ TextAnimation__m_setText_1__pS() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N78436 = 1 ))
+        (( jfirst_N78534 = 1 ))
         while true; do
-            if (( (!jfirst_N78436) )); then
+            if (( (!jfirst_N78534) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N78436 = 0 ))
+            (( jfirst_N78534 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -253,6 +258,8 @@ TextAnimation__m_setText_1__pS() {
             (( 0 )); return
         fi
         (( TextAnimation__uset_textArrayP(this, l_textArray) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( TextAnimation__uset_textArrayP(this, jgetf_ONE_EMPTY_STRING_ARRAY(StringUtil__s_getInstance_0())) ))
         if (( (jexc != 0) )); then

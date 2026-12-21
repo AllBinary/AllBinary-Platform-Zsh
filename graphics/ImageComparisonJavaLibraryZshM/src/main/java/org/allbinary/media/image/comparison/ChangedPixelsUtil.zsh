@@ -150,7 +150,7 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N68472 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_bufferedImageCacheables))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageCacheables))))) || (jexc != 0)) )); then
             break
         fi
         (( l_bufferedImageCacheable = jm_remove_1__hO__xBufferedImageInfo(l_poolInterface, l_bufferedImageInfo) ))
@@ -191,7 +191,7 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getColorDelta_0(l_pixelDelta) == 0))) )); then
+        if (( (jt(jb((jm_getColorDelta_0(l_pixelDelta) == 0))) && (jexc == 0)) )); then
             (( jr_print(jr_str(jr_lit(jls_e18908bf0f832f04))) ))
             if (( (jexc != 0) )); then
                 break
@@ -200,6 +200,8 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_setRGB_3__hIII(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)), jm_getX_0(jm_getPoint_0(l_pixelDelta)), jm_getY_0(jm_getPoint_0(l_pixelDelta)), jm_getRgb1_0(jm_getColorDelta_0(l_pixelDelta))) ))
         if (( (jexc != 0) )); then

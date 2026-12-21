@@ -142,7 +142,7 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
 functions -M TrueTypeFontUtil__m_saveFontAtlasAsFile_0 1 1
 TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_filename=${3/#$jMIN/$jMINX} p_cellSize=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX}
-    local -i l_gl=0 l_filename=0 l_cellSize=0 l_basicColor=0 l_cellsPerRow2=0 l_cellsPerRow3=0 l_cellsPerRow4=0 l_cellsPerRow5=0 l_cellsPerRow6=0 l_cellsPerRow7=0 l_typeface=0 l_textureSize=0 l_bitmap=0 l_canvas=0 l_paint=0 l_biggestHeight=0 l_bounds=0 l_x=0 l_y=0 l_index=0 jfirst_N84697=0 l_image=0
+    local -i l_gl=0 l_filename=0 l_cellSize=0 l_basicColor=0 l_cellsPerRow2=0 l_cellsPerRow3=0 l_cellsPerRow4=0 l_cellsPerRow5=0 l_cellsPerRow6=0 l_cellsPerRow7=0 l_typeface=0 l_textureSize=0 l_bitmap=0 l_canvas=0 l_paint=0 l_biggestHeight=0 l_bounds=0 l_x=0 l_y=0 l_index=0 jfirst_N84738=0 l_image=0
     (( l_gl = p_gl ))
     (( l_filename = p_filename ))
     (( l_cellSize = p_cellSize ))
@@ -155,7 +155,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor() {
         (( l_cellsPerRow6 = ji((TrueTypeFontUtil__uget_CELLS_PER_ROW(this) * 6)) ))
         (( l_cellsPerRow7 = ji((TrueTypeFontUtil__uget_CELLS_PER_ROW(this) * 7)) ))
         (( l_typeface = Typeface__sget_DEFAULT() ))
-        (( l_textureSize = jm_getAsTextureSize_1__hU(this, ji((TrueTypeFontUtil__uget_CELLS_PER_ROW(this) * l_cellSize))) ))
+        (( l_textureSize = jm_getAsTextureSize_1__hI(this, ji((TrueTypeFontUtil__uget_CELLS_PER_ROW(this) * l_cellSize))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -195,12 +195,12 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor() {
         (( l_x = 0 ))
         (( l_y = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N84697 = 1 ))
+        (( jfirst_N84738 = 1 ))
         while true; do
-            if (( (!jfirst_N84697) )); then
+            if (( (!jfirst_N84738) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N84697 = 0 ))
+            (( jfirst_N84738 = 0 ))
             if (( (!jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) )); then
                 break
             fi
@@ -216,10 +216,18 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jlsub(jgetf_bottom(l_bounds), jgetf_top(l_bounds)) > l_biggestHeight))) )); then
+            if (( (jt(jb((jlsub(jgetf_bottom(l_bounds), jgetf_top(l_bounds)) > l_biggestHeight))) && (jexc == 0)) )); then
                 (( l_biggestHeight = jlsub(jgetf_bottom(l_bounds), jgetf_top(l_bounds)) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( l_x = ji(((jirem(l_index, TrueTypeFontUtil__uget_CELLS_PER_ROW(this))) * l_cellSize)) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( l_x = ji((l_x + (jishr(l_cellSize, 1)))) ))
             (( l_x = ji((l_x - (jishr(jr_aget(TrueTypeFontUtil__uget__characterWidth(this), l_index), 1)))) ))
             if (( (jexc != 0) )); then
@@ -278,7 +286,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor() {
 functions -M TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor 5 5
 TrueTypeFontUtil__m_getFontWidths_2__pSI() {
     local -i this=${1/#$jMIN/$jMINX} p_filename=${2/#$jMIN/$jMINX} p_fontSize=${3/#$jMIN/$jMINX}
-    local -i l_filename=0 l_fontSize=0 l_typeface=0 l_paint=0 l_bounds=0 l_index=0 jfirst_N86325=0
+    local -i l_filename=0 l_fontSize=0 l_typeface=0 l_paint=0 l_bounds=0 l_index=0 jfirst_N86366=0
     (( l_filename = p_filename ))
     (( l_fontSize = p_fontSize ))
     (( l_typeface = Typeface__sget_DEFAULT() ))
@@ -303,12 +311,12 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N86325 = 1 ))
+    (( jfirst_N86366 = 1 ))
     while true; do
-        if (( (!jfirst_N86325) )); then
+        if (( (!jfirst_N86366) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N86325 = 0 ))
+        (( jfirst_N86366 = 0 ))
         if (( (!jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) )); then
             break
         fi
@@ -321,41 +329,55 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI() {
             break
         fi
         if (( jt(jb((l_index < TrueTypeFontUtil__uget_lastCapIndex(this)))) )); then
-            if (( jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 49))) )); then
+            if (( (jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 49))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) + 3))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 74))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 86)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 50)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 57)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 73)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 78)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 85)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 74))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 86)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 50)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 57)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 73)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 78)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 85)))))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) + 1))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 52))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 67)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 69)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 79)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 52))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 67)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 69)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 79)))))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) - 2))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 66))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 68)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 71)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 72)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 84)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 87)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 66))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 68)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 71)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 72)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 84)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 87)))))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) - 3))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 65))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 81)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 82)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 65))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 81)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 82)))))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) - 5))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 77))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 77))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) - 6))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 109))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 109))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) - 8))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, jgetf_right(l_bounds)) ))
                 if (( (jexc != 0) )); then
@@ -363,41 +385,55 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI() {
                 fi
             fi
         else
-            if (( jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 32))) )); then
+            if (( (jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 32))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) + 10))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 108))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 105)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 106)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 46)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 33)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 124)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 108))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 105)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 106)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 46)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 33)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 124)))))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) + 6))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 102))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 116)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 117)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 118)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 102))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 116)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 117)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 118)))))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) + 1))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 114))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 114))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) + 2))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 97))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 98)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 103)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 117)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 97))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 98)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 103)))))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 117)))))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) - 1))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 111))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 101)))))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 111))) || jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 101)))))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) - 2))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 109))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0) == 109))) && (jexc == 0)) )); then
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) - 7))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, jgetf_right(l_bounds)) ))
                 if (( (jexc != 0) )); then

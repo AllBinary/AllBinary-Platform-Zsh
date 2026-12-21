@@ -168,7 +168,7 @@ StartIntermissionPaintable__m_paint_1__pO__xGraphics() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N83800 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         if (( jt(StartIntermissionPaintable__uget_hasChanged(this)) )); then
@@ -215,7 +215,7 @@ StartIntermissionPaintable__m_update_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N84546 = 0 ))
-        if (( (!jt(jb((l_index >= 1)))) )); then
+        if (( ((!jt(jb((l_index >= 1)))) || (jexc != 0)) )); then
             break
         fi
         (( jr_aset(StartIntermissionPaintable__uget_stringArray(this), l_index, StartIntermissionPaintable__uget_EMPTY_STRING(this)) ))

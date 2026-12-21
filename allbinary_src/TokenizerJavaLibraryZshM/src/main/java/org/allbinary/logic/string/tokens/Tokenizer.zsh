@@ -44,11 +44,13 @@ Tokenizer__init_1() {
         (( 0 )); return
     fi
     (( Tokenizer__initFields(this) ))
-    if (( jt(jb((jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_sep, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0))) )); then
+    if (( (jt(jb((jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_sep, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_746702c97fc49886)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( Tokenizer__uset_sep(this, l_sep) ))
     (( 0 )); return
@@ -135,7 +137,7 @@ Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList() {
     (( l_tokenVector = p_tokenVector ))
     (( l_index = 0 ))
     (( l_end = 0 ))
-    while (( jt(jb((l_index < jm_length_0(l_string)))) )); do
+    while (( (jt(jb((l_index < jm_length_0(l_string)))) && (jexc == 0)) )); do
         (( l_end = jm_indexOf_2__hSI(l_string, Tokenizer__uget_sep(this), l_index) ))
         if (( (jexc != 0) )); then
             break

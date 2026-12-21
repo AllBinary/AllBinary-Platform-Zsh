@@ -51,16 +51,22 @@ HealthBarAnimation__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((HealthBarAnimation__uget_location(this) != jgetf_TOPLEFT(l_basicHudFactory)))) && jt(jb((HealthBarAnimation__uget_location(this) != jgetf_BOTTOMLEFT(l_basicHudFactory))))))) )); then
+    if (( (jt(jb((jt(jb((HealthBarAnimation__uget_location(this) != jgetf_TOPLEFT(l_basicHudFactory)))) && jt(jb((HealthBarAnimation__uget_location(this) != jgetf_BOTTOMLEFT(l_basicHudFactory))))))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_09656b392f76d14a)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getWidth_0(l_layerInterface) > 40))) )); then
+    if (( (jt(jb((jm_getWidth_0(l_layerInterface) > 40))) && (jexc == 0)) )); then
         (( HealthBarAnimation__uset_thickness(this, 3) ))
-    elif (( jt(jb((jm_getWidth_0(l_layerInterface) > 20))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_getWidth_0(l_layerInterface) > 20))) && (jexc == 0)) )); then
         (( HealthBarAnimation__uset_thickness(this, 2) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( HealthBarAnimation__uset_thickness(this, 1) ))
     fi
@@ -90,24 +96,36 @@ HealthBarAnimation__m_onHealthChange_1__pI() {
     fi
     if (( jt(jb((HealthBarAnimation__uget_x2(this) > ji((l_quarter * 3))))) )); then
         (( HealthBarAnimation__uset_basicColor(this, jgetf_GREEN(HealthBarAnimation__uget_basicColorFactory(this))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( HealthBarAnimation__uset_colorP(this, jm_intValue_0(HealthBarAnimation__uget_basicColor(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((HealthBarAnimation__uget_x2(this) > ji((l_quarter * 2))))) )); then
         (( HealthBarAnimation__uset_basicColor(this, jgetf_YELLOW(HealthBarAnimation__uget_basicColorFactory(this))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( HealthBarAnimation__uset_colorP(this, jm_intValue_0(HealthBarAnimation__uget_basicColor(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((HealthBarAnimation__uget_x2(this) > l_quarter))) )); then
         (( HealthBarAnimation__uset_basicColor(this, jgetf_ORANGE(HealthBarAnimation__uget_basicColorFactory(this))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( HealthBarAnimation__uset_colorP(this, jm_intValue_0(HealthBarAnimation__uget_basicColor(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
         (( HealthBarAnimation__uset_basicColor(this, jgetf_RED(HealthBarAnimation__uget_basicColorFactory(this))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( HealthBarAnimation__uset_colorP(this, jm_intValue_0(HealthBarAnimation__uget_basicColor(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -123,10 +141,14 @@ HealthBarAnimation__m_getY_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((HealthBarAnimation__uget_location(this) == jgetf_TOPLEFT(l_basicHudFactory)))) )); then
+    if (( (jt(jb((HealthBarAnimation__uget_location(this) == jgetf_TOPLEFT(l_basicHudFactory)))) && (jexc == 0)) )); then
         (( ji((jm_getY_0(jm_getViewPosition_0(HealthBarAnimation__uget_allbinaryLayer(this))) - 4)) )); return
-    elif (( jt(jb((HealthBarAnimation__uget_location(this) == jgetf_BOTTOMLEFT(l_basicHudFactory)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((HealthBarAnimation__uget_location(this) == jgetf_BOTTOMLEFT(l_basicHudFactory)))) && (jexc == 0)) )); then
         (( ji((jm_getY2_0(jm_getViewPosition_0(HealthBarAnimation__uget_allbinaryLayer(this))) + 4)) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( ((-1)) )); return
     (( 0 )); return

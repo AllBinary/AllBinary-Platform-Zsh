@@ -125,17 +125,21 @@ ImageActionScriptOutputJPanel__m_set_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isSaved_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this))) )); then
+    if (( (jt(jm_isSaved_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this))) && (jexc == 0)) )); then
         (( jm_setSelected_1__hZ(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this), 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jm_isSaved_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this))) )); then
+    if (( (jt(jm_isSaved_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this))) && (jexc == 0)) )); then
         (( jm_setSelected_1__hZ(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this), 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_log_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this)) ))
     if (( (jexc != 0) )); then
@@ -159,22 +163,26 @@ ImageActionScriptOutputJPanel__m_update_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isSelected_0(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this))) )); then
+    if (( (jt(jm_isSelected_0(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this))) && (jexc == 0)) )); then
         (( jm_setSaved_1__hZ(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setSaved_1__hZ(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    if (( jt(jm_isSelected_0(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this))) )); then
+    if (( (jt(jm_isSelected_0(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this))) && (jexc == 0)) )); then
         (( jm_setDisplay_1__hZ(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setDisplay_1__hZ(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), 0) ))
         if (( (jexc != 0) )); then

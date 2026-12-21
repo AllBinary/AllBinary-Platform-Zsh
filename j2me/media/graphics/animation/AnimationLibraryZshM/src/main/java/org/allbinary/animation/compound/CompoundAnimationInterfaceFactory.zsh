@@ -63,6 +63,9 @@ CompoundAnimationInterfaceFactory__m_getInstance_1__pI() {
     local -i l_instanceId=0 l_size=0 l_animationInterfaceArray=0 l_index=0 jfirst_N67160=0
     (( l_instanceId = p_instanceId ))
     (( l_size = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_animationInterfaceArray = jm_createArray_1__hI(this, l_size) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -116,6 +119,9 @@ CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties() {
     local -i l_scaleProperties=0 l_size=0 l_index=0 jfirst_N67688=0
     (( l_scaleProperties = p_scaleProperties ))
     (( l_size = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N67688 = 1 ))
     while true; do

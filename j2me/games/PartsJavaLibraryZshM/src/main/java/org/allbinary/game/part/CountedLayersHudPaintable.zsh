@@ -98,8 +98,10 @@ CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((CountedLayersHudPaintable__uget_dropSize(this) > jm_getHeight_0(l_font)))) )); then
+    if (( (jt(jb((CountedLayersHudPaintable__uget_dropSize(this) > jm_getHeight_0(l_font)))) && (jexc == 0)) )); then
         (( CountedLayersHudPaintable__uset_height(this, CountedLayersHudPaintable__uget_dropSize(this)) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     if (( jt(jb((CountedLayersHudPaintable__sget_XXStringWidth() == 0))) )); then
         (( l_XXString = jr_str(jr_lit(jls_42166a825ec84355)) ))
@@ -117,7 +119,7 @@ CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
 functions -M CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 CountedLayersHudPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_lastWidth=0 l_widthEdge=0 l_size=0 l_count=0 l_y=0 l_countedLayerInterfaceFactory=0 l_pickedUpLayerInterfaceFactoryInterface=0 l_layerInterface=0 l_charArray=0 l_index=0 jfirst_N73085=0
+    local -i l_graphics=0 l_lastWidth=0 l_widthEdge=0 l_size=0 l_count=0 l_y=0 l_countedLayerInterfaceFactory=0 l_pickedUpLayerInterfaceFactoryInterface=0 l_layerInterface=0 l_charArray=0 l_index=0 jfirst_N73091=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
@@ -129,6 +131,9 @@ CountedLayersHudPaintable__m_paint_1__pO__xGraphics() {
     fi
     (( l_widthEdge = ji((l_lastWidth - CountedLayersHudPaintable__uget_dropSize(this))) ))
     (( l_size = jr_alen(CountedLayersHudPaintable__uget_partInterfaceArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_count = 0 ))
     (( l_y = 0 ))
     (( l_countedLayerInterfaceFactory = 0 ))
@@ -136,12 +141,12 @@ CountedLayersHudPaintable__m_paint_1__pO__xGraphics() {
     (( l_layerInterface = 0 ))
     (( l_charArray = 0 ))
     (( l_index = CountedLayersHudPaintable__uget_startIndex(this) ))
-    (( jfirst_N73085 = 1 ))
+    (( jfirst_N73091 = 1 ))
     while true; do
-        if (( (!jfirst_N73085) )); then
+        if (( (!jfirst_N73091) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73085 = 0 ))
+        (( jfirst_N73091 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -149,7 +154,7 @@ CountedLayersHudPaintable__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getTotal_0(l_countedLayerInterfaceFactory) > 0))) )); then
+        if (( (jt(jb((jm_getTotal_0(l_countedLayerInterfaceFactory) > 0))) && (jexc == 0)) )); then
             (( l_pickedUpLayerInterfaceFactoryInterface = jm_getCountedPickedUpLayerInterfaceFactory_0(l_countedLayerInterfaceFactory) ))
             if (( (jexc != 0) )); then
                 break
@@ -184,6 +189,8 @@ CountedLayersHudPaintable__m_paint_1__pO__xGraphics() {
                 break
             fi
             (( l_count = ji((l_count + 1)) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

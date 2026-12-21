@@ -105,11 +105,13 @@ BasicGraphicsPipeline__m_translate_2__pII() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getX_0(l_secondPoint) != 1000))) )); then
+        if (( (jt(jb((jm_getX_0(l_secondPoint) != 1000))) && (jexc == 0)) )); then
             (( jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) + l_x)), ji((jm_getY_0(l_secondPoint) + l_y)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint) ))
             if (( (jexc != 0) )); then
@@ -172,7 +174,7 @@ BasicGraphicsPipeline__m_rotate_1__pI() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getX_0(l_secondPoint) != 1000))) )); then
+        if (( (jt(jb((jm_getX_0(l_secondPoint) != 1000))) && (jexc == 0)) )); then
             (( l_sin = jm_sin_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this), l_angle) ))
             if (( (jexc != 0) )); then
                 break
@@ -201,6 +203,8 @@ BasicGraphicsPipeline__m_rotate_1__pI() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint) ))
             if (( (jexc != 0) )); then
@@ -249,13 +253,15 @@ BasicGraphicsPipeline__m_mirror_1__pI() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getX_0(l_secondPoint) != 1000))) )); then
+        if (( (jt(jb((jm_getX_0(l_secondPoint) != 1000))) && (jexc == 0)) )); then
             (( l_newX = 0 ))
-            if (( jt(jb((jm_getX_0(l_secondPoint) > l_halfWidth))) )); then
+            if (( (jt(jb((jm_getX_0(l_secondPoint) > l_halfWidth))) && (jexc == 0)) )); then
                 (( l_newX = ji((l_halfWidth - (ji((jm_getX_0(l_secondPoint) - l_halfWidth))))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( l_newX = ji((l_halfWidth + (ji((l_halfWidth - jm_getX_0(l_secondPoint)))))) ))
                 if (( (jexc != 0) )); then
@@ -270,6 +276,8 @@ BasicGraphicsPipeline__m_mirror_1__pI() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint) ))
             if (( (jexc != 0) )); then

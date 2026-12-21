@@ -71,11 +71,13 @@ DestroyableSimpleBehavior__m_setDestroyed_1__pZ() {
     local -i l_destroyed=0
     (( l_destroyed = p_destroyed ))
     (( DestroyableSimpleBehavior__uset_destroyed(this, l_destroyed) ))
-    if (( jt(jm_isDestroyed_0(this)) )); then
+    if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
         (( jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), DestroyableSimpleBehavior__uget_ownerLayer(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

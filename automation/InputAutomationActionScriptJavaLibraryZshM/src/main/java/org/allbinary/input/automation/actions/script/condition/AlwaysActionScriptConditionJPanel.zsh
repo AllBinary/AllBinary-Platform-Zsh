@@ -78,11 +78,13 @@ AlwaysActionScriptConditionJPanel__new_1() {
 functions -M AlwaysActionScriptConditionJPanel__new_1 1 1
 AlwaysActionScriptConditionJPanel__m_set_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jm_isIsOn_0(AlwaysActionScriptConditionJPanel__uget_alwaysActionScriptConditionInterface(this))) )); then
+    if (( (jt(jm_isIsOn_0(AlwaysActionScriptConditionJPanel__uget_alwaysActionScriptConditionInterface(this))) && (jexc == 0)) )); then
         (( jm_setSelectedIndex_1__hI(AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox(this), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setSelectedIndex_1__hI(AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox(this), 1) ))
         if (( (jexc != 0) )); then
@@ -98,11 +100,13 @@ AlwaysActionScriptConditionJPanel__m_set_0() {
 functions -M AlwaysActionScriptConditionJPanel__m_set_0 1 1
 AlwaysActionScriptConditionJPanel__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getSelectedIndex_0(AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox(this)) == 0))) )); then
+    if (( (jt(jb((jm_getSelectedIndex_0(AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox(this)) == 0))) && (jexc == 0)) )); then
         (( jm_setIsOn_1__hZ(AlwaysActionScriptConditionJPanel__uget_alwaysActionScriptConditionInterface(this), 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setIsOn_1__hZ(AlwaysActionScriptConditionJPanel__uget_alwaysActionScriptConditionInterface(this), 0) ))
         if (( (jexc != 0) )); then

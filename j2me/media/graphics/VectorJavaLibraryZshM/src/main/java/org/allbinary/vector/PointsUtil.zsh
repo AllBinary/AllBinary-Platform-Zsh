@@ -77,6 +77,9 @@ PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_size = jr_alen(l_points) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_newPoints = jr_newArray3(l_size, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -109,7 +112,7 @@ PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int() {
             if (( (!jt(jb((l_index2 < l_size2)))) )); then
                 break
             fi
-            if (( jt(jb((jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0) != 1000))) )); then
+            if (( (jt(jb((jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0) != 1000))) && (jexc == 0)) )); then
                 (( jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 0, ji((jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0) + l_x))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -118,6 +121,8 @@ PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 0, 1000) ))
                 if (( (jexc != 0) )); then
@@ -166,10 +171,10 @@ PointsUtil__m_adjust_3__pAII__xintAA_int_int() {
             (( l_index2 = ji((l_index2 + 1)) ))
         fi
         (( jfirst_N67001 = 0 ))
-        if (( (!jt(jb((l_index2 < jr_alen(l_points))))) )); then
+        if (( ((!jt(jb((l_index2 < jr_alen(l_points))))) || (jexc != 0)) )); then
             break
         fi
-        if (( jt(jb((jr_aget(jr_aget(l_points, l_index2), 0) != 1000))) )); then
+        if (( (jt(jb((jr_aget(jr_aget(l_points, l_index2), 0) != 1000))) && (jexc == 0)) )); then
             (( jr_aset(jr_aget(l_newPoints, l_index2), 0, ji((jr_aget(jr_aget(l_points, l_index2), 0) + l_x))) ))
             if (( (jexc != 0) )); then
                 break
@@ -178,6 +183,8 @@ PointsUtil__m_adjust_3__pAII__xintAA_int_int() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jr_aset(jr_aget(l_newPoints, l_index2), 0, 1000) ))
             if (( (jexc != 0) )); then

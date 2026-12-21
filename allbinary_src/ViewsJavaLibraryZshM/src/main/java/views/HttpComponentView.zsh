@@ -52,11 +52,13 @@ HttpComponentView__init_1() {
         (( 0 )); return
     fi
     (( HttpComponentView__initFields(this) ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(HttpComponentView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(HttpComponentView__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( HttpComponentView__uset_domNodeInterfaceVector(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
@@ -114,7 +116,7 @@ HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface() {
 functions -M HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface 2 2
 HttpComponentView__m_toXmlDoc_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N73569=0 l_domNodeInterface=0 l_e=0
+    local -i l_size=0 l_index=0 jfirst_N73569=0 l_domNodeInterface=0 jret_N73784=0 l_e=0
     while true; do
         (( l_size = jm_size_0(HttpComponentView__uget_domNodeInterfaceVector(this)) ))
         if (( (jexc != 0) )); then
@@ -142,17 +144,23 @@ HttpComponentView__m_toXmlDoc_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_getDoc_0(jm_getTransformDocumentInterface_0(this)) )); return
+        (( jret_N73784 = jm_getDoc_0(jm_getTransformDocumentInterface_0(this)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N73784 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(HttpComponentView__uget_logUtil(this), jgetf_EXCEPTION(HttpComponentView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_2518b2036f90294a)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then
@@ -214,11 +222,13 @@ HttpComponentView__m_view_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(HttpComponentView__uget_logUtil(this), jgetf_EXCEPTION(HttpComponentView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

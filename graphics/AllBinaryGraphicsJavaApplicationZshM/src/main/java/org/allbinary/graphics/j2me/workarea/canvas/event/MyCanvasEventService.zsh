@@ -203,46 +203,62 @@ MyCanvasEventService__s_fire_1__pO() {
             (( l_i = ji((l_i + 2)) ))
         fi
         (( jfirst_N67262 = 0 ))
-        if (( (!jt(jb((l_i < jr_alen(l_listeners))))) )); then
+        if (( ((!jt(jb((l_i < jr_alen(l_listeners))))) || (jexc != 0)) )); then
             break
         fi
-        if (( jt(jb((jr_aget(l_listeners, l_i) == jr_classNameOf(jr_aget(l_listeners, ji((l_i + 1))))))) )); then
-            if (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DELETE()) == 0))) )); then
+        if (( (jt(jb((jr_aget(l_listeners, l_i) == jr_classNameOf(jr_aget(l_listeners, ji((l_i + 1))))))) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DELETE()) == 0))) && (jexc == 0)) )); then
                 (( jm_delete_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DUPLICATE()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DUPLICATE()) == 0))) && (jexc == 0)) )); then
                 (( jm_duplicate_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_SELECT()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_SELECT()) == 0))) && (jexc == 0)) )); then
                 (( jm_select_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_ROTATE()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_ROTATE()) == 0))) && (jexc == 0)) )); then
                 (( jm_rotate_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_EXPLODE()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_EXPLODE()) == 0))) && (jexc == 0)) )); then
                 (( jm_explode_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_AUTOEXPLODE()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_AUTOEXPLODE()) == 0))) && (jexc == 0)) )); then
                 (( jm_autoExplode_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_CENTER()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_CENTER()) == 0))) && (jexc == 0)) )); then
                 (( jm_center_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

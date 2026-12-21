@@ -93,30 +93,38 @@ CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode() {
 functions -M CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode 2 2
 CategoryAbstractFactory__m_getInstance_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryName=${2/#$jMIN/$jMINX}
-    local -i l_categoryName=0 l_categoryPropertiesFactoryInterface=0 l_e=0
+    local -i l_categoryName=0 l_categoryPropertiesFactoryInterface=0 jret_N71721=0 l_e=0
     (( l_categoryName = p_categoryName ))
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_585ce36e6a01d267))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1(l_categoryName) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( Category__new_1(l_categoryPropertiesFactoryInterface) )); return
+        (( jret_N71721 = Category__new_1(l_categoryPropertiesFactoryInterface) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N71721 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(CategoryAbstractFactory__uget_logUtil(this), jgetf_EXCEPTION(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_88d3573b647a24f3)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -128,32 +136,40 @@ CategoryAbstractFactory__m_getInstance_1__pS() {
 functions -M CategoryAbstractFactory__m_getInstance_1__pS 2 2
 CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String() {
     local -i this=${1/#$jMIN/$jMINX} p_rootCategoryInterface=${2/#$jMIN/$jMINX} p_parentCategoryInterface=${3/#$jMIN/$jMINX} p_categoryName=${4/#$jMIN/$jMINX}
-    local -i l_rootCategoryInterface=0 l_parentCategoryInterface=0 l_categoryName=0 l_categoryPropertiesFactoryInterface=0 l_e=0
+    local -i l_rootCategoryInterface=0 l_parentCategoryInterface=0 l_categoryName=0 l_categoryPropertiesFactoryInterface=0 jret_N72161=0 l_e=0
     (( l_rootCategoryInterface = p_rootCategoryInterface ))
     (( l_parentCategoryInterface = p_parentCategoryInterface ))
     (( l_categoryName = p_categoryName ))
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_be02dc82fcfbbd62))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1(l_categoryName) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) )); return
+        (( jret_N72161 = Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N72161 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(CategoryAbstractFactory__uget_logUtil(this), jgetf_EXCEPTION(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9afddf4e586a3b1b)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -165,30 +181,38 @@ CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInter
 functions -M CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String 4 4
 CategoryAbstractFactory__m_getInstance_1__pO__xNode() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_categoryPropertiesFactoryInterface=0 l_e=0
+    local -i l_node=0 l_categoryPropertiesFactoryInterface=0 jret_N72651=0 l_e=0
     (( l_node = p_node ))
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f5ce94ed942e0d60))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1(l_node) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( Category__new_1(l_categoryPropertiesFactoryInterface) )); return
+        (( jret_N72651 = Category__new_1(l_categoryPropertiesFactoryInterface) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N72651 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(CategoryAbstractFactory__uget_logUtil(this), jgetf_EXCEPTION(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4de9d0474640deef)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -200,32 +224,40 @@ CategoryAbstractFactory__m_getInstance_1__pO__xNode() {
 functions -M CategoryAbstractFactory__m_getInstance_1__pO__xNode 2 2
 CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node() {
     local -i this=${1/#$jMIN/$jMINX} p_rootCategoryInterface=${2/#$jMIN/$jMINX} p_parentCategoryInterface=${3/#$jMIN/$jMINX} p_node=${4/#$jMIN/$jMINX}
-    local -i l_rootCategoryInterface=0 l_parentCategoryInterface=0 l_node=0 l_categoryPropertiesFactoryInterface=0 l_e=0
+    local -i l_rootCategoryInterface=0 l_parentCategoryInterface=0 l_node=0 l_categoryPropertiesFactoryInterface=0 jret_N73087=0 l_e=0
     (( l_rootCategoryInterface = p_rootCategoryInterface ))
     (( l_parentCategoryInterface = p_parentCategoryInterface ))
     (( l_node = p_node ))
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_852671fa2497842a))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1(l_node) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) )); return
+        (( jret_N73087 = Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N73087 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(CategoryAbstractFactory__uget_logUtil(this), jgetf_EXCEPTION(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d49eb6a03f9c7925)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -237,32 +269,40 @@ CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInter
 functions -M CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node 4 4
 CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_rootCategoryInterface=${2/#$jMIN/$jMINX} p_parentCategoryInterface=${3/#$jMIN/$jMINX} p_categoryPropertiesHashMap=${4/#$jMIN/$jMINX}
-    local -i l_rootCategoryInterface=0 l_parentCategoryInterface=0 l_categoryPropertiesHashMap=0 l_categoryPropertiesFactoryInterface=0 l_e=0
+    local -i l_rootCategoryInterface=0 l_parentCategoryInterface=0 l_categoryPropertiesHashMap=0 l_categoryPropertiesFactoryInterface=0 jret_N73574=0 l_e=0
     (( l_rootCategoryInterface = p_rootCategoryInterface ))
     (( l_parentCategoryInterface = p_parentCategoryInterface ))
     (( l_categoryPropertiesHashMap = p_categoryPropertiesHashMap ))
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_33bda21a06dc4263))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) )); return
+        (( jret_N73574 = Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N73574 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(CategoryAbstractFactory__uget_logUtil(this), jgetf_EXCEPTION(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_33bda21a06dc4263)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

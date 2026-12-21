@@ -76,7 +76,9 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
     local -i l_imageCache=0 l_level=0 l_portion=0 l_loadingString=0 l_index=0 l_progressCanvas=0 l_touchButtonBlankResource=0 l_touchButtonGenericActionResource=0 l_touchButtonStartResource=0 l_touchButtonUpResource=0 l_touchButtonDownResource=0 l_touchButtonTurnLeftResource=0 l_touchButtonTurnRightResource=0 l_touchButtonStrafeLeftResource=0 l_touchButtonStrafeRightResource=0 l_touchButtonBlankResourceImage=0 l_touchButtonGenericActionResourceImage=0 l_touchButtonStartResourceImage=0 l_touchButtonUpResourceImage=0 l_touchButtonDownResourceImage=0 l_touchButtonTurnLeftResourceImage=0 l_touchButtonTurnRightResourceImage=0 l_touchButtonStrafeLeftResourceImage=0 l_touchButtonStrafeRightResourceImage=0 l_nullAnimationFactory=0 l_imageCompleteUtil=0 l_touchButtonStartHintResource=0
     (( l_imageCache = p_imageCache ))
     (( l_level = p_level ))
-    if (( jt(jm_isInitialized_0(this)) )); then
+    if (( (jt(jm_isInitialized_0(this)) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_portion = 140 ))
@@ -169,11 +171,13 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_getWithKey_1__hS(l_imageCache, jgetf_HINT(TouchButtonStartResource__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_addPortion_3__hISI(l_progressCanvas, l_portion, l_loadingString, ((l_index = ((((l_index + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_index - 1)) ))
     if (( (jexc != 0) )); then
@@ -323,7 +327,7 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_touchButtonStartHintResource = jm_getWithKey_1__hS(l_imageCache, jgetf_HINT(TouchButtonStartResource__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -332,6 +336,8 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_add_2__hSO__xString_NullAnimationFactory(this, jgetf_HINT(l_touchButtonStartResource), l_nullAnimationFactory) ))
         if (( (jexc != 0) )); then
@@ -353,8 +359,10 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_TOUCH(l_resourceLoadingLevelFactory))))) )); then
+    if (( (jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_TOUCH(l_resourceLoadingLevelFactory))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__hI(this, l_level) )); return
     fi
@@ -363,8 +371,10 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1
 functions -M TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI 2 2
 TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jnot(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) )); then
+    if (( (jt(jnot(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

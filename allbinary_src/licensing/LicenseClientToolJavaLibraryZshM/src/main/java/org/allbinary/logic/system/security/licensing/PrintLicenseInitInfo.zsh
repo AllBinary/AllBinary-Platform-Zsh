@@ -79,8 +79,10 @@ PrintLicenseInitInfo__m_getLicenseInitInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), jm_getFilePath_0(l_licenseInitInfoUtil))) )); then
+    if (( (jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), jm_getFilePath_0(l_licenseInitInfoUtil))) && (jexc == 0)) )); then
         (( jm_read_0(l_licenseInitInfoUtil) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jr_println(jr_concat(jr_str(jr_lit(jls_80311a8030ab5768)), jm_getFilePath_0(l_licenseInitInfoUtil))) ))
         if (( (jexc != 0) )); then

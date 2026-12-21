@@ -72,7 +72,7 @@ HighScoreTextBox__init_9() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isOverScan_0(l_operatingSystemInterface)) )); then
+    if (( (jt(jm_isOverScan_0(l_operatingSystemInterface)) && (jexc == 0)) )); then
         (( l_username = jm_getUserName_0(InApplicationPurchaseFactory__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -81,6 +81,8 @@ HighScoreTextBox__init_9() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

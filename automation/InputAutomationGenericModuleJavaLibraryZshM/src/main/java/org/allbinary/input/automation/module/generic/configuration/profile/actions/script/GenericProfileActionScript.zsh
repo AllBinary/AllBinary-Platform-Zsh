@@ -84,18 +84,20 @@ GenericProfileActionScript__init_2() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N71719 = 0 ))
-            if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+            if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_actionConditionNode = jm_item_1__hI(l_nodeList, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_getNodeType_0(l_actionConditionNode) == Node__sget_ELEMENT_NODE()))) )); then
+            if (( (jt(jb((jm_getNodeType_0(l_actionConditionNode) == Node__sget_ELEMENT_NODE()))) && (jexc == 0)) )); then
                 (( jm_addCondition_1__hU(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionConditionNode)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then

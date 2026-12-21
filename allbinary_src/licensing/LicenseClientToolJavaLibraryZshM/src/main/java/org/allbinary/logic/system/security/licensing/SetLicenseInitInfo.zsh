@@ -69,7 +69,7 @@ SetLicenseInitInfo__init_1() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N70439 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_options))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_options))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_add_1__hS(SetLicenseInitInfo__uget_vector(this), jr_aget(l_options, l_index)) ))
@@ -102,8 +102,10 @@ SetLicenseInitInfo__m_getLicenseInitInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), jgetf_INITFILENAME(l_licenseInitInfoUtil))) )); then
+    if (( (jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), jgetf_INITFILENAME(l_licenseInitInfoUtil))) && (jexc == 0)) )); then
         (( jm_read_0(l_licenseInitInfoUtil) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( LicenseInitInfo__new_0() )); return
     fi
@@ -145,7 +147,7 @@ SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_ready_0(l_lineNumberReader)) )); do
+        while (( (jt(jm_ready_0(l_lineNumberReader)) && (jexc == 0)) )); do
             (( jm_addServer_1__hU(l_licenseInitInfo, jm_readLine_0(l_lineNumberReader)) ))
             if (( (jexc != 0) )); then
                 break

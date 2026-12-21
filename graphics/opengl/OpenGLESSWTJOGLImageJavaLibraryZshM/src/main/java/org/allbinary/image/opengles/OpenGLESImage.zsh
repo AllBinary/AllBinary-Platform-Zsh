@@ -134,13 +134,13 @@ OpenGLESImage__new_3() {
 functions -M OpenGLESImage__new_3 3 3
 OpenGLESImage__m_getHeight_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( ji((jd2f(jd((jf(jm_getHeight_0(OpenGLESImage__uget_openGLBitmap(this))) * jf(jgetf_scaleY2(OpenGLESImage__uget_openGLESImageProperties(this)))))))) )); return
+    (( jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getHeight_0(OpenGLESImage__uget_openGLBitmap(this))))) * jf(jgetf_scaleY2(OpenGLESImage__uget_openGLESImageProperties(this)))))))) )); return
     (( 0 )); return
 }
 functions -M OpenGLESImage__m_getHeight_0 1 1
 OpenGLESImage__m_getWidth_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( ji((jd2f(jd((jf(jm_getWidth_0(OpenGLESImage__uget_openGLBitmap(this))) * jf(jgetf_scaleX2(OpenGLESImage__uget_openGLESImageProperties(this)))))))) )); return
+    (( jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getWidth_0(OpenGLESImage__uget_openGLBitmap(this))))) * jf(jgetf_scaleX2(OpenGLESImage__uget_openGLESImageProperties(this)))))))) )); return
     (( 0 )); return
 }
 functions -M OpenGLESImage__m_getWidth_0 1 1
@@ -159,7 +159,7 @@ OpenGLESImage__m_initTexture_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0 l_textures=0
     (( l_gl = p_gl ))
-    if (( jt(jnot(jm_contains_1__hO(OpenGLESImage__sget_texture2dList(), this))) )); then
+    if (( (jt(jnot(jm_contains_1__hO(OpenGLESImage__sget_texture2dList(), this))) && (jexc == 0)) )); then
         (( jm_add_1__hO(OpenGLESImage__sget_texture2dList(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -172,7 +172,7 @@ OpenGLESImage__m_initTexture_1__pO__xGL10() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this)) != ((-1))))) )); then
+        if (( (jt(jb((jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this)) != ((-1))))) && (jexc == 0)) )); then
             (( jr_aset(l_textures, 0, jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -181,6 +181,8 @@ OpenGLESImage__m_initTexture_1__pO__xGL10() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jm_glGenTextures_3__hIAI__xint_intA_int(l_gl, 1, l_textures, 0) ))
         if (( (jexc != 0) )); then
@@ -207,6 +209,8 @@ OpenGLESImage__m_initTexture_1__pO__xGL10() {
             (( 0 )); return
         fi
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

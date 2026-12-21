@@ -107,7 +107,7 @@ OpenGLESGL11ExtImage__m_set_1__pO__xGL() {
         (( 0 )); return
     fi
     (( l_gl11 = l_gl ))
-    if (( jt(OpenGLESImage__m_initTexture_1__hO__xGL11(this, l_gl11)) )); then
+    if (( (jt(OpenGLESImage__m_initTexture_1__hO__xGL11(this, l_gl11)) && (jexc == 0)) )); then
         (( jm_load_6__hOIIOIZ__xGL11_int_int_0_int_boolean(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -124,6 +124,8 @@ OpenGLESGL11ExtImage__m_set_1__pO__xGL() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

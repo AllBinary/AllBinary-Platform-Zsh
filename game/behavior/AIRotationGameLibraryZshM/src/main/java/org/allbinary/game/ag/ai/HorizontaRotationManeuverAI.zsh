@@ -134,7 +134,7 @@ HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((ji((jm_getXP_0(l_ownerLayerInterface) - jm_getWidth_0(l_ownerLayerInterface))) <= 0))) && jt(jb((l_frame == jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo)))))))) )); then
+    if (( (jt(jb((jt(jb((ji((jm_getXP_0(l_ownerLayerInterface) - jm_getWidth_0(l_ownerLayerInterface))) <= 0))) && jt(jb((l_frame == jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo)))))))) && (jexc == 0)) )); then
         (( jm_reverse_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -143,12 +143,14 @@ HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_displayInfo = DisplayInfoSingleton__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((ji((jm_getX2_0(l_ownerLayerInterface) + jm_getWidth_0(l_ownerLayerInterface))) > jm_getLastWidth_0(l_displayInfo)))) && jt(jb((l_frame == jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo)))))))) )); then
+    if (( (jt(jb((jt(jb((ji((jm_getX2_0(l_ownerLayerInterface) + jm_getWidth_0(l_ownerLayerInterface))) > jm_getLastWidth_0(l_displayInfo)))) && jt(jb((l_frame == jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo)))))))) && (jexc == 0)) )); then
         (( jm_reverse_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -161,13 +163,15 @@ HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_index = jm_getIndex_0(HorizontaRotationManeuverAI__uget_circularIndexUtil(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jirem(l_index, HorizontaRotationManeuverAI__uget_currentSpeedDivisor(this)) == 0))) && jt(jb((jirem(l_index, 2) == 0)))))) )); then
-        (( BasicAI__m_processKeyAI_1__hU(this, Canvas__sget_UP()) ))
+    if (( (jt(jb((jt(jb((jirem(l_index, HorizontaRotationManeuverAI__uget_currentSpeedDivisor(this)) == 0))) && jt(jb((jirem(l_index, 2) == 0)))))) && (jexc == 0)) )); then
+        (( BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_UP()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -175,21 +179,27 @@ HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_next_0(HorizontaRotationManeuverAI__uget_circularIndexUtil(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_frame == jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo))))) )); then
+    if (( (jt(jb((l_frame == jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo))))) && (jexc == 0)) )); then
         (( BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((l_frame == jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo))))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_frame == jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo))))) && (jexc == 0)) )); then
         (( BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_POUND()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -206,7 +216,7 @@ HorizontaRotationManeuverAI__m_reverse_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_frame == jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo))))) )); then
+    if (( (jt(jb((l_frame == jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo))))) && (jexc == 0)) )); then
         (( l_rotationAnimationInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -219,7 +229,9 @@ HorizontaRotationManeuverAI__m_reverse_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((l_frame == jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo))))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_frame == jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo))))) && (jexc == 0)) )); then
         (( l_rotationAnimationInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -232,6 +244,8 @@ HorizontaRotationManeuverAI__m_reverse_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -259,8 +273,10 @@ HorizontaRotationManeuverAI__m_drop_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((ji((jm_getY2_0(l_ownerLayerInterface) + jm_getHeight_0(l_ownerLayerInterface))) > jm_getLastHeight_0(l_displayInfo)))) )); then
+    if (( (jt(jb((ji((jm_getY2_0(l_ownerLayerInterface) + jm_getHeight_0(l_ownerLayerInterface))) > jm_getLastHeight_0(l_displayInfo)))) && (jexc == 0)) )); then
         (( l_y = 0 ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_y = ji((l_y + ji((jm_getHeight_0(l_ownerLayerInterface) + 1)))) ))
         if (( (jexc != 0) )); then

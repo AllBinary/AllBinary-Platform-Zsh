@@ -120,11 +120,13 @@ RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerMan
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((RTSPlayerGameInput__uget_selectedRtsFormInput(this) != NullRTSFormInputFactory__s_getInstance_0()))) )); then
+    if (( (jt(jb((RTSPlayerGameInput__uget_selectedRtsFormInput(this) != NullRTSFormInputFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(RTSPlayerGameInput__uget_selectedRtsFormInput(this), l_allBinaryGameLayerManager) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -160,7 +162,7 @@ RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent() {
 functions -M RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent 2 2
 RTSPlayerGameInput__m_left_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_processInputKey_1__hU(jm_getCurrentScrollSelectionForm_0(RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this)), Canvas__sget_LEFT()) ))
+    (( jm_processInputKey_1__hI(jm_getCurrentScrollSelectionForm_0(RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this)), Canvas__sget_LEFT()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -169,7 +171,7 @@ RTSPlayerGameInput__m_left_0() {
 functions -M RTSPlayerGameInput__m_left_0 1 1
 RTSPlayerGameInput__m_right_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_processInputKey_1__hU(jm_getCurrentScrollSelectionForm_0(RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this)), Canvas__sget_RIGHT()) ))
+    (( jm_processInputKey_1__hI(jm_getCurrentScrollSelectionForm_0(RTSPlayerGameInput__uget_rtsPlayerLayerInterface(this)), Canvas__sget_RIGHT()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -235,7 +237,7 @@ RTSPlayerGameInput__m_initInputProcessors_0() {
 functions -M RTSPlayerGameInput__m_initInputProcessors_0 1 1
 RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_size=0 l_key=0 l_index=0 jfirst_N97809=0 l_gameKeyEvent=0 l_e=0
+    local -i l_layerManager=0 l_size=0 l_key=0 l_index=0 jfirst_N97815=0 l_gameKeyEvent=0 l_e=0
     (( l_layerManager = p_layerManager ))
     while true; do
         (( jm_processMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager) ))
@@ -248,12 +250,12 @@ RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
         fi
         (( l_key = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N97809 = 1 ))
+        (( jfirst_N97815 = 1 ))
         while true; do
-            if (( (!jfirst_N97809) )); then
+            if (( (!jfirst_N97815) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N97809 = 0 ))
+            (( jfirst_N97815 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -261,7 +263,7 @@ RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_key = jm_getKey_0(l_gameKeyEvent) ))
+            (( l_key = jr_keep(jm_getKey_0(l_gameKeyEvent), l_key) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -285,11 +287,13 @@ RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isIsSingleKeyProcessing_0(this)) )); then
+        if (( (jt(jm_isIsSingleKeyProcessing_0(this)) && (jexc == 0)) )); then
             (( jm_clear_0(this) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_update_0(this) ))
             if (( (jexc != 0) )); then
@@ -403,7 +407,7 @@ RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageab
 functions -M RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition 3 3
 RTSPlayerGameInput__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_geographicMapCellPosition=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_allBinaryTiledLayer=0 l_list=0 l_width=0 l_height=0 l_index=0 jfirst_N100338=0 l_rtsLayer=0 l_point=0
+    local -i l_graphics=0 l_geographicMapCellPosition=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_allBinaryTiledLayer=0 l_list=0 l_width=0 l_height=0 l_index=0 jfirst_N100344=0 l_rtsLayer=0 l_point=0
     (( l_graphics = p_graphics ))
     (( l_geographicMapCellPosition = jm_getSelectedGeographicCellPosition_0(jm_getSelectedRtsFormInput_0(this)) ))
     if (( (jexc != 0) )); then
@@ -431,15 +435,15 @@ RTSPlayerGameInput__m_paint_1__pO__xGraphics() {
     fi
     (( l_width = 0 ))
     (( l_height = 0 ))
-    if (( jt(jb((jm_size_0(l_list) > 0))) )); then
+    if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
         (( l_index = ji((jm_size_0(l_list) - 1)) ))
-        (( jfirst_N100338 = 1 ))
+        (( jfirst_N100344 = 1 ))
         while true; do
-            if (( (!jfirst_N100338) )); then
+            if (( (!jfirst_N100344) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N100338 = 0 ))
-            if (( (!jt(jb((l_index >= 0)))) )); then
+            (( jfirst_N100344 = 0 ))
+            if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
             (( l_rtsLayer = jm_get_1__hI(l_list, l_index) ))
@@ -462,6 +466,8 @@ RTSPlayerGameInput__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     elif (( jt(jb((l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) )); then
         (( l_point = jm_getPoint_0(l_geographicMapCellPosition) ))
         if (( (jexc != 0) )); then

@@ -79,7 +79,7 @@ RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getColumn_0(l_geographicMapCellPosition) >= jr_alen(jr_aget(l_customMapArray, 0))))) )); then
+    if (( (jt(jb((jm_getColumn_0(l_geographicMapCellPosition) >= jr_alen(jr_aget(l_customMapArray, 0))))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -104,12 +104,16 @@ RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jm_getColumn_0(l_geographicMapCellPosition) == jr_alen(jr_aget(l_customMapArray, 0))))) )); then
+        if (( (jt(jb((jm_getColumn_0(l_geographicMapCellPosition) == jr_alen(jr_aget(l_customMapArray, 0))))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( 0 )); return
         fi
-    elif (( jt(jb((jm_getRow_0(l_geographicMapCellPosition) > jr_alen(l_customMapArray)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_getRow_0(l_geographicMapCellPosition) > jr_alen(l_customMapArray)))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -134,11 +138,15 @@ RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jm_getRow_0(l_geographicMapCellPosition) == jr_alen(l_customMapArray)))) )); then
+        if (( (jt(jb((jm_getRow_0(l_geographicMapCellPosition) == jr_alen(l_customMapArray)))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 1 )); return
     (( 0 )); return

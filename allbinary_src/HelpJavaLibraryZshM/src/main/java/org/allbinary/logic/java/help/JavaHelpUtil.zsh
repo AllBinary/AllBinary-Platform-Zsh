@@ -94,7 +94,7 @@ JavaHelpUtil__new_0() {
 functions -M JavaHelpUtil__new_0 0 0
 JavaHelpUtil__m_getHelpSet_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX}
-    local -i l_filePath=0 l_helpSetURI=0 l_helpSetURL=0 l_e=0
+    local -i l_filePath=0 l_helpSetURI=0 l_helpSetURL=0 jret_N69130=0 l_e=0
     (( l_filePath = p_filePath ))
     while true; do
         (( l_helpSetURI = jm_toURI_0(File__new_1(l_filePath)) ))
@@ -105,7 +105,11 @@ JavaHelpUtil__m_getHelpSet_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_getHelpSet_1__hO__xURL(this, l_helpSetURL) )); return
+        (( jret_N69130 = jm_getHelpSet_1__hO__xURL(this, l_helpSetURL) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N69130 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -125,10 +129,14 @@ JavaHelpUtil__m_getHelpSet_1__pS() {
 functions -M JavaHelpUtil__m_getHelpSet_1__pS 2 2
 JavaHelpUtil__m_getHelpSet_1__pO__xURL() {
     local -i this=${1/#$jMIN/$jMINX} p_url=${2/#$jMIN/$jMINX}
-    local -i l_url=0 l_e=0
+    local -i l_url=0 jret_N69320=0 l_e=0
     (( l_url = p_url ))
     while true; do
-        (( HelpSet__new_2(0, l_url) )); return
+        (( jret_N69320 = HelpSet__new_2(0, l_url) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N69320 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

@@ -92,11 +92,13 @@ CaptureWorkerUtil__s_processProfileActionConditions_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_shouldProcess_1__hO__xLong(l_profileActionConditionInterface, l_frame)) )); then
+        if (( (jt(jm_shouldProcess_1__hO__xLong(l_profileActionConditionInterface, l_frame)) && (jexc == 0)) )); then
             (( jm_process_1__hO__xLong(l_profileActionConditionInterface, l_frame) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             :
         fi

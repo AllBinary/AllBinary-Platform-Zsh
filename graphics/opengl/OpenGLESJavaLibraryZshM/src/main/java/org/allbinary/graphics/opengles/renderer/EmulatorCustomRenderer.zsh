@@ -76,10 +76,10 @@ EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory))) )); then
+    if (( (jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory))) && (jexc == 0)) )); then
         while true; do
             (( l_WAIT_FOR_EMULATOR = jr_str(jr_lit(jls_278ed6056ee3897b)) ))
-            while (( jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory))) )); do
+            while (( (jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory))) && (jexc == 0)) )); do
                 (( PreLogUtil__s_put_3__hSOS__xString_0_String(l_WAIT_FOR_EMULATOR, this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -105,6 +105,8 @@ EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

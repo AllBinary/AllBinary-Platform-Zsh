@@ -119,7 +119,7 @@ OpenGLESGL10Image__m_set_1__pO__xGL() {
     local -i l_gl=0 l_gl10=0
     (( l_gl = p_gl ))
     (( l_gl10 = l_gl ))
-    if (( jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10)) )); then
+    if (( (jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10)) && (jexc == 0)) )); then
         (( jm_load_6__hOIIOIZ__xGL10_int_int_0_int_boolean(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -133,6 +133,8 @@ OpenGLESGL10Image__m_set_1__pO__xGL() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

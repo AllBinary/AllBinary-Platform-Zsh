@@ -79,11 +79,13 @@ RaceGameStateFactory__new_0() {
 functions -M RaceGameStateFactory__new_0 0 0
 RaceGameStateFactory__s_getInstance_0() {
     (( RaceGameStateFactory__clinit() ))
-    if (( jt(jb((RaceGameStateFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((RaceGameStateFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( RaceGameStateFactory__sset_instance(RaceGameStateFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( RaceGameStateFactory__sget_instance() )); return
     (( 0 )); return

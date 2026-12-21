@@ -71,11 +71,13 @@ BasicPopupMenuPaintable__init_3() {
     (( BasicPopupMenuPaintable__uset_foregroundBasicColor(this, l_foregroundBasicColor) ))
     (( BasicPopupMenuPaintable__uset_label(this, BasicPopupMenuPaintable__sget_NAME()) ))
     (( BasicPopupMenuPaintable__uset_rectangle(this, l_rectangle) ))
-    if (( jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) )); then
+    if (( (jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) && (jexc == 0)) )); then
         (( BasicPopupMenuPaintable__uset_animationInterface(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( BasicPopupMenuPaintable__uset_animationInterface(this, RectangleFilledAnimation__new_3(jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(this)), jm_getHeight_0(BasicPopupMenuPaintable__uget_rectangle(this)), jgetf_TRANSPARENT_GREY(BasicColorFactory__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
@@ -122,16 +124,20 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_BORDER = 0 ))
-    if (( jt(jb((jt(J2MEUtil__s_isHTML_0()) || jt(l_isOpenGL)))) )); then
+    if (( (jt(jb((jt(J2MEUtil__s_isHTML_0()) || jt(l_isOpenGL)))) && (jexc == 0)) )); then
         (( l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), 2) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((jt(jb((jt(AndroidUtil__s_isAndroid_0()) || jt(J2MEUtil__s_isJ2SE_0())))) || jt(SWTUtil__sget_isSWT())))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jt(jb((jt(AndroidUtil__s_isAndroid_0()) || jt(J2MEUtil__s_isJ2SE_0())))) || jt(SWTUtil__sget_isSWT())))) && (jexc == 0)) )); then
         (( l_BORDER = MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_BORDER = ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * 2)) ))
         if (( (jexc != 0) )); then
@@ -143,22 +149,26 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) )); then
+    if (( (jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) && (jexc == 0)) )); then
         (( BasicPopupMenuPaintable__uset_heightOffset(this, ji((BasicPopupMenuPaintable__uget_heightOffset(this) - ji((jm_getHeight_0(l_font) + 2))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(AndroidUtil__s_isAndroid_0()) )); then
+        if (( (jt(AndroidUtil__s_isAndroid_0()) && (jexc == 0)) )); then
             (( BasicPopupMenuPaintable__uset_heightOffset(this, jm_getHeight_0(l_font)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( BasicPopupMenuPaintable__uset_heightOffset(this, ji((BasicPopupMenuPaintable__uget_heightOffset(this) - ji((jm_getHeight_0(l_font) + 2))))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( BasicPopupMenuPaintable__uset_offset(this, ji(((jishr(BasicPopupMenuPaintable__uget_heightOffset(this), 1)) + ((jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) ? 4 : 0))))) ))
     if (( (jexc != 0) )); then
@@ -184,8 +194,10 @@ BasicPopupMenuPaintable__m_init_1__pO__xRectangle() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) )); then
+    if (( (jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) && (jexc == 0)) )); then
         :
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_rectangleFilledAnimation = BasicPopupMenuPaintable__uget_animationInterface(this) ))
         (( jm_setWidth_1__hI(l_rectangleFilledAnimation, l_width) ))

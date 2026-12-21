@@ -74,9 +74,9 @@ BasicRandomAI__new_4() {
 functions -M BasicRandomAI__new_4 4 4
 BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_repeat=0 l_repeatLikelyhoodIntegerArray=0 l_likelyhoodIntegerArray=0 l_size=0 l_likelyhoodIntegerKeyArray=0 l_index=0 jfirst_N78309=0 l_key=0
+    local -i l_allBinaryLayerManager=0 l_repeat=0 l_repeatLikelyhoodIntegerArray=0 l_likelyhoodIntegerArray=0 l_size=0 l_likelyhoodIntegerKeyArray=0 l_index=0 jfirst_N78315=0 l_key=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
-    if (( jt(jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -86,8 +86,10 @@ BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jt(jb((jm_getLastKey_0(this) != ((-1))))) && jt(jb((jm_intValue_0(jr_aget(l_repeatLikelyhoodIntegerArray, jm_getLastKey_0(this))) >= BasicRandomAI__uget_i_random(this))))))) )); then
+        if (( (jt(jb((jt(jb((jm_getLastKey_0(this) != ((-1))))) && jt(jb((jm_intValue_0(jr_aget(l_repeatLikelyhoodIntegerArray, jm_getLastKey_0(this))) >= BasicRandomAI__uget_i_random(this))))))) && (jexc == 0)) )); then
             (( l_repeat = 1 ))
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         if (( jt(jnot(l_repeat)) )); then
             (( l_likelyhoodIntegerArray = jm_getLikelyhoodIntegerArray_0(BasicRandomAI__uget_inputProbability(this)) ))
@@ -99,14 +101,17 @@ BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager() {
                 (( 0 )); return
             fi
             (( l_size = jr_alen(BasicRandomAI__uget_keyArray(this)) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
             (( l_likelyhoodIntegerKeyArray = 0 ))
             (( l_index = 0 ))
-            (( jfirst_N78309 = 1 ))
+            (( jfirst_N78315 = 1 ))
             while true; do
-                if (( (!jfirst_N78309) )); then
+                if (( (!jfirst_N78315) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N78309 = 0 ))
+                (( jfirst_N78315 = 0 ))
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
@@ -118,14 +123,18 @@ BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jb((jt(jb((jr_alen(l_likelyhoodIntegerArray) >= l_key))) && jt(jb((jr_aget(l_likelyhoodIntegerKeyArray, 0) != 0)))))) )); then
-                    if (( jt(jb((jt(jb((BasicRandomAI__uget_i_random(this) >= jm_intValue_0(jr_aget(l_likelyhoodIntegerKeyArray, 0))))) && jt(jb((BasicRandomAI__uget_i_random(this) < jm_intValue_0(jr_aget(l_likelyhoodIntegerKeyArray, 1)))))))) )); then
+                if (( (jt(jb((jt(jb((jr_alen(l_likelyhoodIntegerArray) >= l_key))) && jt(jb((jr_aget(l_likelyhoodIntegerKeyArray, 0) != 0)))))) && (jexc == 0)) )); then
+                    if (( (jt(jb((jt(jb((BasicRandomAI__uget_i_random(this) >= jm_intValue_0(jr_aget(l_likelyhoodIntegerKeyArray, 0))))) && jt(jb((BasicRandomAI__uget_i_random(this) < jm_intValue_0(jr_aget(l_likelyhoodIntegerKeyArray, 1)))))))) && (jexc == 0)) )); then
                         (( jm_setLastKey_1__hI(this, l_key) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                         break
+                    elif (( (jexc != 0) )); then
+                        break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             done
             if (( (jexc != 0) )); then
@@ -136,6 +145,8 @@ BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

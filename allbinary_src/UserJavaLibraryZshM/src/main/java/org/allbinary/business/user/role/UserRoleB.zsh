@@ -82,7 +82,7 @@ UserRoleB__s_getRole_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_role))) )); then
+    if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_role))) && (jexc == 0)) )); then
         (( l_roleVector = UserRoleB__s_getAll_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -105,13 +105,17 @@ UserRoleB__s_getRole_1__pS() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) == 0))) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) == 0))) && (jexc == 0)) )); then
                 (( l_userRole )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_754e8d1d719ef2b9)), l_role))) ))
     if (( (jexc != 0) )); then

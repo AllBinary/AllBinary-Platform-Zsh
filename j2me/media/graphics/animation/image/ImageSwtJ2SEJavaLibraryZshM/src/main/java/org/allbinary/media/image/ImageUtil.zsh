@@ -126,11 +126,14 @@ ImageUtil__m_create_2__pII() {
 functions -M ImageUtil__m_create_2__pII 3 3
 ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_percent=${3/#$jMIN/$jMINX} p_scale=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_percent=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_bufferedImage=0 l_imageData=0 l_index=0 jfirst_N89551=0 l_newWidth=0 l_newHeight=0
+    local -i l_bufferedImageArray=0 l_percent=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_bufferedImage=0 l_imageData=0 l_index=0 jfirst_N89923=0 l_newWidth=0 l_newHeight=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_percent = p_percent ))
     (( l_scale = p_scale ))
     (( l_size = jr_alen(l_bufferedImageArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_scaledBufferedImageArray = jr_newArray(l_size) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -138,12 +141,12 @@ ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean() {
     (( l_bufferedImage = 0 ))
     (( l_imageData = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N89551 = 1 ))
+    (( jfirst_N89923 = 1 ))
     while true; do
-        if (( (!jfirst_N89551) )); then
+        if (( (!jfirst_N89923) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N89551 = 0 ))
+        (( jfirst_N89923 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -156,7 +159,13 @@ ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean() {
             break
         fi
         (( l_newWidth = (jidiv(ji((jgetf_width(l_imageData) * l_percent)), 100)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_newHeight = (jidiv(ji((jgetf_height(l_imageData) * l_percent)), 100)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale)) ))
         if (( (jexc != 0) )); then
             break
@@ -171,11 +180,14 @@ ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean() {
 functions -M ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean 4 4
 ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_percent=${3/#$jMIN/$jMINX} p_scale=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_percent=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_bufferedImage=0 l_imageData=0 l_index=0 jfirst_N90226=0 l_newWidth=0 l_newHeight=0
+    local -i l_bufferedImageArray=0 l_percent=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_bufferedImage=0 l_imageData=0 l_index=0 jfirst_N90598=0 l_newWidth=0 l_newHeight=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_percent = p_percent ))
     (( l_scale = p_scale ))
     (( l_size = jr_alen(l_bufferedImageArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_scaledBufferedImageArray = jr_newArray(l_size) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -183,12 +195,12 @@ ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean() {
     (( l_bufferedImage = 0 ))
     (( l_imageData = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N90226 = 1 ))
+    (( jfirst_N90598 = 1 ))
     while true; do
-        if (( (!jfirst_N90226) )); then
+        if (( (!jfirst_N90598) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N90226 = 0 ))
+        (( jfirst_N90598 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -201,7 +213,13 @@ ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean() {
             break
         fi
         (( l_newWidth = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_width(l_imageData)))) * jf(l_percent)))))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_newHeight = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jgetf_height(l_imageData)))) * jf(l_percent)))))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale)) ))
         if (( (jexc != 0) )); then
             break
@@ -216,23 +234,26 @@ ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean() {
 functions -M ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean 4 4
 ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX} p_scale=${5/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_width=0 l_height=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_index=0 jfirst_N90829=0
+    local -i l_bufferedImageArray=0 l_width=0 l_height=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_index=0 jfirst_N91201=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_width = p_width ))
     (( l_height = p_height ))
     (( l_scale = p_scale ))
     (( l_size = jr_alen(l_bufferedImageArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_scaledBufferedImageArray = jr_newArray(l_size) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N90829 = 1 ))
+    (( jfirst_N91201 = 1 ))
     while true; do
-        if (( (!jfirst_N90829) )); then
+        if (( (!jfirst_N91201) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N90829 = 0 ))
+        (( jfirst_N91201 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -282,11 +303,23 @@ ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_b
         (( 0 )); return
     fi
     (( l_width = jd2f(jl2d(jgetf_width(l_imageData))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_height = jd2f(jl2d(jgetf_height(l_imageData))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_d_newWidth = jd2f(jl2d(l_newWidth)) ))
     (( l_d_newHeight = jd2f(jl2d(l_newHeight)) ))
     (( l_widthRatio = jd2f(jd((jf(l_d_newWidth) / jf(l_width)))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_heightRatio = jd2f(jd((jf(l_d_newHeight) / jf(l_height)))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_ratioX = jd(1.0) ))
     (( l_ratioY = jd(1.0) ))
     if (( jt(l_scale) )); then
@@ -458,6 +491,9 @@ ImageUtil_1__m_paintControl_1__pO__xPaintEvent() {
     local -i l_event=0 l_gc=0 l_affineTransform=0
     (( l_event = p_event ))
     (( l_gc = jgetf_gc(l_event) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_affineTransform = Transform__new_1(jm_getDevice_0(l_gc)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

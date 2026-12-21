@@ -116,7 +116,7 @@ GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N74595 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_item = jm_get_1__hI(l_scrollSelectionForm, l_index) ))

@@ -72,6 +72,9 @@ TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0() {
     (( jiterator_N67050 = jm_iterator_0(jiterable_N67050) ))
     while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N67050) != 0)) )); do
         (( l_h = jm_next_0(jiterator_N67050) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_util = TestableTimeTypeUtil__new_1(l_h) ))
         if (( (jexc != 0) )); then
             break
@@ -94,6 +97,9 @@ TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0() {
     (( jiterator_N67272 = jm_iterator_0(jiterable_N67272) ))
     while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N67272) != 0)) )); do
         (( l_h = jm_next_0(jiterator_N67272) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_util = TestableTimeTypeUtil__new_1(l_h) ))
         if (( (jexc != 0) )); then
             break
@@ -116,6 +122,9 @@ TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0() {
     (( jiterator_N67490 = jm_iterator_0(jiterable_N67490) ))
     while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N67490) != 0)) )); do
         (( l_h = jm_next_0(jiterator_N67490) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_util = TestableTimeTypeUtil__new_1(l_h) ))
         if (( (jexc != 0) )); then
             break
@@ -164,11 +173,14 @@ TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0() {
     (( jiterator_N67978 = jm_iterator_0(jiterable_N67978) ))
     while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N67978) != 0)) )); do
         (( l_h = jm_next_0(jiterator_N67978) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( Assertions__s_assertEquals_3__hIUS__xint_0_String(l_h, jm_getHourOfDay_1__hL(l_util, l_millis), jr_concat(jr_str(jr_lit(jls_1e7a42ed004efb0a)), jr_strOfLong(l_h))) ))
+        (( Assertions__s_assertEquals_3__hIIS(l_h, jm_getHourOfDay_1__hL(l_util, l_millis), jr_concat(jr_str(jr_lit(jls_1e7a42ed004efb0a)), jr_strOfLong(l_h))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -190,6 +202,9 @@ TimeTypeTest__m_isNight_long_expected_ranges_0() {
     (( jiterator_N68254 = jm_iterator_0(jiterable_N68254) ))
     while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N68254) != 0)) )); do
         (( l_h = jm_next_0(jiterator_N68254) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h) ))
         if (( (jexc != 0) )); then
             break
@@ -206,6 +221,9 @@ TimeTypeTest__m_isNight_long_expected_ranges_0() {
     (( jiterator_N68470 = jm_iterator_0(jiterable_N68470) ))
     while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N68470) != 0)) )); do
         (( l_h = jm_next_0(jiterator_N68470) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h) ))
         if (( (jexc != 0) )); then
             break
@@ -258,6 +276,9 @@ TimeTypeTest__m_boundaries_day_for_long_based_api_0() {
     (( jiterator_N69042 = jm_iterator_0(jiterable_N69042) ))
     while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N69042) != 0)) )); do
         (( l_h = jm_next_0(jiterator_N69042) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h) ))
         if (( (jexc != 0) )); then
             break

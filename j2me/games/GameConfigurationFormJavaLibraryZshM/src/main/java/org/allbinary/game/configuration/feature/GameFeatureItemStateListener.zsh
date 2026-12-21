@@ -115,11 +115,13 @@ GameFeatureItemStateListener__s_add_1__pO() {
     local -i l_gameFeature=0
     (( GameFeatureItemStateListener__clinit() ))
     (( l_gameFeature = p_gameFeature ))
-    if (( jt(jnot(jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -147,11 +149,13 @@ GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) )); then
+            if (( (jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) && (jexc == 0)) )); then
                 (( jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item) ))
                 if (( (jexc != 0) )); then

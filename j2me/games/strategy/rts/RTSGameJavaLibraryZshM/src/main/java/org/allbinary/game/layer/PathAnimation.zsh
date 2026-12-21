@@ -93,7 +93,7 @@ PathAnimation__m_nextFrame_0() {
 functions -M PathAnimation__m_nextFrame_0 1 1
 PathAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_waypointBehaviorBase=0 l_geographicMapCellHistory=0 l_list=0 l_size=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_tiledLayer=0 l_geographicMapCellPosition=0 l_nextPoint=0 l_point=0 l_start=0 l_index=0 jfirst_N76938=0 l_e=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_waypointBehaviorBase=0 l_geographicMapCellHistory=0 l_list=0 l_size=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_tiledLayer=0 l_geographicMapCellPosition=0 l_nextPoint=0 l_point=0 l_start=0 l_index=0 jfirst_N76944=0 l_e=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -130,12 +130,12 @@ PathAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
                 (( l_point = 0 ))
                 (( l_start = ji((l_size - 2)) ))
                 (( l_index = 0 ))
-                (( jfirst_N76938 = 1 ))
+                (( jfirst_N76944 = 1 ))
                 while true; do
-                    if (( (!jfirst_N76938) )); then
+                    if (( (!jfirst_N76944) )); then
                         (( l_index = ji((l_index + 1)) ))
                     fi
-                    (( jfirst_N76938 = 0 ))
+                    (( jfirst_N76944 = 0 ))
                     if (( (!jt(jb((l_index < ji((l_size - 1)))))) )); then
                         break
                     fi
@@ -148,7 +148,7 @@ PathAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
                         if (( (jexc != 0) )); then
                             break
                         fi
-                    elif (( jt(jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition)) )); then
+                    elif (( (jt(jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition)) && (jexc == 0)) )); then
                         (( jm_setBasicColorP_1__hO(this, PathAnimation__uget_endColor(this)) ))
                         if (( (jexc != 0) )); then
                             break
@@ -157,6 +157,8 @@ PathAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
                         if (( (jexc != 0) )); then
                             break
                         fi
+                    elif (( (jexc != 0) )); then
+                        break
                     else
                         (( jm_setBasicColorP_1__hO(this, PathAnimation__uget_middleColor(this)) ))
                         if (( (jexc != 0) )); then
@@ -167,19 +169,19 @@ PathAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
                             break
                         fi
                     fi
-                    (( l_geographicMapCellPosition = jm_get_1__hI(l_list, l_index) ))
+                    (( l_geographicMapCellPosition = jr_keep(jm_get_1__hI(l_list, l_index), l_geographicMapCellPosition) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_point = jm_getMidPoint_0(l_geographicMapCellPosition) ))
+                    (( l_point = jr_keep(jm_getMidPoint_0(l_geographicMapCellPosition), l_point) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_geographicMapCellPosition = jm_get_1__hI(l_list, ji((l_index + 1))) ))
+                    (( l_geographicMapCellPosition = jr_keep(jm_get_1__hI(l_list, ji((l_index + 1))), l_geographicMapCellPosition) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_nextPoint = jm_getMidPoint_0(l_geographicMapCellPosition) ))
+                    (( l_nextPoint = jr_keep(jm_getMidPoint_0(l_geographicMapCellPosition), l_nextPoint) ))
                     if (( (jexc != 0) )); then
                         break
                     fi

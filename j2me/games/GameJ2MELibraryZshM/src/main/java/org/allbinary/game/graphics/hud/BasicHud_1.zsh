@@ -131,7 +131,7 @@ BasicHud_1__m_updateMeasurement_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setY_1__hU(this, jm_getY_0(jm_getPoint_0(BasicHud_1__uget_hudGraphicsPosition(this)))) ))
+        (( jm_setY_1__hI(this, jm_getY_0(jm_getPoint_0(BasicHud_1__uget_hudGraphicsPosition(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -185,34 +185,48 @@ BasicHud_1__m_getHudGraphicsPositionWH_4__pIIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jgetf_BOTTOMLEFT(l_basicHudFactory) == jm_getLocation_0(this)))) )); then
+    if (( (jt(jb((jgetf_BOTTOMLEFT(l_basicHudFactory) == jm_getLocation_0(this)))) && (jexc == 0)) )); then
         (( l_x = ji((BasicHud_1__uget_bufferZone(this) + 2)) ))
         (( l_y = ji((ji((l_height - l_maxHeight)) - BasicHud_1__uget_bufferZone(this))) ))
         (( l_anchor = ((Graphics__sget_BOTTOM() & Graphics__sget_LEFT())) ))
-    elif (( jt(jb((jgetf_BOTTOMRIGHT(l_basicHudFactory) == jm_getLocation_0(this)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jgetf_BOTTOMRIGHT(l_basicHudFactory) == jm_getLocation_0(this)))) && (jexc == 0)) )); then
         (( l_x = ji((l_width - l_maxWidth)) ))
         (( l_y = ji((ji((l_height - l_maxHeight)) - BasicHud_1__uget_bufferZone(this))) ))
         (( l_anchor = ((Graphics__sget_BOTTOM() & Graphics__sget_RIGHT())) ))
-    elif (( jt(jb((jgetf_TOPLEFT(l_basicHudFactory) == jm_getLocation_0(this)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jgetf_TOPLEFT(l_basicHudFactory) == jm_getLocation_0(this)))) && (jexc == 0)) )); then
         (( l_x = ji((BasicHud_1__uget_bufferZone(this) + 2)) ))
         (( l_y = ji((BasicHud_1__uget_bufferZone(this) + 5)) ))
         (( l_anchor = Anchor__sget_TOP_LEFT() ))
-    elif (( jt(jb((jgetf_TOPRIGHT(l_basicHudFactory) == jm_getLocation_0(this)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jgetf_TOPRIGHT(l_basicHudFactory) == jm_getLocation_0(this)))) && (jexc == 0)) )); then
         (( l_x = ji((l_width - l_maxWidth)) ))
         (( l_y = ji((BasicHud_1__uget_bufferZone(this) + 5)) ))
         (( l_anchor = ((Graphics__sget_TOP() & Graphics__sget_RIGHT())) ))
-    elif (( jt(jb((jgetf_TOPCENTER(l_basicHudFactory) == jm_getLocation_0(this)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jgetf_TOPCENTER(l_basicHudFactory) == jm_getLocation_0(this)))) && (jexc == 0)) )); then
         (( l_x = (jidiv((ji((l_width - l_maxWidth))), 2)) ))
         (( l_y = ji((BasicHud_1__uget_bufferZone(this) + 5)) ))
         (( l_anchor = ((Graphics__sget_TOP() & Graphics__sget_HCENTER())) ))
-    elif (( jt(jb((jgetf_BOTTOMCENTER(l_basicHudFactory) == jm_getLocation_0(this)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jgetf_BOTTOMCENTER(l_basicHudFactory) == jm_getLocation_0(this)))) && (jexc == 0)) )); then
         (( l_x = (jidiv((ji((l_width - l_maxWidth))), 2)) ))
         (( l_y = ji((ji((l_height - l_maxHeight)) - BasicHud_1__uget_bufferZone(this))) ))
         (( l_anchor = ((Graphics__sget_BOTTOM() & Graphics__sget_HCENTER())) ))
-    elif (( jt(jb((jgetf_ABSOLUTE(l_basicHudFactory) == jm_getLocation_0(this)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jgetf_ABSOLUTE(l_basicHudFactory) == jm_getLocation_0(this)))) && (jexc == 0)) )); then
         (( l_x = l_maxHeight ))
         (( l_y = l_maxWidth ))
         (( l_anchor = 0 ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( HudGraphicsPosition__new_2(jm_getPoint_2__hII(this, l_x, l_y), l_anchor) )); return
     (( 0 )); return

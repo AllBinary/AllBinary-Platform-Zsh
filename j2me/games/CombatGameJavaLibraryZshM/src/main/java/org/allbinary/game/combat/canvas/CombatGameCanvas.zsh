@@ -120,7 +120,7 @@ CombatGameCanvas__m_initConfigurablePortion_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jm_isFeature_1__hU(l_features, jgetf_DROPPED_ITEMS(l_gameFeatureFactory))) && jt(jm_isFeature_1__hU(l_features, jgetf_DROPPED_ITEMS_FROM_DEATH(l_gameFeatureFactory)))))) )); then
+    if (( (jt(jb((jt(jm_isFeature_1__hU(l_features, jgetf_DROPPED_ITEMS(l_gameFeatureFactory))) && jt(jm_isFeature_1__hU(l_features, jgetf_DROPPED_ITEMS_FROM_DEATH(l_gameFeatureFactory)))))) && (jexc == 0)) )); then
         (( CombatGameCanvas__sset_basicLayerProcessor(jr_newArray(2)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -133,6 +133,8 @@ CombatGameCanvas__m_initConfigurablePortion_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( CombatGameCanvas__sset_basicLayerProcessor(jr_newArray(1)) ))
         if (( (jexc != 0) )); then
@@ -157,7 +159,7 @@ CombatGameCanvas__m_processPlayingGame_0() {
     (( jfirst_N84503 = 1 ))
     while true; do
         (( jfirst_N84503 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_process_1__hU(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index), CombatGameCanvas__uget_gameLayerManager(this)) ))
@@ -182,7 +184,7 @@ CombatGameCanvas__m_cleanupGame_0() {
     (( jfirst_N84698 = 1 ))
     while true; do
         (( jfirst_N84698 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_clear_0(jm_getList_0(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index))) ))

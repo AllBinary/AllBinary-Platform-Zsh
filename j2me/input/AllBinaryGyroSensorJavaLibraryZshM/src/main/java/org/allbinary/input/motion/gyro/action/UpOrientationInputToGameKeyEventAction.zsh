@@ -46,11 +46,13 @@ UpOrientationInputToGameKeyEventAction__initFields() {
 functions -M UpOrientationInputToGameKeyEventAction__initFields 1 1
 UpOrientationInputToGameKeyEventAction__s_getInstance_0() {
     (( UpOrientationInputToGameKeyEventAction__clinit() ))
-    if (( jt(jb((UpOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((UpOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( UpOrientationInputToGameKeyEventAction__sset_instance(UpOrientationInputToGameKeyEventAction__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( UpOrientationInputToGameKeyEventAction__sget_instance() )); return
     (( 0 )); return

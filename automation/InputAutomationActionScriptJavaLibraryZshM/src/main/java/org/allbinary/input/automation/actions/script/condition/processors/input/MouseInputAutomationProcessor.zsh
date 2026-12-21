@@ -72,17 +72,19 @@ MouseInputAutomationProcessor__s_process_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jgetf_x(jm_getPoint_0(l_mouseActionScriptInputInterface)) != ((-1))))) && jt(jb((jgetf_y(jm_getPoint_0(l_mouseActionScriptInputInterface)) != ((-1)))))))) )); then
+    if (( (jt(jb((jt(jb((jgetf_x(jm_getPoint_0(l_mouseActionScriptInputInterface)) != ((-1))))) && jt(jb((jgetf_y(jm_getPoint_0(l_mouseActionScriptInputInterface)) != ((-1)))))))) && (jexc == 0)) )); then
         (( jm_mouseMove_1__hU(l_inputRobotInterface, jm_getPoint_0(l_mouseActionScriptInputInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( Thread__s_sleep_1__hU(jm_getTime_0(l_mouseActionScriptInputInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getButtonClicks_0(l_mouseActionScriptInputInterface) != 0))) )); then
+    if (( (jt(jb((jm_getButtonClicks_0(l_mouseActionScriptInputInterface) != 0))) && (jexc == 0)) )); then
         (( jm_mousePress_1__hI(l_inputRobotInterface, jm_getButtonClicks_0(l_mouseActionScriptInputInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -95,6 +97,8 @@ MouseInputAutomationProcessor__s_process_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( Thread__s_sleep_1__hU(jm_getTime_0(l_mouseActionScriptInputInterface)) ))
     if (( (jexc != 0) )); then

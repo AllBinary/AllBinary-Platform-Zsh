@@ -57,11 +57,13 @@ PlatformKeyFactory__new_0() {
 functions -M PlatformKeyFactory__new_0 0 0
 PlatformKeyFactory__s_getInstance_0() {
     (( PlatformKeyFactory__clinit() ))
-    if (( jt(jb((PlatformKeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((PlatformKeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( PlatformKeyFactory__sset_instance(PlatformKeyFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( PlatformKeyFactory__sget_instance() )); return
     (( 0 )); return

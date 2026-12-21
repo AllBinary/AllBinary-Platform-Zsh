@@ -138,7 +138,7 @@ BasicWeblisketSession__m_setTimeout_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( jm_setAttribute_2__hUS__x0_String(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT(), l_value) ))
+    (( jm_setAttribute_2__hSS(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT(), l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -194,7 +194,7 @@ BasicWeblisketSession__m_getAttempts_0() {
 functions -M BasicWeblisketSession__m_getAttempts_0 1 1
 BasicWeblisketSession__m_getTimeout_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_getAttribute_1__hU(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT()) )); return
+    (( jm_getAttribute_1__hS(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT()) )); return
     (( 0 )); return
 }
 functions -M BasicWeblisketSession__m_getTimeout_0 1 1
@@ -221,7 +221,7 @@ BasicWeblisketSession__m_clear_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_removeAttribute_1__hU(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT()) ))
+    (( jm_removeAttribute_1__hS(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

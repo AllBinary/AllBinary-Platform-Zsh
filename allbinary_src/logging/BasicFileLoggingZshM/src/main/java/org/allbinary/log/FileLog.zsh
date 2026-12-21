@@ -278,7 +278,7 @@ FileLog__s_createLogFileBackup_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_isFile_0(FileLog__sget_logFileBak())) )); do
+        while (( (jt(jm_isFile_0(FileLog__sget_logFileBak())) && (jexc == 0)) )); do
             (( FileLog__sset_backupIndex(ji((FileLog__sget_backupIndex() + 1))) ))
             (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
@@ -304,8 +304,8 @@ FileLog__s_createLogFileBackup_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_ready_0(l_tmpIn)) )); do
-            (( l_line = jm_readLine_0(l_tmpIn) ))
+        while (( (jt(jm_ready_0(l_tmpIn)) && (jexc == 0)) )); do
+            (( l_line = jr_keep(jm_readLine_0(l_tmpIn), l_line) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -368,7 +368,7 @@ FileLog__s_put_3__pSOS() {
 functions -M FileLog__s_put_3__pSOS 3 3
 FileLog__s_put_4__pSOSO() {
     local -i p_specialMessage=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX} p_functionName=${3/#$jMIN/$jMINX} p_exception=${4/#$jMIN/$jMINX}
-    local -i l_specialMessage=0 l_anyType=0 l_functionName=0 l_exception=0 l_length=0 l_className=0 l_message=0 l_e=0
+    local -i l_specialMessage=0 l_anyType=0 l_functionName=0 l_exception=0 jret_N70199=0 l_length=0 jret_N70359=0 l_className=0 l_message=0 jret_N70898=0 l_e=0
     (( FileLog__clinit() ))
     (( l_specialMessage = p_specialMessage ))
     (( l_anyType = p_anyType ))
@@ -380,8 +380,14 @@ FileLog__s_put_4__pSOSO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((FileLog__s_createLogFile_0() == 0))) )); then
-                (( jr_newString1(jr_str(jr_lit(jls_df28002b32a8ae19))) )); return
+            if (( (jt(jb((FileLog__s_createLogFile_0() == 0))) && (jexc == 0)) )); then
+                (( jret_N70199 = jr_newString1(jr_str(jr_lit(jls_df28002b32a8ae19))) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N70199 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
         (( l_length = jm_length_0(FileLog__sget_logFile()) ))
@@ -389,8 +395,14 @@ FileLog__s_put_4__pSOSO() {
             break
         fi
         if (( jt(jb((l_length > FileLog__sget_logLength()))) )); then
-            if (( jt(jb((jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb((FileLog__s_createLogFile_0() == 0)))))) )); then
-                (( jr_newString1(jr_str(jr_lit(jls_1903283dac726d43))) )); return
+            if (( (jt(jb((jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb((FileLog__s_createLogFile_0() == 0)))))) && (jexc == 0)) )); then
+                (( jret_N70359 = jr_newString1(jr_str(jr_lit(jls_1903283dac726d43))) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N70359 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
         (( l_className = jr_newString1(jgetf_NULL_STRING(FileLog__uget_stringUtil(0))) ))
@@ -398,22 +410,24 @@ FileLog__s_put_4__pSOSO() {
             break
         fi
         if (( jt(jb((l_functionName == 0))) )); then
-            (( l_functionName = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())) ))
+            (( l_functionName = jr_keep(jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())), l_functionName) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( jt(jb((l_specialMessage == 0))) )); then
-            (( l_specialMessage = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())) ))
+            (( l_specialMessage = jr_keep(jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())), l_specialMessage) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        if (( jt(jb((jr_classNameOf(l_anyType) != 0))) )); then
-            (( l_className = jr_newString1(jr_classNameOf(l_anyType)) ))
+        if (( (jt(jb((jr_classNameOf(l_anyType) != 0))) && (jexc == 0)) )); then
+            (( l_className = jr_keep(jr_newString1(jr_classNameOf(l_anyType)), l_className) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_message = jm_get_4__hSSSO__xString_String_String_Throwable(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception) ))
         if (( (jexc != 0) )); then
@@ -431,7 +445,11 @@ FileLog__s_put_4__pSOSO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message)) )); return
+        (( jret_N70898 = jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N70898 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -458,7 +476,7 @@ FileLog__s_put_3__pSSS() {
 functions -M FileLog__s_put_3__pSSS 3 3
 FileLog__s_put_4__pSSSO() {
     local -i p_specialMessage=${1/#$jMIN/$jMINX} p_className=${2/#$jMIN/$jMINX} p_functionName=${3/#$jMIN/$jMINX} p_exception=${4/#$jMIN/$jMINX}
-    local -i l_specialMessage=0 l_className=0 l_functionName=0 l_exception=0 l_length=0 l_message=0 l_e=0
+    local -i l_specialMessage=0 l_className=0 l_functionName=0 l_exception=0 jret_N71374=0 l_length=0 jret_N71534=0 l_message=0 jret_N71923=0 l_e=0
     (( FileLog__clinit() ))
     (( l_specialMessage = p_specialMessage ))
     (( l_className = p_className ))
@@ -470,8 +488,14 @@ FileLog__s_put_4__pSSSO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((FileLog__s_createLogFile_0() == 0))) )); then
-                (( jr_newString1(jr_str(jr_lit(jls_df28002b32a8ae19))) )); return
+            if (( (jt(jb((FileLog__s_createLogFile_0() == 0))) && (jexc == 0)) )); then
+                (( jret_N71374 = jr_newString1(jr_str(jr_lit(jls_df28002b32a8ae19))) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N71374 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
         (( l_length = jm_length_0(FileLog__sget_logFile()) ))
@@ -479,18 +503,24 @@ FileLog__s_put_4__pSSSO() {
             break
         fi
         if (( jt(jb((l_length > FileLog__sget_logLength()))) )); then
-            if (( jt(jb((jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb((FileLog__s_createLogFile_0() == 0)))))) )); then
-                (( jr_newString1(jr_str(jr_lit(jls_1903283dac726d43))) )); return
+            if (( (jt(jb((jt(jnot((FileLog__s_createLogFileBackup_0()))) || jt(jb((FileLog__s_createLogFile_0() == 0)))))) && (jexc == 0)) )); then
+                (( jret_N71534 = jr_newString1(jr_str(jr_lit(jls_1903283dac726d43))) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N71534 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
         if (( jt(jb((l_functionName == 0))) )); then
-            (( l_functionName = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())) ))
+            (( l_functionName = jr_keep(jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())), l_functionName) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( jt(jb((l_specialMessage == 0))) )); then
-            (( l_specialMessage = jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())) ))
+            (( l_specialMessage = jr_keep(jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil())), l_specialMessage) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -511,7 +541,11 @@ FileLog__s_put_4__pSSSO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message)) )); return
+        (( jret_N71923 = jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N71923 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

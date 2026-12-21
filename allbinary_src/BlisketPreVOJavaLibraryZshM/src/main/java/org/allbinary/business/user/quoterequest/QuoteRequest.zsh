@@ -61,31 +61,33 @@ QuoteRequest__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setProjectInfo_1__hO__xString(this, jm_getParameter_1__hS(l_request, jgetf_PROJECT_INFO(l_quoteRequestData))) ))
+    (( jm_setProjectInfo_1__hS(this, jm_getParameter_1__hS(l_request, jgetf_PROJECT_INFO(l_quoteRequestData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setUserComments_1__hO__xString(this, jm_getParameter_1__hS(l_request, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData))) ))
+    (( jm_setUserComments_1__hS(this, jm_getParameter_1__hS(l_request, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBudget_1__hO__xString(this, jm_getParameter_1__hS(l_request, jgetf_BUDGET(l_quoteRequestData))) ))
+    (( jm_setBudget_1__hS(this, jm_getParameter_1__hS(l_request, jgetf_BUDGET(l_quoteRequestData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTimeFrame_1__hO__xString(this, jm_getParameter_1__hS(l_request, jgetf_TIMEFRAME(l_quoteRequestData))) ))
+    (( jm_setTimeFrame_1__hS(this, jm_getParameter_1__hS(l_request, jgetf_TIMEFRAME(l_quoteRequestData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setComments_1__hO__xString(this, jm_getParameter_1__hS(l_request, jgetf_COMMENTS(l_quoteRequestData))) ))
+    (( jm_setComments_1__hS(this, jm_getParameter_1__hS(l_request, jgetf_COMMENTS(l_quoteRequestData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(QuoteRequest__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9fa6ef7ef5091ee0)), jr_strOf(jm_toHashMap_0(this))), this, jgetf_CONSTRUCTOR(QuoteRequest__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -119,35 +121,37 @@ QuoteRequest__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setUserName_1__hO__xString(this, jm_get_1__hS(l_hashMap, UserData__sget_USERNAME())) ))
+    (( jm_setUserName_1__hS(this, jm_get_1__hS(l_hashMap, UserData__sget_USERNAME())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setProjectInfo_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_PROJECT_INFO(l_quoteRequestData))) ))
+    (( jm_setProjectInfo_1__hS(this, jm_get_1__hS(l_hashMap, jgetf_PROJECT_INFO(l_quoteRequestData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setUserComments_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData))) ))
+    (( jm_setUserComments_1__hS(this, jm_get_1__hS(l_hashMap, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBudget_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_BUDGET(l_quoteRequestData))) ))
+    (( jm_setBudget_1__hS(this, jm_get_1__hS(l_hashMap, jgetf_BUDGET(l_quoteRequestData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTimeFrame_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_TIMEFRAME(l_quoteRequestData))) ))
+    (( jm_setTimeFrame_1__hS(this, jm_get_1__hS(l_hashMap, jgetf_TIMEFRAME(l_quoteRequestData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setComments_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_COMMENTS(l_quoteRequestData))) ))
+    (( jm_setComments_1__hS(this, jm_get_1__hS(l_hashMap, jgetf_COMMENTS(l_quoteRequestData))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(QuoteRequest__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9fa6ef7ef5091ee0)), jr_strOf(jm_toHashMap_0(this))), this, jgetf_CONSTRUCTOR(QuoteRequest__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -169,23 +173,35 @@ QuoteRequest__m_isValid_0() {
     local -i l_valid=0 l_e=0
     while true; do
         (( l_valid = 1 ))
-        if (( jt(jb((jt(jb((jt(jb((QuoteRequest__uget_userName(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_userName(this)) < 4)))))) || jt(jb((jm_length_0(QuoteRequest__uget_userName(this)) > 250)))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((QuoteRequest__uget_userName(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_userName(this)) < 4)))))) || jt(jb((jm_length_0(QuoteRequest__uget_userName(this)) > 250)))))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jb((jt(jb((QuoteRequest__uget_projectInfo(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_projectInfo(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_projectInfo(this)) > AbSqlData__sget_MAXBLOB())))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((QuoteRequest__uget_projectInfo(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_projectInfo(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_projectInfo(this)) > AbSqlData__sget_MAXBLOB())))))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jb((jt(jb((QuoteRequest__uget_userComments(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_userComments(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_userComments(this)) > AbSqlData__sget_MAXBLOB())))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((QuoteRequest__uget_userComments(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_userComments(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_userComments(this)) > AbSqlData__sget_MAXBLOB())))))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jb((jt(jb((QuoteRequest__uget_budget(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_budget(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_budget(this)) > AbSqlData__sget_MAXBLOB())))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((QuoteRequest__uget_budget(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_budget(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_budget(this)) > AbSqlData__sget_MAXBLOB())))))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jb((jt(jb((QuoteRequest__uget_timeFrame(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_timeFrame(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_timeFrame(this)) > AbSqlData__sget_MAXBLOB())))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((QuoteRequest__uget_timeFrame(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_timeFrame(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_timeFrame(this)) > AbSqlData__sget_MAXBLOB())))))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jb((jt(jb((QuoteRequest__uget_comments(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_comments(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_comments(this)) > AbSqlData__sget_MAXBLOB())))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((QuoteRequest__uget_comments(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_comments(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_comments(this)) > AbSqlData__sget_MAXBLOB())))))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_valid )); return
         break
@@ -193,11 +209,13 @@ QuoteRequest__m_isValid_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(QuoteRequest__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(QuoteRequest__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -209,59 +227,77 @@ QuoteRequest__m_isValid_0() {
 functions -M QuoteRequest__m_isValid_0 1 1
 QuoteRequest__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_e=0
+    local -i l_stringBuffer=0 jret_N75763=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((jt(jb((QuoteRequest__uget_userName(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_userName(this)) < 4)))))) || jt(jb((jm_length_0(QuoteRequest__uget_userName(this)) > 250)))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((QuoteRequest__uget_userName(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_userName(this)) < 4)))))) || jt(jb((jm_length_0(QuoteRequest__uget_userName(this)) > 250)))))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b9599ddba63b416f))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jb((jt(jb((QuoteRequest__uget_projectInfo(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_projectInfo(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_projectInfo(this)) > AbSqlData__sget_MAXBLOB())))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((QuoteRequest__uget_projectInfo(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_projectInfo(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_projectInfo(this)) > AbSqlData__sget_MAXBLOB())))))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_6483a388009bcc0c)), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(jr_lit(jls_28f4656b00a489b6)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jb((jt(jb((QuoteRequest__uget_userComments(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_userComments(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_userComments(this)) > AbSqlData__sget_MAXBLOB())))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((QuoteRequest__uget_userComments(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_userComments(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_userComments(this)) > AbSqlData__sget_MAXBLOB())))))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_57b9548ea7df8932)), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(jr_lit(jls_28f4656b00a489b6)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jb((jt(jb((QuoteRequest__uget_budget(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_budget(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_budget(this)) > AbSqlData__sget_MAXBLOB())))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((QuoteRequest__uget_budget(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_budget(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_budget(this)) > AbSqlData__sget_MAXBLOB())))))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_3fd53b04c8b955a6)), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(jr_lit(jls_28f4656b00a489b6)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jb((jt(jb((QuoteRequest__uget_timeFrame(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_timeFrame(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_timeFrame(this)) > AbSqlData__sget_MAXBLOB())))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((QuoteRequest__uget_timeFrame(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_timeFrame(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_timeFrame(this)) > AbSqlData__sget_MAXBLOB())))))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_b07d83456e26c409)), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(jr_lit(jls_28f4656b00a489b6)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jb((jt(jb((QuoteRequest__uget_comments(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_comments(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_comments(this)) > AbSqlData__sget_MAXBLOB())))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((QuoteRequest__uget_comments(this) == 0))) || jt(jb((jm_length_0(QuoteRequest__uget_comments(this)) < 0)))))) || jt(jb((jm_length_0(QuoteRequest__uget_comments(this)) > AbSqlData__sget_MAXBLOB())))))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_2af59411d7fe5a44)), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(jr_lit(jls_28f4656b00a489b6)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        (( jm_toString_0(l_stringBuffer) )); return
+        (( jret_N75763 = jm_toString_0(l_stringBuffer) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N75763 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(QuoteRequest__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jr_str(jr_lit(jls_131cb1af1cee80be)) )); return
     fi
@@ -428,6 +464,9 @@ QuoteRequest__m_setComments_1__pS() {
     fi
     if (( jt(jb((QuoteRequest__uget_comments(this) == 0))) )); then
         (( QuoteRequest__uset_comments(this, jgetf_EMPTY_STRING(l_stringUtil)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     fi
     (( 0 )); return
 }

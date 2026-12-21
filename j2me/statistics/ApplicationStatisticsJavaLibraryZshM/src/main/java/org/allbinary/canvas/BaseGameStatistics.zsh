@@ -144,6 +144,9 @@ BaseGameStatistics__m_getRefreshRate_0() {
     fi
     if (( jt(jb((l_elapsed > 1))) )); then
         (( l_time = jr_i16((jldiv(BaseGameStatistics__uget_totalRefreshes(this), (jlshr(l_elapsed, BaseGameStatistics__uget_DEFAULT_SCALE_FACTOR(this)))))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( l_time )); return
     else
         (( 0 )); return
@@ -165,8 +168,11 @@ BaseGameStatistics__m_to2DCharArray_0() {
         (( 0 )); return
     fi
     (( l_totalTime = (jlshr(l_totalTime, BaseGameStatistics__uget_DEFAULT_SCALE_FACTOR(this))) ))
-    if (( jt(jb((jt(jb((l_totalTime > 0))) && jt(jm_isTime_1__hL(BaseGameStatistics__uget_updateDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))))))) )); then
+    if (( (jt(jb((jt(jb((l_totalTime > 0))) && jt(jm_isTime_1__hL(BaseGameStatistics__uget_updateDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))))))) && (jexc == 0)) )); then
         (( l_framesPerSec = ji((jldiv(BaseGameStatistics__uget_totalFrames(this), l_totalTime))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         if (( jt(jb((l_framesPerSec < 10))) )); then
             (( jr_aset(jr_aget(BaseGameStatistics__uget_CHAR_ARRAY(this), 1), 0, BaseGameStatistics__uget_SPACE_CHAR(this)) ))
             if (( (jexc != 0) )); then
@@ -198,6 +204,9 @@ BaseGameStatistics__m_to2DCharArray_0() {
             fi
         fi
         (( l_refreshesPerSec = ji((jldiv(BaseGameStatistics__uget_totalRefreshes(this), l_totalTime))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         if (( jt(jb((l_refreshesPerSec < 10))) )); then
             (( jr_aset(jr_aget(BaseGameStatistics__uget_CHAR_ARRAY(this), 3), 0, BaseGameStatistics__uget_X_CHAR(this)) ))
             if (( (jexc != 0) )); then
@@ -228,6 +237,8 @@ BaseGameStatistics__m_to2DCharArray_0() {
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( BaseGameStatistics__uget_CHAR_ARRAY(this) )); return
     (( 0 )); return

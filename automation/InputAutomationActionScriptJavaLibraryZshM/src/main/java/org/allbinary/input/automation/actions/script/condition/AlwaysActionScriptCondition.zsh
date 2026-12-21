@@ -74,14 +74,14 @@ AlwaysActionScriptCondition__init_1() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N71526 = 0 ))
-            if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+            if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_childNode = jm_item_1__hI(l_nodeList, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), AlwaysActionScriptConditionData__sget_IS_ON()) == 0))) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), AlwaysActionScriptConditionData__sget_IS_ON()) == 0))) && (jexc == 0)) )); then
                 (( l_booleanString = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
@@ -90,6 +90,8 @@ AlwaysActionScriptCondition__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jthrow(Exception__new_1(jr_str(jr_lit(jls_c163e8f63994e4a0)))) ))
                 if (( (jexc != 0) )); then
@@ -221,8 +223,10 @@ AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
     (( l_frame = p_frame ))
-    if (( jt(jm_isIsOn_0(this)) )); then
+    if (( (jt(jm_isIsOn_0(this)) && (jexc == 0)) )); then
         (( BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong(this, l_frame) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

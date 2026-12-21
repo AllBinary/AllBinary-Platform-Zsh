@@ -103,11 +103,13 @@ TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList() {
     local -i l_save=0 l_list=0
     (( l_save = p_save ))
     (( l_list = p_list ))
-    if (( jt(jb((l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( TouchButtonFactory__uset_savedList(this, l_list) ))
         if (( jt(jnot(TouchButtonFactory__uget_saved(this))) )); then
             (( TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_savedList(this)) ))
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         if (( jt(l_save) )); then
             if (( jt(jnot(TouchButtonFactory__uget_saved(this))) )); then

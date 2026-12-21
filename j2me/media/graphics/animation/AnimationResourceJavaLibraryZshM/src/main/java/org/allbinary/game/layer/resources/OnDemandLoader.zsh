@@ -70,15 +70,19 @@ OnDemandLoader__m_init_3__pOIS__xImageCache_int_String() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0()))) )); then
-        if (( jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this))) )); then
+    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this))) && (jexc == 0)) )); then
+            (( 0 )); return
+        elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( jm_initAll_2__hOS__xImageCache_String(this, l_imageCache, l_loadingString) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((l_level != jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_level != jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))))) && (jexc == 0)) )); then
         (( l_layerPlacementInterfaceBasicArrayListFactoryInterface = jm_getInstance_1__hI(OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this), l_level) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -87,6 +91,8 @@ OnDemandLoader__m_init_3__pOIS__xImageCache_int_String() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -103,7 +109,7 @@ OnDemandLoader__m_initAll_2__pOS__xImageCache_String() {
     (( jfirst_N70819 = 1 ))
     while true; do
         (( jfirst_N70819 = 0 ))
-        if (( (!jt(jb(((l_onDemandIndex = ((((l_onDemandIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_onDemandIndex = ((((l_onDemandIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex) ))
@@ -149,7 +155,7 @@ OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFact
     (( jfirst_N71443 = 1 ))
     while true; do
         (( jfirst_N71443 = 0 ))
-        if (( (!jt(jb(((l_onDemandIndex = ((((l_onDemandIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_onDemandIndex = ((((l_onDemandIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex)) ))

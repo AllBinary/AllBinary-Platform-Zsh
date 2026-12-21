@@ -53,7 +53,7 @@ TransformInfoHttpFactory__new_0() {
 functions -M TransformInfoHttpFactory__new_0 0 0
 TransformInfoHttpFactory__s_getInstance_2__pOO() {
     local -i p_propertiesHashMap=${1/#$jMIN/$jMINX} p_pageContext=${2/#$jMIN/$jMINX}
-    local -i l_propertiesHashMap=0 l_pageContext=0 l_logUtil=0 l_weblisketSession=0 l_storeFrontInterface=0 l_e=0 l_commonStrings=0
+    local -i l_propertiesHashMap=0 l_pageContext=0 l_logUtil=0 l_weblisketSession=0 l_storeFrontInterface=0 jret_N72048=0 jret_N71857=0 l_e=0 l_commonStrings=0
     (( TransformInfoHttpFactory__clinit() ))
     (( l_propertiesHashMap = p_propertiesHashMap ))
     (( l_pageContext = p_pageContext ))
@@ -66,28 +66,38 @@ TransformInfoHttpFactory__s_getInstance_2__pOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), jm_getStoreName_0(l_weblisketSession)))) )); then
+        if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), jm_getStoreName_0(l_weblisketSession)))) && (jexc == 0)) )); then
             (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(l_weblisketSession)) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_storeFrontInterface != 0))) )); then
-                (( TransformInfoHttpStore__new_3(l_storeFrontInterface, l_propertiesHashMap, l_pageContext) )); return
+                (( jret_N72048 = TransformInfoHttpStore__new_3(l_storeFrontInterface, l_propertiesHashMap, l_pageContext) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N72048 )); return
             else
                 (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_1b3bc3cb9caf09cc)), jm_getStoreName_0(l_weblisketSession)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
-            (( TransformInfoHttpContext__new_2(l_propertiesHashMap, l_pageContext) )); return
+            (( jret_N71857 = TransformInfoHttpContext__new_2(l_propertiesHashMap, l_pageContext) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N71857 )); return
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -96,6 +106,8 @@ TransformInfoHttpFactory__s_getInstance_2__pOO() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

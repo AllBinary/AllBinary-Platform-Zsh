@@ -90,7 +90,7 @@ MeteredGameObject__init_4() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N67251 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_bufferedImage))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_bufferedImage))))) || (jexc != 0)) )); then
             break
         fi
         (( l_nominator = GraphicsAnalysisUtil__s_getNominator_4__hOOOO(jr_aget(l_bufferedImage, l_index), jm_getMinX_0(this), jm_getMaxX_0(this), jm_getY_0(this)) ))
@@ -105,22 +105,26 @@ MeteredGameObject__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) > jf(jd(0.93))))) )); then
+    if (( (jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) > jf(jd(0.93))))) && (jexc == 0)) )); then
         (( jm_setGood_1__hZ(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setGood_1__hZ(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    if (( jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) < jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), 0)))))) )); then
+    if (( (jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) < jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), 0)))))) && (jexc == 0)) )); then
         (( jm_setDropping_1__hZ(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setDropping_1__hZ(this, 0) ))
         if (( (jexc != 0) )); then
@@ -202,18 +206,20 @@ MeteredGameObject__m_toString_0() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N68308 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(jm_getRatios_0(this)))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(jm_getRatios_0(this)))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(jm_getRatios_0(this), l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((l_index < ji((jr_alen(jm_getRatios_0(this)) - 1))))) )); then
+        if (( (jt(jb((l_index < ji((jr_alen(jm_getRatios_0(this)) - 1))))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

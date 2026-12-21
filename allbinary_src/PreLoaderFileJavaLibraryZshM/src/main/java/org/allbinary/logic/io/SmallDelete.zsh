@@ -76,11 +76,11 @@ SmallDelete__m_deleteAtStart_2__pSS() {
     while true; do
         (( l_beginIndex = 0 ))
         (( l_endIndex = 0 ))
-        (( l_beginIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start) ))
+        (( l_beginIndex = jr_keep(jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start), l_beginIndex) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_endIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end) ))
+        (( l_endIndex = jr_keep(jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end), l_endIndex) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -109,11 +109,13 @@ SmallDelete__m_deleteAtStart_2__pSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(SmallDelete__uget_logUtil(this), jgetf_EXCEPTION(SmallDelete__uget_commonStrings(this)), this, jr_str(jr_lit(jls_deeee552501b4997)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -132,11 +134,11 @@ SmallDelete__m_deleteBetween_3__pSSS() {
     while true; do
         (( l_beginIndex = 0 ))
         (( l_endIndex = 0 ))
-        (( l_beginIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start) ))
+        (( l_beginIndex = jr_keep(jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start), l_beginIndex) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_endIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end) ))
+        (( l_endIndex = jr_keep(jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end), l_endIndex) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -169,11 +171,13 @@ SmallDelete__m_deleteBetween_3__pSSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(SmallDelete__uget_logUtil(this), jgetf_EXCEPTION(SmallDelete__uget_commonStrings(this)), this, jr_str(jr_lit(jls_deeee552501b4997)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

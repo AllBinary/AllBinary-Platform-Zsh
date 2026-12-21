@@ -104,7 +104,7 @@ WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getParentLayer_0(l_advancedRTSGameLayer) != 0))) )); then
+    if (( (jt(jb((jm_getParentLayer_0(l_advancedRTSGameLayer) != 0))) && (jexc == 0)) )); then
         (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_eae96f9ceb51a0d0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -113,6 +113,8 @@ WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_putF_3__hSOS__xString_0_String(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_d980951b6a03de53))) ))
     if (( (jexc != 0) )); then
@@ -142,7 +144,7 @@ WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerIn
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getParentLayer_0(l_advancedRTSGameLayer) != 0))) )); then
+    if (( (jt(jb((jm_getParentLayer_0(l_advancedRTSGameLayer) != 0))) && (jexc == 0)) )); then
         (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_eae96f9ceb51a0d0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -151,6 +153,8 @@ WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerIn
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_putF_3__hSOS__xString_0_String(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_4e75f45b62d2ed25))) ))
     if (( (jexc != 0) )); then

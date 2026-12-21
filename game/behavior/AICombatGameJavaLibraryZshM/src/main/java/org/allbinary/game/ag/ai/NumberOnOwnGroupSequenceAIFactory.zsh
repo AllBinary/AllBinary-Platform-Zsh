@@ -57,7 +57,7 @@ NumberOnOwnGroupSequenceAIFactory__new_0() {
 functions -M NumberOnOwnGroupSequenceAIFactory__new_0 0 0
 NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_artificialIntelligenceInterface=${3/#$jMIN/$jMINX} p_ownerLayerInterface=${4/#$jMIN/$jMINX} p_gameInput=${5/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_artificialIntelligenceInterface=0 l_ownerLayerInterface=0 l_gameInput=0 l_integerArray=0 l_list=0 l_index=0 jfirst_N71278=0 l_integerCanBeNull=0 l_stringBuffer=0 l_commonStrings=0 l_numberOnSameTeam=0 jfirst_N72042=0
+    local -i l_hashtable=0 l_artificialIntelligenceInterface=0 l_ownerLayerInterface=0 l_gameInput=0 l_integerArray=0 l_list=0 l_index=0 jfirst_N71284=0 l_integerCanBeNull=0 l_stringBuffer=0 l_commonStrings=0 l_numberOnSameTeam=0 jfirst_N72048=0
     (( l_hashtable = p_hashtable ))
     (( l_artificialIntelligenceInterface = p_artificialIntelligenceInterface ))
     (( l_ownerLayerInterface = p_ownerLayerInterface ))
@@ -71,13 +71,13 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71278 = 1 ))
+    (( jfirst_N71284 = 1 ))
     while true; do
-        if (( (!jfirst_N71278) )); then
+        if (( (!jfirst_N71284) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71278 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_integerArray))))) )); then
+        (( jfirst_N71284 = 0 ))
+        if (( ((!jt(jb((l_index < jr_alen(l_integerArray))))) || (jexc != 0)) )); then
             break
         fi
         (( l_integerCanBeNull = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index)) ))
@@ -127,30 +127,34 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((ji((jr_alen(l_artificialIntelligenceInterface) - 1)) > jm_size_0(l_list)))) )); then
+    if (( (jt(jb((ji((jr_alen(l_artificialIntelligenceInterface) - 1)) > jm_size_0(l_list)))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_4949687ebd46562f)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((ji((jr_alen(l_artificialIntelligenceInterface) - 1)) < jm_size_0(l_list)))) )); then
+    if (( (jt(jb((ji((jr_alen(l_artificialIntelligenceInterface) - 1)) < jm_size_0(l_list)))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_ee4fb2284d233a54)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_numberOnSameTeam = jr_newArray(jm_size_0(l_list)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72042 = 1 ))
+    (( jfirst_N72048 = 1 ))
     while true; do
-        if (( (!jfirst_N72042) )); then
+        if (( (!jfirst_N72048) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72042 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_numberOnSameTeam))))) )); then
+        (( jfirst_N72048 = 0 ))
+        if (( ((!jt(jb((l_index < jr_alen(l_numberOnSameTeam))))) || (jexc != 0)) )); then
             break
         fi
         (( jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index)) ))

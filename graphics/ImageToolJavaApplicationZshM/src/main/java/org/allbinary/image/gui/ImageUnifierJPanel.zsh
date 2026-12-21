@@ -110,7 +110,7 @@ ImageUnifierJPanel__m_init_0() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N72706 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_width = jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)) ))
@@ -123,7 +123,13 @@ ImageUnifierJPanel__m_init_0() {
             fi
             (( l_newWidth = 52 ))
             (( l_oldRatio = jd((jf(l_width) / jf(l_height))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( l_newHeight = jr_d2i((jd((jf(jl2d(l_newWidth)) / jf(l_oldRatio))))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( l_iconBufferedImage = jm_createBufferedImage_4__hOIIZ__x0_int_int_boolean(ImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), l_newWidth, l_newHeight, 1) ))
             if (( (jexc != 0) )); then
                 break
@@ -183,7 +189,7 @@ ImageUnifierJPanel__m_updateImage_0() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N73585 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_indexedImageIcon = jm_getElementAt_1__hI(jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this)), l_index) ))
@@ -214,11 +220,13 @@ ImageUnifierJPanel__m_updateImage_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_length_0(l_averageRatioString) > 4))) )); then
-            (( l_averageRatioString = jm_substring_2__hII(l_averageRatioString, 0, 4) ))
+        if (( (jt(jb((jm_length_0(l_averageRatioString) > 4))) && (jexc == 0)) )); then
+            (( l_averageRatioString = jr_keep(jm_substring_2__hII(l_averageRatioString, 0, 4), l_averageRatioString) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_setText_1__hS(ImageUnifierJPanel__uget_avgRatioJTextField(this), l_averageRatioString) ))
         if (( (jexc != 0) )); then
@@ -228,13 +236,15 @@ ImageUnifierJPanel__m_updateImage_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_isEqual_2__hAI__xBufferedImageA_int(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages))) )); then
+        if (( (jt(jnot(jm_isEqual_2__hAI__xBufferedImageA_int(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages))) && (jexc == 0)) )); then
             if (( jt(ImageUnifierJPanel__uget_isImageFillIn(this)) )); then
                 (( jm_setEnabled_1__hZ(ImageUnifierJPanel__uget_fudgeItJButton(this), 1) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_updateImage_1__hA__xBufferedImageA(this, l_tempBufferedImageArray) ))
         if (( (jexc != 0) )); then
@@ -275,7 +285,7 @@ ImageUnifierJPanel__m_updateImageWithFudgedImages_0() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N74663 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_indexedImageIcon = jm_getElementAt_1__hI(jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this)), l_index) ))
@@ -356,7 +366,7 @@ functions -M ImageUnifierJPanel__m_updateImage_1__pA__xBufferedImageA 2 2
 ImageUnifierJPanel__m_updateOnPropertiesChange_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_imageUnifierCell=0 l_cellRatio=0 l_cellRatioString=0
-    if (( jt(jb((jt(jb((jt(jb((jt(jb((jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))) > 0))) && jt(jb((jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_columnsJTextField(this))) > 0)))))) && jt(jb((jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellWidthJTextField(this))) > 0)))))) && jt(jb((jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellHeightJTextField(this))) > 0)))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_rowsJTextField(this))) > 0))) && jt(jb((jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_columnsJTextField(this))) > 0)))))) && jt(jb((jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellWidthJTextField(this))) > 0)))))) && jt(jb((jm_length_0(jm_getText_0(ImageUnifierJPanel__uget_cellHeightJTextField(this))) > 0)))))) && (jexc == 0)) )); then
         (( ImageUnifierJPanel__uset_imageUnifierProperties(this, ImageUnifierProperties__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -385,11 +395,13 @@ ImageUnifierJPanel__m_updateOnPropertiesChange_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jm_length_0(l_cellRatioString) > 4))) )); then
+        if (( (jt(jb((jm_length_0(l_cellRatioString) > 4))) && (jexc == 0)) )); then
             (( l_cellRatioString = jm_substring_2__hII(l_cellRatioString, 0, 4) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jm_setText_1__hS(ImageUnifierJPanel__uget_cellRatioJTextField(this), l_cellRatioString) ))
         if (( (jexc != 0) )); then
@@ -399,6 +411,8 @@ ImageUnifierJPanel__m_updateOnPropertiesChange_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -777,7 +791,7 @@ ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO__xActionEvent() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_filePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), ji(jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jr_str(jr_lit(jls_72faec485a6c5988))), ji(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jr_str(jr_lit(jls_65e5c87709d4daec))), jgetf_PNG_EXTENSION(ImageUnifierJPanel__uget_imageStrings(this)))) ))
+        (( l_filePath = jr_keep(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), ji(jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jr_str(jr_lit(jls_72faec485a6c5988))), ji(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jr_str(jr_lit(jls_65e5c87709d4daec))), jgetf_PNG_EXTENSION(ImageUnifierJPanel__uget_imageStrings(this)))), l_filePath) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -821,7 +835,7 @@ ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO__xActionEvent() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((l_index >= 0))) && jt(jb((ji((l_index + 1)) < jm_size_0(l_defaultListModel))))))) )); then
+    if (( (jt(jb((jt(jb((l_index >= 0))) && jt(jb((ji((l_index + 1)) < jm_size_0(l_defaultListModel))))))) && (jexc == 0)) )); then
         (( l_indexedImageIcon = jm_removeAt_1(l_defaultListModel, l_index) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -838,6 +852,8 @@ ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO__xActionEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

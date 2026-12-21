@@ -58,8 +58,10 @@ ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0
     (( l_file = p_file ))
-    if (( jt(jb((jm_size_0(jm_getFilterStringBasicArrayList_0(this)) == 0))) )); then
+    if (( (jt(jb((jm_size_0(jm_getFilterStringBasicArrayList_0(this)) == 0))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( BooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file) )); return
     (( 0 )); return
@@ -74,7 +76,7 @@ ExcludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_length_0(l_fileNameAndExtension) > jm_length_0(l_fileNameString)))) )); then
+    if (( (jt(jb((jm_length_0(l_fileNameAndExtension) > jm_length_0(l_fileNameString)))) && (jexc == 0)) )); then
         (( l_startIndex = ji((jm_length_0(l_fileNameAndExtension) - jm_length_0(l_fileNameString))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -83,9 +85,13 @@ ExcludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jm_compareTo_1__hS(l_fileName, l_fileNameString) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(l_fileName, l_fileNameString) == 0))) && (jexc == 0)) )); then
+            (( 0 )); return
+        elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 1 )); return
     (( 0 )); return

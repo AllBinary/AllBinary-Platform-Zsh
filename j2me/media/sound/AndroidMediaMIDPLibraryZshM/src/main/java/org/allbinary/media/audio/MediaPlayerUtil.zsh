@@ -82,7 +82,7 @@ MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer() {
     (( l_MESSAGE = jr_str(jr_lit(jls_d340786e39727fd2)) ))
     (( l_METHOD_NAME = jr_str(jr_lit(jls_489d9a42ff4d9e11)) ))
     (( l_index = 0 ))
-    while (( jt(jb((jt(jm_isPlaying_0(l_mediaPlayer)) && jt(jb((l_index < 50)))))) )); do
+    while (( (jt(jb((jt(jm_isPlaying_0(l_mediaPlayer)) && jt(jb((l_index < 50)))))) && (jexc == 0)) )); do
         (( jm_putF_3__hSOS__xString_0_String(MediaPlayerUtil__uget_logUtil(this), l_MESSAGE, this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             break

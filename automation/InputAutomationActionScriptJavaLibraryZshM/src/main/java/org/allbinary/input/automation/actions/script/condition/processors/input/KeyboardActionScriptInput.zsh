@@ -86,14 +86,14 @@ KeyboardActionScriptInput__init_1() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N72777 = 0 ))
-            if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+            if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_childNode = jm_item_1__hI(l_nodeList, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_startsWith_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_KEY())) )); then
+            if (( (jt(jm_startsWith_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_KEY())) && (jexc == 0)) )); then
                 (( l_keyString = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
@@ -102,7 +102,9 @@ KeyboardActionScriptInput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS()) == 0))) && (jexc == 0)) )); then
                 (( l_time = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
@@ -111,7 +113,9 @@ KeyboardActionScriptInput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_PRESS()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_PRESS()) == 0))) && (jexc == 0)) )); then
                 (( l_value = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
@@ -120,7 +124,9 @@ KeyboardActionScriptInput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_RELEASE()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_RELEASE()) == 0))) && (jexc == 0)) )); then
                 (( l_value = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
@@ -129,6 +135,8 @@ KeyboardActionScriptInput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jthrow(Exception__new_1(jr_str(jr_lit(jls_67bd83a7ba98ec31)))) ))
                 if (( (jexc != 0) )); then
@@ -153,11 +161,13 @@ KeyboardActionScriptInput__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jnot(jm_isPress_0(this))) && jt(jnot(jm_isRelease_0(this)))))) )); then
+    if (( (jt(jb((jt(jnot(jm_isPress_0(this))) && jt(jnot(jm_isRelease_0(this)))))) && (jexc == 0)) )); then
         (( jm_setNormal_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( KeyboardActionScriptInput__uset_keyboardActionScriptInputJPanel(this, KeyboardActionScriptInputJPanel__new_1(this)) ))
     if (( (jexc != 0) )); then
@@ -185,11 +195,13 @@ KeyboardActionScriptInput__init_0() {
         (( 0 )); return
     fi
     (( KeyboardActionScriptInput__initFields(this) ))
-    if (( jt(jb((jt(jnot(jm_isPress_0(this))) && jt(jnot(jm_isRelease_0(this)))))) )); then
+    if (( (jt(jb((jt(jnot(jm_isPress_0(this))) && jt(jnot(jm_isRelease_0(this)))))) && (jexc == 0)) )); then
         (( jm_setNormal_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_setAllowsChildren_1__hZ(this, 0) ))
     if (( (jexc != 0) )); then
@@ -342,16 +354,18 @@ KeyboardActionScriptInput__s_getText_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    while (( jt(jb((l_index < jr_alen(l_integerArray)))) )); do
+    while (( (jt(jb((l_index < jr_alen(l_integerArray)))) && (jexc == 0)) )); do
         (( l_nextInteger = jr_aget(l_integerArray, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(KeyUtil__s_isNormallyDisplayed_1__hO__xInteger(l_nextInteger)) )); then
+        if (( (jt(KeyUtil__s_isNormallyDisplayed_1__hO__xInteger(l_nextInteger)) && (jexc == 0)) )); then
             (( jm_append_1__hU(l_stringBuffer, AwtKeyEvent__s_getKeyText_1__hO__xInteger(l_nextInteger)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_c4ba5a9031309c61)), jr_strOf(l_nextInteger)), jr_str(jr_lit(jls_ae915e2c4a21c7f4)))) ))
             if (( (jexc != 0) )); then
@@ -380,13 +394,13 @@ KeyboardActionScriptInput__m_integerArrayValue_1__pS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    while (( jt(jb((l_index < jm_length_0(l_text)))) )); do
+    while (( (jt(jb((l_index < jm_length_0(l_text)))) && (jexc == 0)) )); do
         (( l_aChar = jm_charAt_1__hI(l_text, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_aChar == 38))) )); then
-            if (( jt(jb((jm_charAt_1__hI(l_text, ji((l_index + 1))) == 35))) )); then
+            if (( (jt(jb((jm_charAt_1__hI(l_text, ji((l_index + 1))) == 35))) && (jexc == 0)) )); then
                 (( l_endIndex = String__m_indexOfChar_2(l_text, 59, ji((l_index + 1))) ))
                 if (( (jexc != 0) )); then
                     break
@@ -410,6 +424,8 @@ KeyboardActionScriptInput__m_integerArrayValue_1__pS() {
                     fi
                     continue
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
         (( jm_add_1__hU(l_vector, jm_get_1__hS(KeySingletonFactory__s_getHashtable_0(), jr_strOfChar(l_aChar))) ))
@@ -443,7 +459,7 @@ KeyboardActionScriptInput__m_toHashMap_0() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N76463 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(jm_getKeyArray_0(this)))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(jm_getKeyArray_0(this)))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_put_2__hSS(l_hashMap, jr_concat(KeyboardActionScriptInputData__sget_KEY(), jr_strOfLong(l_index)), jr_strOfLong(jr_aget(jm_getKeyArray_0(this), l_index))) ))
@@ -525,7 +541,7 @@ KeyboardActionScriptInput__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_stringBuffer, jr_strOf(jm_getText_0(this))) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getText_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

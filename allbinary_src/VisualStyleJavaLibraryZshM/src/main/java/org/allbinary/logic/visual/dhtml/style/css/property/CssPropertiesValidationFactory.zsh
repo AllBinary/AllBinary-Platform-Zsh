@@ -67,14 +67,14 @@ CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N69422 = 0 ))
-        if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+        if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
         (( l_node = jm_item_1__hI(l_nodeList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), jgetf_NAME(CssPropertyData__s_getInstance_0())) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), jgetf_NAME(CssPropertyData__s_getInstance_0())) == 0))) && (jexc == 0)) )); then
             (( l_cssPropertyValidationInterface = CssPropertyValidationFactory__s_getInstance_1__hO__xNode(l_node) ))
             if (( (jexc != 0) )); then
                 break
@@ -83,6 +83,8 @@ CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

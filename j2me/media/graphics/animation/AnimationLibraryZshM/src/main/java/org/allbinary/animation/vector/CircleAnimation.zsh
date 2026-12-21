@@ -28,7 +28,7 @@ CircleAnimation__clinit() {
 functions -M CircleAnimation__clinit 0 0
 CircleAnimation__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( CircleAnimation__uset_TOTAL_ANGLE(this, ji(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()))) ))
+    (( CircleAnimation__uset_TOTAL_ANGLE(this, jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -85,11 +85,13 @@ functions -M PathFindingNodeCostInfo__m_setTotalCost_1__pL 2 2
 PathFindingNodeCostInfo__m_setCalculatedTotalCost_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( PathFindingNodeCostInfo__uset_totalCostP(this, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this), PathFindingNodeCostInfo__uget_costToEndP(this))) ))
-    if (( jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) > jgetf_MAX_NODE_COST(PathFindingNodeCostInfo__uget_pathFindingNodeCostInfoData(this))))) )); then
+    if (( (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) > jgetf_MAX_NODE_COST(PathFindingNodeCostInfo__uget_pathFindingNodeCostInfoData(this))))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_ae12f6406ccfaff6)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -114,10 +116,14 @@ PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingNodeCostInfo=${2/#$jMIN/$jMINX}
     local -i l_pathFindingNodeCostInfo=0
     (( l_pathFindingNodeCostInfo = p_pathFindingNodeCostInfo ))
-    if (( jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) < jgetf_totalCostP(l_pathFindingNodeCostInfo)))) )); then
+    if (( (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) < jgetf_totalCostP(l_pathFindingNodeCostInfo)))) && (jexc == 0)) )); then
         (( ((-1)) )); return
-    elif (( jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) > jgetf_totalCostP(l_pathFindingNodeCostInfo)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this) > jgetf_totalCostP(l_pathFindingNodeCostInfo)))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

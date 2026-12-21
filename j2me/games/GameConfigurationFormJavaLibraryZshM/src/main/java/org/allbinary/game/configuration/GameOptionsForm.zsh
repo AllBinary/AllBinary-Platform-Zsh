@@ -127,11 +127,13 @@ GameOptionsForm__m_addTextFieldsIfSimulated_0() {
         fi
         if (( jt(jb((l_listCanBeNull != 0))) )); then
             (( l_list = l_listCanBeNull ))
-            if (( jt(jm_contains_1__hU(l_list, jgetf_SIMULATED_ORIENTATION_SENSORS(SensorFeatureFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(l_list, jgetf_SIMULATED_ORIENTATION_SENSORS(SensorFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_addTextFields_0(this) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
         fi
     fi

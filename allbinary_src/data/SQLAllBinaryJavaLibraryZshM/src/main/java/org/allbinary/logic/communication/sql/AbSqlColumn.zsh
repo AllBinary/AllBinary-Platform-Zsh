@@ -101,7 +101,7 @@ AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -135,7 +135,7 @@ AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_next_0(l_rset)) )); do
+        while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
             (( l_intValue = jm_getInt_1__hS(l_rset, l_columnName) ))
             if (( (jexc != 0) )); then
                 break
@@ -151,7 +151,7 @@ AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
@@ -176,6 +176,8 @@ AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_largestAsString )); return
         break
@@ -183,11 +185,13 @@ AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlColumn__uget_logUtil(this), jr_concat(jr_strOf(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_LARGETS_INTEGER_IN_COLUMN(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlColumn__uget_logUtil(this), jr_concat(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_LARGETS_INTEGER_IN_COLUMN(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( AbSqlColumn__uget_INVALID_RESULT(this) )); return
     fi
@@ -221,7 +225,7 @@ AbSqlColumn__m_getColumn_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -234,7 +238,7 @@ AbSqlColumn__m_getColumn_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_next_0(l_rset)) )); do
+        while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
             (( l_field = jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName)) ))
             if (( (jexc != 0) )); then
                 break
@@ -247,7 +251,7 @@ AbSqlColumn__m_getColumn_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
@@ -272,6 +276,8 @@ AbSqlColumn__m_getColumn_1__pS() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_column )); return
         break
@@ -279,11 +285,13 @@ AbSqlColumn__m_getColumn_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlColumn__uget_logUtil(this), jr_concat(jr_strOf(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_COLUMN(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlColumn__uget_logUtil(this), jr_concat(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_COLUMN(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_column )); return
     fi
@@ -315,7 +323,7 @@ AbSqlColumn__m_getColumnWhere_3__pSSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this)) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getTableName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -350,12 +358,12 @@ AbSqlColumn__m_getColumnWhere_3__pSSS() {
     (( l_rset = 0 ))
     (( l_field = 0 ))
     while true; do
-        (( l_rset = AbSqlColumn__u_executeSQLStatement_1__hS(this, l_sqlStatement) ))
+        (( l_rset = jr_keep(AbSqlColumn__u_executeSQLStatement_1__hS(this, l_sqlStatement), l_rset) ))
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_next_0(l_rset)) )); do
-            (( l_field = jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName)) ))
+        while (( (jt(jm_next_0(l_rset)) && (jexc == 0)) )); do
+            (( l_field = jr_keep(jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName)), l_field) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -367,7 +375,7 @@ AbSqlColumn__m_getColumnWhere_3__pSSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
@@ -392,6 +400,8 @@ AbSqlColumn__m_getColumnWhere_3__pSSS() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_column )); return
         break
@@ -399,11 +409,13 @@ AbSqlColumn__m_getColumnWhere_3__pSSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlColumn__uget_logUtil(this), jr_concat(jr_strOf(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_COLUMN_WHERE(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlColumn__uget_logUtil(this), jr_concat(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_COLUMN_WHERE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_column )); return
     fi

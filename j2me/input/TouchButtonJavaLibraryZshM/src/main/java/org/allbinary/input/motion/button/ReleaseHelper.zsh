@@ -70,7 +70,7 @@ ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N67207 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_nextTouchButtonInput = jm_get_1__hI(jgetf_currentlyPressedTouchButtonSingleton(ReleaseHelper__uget_touchButtonRecognizer(this)), l_index) ))

@@ -203,7 +203,7 @@ PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean() 
     (( l_seconds = p_seconds ))
     (( l_basicColor = p_basicColor ))
     (( l_permanent = p_permanent ))
-    if (( jt(jm_booleanValue_0(l_permanent)) )); then
+    if (( (jt(jm_booleanValue_0(l_permanent)) && (jexc == 0)) )); then
         if (( jt(jb((PlayerGameNotificationHud__uget_lastString(this) != l_string))) )); then
             (( PlayerGameNotificationHud__uset_lastString(this, l_string) ))
             (( jm_putF_3__hSOS__xString_0_String(PlayerGameNotificationHud__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), PlayerGameNotificationHud__uget_PERMANENT_GAME_NOTIFICATION(this)), l_string)), this, jgetf_ADD(PlayerGameNotificationHud__uget_commonStrings(this))) ))
@@ -219,6 +219,8 @@ PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean() 
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor) ))
         if (( (jexc != 0) )); then
@@ -231,29 +233,37 @@ functions -M PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicCol
 PlayerGameNotificationHud__m_processTick_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_gameAdState=0
-    if (( jt(jm_isTime_1__hL(PlayerGameNotificationHud__uget_timeDelayHelper(this), jgetf_startTime(PlayerGameNotificationHud__uget_gameTickTimeDelayHelper(this)))) )); then
+    if (( (jt(jm_isTime_1__hL(PlayerGameNotificationHud__uget_timeDelayHelper(this), jgetf_startTime(PlayerGameNotificationHud__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
         (( l_gameAdState = jm_getCurrentInstance_0(GameAdStateFactory__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isShowingAtLocation_1__hI(l_gameAdState, jm_getLocation_0(this))) )); then
+        if (( (jt(jm_isShowingAtLocation_1__hI(l_gameAdState, jm_getLocation_0(this))) && (jexc == 0)) )); then
             (( PlayerGameNotificationHud__uset_offsetY(this, ((-54))) ))
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( PlayerGameNotificationHud__uset_offsetY(this, 0) ))
         fi
-        if (( jt(jb((jm_getSize_0(PlayerGameNotificationHud__uget_gameNotification(this)) > 0))) )); then
+        if (( (jt(jb((jm_getSize_0(PlayerGameNotificationHud__uget_gameNotification(this)) > 0))) && (jexc == 0)) )); then
             (( jm_setAndRemove_0(this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-        elif (( jt(jb((jm_getSize_0(PlayerGameNotificationHud__uget_permanentGameNotification(this)) > 0))) )); then
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
+        elif (( (jt(jb((jm_getSize_0(PlayerGameNotificationHud__uget_permanentGameNotification(this)) > 0))) && (jexc == 0)) )); then
             (( jm_setNextUnremoveable_0(this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( PlayerGameNotificationHud__uset_string(this, PlayerGameNotificationHud__uget_EMPTY_STRING(this)) ))
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -295,6 +305,9 @@ PlayerGameNotificationHud__m_setAndRemoveProcess_0() {
         (( l_iTime = 500 ))
     fi
     (( jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this), l_iTime) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jm_setBasicColorP_1__hO__xBasicColor(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

@@ -65,11 +65,13 @@ ConcurrentImageLoadingProcessor__new_1() {
 functions -M ConcurrentImageLoadingProcessor__new_1 1 1
 ConcurrentImageLoadingProcessor__m_runTask_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jnot(jm_isRunning_0(ConcurrentImageLoadingProcessor__uget_runnable(this)))) )); then
+    if (( (jt(jnot(jm_isRunning_0(ConcurrentImageLoadingProcessor__uget_runnable(this)))) && (jexc == 0)) )); then
         (( jm_runTask_1__hO(ImageThreadPool__s_getInstance_0(), ConcurrentImageLoadingProcessor__uget_runnable(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -150,11 +152,13 @@ ImageCacheRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jgetf_inProgress(l_progressCanvas))) )); then
+        if (( (jt(jnot(jgetf_inProgress(l_progressCanvas))) && (jexc == 0)) )); then
             (( jm_endFromInitialLazyLoadingComplete_0(l_progressCanvas) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done

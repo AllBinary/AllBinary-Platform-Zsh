@@ -141,11 +141,16 @@ GroupFactory__m_init_2__pIA__xshort_StringA() {
     (( l_name = 0 ))
     while (( jt(jb((l_size < l_groups))) )); do
         (( l_name = jgetf_EMPTY_STRING(l_stringUtil) ))
-        if (( jt(jb((l_size < jr_alen(l_nameArray)))) )); then
+        if (( (jexc != 0) )); then
+            break
+        fi
+        if (( (jt(jb((l_size < jr_alen(l_nameArray)))) && (jexc == 0)) )); then
             (( l_name = jr_aget(l_nameArray, l_size) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then

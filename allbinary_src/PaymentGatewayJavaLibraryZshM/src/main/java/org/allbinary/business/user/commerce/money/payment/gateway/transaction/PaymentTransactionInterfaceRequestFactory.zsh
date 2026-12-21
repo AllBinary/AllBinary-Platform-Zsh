@@ -82,7 +82,7 @@ PaymentTransactionInterfaceRequestFactory__new_0() {
 functions -M PaymentTransactionInterfaceRequestFactory__new_0 0 0
 PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX}
-    local -i l_transformInfoInterface=0 l_httpTransformInfoInterface=0 l_pageContext=0 l_httpServletRequest=0 l_command=0 l_propertiesHashMap=0 l_weblisketSession=0 l_storeFrontInterface=0 l_order=0 l_orderId=0 l_orderHistoryEntityInterface=0 l_orderReview=0 l_orderPaymentInfo=0 l_paymentTransactionInterface=0 l_e=0
+    local -i l_transformInfoInterface=0 l_httpTransformInfoInterface=0 l_pageContext=0 l_httpServletRequest=0 l_command=0 jret_N77105=0 l_propertiesHashMap=0 l_weblisketSession=0 l_storeFrontInterface=0 l_order=0 l_orderId=0 l_orderHistoryEntityInterface=0 l_orderReview=0 l_orderPaymentInfo=0 l_paymentTransactionInterface=0 l_e=0
     (( l_transformInfoInterface = p_transformInfoInterface ))
     while true; do
         (( l_httpTransformInfoInterface = l_transformInfoInterface ))
@@ -98,8 +98,14 @@ PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoIn
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((l_command != 0))) && jt(jb((jm_compareTo_1__hS(l_command, GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0)))))) )); then
-            (( jm_generateFromTestData_1__hO__xTransformInfoInterface(this, l_transformInfoInterface) )); return
+        if (( (jt(jb((jt(jb((l_command != 0))) && jt(jb((jm_compareTo_1__hS(l_command, GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0)))))) && (jexc == 0)) )); then
+            (( jret_N77105 = jm_generateFromTestData_1__hO__xTransformInfoInterface(this, l_transformInfoInterface) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N77105 )); return
+        elif (( (jexc != 0) )); then
+            break
         else
             (( l_propertiesHashMap = jm_getPropertiesHashMap_0(l_httpTransformInfoInterface) ))
             if (( (jexc != 0) )); then
@@ -145,11 +151,13 @@ PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoIn
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(PaymentTransactionInterfaceRequestFactory__uget_logUtil(this), jm_getId_0(l_orderReview), this, jr_str(jr_lit(jls_5d86e59822e0e371))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( l_paymentTransactionInterface = jm_getInstance_1__hO__xOrderHistory(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview) ))
             if (( (jexc != 0) )); then
@@ -162,11 +170,13 @@ PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoIn
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(PaymentTransactionInterfaceRequestFactory__uget_logUtil(this), jgetf_EXCEPTION(PaymentTransactionInterfaceRequestFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_5d86e59822e0e371)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then
@@ -209,11 +219,13 @@ PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransf
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_gatewayName)) )); then
-            (( l_gatewayName = jm_getParameter_1__hS(l_httpServletRequest, jm_toString_0(PaymentGatewayData__sget_NAME())) ))
+        if (( (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_gatewayName)) && (jexc == 0)) )); then
+            (( l_gatewayName = jr_keep(jm_getParameter_1__hS(l_httpServletRequest, jm_toString_0(PaymentGatewayData__sget_NAME())), l_gatewayName) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_transactionType = jm_getParameter_1__hS(l_httpServletRequest, PaymentData__sget_TRANSACTIONTYPE()) ))
         if (( (jexc != 0) )); then
@@ -255,8 +267,8 @@ PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransf
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((l_orderId == 0))) || jt(jb((jm_compareTo_1__hS(l_orderId, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0)))))) )); then
-            (( l_orderId = jm_getNext_0(OrderIdGenerator__new_0()) ))
+        if (( (jt(jb((jt(jb((l_orderId == 0))) || jt(jb((jm_compareTo_1__hS(l_orderId, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0)))))) && (jexc == 0)) )); then
+            (( l_orderId = jr_keep(jm_getNext_0(OrderIdGenerator__new_0()), l_orderId) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -384,6 +396,8 @@ PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransf
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_setId_1__hS(l_orderReview, l_orderId) ))
             if (( (jexc != 0) )); then
@@ -404,11 +418,13 @@ PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransf
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(PaymentTransactionInterfaceRequestFactory__uget_logUtil(this), jgetf_EXCEPTION(PaymentTransactionInterfaceRequestFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b48bd2d45feaed72)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

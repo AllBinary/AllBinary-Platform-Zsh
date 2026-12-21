@@ -83,11 +83,13 @@ PlayerQueue__m_add_1__pO__xSound() {
     local -i l_sound=0 l_e=0
     (( l_sound = p_sound ))
     while true; do
-        if (( jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound))) )); then
+        if (( (jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound))) && (jexc == 0)) )); then
             (( jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -114,8 +116,8 @@ PlayerQueue__m_process_0() {
     fi
     while true; do
         (( l_played = 0 ))
-        if (( jt(jb((jm_size_0(PlayerQueue__uget_list(this)) > 0))) )); then
-            (( l_sound = jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0) ))
+        if (( (jt(jb((jm_size_0(PlayerQueue__uget_list(this)) > 0))) && (jexc == 0)) )); then
+            (( l_sound = jr_keep(jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0), l_sound) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -125,7 +127,7 @@ PlayerQueue__m_process_0() {
                     break
                 fi
             fi
-            while (( jt(jb((jm_size_0(PlayerQueue__uget_list(this)) > PlayerQueue__uget_max(this)))) )); do
+            while (( (jt(jb((jm_size_0(PlayerQueue__uget_list(this)) > PlayerQueue__uget_max(this)))) && (jexc == 0)) )); do
                 (( jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0) ))
                 if (( (jexc != 0) )); then
                     break
@@ -135,6 +137,8 @@ PlayerQueue__m_process_0() {
                 break
             fi
             (( l_played = 1 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_played )); return
         break

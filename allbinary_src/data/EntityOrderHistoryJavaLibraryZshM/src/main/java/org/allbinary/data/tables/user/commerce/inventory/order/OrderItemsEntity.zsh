@@ -103,6 +103,9 @@ OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface() {
             break
         fi
         (( l_itemsSize = jr_alen(l_itemsArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_i = 0 ))
         (( jfirst_N79556 = 1 ))
         while true; do
@@ -121,7 +124,7 @@ OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_vector = BasicArrayListD__new_0() ))
+            (( l_vector = jr_keep(BasicArrayListD__new_0(), l_vector) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -193,7 +196,7 @@ OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hU(l_vector, jm_getType_0(l_itemInterface)) ))
+            (( jm_add_1__hS(l_vector, jm_getType_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -305,22 +308,26 @@ OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_putF_3__hSOU__xString_0_0(OrderItemsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c60624e2f2627e77)), jr_strOfLong(jm_size_0(l_items))), this, OrderItemsEntity__uget_INSERT(this)) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_0_String(OrderItemsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c60624e2f2627e77)), jr_strOfLong(jm_size_0(l_items))), this, OrderItemsEntity__uget_INSERT(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOUU__xString_0_0_0(OrderItemsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3c5a15524b0c048b)), jm_toString_0(l_vector)), this, OrderItemsEntity__uget_INSERT(this), l_e) ))
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSU__xString_0_String_0(OrderItemsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3c5a15524b0c048b)), jm_toString_0(l_vector)), this, OrderItemsEntity__uget_INSERT(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -365,11 +372,13 @@ OrderItemsEntity__m_setStatus_3__pSSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(OrderItemsEntity__uget_logUtil(this), jgetf_FAILURE(OrderItemsEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b8dea85dbbee0f66)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -405,8 +414,10 @@ OrderItemsEntity__m_isEverythingShipped_1__pS() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_compareTo_1__hS(l_status, OrderHistoryData__sget_SHIPPED()) != 0))) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(l_status, OrderHistoryData__sget_SHIPPED()) != 0))) && (jexc == 0)) )); then
                 (( 0 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -418,11 +429,13 @@ OrderItemsEntity__m_isEverythingShipped_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(OrderItemsEntity__uget_logUtil(this), jgetf_FAILURE(OrderItemsEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_051936dc2793d0aa)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -457,7 +470,7 @@ OrderItemsEntity__m_getBasketReview_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((l_items != 0))) && jt(jb((jm_size_0(l_items) > 0)))))) )); then
+        if (( (jt(jb((jt(jb((l_items != 0))) && jt(jb((jm_size_0(l_items) > 0)))))) && (jexc == 0)) )); then
             (( l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 break
@@ -467,6 +480,9 @@ OrderItemsEntity__m_getBasketReview_1__pS() {
                 break
             fi
             (( l_itemsSize = jr_alen(l_itemsArray) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( l_i = 0 ))
             (( jfirst_N83267 = 1 ))
             while true; do
@@ -526,6 +542,8 @@ OrderItemsEntity__m_getBasketReview_1__pS() {
                 break
             fi
             (( l_basketReview )); return
+        elif (( (jexc != 0) )); then
+            break
         else
             (( 0 )); return
         fi
@@ -534,11 +552,13 @@ OrderItemsEntity__m_getBasketReview_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(OrderItemsEntity__uget_logUtil(this), jgetf_FAILURE(OrderItemsEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_2fa2b4cdc501204e)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -699,7 +719,7 @@ OrderItemsEntity__m_createTableStatement_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jgetf_CATEGORY(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS(l_stringBuffer, jgetf_CATEGORY(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -707,7 +727,7 @@ OrderItemsEntity__m_createTableStatement_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, jgetf_TYPE(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS(l_stringBuffer, jgetf_TYPE(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -787,7 +807,7 @@ OrderItemsEntity__m_createTableStatement_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hU(l_stringBuffer, OrderHistoryData__sget_TAX()) ))
+    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_TAX()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -933,7 +953,7 @@ OrderItemsEntity__m_createTableStatement_0() {
 functions -M OrderItemsEntity__m_createTableStatement_0 1 1
 OrderItemsEntity__m_createTable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this)) )); return
+    (( AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this)) )); return
     (( 0 )); return
 }
 functions -M OrderItemsEntity__m_createTable_0 1 1

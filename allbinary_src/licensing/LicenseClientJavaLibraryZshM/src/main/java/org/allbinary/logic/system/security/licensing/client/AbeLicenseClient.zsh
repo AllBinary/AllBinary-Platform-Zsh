@@ -95,11 +95,15 @@ AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getLicenseId_0(l_abeClientInformation))) && jt(jnot(jm_isSameId_1__hS(l_abeClientInformation, l_licenseId)))))) )); then
+        if (( (jt(jb((jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getLicenseId_0(l_abeClientInformation))) && jt(jnot(jm_isSameId_1__hS(l_abeClientInformation, l_licenseId)))))) && (jexc == 0)) )); then
             (( l_isNewLicenseId = 1 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jb((jm_size_0(l_servers) >= AbeLicenseClient__uget_MINSERVERS(this)))) && jt(jm_isLargerOrDifferentServerList_1__hO__xBasicArrayList(l_abeClientInformation, l_servers))))) )); then
+        if (( (jt(jb((jt(jb((jm_size_0(l_servers) >= AbeLicenseClient__uget_MINSERVERS(this)))) && jt(jm_isLargerOrDifferentServerList_1__hO__xBasicArrayList(l_abeClientInformation, l_servers))))) && (jexc == 0)) )); then
             (( l_isBetterServerList = 1 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
         if (( jt(jb((jt(l_isBetterServerList) || jt(l_isNewLicenseId)))) )); then
             (( l_initInfo = jm_read_0(LicenseInitInfoUtil__s_getInstance_0()) ))

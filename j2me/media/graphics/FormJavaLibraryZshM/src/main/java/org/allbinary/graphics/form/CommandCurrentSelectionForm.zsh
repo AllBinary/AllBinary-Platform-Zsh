@@ -102,7 +102,7 @@ CommandCurrentSelectionForm__m_initAnimations_0() {
     (( jfirst_N75437 = 1 ))
     while true; do
         (( jfirst_N75437 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jr_aset(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index, l_nullAnimation) ))
@@ -117,7 +117,7 @@ CommandCurrentSelectionForm__m_initAnimations_0() {
     (( jfirst_N75551 = 1 ))
     while true; do
         (( jfirst_N75551 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index, l_nullAnimation) ))
@@ -139,7 +139,7 @@ CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA() {
     (( jfirst_N75690 = 1 ))
     while true; do
         (( jfirst_N75690 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_addAt_2__hIO__xint_0(this, l_index, jr_aget(l_items, l_index)) ))
@@ -163,7 +163,13 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem() {
         (( 0 )); return
     fi
     (( l_buttonColor = jgetf_TRANSPARENT_GREY(l_basicColorFactory) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_selectedButtonColor = jgetf_TRANSPARENT_RED(l_basicColorFactory) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_width = jm_getMinimumWidth_0(l_item) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -176,11 +182,13 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem() {
     (( l_offset = ji((0 - (ji((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder))))) ))
     (( l_rectWidth = ji((ji((l_width + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder)) ))
     (( l_rectHeight = ji((ji((l_height + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder)) ))
-    if (( jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) )); then
+    if (( (jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) && (jexc == 0)) )); then
         (( jr_aset(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index, RectangleAdjustedAnimation__new_5(l_rectWidth, l_rectHeight, l_offset, l_offset, l_selectedButtonColor)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jr_aset(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index, RectangleFilledAdjustedAnimation__new_5(l_rectWidth, l_rectHeight, l_offset, l_offset, l_selectedButtonColor)) ))
         if (( (jexc != 0) )); then
@@ -188,11 +196,13 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem() {
         fi
     fi
     (( l_adjustedBorder = 4 ))
-    if (( jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) )); then
+    if (( (jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) && (jexc == 0)) )); then
         (( jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index, RectangleAdjustedAnimation__new_5(l_rectWidth, l_rectHeight, l_offset, l_offset, l_buttonColor)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index, RectangleFilledAdjustedAnimation__new_5(l_rectWidth, l_rectHeight, l_offset, l_offset, l_buttonColor)) ))
         if (( (jexc != 0) )); then
@@ -211,7 +221,7 @@ CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA() {
     (( jfirst_N76875 = 1 ))
     while true; do
         (( jfirst_N76875 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics) ))
@@ -239,7 +249,13 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem() {
         (( 0 )); return
     fi
     (( l_buttonColor = jgetf_TRANSPARENT_GREY(l_basicColorFactory) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_selectedButtonColor = jgetf_TRANSPARENT_RED(l_basicColorFactory) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_width = jm_getMinimumWidth_0(l_item) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -252,7 +268,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem() {
     (( l_offset = ji((0 - (ji((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder))))) ))
     (( l_rectWidth = ji((ji((l_width + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder)) ))
     (( l_rectHeight = ji((ji((l_height + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder)) ))
-    if (( jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) )); then
+    if (( (jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) && (jexc == 0)) )); then
         (( l_rectangleAdjustedAnimation = jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -277,6 +293,8 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_rectangleAdjustedAnimation = jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index) ))
         if (( (jexc != 0) )); then
@@ -304,7 +322,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem() {
         fi
     fi
     (( l_adjustedBorder = 4 ))
-    if (( jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) )); then
+    if (( (jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) && (jexc == 0)) )); then
         (( l_rectangleAdjustedAnimation = jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -329,6 +347,8 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_rectangleAdjustedAnimation = jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index) ))
         if (( (jexc != 0) )); then

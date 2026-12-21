@@ -87,11 +87,13 @@ CaptionAnimationHelper__m_isShowing_0() {
 functions -M CaptionAnimationHelper__m_isShowing_0 1 1
 CaptionAnimationHelper__m_tick_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jm_isTime_1__hL(CaptionAnimationHelper__uget_timeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isTime_1__hL(CaptionAnimationHelper__uget_timeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( CaptionAnimationHelper__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

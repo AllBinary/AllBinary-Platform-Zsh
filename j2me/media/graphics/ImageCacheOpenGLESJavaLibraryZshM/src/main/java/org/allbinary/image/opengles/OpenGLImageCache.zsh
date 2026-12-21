@@ -86,17 +86,17 @@ OpenGLImageCache__m_addListener_1__pO__xAny() {
 functions -M OpenGLImageCache__m_addListener_1__pO__xAny 2 2
 OpenGLImageCache__m_update_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_index=0 jfirst_N77576=0 l_openGLESImage=0
+    local -i l_gl=0 l_index=0 jfirst_N77617=0 l_openGLESImage=0
     (( l_gl = p_gl ))
     (( OpenGLImageCache__uset_gl(this, l_gl) ))
     (( l_index = ji((jm_size_0(OpenGLImageCache__uget_list(this)) - 1)) ))
-    (( jfirst_N77576 = 1 ))
+    (( jfirst_N77617 = 1 ))
     while true; do
-        if (( (!jfirst_N77576) )); then
+        if (( (!jfirst_N77617) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N77576 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        (( jfirst_N77617 = 0 ))
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_openGLESImage = (jr_aget(jgetf_objectArray(OpenGLImageCache__uget_list(this)), l_index)) ))
@@ -183,11 +183,13 @@ OpenGLImageCache__m_init_1__pO__xImage() {
     local -i l_image=0 l_e=0
     (( l_image = p_image ))
     while true; do
-        if (( jt(jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)) )); then
+        if (( (jt(jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)) && (jexc == 0)) )); then
             (( jthrow(RuntimeException__new_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image) ))
         if (( (jexc != 0) )); then

@@ -119,11 +119,13 @@ InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_Strin
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_categoryName))) && jt(jm_startsWith_1__hS(l_categoryName, l_category))))) )); then
+        if (( (jt(jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_categoryName))) && jt(jm_startsWith_1__hS(l_categoryName, l_category))))) && (jexc == 0)) )); then
             (( jm_add_1__hU(l_keywords, jm_get_1__hS(l_hashMap, l_column)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

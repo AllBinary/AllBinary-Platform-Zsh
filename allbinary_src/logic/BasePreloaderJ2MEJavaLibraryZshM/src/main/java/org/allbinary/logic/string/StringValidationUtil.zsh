@@ -84,8 +84,10 @@ StringValidationUtil__m_containsSpaces_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    if (( jt(jb((String__m_indexOfChar_1(l_value, 32) >= 0))) )); then
+    if (( (jt(jb((String__m_indexOfChar_1(l_value, 32) >= 0))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return
@@ -103,15 +105,17 @@ StringValidationUtil__m_isNumber_1__pS() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N66526 = 0 ))
-        if (( (!jt(jb((l_index < jm_length_0(l_value))))) )); then
+        if (( ((!jt(jb((l_index < jm_length_0(l_value))))) || (jexc != 0)) )); then
             break
         fi
         (( l_digit = jm_charAt_1__hI(l_value, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jnot(jm_isNumberFromChar_1__hC(this, l_digit))) && jt(jb((l_digit != 46)))))) )); then
+        if (( (jt(jb((jt(jnot(jm_isNumberFromChar_1__hC(this, l_digit))) && jt(jb((l_digit != 46)))))) && (jexc == 0)) )); then
             (( 0 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
         if (( jt(jb((l_digit == 46))) )); then
             (( l_numberOfDecimalPoints = ji((l_numberOfDecimalPoints + 1)) ))
@@ -144,7 +148,9 @@ StringValidationUtil__m_isValidRequired_3__pSII() {
     (( l_value = p_value ))
     (( l_min = p_min ))
     (( l_max = p_max ))
-    if (( jt(jb((jt(jb((jm_length_0(l_value) < l_min))) || jt(jb((jm_length_0(l_value) > l_max)))))) )); then
+    if (( (jt(jb((jt(jb((jm_length_0(l_value) < l_min))) || jt(jb((jm_length_0(l_value) > l_max)))))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return
@@ -157,10 +163,14 @@ StringValidationUtil__m_isValidRequiredNumber_3__pSII() {
     (( l_value = p_value ))
     (( l_min = p_min ))
     (( l_max = p_max ))
-    if (( jt(jb((jt(jb((jt(jm_isEmpty_1__hS(this, l_value)) || jt(jb((jm_length_0(l_value) < l_min)))))) || jt(jb((jm_length_0(l_value) > l_max)))))) )); then
+    if (( (jt(jb((jt(jb((jt(jm_isEmpty_1__hS(this, l_value)) || jt(jb((jm_length_0(l_value) < l_min)))))) || jt(jb((jm_length_0(l_value) > l_max)))))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isNumber_1__hS(this, l_value))) )); then
+    if (( (jt(jnot(jm_isNumber_1__hS(this, l_value))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return
@@ -173,10 +183,14 @@ StringValidationUtil__m_isValidNotRequired_3__pSII() {
     (( l_value = p_value ))
     (( l_min = p_min ))
     (( l_max = p_max ))
-    if (( jt(jb((jm_length_0(l_value) > 0))) )); then
-        if (( jt(jb((jt(jb((jm_length_0(l_value) < l_min))) || jt(jb((jm_length_0(l_value) > l_max)))))) )); then
+    if (( (jt(jb((jm_length_0(l_value) > 0))) && (jexc == 0)) )); then
+        if (( (jt(jb((jt(jb((jm_length_0(l_value) < l_min))) || jt(jb((jm_length_0(l_value) > l_max)))))) && (jexc == 0)) )); then
+            (( 0 )); return
+        elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 1 )); return
     (( 0 )); return
@@ -188,13 +202,19 @@ StringValidationUtil__m_isValidNotRequiredNumber_3__pSII() {
     (( l_value = p_value ))
     (( l_min = p_min ))
     (( l_max = p_max ))
-    if (( jt(jb((jm_length_0(l_value) > 0))) )); then
-        if (( jt(jb((jt(jb((jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) == 0))) || jt(jb((jm_length_0(l_value) < l_min)))))) || jt(jb((jm_length_0(l_value) > l_max)))))) )); then
+    if (( (jt(jb((jm_length_0(l_value) > 0))) && (jexc == 0)) )); then
+        if (( (jt(jb((jt(jb((jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) == 0))) || jt(jb((jm_length_0(l_value) < l_min)))))) || jt(jb((jm_length_0(l_value) > l_max)))))) && (jexc == 0)) )); then
+            (( 0 )); return
+        elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jnot(jm_isNumber_1__hS(this, l_value))) )); then
+        if (( (jt(jnot(jm_isNumber_1__hS(this, l_value))) && (jexc == 0)) )); then
+            (( 0 )); return
+        elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 1 )); return
     (( 0 )); return
@@ -204,7 +224,9 @@ StringValidationUtil__m_isEmpty_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX}
     local -i l_string=0
     (( l_string = p_string ))
-    if (( jt(jb((jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) != 0))) && jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_EMPTY_STRING(StringValidationUtil__uget_stringUtil(this))) != 0)))))) )); then
+    if (( (jt(jb((jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) != 0))) && jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_EMPTY_STRING(StringValidationUtil__uget_stringUtil(this))) != 0)))))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     else
         (( 1 )); return

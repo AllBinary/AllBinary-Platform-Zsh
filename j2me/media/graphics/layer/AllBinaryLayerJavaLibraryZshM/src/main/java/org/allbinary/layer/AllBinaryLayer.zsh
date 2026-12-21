@@ -218,6 +218,11 @@ AllBinaryLayer__m_paintThreed_1__pO__xGraphics() {
     (( 0 )); return
 }
 functions -M AllBinaryLayer__m_paintThreed_1__pO__xGraphics 2 2
+AllBinaryLayer__m_release_0() {
+    local -i this=${1/#$jMIN/$jMINX}
+    (( 0 )); return
+}
+functions -M AllBinaryLayer__m_release_0 1 1
 AllBinaryLayer__m_getX2_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( ji((jm_getXP_0(this) + jm_getWidth_0(this))) )); return
@@ -362,7 +367,7 @@ AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE())) ))
+    (( jm_append_1__hS(l_stringBuffer, AllBinaryLayer__sget_TYPE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

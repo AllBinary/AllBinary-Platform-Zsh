@@ -247,16 +247,20 @@ GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())))) )); then
+        if (( (jt(jb((l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())))) && (jexc == 0)) )); then
             (( jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev) ))
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())))) && (jexc == 0)) )); then
             (( jm_released_1__hO__xMotionGestureEvent(this, l_ev) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_add_1__hO__xMotionGestureInput(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput) ))
             if (( (jexc != 0) )); then

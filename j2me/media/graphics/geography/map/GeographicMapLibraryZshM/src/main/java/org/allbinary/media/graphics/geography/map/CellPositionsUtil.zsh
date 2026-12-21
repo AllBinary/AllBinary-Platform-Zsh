@@ -103,8 +103,10 @@ CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosi
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt((jb((jt(jb((l_columns > 1))) && jt(jb((l_lastColumn > jm_getColumns_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))))))) || jt((jb((jt(jb((l_rows > 1))) && jt(jb((l_lastRow > jm_getRows_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))))))))))) )); then
+    if (( (jt(jb((jt((jb((jt(jb((l_columns > 1))) && jt(jb((l_lastColumn > jm_getColumns_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))))))) || jt((jb((jt(jb((l_rows > 1))) && jt(jb((l_lastRow > jm_getRows_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))))))))))) && (jexc == 0)) )); then
         (( l_reusableList )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_rowIndex = 0 ))
     (( jfirst_N69417 = 1 ))
@@ -163,7 +165,7 @@ CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayLi
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N69957 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_layerGeographicMapCellPosition = jm_get_1__hI(l_occupyList, l_index) ))
@@ -181,18 +183,20 @@ CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayLi
                 (( l_index2 = ji((l_index2 - 1)) ))
             fi
             (( jfirst_N70113 = 0 ))
-            if (( (!jt(jb((l_index2 >= 0)))) )); then
+            if (( ((!jt(jb((l_index2 >= 0)))) || (jexc != 0)) )); then
                 break
             fi
             (( l_geographicMapCellPosition = jm_get_1__hI(l_surroundingGeographicMapCellPositionList, l_index2) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_occupyList, l_geographicMapCellPosition)))))) )); then
+            if (( (jt(jb((jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_occupyList, l_geographicMapCellPosition)))))) && (jexc == 0)) )); then
                 (( jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -244,7 +248,7 @@ CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_Geographic
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isOnTileLayer_2__hII(l_tiledLayer, l_column, l_row)) )); then
+        if (( (jt(jm_isOnTileLayer_2__hII(l_tiledLayer, l_column, l_row)) && (jexc == 0)) )); then
             (( l_geographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row) ))
             if (( (jexc != 0) )); then
                 break
@@ -253,6 +257,8 @@ CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_Geographic
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

@@ -86,7 +86,7 @@ WaypointPathRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( Thread__s_sleep_1__hU(jladd(15, (ji((WaypointPathRunnable__uget_priorityP(this) * 2))))) ))
+        (( Thread__s_sleep_1__hL(jladd(15, (ji((WaypointPathRunnable__uget_priorityP(this) * 2))))) ))
         if (( (jexc != 0) )); then
             break
         fi

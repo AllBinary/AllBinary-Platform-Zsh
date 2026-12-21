@@ -100,11 +100,13 @@ WindowsHardware__init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_size_0(WindowsHardware__uget_componentInterfaceVector(this)) < WindowsHardware__uget_MINHARDWARE(this)))) )); then
+        if (( (jt(jb((jm_size_0(WindowsHardware__uget_componentInterfaceVector(this)) < WindowsHardware__uget_MINHARDWARE(this)))) && (jexc == 0)) )); then
             (( jthrow(Exception__new_1(jr_str(jr_lit(jls_452f731c7edf000f)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -137,20 +139,34 @@ WindowsHardware__m_getComponentType_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_component=${2/#$jMIN/$jMINX}
     local -i l_component=0
     (( l_component = p_component ))
-    if (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(WindowsHardware__uget_componentFactory(this)))) >= 0))) )); then
+    if (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(WindowsHardware__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_ETHERNET(WindowsHardware__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(WindowsHardware__uget_componentFactory(this)))) >= 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(WindowsHardware__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_BRIDGE(WindowsHardware__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_IDE(WindowsHardware__uget_componentFactory(this)))) >= 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_IDE(WindowsHardware__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_IDE(WindowsHardware__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(WindowsHardware__uget_componentFactory(this)))) >= 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(WindowsHardware__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_MULTIMEDIA(WindowsHardware__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_SCSI(WindowsHardware__uget_componentFactory(this)))) >= 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_SCSI(WindowsHardware__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_SCSI(WindowsHardware__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_USB(WindowsHardware__uget_componentFactory(this)))) >= 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_USB(WindowsHardware__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_USB(WindowsHardware__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_VGA(WindowsHardware__uget_componentFactory(this)))) >= 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_VGA(WindowsHardware__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_VGA(WindowsHardware__uget_componentFactory(this))) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

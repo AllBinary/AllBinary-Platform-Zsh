@@ -106,11 +106,13 @@ HighScoresCanvas__init_6() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jr_alen(jm_getHighScoresArray_0(HighScoresCanvas__uget_highScoresHelper(this))) == jr_alen(jgetf_NO_HIGH_SCORES(NoHighScoresFactory__s_getInstance_0()))))) )); then
+    if (( (jt(jb((jr_alen(jm_getHighScoresArray_0(HighScoresCanvas__uget_highScoresHelper(this))) == jr_alen(jgetf_NO_HIGH_SCORES(NoHighScoresFactory__s_getInstance_0()))))) && (jexc == 0)) )); then
         (( jm_setPaintable_1__hO(this, HighScoresCanvas__uget_waitPaintable(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSOS__xString_0_String(HighScoresCanvas__uget_logUtil(this), jr_str(jr_lit(jls_c13fa19118762082)), this, jgetf_CONSTRUCTOR(HighScoresCanvas__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
@@ -301,7 +303,7 @@ HighScoresCanvas__m_updateCommand_1__pO__xCommand() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isHighScoreCommand_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command)) )); then
+    if (( (jt(jm_isHighScoreCommand_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command)) && (jexc == 0)) )); then
         (( l_index = jm_getIndex_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -311,14 +313,18 @@ HighScoresCanvas__m_updateCommand_1__pO__xCommand() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((l_nextIndex >= jr_alen(l_highScoresArray)))) )); then
+        if (( (jt(jb((l_nextIndex >= jr_alen(l_highScoresArray)))) && (jexc == 0)) )); then
             (( l_nextIndex = 0 ))
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
-        if (( jt(jb((jr_alen(l_highScoresArray) > 0))) )); then
+        if (( (jt(jb((jr_alen(l_highScoresArray) > 0))) && (jexc == 0)) )); then
             (( jm_setHighScores_1__hO(jm_getHighScoresPaintable_0(this), jr_aget(l_highScoresArray, l_index)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jm_setHighScores_1__hU(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
@@ -339,6 +345,8 @@ HighScoresCanvas__m_updateCommand_1__pO__xCommand() {
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( HighScoresCanvas__uset_currentCommand(this, l_command) ))
     (( jm_close_0(this) ))

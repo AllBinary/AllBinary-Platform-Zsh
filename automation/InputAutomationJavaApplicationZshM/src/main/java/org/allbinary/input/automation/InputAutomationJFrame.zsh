@@ -654,7 +654,7 @@ InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    if (( jt(jm_isSelected_0(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this))) )); then
+    if (( (jt(jm_isSelected_0(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(InputAutomationJFrame__uget_logUtil(this), jr_str(jr_lit(jls_1c00679f284a0e68)), this, jr_str(jr_lit(jls_14e2dfbeb4b9bbb8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -665,6 +665,8 @@ InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent() {
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

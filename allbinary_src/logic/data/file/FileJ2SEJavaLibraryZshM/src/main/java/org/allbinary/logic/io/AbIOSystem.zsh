@@ -85,8 +85,10 @@ AbIOSystem__m_isType_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_type=${2/#$jMIN/$jMINX}
     local -i l_type=0
     (( l_type = p_type ))
-    if (( jt(jb((jm_compareTo_1__hS(AbIOSystem__uget_type(this), l_type) == 0))) )); then
+    if (( (jt(jb((jm_compareTo_1__hS(AbIOSystem__uget_type(this), l_type) == 0))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

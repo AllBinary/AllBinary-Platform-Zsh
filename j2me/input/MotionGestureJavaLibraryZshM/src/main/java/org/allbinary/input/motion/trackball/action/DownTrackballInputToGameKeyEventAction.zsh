@@ -46,11 +46,13 @@ DownTrackballInputToGameKeyEventAction__initFields() {
 functions -M DownTrackballInputToGameKeyEventAction__initFields 1 1
 DownTrackballInputToGameKeyEventAction__s_getInstance_0() {
     (( DownTrackballInputToGameKeyEventAction__clinit() ))
-    if (( jt(jb((DownTrackballInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((DownTrackballInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( DownTrackballInputToGameKeyEventAction__sset_instance(DownTrackballInputToGameKeyEventAction__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( DownTrackballInputToGameKeyEventAction__sget_instance() )); return
     (( 0 )); return

@@ -168,6 +168,9 @@ WeaponProperties__init_5() {
             (( 0 )); return
         fi
         (( l_value = (jldiv(l_unscaledDamage, l_scaledDissipation)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( jm_setRange_1__hI(this, jidiv(ji((jlmul(l_value, 9))), 10)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

@@ -395,11 +395,13 @@ GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input() {
                 (( 0 )); return
             fi
         fi
-    elif (( jt(jm_isDelete_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(this), l_input)) )); then
+    elif (( (jt(jm_isDelete_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(this), l_input)) && (jexc == 0)) )); then
         (( jm_deleteCurrentMapping_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setSelectedAction_1__hO__xGameKey(this, l_gameKey) ))
         if (( (jexc != 0) )); then
@@ -423,7 +425,7 @@ GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jnot(l_isInputAlreadyMapped)) && jt(jnot(jm_isSystemInput_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(this), l_input)))))) )); then
+    if (( (jt(jb((jt(jnot(l_isInputAlreadyMapped)) && jt(jnot(jm_isSystemInput_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(this), l_input)))))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -457,6 +459,8 @@ GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jr_str(jr_lit(jls_5b7b31883e6f189e)), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
@@ -478,7 +482,7 @@ GameInputMappingCanvas__m_deleteCurrentMapping_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(l_list) > 1))) )); then
+    if (( (jt(jb((jm_size_0(l_list) > 1))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -516,6 +520,8 @@ GameInputMappingCanvas__m_deleteCurrentMapping_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jr_str(jr_lit(jls_c8fedca64f5fac06)), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then

@@ -68,7 +68,9 @@ ValidationView__m_isValid_0() {
     if (( jt(jb((ValidationView__uget_streetAddresses(this) == 0))) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(ValidationView__uget_streetAddresses(this)) < 1))) )); then
+    if (( (jt(jb((jm_size_0(ValidationView__uget_streetAddresses(this)) < 1))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return

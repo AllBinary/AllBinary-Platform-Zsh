@@ -99,7 +99,7 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicAr
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) == 1))) )); then
+        if (( (jt(jb((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) == 1))) && (jexc == 0)) )); then
             (( l_completeMotionGestureInputEvent = jm_getCommandAction_0(l_association) ))
             if (( (jexc != 0) )); then
                 break
@@ -108,6 +108,8 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicAr
             if (( (jexc != 0) )); then
                 break
             fi
+            break
+        elif (( (jexc != 0) )); then
             break
         fi
     done

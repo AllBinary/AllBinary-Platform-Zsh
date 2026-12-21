@@ -80,9 +80,21 @@ BuildingInfoHudPaintable__init_0() {
         (( 0 )); return
     fi
     (( l_productivityHud = jgetf_NULL_NUMBER_STRING_HUD(l_numberStringHudFactory) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_efficiencyHud = jgetf_NULL_NUMBER_STRING_HUD(l_numberStringHudFactory) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_healthHud = jgetf_NULL_NUMBER_STRING_HUD(l_numberStringHudFactory) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_maxHealthHud = jgetf_NULL_NUMBER_STRING_HUD(l_numberStringHudFactory) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     while true; do
         (( l_basicHudFactory = BasicHudFactory__s_getInstance_0() ))
         if (( (jexc != 0) )); then
@@ -94,19 +106,19 @@ BuildingInfoHudPaintable__init_0() {
         fi
         (( l_textX = BuildingInfoHudPaintable__uget_textX(this) ))
         (( l_y = BuildingInfoHudPaintable__uget_y(this) ))
-        (( l_productivityHud = BuildingNumberHud__new_9(jr_str(jr_lit(jls_092a9c73ce01953c)), 999, l_basicHudFactory, l_basicColor, l_textX, l_y, 1, 0, 1) ))
+        (( l_productivityHud = jr_keep(BuildingNumberHud__new_9(jr_str(jr_lit(jls_092a9c73ce01953c)), 999, l_basicHudFactory, l_basicColor, l_textX, l_y, 1, 0, 1), l_productivityHud) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_efficiencyHud = BuildingNumberHud__new_9(jr_str(jr_lit(jls_8859515ed1ee505a)), 999, l_basicHudFactory, l_basicColor, l_textX, l_y, 2, 0, 0) ))
+        (( l_efficiencyHud = jr_keep(BuildingNumberHud__new_9(jr_str(jr_lit(jls_8859515ed1ee505a)), 999, l_basicHudFactory, l_basicColor, l_textX, l_y, 2, 0, 0), l_efficiencyHud) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_healthHud = BuildingNumberHud__new_9(BuildingInfoHudPaintable__uget_HEALTH(this), 99999, l_basicHudFactory, l_basicColor, l_textX, l_y, 3, 0, 1) ))
+        (( l_healthHud = jr_keep(BuildingNumberHud__new_9(BuildingInfoHudPaintable__uget_HEALTH(this), 99999, l_basicHudFactory, l_basicColor, l_textX, l_y, 3, 0, 1), l_healthHud) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_maxHealthHud = BuildingNumberHud__new_9(jr_str(jr_lit(jls_e13606961b3c43f8)), 99999, l_basicHudFactory, l_basicColor, l_textX, l_y, 3, ji((jm_length_0(BuildingInfoHudPaintable__uget_HEALTH(this)) + 1)), 0) ))
+        (( l_maxHealthHud = jr_keep(BuildingNumberHud__new_9(jr_str(jr_lit(jls_e13606961b3c43f8)), 99999, l_basicHudFactory, l_basicColor, l_textX, l_y, 3, ji((jm_length_0(BuildingInfoHudPaintable__uget_HEALTH(this)) + 1)), 0), l_maxHealthHud) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -157,7 +169,7 @@ BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), ji((BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_totalLength)))) ))
+    (( jm_setX_1__hI(BuildingInfoHudPaintable__uget_maxHealthHud(this), ji((BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_totalLength)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -223,7 +235,7 @@ BuildingInfoHudPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_paintXY_3__hOUU__xGraphics_0_0(jm_getAnimationInterface_0(this), l_graphics, BuildingInfoHudPaintable__uget_imageX(this), BuildingInfoHudPaintable__uget_y(this)) ))
+    (( jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimationInterface_0(this), l_graphics, BuildingInfoHudPaintable__uget_imageX(this), BuildingInfoHudPaintable__uget_y(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

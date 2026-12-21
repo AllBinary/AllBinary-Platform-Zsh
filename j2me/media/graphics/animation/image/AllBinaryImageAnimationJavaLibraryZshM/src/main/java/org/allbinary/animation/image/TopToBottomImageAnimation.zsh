@@ -47,11 +47,13 @@ TopToBottomImageAnimation__init_3() {
     fi
     (( TopToBottomImageAnimation__initFields(this) ))
     (( TopToBottomImageAnimation__uset_currentHeight(this, 0) ))
-    if (( jt(jb((jr_aget(jm_getSequence_0(this), 0) == ((-1))))) )); then
+    if (( (jt(jb((jr_aget(jm_getSequence_0(this), 0) == ((-1))))) && (jexc == 0)) )); then
         (( jm_setFrame_1__hI(this, ji((jm_getSize_0(this) - 1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -70,11 +72,13 @@ TopToBottomImageAnimation__new_3() {
 functions -M TopToBottomImageAnimation__new_3 3 3
 TopToBottomImageAnimation__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jr_aget(jm_getSequence_0(this), 0) == ((-1))))) )); then
+    if (( (jt(jb((jr_aget(jm_getSequence_0(this), 0) == ((-1))))) && (jexc == 0)) )); then
         (( ImageSegmentAnimation__m_previousFrame_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( ImageSegmentAnimation__m_nextFrame_0(this) ))
         if (( (jexc != 0) )); then
@@ -90,11 +94,13 @@ TopToBottomImageAnimation__m_nextFrame_0() {
 functions -M TopToBottomImageAnimation__m_nextFrame_0 1 1
 TopToBottomImageAnimation__m_previousFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jr_aget(jm_getSequence_0(this), 0) == ((-1))))) )); then
+    if (( (jt(jb((jr_aget(jm_getSequence_0(this), 0) == ((-1))))) && (jexc == 0)) )); then
         (( ImageSegmentAnimation__m_nextFrame_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( ImageSegmentAnimation__m_previousFrame_0(this) ))
         if (( (jexc != 0) )); then

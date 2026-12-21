@@ -117,19 +117,19 @@ OrderHistory__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setUserComments_1__hO__xString(this, jm_getUserComments_0(l_orderHistory)) ))
+    (( Order__m_setUserComments_1__hS(this, jm_getUserComments_0(l_orderHistory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setUserCancelComments_1__hO__xString(this, jm_getUserCancelComments_0(l_orderHistory)) ))
+    (( Order__m_setUserCancelComments_1__hS(this, jm_getUserCancelComments_0(l_orderHistory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setStoreComments_1__hO__xString(this, jm_getStoreComments_0(l_orderHistory)) ))
+    (( Order__m_setStoreComments_1__hS(this, jm_getStoreComments_0(l_orderHistory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setStoreCancelComments_1__hO__xString(this, jm_getStoreCancelComments_0(l_orderHistory)) ))
+    (( Order__m_setStoreCancelComments_1__hS(this, jm_getStoreCancelComments_0(l_orderHistory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -210,19 +210,19 @@ OrderHistory__init_b_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setUserComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCOMMENT())) ))
+    (( Order__m_setUserComments_1__hS(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCOMMENT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setUserCancelComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCANCELCOMMENT())) ))
+    (( Order__m_setUserCancelComments_1__hS(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_CUSTOMERCANCELCOMMENT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setStoreComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECOMMENT())) ))
+    (( Order__m_setStoreComments_1__hS(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECOMMENT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Order__m_setStoreCancelComments_1__hO__xString(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECANCELCOMMENT())) ))
+    (( Order__m_setStoreCancelComments_1__hS(this, jm_get_1__hS(l_orderHistoryHashMap, OrderData__sget_STORECANCELCOMMENT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -507,6 +507,9 @@ OrderHistory__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_keyArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_node = jm_createElement_1__hS(l_document, OrderHistoryData__sget_ORDERHISTORY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

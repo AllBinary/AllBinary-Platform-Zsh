@@ -76,7 +76,9 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2
     local -i l_imageCache=0 l_level=0
     (( l_imageCache = p_imageCache ))
     (( l_level = p_level ))
-    if (( jt(jm_isInitialized_0(this)) )); then
+    if (( (jt(jm_isInitialized_0(this)) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__hI(this, l_level) ))
@@ -94,8 +96,10 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_TOUCH(l_resourceLoadingLevelFactory))))) )); then
+    if (( (jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_TOUCH(l_resourceLoadingLevelFactory))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__hI(this, l_level) )); return
     fi
@@ -104,8 +108,10 @@ TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1
 functions -M TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI 2 2
 TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jnot(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) )); then
+    if (( (jt(jnot(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

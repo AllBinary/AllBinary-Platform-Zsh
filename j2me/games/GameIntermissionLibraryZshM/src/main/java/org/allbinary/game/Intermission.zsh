@@ -79,11 +79,13 @@ Intermission__m_setEnabled_1__pZ() {
     local -i l_enabled=0
     (( l_enabled = p_enabled ))
     (( Intermission__uset_enabled(this, l_enabled) ))
-    if (( jt(jm_isEnabled_0(this)) )); then
+    if (( (jt(jm_isEnabled_0(this)) && (jexc == 0)) )); then
         (( jm_setStartTimeTNT_0(jm_getTimeDelayHelper_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_notifyIntermission_1__hZ(Intermission__uget_intermissionEnableListener(this), l_enabled) ))
     if (( (jexc != 0) )); then

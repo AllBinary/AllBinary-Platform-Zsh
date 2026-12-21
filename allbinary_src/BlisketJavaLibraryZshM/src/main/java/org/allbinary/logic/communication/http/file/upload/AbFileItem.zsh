@@ -117,19 +117,25 @@ AbFileItem__m_getString_1__pS() {
 functions -M AbFileItem__m_getString_1__pS 2 2
 AbFileItem__m_getString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N72066=0 l_e=0
     while true; do
-        (( jm_getString_1__hA(FileItemUtil__s_getInstance_0(), AbFileItem__uget_byteArray(this)) )); return
+        (( jret_N72066 = jm_getString_1__hA(FileItemUtil__s_getInstance_0(), AbFileItem__uget_byteArray(this)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N72066 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(AbFileItem__uget_logUtil(this), jgetf_EXCEPTION(AbFileItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_370646b7eab26467)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return
     fi
@@ -186,7 +192,9 @@ AbFileItem__m_setFieldName_1__pS() {
 functions -M AbFileItem__m_setFieldName_1__pS 2 2
 AbFileItem__m_isFormField_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), AbFileItem__uget_fieldName(this))) )); then
+    if (( (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), AbFileItem__uget_fieldName(this))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     else
         (( 1 )); return

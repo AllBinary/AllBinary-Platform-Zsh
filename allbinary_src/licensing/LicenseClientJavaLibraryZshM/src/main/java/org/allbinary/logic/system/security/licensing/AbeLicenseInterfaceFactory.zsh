@@ -100,8 +100,10 @@ AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO__xAbeClientInformationInt
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0
     (( l_abeClientInformation = p_abeClientInformation ))
-    if (( jt(AbeLicenseInterfaceFactory__u_isTimeToGetKey_0(this)) )); then
+    if (( (jt(AbeLicenseInterfaceFactory__u_isTimeToGetKey_0(this)) && (jexc == 0)) )); then
         (( jm_get_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) )); return
     fi
@@ -178,10 +180,12 @@ AbeLicenseInterfaceFactory__m_isTimeToGetKey_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) == 0))) || jt(jb((AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) == AbeNoLicense__s_getInstance_0())))))) || jt(jnot(jm_hasKey_0(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this))))))) || jt(AbeLicenseInterfaceFactory__u_isCheck_0(this))))) || jt(jb((jlsub(l_currentTime, AbeLicenseInterfaceFactory__uget_checkPeriod(this)) > AbeLicenseInterfaceFactory__uget_time(this))))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) == 0))) || jt(jb((AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) == AbeNoLicense__s_getInstance_0())))))) || jt(jnot(jm_hasKey_0(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this))))))) || jt(AbeLicenseInterfaceFactory__u_isCheck_0(this))))) || jt(jb((jlsub(l_currentTime, AbeLicenseInterfaceFactory__uget_checkPeriod(this)) > AbeLicenseInterfaceFactory__uget_time(this))))))) && (jexc == 0)) )); then
         (( AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, 0) ))
         (( AbeLicenseInterfaceFactory__uset_time(this, l_currentTime) ))
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

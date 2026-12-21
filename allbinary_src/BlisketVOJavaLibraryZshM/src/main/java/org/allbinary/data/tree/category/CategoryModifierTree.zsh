@@ -52,11 +52,13 @@ CategoryModifierTree__init_1() {
         (( 0 )); return
     fi
     (( CategoryModifierTree__initFields(this) ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(CategoryModifierTree__uget_logUtil(this), jgetf_START(CategoryModifierTree__uget_commonStrings(this)), this, jr_str(jr_lit(jls_fed20979de5c77c3))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -79,13 +81,15 @@ CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface() {
     (( l_parentCategoryInterface = p_parentCategoryInterface ))
     (( l_newChildCategoryInterface = p_newChildCategoryInterface ))
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(CategoryModifierTree__uget_logUtil(this), jr_str(jr_lit(jls_5f9c770a7914a472)), this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface))) )); then
+        if (( (jt(jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface))) && (jexc == 0)) )); then
             (( jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_newChildCategoryInterface) ))
             if (( (jexc != 0) )); then
                 break
@@ -98,11 +102,13 @@ CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(CategoryModifierTree__uget_logUtil(this), jr_str(jr_lit(jls_f4263f3cc0755feb)), this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( jm_save_1__hO__xCategoryInterface(this, l_parentCategoryInterface) ))
             if (( (jexc != 0) )); then
@@ -112,6 +118,8 @@ CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jthrow(Exception__new_1(jr_str(jr_lit(jls_fd4dc599ea8a7e86)))) ))
             if (( (jexc != 0) )); then
@@ -123,11 +131,13 @@ CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(CategoryModifierTree__uget_logUtil(this), jgetf_FAILURE(CategoryModifierTree__uget_commonStrings(this)), this, jr_str(jr_lit(jls_78249a5fad75b893)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -142,7 +152,7 @@ CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface() {
     (( l_parentCategoryInterface = p_parentCategoryInterface ))
     (( l_existingChildCategoryInterface = p_existingChildCategoryInterface ))
     while true; do
-        if (( jt(jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface))) )); then
+        if (( (jt(jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface))) && (jexc == 0)) )); then
             (( jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_existingChildCategoryInterface) ))
             if (( (jexc != 0) )); then
                 break
@@ -167,6 +177,8 @@ CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jthrow(Exception__new_1(jr_str(jr_lit(jls_fd4dc599ea8a7e86)))) ))
             if (( (jexc != 0) )); then
@@ -178,11 +190,13 @@ CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(CategoryModifierTree__uget_logUtil(this), jgetf_FAILURE(CategoryModifierTree__uget_commonStrings(this)), this, jgetf_delete(CategoryModifierTree__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then

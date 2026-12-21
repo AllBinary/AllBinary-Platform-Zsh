@@ -84,6 +84,9 @@ UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterface
     (( l_flagResources = p_flagResources ))
     (( l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface ))
     (( l_name = jgetf_NAME(l_flagResources) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = jm_indexOf_1__hS(l_name, jgetf_SPACE(UnitItemArrayFactory__uget_commonSeps(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -134,20 +137,22 @@ UnitItemArrayFactory__m_getResources_0() {
 functions -M UnitItemArrayFactory__m_getResources_0 1 1
 UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources() {
     local -i this=${1/#$jMIN/$jMINX} p_basicGameResources=${2/#$jMIN/$jMINX}
-    local -i l_basicGameResources=0 l_index=0 jfirst_N78902=0
+    local -i l_basicGameResources=0 l_index=0 jfirst_N78949=0
     (( l_basicGameResources = p_basicGameResources ))
     (( l_index = ji((jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1)) ))
-    (( jfirst_N78902 = 1 ))
+    (( jfirst_N78949 = 1 ))
     while true; do
-        if (( (!jfirst_N78902) )); then
+        if (( (!jfirst_N78949) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N78902 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        (( jfirst_N78949 = 0 ))
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        if (( jt(jb((jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) == l_basicGameResources))) )); then
+        if (( (jt(jb((jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) == l_basicGameResources))) && (jexc == 0)) )); then
             (( l_index )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

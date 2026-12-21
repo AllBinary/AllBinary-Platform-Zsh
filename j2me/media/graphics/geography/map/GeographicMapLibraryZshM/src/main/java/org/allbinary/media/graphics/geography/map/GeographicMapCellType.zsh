@@ -83,11 +83,13 @@ GeographicMapCellType__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jt(jb((jr_aget(l_geographicMapCellTypeArray, l_type) == 0))) || jt(jb((l_reset == 1)))))) )); then
+        if (( (jt(jb((jt(jb((jr_aget(l_geographicMapCellTypeArray, l_type) == 0))) || jt(jb((l_reset == 1)))))) && (jexc == 0)) )); then
             (( jr_aset(l_geographicMapCellTypeArray, l_type, this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             if (( jt(jb((l_reset != ((-1))))) )); then
                 (( jthrow(RuntimeException__new_0()) ))

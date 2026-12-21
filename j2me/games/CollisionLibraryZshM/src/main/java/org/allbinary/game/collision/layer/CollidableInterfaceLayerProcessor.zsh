@@ -58,11 +58,13 @@ CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_A
     (( l_layerInterface = p_layerInterface ))
     (( l_index = p_index ))
     (( l_collidableInterfaceCompositeInterface = l_layerInterface ))
-    if (( jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface)) )); then
+    if (( (jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface)) && (jexc == 0)) )); then
         (( jm_process_3__hUOI__x0_CollidableInterfaceCompositeInterface_int(AllBinaryCollisionManager__s_getInstance_0(), jm_getLayerManager_0(this), l_collidableInterfaceCompositeInterface, l_index) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -71,8 +73,10 @@ CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
-    if (( jt(jm_implmentsCollidableInterface_0(l_layerInterface)) )); then
+    if (( (jt(jm_implmentsCollidableInterface_0(l_layerInterface)) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

@@ -245,11 +245,13 @@ GenericProfileActionsJPanel__m_setModel_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getSize_0(jm_getListModel_0(l_defaultListModelHelper)) > 0))) )); then
+    if (( (jt(jb((jm_getSize_0(jm_getListModel_0(l_defaultListModelHelper)) > 0))) && (jexc == 0)) )); then
         (( jm_setModel_1__hU(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this), jm_getListModel_0(l_defaultListModelHelper)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -414,7 +416,7 @@ GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO__xAction
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N75775 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_anyType))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_anyType))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_nextSelectedValueString = jr_aget(l_anyType, l_index) ))
@@ -455,15 +457,17 @@ GenericProfileActionsJPanel__m_selectFirstElement_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getSize_0(jm_getModel_0(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this))) > 0))) )); then
+    if (( (jt(jb((jm_getSize_0(jm_getModel_0(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this))) > 0))) && (jexc == 0)) )); then
         (( jm_setSelectedValue_2__hUZ__x0_boolean(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this), jm_getElementAt_1__hI(jm_getModel_0(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this)), 0), 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_updateProfileActionUI_1__hO__xString(this, jm_getElementAt_1__hI(jm_getModel_0(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this)), 0)) ))
+        (( jm_updateProfileActionUI_1__hS(this, jm_getElementAt_1__hI(jm_getModel_0(GenericProfileActionsJPanel__uget_genericProfileActionsJList(this)), 0)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_removeAll_0(GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel(this)) ))
         if (( (jexc != 0) )); then

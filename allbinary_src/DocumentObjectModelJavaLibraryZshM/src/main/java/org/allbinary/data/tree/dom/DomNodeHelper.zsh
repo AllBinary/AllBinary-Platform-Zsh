@@ -60,7 +60,7 @@ DomNodeHelper__s_getFirstChildElement_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((l_node != 0))) && jt(jb((jm_getNodeType_0(l_node) != Node__sget_ELEMENT_NODE())))))) )); then
+    if (( (jt(jb((jt(jb((l_node != 0))) && jt(jb((jm_getNodeType_0(l_node) != Node__sget_ELEMENT_NODE())))))) && (jexc == 0)) )); then
         (( l_nodeList = jm_getChildNodes_0(l_parentNode) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -72,20 +72,24 @@ DomNodeHelper__s_getFirstChildElement_1__pO() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N68371 = 0 ))
-            if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+            if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_node = jm_item_1__hI(l_nodeList, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_getNodeType_0(l_node) == 1))) )); then
+            if (( (jt(jb((jm_getNodeType_0(l_node) == 1))) && (jexc == 0)) )); then
+                break
+            elif (( (jexc != 0) )); then
                 break
             fi
         done
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_node )); return
     (( 0 )); return
@@ -142,20 +146,22 @@ DomNodeHelper__s_getTextNodesValue_1__pO() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N69045 = 0 ))
-        if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+        if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
         (( l_nodeTextNode = jm_item_1__hI(l_nodeList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getNodeType_0(l_nodeTextNode) == Node__sget_TEXT_NODE()))) )); then
+        if (( (jt(jb((jm_getNodeType_0(l_nodeTextNode) == Node__sget_TEXT_NODE()))) && (jexc == 0)) )); then
             if (( jt(jb((l_nodeTextNode != 0))) )); then
                 (( jm_append_1__hU(l_stringBuffer, jm_getNodeValue_0(l_nodeTextNode)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

@@ -94,6 +94,9 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
         (( l_nextPoints = 0 ))
         (( l_size2 = 0 ))
         (( l_size = jr_alen(l_points) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_pointsBasicArrayList = BasicArrayListS__new_1(l_size) ))
         if (( (jexc != 0) )); then
             break
@@ -108,12 +111,15 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
             if (( (!jt(jb((l_frame < l_size)))) )); then
                 break
             fi
-            (( l_nextPoints = jr_aget(l_points, l_frame) ))
+            (( l_nextPoints = jr_keep(jr_aget(l_points, l_frame), l_nextPoints) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_size2 = jr_alen(l_nextPoints) ))
-            (( l_pointBasicArrayList = BasicArrayListS__new_1(l_size2) ))
+            (( l_size2 = jr_keep(jr_alen(l_nextPoints), l_size2) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( l_pointBasicArrayList = jr_keep(BasicArrayListS__new_1(l_size2), l_pointBasicArrayList) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -127,7 +133,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
                 if (( (!jt(jb((l_index < l_size2)))) )); then
                     break
                 fi
-                (( jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1))) ))
+                (( jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hII(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -150,7 +156,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N69097 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_points))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_points))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width)) ))

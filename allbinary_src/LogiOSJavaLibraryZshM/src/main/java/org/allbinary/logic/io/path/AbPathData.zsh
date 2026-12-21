@@ -159,7 +159,7 @@ AbPathData__m_getNameFromPath_1__pS() {
         (( 0 )); return
     fi
     if (( jt(jb((l_endIndex < 0))) )); then
-        (( l_endIndex = jm_lastIndexOf_1__hU(l_path, jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0())) ))
+        (( l_endIndex = String__m_lastIndexOfChar_1(l_path, jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -167,12 +167,14 @@ AbPathData__m_getNameFromPath_1__pS() {
     if (( jt(jb((l_endIndex < 0))) )); then
         (( l_path )); return
     fi
-    if (( jt(jb((jm_length_0(l_path) == ji((l_endIndex + 1))))) )); then
+    if (( (jt(jb((jm_length_0(l_path) == ji((l_endIndex + 1))))) && (jexc == 0)) )); then
         (( l_categoryName = jm_substring_2__hII(l_path, 0, l_endIndex) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( jm_getNameFromPath_1__hS(this, l_categoryName) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_categoryName = jm_substring_1__hI(l_path, ji((l_endIndex + 1))) ))
         if (( (jexc != 0) )); then
@@ -192,7 +194,7 @@ AbPathData__m_removeNameFromPath_1__pS() {
         (( 0 )); return
     fi
     if (( jt(jb((l_endIndex < 0))) )); then
-        (( l_endIndex = jm_lastIndexOf_1__hU(l_path, jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0())) ))
+        (( l_endIndex = String__m_lastIndexOfChar_1(l_path, jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -200,8 +202,10 @@ AbPathData__m_removeNameFromPath_1__pS() {
     if (( jt(jb((l_endIndex < 0))) )); then
         (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return
     fi
-    if (( jt(jb((jm_length_0(l_path) == ji((l_endIndex + 1))))) )); then
+    if (( (jt(jb((jm_length_0(l_path) == ji((l_endIndex + 1))))) && (jexc == 0)) )); then
         (( jm_removeNameFromPath_1__hS(this, jm_substring_2__hII(l_path, 0, ji((l_endIndex - 1)))) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_pathWithoutName = jm_substring_2__hII(l_path, 0, l_endIndex) ))
         if (( (jexc != 0) )); then

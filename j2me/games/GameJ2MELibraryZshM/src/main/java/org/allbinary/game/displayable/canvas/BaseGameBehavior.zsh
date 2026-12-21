@@ -92,7 +92,7 @@ BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(OpenGLFeatureFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(OpenGLFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -101,6 +101,8 @@ BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -109,7 +111,7 @@ BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0 l_currentDisplayableFactory=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
-    if (( jt(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_AS_GAME_THREAD(OpenGLFeatureFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_AS_GAME_THREAD(OpenGLFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -122,6 +124,8 @@ BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

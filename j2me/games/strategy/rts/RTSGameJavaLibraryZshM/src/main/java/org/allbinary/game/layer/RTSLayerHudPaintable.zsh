@@ -97,10 +97,18 @@ RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( RTSLayerHudPaintable__uset_costY1(this, (ji((RTSLayerHudPaintable__uget_y(this) + (ji(((ji((jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this)) + 1))) * RTSLayerHudPaintable__uget_fontHeight(this)))))))) ))
-    if (( jt(jnot(AndroidUtil__s_isAndroid_0())) )); then
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( (jt(jnot(AndroidUtil__s_isAndroid_0())) && (jexc == 0)) )); then
         (( RTSLayerHudPaintable__uset_costY(this, RTSLayerHudPaintable__uget_costY1(this)) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( RTSLayerHudPaintable__uset_costY(this, (ji((RTSLayerHudPaintable__uget_y(this) + (ji(((ji((jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this)) + 2))) * RTSLayerHudPaintable__uget_fontHeight(this)))))))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     fi
     (( 0 )); return
 }
@@ -126,24 +134,27 @@ RTSLayerHudPaintable__m_updateSelectionInfo_0() {
 functions -M RTSLayerHudPaintable__m_updateSelectionInfo_0 1 1
 RTSLayerHudPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_size=0 l_index=0 jfirst_N77873=0
+    local -i l_graphics=0 l_size=0 l_index=0 jfirst_N77879=0
     (( l_graphics = p_graphics ))
     (( SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_size = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
-    (( jfirst_N77873 = 1 ))
+    (( jfirst_N77879 = 1 ))
     while true; do
-        if (( (!jfirst_N77873) )); then
+        if (( (!jfirst_N77879) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77873 = 0 ))
+        (( jfirst_N77879 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_drawString_4__hSUUI__xString_0_0_int(l_graphics, jr_aget(RTSLayerHudPaintable__uget_weaponProperties(this), l_index), RTSLayerHudPaintable__uget_textX(this), ji((RTSLayerHudPaintable__uget_y(this) + (ji(((ji((l_index + 1))) * RTSLayerHudPaintable__uget_fontHeight(this)))))), 0) ))
+        (( jm_drawString_4__hSIII(l_graphics, jr_aget(RTSLayerHudPaintable__uget_weaponProperties(this), l_index), RTSLayerHudPaintable__uget_textX(this), ji((RTSLayerHudPaintable__uget_y(this) + (ji(((ji((l_index + 1))) * RTSLayerHudPaintable__uget_fontHeight(this)))))), 0) ))
         if (( (jexc != 0) )); then
             break
         fi

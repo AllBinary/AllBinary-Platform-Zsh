@@ -80,6 +80,9 @@ BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_keyInfo = jr_newArray(l_size) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -113,7 +116,7 @@ BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list))))) ))
+        (( jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this, l_list)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -164,14 +167,16 @@ BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((ji((l_index + 1)) < jm_size_0(l_keyList)))) )); then
-            if (( jt(jb((jm_size_0(l_keyList) == 2))) )); then
+        if (( (jt(jb((ji((l_index + 1)) < jm_size_0(l_keyList)))) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_size_0(l_keyList) == 2))) && (jexc == 0)) )); then
                 (( jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)), l_AND) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
-                if (( jt(jb((ji((l_index + 2)) == jm_size_0(l_keyList)))) )); then
+                if (( (jt(jb((ji((l_index + 2)) == jm_size_0(l_keyList)))) && (jexc == 0)) )); then
                     (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
                     if (( (jexc != 0) )); then
                         break
@@ -180,6 +185,8 @@ BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 else
                     (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
                     if (( (jexc != 0) )); then
@@ -187,6 +194,8 @@ BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
                     fi
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

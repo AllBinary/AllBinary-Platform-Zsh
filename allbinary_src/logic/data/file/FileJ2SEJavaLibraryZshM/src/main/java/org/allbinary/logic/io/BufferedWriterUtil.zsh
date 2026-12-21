@@ -96,7 +96,7 @@ BufferedWriterUtil__m_overwrite_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_exists_0(l_abFile)) )); then
+    if (( (jt(jm_exists_0(l_abFile)) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), l_path), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -105,6 +105,8 @@ BufferedWriterUtil__m_overwrite_2__pSS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_name = jm_removeNameFromPath_1__hS(AbPathData__s_getInstance_0(), l_path) ))
         if (( (jexc != 0) )); then
@@ -114,8 +116,10 @@ BufferedWriterUtil__m_overwrite_2__pSS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_exists_0(l_abFileDirectory)) )); then
+        if (( (jt(jm_exists_0(l_abFileDirectory)) && (jexc == 0)) )); then
             :
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_stringBuilder = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
@@ -151,7 +155,7 @@ BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String() {
     local -i l_abFile=0 l_data=0 l_name=0 l_abFileDirectory=0 l_stringBuilder=0 l_result=0
     (( l_abFile = p_abFile ))
     (( l_data = p_data ))
-    if (( jt(jm_exists_0(l_abFile)) )); then
+    if (( (jt(jm_exists_0(l_abFile)) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), jm_getPath_0(l_abFile)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -160,6 +164,8 @@ BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_name = jm_removeNameFromPath_1__hS(AbPathData__s_getInstance_0(), jm_getAbsolutePath_0(l_abFile)) ))
         if (( (jexc != 0) )); then
@@ -169,8 +175,10 @@ BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_exists_0(l_abFileDirectory)) )); then
+        if (( (jt(jm_exists_0(l_abFileDirectory)) && (jexc == 0)) )); then
             :
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_stringBuilder = StringMaker__new_0() ))
             if (( (jexc != 0) )); then

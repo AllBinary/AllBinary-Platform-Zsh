@@ -70,6 +70,9 @@ TextFieldItemValidator__m_isValid_0() {
         (( 0 )); return
     fi
     (( l_result = jgetf_TRUE(l_booleanFactory) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_string = jm_getString_0(TextFieldItemValidator__uget_textFieldItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -83,8 +86,14 @@ TextFieldItemValidator__m_isValid_0() {
     else
         if (( jt(jb((l_textLength < TextFieldItemValidator__uget_min(this)))) )); then
             (( l_result = jgetf_FALSE(l_booleanFactory) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
         elif (( jt(jb((l_textLength > TextFieldItemValidator__uget_max(this)))) )); then
             (( l_result = jgetf_FALSE(l_booleanFactory) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
         fi
     fi
     (( l_result )); return

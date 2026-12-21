@@ -262,7 +262,7 @@ RotationImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isSelected_0(RotationImageJPanel__uget_writeOverOriginalJCheckBox(this)))) )); then
+    if (( (jt(jnot(jm_isSelected_0(RotationImageJPanel__uget_writeOverOriginalJCheckBox(this)))) && (jexc == 0)) )); then
         (( l_filePath = jm_getAbsolutePath_0(l_file) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -279,6 +279,8 @@ RotationImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_isWritten = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(RotationImageJPanel__uget_result(this), jgetf_PNG(RotationImageJPanel__uget_imageStrings(this)), l_file) ))
     if (( (jexc != 0) )); then

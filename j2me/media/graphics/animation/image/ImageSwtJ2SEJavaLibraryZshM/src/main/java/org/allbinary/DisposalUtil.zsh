@@ -82,12 +82,14 @@ DisposalUtil__m_disposeImage_1__pO__xImage() {
     if (( jt(jb((l_image == 0))) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isMutable_0(l_image)) )); then
+    if (( (jt(jm_isMutable_0(l_image)) && (jexc == 0)) )); then
         (( l_mutableImage = l_image ))
         (( jm_disposeResource_1__hO__xResource(this, jm_getImage_0(l_mutableImage)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         :
     fi
@@ -98,7 +100,7 @@ DisposalUtil__m_disposeResource_1__pO__xResource() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0
     (( l_resource = p_resource ))
-    if (( jt(jnot(jm_isDisposed_0(l_resource))) )); then
+    if (( (jt(jnot(jm_isDisposed_0(l_resource))) && (jexc == 0)) )); then
         (( jr_println(jgetf_CLOSE(DisposalUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -107,6 +109,8 @@ DisposalUtil__m_disposeResource_1__pO__xResource() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

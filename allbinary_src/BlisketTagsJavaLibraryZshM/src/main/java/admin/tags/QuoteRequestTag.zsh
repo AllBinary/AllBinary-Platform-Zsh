@@ -106,11 +106,13 @@ QuoteRequestTag__m_email_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_b66d37f6d9d8f5db)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(QuoteRequestTag__uget_logUtil(this), jgetf_EXCEPTION(QuoteRequestTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0d5d5fa687d9cc96)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_error )); return
     fi
@@ -122,22 +124,30 @@ QuoteRequestTag__m_email_0() {
 functions -M QuoteRequestTag__m_email_0 1 1
 QuoteRequestTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N70864=0 l_e=0
     while true; do
-        if (( jt(jb((jm_getCommand_0(this) != 0))) )); then
+        if (( (jt(jb((jm_getCommand_0(this) != 0))) && (jexc == 0)) )); then
             (( jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), QuoteRequestTag__uget_storeName(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jr_str(jr_lit(jls_2dabda8bfbd2927f))) == 0))) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), jr_str(jr_lit(jls_2dabda8bfbd2927f))) == 0))) && (jexc == 0)) )); then
                 (( jm_email_0(this) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 (( QuoteRequestTag__uget_EVAL_BODY_INCLUDE(this) )); return
+            elif (( (jexc != 0) )); then
+                break
             else
-                (( TableTag__m_doStartTag_0(this) )); return
+                (( jret_N70864 = TableTag__m_doStartTag_0(this) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N70864 )); return
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( QuoteRequestTag__uget_SKIP_BODY(this) )); return
         break

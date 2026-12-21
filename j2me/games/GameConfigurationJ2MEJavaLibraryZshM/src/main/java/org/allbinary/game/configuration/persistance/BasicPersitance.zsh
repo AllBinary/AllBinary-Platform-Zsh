@@ -84,7 +84,7 @@ BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0
     (( l_abeClientInformation = p_abeClientInformation ))
-    (( RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)) ))
+    (( RecordStore__s_deleteRecordStore_1__hS(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -139,7 +139,7 @@ BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_recordStore = RecordStore__s_openRecordStore_2__hOZ__x0_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1) ))
+        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -149,14 +149,17 @@ BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int() {
         fi
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        (( jthrow(l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jthrow(l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-    fi
+        break
+    done
     (( jsave_N69820 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_recordStore != 0))) )); then

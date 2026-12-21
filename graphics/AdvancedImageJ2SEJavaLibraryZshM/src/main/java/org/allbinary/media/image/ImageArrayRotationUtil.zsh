@@ -90,16 +90,20 @@ ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProc
     (( l_input = p_input ))
     (( l_visitor = p_visitor ))
     (( l_totalAngle = 0 ))
-    if (( jt(jb((l_input == jgetf_UP(ImageArrayRotationUtil__uget_commonStrings(this))))) )); then
+    if (( (jt(jb((l_input == jgetf_UP(ImageArrayRotationUtil__uget_commonStrings(this))))) && (jexc == 0)) )); then
         (( l_totalAngle = Integer__s_valueOf_1__hI(((-90))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((l_input == jgetf_DOWN(ImageArrayRotationUtil__uget_commonStrings(this))))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_input == jgetf_DOWN(ImageArrayRotationUtil__uget_commonStrings(this))))) && (jexc == 0)) )); then
         (( l_totalAngle = Integer__s_valueOf_1__hI(90) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_totalAngle = Integer__s_valueOfString_1(l_input) ))
         if (( (jexc != 0) )); then
@@ -118,7 +122,7 @@ ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProc
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N68476 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_putF_3__hSOS__xString_0_String(ImageArrayRotationUtil__uget_logUtil(this), jr_concat(ImageArrayRotationUtil__uget_TOTAL_ANGLE(this), jr_strOf(l_totalAngle)), this, jgetf_RUN(ImageArrayRotationUtil__uget_commonStrings(this))) ))

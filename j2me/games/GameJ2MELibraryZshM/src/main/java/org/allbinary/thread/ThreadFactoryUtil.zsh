@@ -100,7 +100,7 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(J2MEUtil__s_isHTML_0()) )); then
+    if (( (jt(J2MEUtil__s_isHTML_0()) && (jexc == 0)) )); then
         if (( jt(jb((jt(jb((l_type == DemoCanvas__sget_TYPE()))) || jt(jb((l_type == AllBinaryGameCanvas__sget_TYPE())))))) )); then
             (( l_demoGameSingleThreadStartRunnable = RunnableCanvasSingleThreadStartRunnable__new_1(l_runnable) ))
             if (( (jexc != 0) )); then
@@ -132,6 +132,8 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int() {
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_thread = Thread__new_2(l_runnable, jm_toString_0(l_runnable)) ))
     if (( (jexc != 0) )); then

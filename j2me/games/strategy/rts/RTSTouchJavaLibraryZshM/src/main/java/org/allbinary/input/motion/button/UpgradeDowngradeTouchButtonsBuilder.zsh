@@ -79,7 +79,7 @@ UpgradeDowngradeTouchButtonsBuilder__m_getList_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((jgetf_SECOND_FROM_TOP_LEFT(l_basicTouchButtonCellPositionFactory) != jgetf_NONE(l_cellPositionFactory)))) && jt(jb((jgetf_SECOND_FROM_TOP_RIGHT(l_basicTouchButtonCellPositionFactory) != jgetf_NONE(l_cellPositionFactory))))))) )); then
+        if (( (jt(jb((jt(jb((jgetf_SECOND_FROM_TOP_LEFT(l_basicTouchButtonCellPositionFactory) != jgetf_NONE(l_cellPositionFactory)))) && jt(jb((jgetf_SECOND_FROM_TOP_RIGHT(l_basicTouchButtonCellPositionFactory) != jgetf_NONE(l_cellPositionFactory))))))) && (jexc == 0)) )); then
             (( l_commonButtons = CommonButtons__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 break
@@ -100,6 +100,8 @@ UpgradeDowngradeTouchButtonsBuilder__m_getList_0() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_list )); return
         break

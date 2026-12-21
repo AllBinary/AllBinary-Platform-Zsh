@@ -77,7 +77,7 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
     (( l_size = p_size ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
     while true; do
-        (( l_recordStore = RecordStore__s_openRecordStore_2__hUZ__x0_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1) ))
+        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -99,7 +99,7 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
         (( l_recordAsBytes = 0 ))
         (( l_byteArrayInputStream = 0 ))
         (( l_inputStream = 0 ))
-        while (( jt(jm_hasNextElement_0(l_recordEnum)) )); do
+        while (( (jt(jm_hasNextElement_0(l_recordEnum)) && (jexc == 0)) )); do
             (( l_id = jm_nextRecordId_0(l_recordEnum) ))
             if (( (jexc != 0) )); then
                 break
@@ -112,20 +112,20 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id) ))
+            (( l_recordAsBytes = jr_keep(jm_getRecord_2__hOI__xRecordStore_int(KeyValuePersistance__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_recordAsBytes != 0))) )); then
-                (( l_byteArrayInputStream = ByteArrayInputStream__new_1(l_recordAsBytes) ))
+                (( l_byteArrayInputStream = jr_keep(ByteArrayInputStream__new_1(l_recordAsBytes), l_byteArrayInputStream) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_inputStream = DataInputStream__new_1(l_byteArrayInputStream) ))
+                (( l_inputStream = jr_keep(DataInputStream__new_1(l_byteArrayInputStream), l_inputStream) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_hashtable = ABHashtable__new_0() ))
+                (( l_hashtable = jr_keep(ABHashtable__new_0(), l_hashtable) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -139,7 +139,7 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
                     if (( (!jt(jb((l_index < l_size)))) )); then
                         break
                     fi
-                    (( l_name = jm_readUTF_0(l_inputStream) ))
+                    (( l_name = jr_keep(jm_readUTF_0(l_inputStream), l_name) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -147,7 +147,7 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_value = jm_readUTF_0(l_inputStream) ))
+                    (( l_value = jr_keep(jm_readUTF_0(l_inputStream), l_value) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -174,14 +174,17 @@ KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int() 
         fi
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        (( jthrow(l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jthrow(l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-    fi
+        break
+    done
     (( jsave_N71900 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_recordStore != 0))) )); then
@@ -214,7 +217,7 @@ KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable()
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_recordStore = RecordStore__s_openRecordStore_2__hUZ__x0_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1) ))
+        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -237,6 +240,9 @@ KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable()
         fi
         (( l_anyType = 0 ))
         (( l_size = jr_alen(l_objectArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_index = 0 ))
         (( jfirst_N74004 = 1 ))
         while true; do
@@ -247,7 +253,7 @@ KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable()
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( jm_writeUTF_1__hO__xString(l_outputStream, jr_aget(l_objectArray, l_index)) ))
+            (( jm_writeUTF_1__hS(l_outputStream, jr_aget(l_objectArray, l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -255,11 +261,11 @@ KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable()
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_anyType = jr_aget(l_objectArray, l_index) ))
+            (( l_anyType = jr_keep(jr_aget(l_objectArray, l_index), l_anyType) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType) ))
+            (( l_value = jr_keep(jm_get_1__hO__xAny(l_hashtable, l_anyType), l_value) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -285,14 +291,17 @@ KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable()
         fi
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        (( jthrow(l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jthrow(l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-    fi
+        break
+    done
     (( jsave_N73345 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_recordStore != 0))) )); then

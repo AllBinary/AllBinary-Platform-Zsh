@@ -78,11 +78,13 @@ Category__init_1() {
         (( 0 )); return
     fi
     (( Category__initFields(this) ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(Category__uget_logUtil(this), jgetf_CONSTRUCTOR(Category__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c8c3eb826be9c082))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( Category__uset_categoryPropertiesInterface(this, jm_getInstance_0(l_categoryPropertiesFactoryInterface)) ))
     if (( (jexc != 0) )); then
@@ -203,7 +205,7 @@ Category__m_getRootFilePath_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isRoot_0(jm_getProperties_0(l_categoryInterface))) )); then
+    if (( (jt(jm_isRoot_0(jm_getProperties_0(l_categoryInterface))) && (jexc == 0)) )); then
         (( l_rootCategoryPropertiesInterface = jm_getProperties_0(l_categoryInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -212,6 +214,8 @@ Category__m_getRootFilePath_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_rootAbPath )); return
     (( 0 )); return
@@ -260,11 +264,13 @@ Category__m_addChild_1__pO__xCategoryInterface() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(Category__uget_logUtil(this), jr_str(jr_lit(jls_0c7af7078d2e2782)), this, jr_str(jr_lit(jls_30c18f874cdf21f4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_childCategoryHierarchyInterface = jm_getHierarchy_0(l_categoryInterface) ))
     if (( (jexc != 0) )); then
@@ -319,19 +325,23 @@ Category__m_removeChild_1__pO__xCategoryInterface() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jb((Category__uget_CATEGORY(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index)))) )); then
+        if (( (jt(jb((Category__uget_CATEGORY(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index)))) && (jexc == 0)) )); then
             (( l_anyType = jm_get_1__hI(Category__uget_childCategoryVector(this), l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( l_currentCategoryInterface = l_anyType ))
-            if (( jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_currentCategoryInterface)), jm_getValue_0(jm_getProperties_0(l_categoryInterface))) == 0))) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_currentCategoryInterface)), jm_getValue_0(jm_getProperties_0(l_categoryInterface))) == 0))) && (jexc == 0)) )); then
                 (( jm_add_1__hO__xCategoryInterface(l_removalVector, l_currentCategoryInterface) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 (( l_bool_return = 1 ))
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -413,30 +423,38 @@ Category__m_removeDuplicateChild_1__pO__xCategoryInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((Category__uget_PROPERTIES(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index)))) )); then
+        if (( (jt(jb((Category__uget_PROPERTIES(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index)))) && (jexc == 0)) )); then
             (( l_categoryPropertiesInterface = l_anyType ))
-            if (( jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) == 0))) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) == 0))) && (jexc == 0)) )); then
                 (( jm_add_1__hO__xCategoryPropertiesInterface(l_removalVector, l_categoryPropertiesInterface) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 (( l_bool_return = 1 ))
                 break
+            elif (( (jexc != 0) )); then
+                break
             fi
-        elif (( jt(jb((Category__uget_CATEGORY(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index)))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((Category__uget_CATEGORY(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index)))) && (jexc == 0)) )); then
             (( l_existingCategoryInterface = l_anyType ))
             (( l_categoryPropertiesInterface = jm_getProperties_0(l_existingCategoryInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) == 0))) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) == 0))) && (jexc == 0)) )); then
                 (( jm_add_1__hO__xCategoryInterface(l_removalVector, l_existingCategoryInterface) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 (( l_bool_return = 1 ))
                 break
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -458,8 +476,10 @@ Category__m_isLeaf_0() {
             (( 0 )); return
         fi
     fi
-    if (( jt(jb((jm_size_0(Category__uget_childCategoryVector(this)) == 0))) )); then
+    if (( (jt(jb((jm_size_0(Category__uget_childCategoryVector(this)) == 0))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -497,7 +517,9 @@ functions -M Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface 2 2
 Category__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_size=0 l_index=0 jfirst_N77269=0 l_anyType=0 l_categoryPropertiesInterface=0 l_categoryInterface=0
-    if (( jt(jnot(jm_booleanValue_0(jm_isValid_0(Category__uget_categoryPropertiesInterface(this))))) )); then
+    if (( (jt(jnot(jm_booleanValue_0(jm_isValid_0(Category__uget_categoryPropertiesInterface(this))))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_size = jm_size_0(Category__uget_childCategoryVector(this)) ))
@@ -518,16 +540,24 @@ Category__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((Category__uget_PROPERTIES(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index)))) )); then
+        if (( (jt(jb((Category__uget_PROPERTIES(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index)))) && (jexc == 0)) )); then
             (( l_categoryPropertiesInterface = l_anyType ))
-            if (( jt(jnot(jm_booleanValue_0(jm_isValid_0(l_categoryPropertiesInterface)))) )); then
+            if (( (jt(jnot(jm_booleanValue_0(jm_isValid_0(l_categoryPropertiesInterface)))) && (jexc == 0)) )); then
                 (( 0 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
-        elif (( jt(jb((Category__uget_CATEGORY(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index)))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((Category__uget_CATEGORY(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index)))) && (jexc == 0)) )); then
             (( l_categoryInterface = l_anyType ))
-            if (( jt(jnot(jm_booleanValue_0(jm_isValid_0(l_categoryInterface)))) )); then
+            if (( (jt(jnot(jm_booleanValue_0(jm_isValid_0(l_categoryInterface)))) && (jexc == 0)) )); then
                 (( 0 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -586,7 +616,7 @@ functions -M Category__m_toVector_0 1 1
 Category__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -619,6 +649,8 @@ Category__m_log_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

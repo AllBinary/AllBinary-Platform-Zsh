@@ -131,11 +131,13 @@ Health__m_heal_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_newHealth > jm_getMaxHealth_0(this)))) )); then
+    if (( (jt(jb((l_newHealth > jm_getMaxHealth_0(this)))) && (jexc == 0)) )); then
         (( jm_setHealth_1__hI(this, jm_getMaxHealth_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setHealth_1__hI(this, l_newHealth) ))
         if (( (jexc != 0) )); then
@@ -156,8 +158,10 @@ Health__m_healMax_0() {
 functions -M Health__m_healMax_0 1 1
 Health__m_isDamaged_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getHealth_0(this) != jm_getMaxHealth_0(this)))) )); then
+    if (( (jt(jb((jm_getHealth_0(this) != jm_getMaxHealth_0(this)))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -208,7 +212,9 @@ Health__m_damage_1__pI() {
 functions -M Health__m_damage_1__pI 2 2
 Health__m_isAlive_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getHealth_0(this) <= 0))) )); then
+    if (( (jt(jb((jm_getHealth_0(this) <= 0))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     else
         (( 1 )); return
@@ -234,11 +240,13 @@ Health__m_setHealth_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_health=${2/#$jMIN/$jMINX}
     local -i l_health=0
     (( l_health = p_health ))
-    if (( jt(jb((l_health > jm_getMaxHealth_0(this)))) )); then
+    if (( (jt(jb((l_health > jm_getMaxHealth_0(this)))) && (jexc == 0)) )); then
         (( Health__uset_health(this, jm_getMaxHealth_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     elif (( jt(jb((l_health < 0))) )); then
         (( Health__uset_health(this, 0) ))
     else

@@ -470,7 +470,7 @@ LinesGraphicItem__m_removePoint_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_point=0 l_lastPoint=0 l_index=0
     (( l_point = 0 ))
-    if (( jt(jb((jm_getSize_0(LinesGraphicItem__uget_points(this)) > 0))) )); then
+    if (( (jt(jb((jm_getSize_0(LinesGraphicItem__uget_points(this)) > 0))) && (jexc == 0)) )); then
         (( l_lastPoint = ji((jm_getSize_0(LinesGraphicItem__uget_points(this)) - 1)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -493,6 +493,8 @@ LinesGraphicItem__m_removePoint_0() {
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_point )); return
     (( 0 )); return
@@ -610,21 +612,25 @@ LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int()
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jm_isActive_0(this)) && jt(jb((LinesGraphicItem__uget_currentMousePoint(this) != 0)))))) )); then
+        if (( (jt(jb((jt(jm_isActive_0(this)) && jt(jb((LinesGraphicItem__uget_currentMousePoint(this) != 0)))))) && (jexc == 0)) )); then
             (( jm_add_1__hO(jm_getPoints_0(LinesGraphicItem__uget_points(this)), LinesGraphicItem__uget_currentMousePoint(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_tempPointVector = jm_doTransforms_3__hUOU__x0_Double_0(PointsUtil__s_getInstance_0(), jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_canvasAngle, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getWidth_0(l_dimension), jm_getHeight_0(l_dimension))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jm_isActive_0(this)) && jt(jb((LinesGraphicItem__uget_currentMousePoint(this) != 0)))))) )); then
+        if (( (jt(jb((jt(jm_isActive_0(this)) && jt(jb((LinesGraphicItem__uget_currentMousePoint(this) != 0)))))) && (jexc == 0)) )); then
             (( LinesGraphicItem__uset_currentMousePoint(this, jm_removeAt_1__hI(jm_getPoints_0(LinesGraphicItem__uget_points(this)), ji((jm_getSize_0(LinesGraphicItem__uget_points(this)) - 1)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_size = jm_size_0(l_tempPointVector) ))
         if (( (jexc != 0) )); then
@@ -632,7 +638,7 @@ LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int()
         fi
         (( l_firstPoint = 0 ))
         if (( jt(jb((l_size > 0))) )); then
-            (( l_firstPoint = jm_get_1__hI(l_tempPointVector, 0) ))
+            (( l_firstPoint = jr_keep(jm_get_1__hI(l_tempPointVector, 0), l_firstPoint) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -729,7 +735,7 @@ LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb(((((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON1_MASK(l_mouseEvent)))) == jgetf_BUTTON1_MASK(l_mouseEvent)))) )); then
+        if (( (jt(jb(((((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON1_MASK(l_mouseEvent)))) == jgetf_BUTTON1_MASK(l_mouseEvent)))) && (jexc == 0)) )); then
             (( l_point = jm_createXY_2__hII(PointFactory__s_getInstance_0(), jidiv(jm_getX_0(l_mousePoint), l_x), jidiv(jm_getY_0(l_mousePoint), l_y)) ))
             if (( (jexc != 0) )); then
                 break
@@ -742,7 +748,9 @@ LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int() {
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb(((((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON3_MASK(l_mouseEvent)))) == jgetf_BUTTON3_MASK(l_mouseEvent)))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb(((((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON3_MASK(l_mouseEvent)))) == jgetf_BUTTON3_MASK(l_mouseEvent)))) && (jexc == 0)) )); then
             (( jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str(jr_lit(jls_cfc6446f132be6ed))) ))
             if (( (jexc != 0) )); then
                 break
@@ -751,6 +759,8 @@ LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( LinesGraphicItem__uset_currentMousePoint(this, l_mousePoint) ))
         break
@@ -851,7 +861,7 @@ LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((l_keyCode == jgetf_VK_ESCAPE(l_keyEvent)))) )); then
+        if (( (jt(jb((l_keyCode == jgetf_VK_ESCAPE(l_keyEvent)))) && (jexc == 0)) )); then
             (( jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str(jr_lit(jls_b846319e0f66e99b))) ))
             if (( (jexc != 0) )); then
                 break
@@ -860,33 +870,43 @@ LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent() {
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((l_keyCode == jgetf_VK_UP(l_keyEvent)))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((l_keyCode == jgetf_VK_UP(l_keyEvent)))) && (jexc == 0)) )); then
             (( jm_translate_2__hII(this, 0, ((-1))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((l_keyCode == jgetf_VK_DOWN(l_keyEvent)))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((l_keyCode == jgetf_VK_DOWN(l_keyEvent)))) && (jexc == 0)) )); then
             (( jm_translate_2__hII(this, 0, 1) ))
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((l_keyCode == jgetf_VK_LEFT(l_keyEvent)))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((l_keyCode == jgetf_VK_LEFT(l_keyEvent)))) && (jexc == 0)) )); then
             (( jm_translate_2__hII(this, ((-1)), 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
-        elif (( jt(jb((l_keyCode == jgetf_VK_RIGHT(l_keyEvent)))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((l_keyCode == jgetf_VK_RIGHT(l_keyEvent)))) && (jexc == 0)) )); then
             (( jm_translate_2__hII(this, 1, 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOUU__xString_0_0_0(LinesGraphicItem__uget_logUtil(this), jgetf_EXCEPTION(LinesGraphicItem__uget_commonStrings(this)), this, jgetf_KEY_PRESSED(LinesGraphicItem__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(LinesGraphicItem__uget_logUtil(this), jgetf_EXCEPTION(LinesGraphicItem__uget_commonStrings(this)), this, jgetf_KEY_PRESSED(LinesGraphicItem__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

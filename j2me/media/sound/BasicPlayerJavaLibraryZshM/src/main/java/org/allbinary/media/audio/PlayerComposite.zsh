@@ -59,6 +59,9 @@ PlayerComposite__init_2() {
     (( PlayerComposite__initFields(this) ))
     (( PlayerComposite__uset_player(this, l_player) ))
     (( jsetf_delay(PlayerComposite__uget_timeElapsedHelper(this), l_repeatTime) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M PlayerComposite__init_2 3 3
@@ -199,10 +202,14 @@ PlayerComposite__m_setLoopCount_1__pI() {
 functions -M PlayerComposite__m_setLoopCount_1__pI 2 2
 PlayerComposite__m_setMediaTime_1__pL() {
     local -i this=${1/#$jMIN/$jMINX} p_now=${2/#$jMIN/$jMINX}
-    local -i l_now=0 l_e=0
+    local -i l_now=0 jret_N81090=0 l_e=0
     (( l_now = p_now ))
     while true; do
-        (( jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now) )); return
+        (( jret_N81090 = jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N81090 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -224,11 +231,13 @@ PlayerComposite__m_start_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        if (( jt(jm_isTime_1__hL(PlayerComposite__uget_timeElapsedHelper(this), jgetf_startTime(PlayerComposite__uget_gameTickTimeDelayHelper(this)))) )); then
+        if (( (jt(jm_isTime_1__hL(PlayerComposite__uget_timeElapsedHelper(this), jgetf_startTime(PlayerComposite__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
             (( jm_start_0(PlayerComposite__uget_player(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done

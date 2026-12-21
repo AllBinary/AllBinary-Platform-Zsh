@@ -85,7 +85,7 @@ InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() 
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N68828 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_inputAutomationModuleInterfaceArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_inputAutomationModuleInterfaceArray))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_onAdd_1__hU(InputAutomationJFrame__s_getInstance_0(), InputAutomationConfigurationUtil__s_getChangeEvent_1__hO(jr_aget(l_inputAutomationModuleInterfaceArray, l_index))) ))

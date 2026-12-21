@@ -77,7 +77,7 @@ WeakCrypt__init_1() {
     fi
     (( WeakCrypt__initFields(this) ))
     while true; do
-        (( jm_init_1__hU(WeakCrypt__uget_abCrypt(this), jr_aget(WeakCrypt__sget_keys(), l_key)) ))
+        (( jm_init_1__hS(WeakCrypt__uget_abCrypt(this), jr_aget(WeakCrypt__sget_keys(), l_key)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -115,14 +115,18 @@ WeakCrypt__new_1() {
 functions -M WeakCrypt__new_1 1 1
 WeakCrypt__m_encrypt_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
-    local -i l_value=0 l_crypted=0 l_e=0
+    local -i l_value=0 l_crypted=0 jret_N67684=0 l_e=0
     (( l_value = p_value ))
     while true; do
         (( l_crypted = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted) )); return
+        (( jret_N67684 = DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N67684 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -142,14 +146,18 @@ WeakCrypt__m_encrypt_1__pS() {
 functions -M WeakCrypt__m_encrypt_1__pS 2 2
 WeakCrypt__m_decrypt_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
-    local -i l_value=0 l_decrypted=0 l_e=0
+    local -i l_value=0 l_decrypted=0 jret_N67977=0 l_e=0
     (( l_value = p_value ))
     while true; do
         (( l_decrypted = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_newString1(l_decrypted) )); return
+        (( jret_N67977 = jr_newString1(l_decrypted) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N67977 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

@@ -63,6 +63,9 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI() {
     local -i l_instanceId=0 l_size=0 l_animationInterfaceArray=0 l_index=0 jfirst_N67747=0
     (( l_instanceId = p_instanceId ))
     (( l_size = jr_alen(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_animationInterfaceArray = jr_newArray(l_size) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

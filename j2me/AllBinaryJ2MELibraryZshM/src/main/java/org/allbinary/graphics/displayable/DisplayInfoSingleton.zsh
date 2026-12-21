@@ -181,20 +181,23 @@ DisplayInfoSingleton__s_getInstance_0() {
 functions -M DisplayInfoSingleton__s_getInstance_0 0 0
 DisplayInfoSingleton__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N78942=0
+    local -i l_size=0 l_index=0 jfirst_N79040=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( DisplayInfoSingleton__initFields(this) ))
     (( l_size = jr_alen(DisplayInfoSingleton__uget_last(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
-    (( jfirst_N78942 = 1 ))
+    (( jfirst_N79040 = 1 ))
     while true; do
-        if (( (!jfirst_N78942) )); then
+        if (( (!jfirst_N79040) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78942 = 0 ))
+        (( jfirst_N79040 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -214,8 +217,10 @@ DisplayInfoSingleton__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(AndroidUtil__s_isAndroid_0()) )); then
+    if (( (jt(AndroidUtil__s_isAndroid_0()) && (jexc == 0)) )); then
         (( DisplayInfoSingleton__uset_scaleLargestTo(this, jd(640.0)) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( DisplayInfoSingleton__uset_scaleLargestTo(this, jd(1080.0)) ))
     fi
@@ -271,11 +276,13 @@ DisplayInfoSingleton__m_setLastSize_3__pIIS() {
     (( l_aLastWidth = p_aLastWidth ))
     (( l_aLastHeight = p_aLastHeight ))
     (( l_reason = p_reason ))
-    if (( jt(jb((jt(jb((jr_aget(DisplayInfoSingleton__uget_full(this), DisplayInfoSingleton__uget_WIDTH(this)) != l_aLastWidth))) || jt(jb((jr_aget(DisplayInfoSingleton__uget_full(this), DisplayInfoSingleton__uget_HEIGHT(this)) != l_aLastHeight)))))) )); then
+    if (( (jt(jb((jt(jb((jr_aget(DisplayInfoSingleton__uget_full(this), DisplayInfoSingleton__uget_WIDTH(this)) != l_aLastWidth))) || jt(jb((jr_aget(DisplayInfoSingleton__uget_full(this), DisplayInfoSingleton__uget_HEIGHT(this)) != l_aLastHeight)))))) && (jexc == 0)) )); then
         (( jm_setLastSizeForce_3__hIIS(this, l_aLastWidth, l_aLastHeight, l_reason) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -308,7 +315,7 @@ DisplayInfoSingleton__m_setLastSizeForce_3__pIIS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isOverScan_0(l_operatingSystemInterface)) )); then
+    if (( (jt(jm_isOverScan_0(l_operatingSystemInterface)) && (jexc == 0)) )); then
         (( l_aLastWidth = jidiv(ji((l_aLastWidth * jm_getOverScanXPercent_0(l_operatingSystemInterface))), 100) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -317,12 +324,20 @@ DisplayInfoSingleton__m_setLastSizeForce_3__pIIS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jm_isScalable_0(l_operatingSystemInterface)) )); then
-        if (( jt(jm_isPortraitWH_2__hII(this, l_aLastWidth, l_aLastHeight)) )); then
+    if (( (jt(jm_isScalable_0(l_operatingSystemInterface)) && (jexc == 0)) )); then
+        if (( (jt(jm_isPortraitWH_2__hII(this, l_aLastWidth, l_aLastHeight)) && (jexc == 0)) )); then
             if (( jt(jb((jf(jd2f(jl2d(l_aLastHeight))) > jf(DisplayInfoSingleton__uget_scaleLargestTo(this))))) )); then
                 (( DisplayInfoSingleton__uset_displayRatio(this, jd2f(jd((jf(DisplayInfoSingleton__uget_scaleLargestTo(this)) / jf(jd2f(jl2d(l_aLastHeight))))))) ))
+                if (( (jexc != 0) )); then
+                    (( 0 )); return
+                fi
                 (( DisplayInfoSingleton__uset_ratio(this, jd2f(jd((jf(jd2f(jl2d(l_aLastHeight))) / jf(DisplayInfoSingleton__uget_scaleLargestTo(this)))))) ))
+                if (( (jexc != 0) )); then
+                    (( 0 )); return
+                fi
                 (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
@@ -344,10 +359,18 @@ DisplayInfoSingleton__m_setLastSizeForce_3__pIIS() {
                     (( 0 )); return
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             if (( jt(jb((jf(jd2f(jl2d(l_aLastWidth))) > jf(DisplayInfoSingleton__uget_scaleLargestTo(this))))) )); then
                 (( DisplayInfoSingleton__uset_displayRatio(this, jd2f(jd((jf(DisplayInfoSingleton__uget_scaleLargestTo(this)) / jf(jd2f(jl2d(l_aLastWidth))))))) ))
+                if (( (jexc != 0) )); then
+                    (( 0 )); return
+                fi
                 (( DisplayInfoSingleton__uset_ratio(this, jd2f(jd((jf(jd2f(jl2d(l_aLastWidth))) / jf(DisplayInfoSingleton__uget_scaleLargestTo(this)))))) ))
+                if (( (jexc != 0) )); then
+                    (( 0 )); return
+                fi
                 (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
@@ -370,6 +393,8 @@ DisplayInfoSingleton__m_setLastSizeForce_3__pIIS() {
                 fi
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
     if (( (jexc != 0) )); then
@@ -459,7 +484,7 @@ DisplayInfoSingleton__m_add_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hOOS__x0_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this)) ))
+    (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -474,11 +499,13 @@ DisplayInfoSingleton__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        if (( jt(jb((jm_size_0(DisplayInfoSingleton__uget_list(this)) > 0))) )); then
+        if (( (jt(jb((jm_size_0(DisplayInfoSingleton__uget_list(this)) > 0))) && (jexc == 0)) )); then
             (( jm_processForced_0(this) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_clear_0(DisplayInfoSingleton__uget_list(this)) ))
         if (( (jexc != 0) )); then
@@ -572,7 +599,7 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jt(jb((jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)))) || jt(jb((jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_WIDTH(this)) != l_aLastWidth)))))) || jt(jb((jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_HEIGHT(this)) != l_aLastHeight)))))) )); then
+        if (( (jt(jb((jt(jb((jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)))) || jt(jb((jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_WIDTH(this)) != l_aLastWidth)))))) || jt(jb((jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_HEIGHT(this)) != l_aLastHeight)))))) && (jexc == 0)) )); then
             (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -585,7 +612,7 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( jt(jm_isOverScan_0(l_operatingSystemInterface)) )); then
+            if (( (jt(jm_isOverScan_0(l_operatingSystemInterface)) && (jexc == 0)) )); then
                 (( l_aLastWidth = jidiv(ji((l_aLastWidth * jm_getOverScanXPercent_0(l_operatingSystemInterface))), 100) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
@@ -594,12 +621,20 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
-            if (( jt(jm_isScalable_0(l_operatingSystemInterface)) )); then
-                if (( jt(jm_isPortraitWH_2__hII(this, l_aLastWidth, l_aLastHeight)) )); then
+            if (( (jt(jm_isScalable_0(l_operatingSystemInterface)) && (jexc == 0)) )); then
+                if (( (jt(jm_isPortraitWH_2__hII(this, l_aLastWidth, l_aLastHeight)) && (jexc == 0)) )); then
                     if (( jt(jb((jf(jd2f(jl2d(l_aLastHeight))) > jf(DisplayInfoSingleton__uget_scaleLargestTo(this))))) )); then
                         (( DisplayInfoSingleton__uset_displayRatio(this, jd2f(jd((jf(DisplayInfoSingleton__uget_scaleLargestTo(this)) / jf(jd2f(jl2d(l_aLastHeight))))))) ))
+                        if (( (jexc != 0) )); then
+                            (( 0 )); return
+                        fi
                         (( DisplayInfoSingleton__uset_ratio(this, jd2f(jd((jf(jd2f(jl2d(l_aLastHeight))) / jf(DisplayInfoSingleton__uget_scaleLargestTo(this)))))) ))
+                        if (( (jexc != 0) )); then
+                            (( 0 )); return
+                        fi
                         (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
@@ -621,10 +656,18 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
                             (( 0 )); return
                         fi
                     fi
+                elif (( (jexc != 0) )); then
+                    (( 0 )); return
                 else
                     if (( jt(jb((jf(jd2f(jl2d(l_aLastWidth))) > jf(DisplayInfoSingleton__uget_scaleLargestTo(this))))) )); then
                         (( DisplayInfoSingleton__uset_displayRatio(this, jd2f(jd((jf(DisplayInfoSingleton__uget_scaleLargestTo(this)) / jf(jd2f(jl2d(l_aLastWidth))))))) ))
+                        if (( (jexc != 0) )); then
+                            (( 0 )); return
+                        fi
                         (( DisplayInfoSingleton__uset_ratio(this, jd2f(jd((jf(jd2f(jl2d(l_aLastWidth))) / jf(DisplayInfoSingleton__uget_scaleLargestTo(this)))))) ))
+                        if (( (jexc != 0) )); then
+                            (( 0 )); return
+                        fi
                         (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
@@ -647,6 +690,8 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
                         fi
                     fi
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
             (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
@@ -698,6 +743,8 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     (( 0 )); return
@@ -818,7 +865,7 @@ DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_stringBuffer, jr_strOf((jt(jm_isPortrait_0(this)) ? DisplayInfoSingleton__uget_PORTRAIT(this) : DisplayInfoSingleton__uget_LANDSCAPE(this)))) ))
+    (( jm_append_1__hS(l_stringBuffer, (jt(jm_isPortrait_0(this)) ? DisplayInfoSingleton__uget_PORTRAIT(this) : DisplayInfoSingleton__uget_LANDSCAPE(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

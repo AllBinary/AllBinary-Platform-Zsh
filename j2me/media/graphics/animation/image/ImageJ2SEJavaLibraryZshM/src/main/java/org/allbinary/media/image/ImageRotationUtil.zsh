@@ -82,19 +82,21 @@ ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int() {
     (( l_originalImage = p_originalImage ))
     (( l_image = p_image ))
     (( l_totalAngle = p_totalAngle ))
-    if (( jt(jm_isMutable_0(l_image)) )); then
+    if (( (jt(jm_isMutable_0(l_image)) && (jexc == 0)) )); then
         (( l_j2seImage = l_image ))
         (( l_newBufferedImage = jm_getImage_0(l_j2seImage) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_originalAwtImage = 0 ))
-        if (( jt(jm_isMutable_0(l_originalImage)) )); then
+        if (( (jt(jm_isMutable_0(l_originalImage)) && (jexc == 0)) )); then
             (( l_originalJ2SEImage = l_originalImage ))
             (( l_originalAwtImage = jm_getImage_0(l_originalJ2SEImage) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_originalJ2SEImage = l_originalImage ))
             (( l_originalAwtImage = jm_getImage_0(l_originalJ2SEImage) ))
@@ -106,6 +108,8 @@ ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( PreLogUtil__s_putOE_4__hSOSO__xString_0_String_Exception(jr_str(jr_lit(jls_dea9fd9f3fc99b3a)), this, jr_str(jr_lit(jls_930c783b57b5d856)), Exception__new_0()) ))
         if (( (jexc != 0) )); then
@@ -124,14 +128,16 @@ ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isMutable_0(l_image)) )); then
+    if (( (jt(jm_isMutable_0(l_image)) && (jexc == 0)) )); then
         (( l_originalAwtImage = 0 ))
-        if (( jt(jm_isMutable_0(l_originalImage)) )); then
+        if (( (jt(jm_isMutable_0(l_originalImage)) && (jexc == 0)) )); then
             (( l_originalJ2SEImage = l_originalImage ))
             (( l_originalAwtImage = jm_getImage_0(l_originalJ2SEImage) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_originalJ2SEImage = l_originalImage ))
             (( l_originalAwtImage = jm_getImage_0(l_originalJ2SEImage) ))
@@ -149,6 +155,8 @@ ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int() {
             (( 0 )); return
         fi
         (( l_image )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_dea9fd9f3fc99b3a)))) ))
         if (( (jexc != 0) )); then

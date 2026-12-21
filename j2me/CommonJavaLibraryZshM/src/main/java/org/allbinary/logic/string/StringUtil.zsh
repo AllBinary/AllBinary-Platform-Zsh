@@ -130,8 +130,10 @@ StringUtil__m_count_2__pSC() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jb((jm_charAt_1__hI(l_string, l_index) == l_aChar))) )); then
+        if (( (jt(jb((jm_charAt_1__hI(l_string, l_index) == l_aChar))) && (jexc == 0)) )); then
             (( l_count = ji((l_count + 1)) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

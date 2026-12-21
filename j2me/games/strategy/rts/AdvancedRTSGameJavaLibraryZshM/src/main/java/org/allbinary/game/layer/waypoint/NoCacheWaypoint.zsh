@@ -91,7 +91,7 @@ NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition() {
 functions -M NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition 2 2
 NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_startGeographicMapCellPosition=${2/#$jMIN/$jMINX}
-    local -i l_startGeographicMapCellPosition=0 l_endList=0 l_endGeographicMapCellPosition=0 l_index=0 jfirst_N79733=0
+    local -i l_startGeographicMapCellPosition=0 l_endList=0 l_endGeographicMapCellPosition=0 l_index=0 jfirst_N79739=0
     (( l_startGeographicMapCellPosition = p_startGeographicMapCellPosition ))
     (( l_endList = jm_getEndGeographicMapCellPositionList_0(NoCacheWaypoint__uget_ownerLayer(this)) ))
     if (( (jexc != 0) )); then
@@ -103,13 +103,13 @@ NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosi
     fi
     if (( jt(jb((l_startGeographicMapCellPosition == l_endGeographicMapCellPosition))) )); then
         (( l_index = ji((jm_size_0(l_endList) - 1)) ))
-        (( jfirst_N79733 = 1 ))
+        (( jfirst_N79739 = 1 ))
         while true; do
-            if (( (!jfirst_N79733) )); then
+            if (( (!jfirst_N79739) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N79733 = 0 ))
-            if (( (!jt(jb((l_index >= 0)))) )); then
+            (( jfirst_N79739 = 0 ))
+            if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
             (( l_endGeographicMapCellPosition = jm_get_1__hI(l_endList, l_index) ))
@@ -140,8 +140,10 @@ NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition() {
         (( jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()) )); return
     fi
     if (( jt(jb((l_startGeographicMapCellPosition == l_endGeographicMapCellPosition))) )); then
-        if (( jt(jm_shouldHandleStartSameAsEnd_0(NoCacheWaypoint__uget_ownerLayer(this))) )); then
+        if (( (jt(jm_shouldHandleStartSameAsEnd_0(NoCacheWaypoint__uget_ownerLayer(this))) && (jexc == 0)) )); then
             (( jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()) )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_f63c0ef27ae7530d)), jr_strOf(l_endGeographicMapCellPosition)))) ))
             if (( (jexc != 0) )); then
@@ -187,11 +189,13 @@ NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(l_list) < 1))) )); then
+    if (( (jt(jb((jm_size_0(l_list) < 1))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_68f9016931c132b1)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_list )); return
     (( 0 )); return
@@ -228,7 +232,9 @@ NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_unitLayer=${2/#$jMIN/$jMINX}
     local -i l_unitLayer=0 l_size=0 l_unitWaypointBehavior=0 l_rtsLayer=0
     (( l_unitLayer = p_unitLayer ))
-    if (( jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(NoCacheWaypoint__uget_ownerLayer(this)), 0)))) )); then
+    if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(NoCacheWaypoint__uget_ownerLayer(this)), 0)))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_size = jm_size_0(jm_getConnectedWaypointList_0(this)) ))
@@ -240,16 +246,18 @@ NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        while (( jt(jb((jm_size_0(jm_getConnectedWaypointList_0(this)) > 0))) )); do
+        while (( (jt(jb((jm_size_0(jm_getConnectedWaypointList_0(this)) > 0))) && (jexc == 0)) )); do
             (( l_rtsLayer = jm_get_1__hI(jm_getConnectedWaypointList_0(this), 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_isDestroyed_0(l_rtsLayer)) )); then
+            if (( (jt(jm_isDestroyed_0(l_rtsLayer)) && (jexc == 0)) )); then
                 (( jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jm_handleCost_1__hO(l_unitLayer, NoCacheWaypoint__uget_ownerLayer(this)) ))
                 if (( (jexc != 0) )); then

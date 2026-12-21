@@ -71,11 +71,13 @@ PersistentInputMapping__initFields() {
 functions -M PersistentInputMapping__initFields 1 1
 PersistentInputMapping__s_getNullInstance_0() {
     (( PersistentInputMapping__clinit() ))
-    if (( jt(jb((PersistentInputMapping__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((PersistentInputMapping__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( PersistentInputMapping__sset_instance(PersistentInputMapping__new_1(jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( PersistentInputMapping__sget_instance() )); return
     (( 0 )); return
@@ -173,11 +175,13 @@ PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getInputMappingEventListenerInterface_0(this) != 0))) )); then
+    if (( (jt(jb((jm_getInputMappingEventListenerInterface_0(this) != 0))) && (jexc == 0)) )); then
         (( jm_onInputMappingEvent_1__hO(jm_getInputMappingEventListenerInterface_0(this), PersistentInputMapping__uget_inputMappingEvent(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -251,7 +255,7 @@ PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        while (( jt(jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)) )); do
+        while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
             (( l_mappedToInput = jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration) ))
             if (( (jexc != 0) )); then
                 break

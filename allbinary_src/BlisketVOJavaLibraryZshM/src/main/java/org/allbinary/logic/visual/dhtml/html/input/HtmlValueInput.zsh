@@ -53,6 +53,9 @@ HtmlValueInput__init_5() {
         (( 0 )); return
     fi
     (( HtmlValueInput__uset_value(this, jgetf_EMPTY_STRING(l_stringUtil)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( HtmlValueInput__u_addAttribute_2__hSS(this, HtmlValueInput__uget_VALUE(this), l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

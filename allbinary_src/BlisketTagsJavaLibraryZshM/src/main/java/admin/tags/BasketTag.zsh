@@ -74,7 +74,7 @@ BasketTag__m_setStoreName_1__pS() {
 functions -M BasketTag__m_setStoreName_1__pS 2 2
 BasketTag__m_isBasketEmpty_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 l_e=0
+    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 jret_N71002=0 l_e=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOU(BasketHelperFactory__new_0(), BasketTag__uget_propertiesHashMap(this), BasketTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -88,7 +88,11 @@ BasketTag__m_isBasketEmpty_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_booleanValue_0(l_emptyBoolean) )); return
+        (( jret_N71002 = jm_booleanValue_0(l_emptyBoolean) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N71002 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -101,11 +105,13 @@ BasketTag__m_isBasketEmpty_0() {
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1574b9f78af2ea7e)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 1 )); return
     fi
@@ -117,7 +123,7 @@ BasketTag__m_isBasketEmpty_0() {
 functions -M BasketTag__m_isBasketEmpty_0 1 1
 BasketTag__m_addItemToBasket_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 l_e=0 l_error=0
+    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 jret_N71473=0 l_e=0 l_error=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOU(BasketRequestHelperFactory__new_0(), BasketTag__uget_propertiesHashMap(this), BasketTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -131,7 +137,11 @@ BasketTag__m_addItemToBasket_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_booleanValue_0(l_emptyBoolean) )); return
+        (( jret_N71473 = jm_booleanValue_0(l_emptyBoolean) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N71473 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -145,11 +155,13 @@ BasketTag__m_addItemToBasket_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_d95f985ee3c70b51)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3e9d19e0c8159517)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -161,7 +173,7 @@ BasketTag__m_addItemToBasket_0() {
 functions -M BasketTag__m_addItemToBasket_0 1 1
 BasketTag__m_removeItemFromBasket_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 l_e=0 l_error=0
+    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 jret_N71975=0 l_e=0 l_error=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOU(BasketRequestHelperFactory__new_0(), BasketTag__uget_propertiesHashMap(this), BasketTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -175,7 +187,11 @@ BasketTag__m_removeItemFromBasket_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_booleanValue_0(l_emptyBoolean) )); return
+        (( jret_N71975 = jm_booleanValue_0(l_emptyBoolean) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N71975 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -189,11 +205,13 @@ BasketTag__m_removeItemFromBasket_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_1cebd462652cd177)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_748e145d968db9be)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -205,7 +223,7 @@ BasketTag__m_removeItemFromBasket_0() {
 functions -M BasketTag__m_removeItemFromBasket_0 1 1
 BasketTag__m_adjustBasket_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 l_e=0 l_error=0
+    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 jret_N72477=0 l_e=0 l_error=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOU(BasketRequestHelperFactory__new_0(), BasketTag__uget_propertiesHashMap(this), BasketTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -219,7 +237,11 @@ BasketTag__m_adjustBasket_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_booleanValue_0(l_emptyBoolean) )); return
+        (( jret_N72477 = jm_booleanValue_0(l_emptyBoolean) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N72477 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -233,11 +255,13 @@ BasketTag__m_adjustBasket_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_155e4c707a658d9e)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(BasketTag__uget_logUtil(this), jgetf_EXCEPTION(BasketTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_afdc2ea485c0db38)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -260,29 +284,41 @@ BasketTag__m_doStartTag_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_INSERT()) == 0))) )); then
-                if (( jt(jnot(jm_addItemToBasket_0(this))) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_INSERT()) == 0))) && (jexc == 0)) )); then
+                if (( (jt(jnot(jm_addItemToBasket_0(this))) && (jexc == 0)) )); then
                     (( jm_println_1__hS(jm_getOut_0(BasketTag__uget_pageContext(this)), jr_str(jr_lit(jls_e327f29b0649e8f4))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_DELETE()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_DELETE()) == 0))) && (jexc == 0)) )); then
                 (( jm_removeItemFromBasket_0(this) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_ADJUST()) == 0))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_ADJUST()) == 0))) && (jexc == 0)) )); then
                 (( jm_adjustBasket_0(this) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-            elif (( jt(jb((jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_ISEMPTY()) == 0))) )); then
-                if (( jt(jm_isBasketEmpty_0(this)) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_ISEMPTY()) == 0))) && (jexc == 0)) )); then
+                if (( (jt(jm_isBasketEmpty_0(this)) && (jexc == 0)) )); then
                     (( BasketTag__uget_EVAL_BODY_INCLUDE(this) )); return
+                elif (( (jexc != 0) )); then
+                    break
                 else
                     (( BasketTag__uget_SKIP_BODY(this) )); return
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
         (( BasketTag__uget_SKIP_BODY(this) )); return

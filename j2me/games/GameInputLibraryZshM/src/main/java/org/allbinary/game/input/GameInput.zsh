@@ -74,7 +74,9 @@ GameInput__m_add_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
-    if (( jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))))) )); then
+    if (( (jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_gameKeyEvent != 0))) )); then
@@ -128,18 +130,20 @@ GameInput__m_removeNonAIInputGameKeyEvents_0() {
     (( jfirst_N69046 = 1 ))
     while true; do
         (( jfirst_N69046 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getSourceId_0(l_gameKeyEvent) != 1))) )); then
+        if (( (jt(jb((jm_getSourceId_0(l_gameKeyEvent) != 1))) && (jexc == 0)) )); then
             (( jm_removeAt_1__hI(l_list, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -175,14 +179,16 @@ GameInput__m_update_0() {
         (( jfirst_N69452 = 1 ))
         while true; do
             (( jfirst_N69452 = 0 ))
-            if (( (!jt(jb(((l_index2 = ((((l_index2 - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            if (( ((!jt(jb(((l_index2 = ((((l_index2 - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            if (( jt(jb((jr_aget(jgetf_objectArray(l_list), l_index2) == l_anyType))) )); then
+            if (( (jt(jb((jr_aget(jgetf_objectArray(l_list), l_index2) == l_anyType))) && (jexc == 0)) )); then
                 (( jm_removeAt_1__hI(l_list, l_index2) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then

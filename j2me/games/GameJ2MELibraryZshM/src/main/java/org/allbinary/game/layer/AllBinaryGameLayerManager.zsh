@@ -65,11 +65,13 @@ AllBinaryGameLayerManager__initFields() {
 functions -M AllBinaryGameLayerManager__initFields 1 1
 AllBinaryGameLayerManager__s_getNullInstance_0() {
     (( AllBinaryGameLayerManager__clinit() ))
-    if (( jt(jb((AllBinaryGameLayerManager__sget_NULL_ALLBINARY_LAYER_MANAGER() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((AllBinaryGameLayerManager__sget_NULL_ALLBINARY_LAYER_MANAGER() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( AllBinaryGameLayerManager__sset_NULL_ALLBINARY_LAYER_MANAGER(AllBinaryGameLayerManager__new_3(jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()), GameInfo__sget_NONE())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( AllBinaryGameLayerManager__sget_NULL_ALLBINARY_LAYER_MANAGER() )); return
     (( 0 )); return
@@ -186,6 +188,9 @@ AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_layerProcessorInterfaceArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N71323 = 1 ))
     while true; do

@@ -157,21 +157,25 @@ ColorAtActionScriptConditionJPanel__m_update_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_xString))) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_xString))))) )); then
+    if (( (jt(jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_xString))) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_xString))))) && (jexc == 0)) )); then
         (( jsetf_x(jm_getPoint_0(ColorAtActionScriptConditionJPanel__uget_colorAtActionScriptConditionInterface(this)), Integer__s_parseInt_1__hS(l_xString)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_yString = jm_getText_0(jm_getColorAtYJTextField_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_yString))) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_yString))))) )); then
+    if (( (jt(jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_yString))) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_yString))))) && (jexc == 0)) )); then
         (( jsetf_y(jm_getPoint_0(ColorAtActionScriptConditionJPanel__uget_colorAtActionScriptConditionInterface(this)), Integer__s_parseInt_1__hS(l_xString)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_log_0(ColorAtActionScriptConditionJPanel__uget_colorAtActionScriptConditionInterface(this)) ))
     if (( (jexc != 0) )); then

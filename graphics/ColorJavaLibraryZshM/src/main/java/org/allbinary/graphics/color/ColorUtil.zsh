@@ -74,7 +74,9 @@ ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor() {
     local -i this=${1/#$jMIN/$jMINX} p_color=${2/#$jMIN/$jMINX}
     local -i l_color=0
     (( l_color = p_color ))
-    if (( jt(jb((jt(jb((jt(jb((jr_iabs(ji((jm_getRed_0(l_color) - jm_getGreen_0(l_color)))) > 20))) || jt(jb((jr_iabs(ji((jm_getRed_0(l_color) - jm_getBlue_0(l_color)))) > 20)))))) || jt(jb((jr_iabs(ji((jm_getGreen_0(l_color) - jm_getBlue_0(l_color)))) > 20)))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jr_iabs(ji((jm_getRed_0(l_color) - jm_getGreen_0(l_color)))) > 20))) || jt(jb((jr_iabs(ji((jm_getRed_0(l_color) - jm_getBlue_0(l_color)))) > 20)))))) || jt(jb((jr_iabs(ji((jm_getGreen_0(l_color) - jm_getBlue_0(l_color)))) > 20)))))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return
@@ -85,8 +87,10 @@ ColorUtil__m_isDark_1__pO__xColor() {
     local -i this=${1/#$jMIN/$jMINX} p_color=${2/#$jMIN/$jMINX}
     local -i l_color=0
     (( l_color = p_color ))
-    if (( jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) < 119))) && jt(jb((jm_getRed_0(l_color) < 119)))))) && jt(jb((jm_getRed_0(l_color) < 119)))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) < 119))) && jt(jb((jm_getRed_0(l_color) < 119)))))) && jt(jb((jm_getRed_0(l_color) < 119)))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

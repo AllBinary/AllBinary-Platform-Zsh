@@ -132,7 +132,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_in
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N70170 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
             break
         fi
         (( l_bufferedImage = jr_aget(l_bufferedImageArray, l_index) ))
@@ -351,7 +351,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_in
                             break
                         fi
                     fi
-                    (( l_nameEnding = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), l_index3)) ))
+                    (( l_nameEnding = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), l_index3)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -420,7 +420,7 @@ SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_in
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_nameEnding = jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), 1), SpriteSplitterUtil__uget__ROW(this))) ))
+                    (( l_nameEnding = jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), 1), SpriteSplitterUtil__uget__ROW(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi

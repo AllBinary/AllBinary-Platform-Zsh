@@ -154,8 +154,10 @@ TimeDelayHelper__m_isElapsed_2__pLL() {
     local -i l_currentTime=0 l_time=0
     (( l_currentTime = p_currentTime ))
     (( l_time = p_time ))
-    if (( jt(jb((jm_getElapsed_1__hL(this, l_currentTime) > l_time))) )); then
+    if (( (jt(jb((jm_getElapsed_1__hL(this, l_currentTime) > l_time))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -166,8 +168,10 @@ TimeDelayHelper__m_isElapsedTNT_1__pL() {
     local -i this=${1/#$jMIN/$jMINX} p_time=${2/#$jMIN/$jMINX}
     local -i l_time=0
     (( l_time = p_time ))
-    if (( jt(jb((jm_getElapsedTNT_0(this) > l_time))) )); then
+    if (( (jt(jb((jm_getElapsedTNT_0(this) > l_time))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

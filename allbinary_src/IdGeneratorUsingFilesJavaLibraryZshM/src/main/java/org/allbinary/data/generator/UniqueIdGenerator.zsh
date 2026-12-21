@@ -96,7 +96,7 @@ UniqueIdGenerator__m_initialize_1__pI() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -105,6 +105,8 @@ UniqueIdGenerator__m_initialize_1__pI() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -127,7 +129,7 @@ UniqueIdGenerator__m_setFile_2__pSS() {
 functions -M UniqueIdGenerator__m_setFile_2__pSS 3 3
 UniqueIdGenerator__m_getNext_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_idData=0 l_idOutData=0 l_idFile=0 l_idOutFile=0 l_idLong=0 l_e=0 l_commonStrings=0 jsave_N73346=0
+    local -i l_idData=0 l_idOutData=0 l_idFile=0 l_idOutFile=0 l_idLong=0 jretv=0 jretf=0 l_e=0 l_commonStrings=0 jsave_N73346=0
     (( l_idData = 0 ))
     (( l_idOutData = 0 ))
     while true; do
@@ -135,7 +137,7 @@ UniqueIdGenerator__m_getNext_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_idData = AbDataInputStream__new_1(l_idFile) ))
+        (( l_idData = jr_keep(AbDataInputStream__new_1(l_idFile), l_idData) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -147,7 +149,7 @@ UniqueIdGenerator__m_getNext_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_idOutData = AbDataOutputStream__new_1(l_idOutFile) ))
+        (( l_idOutData = jr_keep(AbDataOutputStream__new_1(l_idOutFile), l_idOutData) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -159,24 +161,36 @@ UniqueIdGenerator__m_getNext_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toString_0(l_idLong) )); return
+        (( jretv = jm_toString_0(l_idLong) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jretf = 1 ))
+        break
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( l_commonStrings = CommonStrings__s_getInstance_0() ))
-            if (( (jexc != 0) )); then
-                (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( l_commonStrings = CommonStrings__s_getInstance_0() ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jm_put_4__hSOSU__xString_0_String_0(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_ea16df8e8d94d016)), l_e) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+            elif (( (jexc != 0) )); then
+                break
             fi
-            (( jm_put_4__hSOSU__xString_0_String_0(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_ea16df8e8d94d016)), l_e) ))
-            if (( (jexc != 0) )); then
-                (( 0 )); return
-            fi
+            (( jretv = jr_str(jr_lit(jls_af57223e36cdc7bf)) ))
+            (( jretf = 1 ))
+            break
         fi
-        (( jr_str(jr_lit(jls_af57223e36cdc7bf)) )); return
-    fi
+        break
+    done
     (( jsave_N73346 = jexc ))
     (( jexc = 0 ))
     (( jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_idData) ))
@@ -192,6 +206,9 @@ UniqueIdGenerator__m_getNext_0() {
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
+    fi
+    if (( jretf )); then
+        (( jretv )); return
     fi
     (( 0 )); return
 }

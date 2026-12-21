@@ -172,6 +172,9 @@ RequestParams__m_toXmlNode_1__pO__xDocument() {
             break
         fi
         (( l_size = jr_alen(l_keyArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_i = 0 ))
         (( jfirst_N71672 = 1 ))
         while true; do
@@ -214,7 +217,7 @@ RequestParams__m_toXmlNode_1__pO__xDocument() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)))) ))
+            (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -256,6 +259,9 @@ RequestParams__m_toHashMap_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_keyArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -278,7 +284,7 @@ RequestParams__m_toHashMap_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))) ))
+        (( jm_put_2__hSS(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))) ))
         if (( (jexc != 0) )); then
             break
         fi

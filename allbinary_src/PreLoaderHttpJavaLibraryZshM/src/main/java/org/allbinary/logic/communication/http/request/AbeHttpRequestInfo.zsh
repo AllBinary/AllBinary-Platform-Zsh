@@ -56,27 +56,27 @@ AbeHttpRequestInfo__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AbeHttpRequestInfo__uset_httpUserAgent(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_HTTP_USER_AGENT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))))) ))
+    (( AbeHttpRequestInfo__uset_httpUserAgent(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_HTTP_USER_AGENT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AbeHttpRequestInfo__uset_remoteAddress(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))))) ))
+    (( AbeHttpRequestInfo__uset_remoteAddress(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AbeHttpRequestInfo__uset_remoteHost(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_HOST(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))))) ))
+    (( AbeHttpRequestInfo__uset_remoteHost(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_HOST(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AbeHttpRequestInfo__uset_remoteHostByAddr(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_HOST_BY_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))))) ))
+    (( AbeHttpRequestInfo__uset_remoteHostByAddr(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_HOST_BY_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AbeHttpRequestInfo__uset_remotePort(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_PORT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))))) ))
+    (( AbeHttpRequestInfo__uset_remotePort(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_PORT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AbeHttpRequestInfo__uset_requestedFilePath(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REQUEST_FILE_PATH(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))))) ))
+    (( AbeHttpRequestInfo__uset_requestedFilePath(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REQUEST_FILE_PATH(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,11 +109,14 @@ AbeHttpRequestInfo__init_b_1() {
         (( 0 )); return
     fi
     (( AbeHttpRequestInfo__uset_httpUserAgent(this, jgetf_EMPTY_STRING(l_stringUtil)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_enumuration = jm_getHeaderNames_0(l_httpServletRequest) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    while (( jt(jm_hasMoreElements_0(l_enumuration)) )); do
+    while (( (jt(jm_hasMoreElements_0(l_enumuration)) && (jexc == 0)) )); do
         (( l_key = jm_nextElement_0(l_enumuration) ))
         if (( (jexc != 0) )); then
             break
@@ -122,14 +125,19 @@ AbeHttpRequestInfo__init_b_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_indexOf_1__hS(l_key, jr_str(jr_lit(jls_267b6c5bb4183b61))) >= 0))) )); then
+        if (( (jt(jb((jm_indexOf_1__hS(l_key, jr_str(jr_lit(jls_267b6c5bb4183b61))) >= 0))) && (jexc == 0)) )); then
             (( AbeHttpRequestInfo__uset_httpUserAgent(this, jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_4e5044d2eb1a1968)), l_key), jr_str(jr_lit(jls_1b6b494577f802f5))), l_value)) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( AbeHttpRequestInfo__uset_remoteHostByAddr(this, jgetf_EMPTY_STRING(l_stringUtil)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( AbeHttpRequestInfo__uset_remoteAddress(this, jm_getRemoteAddr_0(l_httpServletRequest)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

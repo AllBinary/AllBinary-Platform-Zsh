@@ -153,13 +153,17 @@ AbDatabaseManagement__new_b_1() {
 functions -M AbDatabaseManagement__new_b_1 1 1
 AbDatabaseManagement__m_getHostName_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_addr=0 l_e=0
+    local -i l_addr=0 jret_N71384=0 l_e=0
     while true; do
         (( l_addr = InetAddress__s_getLocalHost_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_getHostName_0(l_addr) )); return
+        (( jret_N71384 = jm_getHostName_0(l_addr) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N71384 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -289,6 +293,9 @@ AbDatabaseManagement__m_addDb_1__pS() {
     (( l_db = p_db ))
     while true; do
         (( l_sqlStatement = jr_concat(jgetf_CREATE_DATABASE(AbDatabaseManagement__uget_sqlStrings(this)), l_db) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), l_sqlStatement) ))
         if (( (jexc != 0) )); then
             break

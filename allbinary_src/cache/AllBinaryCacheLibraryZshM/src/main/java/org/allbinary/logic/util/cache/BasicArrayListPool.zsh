@@ -87,7 +87,7 @@ BasicArrayListPool__m_addAll_1__pO__xBasicArrayList() {
     (( jfirst_N67181 = 1 ))
     while true; do
         (( jfirst_N67181 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_anyType = jr_aget(jgetf_objectArray(l_usedList), l_index) ))
@@ -117,14 +117,14 @@ BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList() {
     (( jfirst_N67421 = 1 ))
     while true; do
         (( jfirst_N67421 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_list = jr_aget(jgetf_objectArray(l_usedList), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_size_0(l_list) == 0))) )); then
+        if (( (jt(jb((jm_size_0(l_list) == 0))) && (jexc == 0)) )); then
             (( jm_removeAt_1__hI(l_usedList, l_index) ))
             if (( (jexc != 0) )); then
                 break
@@ -133,6 +133,8 @@ BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

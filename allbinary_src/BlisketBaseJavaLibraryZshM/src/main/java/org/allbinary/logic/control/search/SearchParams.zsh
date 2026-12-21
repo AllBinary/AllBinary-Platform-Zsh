@@ -273,6 +273,9 @@ SearchParams__m_getFieldsNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_searchValueArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N72169 = 1 ))
     while true; do
@@ -307,7 +310,7 @@ SearchParams__m_getOrderNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
-    (( ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_ORDER(), ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(this))) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_ORDER(), ToDomHelper__s_convertNull_1__hS(jm_getOrder_0(this))) )); return
     (( 0 )); return
 }
 functions -M SearchParams__m_getOrderNode_1__pO__xDocument 2 2
@@ -315,7 +318,7 @@ SearchParams__m_getSortByNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
-    (( ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_SORTBY(), ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(this))) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_SORTBY(), ToDomHelper__s_convertNull_1__hS(jm_getSortBy_0(this))) )); return
     (( 0 )); return
 }
 functions -M SearchParams__m_getSortByNode_1__pO__xDocument 2 2
@@ -323,7 +326,7 @@ SearchParams__m_getLengthNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0
     (( l_document = p_document ))
-    (( ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_LENGTH(), ToDomHelper__s_convertNull_1__hO(jm_getLength_0(this))) )); return
+    (( ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_LENGTH(), ToDomHelper__s_convertNull_1__hS(jm_getLength_0(this))) )); return
     (( 0 )); return
 }
 functions -M SearchParams__m_getLengthNode_1__pO__xDocument 2 2

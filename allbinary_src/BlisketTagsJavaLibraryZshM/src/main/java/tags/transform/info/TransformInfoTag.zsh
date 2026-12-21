@@ -209,11 +209,13 @@ TransformInfoTag__m_setType_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(TransformInfoTag__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4bd686d06fd30ff9)), TransformInfoTag__uget_type(this)), this, jr_str(jr_lit(jls_1ce358cc0793292d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -232,9 +234,13 @@ TransformInfoTag__m_getObjectFile_0() {
 functions -M TransformInfoTag__m_getObjectFile_0 1 1
 TransformInfoTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N71298=0 l_e=0
     while true; do
-        (( ModifyTag__m_doStartTag_0(this) )); return
+        (( jret_N71298 = ModifyTag__m_doStartTag_0(this) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N71298 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

@@ -198,6 +198,9 @@ ModDomHelper__s_createNameValueNodes_3__pOOO() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_keyArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_i = 0 ))
     (( jfirst_N70728 = 1 ))
     while true; do
@@ -219,12 +222,15 @@ ModDomHelper__s_createNameValueNodes_3__pOOO() {
         fi
         if (( jt(jb((l_anyType == 0))) )); then
             (( l_value = jgetf_EMPTY_STRING(l_stringUtil) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb(jisa(jclass(l_anyType), jcid_String))) )); then
-            (( l_value = jm_getNonNull_1__hO__xString(l_stringUtil, l_anyType) ))
+            (( l_value = jm_getNonNull_1__hS(l_stringUtil, l_anyType) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -281,7 +287,7 @@ ModDomHelper__s_createNameValueNodes_4__pOSSO() {
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( l_value = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hI(l_valueVector, l_i)) ))
+        (( l_value = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hI(l_valueVector, l_i)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -327,7 +333,7 @@ ModDomHelper__s_createNameValueIndexNodes_4__pOSSO() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_value = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hI(l_valueVector, l_index)) ))
+        (( l_value = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hI(l_valueVector, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -378,6 +384,9 @@ ModDomHelper__s_createNodeWithValueNodes_3__pOOO() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_keyArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_i = 0 ))
     (( jfirst_N72938 = 1 ))
     while true; do
@@ -396,7 +405,7 @@ ModDomHelper__s_createNodeWithValueNodes_3__pOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_value = jm_getNonNull_1__hO__xString(l_stringUtil, l_anyType) ))
+        (( l_value = jm_getNonNull_1__hS(l_stringUtil, l_anyType) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -97,6 +97,9 @@ AllBinaryVisualDebugVibration__m_vibrate_3__pIII() {
     (( l_type = p_type ))
     (( l_volume = p_volume ))
     (( jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), l_duration) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M AllBinaryVisualDebugVibration__m_vibrate_3__pIII 4 4
@@ -104,8 +107,11 @@ AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    if (( jt(jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this))) )); then
+    if (( (jt(jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this))) && (jexc == 0)) )); then
         (( jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE()) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( jm_process_1__hO__xGraphics(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -114,6 +120,8 @@ AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

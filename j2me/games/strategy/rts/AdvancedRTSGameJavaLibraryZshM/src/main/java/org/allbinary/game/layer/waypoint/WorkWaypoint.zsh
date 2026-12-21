@@ -70,9 +70,11 @@ WorkWaypoint__new_1() {
 functions -M WorkWaypoint__new_1 1 1
 WorkWaypoint__m_visit_1__pO__xUnitLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_unitLayer=${2/#$jMIN/$jMINX}
-    local -i l_unitLayer=0 l_size=0 l_occupyList=0 l_outOfResources=0 l_geologicalGeographicMapCellPosition=0 l_geologicalResource=0 l_index=0 jfirst_N79346=0 l_maxResourceLoad=0 l_waypointInfoHudPaintable=0 l_unitWaypointBehavior=0 l_rtsLayer=0
+    local -i l_unitLayer=0 l_size=0 l_occupyList=0 l_outOfResources=0 l_geologicalGeographicMapCellPosition=0 l_geologicalResource=0 l_index=0 jfirst_N79352=0 l_maxResourceLoad=0 l_waypointInfoHudPaintable=0 l_unitWaypointBehavior=0 l_rtsLayer=0
     (( l_unitLayer = p_unitLayer ))
-    if (( jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this)), 0)))) )); then
+    if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this)), 0)))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_size = jm_size_0(jm_getConnectedWaypointList_0(this)) ))
@@ -88,10 +90,10 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer() {
         (( l_geologicalGeographicMapCellPosition = 0 ))
         (( l_geologicalResource = 0 ))
         (( l_index = jm_size_0(l_occupyList) ))
-        (( jfirst_N79346 = 1 ))
+        (( jfirst_N79352 = 1 ))
         while true; do
-            (( jfirst_N79346 = 0 ))
-            if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+            (( jfirst_N79352 = 0 ))
+            if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
             fi
             (( l_geologicalGeographicMapCellPosition = jm_get_1__hI(l_occupyList, l_index) ))
@@ -102,7 +104,7 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_getTotal_0(l_geologicalResource) >= 1))) )); then
+            if (( (jt(jb((jm_getTotal_0(l_geologicalResource) >= 1))) && (jexc == 0)) )); then
                 (( l_outOfResources = 0 ))
                 (( l_maxResourceLoad = jm_getMaxResourceLoad_0(l_unitLayer) ))
                 if (( (jexc != 0) )); then
@@ -116,6 +118,8 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -125,11 +129,13 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((WorkWaypoint__uget_ownerLayer(this) == jm_getRtsLayer_0(l_waypointInfoHudPaintable)))) )); then
+        if (( (jt(jb((WorkWaypoint__uget_ownerLayer(this) == jm_getRtsLayer_0(l_waypointInfoHudPaintable)))) && (jexc == 0)) )); then
             (( jm_updateSelectionInfo_0(l_waypointInfoHudPaintable) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         if (( jt(jnot(l_outOfResources)) )); then
             (( l_unitWaypointBehavior = jm_getWaypointBehavior_0(l_unitLayer) ))
@@ -137,16 +143,18 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer() {
                 (( 0 )); return
             fi
             (( l_rtsLayer = 0 ))
-            while (( jt(jb((jm_size_0(jm_getConnectedWaypointList_0(this)) > 0))) )); do
+            while (( (jt(jb((jm_size_0(jm_getConnectedWaypointList_0(this)) > 0))) && (jexc == 0)) )); do
                 (( l_rtsLayer = jm_get_1__hI(jm_getConnectedWaypointList_0(this), 0) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jm_isDestroyed_0(l_rtsLayer)) )); then
+                if (( (jt(jm_isDestroyed_0(l_rtsLayer)) && (jexc == 0)) )); then
                     (( jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 else
                     (( jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior, 0, l_rtsLayer) ))
                     if (( (jexc != 0) )); then

@@ -135,7 +135,7 @@ LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception))) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -225,7 +225,7 @@ LogFormatUtil__m_getO_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_exception=${2/#$jMIN/$jMINX}
     local -i l_exception=0 l_stringBuffer=0 l_exceptionAsString=0
     (( l_exception = p_exception ))
-    if (( jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))))) )); then
+    if (( (jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -253,11 +253,13 @@ LogFormatUtil__m_getO_1__pO__xAny() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))))) )); then
+        if (( (jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jm_append_1__hS(l_stringBuffer, jgetf_NULL_STRING(LogFormatUtil__uget_stringUtil(this))) ))
             if (( (jexc != 0) )); then
@@ -265,6 +267,8 @@ LogFormatUtil__m_getO_1__pO__xAny() {
             fi
         fi
         (( jm_toString_0(l_stringBuffer) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return
     fi

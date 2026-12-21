@@ -90,8 +90,10 @@ BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII() {
 functions -M BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII 3 3
 BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_size_0(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this)) > 0))) )); then
+    if (( (jt(jb((jm_size_0(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this)) > 0))) && (jexc == 0)) )); then
         (( jm_removeAt_1__hI(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), 0) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( BasicArrayListS__new_1(BasicGeographicMapExtractedPathsCacheFactory__uget_maxPaths(this)) )); return
     fi
@@ -109,7 +111,7 @@ BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList()
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N67035 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_release_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list, l_index)) ))

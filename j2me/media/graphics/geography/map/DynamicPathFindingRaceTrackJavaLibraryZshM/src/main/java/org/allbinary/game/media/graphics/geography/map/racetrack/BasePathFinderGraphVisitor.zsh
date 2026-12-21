@@ -84,7 +84,7 @@ BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_Ba
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N70307 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_startPathFindingNode = jm_get_1__hI(l_startPathFindingNodeList, l_index) ))
@@ -110,8 +110,10 @@ BasePathFinderGraphVisitor__m_isValid_1__pO__xGraphPath() {
     local -i this=${1/#$jMIN/$jMINX} p_graphPath=${2/#$jMIN/$jMINX}
     local -i l_graphPath=0
     (( l_graphPath = p_graphPath ))
-    if (( jt(jb((jt(jb((jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) > BasePathFinderGraphVisitor__uget_edgeMinimum(this)))) && jt(jb((jm_getWeight_0(l_graphPath) < BasePathFinderGraphVisitor__uget_maxPathWeight(this))))))) && jt(jb((jm_getWeight_0(l_graphPath) > BasePathFinderGraphVisitor__uget_minPathWeight(this))))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) > BasePathFinderGraphVisitor__uget_edgeMinimum(this)))) && jt(jb((jm_getWeight_0(l_graphPath) < BasePathFinderGraphVisitor__uget_maxPathWeight(this))))))) && jt(jb((jm_getWeight_0(l_graphPath) > BasePathFinderGraphVisitor__uget_minPathWeight(this))))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -126,23 +128,29 @@ BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xGraphPath() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) < BasePathFinderGraphVisitor__uget_edgeMinimum(this)))) )); then
+    if (( (jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) < BasePathFinderGraphVisitor__uget_edgeMinimum(this)))) && (jexc == 0)) )); then
         (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_fc6f49738319b48b)), jr_strOfLong(jm_size_0(jm_getEdgeList_0(l_graphPath))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getWeight_0(l_graphPath) <= BasePathFinderGraphVisitor__uget_minPathWeight(this)))) )); then
+    if (( (jt(jb((jm_getWeight_0(l_graphPath) <= BasePathFinderGraphVisitor__uget_minPathWeight(this)))) && (jexc == 0)) )); then
         (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_6efc13e1bf6f2f02)), jr_strOfLong(jm_getWeight_0(l_graphPath)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getWeight_0(l_graphPath) >= BasePathFinderGraphVisitor__uget_maxPathWeight(this)))) )); then
+    if (( (jt(jb((jm_getWeight_0(l_graphPath) >= BasePathFinderGraphVisitor__uget_maxPathWeight(this)))) && (jexc == 0)) )); then
         (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_9501c9647bb5268f)), jr_strOfLong(jm_getWeight_0(l_graphPath)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_toString_0(l_stringBuffer) )); return
     (( 0 )); return

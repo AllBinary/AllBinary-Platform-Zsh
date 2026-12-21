@@ -83,11 +83,13 @@ PlatformInputMappingFactory__m_getPersistentInputMappingInstance_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0 l_commonStrings=0
     while true; do
-        if (( jt(jb((PlatformInputMappingFactory__uget_inputToGameKeyMapping(this) == PersistentInputMapping__s_getNullInstance_0()))) )); then
+        if (( (jt(jb((PlatformInputMappingFactory__uget_inputToGameKeyMapping(this) == PersistentInputMapping__s_getNullInstance_0()))) && (jexc == 0)) )); then
             (( PlatformInputMappingFactory__uset_inputToGameKeyMapping(this, MotionLaptopGameInputMapping__new_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done

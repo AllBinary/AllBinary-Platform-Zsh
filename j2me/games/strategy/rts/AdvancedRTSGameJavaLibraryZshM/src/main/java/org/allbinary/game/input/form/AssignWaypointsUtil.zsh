@@ -81,7 +81,7 @@ AssignWaypointsUtil__s_getInstance_0() {
 functions -M AssignWaypointsUtil__s_getInstance_0 0 0
 AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_unitLayer=${2/#$jMIN/$jMINX} p_ownerAdvancedRTSGameLayer=${3/#$jMIN/$jMINX}
-    local -i l_unitLayer=0 l_ownerAdvancedRTSGameLayer=0 l_list=0 l_unitWaypointBehavior=0 l_index=0 jfirst_N79158=0 l_ownedWaypointLayer=0 l_waypointLayer=0 l_e=0 l_commonStrings=0
+    local -i l_unitLayer=0 l_ownerAdvancedRTSGameLayer=0 l_list=0 l_unitWaypointBehavior=0 l_index=0 jfirst_N79164=0 l_ownedWaypointLayer=0 l_waypointLayer=0 l_e=0 l_commonStrings=0
     (( l_unitLayer = p_unitLayer ))
     (( l_ownerAdvancedRTSGameLayer = p_ownerAdvancedRTSGameLayer ))
     while true; do
@@ -94,13 +94,13 @@ AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer() {
             break
         fi
         (( l_index = ji((jm_size_0(l_list) - 1)) ))
-        (( jfirst_N79158 = 1 ))
+        (( jfirst_N79164 = 1 ))
         while true; do
-            if (( (!jfirst_N79158) )); then
+            if (( (!jfirst_N79164) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N79158 = 0 ))
-            if (( (!jt(jb((l_index >= 0)))) )); then
+            (( jfirst_N79164 = 0 ))
+            if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
             (( l_ownedWaypointLayer = jm_get_1__hI(l_list, l_index) ))

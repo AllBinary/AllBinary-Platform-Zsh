@@ -74,14 +74,14 @@ TimeIntervalActionScriptCondition__init_1() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N71645 = 0 ))
-            if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+            if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_childNode = jm_item_1__hI(l_nodeList, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), TimeIntervalActionScriptConditionData__sget_TIME()) == 0))) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), TimeIntervalActionScriptConditionData__sget_TIME()) == 0))) && (jexc == 0)) )); then
                 (( l_interval = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
                 if (( (jexc != 0) )); then
                     break
@@ -90,6 +90,8 @@ TimeIntervalActionScriptCondition__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jthrow(Exception__new_1(jr_str(jr_lit(jls_8cdfcf2d2f8be76f)))) ))
                 if (( (jexc != 0) )); then
@@ -238,12 +240,14 @@ TimeIntervalActionScriptCondition__m_shouldProcess_1__pO__xLong() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isTimeTNT_0(l_timeHelper)) )); then
+    if (( (jt(jm_isTimeTNT_0(l_timeHelper)) && (jexc == 0)) )); then
         (( jm_setStartTimeTNT_0(l_timeHelper) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong(this, l_frame) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

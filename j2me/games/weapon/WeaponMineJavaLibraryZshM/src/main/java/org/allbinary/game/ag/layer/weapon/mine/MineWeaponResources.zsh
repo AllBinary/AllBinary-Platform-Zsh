@@ -59,11 +59,13 @@ MineWeaponResources__initFields() {
 functions -M MineWeaponResources__initFields 1 1
 MineWeaponResources__s_getInstance_0() {
     (( MineWeaponResources__clinit() ))
-    if (( jt(jb((MineWeaponResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((MineWeaponResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( MineWeaponResources__sset_instance(MineWeaponResources__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( MineWeaponResources__sget_instance() )); return
     (( 0 )); return

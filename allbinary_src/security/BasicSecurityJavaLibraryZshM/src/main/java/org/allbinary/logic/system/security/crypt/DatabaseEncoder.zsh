@@ -53,7 +53,7 @@ DatabaseEncoder__new_0() {
 functions -M DatabaseEncoder__new_0 0 0
 DatabaseEncoder__s_encode_1__pA() {
     local -i p_value=${1/#$jMIN/$jMINX}
-    local -i l_value=0 l_array=0 l_stringBuffer=0 l_index=0 jfirst_N69125=0 l_e=0 l_commonStrings=0
+    local -i l_value=0 l_array=0 l_stringBuffer=0 l_index=0 jfirst_N69125=0 jret_N69369=0 l_e=0 l_commonStrings=0
     (( DatabaseEncoder__clinit() ))
     (( l_value = p_value ))
     while true; do
@@ -69,24 +69,30 @@ DatabaseEncoder__s_encode_1__pA() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N69125 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_array))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_array))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_append_1__hS(l_stringBuffer, jm_toString_0(Byte__new_1(jr_aget(l_array, l_index)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((l_index < ji((jr_alen(l_array) - 1))))) )); then
+            if (( (jt(jb((l_index < ji((jr_alen(l_array) - 1))))) && (jexc == 0)) )); then
                 (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toString_0(l_stringBuffer) )); return
+        (( jret_N69369 = jm_toString_0(l_stringBuffer) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N69369 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -141,7 +147,7 @@ DatabaseEncoder__s_decode_1__pS() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_byteOfData = jr_aget(jgetf_objectArray(l_vector), l_index) ))
+            (( l_byteOfData = jr_keep(jr_aget(jgetf_objectArray(l_vector), l_index), l_byteOfData) ))
             if (( (jexc != 0) )); then
                 break
             fi

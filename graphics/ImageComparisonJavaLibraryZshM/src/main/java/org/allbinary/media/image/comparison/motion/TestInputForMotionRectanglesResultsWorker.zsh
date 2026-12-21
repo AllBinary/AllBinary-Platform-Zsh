@@ -138,7 +138,7 @@ TestInputForMotionRectanglesResultsWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_size_0(l_motionRectangleVector) > 0))) )); then
+        if (( (jt(jb((jm_size_0(l_motionRectangleVector) > 0))) && (jexc == 0)) )); then
             (( l_rectangle = jm_get_1__hI(l_motionRectangleVector, 0) ))
             if (( (jexc != 0) )); then
                 break
@@ -152,6 +152,9 @@ TestInputForMotionRectanglesResultsWorker__m_run_0() {
                 break
             fi
             (( l_size = jr_alen(l_inputTypeNameArray) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( l_index = 0 ))
             (( jfirst_N72859 = 1 ))
             while true; do
@@ -174,7 +177,7 @@ TestInputForMotionRectanglesResultsWorker__m_run_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jb((jm_compareTo_1__hS(jm_getName_0(l_inputRobotInterface), TempInputRobotNames__sget_DX_NAME()) == 0))) )); then
+                if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_inputRobotInterface), TempInputRobotNames__sget_DX_NAME()) == 0))) && (jexc == 0)) )); then
                     (( jm_mousePress_1__hU(l_inputRobotInterface, InputEvent__sget_BUTTON1_MASK()) ))
                     if (( (jexc != 0) )); then
                         break
@@ -271,11 +274,15 @@ TestInputForMotionRectanglesResultsWorker__m_run_0() {
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             done
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( TestInputForMotionRectanglesResultsWorker__uset_index(this, jladd(TestInputForMotionRectanglesResultsWorker__uget_index(this), 1)) ))
         (( jm_remove_1__hO__xMotionRectangles(jm_getMotionRectanglesVector_0(this), l_motionRectangles) ))

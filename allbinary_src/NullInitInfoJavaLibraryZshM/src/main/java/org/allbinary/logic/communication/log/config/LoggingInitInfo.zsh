@@ -214,11 +214,13 @@ LoggingInitInfo__s_getTypeList_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isEnabled_0(l_logConfigInfo)) )); then
+        if (( (jt(jm_isEnabled_0(l_logConfigInfo)) && (jexc == 0)) )); then
             (( jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

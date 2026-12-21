@@ -83,7 +83,7 @@ GameNotification__m_add_3__pSOO__xString_Integer_BasicColor() {
     (( l_string = p_string ))
     (( l_seconds = p_seconds ))
     (( l_basicColor = p_basicColor ))
-    if (( jt(jnot(jm_contains_1__hS(GameNotification__uget_stringList(this), l_string))) )); then
+    if (( (jt(jnot(jm_contains_1__hS(GameNotification__uget_stringList(this), l_string))) && (jexc == 0)) )); then
         (( jm_add_1__hS(GameNotification__uget_stringList(this), l_string) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -96,6 +96,8 @@ GameNotification__m_add_3__pSOO__xString_Integer_BasicColor() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

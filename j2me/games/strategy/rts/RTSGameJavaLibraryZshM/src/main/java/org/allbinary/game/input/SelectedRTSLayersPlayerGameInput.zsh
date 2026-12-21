@@ -137,8 +137,10 @@ SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
-    if (( jt(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer)) )); then
+    if (( (jt(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer)) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -147,23 +149,23 @@ SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer() {
 functions -M SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer 2 2
 SelectedRTSLayersPlayerGameInput__m_upgrade_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyChanged=0 l_index=0 jfirst_N90874=0 l_rtsLayer=0 l_capital=0 l_upgradeCost=0 l_rtsPlayerGameInput=0
+    local -i l_anyChanged=0 l_index=0 jfirst_N90880=0 l_rtsLayer=0 l_capital=0 l_upgradeCost=0 l_rtsPlayerGameInput=0
     (( l_anyChanged = 0 ))
     (( l_index = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1)) ))
-    (( jfirst_N90874 = 1 ))
+    (( jfirst_N90880 = 1 ))
     while true; do
-        if (( (!jfirst_N90874) )); then
+        if (( (!jfirst_N90880) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N90874 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        (( jfirst_N90880 = 0 ))
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_rtsLayer = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isUpgradeable_0(l_rtsLayer)) )); then
+        if (( (jt(jm_isUpgradeable_0(l_rtsLayer)) && (jexc == 0)) )); then
             (( l_capital = jm_getCapital_0(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this)) ))
             if (( (jexc != 0) )); then
                 break
@@ -172,7 +174,7 @@ SelectedRTSLayersPlayerGameInput__m_upgrade_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((l_upgradeCost <= jm_getTotalMoney_0(l_capital)))) )); then
+            if (( (jt(jb((l_upgradeCost <= jm_getTotalMoney_0(l_capital)))) && (jexc == 0)) )); then
                 (( l_anyChanged = 1 ))
                 (( jm_add_1__hU(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), UpgradeSound__s_getInstance_0()) ))
                 if (( (jexc != 0) )); then
@@ -186,24 +188,32 @@ SelectedRTSLayersPlayerGameInput__m_upgrade_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this)))) )); then
+                if (( (jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this)))) && (jexc == 0)) )); then
                     (( jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), SelectedRTSLayersPlayerGameInput__uget_upgradeGameNotificationEvent(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jm_add_1__hU(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), ErrorSound__s_getInstance_0()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this)))) )); then
+                if (( (jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this)))) && (jexc == 0)) )); then
                     (( jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), SelectedRTSLayersPlayerGameInput__uget_noMoneyGameNotificationEvent(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -224,20 +234,20 @@ SelectedRTSLayersPlayerGameInput__m_upgrade_0() {
 functions -M SelectedRTSLayersPlayerGameInput__m_upgrade_0 1 1
 SelectedRTSLayersPlayerGameInput__m_downgrade_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyChanged=0 l_index=0 jfirst_N91689=0 l_rtsLayer=0 l_downgradeCost=0 l_capital=0 l_rtsPlayerGameInput=0
+    local -i l_anyChanged=0 l_index=0 jfirst_N91695=0 l_rtsLayer=0 l_downgradeCost=0 l_capital=0 l_rtsPlayerGameInput=0
     (( l_anyChanged = 0 ))
     (( l_index = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) ))
-    (( jfirst_N91689 = 1 ))
+    (( jfirst_N91695 = 1 ))
     while true; do
-        (( jfirst_N91689 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        (( jfirst_N91695 = 0 ))
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_rtsLayer = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isDowngradeable_0(l_rtsLayer)) )); then
+        if (( (jt(jm_isDowngradeable_0(l_rtsLayer)) && (jexc == 0)) )); then
             (( l_anyChanged = 1 ))
             (( jm_add_1__hU(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), DowngradeSound__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
@@ -259,12 +269,16 @@ SelectedRTSLayersPlayerGameInput__m_downgrade_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this)))) )); then
+            if (( (jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this)))) && (jexc == 0)) )); then
                 (( jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), SelectedRTSLayersPlayerGameInput__uget_downgradeGameNotificationEvent(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -315,7 +329,7 @@ SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI() {
 functions -M SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI 2 2
 SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_size=0 l_key=0 l_index=0 jfirst_N92691=0 l_gameKeyEvent=0 l_e=0
+    local -i l_layerManager=0 l_size=0 l_key=0 l_index=0 jfirst_N92697=0 l_gameKeyEvent=0 l_e=0
     (( l_layerManager = p_layerManager ))
     while true; do
         (( l_size = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_list(this)) ))
@@ -324,12 +338,12 @@ SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager()
         fi
         (( l_key = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N92691 = 1 ))
+        (( jfirst_N92697 = 1 ))
         while true; do
-            if (( (!jfirst_N92691) )); then
+            if (( (!jfirst_N92697) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N92691 = 0 ))
+            (( jfirst_N92697 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -337,7 +351,7 @@ SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager()
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_key = jm_getKey_0(l_gameKeyEvent) ))
+            (( l_key = jr_keep(jm_getKey_0(l_gameKeyEvent), l_key) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -390,7 +404,7 @@ SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_selectedLayer == CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) )); then
+    if (( (jt(jb((l_selectedLayer == CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && (jexc == 0)) )); then
         (( jm_deselectAll_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -399,12 +413,16 @@ SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
-        if (( jt(jnot(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer))) )); then
+        if (( (jt(jnot(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer))) && (jexc == 0)) )); then
             (( jm_add_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     (( SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) ))
@@ -445,7 +463,7 @@ SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestro
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) > 0))) )); then
+    if (( (jt(jb((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) > 0))) && (jexc == 0)) )); then
         (( jm_clear_0(jm_getPreSelectedRTSLayersList_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -460,12 +478,16 @@ SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestro
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) )); then
+    if (( (jt(jb((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) ))
     (( 0 )); return
@@ -473,8 +495,10 @@ SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestro
 functions -M SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer 2 2
 SelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jm_isAnyRTSLayerSelected_0(this)) )); then
+    if (( (jt(jm_isAnyRTSLayerSelected_0(this)) && (jexc == 0)) )); then
         (( jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1))) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( CollidableDestroyableDamageableLayer__s_getNullInstance_0() )); return
     fi
@@ -483,7 +507,7 @@ SelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0() {
 functions -M SelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0 1 1
 SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_index=0 jfirst_N94467=0 l_rtsLayer=0
+    local -i l_stringBuffer=0 l_index=0 jfirst_N94473=0 l_rtsLayer=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -501,13 +525,13 @@ SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0() {
         (( 0 )); return
     fi
     (( l_index = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1)) ))
-    (( jfirst_N94467 = 1 ))
+    (( jfirst_N94473 = 1 ))
     while true; do
-        if (( (!jfirst_N94467) )); then
+        if (( (!jfirst_N94473) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N94467 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        (( jfirst_N94473 = 0 ))
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_rtsLayer = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this), l_index) ))
@@ -527,7 +551,7 @@ SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0() {
 functions -M SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0 1 1
 SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_index=0 jfirst_N94839=0 l_rtsLayer=0
+    local -i l_stringBuffer=0 l_index=0 jfirst_N94845=0 l_rtsLayer=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -545,13 +569,13 @@ SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0() {
         (( 0 )); return
     fi
     (( l_index = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1)) ))
-    (( jfirst_N94839 = 1 ))
+    (( jfirst_N94845 = 1 ))
     while true; do
-        if (( (!jfirst_N94839) )); then
+        if (( (!jfirst_N94845) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N94839 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        (( jfirst_N94845 = 0 ))
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_rtsLayer = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this), l_index) ))
@@ -575,15 +599,15 @@ SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0() {
 functions -M SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0 1 1
 SelectedRTSLayersPlayerGameInput__m_deselectAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N95070=0 l_rtsLayer=0
+    local -i l_index=0 jfirst_N95076=0 l_rtsLayer=0
     (( l_index = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1)) ))
-    (( jfirst_N95070 = 1 ))
+    (( jfirst_N95076 = 1 ))
     while true; do
-        if (( (!jfirst_N95070) )); then
+        if (( (!jfirst_N95076) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N95070 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        (( jfirst_N95076 = 0 ))
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_rtsLayer = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_index) ))
@@ -603,7 +627,9 @@ SelectedRTSLayersPlayerGameInput__m_deselectAll_0() {
 functions -M SelectedRTSLayersPlayerGameInput__m_deselectAll_0 1 1
 SelectedRTSLayersPlayerGameInput__m_isAnyRTSLayerSelected_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) == 0))) )); then
+    if (( (jt(jb((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) == 0))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return

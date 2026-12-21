@@ -66,7 +66,9 @@ functions -M DeleteValidationView__new_1 1 1
 DeleteValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_billingAddressesEntity=0
-    if (( jt(jb((jm_getUserName_0(jm_getWeblisketSession_0(this)) != 0))) )); then
+    if (( (jt(jb((jm_getUserName_0(jm_getWeblisketSession_0(this)) != 0))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_billingAddressesEntity = BillingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this))) ))

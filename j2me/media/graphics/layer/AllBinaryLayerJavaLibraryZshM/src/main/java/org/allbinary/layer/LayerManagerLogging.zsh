@@ -224,7 +224,7 @@ LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolea
 functions -M LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean 4 4
 LayerManagerLogging__m_log_1__pO__xLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_size=0 l_commonSeps=0 l_allBinaryLayer=0 l_index=0 jfirst_N72946=0
+    local -i l_layerManager=0 l_size=0 l_commonSeps=0 l_allBinaryLayer=0 l_index=0 jfirst_N72952=0
     (( l_layerManager = p_layerManager ))
     (( jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this))) ))
     if (( (jexc != 0) )); then
@@ -248,12 +248,12 @@ LayerManagerLogging__m_log_1__pO__xLayerManager() {
     fi
     (( l_allBinaryLayer = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N72946 = 1 ))
+    (( jfirst_N72952 = 1 ))
     while true; do
-        if (( (!jfirst_N72946) )); then
+        if (( (!jfirst_N72952) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72946 = 0 ))
+        (( jfirst_N72952 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

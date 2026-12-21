@@ -80,11 +80,13 @@ GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_gameLayer=${2/#$jMIN/$jMINX}
     local -i l_gameLayer=0
     (( l_gameLayer = p_gameLayer ))
-    if (( jt(jnot(jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -119,12 +121,12 @@ GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 GeographicMapEventHandler__m_fireEvent_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N69976=0 l_gameLayer=0 l_e=0
+    local -i l_index=0 jfirst_N69982=0 l_gameLayer=0 l_e=0
     (( l_index = jm_size_0(GeographicMapEventHandler__uget_list(this)) ))
-    (( jfirst_N69976 = 1 ))
+    (( jfirst_N69982 = 1 ))
     while true; do
-        (( jfirst_N69976 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        (( jfirst_N69982 = 0 ))
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         while true; do

@@ -111,11 +111,13 @@ BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener() {
     local -i this=${1/#$jMIN/$jMINX} p_playerListener=${2/#$jMIN/$jMINX}
     local -i l_playerListener=0
     (( l_playerListener = p_playerListener ))
-    if (( jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -196,7 +198,7 @@ BasicPlayer__m_setMediaTime_1__pL() {
 functions -M BasicPlayer__m_setMediaTime_1__pL 2 2
 BasicPlayer__m_start_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setState_1__hU(this, Player__sget_STARTED()) ))
+    (( jm_setState_1__hI(this, Player__sget_STARTED()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

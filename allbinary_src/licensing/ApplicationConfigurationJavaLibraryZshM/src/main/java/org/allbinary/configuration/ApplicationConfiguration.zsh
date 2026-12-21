@@ -53,11 +53,13 @@ ApplicationConfiguration__initFields() {
 functions -M ApplicationConfiguration__initFields 1 1
 ApplicationConfiguration__s_getInstance_0() {
     (( ApplicationConfiguration__clinit() ))
-    if (( jt(jb((ApplicationConfiguration__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((ApplicationConfiguration__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( ApplicationConfiguration__sset_instance(ApplicationConfiguration__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( ApplicationConfiguration__sget_instance() )); return
     (( 0 )); return
@@ -72,11 +74,13 @@ ApplicationConfiguration__init_0() {
     fi
     (( ApplicationConfiguration__initFields(this) ))
     while true; do
-        if (( jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), ApplicationConfiguration__uget_FILE(this))) )); then
+        if (( (jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), ApplicationConfiguration__uget_FILE(this))) && (jexc == 0)) )); then
             (( jm_read_0(this) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_write_0(this) ))
             if (( (jexc != 0) )); then
@@ -218,33 +222,39 @@ ApplicationConfiguration__m_write_0() {
             break
         fi
         (( l_closeable = l_dataOutputStream ))
-        if (( jt(jm_isFullscreen_0(this)) )); then
+        if (( (jt(jm_isFullscreen_0(this)) && (jexc == 0)) )); then
             (( jm_writeInt_1__hI(l_dataOutputStream, 1) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_writeInt_1__hI(l_dataOutputStream, 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        if (( jt(jm_isProgressBarView_0(this)) )); then
+        if (( (jt(jm_isProgressBarView_0(this)) && (jexc == 0)) )); then
             (( jm_writeInt_1__hI(l_dataOutputStream, 1) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_writeInt_1__hI(l_dataOutputStream, 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        if (( jt(jm_isShowTitleBar_0(this)) )); then
+        if (( (jt(jm_isShowTitleBar_0(this)) && (jexc == 0)) )); then
             (( jm_writeInt_1__hI(l_dataOutputStream, 1) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_writeInt_1__hI(l_dataOutputStream, 0) ))
             if (( (jexc != 0) )); then
@@ -257,14 +267,17 @@ ApplicationConfiguration__m_write_0() {
         fi
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        (( jthrow(l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jthrow(l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-    fi
+        break
+    done
     (( jsave_N73196 = jexc ))
     (( jexc = 0 ))
     (( jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable) ))
@@ -284,13 +297,13 @@ ApplicationConfiguration__m_update_1__pO__xFeature() {
     local -i this=${1/#$jMIN/$jMINX} p_gameFeature=${2/#$jMIN/$jMINX}
     local -i l_gameFeature=0 l_features=0
     (( l_gameFeature = p_gameFeature ))
-    if (( jt(jb((l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0())))) )); then
+    if (( (jt(jb((l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( l_features = Features__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) )); then
-            if (( jt(jnot(jm_isFullscreen_0(this))) )); then
+        if (( (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) && (jexc == 0)) )); then
+            if (( (jt(jnot(jm_isFullscreen_0(this))) && (jexc == 0)) )); then
                 (( jm_setFullscreen_1__hZ(this, 1) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
@@ -299,9 +312,13 @@ ApplicationConfiguration__m_update_1__pO__xFeature() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
-            if (( jt(jm_isFullscreen_0(this)) )); then
+            if (( (jt(jm_isFullscreen_0(this)) && (jexc == 0)) )); then
                 (( jm_setFullscreen_1__hZ(this, 0) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
@@ -310,8 +327,12 @@ ApplicationConfiguration__m_update_1__pO__xFeature() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

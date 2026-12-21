@@ -130,7 +130,7 @@ DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_in
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N69122 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_stringArray))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_stringArray))))) || (jexc != 0)) )); then
             break
         fi
         (( l_string = jr_aget(l_stringArray, l_index) ))
@@ -145,6 +145,9 @@ DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_in
             (( l_minTotalLines = 1 ))
             if (( jt(jb((l_width > l_maxWidth))) )); then
                 (( l_minTotalLines = ji(((jidiv(l_width, l_maxWidth)) + 1)) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
             fi
             (( l_linePortion = jidiv(jm_length_0(l_string), l_minTotalLines) ))
             if (( (jexc != 0) )); then
@@ -161,7 +164,7 @@ DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_in
                     (( l_currentLength = ji((l_size - l_offset)) ))
                 fi
                 if (( jt(jb((ji((l_offset + l_currentLength)) != l_size))) )); then
-                    while (( jt(jb((jt(jb((l_currentLength > 0))) && jt(jb((jm_charAt_1__hI(jr_aget(l_stringArray, l_index), ji((l_offset + l_currentLength))) != 32)))))) )); do
+                    while (( (jt(jb((jt(jb((l_currentLength > 0))) && jt(jb((jm_charAt_1__hI(jr_aget(l_stringArray, l_index), ji((l_offset + l_currentLength))) != 32)))))) && (jexc == 0)) )); do
                         (( l_currentLength = ji((l_currentLength - 1)) ))
                     done
                     if (( (jexc != 0) )); then

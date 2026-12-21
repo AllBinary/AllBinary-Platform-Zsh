@@ -52,7 +52,7 @@ IndexedAnimationToImageArrayUtil__new_0() {
 functions -M IndexedAnimationToImageArrayUtil__new_0 0 0
 IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO() {
     local -i p_width=${1/#$jMIN/$jMINX} p_height=${2/#$jMIN/$jMINX} p_sequentialAnimationInterface=${3/#$jMIN/$jMINX}
-    local -i l_width=0 l_height=0 l_sequentialAnimationInterface=0 l_size=0 l_imageArray=0 l_index=0 jfirst_N71261=0
+    local -i l_width=0 l_height=0 l_sequentialAnimationInterface=0 l_size=0 l_imageArray=0 l_index=0 jfirst_N71302=0
     (( IndexedAnimationToImageArrayUtil__clinit() ))
     (( l_width = p_width ))
     (( l_height = p_height ))
@@ -66,12 +66,12 @@ IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71261 = 1 ))
+    (( jfirst_N71302 = 1 ))
     while true; do
-        if (( (!jfirst_N71261) )); then
+        if (( (!jfirst_N71302) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71261 = 0 ))
+        (( jfirst_N71302 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

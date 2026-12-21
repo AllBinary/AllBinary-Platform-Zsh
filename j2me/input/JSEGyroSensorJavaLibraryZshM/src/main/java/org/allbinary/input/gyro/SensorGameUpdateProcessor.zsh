@@ -81,7 +81,9 @@ SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny() {
 functions -M SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny 2 2
 SensorGameUpdateProcessor__m_isAnySensor_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((SensorGameUpdateProcessor__uget_inputSensor(this) == NoAllBinarySensor__s_getInstance_0()))) )); then
+    if (( (jt(jb((SensorGameUpdateProcessor__uget_inputSensor(this) == NoAllBinarySensor__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     else
         (( 1 )); return

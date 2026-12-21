@@ -69,8 +69,10 @@ TickableLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
-    if (( jt(jm_implmentsTickableInterface_0(l_layerInterface)) )); then
+    if (( (jt(jm_implmentsTickableInterface_0(l_layerInterface)) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

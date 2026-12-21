@@ -58,11 +58,13 @@ InitGameProcessor__new_1() {
 functions -M InitGameProcessor__new_1 1 1
 InitGameProcessor__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jm_isInGame_0(ProgressCanvasFactory__s_getInstance_0())) )); then
+    if (( (jt(jm_isInGame_0(ProgressCanvasFactory__s_getInstance_0())) && (jexc == 0)) )); then
         (( jm_setProcessGameProcessorInit_0(InitGameProcessor__uget_gameCanvas(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

@@ -57,7 +57,7 @@ OpenGLOptions__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_OPTIONS(l_openGLFeatureFactory))) )); then
+    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_OPTIONS(l_openGLFeatureFactory))) && (jexc == 0)) )); then
         (( l_openGLMultipleList = BasicArrayListD__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -102,6 +102,8 @@ OpenGLOptions__m_init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

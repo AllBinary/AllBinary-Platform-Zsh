@@ -70,10 +70,14 @@ PressStartMenuPaintable__init_0() {
         (( 0 )); return
     fi
     (( PressStartMenuPaintable__initFields(this) ))
-    if (( jt(jm_isTouch_0(TouchScreenFactory__s_getInstance_0())) )); then
+    if (( (jt(jm_isTouch_0(TouchScreenFactory__s_getInstance_0())) && (jexc == 0)) )); then
         (( PressStartMenuPaintable__uset_startString(this, PressStartMenuPaintable__uget_PRESS_START(this)) ))
-    elif (( jt(AppletUtil__s_isAppletLoader_1__hO(this)) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(AppletUtil__s_isAppletLoader_1__hO(this)) && (jexc == 0)) )); then
         (( PressStartMenuPaintable__uset_startString(this, PressStartMenuPaintable__uget_KEY_START(this)) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( PressStartMenuPaintable__uset_startString(this, PressStartMenuPaintable__uget_MENU_START(this)) ))
     fi
@@ -118,20 +122,24 @@ PressStartMenuPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    if (( jt(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this))) )); then
-        if (( jt(jm_isFlash_0(this)) )); then
+    if (( (jt(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this))) && (jexc == 0)) )); then
+        if (( (jt(jm_isFlash_0(this)) && (jexc == 0)) )); then
             (( jm_setFlash_1__hZ(this, 0) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jm_setFlash_1__hZ(this, 1) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jm_isFlash_0(this)) )); then
+    if (( (jt(jm_isFlash_0(this)) && (jexc == 0)) )); then
         (( jm_process_1__hO__xGraphics(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -140,6 +148,8 @@ PressStartMenuPaintable__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

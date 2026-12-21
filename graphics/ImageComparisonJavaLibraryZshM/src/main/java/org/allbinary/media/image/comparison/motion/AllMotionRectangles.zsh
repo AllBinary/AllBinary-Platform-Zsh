@@ -135,7 +135,7 @@ AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta(this, l_motionRectangle, l_pixelDelta)) )); then
+        if (( (jt(AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta(this, l_motionRectangle, l_pixelDelta)) && (jexc == 0)) )); then
             (( l_newWidth = ji((jm_getX_0(jm_getPoint_0(l_pixelDelta)) - jgetf_x(jm_getRectangle_0(l_motionRectangle)))) ))
             if (( (jexc != 0) )); then
                 break
@@ -144,23 +144,29 @@ AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((l_newWidth < jgetf_width(jm_getRectangle_0(l_motionRectangle))))) )); then
+            if (( (jt(jb((l_newWidth < jgetf_width(jm_getRectangle_0(l_motionRectangle))))) && (jexc == 0)) )); then
                 (( l_newWidth = jgetf_width(jm_getRectangle_0(l_motionRectangle)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
-            if (( jt(jb((l_newHeight < jgetf_height(jm_getRectangle_0(l_motionRectangle))))) )); then
+            if (( (jt(jb((l_newHeight < jgetf_height(jm_getRectangle_0(l_motionRectangle))))) && (jexc == 0)) )); then
                 (( l_newHeight = jgetf_height(jm_getRectangle_0(l_motionRectangle)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( jm_setSize_2__hII(jm_getRectangle_0(l_motionRectangle), l_newWidth, l_newHeight) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -174,7 +180,7 @@ AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta() {
     local -i this=${1/#$jMIN/$jMINX} p_pixelDelta=${2/#$jMIN/$jMINX}
     local -i l_pixelDelta=0 l_newRectangle=0 l_motionRectangle=0
     (( l_pixelDelta = p_pixelDelta ))
-    if (( jt(jnot(AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO__xPixelDelta(this, l_pixelDelta))) )); then
+    if (( (jt(jnot(AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO__xPixelDelta(this, l_pixelDelta))) && (jexc == 0)) )); then
         (( l_newRectangle = Rectangle__new_4(jm_getX_0(jm_getPoint_0(l_pixelDelta)), jm_getY_0(jm_getPoint_0(l_pixelDelta)), 1, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -191,6 +197,8 @@ AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -201,14 +209,18 @@ AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO__xMotionRect
     (( l_motionRectangle = p_motionRectangle ))
     (( l_pixelDelta = p_pixelDelta ))
     (( l_isPixelLeftOfTheRectangle = 0 ))
-    if (( jt(jb((jgetf_y(jm_getRectangle_0(l_motionRectangle)) > jm_getY_0(jm_getPoint_0(l_pixelDelta))))) )); then
+    if (( (jt(jb((jgetf_y(jm_getRectangle_0(l_motionRectangle)) > jm_getY_0(jm_getPoint_0(l_pixelDelta))))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_4a4a10b8bffd8e35)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jgetf_x(jm_getRectangle_0(l_motionRectangle)) > jm_getX_0(jm_getPoint_0(l_pixelDelta))))) )); then
+    if (( (jt(jb((jgetf_x(jm_getRectangle_0(l_motionRectangle)) > jm_getX_0(jm_getPoint_0(l_pixelDelta))))) && (jexc == 0)) )); then
         (( l_isPixelLeftOfTheRectangle = 1 ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     if (( jt(jnot(l_isPixelLeftOfTheRectangle)) )); then
         (( jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta(this, l_motionRectangle, l_pixelDelta) )); return

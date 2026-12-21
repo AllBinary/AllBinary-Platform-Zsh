@@ -66,7 +66,7 @@ ThrustAIVisitor__m_visit_1__pO__xAny() {
     (( l_anyType = p_anyType ))
     while true; do
         (( l_basicAI = l_anyType ))
-        (( jm_processKeyAI_1__hU(l_basicAI, Canvas__sget_UP()) ))
+        (( jm_processKeyAI_1__hI(l_basicAI, Canvas__sget_UP()) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -81,6 +81,9 @@ ByteUtil__m_xor_2__pAI__xbyteA_byte() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_array) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( l_currentByte = 0 ))
     while (( jt(jb((l_index < l_size))) )); do
@@ -110,6 +113,9 @@ ByteUtil__m_not_1__pA__xbyteA() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_array) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     while (( jt(jb((l_index < l_size))) )); do
         (( jr_aset(l_bytes, l_index, jr_i8(((~jr_aget(l_array, l_index))))) ))
@@ -164,12 +170,17 @@ ByteUtil__m_compare_2__pAA__xbyteA_byteA() {
     local -i l_newByteArray=0 l_oldByteArray=0 l_size=0 l_index=0 jfirst_N67088=0
     (( l_newByteArray = p_newByteArray ))
     (( l_oldByteArray = p_oldByteArray ))
-    if (( jt(jb((jr_alen(l_newByteArray) != jr_alen(l_oldByteArray)))) )); then
+    if (( (jt(jb((jr_alen(l_newByteArray) != jr_alen(l_oldByteArray)))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     else
         :
     fi
     (( l_size = jr_alen(l_newByteArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N67088 = 1 ))
     while true; do
@@ -180,8 +191,10 @@ ByteUtil__m_compare_2__pAA__xbyteA_byteA() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jb((jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index)))) )); then
+        if (( (jt(jb((jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index)))) && (jexc == 0)) )); then
             (( 0 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -198,7 +211,7 @@ ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA() {
     (( l_newSize = p_newSize ))
     (( l_oldByteArray = p_oldByteArray ))
     (( l_stats = p_stats ))
-    if (( jt(jb((l_newSize != jr_alen(l_oldByteArray)))) )); then
+    if (( (jt(jb((l_newSize != jr_alen(l_oldByteArray)))) && (jexc == 0)) )); then
         (( jr_aset(l_stats, 0, ((-1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -211,6 +224,8 @@ ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     else
         (( jr_aset(l_stats, 0, l_newSize) ))
@@ -233,8 +248,10 @@ ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jb((jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index)))) )); then
+        if (( (jt(jb((jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index)))) && (jexc == 0)) )); then
             (( 0 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jr_aset(l_stats, 1, ji((jr_aget(l_stats, 1) + 1))) ))
         if (( (jexc != 0) )); then

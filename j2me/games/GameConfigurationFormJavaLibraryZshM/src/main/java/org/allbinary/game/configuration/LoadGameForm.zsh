@@ -116,12 +116,14 @@ LoadGameForm__m_update_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(l_list) > 0))) )); then
+    if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
         (( jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str(jr_lit(jls_42f6c435eac3d83b)), Choice__sget_EXCLUSIVE()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( LoadGameForm__uset_areChoices(this, 1) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_appendItem_2__hOO__x0_StringItem(LoadGameForm__uget_meUtil(this), this, StringItem__new_3(jr_str(jr_lit(jls_a009317d0f116041)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), LcduiItem__sget_PLAIN())) ))
         if (( (jexc != 0) )); then
@@ -146,11 +148,13 @@ LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(l_list) > 0))) )); then
+    if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
         (( jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_appendItem_2__hOO__x0_ChoiceGroup(LoadGameForm__uget_meUtil(this), this, l_choiceGroup) ))
     if (( (jexc != 0) )); then

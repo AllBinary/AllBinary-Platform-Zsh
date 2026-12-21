@@ -93,8 +93,10 @@ BottomLimiter__m_update_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isShowingAt_0(l_gameAdState)) )); then
+    if (( (jt(jm_isShowingAt_0(l_gameAdState)) && (jexc == 0)) )); then
         (( BottomLimiter__uset_deltaY(this, BottomLimiter__uget_higher(this)) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( BottomLimiter__uset_deltaY(this, BottomLimiter__uget_lower(this)) ))
     fi

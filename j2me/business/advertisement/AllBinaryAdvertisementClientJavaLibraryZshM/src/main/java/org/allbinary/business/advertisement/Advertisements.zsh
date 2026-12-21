@@ -67,11 +67,13 @@ Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_advertisementProcessorInterface=${2/#$jMIN/$jMINX}
     local -i l_advertisementProcessorInterface=0
     (( l_advertisementProcessorInterface = p_advertisementProcessorInterface ))
-    if (( jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -103,7 +105,7 @@ functions -M Advertisements__m_startRandomPage_0 1 1
 Advertisements__m_processRandomPage_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_size=0 l_random=0 l_advertisementProcessorInterface=0
-    if (( jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) )); then
+    if (( (jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) && (jexc == 0)) )); then
         (( l_size = jm_size_0(Advertisements__uget_pageList(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -122,6 +124,8 @@ Advertisements__m_processRandomPage_0() {
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -133,7 +137,7 @@ Advertisements__m_stopAllPage_0() {
     (( jfirst_N67521 = 1 ))
     while true; do
         (( jfirst_N67521 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_pageList(this)), l_index) ))
@@ -155,11 +159,13 @@ Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_advertisementProcessorInterface=${2/#$jMIN/$jMINX}
     local -i l_advertisementProcessorInterface=0
     (( l_advertisementProcessorInterface = p_advertisementProcessorInterface ))
-    if (( jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -171,7 +177,7 @@ Advertisements__m_startAll_0() {
     (( jfirst_N67835 = 1 ))
     while true; do
         (( jfirst_N67835 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index) ))
@@ -196,7 +202,7 @@ Advertisements__m_stopAllBanner_0() {
     (( jfirst_N68024 = 1 ))
     while true; do
         (( jfirst_N68024 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index) ))

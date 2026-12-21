@@ -46,11 +46,13 @@ RightTrackballInputToGameKeyEventAction__initFields() {
 functions -M RightTrackballInputToGameKeyEventAction__initFields 1 1
 RightTrackballInputToGameKeyEventAction__s_getInstance_0() {
     (( RightTrackballInputToGameKeyEventAction__clinit() ))
-    if (( jt(jb((RightTrackballInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((RightTrackballInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( RightTrackballInputToGameKeyEventAction__sset_instance(RightTrackballInputToGameKeyEventAction__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( RightTrackballInputToGameKeyEventAction__sget_instance() )); return
     (( 0 )); return

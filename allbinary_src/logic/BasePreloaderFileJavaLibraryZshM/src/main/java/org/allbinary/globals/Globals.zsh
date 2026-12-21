@@ -129,7 +129,7 @@ Globals__m_init_2__pOS__xClassLoader_String() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_pathString)) )); then
+    if (( (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_pathString)) && (jexc == 0)) )); then
         (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -162,6 +162,8 @@ Globals__m_init_2__pOS__xClassLoader_String() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then

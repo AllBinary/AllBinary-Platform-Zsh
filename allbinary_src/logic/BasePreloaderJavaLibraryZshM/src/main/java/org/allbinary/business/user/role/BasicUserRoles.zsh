@@ -101,8 +101,10 @@ BasicUserRoles__m_getRole_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) == 0))) && (jexc == 0)) )); then
             (( l_userRole )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

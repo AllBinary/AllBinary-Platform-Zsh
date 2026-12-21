@@ -173,7 +173,7 @@ DocumentToNode__s_remove_3__pSSS() {
     (( l_start = p_start ))
     (( l_end = p_end ))
     (( l_startIndex = 0 ))
-    while (( jt(jb((((l_startIndex = jm_indexOf_1__hS(l_documentString, l_start))) != ((-1))))) )); do
+    while (( (jt(jb((((l_startIndex = jm_indexOf_1__hS(l_documentString, l_start))) != ((-1))))) && (jexc == 0)) )); do
         if (( jt(jb((l_startIndex >= 0))) )); then
             (( l_endIndex = jm_indexOf_2__hSI(l_documentString, l_end, l_startIndex) ))
             if (( (jexc != 0) )); then

@@ -66,13 +66,15 @@ DateRangeOrderHistoryTag__m_setStatus_1__pS() {
 functions -M DateRangeOrderHistoryTag__m_setStatus_1__pS 2 2
 DateRangeOrderHistoryTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N69580=0 l_e=0
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(DateRangeOrderHistoryTag__uget_logUtil(this), jr_str(jr_lit(jls_4992944a87aed862)), this, jgetf_DO_START_TAG(DateRangeOrderHistoryTag__uget_tagStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_setName_1__hS(this, jr_str(jr_lit(jls_8fd228b943223a57))) ))
         if (( (jexc != 0) )); then
@@ -82,16 +84,24 @@ DateRangeOrderHistoryTag__m_doStartTag_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getCommand_0(this) != 0))) )); then
-            if (( jt(jb((jm_compareTo_1__hU(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0))) )); then
+        if (( (jt(jb((jm_getCommand_0(this) != 0))) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0))) && (jexc == 0)) )); then
                 :
+            elif (( (jexc != 0) )); then
+                break
             else
-                (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_2a429857243b2311)), jr_strOf(jm_getCommand_0(this))))) ))
+                (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_2a429857243b2311)), jm_getCommand_0(this)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
-            (( StoreValidationTransformTag__m_doStartTag_0(this) )); return
+            (( jret_N69580 = StoreValidationTransformTag__m_doStartTag_0(this) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N69580 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_f4a326b5ac1faccd)))) ))
         if (( (jexc != 0) )); then

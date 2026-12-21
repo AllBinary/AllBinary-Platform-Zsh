@@ -46,11 +46,13 @@ GeologicalGameResources__initFields() {
 functions -M GeologicalGameResources__initFields 1 1
 GeologicalGameResources__s_getInstance_0() {
     (( GeologicalGameResources__clinit() ))
-    if (( jt(jb((GeologicalGameResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((GeologicalGameResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( GeologicalGameResources__sset_instance(GeologicalGameResources__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( GeologicalGameResources__sget_instance() )); return
     (( 0 )); return
@@ -103,8 +105,10 @@ GeologicalGameResources__m_append_2__pSS() {
 functions -M GeologicalGameResources__m_append_2__pSS 3 3
 GeologicalGameResources__m_getString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(AndroidUtil__s_isAndroid_0()) )); then
+    if (( (jt(AndroidUtil__s_isAndroid_0()) && (jexc == 0)) )); then
         (( jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0())) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( BasicGameResources__m_getString_0(this) )); return
     fi

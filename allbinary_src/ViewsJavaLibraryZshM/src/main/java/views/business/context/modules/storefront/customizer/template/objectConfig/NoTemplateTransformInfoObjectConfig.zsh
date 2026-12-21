@@ -126,11 +126,13 @@ NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_cb8e3d315b272f2c)), l_docString), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_storeName = jm_getStoreName_0(jm_getTransformInfoInterface_0(this)) ))
     if (( (jexc != 0) )); then
@@ -172,11 +174,13 @@ NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(NoTemplateTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4f4b33a74005914e)), XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument)), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_newObjectConfigDocument )); return
     (( 0 )); return

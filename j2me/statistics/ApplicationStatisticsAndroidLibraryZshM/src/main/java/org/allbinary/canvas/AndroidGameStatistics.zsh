@@ -136,7 +136,7 @@ AndroidGameStatistics__m_toStringArray_0() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N67467 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_stringArray))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_stringArray))))) || (jexc != 0)) )); then
             break
         fi
         (( jr_aset(AndroidGameStatistics__uget_ANDROID_STRING_ARRAY(this), l_index, jr_aget(l_stringArray, l_index)) ))

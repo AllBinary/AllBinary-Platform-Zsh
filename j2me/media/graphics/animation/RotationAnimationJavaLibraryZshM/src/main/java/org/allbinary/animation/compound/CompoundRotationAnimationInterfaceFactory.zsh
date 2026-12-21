@@ -40,11 +40,13 @@ CompoundRotationAnimationInterfaceFactory__init_2() {
         (( 0 )); return
     fi
     (( CompoundRotationAnimationInterfaceFactory__initFields(this) ))
-    if (( jt(jb((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0()))) )); then
+    if (( (jt(jb((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

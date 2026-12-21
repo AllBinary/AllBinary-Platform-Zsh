@@ -78,7 +78,7 @@ NewWorkFlowFactory__new_0() {
 functions -M NewWorkFlowFactory__new_0 0 0
 NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_hashMap=${3/#$jMIN/$jMINX} p_pageContext=${4/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_hashMap=0 l_pageContext=0 l_className=0 l_params=0 l_classes=0 l_anyType=0 l_e=0 l_commonStrings=0
+    local -i l_abeClientInformation=0 l_hashMap=0 l_pageContext=0 l_className=0 l_params=0 l_classes=0 l_anyType=0 jret_N70319=0 l_e=0 l_commonStrings=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_hashMap = p_hashMap ))
     (( l_pageContext = p_pageContext ))
@@ -115,13 +115,17 @@ NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMa
         if (( (jexc != 0) )); then
             break
         fi
-        (( WorkFlowWrapper__new_1(l_anyType) )); return
+        (( jret_N70319 = WorkFlowWrapper__new_1(l_anyType) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N70319 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -130,6 +134,8 @@ NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMa
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then
@@ -138,7 +144,7 @@ NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMa
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -147,6 +153,8 @@ NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMa
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then
@@ -161,7 +169,7 @@ NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMa
 functions -M NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext 4 4
 NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_className=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_className=0 l_stringUtil=0 l_anyType=0 l_e=0 l_commonStrings=0
+    local -i l_abeClientInformation=0 l_className=0 l_stringUtil=0 l_anyType=0 jret_N71151=0 l_e=0 l_commonStrings=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_className = p_className ))
     while true; do
@@ -169,12 +177,18 @@ NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String(
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((l_className != 0))) && jt(jb((jm_compareTo_1__hS(l_className, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) )); then
+        if (( (jt(jb((jt(jb((l_className != 0))) && jt(jb((jm_compareTo_1__hS(l_className, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) && (jexc == 0)) )); then
             (( l_anyType = jm_getInstance_4__hOSNN__xAbeClientInformationInterface_String_0_0(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, 0, 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( WorkFlowWrapper__new_1(l_anyType) )); return
+            (( jret_N71151 = WorkFlowWrapper__new_1(l_anyType) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N71151 )); return
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jthrow(Exception__new_1(jr_str(jr_lit(jls_c88c4131819340f7)))) ))
             if (( (jexc != 0) )); then
@@ -186,7 +200,7 @@ NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String(
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -195,6 +209,8 @@ NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String(
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then
@@ -203,7 +219,7 @@ NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String(
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -212,6 +228,8 @@ NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String(
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

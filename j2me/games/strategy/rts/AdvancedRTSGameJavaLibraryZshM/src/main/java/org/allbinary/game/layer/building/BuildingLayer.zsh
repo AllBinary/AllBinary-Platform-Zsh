@@ -88,6 +88,9 @@ BuildingLayer__init_17() {
         (( 0 )); return
     fi
     (( BuildingLayer__uset_damageFloatersPaintableInterface(this, jgetf_damageFloatersPaintableInterface(l_buildingPropertiesFactory)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( BuildingLayer__uset_healthBar(this, jm_getHealthBar_1__hO(l_buildingPropertiesFactory, this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -141,12 +144,14 @@ BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface() {
     local -i l_rtsPlayerLayerInterface=0 l_advancedRTSPlayerLayerInterface=0
     (( l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface ))
     (( l_advancedRTSPlayerLayerInterface = l_rtsPlayerLayerInterface ))
-    if (( jt(jm_isLocalPlayer_0(l_advancedRTSPlayerLayerInterface)) )); then
+    if (( (jt(jm_isLocalPlayer_0(l_advancedRTSPlayerLayerInterface)) && (jexc == 0)) )); then
         (( BuildingLayer__uset_local(this, 1) ))
         (( jm_addVisibility_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( BuildingLayer__uset_local(this, 0) ))
     fi
@@ -181,11 +186,13 @@ BuildingLayer__m_onMovement_1__pO__xTrackingEvent() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(this), 0)))) )); then
+        if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(this), 0)))) && (jexc == 0)) )); then
             (( jm_onMovementFound_1__hO(l_layerInterface, BuildingLayer__uget_trackingEvent(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -207,14 +214,16 @@ BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_currentFrame=0 l_size=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
-    if (( jt(jm_isDamaged_0(jm_getHealthInterface_0(this))) )); then
+    if (( (jt(jm_isDamaged_0(jm_getHealthInterface_0(this))) && (jexc == 0)) )); then
         (( jm_setAnimationInterface_1__hU(this, BuildingLayer__uget_destroyAnimationInterface(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jnot(jm_isAlive_0(jm_getHealthInterface_0(this)))) )); then
-        if (( jt(jm_isReadyForExplosion_0(this)) )); then
+    if (( (jt(jnot(jm_isAlive_0(jm_getHealthInterface_0(this)))) && (jexc == 0)) )); then
+        if (( (jt(jm_isReadyForExplosion_0(this)) && (jexc == 0)) )); then
             (( l_currentFrame = jm_getFrame_0(BuildingLayer__uget_destroyAnimationInterface(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -223,19 +232,25 @@ BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( jt(jb((jt(jb((l_currentFrame == l_size))) && jt(jnot(jm_isTimeTNT_0(BuildingLayer__uget_timeDelayHelper(this))))))) )); then
-                if (( jt(jnot(jm_isAlive_0(jm_getHealthInterface_0(this)))) )); then
+            if (( (jt(jb((jt(jb((l_currentFrame == l_size))) && jt(jnot(jm_isTimeTNT_0(BuildingLayer__uget_timeDelayHelper(this))))))) && (jexc == 0)) )); then
+                if (( (jt(jnot(jm_isAlive_0(jm_getHealthInterface_0(this)))) && (jexc == 0)) )); then
                     (( jm_setDestroyed_1__hZ(this, 1) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
+                elif (( (jexc != 0) )); then
+                    (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             else
                 (( jm_nextFrame_0(BuildingLayer__uget_destroyAnimationInterface(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jm_setAnimationInterface_1__hU(this, BuildingLayer__uget_destroyAnimationInterface(this)) ))
             if (( (jexc != 0) )); then
@@ -249,7 +264,7 @@ BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_vibrate_3__hUII__x0_int_int(BuildingLayer__uget_vibration(this), BuildingLayer__uget_duration(this), 0, 0) ))
+            (( jm_vibrate_3__hIII(BuildingLayer__uget_vibration(this), BuildingLayer__uget_duration(this), 0, 0) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -262,6 +277,8 @@ BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager() {
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager) ))
         if (( (jexc != 0) )); then
@@ -404,7 +421,7 @@ BuildingLayer__m_setEfficiency_1__pI() {
 functions -M BuildingLayer__m_setEfficiency_1__pI 2 2
 BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_occupyList=0 l_surroundList=0 l_NO_DIRECTION=0 l_geographicMapDirectionUtil=0 l_pathsList=0 l_occupyGeographicMapCellPosition=0 l_surroundGeographicMapCellPosition=0 l_list=0 l_index2=0 jfirst_N91561=0 l_index=0 jfirst_N91654=0
+    local -i l_occupyList=0 l_surroundList=0 l_NO_DIRECTION=0 l_geographicMapDirectionUtil=0 l_pathsList=0 l_occupyGeographicMapCellPosition=0 l_surroundGeographicMapCellPosition=0 l_list=0 l_index2=0 jfirst_N91567=0 l_index=0 jfirst_N91660=0
     (( l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -426,13 +443,13 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0() {
     (( l_surroundGeographicMapCellPosition = 0 ))
     (( l_list = 0 ))
     (( l_index2 = ji((jm_size_0(l_occupyList) - 1)) ))
-    (( jfirst_N91561 = 1 ))
+    (( jfirst_N91567 = 1 ))
     while true; do
-        if (( (!jfirst_N91561) )); then
+        if (( (!jfirst_N91567) )); then
             (( l_index2 = ji((l_index2 - 1)) ))
         fi
-        (( jfirst_N91561 = 0 ))
-        if (( (!jt(jb((l_index2 >= 0)))) )); then
+        (( jfirst_N91567 = 0 ))
+        if (( ((!jt(jb((l_index2 >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_pathsList = BasicArrayListD__new_0() ))
@@ -444,20 +461,20 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0() {
             break
         fi
         (( l_index = ji((jm_size_0(l_surroundList) - 1)) ))
-        (( jfirst_N91654 = 1 ))
+        (( jfirst_N91660 = 1 ))
         while true; do
-            if (( (!jfirst_N91654) )); then
+            if (( (!jfirst_N91660) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N91654 = 0 ))
-            if (( (!jt(jb((l_index >= 0)))) )); then
+            (( jfirst_N91660 = 0 ))
+            if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
             (( l_surroundGeographicMapCellPosition = jm_get_1__hI(l_surroundList, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) != l_NO_DIRECTION))) )); then
+            if (( (jt(jb((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) != l_NO_DIRECTION))) && (jexc == 0)) )); then
                 (( l_list = BasicArrayListS__new_1(1) ))
                 if (( (jexc != 0) )); then
                     break
@@ -470,6 +487,8 @@ BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -514,7 +533,7 @@ BuildingLayer__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    if (( jt(jm_isVisible_0(this)) )); then
+    if (( (jt(jm_isVisible_0(this)) && (jexc == 0)) )); then
         (( AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -527,6 +546,8 @@ BuildingLayer__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -614,7 +635,7 @@ BuildingLayer__m_setDestroyed_1__pZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isDestroyed_0(this)) )); then
+    if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
         (( jm_removeAll_1__hO(DropCellPositionHistory__s_getInstance_0(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -629,7 +650,7 @@ BuildingLayer__m_setDestroyed_1__pZ() {
                 (( 0 )); return
             fi
         fi
-        if (( jt(jnot(jm_isAlive_0(jm_getHealthInterface_0(this)))) )); then
+        if (( (jt(jnot(jm_isAlive_0(jm_getHealthInterface_0(this)))) && (jexc == 0)) )); then
             (( l_damage = jm_getMaxHealth_0(jm_getHealthInterface_0(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -644,7 +665,7 @@ BuildingLayer__m_setDestroyed_1__pZ() {
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_vibrate_3__hUII__x0_int_int(BuildingLayer__uget_vibration(this), BuildingLayer__uget_duration(this), 0, 0) ))
+                    (( jm_vibrate_3__hIII(BuildingLayer__uget_vibration(this), BuildingLayer__uget_duration(this), 0, 0) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
@@ -653,7 +674,7 @@ BuildingLayer__m_setDestroyed_1__pZ() {
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_vibrate_3__hUII__x0_int_int(BuildingLayer__uget_vibration(this), ji((BuildingLayer__uget_duration(this) * 2)), 0, 0) ))
+                    (( jm_vibrate_3__hIII(BuildingLayer__uget_vibration(this), ji((BuildingLayer__uget_duration(this) * 2)), 0, 0) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
@@ -662,13 +683,17 @@ BuildingLayer__m_setDestroyed_1__pZ() {
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_vibrate_3__hUII__x0_int_int(BuildingLayer__uget_vibration(this), ji((BuildingLayer__uget_duration(this) * 4)), 0, 0) ))
+                    (( jm_vibrate_3__hIII(BuildingLayer__uget_vibration(this), ji((BuildingLayer__uget_duration(this) * 4)), 0, 0) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

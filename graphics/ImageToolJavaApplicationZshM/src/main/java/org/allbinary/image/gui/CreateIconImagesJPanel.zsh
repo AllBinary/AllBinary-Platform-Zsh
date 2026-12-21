@@ -263,11 +263,11 @@ CreateIconImagesJPanel_1__m_run_0() {
             if (( (!jt(jb((l_index2 < l_size)))) )); then
                 break
             fi
-            (( l_width = jm_intValue_0((jm_get_1__hI(l_iconWidthList, l_index2))) ))
+            (( l_width = jr_keep(jm_intValue_0((jm_get_1__hI(l_iconWidthList, l_index2))), l_width) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_height = jm_intValue_0((jm_get_1__hI(l_iconHeightList, l_index2))) ))
+            (( l_height = jr_keep(jm_intValue_0((jm_get_1__hI(l_iconHeightList, l_index2))), l_height) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -286,7 +286,7 @@ CreateIconImagesJPanel_1__m_run_0() {
                     (( l_index = ji((l_index + 1)) ))
                 fi
                 (( jfirst_N74241 = 0 ))
-                if (( (!jt(jb((l_index < jr_alen(l_generatedBufferedImageArray))))) )); then
+                if (( ((!jt(jb((l_index < jr_alen(l_generatedBufferedImageArray))))) || (jexc != 0)) )); then
                     break
                 fi
                 (( l_filePath = jm_getAbsolutePath_0(jr_aget(l_files, l_index)) ))
@@ -325,7 +325,7 @@ CreateIconImagesJPanel_1__m_run_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_newFilePath = jm_toString_0(l_stringMaker) ))
+                (( l_newFilePath = jr_keep(jm_toString_0(l_stringMaker), l_newFilePath) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

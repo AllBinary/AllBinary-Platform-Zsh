@@ -61,13 +61,15 @@ TextItemNumberVisitor__m_visit_1__pO__xAny() {
     local -i l_anyType=0 l_value=0 l_stringValidationUtil=0 l_e=0 l_commonStrings=0
     (( l_anyType = p_anyType ))
     (( l_value = l_anyType ))
-    if (( jt(jb((jm_length_0(l_value) < 2))) )); then
+    if (( (jt(jb((jm_length_0(l_value) < 2))) && (jexc == 0)) )); then
         (( l_stringValidationUtil = StringValidationUtil__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isNumber_1__hS(l_stringValidationUtil, l_value)) )); then
+        if (( (jt(jm_isNumber_1__hS(l_stringValidationUtil, l_value)) && (jexc == 0)) )); then
             (( jgetf_TRUE(BooleanFactory__s_getInstance_0()) )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             while true; do
                 (( jm_fireError_1__hS(TextNotificationUtil__s_getInstance_0(), jr_str(jr_lit(jls_bb8bfbb4e84b5904))) ))
@@ -93,6 +95,8 @@ TextItemNumberVisitor__m_visit_1__pO__xAny() {
             fi
             (( jgetf_FALSE(BooleanFactory__s_getInstance_0()) )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jgetf_FALSE(BooleanFactory__s_getInstance_0()) )); return
     fi

@@ -231,6 +231,9 @@ StringMaker__m_ensureCapacity_1__pI() {
     local -i l_minSize=0 l_oldCapacity=0 l_newCapacity=0 l_copy=0 l_min=0
     (( l_minSize = p_minSize ))
     (( l_oldCapacity = jr_alen(StringMaker__uget_charArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     if (( jt(jb((l_minSize > l_oldCapacity))) )); then
         (( l_newCapacity = ji((l_oldCapacity * 3)) ))
         if (( jt(jb((l_newCapacity < l_minSize))) )); then

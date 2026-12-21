@@ -326,7 +326,7 @@ MirrorImageJPanel_1__m_run_0() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N71588 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
                 break
             fi
             (( MirrorImageJPanel_1__uset_result(this, jm_getImage_3__hOUU(MirrorImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_isSelected_0(MirrorImageJPanel_1__uget_verticleJCheckBox(this)), jm_isSelected_0(MirrorImageJPanel_1__uget_horizontalJCheckBox(this)))) ))
@@ -337,9 +337,11 @@ MirrorImageJPanel_1__m_run_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_isSelected_0(MirrorImageJPanel_1__uget_writeOverOriginalJRadioButton(this))) )); then
+            if (( (jt(jm_isSelected_0(MirrorImageJPanel_1__uget_writeOverOriginalJRadioButton(this))) && (jexc == 0)) )); then
                 :
-            elif (( jt(jm_isSelected_0(MirrorImageJPanel_1__uget_renameJRadioButton(this))) )); then
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jm_isSelected_0(MirrorImageJPanel_1__uget_renameJRadioButton(this))) && (jexc == 0)) )); then
                 (( l_filePath = jm_getAbsolutePath_0(l_file) ))
                 if (( (jexc != 0) )); then
                     break
@@ -348,7 +350,7 @@ MirrorImageJPanel_1__m_run_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_filePath = jr_concat(jr_concat(jm_substring_2__hII(l_filePath, 0, l_extensionIndex), jr_str(jr_lit(jls_f7bad3797e26d7d3))), jgetf_PNG_EXTENSION(MirrorImageJPanel_1__uget_imageStrings(this))) ))
+                (( l_filePath = jr_keep(jr_concat(jr_concat(jm_substring_2__hII(l_filePath, 0, l_extensionIndex), jr_str(jr_lit(jls_f7bad3797e26d7d3))), jgetf_PNG_EXTENSION(MirrorImageJPanel_1__uget_imageStrings(this))), l_filePath) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -356,10 +358,12 @@ MirrorImageJPanel_1__m_run_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_file = File__new_1(l_filePath) ))
+                (( l_file = jr_keep(File__new_1(l_filePath), l_file) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( l_isWritten = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(MirrorImageJPanel_1__uget_result(this), jgetf_PNG(MirrorImageJPanel_1__uget_imageStrings(this)), l_file) ))
             if (( (jexc != 0) )); then

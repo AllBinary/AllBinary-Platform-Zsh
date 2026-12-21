@@ -91,6 +91,9 @@ PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int
             break
         fi
         (( l_mt = ji((jgetf_ONE(l_fixedPoint) - l_t)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_mt3 = jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_mt, l_mt), l_mt) ))
         if (( (jexc != 0) )); then
             break
@@ -115,7 +118,7 @@ PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jr_aget(l_count, 0) < l_maxPoints))) )); then
+        if (( (jt(jb((jr_aget(l_count, 0) < l_maxPoints))) && (jexc == 0)) )); then
             (( jr_aset(l_outX, jr_aget(l_count, 0), l_x) ))
             if (( (jexc != 0) )); then
                 break
@@ -128,6 +131,8 @@ PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

@@ -116,15 +116,23 @@ OrderHistoryHelper__m_setOrderStatus_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(l_status, OrderHistoryData__sget_CANCELLED()) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(l_status, OrderHistoryData__sget_CANCELLED()) == 0))) && (jexc == 0)) )); then
             (( jr_concat(jr_concat(jr_str(jr_lit(jls_fa91f47b739a66f7)), OrderHistoryHelper__uget_id(this)), jr_str(jr_lit(jls_330bb85dfe5ad450))) )); return
-        elif (( jt(jb((jm_compareTo_1__hS(l_status, OrderHistoryData__sget_SHIPPED()) == 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_compareTo_1__hS(l_status, OrderHistoryData__sget_SHIPPED()) == 0))) && (jexc == 0)) )); then
             (( jr_concat(jr_concat(jr_str(jr_lit(jls_fa91f47b739a66f7)), OrderHistoryHelper__uget_id(this)), jr_str(jr_lit(jls_4f0fa9410fd9cbb6))) )); return
-        elif (( jt(jb((jm_compareTo_1__hS(l_status, OrderHistoryData__sget_PREPROCESSING()) == 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_compareTo_1__hS(l_status, OrderHistoryData__sget_PREPROCESSING()) == 0))) && (jexc == 0)) )); then
             (( jr_concat(jr_concat(jr_str(jr_lit(jls_fa91f47b739a66f7)), OrderHistoryHelper__uget_id(this)), jr_str(jr_lit(jls_3b096fc0d1bc4ef1))) )); return
-        elif (( jt(jb((jm_compareTo_1__hS(l_status, OrderHistoryData__sget_PARTIALLYSHIPPED()) == 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_compareTo_1__hS(l_status, OrderHistoryData__sget_PARTIALLYSHIPPED()) == 0))) && (jexc == 0)) )); then
             (( jr_concat(jr_concat(jr_str(jr_lit(jls_fa91f47b739a66f7)), OrderHistoryHelper__uget_id(this)), jr_str(jr_lit(jls_c62e87f809d34d54))) )); return
-        elif (( jt(jb((jm_compareTo_1__hS(l_status, OrderHistoryData__sget_PROCESSING()) == 0))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_compareTo_1__hS(l_status, OrderHistoryData__sget_PROCESSING()) == 0))) && (jexc == 0)) )); then
             (( l_orderHistoryEntityInterface = OrderHistoryEntityFactory__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 break
@@ -134,12 +142,16 @@ OrderHistoryHelper__m_setOrderStatus_0() {
                 break
             fi
             (( jr_concat(jr_concat(jr_str(jr_lit(jls_fa91f47b739a66f7)), OrderHistoryHelper__uget_id(this)), jr_str(jr_lit(jls_3b096fc0d1bc4ef1))) )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(OrderHistoryHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_7e21d2c19b0a4f96))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jr_str(jr_lit(jls_d7a0e0aa54511698)) )); return
         break
@@ -148,11 +160,13 @@ OrderHistoryHelper__m_setOrderStatus_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_5ca548b63034aa72)) ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7e21d2c19b0a4f96)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jr_concat(jr_concat(jr_concat(jr_concat(l_error, jr_str(jr_lit(jls_34f63e976147f4ae))), jr_str(jr_lit(jls_4c99d54b452638f7))), jr_strOf(l_e)), jr_str(jr_lit(jls_34f63e976147f4ae))) )); return
     fi

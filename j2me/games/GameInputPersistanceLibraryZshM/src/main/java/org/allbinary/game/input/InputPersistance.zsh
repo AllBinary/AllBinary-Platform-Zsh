@@ -69,7 +69,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
     while true; do
-        (( l_recordStore = RecordStore__s_openRecordStore_2__hUZ__x0_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1) ))
+        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -105,7 +105,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
         (( l_recordAsBytes = 0 ))
         (( l_byteArrayInputStream = 0 ))
         (( l_inputStream = 0 ))
-        while (( jt(jm_hasNextElement_0(l_recordEnum)) )); do
+        while (( (jt(jm_hasNextElement_0(l_recordEnum)) && (jexc == 0)) )); do
             (( l_id = jm_nextRecordId_0(l_recordEnum) ))
             if (( (jexc != 0) )); then
                 break
@@ -118,30 +118,30 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(InputPersistance__uget_tsUtil(this), l_recordStore, l_id) ))
+            (( l_recordAsBytes = jr_keep(jm_getRecord_2__hOI__xRecordStore_int(InputPersistance__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_recordAsBytes != 0))) )); then
-                (( l_byteArrayInputStream = ByteArrayInputStream__new_1(l_recordAsBytes) ))
+                (( l_byteArrayInputStream = jr_keep(ByteArrayInputStream__new_1(l_recordAsBytes), l_byteArrayInputStream) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_inputStream = DataInputStream__new_1(l_byteArrayInputStream) ))
+                (( l_inputStream = jr_keep(DataInputStream__new_1(l_byteArrayInputStream), l_inputStream) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_hashtable = jm_createHashtable_0(l_stdUtil) ))
+                (( l_hashtable = jr_keep(jm_createHashtable_0(l_stdUtil), l_hashtable) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 (( l_value = 0 ))
-                while (( jt(jb((jm_available_0(l_inputStream) > 0))) )); do
+                while (( (jt(jb((jm_available_0(l_inputStream) > 0))) && (jexc == 0)) )); do
                     (( l_gameActionInputIdAsString = jm_readUTF_0(l_inputStream) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_value = Integer__s_parseInt_1__hS(l_gameActionInputIdAsString) ))
+                    (( l_value = jr_keep(Integer__s_parseInt_1__hS(l_gameActionInputIdAsString), l_value) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -150,25 +150,25 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_value = Integer__s_parseInt_1__hS(jm_readUTF_0(l_inputStream)) ))
+                    (( l_value = jr_keep(Integer__s_parseInt_1__hS(jm_readUTF_0(l_inputStream)), l_value) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                     (( l_inputId = l_value ))
-                    (( l_gameActionInput = jm_getGameKey_1__hI(l_gameKeyFactory, ji(l_gameActionInputId)) ))
+                    (( l_gameActionInput = jr_keep(jm_getGameKey_1__hI(l_gameKeyFactory, ji(l_gameActionInputId)), l_gameActionInput) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_input = jm_getInstanceById_1__hI(l_inputFactory, ji(l_inputId)) ))
+                    (( l_input = jr_keep(jm_getInstanceById_1__hI(l_inputFactory, ji(l_inputId)), l_input) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    if (( jt(jb((jt(jb((l_input == jgetf_NO_INPUT(l_inputFactory)))) || jt(jb((l_gameActionInput == 0)))))) )); then
+                    if (( (jt(jb((jt(jb((l_input == jgetf_NO_INPUT(l_inputFactory)))) || jt(jb((l_gameActionInput == 0)))))) && (jexc == 0)) )); then
                         (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        if (( jt(jb((l_input == jgetf_NO_INPUT(l_inputFactory)))) )); then
+                        if (( (jt(jb((l_input == jgetf_NO_INPUT(l_inputFactory)))) && (jexc == 0)) )); then
                             (( jm_append_1__hS(l_stringBuffer, jgetf_ERROR_LOADING_ID(InputPersistance__uget_persistanceStrings(this))) ))
                             if (( (jexc != 0) )); then
                                 break
@@ -189,6 +189,8 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
                             if (( (jexc != 0) )); then
                                 break
                             fi
+                        elif (( (jexc != 0) )); then
+                            break
                         fi
                         if (( jt(jb((l_gameActionInput == 0))) )); then
                             (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
@@ -216,6 +218,8 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
                                 break
                             fi
                         fi
+                    elif (( (jexc != 0) )); then
+                        break
                     else
                         :
                     fi
@@ -244,14 +248,17 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
         fi
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        (( jthrow(l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jthrow(l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-    fi
+        break
+    done
     (( jsave_N72892 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_recordStore != 0))) )); then
@@ -288,7 +295,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_recordStore = RecordStore__s_openRecordStore_2__hUZ__x0_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1) ))
+        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -317,6 +324,9 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
             break
         fi
         (( l_size = jr_alen(l_inputObjectArray) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_index = 0 ))
         (( jfirst_N76198 = 1 ))
         while true; do
@@ -327,11 +337,11 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_gameActionInput = jr_aget(l_inputObjectArray, l_index) ))
+            (( l_gameActionInput = jr_keep(jr_aget(l_inputObjectArray, l_index), l_gameActionInput) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_list = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_inputObjectArray, l_index)) ))
+            (( l_list = jr_keep(jm_get_1__hO__xAny(l_hashtable, jr_aget(l_inputObjectArray, l_index)), l_list) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -342,7 +352,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
                     (( l_index2 = ji((l_index2 + 1)) ))
                 fi
                 (( jfirst_N76335 = 0 ))
-                if (( (!jt(jb((l_index2 < jm_size_0(l_list))))) )); then
+                if (( ((!jt(jb((l_index2 < jm_size_0(l_list))))) || (jexc != 0)) )); then
                     break
                 fi
                 (( l_gameActionInputIdAsString = jm_toString_0(jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getId_0(l_gameActionInput))) ))
@@ -357,7 +367,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_input = jr_aget(jgetf_objectArray(l_list), l_index2) ))
+                (( l_input = jr_keep(jr_aget(jgetf_objectArray(l_list), l_index2), l_input) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -377,7 +387,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_savedGameBytes = jm_toByteArray_0(l_byteArrayOutputStream) ))
+        (( l_savedGameBytes = jr_keep(jm_toByteArray_0(l_byteArrayOutputStream), l_savedGameBytes) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -387,14 +397,17 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
         fi
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        (( jthrow(l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jthrow(l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-    fi
+        break
+    done
     (( jsave_N75410 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_recordStore != 0))) )); then

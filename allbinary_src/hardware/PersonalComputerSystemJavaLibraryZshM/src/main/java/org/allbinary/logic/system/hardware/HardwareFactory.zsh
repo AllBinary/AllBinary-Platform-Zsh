@@ -73,7 +73,7 @@ HardwareFactory__new_0() {
 functions -M HardwareFactory__new_0 0 0
 HardwareFactory__s_getInstance_1__pO() {
     local -i p_os=${1/#$jMIN/$jMINX}
-    local -i l_os=0 l_operatingSystems=0 l_e=0
+    local -i l_os=0 l_operatingSystems=0 jret_N68407=0 jret_N68371=0 l_e=0
     (( HardwareFactory__clinit() ))
     (( l_os = p_os ))
     while true; do
@@ -81,10 +81,22 @@ HardwareFactory__s_getInstance_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getName_0(l_os), jgetf_LINUX(l_operatingSystems)) == 0))) )); then
-            (( LinuxHardware__new_0() )); return
-        elif (( jt(jb((jm_indexOf_1__hS(jm_getName_0(l_os), jgetf_WINDOWS(l_operatingSystems)) >= 0))) )); then
-            (( WindowsHardware__new_0() )); return
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_os), jgetf_LINUX(l_operatingSystems)) == 0))) && (jexc == 0)) )); then
+            (( jret_N68407 = LinuxHardware__new_0() ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N68407 )); return
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_indexOf_1__hS(jm_getName_0(l_os), jgetf_WINDOWS(l_operatingSystems)) >= 0))) && (jexc == 0)) )); then
+            (( jret_N68371 = WindowsHardware__new_0() ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N68371 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_fb05a5cd33138504)), jm_getName_0(l_os)))) ))
         if (( (jexc != 0) )); then

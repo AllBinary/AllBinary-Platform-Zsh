@@ -141,8 +141,8 @@ StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCel
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((l_list == jm_getImmutableInstance_0(StaticPathGenerator__uget_basicArrayListUtil(this))))) )); then
-            (( l_list = BasicArrayListD__new_0() ))
+        if (( (jt(jb((l_list == jm_getImmutableInstance_0(StaticPathGenerator__uget_basicArrayListUtil(this))))) && (jexc == 0)) )); then
+            (( l_list = jr_keep(BasicArrayListD__new_0(), l_list) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -177,7 +177,7 @@ StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCel
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
-                (( l_pathList = jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO__xBasicGeographicMapCellPositionFactory_BasicArrayList(this, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index)) ))
+                (( l_pathList = jr_keep(jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO__xBasicGeographicMapCellPositionFactory_BasicArrayList(this, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index)), l_pathList) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -197,6 +197,8 @@ StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCel
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( jm_putF_3__hSOS__xString_0_String(StaticPathGenerator__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_20bbba9ebbfe9fd5))), jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), l_list))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
         if (( (jexc != 0) )); then

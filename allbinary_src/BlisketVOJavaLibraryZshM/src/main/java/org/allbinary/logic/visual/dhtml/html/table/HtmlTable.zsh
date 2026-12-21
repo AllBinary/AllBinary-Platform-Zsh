@@ -158,11 +158,13 @@ HtmlTable__m_addRow_1__pO__xHtmlRow() {
     local -i this=${1/#$jMIN/$jMINX} p_htmlRow=${2/#$jMIN/$jMINX}
     local -i l_htmlRow=0
     (( l_htmlRow = p_htmlRow ))
-    if (( jt(jb((HtmlTable__uget_numberOfColumns(this) < jm_getNumberOfColumns_0(l_htmlRow)))) )); then
+    if (( (jt(jb((HtmlTable__uget_numberOfColumns(this) < jm_getNumberOfColumns_0(l_htmlRow)))) && (jexc == 0)) )); then
         (( HtmlTable__uset_numberOfColumns(this, jm_getNumberOfColumns_0(l_htmlRow)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_add_1__hO__xHtmlRow(HtmlTable__uget_htmlRowsVector(this), l_htmlRow) ))
     if (( (jexc != 0) )); then
@@ -179,6 +181,9 @@ HtmlTable__m_toString_0() {
         (( 0 )); return
     fi
     (( l_result = jgetf_EMPTY_STRING(l_stringUtil) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_attributeKeys = jm_toArray_0(jm_keySet_0(HtmlTable__uget_otherAttributes(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -193,7 +198,7 @@ HtmlTable__m_toString_0() {
             (( l_i = ji((l_i + 1)) ))
         fi
         (( jfirst_N69551 = 0 ))
-        if (( (!jt(jb((l_i < jr_alen(l_attributeKeys))))) )); then
+        if (( ((!jt(jb((l_i < jr_alen(l_attributeKeys))))) || (jexc != 0)) )); then
             break
         fi
         (( l_key = jr_aget(l_attributeKeys, l_i) ))
@@ -204,11 +209,13 @@ HtmlTable__m_toString_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) )); then
+        if (( (jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) && (jexc == 0)) )); then
             (( l_result = jr_concat(l_result, l_key) ))
             (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_0477fc9d21efa2ec))) ))
             (( l_result = jr_concat(l_result, l_value) ))
             (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_e40cccceb7367cbb))) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

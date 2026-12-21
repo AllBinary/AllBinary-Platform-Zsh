@@ -50,6 +50,9 @@ CustomTextBoxIndexedAnimationFactory__init_2() {
         (( 0 )); return
     fi
     (( jsetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this), l_fontSize) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( CustomTextBoxIndexedAnimationFactory__uset_maxLength(this, l_maxLength) ))
     (( 0 )); return
 }
@@ -75,6 +78,9 @@ CustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI() {
         (( 0 )); return
     fi
     (( l_abCanvas = jgetf_abCanvas(l_abToGBUtil) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_font = Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -92,9 +98,17 @@ CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(
     local -i l_scaleProperties=0 l_fontSize=0
     (( l_scaleProperties = p_scaleProperties ))
     (( l_fontSize = jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this, l_scaleProperties) ))
-    if (( jt(jb((jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this)) < 6))) )); then
+    if (( (jt(jb((jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this)) < 6))) && (jexc == 0)) )); then
         (( jsetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this), l_fontSize) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

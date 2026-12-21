@@ -125,7 +125,7 @@ ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N69965 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
             break
         fi
         (( l_x = ji((jm_intValue_0(jm_getWidth_0(jm_getImageUnifierCell_0(l_imageUnifierProperties))) * ((l_columnIndex = ((((l_columnIndex + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_columnIndex - 1))) ))

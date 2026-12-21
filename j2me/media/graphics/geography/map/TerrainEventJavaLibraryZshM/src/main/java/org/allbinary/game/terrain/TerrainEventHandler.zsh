@@ -106,11 +106,13 @@ TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener() {
     local -i this=${1/#$jMIN/$jMINX} p_terrainEventListener=${2/#$jMIN/$jMINX}
     local -i l_terrainEventListener=0
     (( l_terrainEventListener = p_terrainEventListener ))
-    if (( jt(jnot(jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -151,7 +153,7 @@ TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     (( jfirst_N69463 = 1 ))
     while true; do
         (( jfirst_N69463 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         while true; do

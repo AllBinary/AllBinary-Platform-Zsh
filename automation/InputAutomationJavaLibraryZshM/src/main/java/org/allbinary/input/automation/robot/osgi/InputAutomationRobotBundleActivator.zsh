@@ -135,7 +135,7 @@ InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext() {
                     (( l_index = ji((l_index + 1)) ))
                 fi
                 (( jfirst_N69417 = 0 ))
-                if (( (!jt(jb((l_index < jr_alen(jm_getInputRobotInterface_0(this)))))) )); then
+                if (( ((!jt(jb((l_index < jr_alen(jm_getInputRobotInterface_0(this)))))) || (jexc != 0)) )); then
                     break
                 fi
                 (( l_inputAutomationRobotChangeEvent = InputAutomationRobotUtil__s_getChangeEvent_1__hU(jr_aget(jm_getInputRobotInterface_0(this), l_index)) ))
@@ -188,7 +188,7 @@ InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext() {
                     (( l_index = ji((l_index + 1)) ))
                 fi
                 (( jfirst_N69869 = 0 ))
-                if (( (!jt(jb((l_index < jr_alen(jm_getInputRobotInterface_0(this)))))) )); then
+                if (( ((!jt(jb((l_index < jr_alen(jm_getInputRobotInterface_0(this)))))) || (jexc != 0)) )); then
                     break
                 fi
                 (( l_inputAutomationRobotChangeEvent = InputAutomationRobotUtil__s_getChangeEvent_1__hU(jr_aget(jm_getInputRobotInterface_0(this), l_index)) ))

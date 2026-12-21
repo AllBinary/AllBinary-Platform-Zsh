@@ -103,7 +103,7 @@ SecretComposite__m_mutilate_1__pA__xbyteA() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N66844 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(SecretComposite__uget_key(this)))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(SecretComposite__uget_key(this)))))) || (jexc != 0)) )); then
             break
         fi
         (( l_value = jr_aget(SecretComposite__uget_key(this), l_index) ))

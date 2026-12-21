@@ -107,7 +107,7 @@ CompleteMotionGestureInputToGameMotionGestureInput__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = BasicArrayListD__new_0() ))
+        (( l_list = jr_keep(BasicArrayListD__new_0(), l_list) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -119,7 +119,7 @@ CompleteMotionGestureInputToGameMotionGestureInput__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = BasicArrayListD__new_0() ))
+        (( l_list = jr_keep(BasicArrayListD__new_0(), l_list) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -131,7 +131,7 @@ CompleteMotionGestureInputToGameMotionGestureInput__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = BasicArrayListD__new_0() ))
+        (( l_list = jr_keep(BasicArrayListD__new_0(), l_list) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -143,7 +143,7 @@ CompleteMotionGestureInputToGameMotionGestureInput__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = BasicArrayListD__new_0() ))
+        (( l_list = jr_keep(BasicArrayListD__new_0(), l_list) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -155,7 +155,7 @@ CompleteMotionGestureInputToGameMotionGestureInput__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = BasicArrayListD__new_0() ))
+        (( l_list = jr_keep(BasicArrayListD__new_0(), l_list) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -167,7 +167,7 @@ CompleteMotionGestureInputToGameMotionGestureInput__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = BasicArrayListD__new_0() ))
+        (( l_list = jr_keep(BasicArrayListD__new_0(), l_list) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -179,7 +179,7 @@ CompleteMotionGestureInputToGameMotionGestureInput__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = BasicArrayListD__new_0() ))
+        (( l_list = jr_keep(BasicArrayListD__new_0(), l_list) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -191,7 +191,7 @@ CompleteMotionGestureInputToGameMotionGestureInput__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = BasicArrayListD__new_0() ))
+        (( l_list = jr_keep(BasicArrayListD__new_0(), l_list) ))
         if (( (jexc != 0) )); then
             break
         fi

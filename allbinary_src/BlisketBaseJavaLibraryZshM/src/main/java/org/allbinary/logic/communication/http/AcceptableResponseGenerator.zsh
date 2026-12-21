@@ -97,11 +97,13 @@ AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AcceptableResponseGenerator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_aa768c412713c340)), l_acceptable), this, jgetf_GET(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         if (( jt(jb((l_acceptable != 0))) )); then
             (( l_size = jm_size_0(l_acceptableResponseUtil) ))
@@ -118,22 +120,26 @@ AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest() {
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
-                if (( jt(jb((jm_compareTo_1__hU(l_acceptable, jm_get_1__hI(l_acceptableResponseUtil, l_index)) == 0))) )); then
-                    (( l_result = jm_getTagName_1__hI(l_acceptableResponseUtil, l_index) ))
+                if (( (jt(jb((jm_compareTo_1__hS(l_acceptable, jm_get_1__hI(l_acceptableResponseUtil, l_index)) == 0))) && (jexc == 0)) )); then
+                    (( l_result = jr_keep(jm_getTagName_1__hI(l_acceptableResponseUtil, l_index), l_result) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             done
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(AcceptableResponseGenerator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_59d2f7c8987bafba)), l_result), this, jgetf_GET(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_result )); return
         break
@@ -141,11 +147,13 @@ AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(AcceptableResponseGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

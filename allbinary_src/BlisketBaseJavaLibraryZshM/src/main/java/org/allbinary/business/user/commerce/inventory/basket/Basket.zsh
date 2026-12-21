@@ -61,7 +61,7 @@ Basket__m_addItem_2__pSS() {
     local -i l_id=0 l_num=0 l_oldNumStr=0 l_oldNumInt=0 l_numInt=0 l_newNumInt=0
     (( l_id = p_id ))
     (( l_num = p_num ))
-    if (( jt(jm_containsKey_1__hS(Basket__uget_items(this), l_id)) )); then
+    if (( (jt(jm_containsKey_1__hS(Basket__uget_items(this), l_id)) && (jexc == 0)) )); then
         (( l_oldNumStr = jr_newString1(jm_get_1__hS(Basket__uget_items(this), l_id)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -82,6 +82,8 @@ Basket__m_addItem_2__pSS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_put_2__hSS(Basket__uget_items(this), l_id, l_num) ))
         if (( (jexc != 0) )); then
@@ -107,11 +109,13 @@ Basket__m_adjustItem_2__pSS() {
     local -i l_id=0 l_num=0
     (( l_id = p_id ))
     (( l_num = p_num ))
-    if (( jt(jb((jm_intValue_0(Integer__s_valueOfString_1(l_num)) > 0))) )); then
+    if (( (jt(jb((jm_intValue_0(Integer__s_valueOfString_1(l_num)) > 0))) && (jexc == 0)) )); then
         (( jm_put_2__hSS(Basket__uget_items(this), l_id, l_num) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_remove_1__hS(Basket__uget_items(this), l_id) ))
         if (( (jexc != 0) )); then
@@ -132,7 +136,7 @@ Basket__m_getTotalWeight_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(l_itemsAndNumberInBasket) > 0))) )); then
+    if (( (jt(jb((jm_size_0(l_itemsAndNumberInBasket) > 0))) && (jexc == 0)) )); then
         (( l_items = jm_keySet_0(l_itemsAndNumberInBasket) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -144,6 +148,9 @@ Basket__m_getTotalWeight_0() {
             (( 0 )); return
         fi
         (( l_size = jr_alen(l_itemArray) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( l_index = 0 ))
         (( jfirst_N73207 = 1 ))
         while true; do
@@ -174,6 +181,8 @@ Basket__m_getTotalWeight_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_toString_0(l_totalWeight) )); return
     (( 0 )); return
@@ -225,7 +234,7 @@ Basket__m_getSubTotal_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(l_itemsAndNumberInBasket) > 0))) )); then
+    if (( (jt(jb((jm_size_0(l_itemsAndNumberInBasket) > 0))) && (jexc == 0)) )); then
         (( l_items = jm_keySet_0(l_itemsAndNumberInBasket) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -243,6 +252,9 @@ Basket__m_getSubTotal_0() {
             (( 0 )); return
         fi
         (( l_size = jr_alen(l_itemArray) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( l_index = 0 ))
         (( jfirst_N74283 = 1 ))
         while true; do
@@ -277,6 +289,8 @@ Basket__m_getSubTotal_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_subTotal )); return
     (( 0 )); return

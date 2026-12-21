@@ -117,6 +117,9 @@ FileListFetcher__m_getFiles_2__pSA__xString_StringA() {
             break
         fi
         (( l_size = jr_alen(l_includeExtensions) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_index = 0 ))
         (( jfirst_N69323 = 1 ))
         while true; do
@@ -265,6 +268,9 @@ FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA() {
             break
         fi
         (( l_size = jr_alen(l_includeExtensions) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_index = 0 ))
         (( jfirst_N70932 = 1 ))
         while true; do

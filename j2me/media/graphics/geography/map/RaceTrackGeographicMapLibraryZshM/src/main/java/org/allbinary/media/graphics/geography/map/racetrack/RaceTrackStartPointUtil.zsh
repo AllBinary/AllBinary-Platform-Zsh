@@ -66,6 +66,9 @@ RaceTrackStartPointUtil__s_get_3__pOOI() {
         (( 0 )); return
     fi
     (( l_geographicMapCellPosition = jgetf_geographicMapCellPosition(l_startPathFindingNode) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_point = jm_getPoint_0(l_geographicMapCellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

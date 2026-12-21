@@ -76,11 +76,13 @@ DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResource
     (( l_basicGameResources = p_basicGameResources ))
     (( l_basicColor = p_basicColor ))
     (( l_animationInterfaceFactoryInterface = 0 ))
-    if (( jt(jb((l_basicColor == jgetf_RED(BasicColorFactory__s_getInstance_0())))) )); then
+    if (( (jt(jb((l_basicColor == jgetf_RED(BasicColorFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( l_animationInterfaceFactoryInterface = jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_basicGameResources)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_animationInterfaceFactoryInterface = NullRotationAnimationFactory__s_getFactoryInstance_0() ))
         if (( (jexc != 0) )); then

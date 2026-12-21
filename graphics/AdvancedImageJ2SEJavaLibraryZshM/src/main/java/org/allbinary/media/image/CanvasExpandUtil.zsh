@@ -99,6 +99,9 @@ CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcesse
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_bufferedImageArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_bufferedImage = 0 ))
     (( l_index = 0 ))
     (( jfirst_N69664 = 1 ))

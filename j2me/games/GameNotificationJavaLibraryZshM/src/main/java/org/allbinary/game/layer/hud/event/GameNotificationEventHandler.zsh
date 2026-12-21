@@ -75,11 +75,13 @@ GameNotificationEventHandler__m_removeAllListeners_0() {
     local -i l_eventListenerInterface=0 l_list=0
     (( l_eventListenerInterface = NullEventListener__sget_NULL_EVENT_LISTENER() ))
     (( l_list = GameNotificationEventHandler__uget_eventListenerInterfaceList(this) ))
-    if (( jt(jb((jm_size_0(l_list) > 0))) )); then
+    if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
         (( l_eventListenerInterface = jr_aget(jgetf_objectArray(l_list), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( BasicEventHandler__m_removeAllListeners_0(this) ))
     if (( (jexc != 0) )); then

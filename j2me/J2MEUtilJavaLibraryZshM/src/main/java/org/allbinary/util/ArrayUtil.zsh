@@ -229,6 +229,9 @@ ArrayUtil__m_reverse_1__pA__xintA() {
     local -i l_intArray=0 l_length=0 l_temp=0 l_size=0 l_index=0 jfirst_N70021=0
     (( l_intArray = p_intArray ))
     (( l_length = ji((jr_alen(l_intArray) - 1)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_temp = 0 ))
     (( l_size = jidiv(l_length, 2) ))
     (( l_index = 0 ))
@@ -328,6 +331,9 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA() {
         (( 0 )); return
     fi
     (( l_endIndex = jr_alen(l_twoDimensionalIntArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_endIndex2 = jr_alen(jr_aget(l_twoDimensionalIntArray, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -356,7 +362,7 @@ ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA() {
             if (( (!jt(jb((l_index2 < l_endIndex2)))) )); then
                 break
             fi
-            (( jm_appendint_1__hU(l_stringBuffer, ji(jr_aget(jr_aget(l_twoDimensionalIntArray, l_index), l_index2))) ))
+            (( jm_appendint_1__hI(l_stringBuffer, jr_aget(jr_aget(l_twoDimensionalIntArray, l_index), l_index2)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -403,7 +409,7 @@ ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N71693 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_objectArray))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_objectArray))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jr_aget(l_objectArray, l_index))) ))
@@ -441,7 +447,7 @@ ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N72073 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_byteArray))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_byteArray))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_appendbyte_1__hI(l_stringBuffer, jr_aget(l_byteArray, l_index)) ))

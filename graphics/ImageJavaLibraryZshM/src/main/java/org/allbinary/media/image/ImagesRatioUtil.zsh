@@ -86,8 +86,13 @@ ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int() {
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_totalImages = p_totalImages ))
     (( l_end = l_totalImages ))
-    if (( jt(jb((jr_alen(l_bufferedImageArray) < l_totalImages))) )); then
+    if (( (jt(jb((jr_alen(l_bufferedImageArray) < l_totalImages))) && (jexc == 0)) )); then
         (( l_end = jr_alen(l_bufferedImageArray) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_ratio = (jd((jf(jl2d(jm_getWidth_0(jr_aget(l_bufferedImageArray, 0)))) / jf(jl2d(jm_getHeight_0(jr_aget(l_bufferedImageArray, 0))))))) ))
     if (( (jexc != 0) )); then
@@ -103,8 +108,10 @@ ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int() {
         if (( (!jt(jb((l_index < l_end)))) )); then
             break
         fi
-        if (( jt(jb((jf(l_ratio) != jf((jd((jf(jl2d(jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)))) / jf(jl2d(jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index))))))))))) )); then
+        if (( (jt(jb((jf(l_ratio) != jf((jd((jf(jl2d(jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)))) / jf(jl2d(jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index))))))))))) && (jexc == 0)) )); then
             (( 0 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -121,8 +128,13 @@ ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int() {
     (( l_totalImages = p_totalImages ))
     (( l_ratio = jd(0.0) ))
     (( l_end = l_totalImages ))
-    if (( jt(jb((jr_alen(l_bufferedImageArray) < l_totalImages))) )); then
+    if (( (jt(jb((jr_alen(l_bufferedImageArray) < l_totalImages))) && (jexc == 0)) )); then
         (( l_end = jr_alen(l_bufferedImageArray) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_index = 0 ))
     (( jfirst_N69929 = 1 ))
@@ -202,7 +214,7 @@ ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jgetf_x(l_point) > 0))) )); then
+    if (( (jt(jb((jgetf_x(l_point) > 0))) && (jexc == 0)) )); then
         (( l_firstColumnBufferedImage = jm_getSubimage_4__hIIII(l_bufferedImage, 0, 0, 1, jm_getHeight_0(l_bufferedImage)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -222,7 +234,7 @@ ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N71318 = 0 ))
-            if (( (!jt(jb((l_index < jgetf_x(l_point))))) )); then
+            if (( ((!jt(jb((l_index < jgetf_x(l_point))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_drawImage_4__hOIIN__xBufferedImage_int_int_0(l_g, l_firstColumnBufferedImage, l_index, 0, 0) ))
@@ -237,8 +249,10 @@ ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jgetf_y(l_point) > 0))) )); then
+    if (( (jt(jb((jgetf_y(l_point) > 0))) && (jexc == 0)) )); then
         (( l_firstRowBufferedImage = jm_getSubimage_4__hIIII(l_bufferedImage, 0, 0, jm_getWidth_0(l_bufferedImage), 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -258,7 +272,7 @@ ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N71759 = 0 ))
-            if (( (!jt(jb((l_index < jgetf_y(l_point))))) )); then
+            if (( ((!jt(jb((l_index < jgetf_y(l_point))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_drawImage_4__hOIIN__xBufferedImage_int_int_0(l_g, l_firstRowBufferedImage, 0, l_index, 0) ))
@@ -273,6 +287,8 @@ ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_drawImage_6__hOIIIIN__xBufferedImage_int_int_int_int_0(l_g, l_bufferedImage, jgetf_x(l_point), jgetf_y(l_point), jm_getWidth_0(l_bufferedImage), jm_getHeight_0(l_bufferedImage), 0) ))
     if (( (jexc != 0) )); then
@@ -289,8 +305,13 @@ ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double() {
     (( l_totalImages = p_totalImages ))
     (( l_ratio = p_ratio ))
     (( l_end = l_totalImages ))
-    if (( jt(jb((jr_alen(l_bufferedImageArray) < l_totalImages))) )); then
+    if (( (jt(jb((jr_alen(l_bufferedImageArray) < l_totalImages))) && (jexc == 0)) )); then
         (( l_end = jr_alen(l_bufferedImageArray) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_fudgedBufferedImageArray = jr_newArray(l_end) ))
     if (( (jexc != 0) )); then

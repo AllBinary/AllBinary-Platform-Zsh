@@ -69,7 +69,7 @@ KeySingletonFactory__clinit() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N72173 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(KeySingletonFactory__uget_keyArray(0)))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(KeySingletonFactory__uget_keyArray(0)))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_keyAsString = AwtKeyEvent__s_getKeyText_1__hO(jr_aget(KeySingletonFactory__uget_keyArray(0), l_index)) ))

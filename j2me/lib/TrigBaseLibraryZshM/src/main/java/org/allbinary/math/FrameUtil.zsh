@@ -100,15 +100,33 @@ FrameUtil__m_adjustAngleToFrameAngle_1__pI() {
     fi
     if (( jt(jb((l_currentAngle > 359))) )); then
         (( l_currentAngle = (ji((l_currentAngle - jgetf_TOTAL_ANGLE(l_angleFactory)))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         while (( jt(jb((l_currentAngle > 359))) )); do
             (( l_currentAngle = (ji((l_currentAngle - jgetf_TOTAL_ANGLE(l_angleFactory)))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         done
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     fi
     if (( jt(jb((l_currentAngle < 0))) )); then
         (( l_currentAngle = (ji((l_currentAngle + jgetf_TOTAL_ANGLE(l_angleFactory)))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         while (( jt(jb((l_currentAngle < 0))) )); do
             (( l_currentAngle = (ji((l_currentAngle + jgetf_TOTAL_ANGLE(l_angleFactory)))) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         done
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     fi
     (( l_currentAngle )); return
     (( 0 )); return

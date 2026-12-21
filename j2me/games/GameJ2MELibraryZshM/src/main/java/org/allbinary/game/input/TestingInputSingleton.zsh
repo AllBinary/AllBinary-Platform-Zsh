@@ -128,7 +128,7 @@ TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterf
 functions -M TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface 2 2
 TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_list=${3/#$jMIN/$jMINX}
-    local -i l_allbinaryLayerManager=0 l_list=0 l_key=0 l_gameKeyEvent=0 l_size=0 l_index=0 jfirst_N79235=0
+    local -i l_allbinaryLayerManager=0 l_list=0 l_key=0 l_gameKeyEvent=0 l_size=0 l_index=0 jfirst_N79241=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_list = p_list ))
     (( l_key = 0 ))
@@ -138,12 +138,12 @@ TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicAr
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N79235 = 1 ))
+    (( jfirst_N79241 = 1 ))
     while true; do
-        if (( (!jfirst_N79235) )); then
+        if (( (!jfirst_N79241) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79235 = 0 ))
+        (( jfirst_N79241 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

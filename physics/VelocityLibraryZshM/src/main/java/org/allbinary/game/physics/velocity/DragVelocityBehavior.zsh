@@ -70,7 +70,7 @@ DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int() {
     (( l_velocityProperties = p_velocityProperties ))
     (( l_nominator = p_nominator ))
     (( l_denominator = p_denominator ))
-    if (( jt(jb((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)) != 0))) )); then
+    if (( (jt(jb((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)) != 0))) && (jexc == 0)) )); then
         (( l_basicDecimal = jm_getVelocityXBasicDecimalP_0(l_velocityProperties) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -83,8 +83,10 @@ DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0))) )); then
+    if (( (jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0))) && (jexc == 0)) )); then
         (( l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -97,6 +99,8 @@ DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -111,7 +115,7 @@ DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getUnscaled_0(l_basicDecimal) != 0))) )); then
+    if (( (jt(jb((jm_getUnscaled_0(l_basicDecimal) != 0))) && (jexc == 0)) )); then
         (( jm_multiplyint_1__hI(l_basicDecimal, l_nominator) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -120,6 +124,8 @@ DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -130,7 +136,7 @@ DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int() {
     (( l_velocityProperties = p_velocityProperties ))
     (( l_nominator = p_nominator ))
     (( l_denominator = p_denominator ))
-    if (( jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0))) )); then
+    if (( (jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0))) && (jexc == 0)) )); then
         (( l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -143,6 +149,8 @@ DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

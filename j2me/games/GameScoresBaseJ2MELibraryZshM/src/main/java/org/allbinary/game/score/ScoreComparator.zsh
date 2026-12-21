@@ -98,11 +98,11 @@ ScoreComparator__m_compare_2__pAA__xbyteA_byteA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_scoreOne = jm_readLong_0(l_inputStreamOne) ))
+        (( l_scoreOne = jr_keep(jm_readLong_0(l_inputStreamOne), l_scoreOne) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_scoreTwo = jm_readLong_0(l_inputStreamTwo) ))
+        (( l_scoreTwo = jr_keep(jm_readLong_0(l_inputStreamTwo), l_scoreTwo) ))
         if (( (jexc != 0) )); then
             break
         fi

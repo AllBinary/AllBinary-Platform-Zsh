@@ -47,11 +47,13 @@ TouchMotionGestureFactory__initFields() {
 functions -M TouchMotionGestureFactory__initFields 1 1
 TouchMotionGestureFactory__s_getInstance_0() {
     (( TouchMotionGestureFactory__clinit() ))
-    if (( jt(jb((TouchMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((TouchMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( TouchMotionGestureFactory__sset_instance(TouchMotionGestureFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( TouchMotionGestureFactory__sget_instance() )); return
     (( 0 )); return

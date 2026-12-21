@@ -113,6 +113,9 @@ AboutPaintable__m_updateMeasurement_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_infoSize = jr_alen(AboutPaintable__uget_info(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N70383 = 1 ))
     while true; do
@@ -132,6 +135,9 @@ AboutPaintable__m_updateMeasurement_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(AboutPaintable__uget_developers(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N70593 = 1 ))
     while true; do
@@ -180,6 +186,9 @@ AboutPaintable__m_paint_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_infoSize = jr_alen(AboutPaintable__uget_info(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N71124 = 1 ))
     while true; do
@@ -199,6 +208,9 @@ AboutPaintable__m_paint_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(AboutPaintable__uget_developers(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N71377 = 1 ))
     while true; do

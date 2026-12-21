@@ -132,7 +132,7 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_templateNameOverride = jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0()))) ))
+    (( l_templateNameOverride = jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -164,11 +164,13 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_16949afddc2239b9)), jr_strOfLong(jm_size_0(l_viewVector))), this, jr_str(jr_lit(jls_430cc90411766328))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_rootView = jm_view_0(l_rootComponentInterface) ))
     if (( (jexc != 0) )); then
@@ -230,7 +232,7 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
@@ -255,6 +257,8 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_replace = Replace__new_2(l_templateKey, l_templateValue) ))
         if (( (jexc != 0) )); then
@@ -268,11 +272,13 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b12089f470591b0e)), l_rootView), this, jr_str(jr_lit(jls_2ed604f302e577dd))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_rootView )); return
     (( 0 )); return
@@ -289,11 +295,13 @@ CompoundContextTransformInfoObjectConfig__m_createInputStream_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7574fd998cc28f6f)), jm_toString_0(jr_newString1(l_completeTemplateViewBytes))), this, jr_str(jr_lit(jls_50860da002e6e439))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_bais )); return
     (( 0 )); return

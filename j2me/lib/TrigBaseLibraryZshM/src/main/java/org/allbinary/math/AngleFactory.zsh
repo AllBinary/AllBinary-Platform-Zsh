@@ -92,6 +92,9 @@ AngleFactory__init_0() {
         (( 0 )); return
     fi
     (( l_total = jr_i16(jr_alen(AngleFactory__uget_angleArray(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( AngleFactory__uset_UP(this, NamedAngle__new_2(jr_i16(0), jgetf_UP(l_commonPhoneStrings))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return

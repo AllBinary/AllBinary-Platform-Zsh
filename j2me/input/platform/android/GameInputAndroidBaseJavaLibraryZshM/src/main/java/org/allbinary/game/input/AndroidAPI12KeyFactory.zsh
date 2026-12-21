@@ -32,11 +32,13 @@ AndroidAPI12KeyFactory__initFields() {
 functions -M AndroidAPI12KeyFactory__initFields 1 1
 AndroidAPI12KeyFactory__s_getAPI12Instance_0() {
     (( AndroidAPI12KeyFactory__clinit() ))
-    if (( jt(jb((AndroidAPI12KeyFactory__sget_instance12() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((AndroidAPI12KeyFactory__sget_instance12() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( AndroidAPI12KeyFactory__sset_instance12(AndroidAPI12KeyFactory__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( AndroidAPI12KeyFactory__sget_instance12() )); return
     (( 0 )); return

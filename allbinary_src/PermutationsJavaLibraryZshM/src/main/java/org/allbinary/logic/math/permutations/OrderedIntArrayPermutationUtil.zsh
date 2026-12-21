@@ -85,15 +85,18 @@ OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA() {
     local -i l_data=0 l_length=0 l_i=0 l_j=0
     (( l_data = p_data ))
     (( l_length = jr_alen(l_data) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_i = ji((l_length - 1)) ))
-    while (( jt(jb((jr_aget(l_data, ji((l_i - 1))) >= jr_aget(l_data, l_i)))) )); do
+    while (( (jt(jb((jr_aget(l_data, ji((l_i - 1))) >= jr_aget(l_data, l_i)))) && (jexc == 0)) )); do
         (( l_i = ji((l_i - 1)) ))
     done
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_j = l_length ))
-    while (( jt(jb((jr_aget(l_data, ji((l_j - 1))) <= jr_aget(l_data, ji((l_i - 1)))))) )); do
+    while (( (jt(jb((jr_aget(l_data, ji((l_j - 1))) <= jr_aget(l_data, ji((l_i - 1)))))) && (jexc == 0)) )); do
         (( l_j = ji((l_j - 1)) ))
     done
     if (( (jexc != 0) )); then

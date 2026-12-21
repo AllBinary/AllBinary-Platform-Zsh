@@ -66,11 +66,13 @@ ProgressCanvasFactory__new_0() {
 functions -M ProgressCanvasFactory__new_0 0 0
 ProgressCanvasFactory__s_getInstance_0() {
     (( ProgressCanvasFactory__clinit() ))
-    if (( jt(jb((ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( ProgressCanvasFactory__sset_PROGRESS_FORM_SCREEN(LazyProgressCanvas__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( ProgressCanvasFactory__sget_PROGRESS_FORM_SCREEN() )); return
     (( 0 )); return

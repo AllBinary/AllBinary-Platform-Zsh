@@ -78,25 +78,33 @@ ImageComparisonSearch__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getHeight_0(l_bufferedImage) != jm_getHeight_0(l_bufferedImage2)))) )); then
+    if (( (jt(jb((jm_getHeight_0(l_bufferedImage) != jm_getHeight_0(l_bufferedImage2)))) && (jexc == 0)) )); then
         (( ImageComparisonSearch__uset_isSameHeight(this, 0) ))
-        if (( jt(jb((ImageComparisonSearch__uget_imageHeight(this) > jm_getHeight_0(l_bufferedImage2)))) )); then
+        if (( (jt(jb((ImageComparisonSearch__uget_imageHeight(this) > jm_getHeight_0(l_bufferedImage2)))) && (jexc == 0)) )); then
             (( ImageComparisonSearch__uset_imageHeight(this, jm_getHeight_0(l_bufferedImage2)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( ImageComparisonSearch__uset_isSameHeight(this, 1) ))
     fi
-    if (( jt(jb((jm_getWidth_0(l_bufferedImage) != jm_getWidth_0(l_bufferedImage2)))) )); then
+    if (( (jt(jb((jm_getWidth_0(l_bufferedImage) != jm_getWidth_0(l_bufferedImage2)))) && (jexc == 0)) )); then
         (( ImageComparisonSearch__uset_isSameWidth(this, 0) ))
-        if (( jt(jb((ImageComparisonSearch__uget_imageWidth(this) > jm_getWidth_0(l_bufferedImage2)))) )); then
+        if (( (jt(jb((ImageComparisonSearch__uget_imageWidth(this) > jm_getWidth_0(l_bufferedImage2)))) && (jexc == 0)) )); then
             (( ImageComparisonSearch__uset_imageWidth(this, jm_getWidth_0(l_bufferedImage2)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( ImageComparisonSearch__uset_isSameWidth(this, 1) ))
     fi
@@ -137,6 +145,9 @@ ImageComparisonSearch__m_getMatchingPercent_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((jf(ImageComparisonSearch__uget_matchingPercent(this)) == jf(jd2f(jl2d(((-1)))))))) )); then
         (( ImageComparisonSearch__uset_matchingPercent(this, jd2f(jd((jf(jd2f(jl2d(ImageComparisonSearch__uget_pixelsThatMatch(this)))) / jf(jd2f(jl2d((ji((ImageComparisonSearch__uget_imageWidth(this) * ImageComparisonSearch__uget_imageHeight(this))))))))))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     fi
     (( ImageComparisonSearch__uget_matchingPercent(this) )); return
     (( 0 )); return

@@ -63,7 +63,7 @@ InputAutomationModuleFactoryFactory__init_2() {
         (( 0 )); return
     fi
     (( l_inputAutomationModuleConfiguration = 0 ))
-    while (( jt(jm_hasNext_0(l_iterator)) )); do
+    while (( (jt(jm_hasNext_0(l_iterator)) && (jexc == 0)) )); do
         (( l_inputAutomationModuleConfiguration = jm_next_0(l_iterator) ))
         if (( (jexc != 0) )); then
             break
@@ -119,7 +119,7 @@ InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfigur
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet(l_helpSet))) )); then
+    if (( (jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet(l_helpSet))) && (jexc == 0)) )); then
         (( l_helpSetEvent = HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -128,6 +128,8 @@ InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfigur
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

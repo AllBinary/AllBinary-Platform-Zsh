@@ -124,7 +124,7 @@ UpKeyEventHandler__m_removeAllListeners_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N67439 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_removeAllListeners_0(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index)) ))
@@ -153,7 +153,7 @@ UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N67640 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface) ))
@@ -182,7 +182,7 @@ UpKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N67872 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_removeListener_1__hO__xEventListenerInterface(jr_aget(UpKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface) ))

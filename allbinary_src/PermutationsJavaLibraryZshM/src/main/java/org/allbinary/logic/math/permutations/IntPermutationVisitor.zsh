@@ -87,6 +87,9 @@ IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_data) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_i = 0 ))
     (( jfirst_N67422 = 1 ))
     while true; do

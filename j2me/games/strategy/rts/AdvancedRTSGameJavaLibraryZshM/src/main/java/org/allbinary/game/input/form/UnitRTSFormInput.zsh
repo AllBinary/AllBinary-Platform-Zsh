@@ -126,6 +126,9 @@ UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamagea
     fi
     (( l_associatedRtsLayer2 = l_associatedRtsLayer ))
     (( l_geographicMapCellPositionArea = jgetf_geographicMapCellPositionAreaBase(l_associatedRtsLayer2) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_geographicMapCellPosition = jm_getNextSurroundingGeographicMapCellPosition_0(l_geographicMapCellPositionArea) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -138,11 +141,13 @@ UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamagea
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jr_aget(UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_itemIndex) == CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) )); then
+    if (( (jt(jb((jr_aget(UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_itemIndex) == CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && (jexc == 0)) )); then
         (( jr_aset(UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_itemIndex, jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition(this, l_layerManager, l_item, l_geographicMapCellPosition)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_selectedCellPoint = jm_getPoint_0(l_geographicMapCellPosition) ))
         if (( (jexc != 0) )); then
@@ -157,6 +162,9 @@ UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamagea
             (( 0 )); return
         fi
         (( l_geographicMapCompositeInterface = jgetf_allBinaryGameLayerManagerP(l_positionedLayer) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -233,7 +241,7 @@ UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_Al
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_cost <= jm_getTotalMoney_0(l_capital)))) )); then
+    if (( (jt(jb((l_cost <= jm_getTotalMoney_0(l_capital)))) && (jexc == 0)) )); then
         (( jm_construct_1__hO__xRTSPlayerLayerInterface(l_layerInterface, l_rtsPlayerLayerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -267,22 +275,28 @@ UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_Al
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) )); then
+        if (( (jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) && (jexc == 0)) )); then
             (( jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), UnitRTSFormInput__uget_newUnitGameNotificationEvent(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) )); then
+        if (( (jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) && (jexc == 0)) )); then
             (( jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), UnitRTSFormInput__uget_noMoneyGameNotificationEvent(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     (( 0 )); return

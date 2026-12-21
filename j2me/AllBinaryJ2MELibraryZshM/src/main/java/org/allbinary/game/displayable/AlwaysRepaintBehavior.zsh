@@ -87,11 +87,13 @@ AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory))) )); then
+    if (( (jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory))) && (jexc == 0)) )); then
         (( jm_process_0(DisplayInfoSingleton__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_thread = Thread__new_2(RepaintRunnable__new_1(l_canvas), AlwaysRepaintBehavior__uget_NAME(this)) ))
         if (( (jexc != 0) )); then

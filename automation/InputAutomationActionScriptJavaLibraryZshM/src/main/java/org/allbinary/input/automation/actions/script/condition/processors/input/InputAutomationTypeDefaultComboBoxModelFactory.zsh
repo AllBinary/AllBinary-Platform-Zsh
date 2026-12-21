@@ -67,6 +67,9 @@ InputAutomationTypeDefaultComboBoxModelFactory__s_getInstance_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_nameArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N67200 = 1 ))
     while true; do
@@ -77,7 +80,7 @@ InputAutomationTypeDefaultComboBoxModelFactory__s_getInstance_0() {
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_addElement_1__hO__xString(l_defaultComboBoxModel, jr_aget(l_nameArray, l_index)) ))
+        (( jm_addElement_1__hS(l_defaultComboBoxModel, jr_aget(l_nameArray, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi

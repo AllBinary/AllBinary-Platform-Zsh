@@ -160,11 +160,15 @@ CellPositionFactory__m_init_2__pII() {
 functions -M CellPositionFactory__m_init_2__pII 3 3
 CellPositionFactory__m_getInstanceColRow_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_i_column=${2/#$jMIN/$jMINX} p_i_row=${3/#$jMIN/$jMINX}
-    local -i l_i_column=0 l_i_row=0 l_e=0 l_commonStrings=0
+    local -i l_i_column=0 l_i_row=0 jret_N68405=0 l_e=0 l_commonStrings=0
     (( l_i_column = p_i_column ))
     (( l_i_row = p_i_row ))
     while true; do
-        (( jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row) )); return
+        (( jret_N68405 = jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N68405 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

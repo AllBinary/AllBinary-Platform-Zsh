@@ -87,11 +87,13 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(TransformInfoPropertiesDocument__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_02928ebd43d97c04)), jr_strOfLong(jm_size_0(l_transformInfoNodeVector))), this, jr_str(jr_lit(jls_9a5b38768899aafe))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_size = jm_size_0(l_transformInfoNodeVector) ))
         if (( (jexc != 0) )); then
@@ -109,11 +111,11 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_node = jm_get_1__hI(l_transformInfoNodeVector, l_index) ))
+            (( l_node = jr_keep(jm_get_1__hI(l_transformInfoNodeVector, l_index), l_node) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_transformInfoProperties = jm_getInstance_1__hO__xNode(TransformInfoPropertiesFactory__s_getInstance_0(), l_node) ))
+            (( l_transformInfoProperties = jr_keep(jm_getInstance_1__hO__xNode(TransformInfoPropertiesFactory__s_getInstance_0(), l_node), l_transformInfoProperties) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -131,7 +133,7 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -140,6 +142,8 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi

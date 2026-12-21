@@ -86,8 +86,10 @@ AppUrlGlobals__m_setWebappPath_1__pS() {
     local -i l_path=0
     (( l_path = p_path ))
     (( AppUrlGlobals__uset_path(this, l_path) ))
-    if (( jt(jnot((jb((jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this), jr_str(jr_lit(jls_d646a899ef00959c)))) || jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this), jr_str(jr_lit(jls_885bf69dc0168f36))))))))) )); then
+    if (( (jt(jnot((jb((jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this), jr_str(jr_lit(jls_d646a899ef00959c)))) || jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this), jr_str(jr_lit(jls_885bf69dc0168f36))))))))) && (jexc == 0)) )); then
         (( AppUrlGlobals__uset_path(this, jr_concat(AppUrlGlobals__uget_path(this), jr_str(jr_lit(jls_d646a899ef00959c)))) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

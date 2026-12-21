@@ -94,11 +94,13 @@ ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__x
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_list == jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))))) )); then
+    if (( (jt(jb((l_list == jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))))) && (jexc == 0)) )); then
         (( l_list = BasicArrayListD__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_add_1__hO__xRelativeRelationship(l_list, l_hardPoint) ))
     if (( (jexc != 0) )); then

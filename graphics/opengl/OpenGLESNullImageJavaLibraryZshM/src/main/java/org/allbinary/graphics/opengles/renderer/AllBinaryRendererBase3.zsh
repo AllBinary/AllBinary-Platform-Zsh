@@ -59,7 +59,7 @@ AllBinaryRendererBase3__m_update_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0 l_openGLESImage=0
     (( l_gl = p_gl ))
-    while (( jt(jb((jm_size_0(AllBinaryRendererBase3__uget_list(this)) > 0))) )); do
+    while (( (jt(jb((jm_size_0(AllBinaryRendererBase3__uget_list(this)) > 0))) && (jexc == 0)) )); do
         (( l_openGLESImage = jm_removeAt_1__hI(AllBinaryRendererBase3__uget_list(this), 0) ))
         if (( (jexc != 0) )); then
             break

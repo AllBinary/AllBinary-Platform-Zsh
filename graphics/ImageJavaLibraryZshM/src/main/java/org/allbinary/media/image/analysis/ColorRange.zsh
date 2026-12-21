@@ -146,8 +146,10 @@ ColorRange__m_isInRange_1__pO__xColor() {
     local -i this=${1/#$jMIN/$jMINX} p_color=${2/#$jMIN/$jMINX}
     local -i l_color=0
     (( l_color = p_color ))
-    if (( jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) >= jm_getMinRed_0(this)))) && jt(jb((jm_getRed_0(l_color) <= jm_getMaxRed_0(this))))))) && jt(jb((jm_getGreen_0(l_color) >= jm_getMinGreen_0(this))))))) && jt(jb((jm_getGreen_0(l_color) <= jm_getMaxGreen_0(this))))))) && jt(jb((jm_getBlue_0(l_color) >= jm_getMinBlue_0(this))))))) && jt(jb((jm_getBlue_0(l_color) <= jm_getMaxBlue_0(this))))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) >= jm_getMinRed_0(this)))) && jt(jb((jm_getRed_0(l_color) <= jm_getMaxRed_0(this))))))) && jt(jb((jm_getGreen_0(l_color) >= jm_getMinGreen_0(this))))))) && jt(jb((jm_getGreen_0(l_color) <= jm_getMaxGreen_0(this))))))) && jt(jb((jm_getBlue_0(l_color) >= jm_getMinBlue_0(this))))))) && jt(jb((jm_getBlue_0(l_color) <= jm_getMaxBlue_0(this))))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

@@ -118,8 +118,10 @@ IndexedAnimation__m_previousFrame_0() {
 functions -M IndexedAnimation__m_previousFrame_0 1 1
 IndexedAnimation__m_isLastFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getFrame_0(this) == ji((jm_getSize_0(this) - 1))))) )); then
+    if (( (jt(jb((jm_getFrame_0(this) == ji((jm_getSize_0(this) - 1))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

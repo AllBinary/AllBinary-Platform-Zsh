@@ -132,6 +132,9 @@ HighScoreUtil__m_saveHighScore_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(HighScoreUtil__uget_highScoresArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     if (( jt(jb((jt(HighScoreUtil__uget_firstTime(this)) && jt(jb((l_size == 0)))))) )); then
         (( jm_putF_3__hSOS__xString_0_String(HighScoreUtil__uget_logUtil(this), jr_str(jr_lit(jls_09b0612f2607d98c)), this, jr_str(jr_lit(jls_a3e56dd859883685))) ))
         if (( (jexc != 0) )); then

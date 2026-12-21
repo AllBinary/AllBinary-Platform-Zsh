@@ -162,6 +162,9 @@ StoreFrontUsersStatistics__m_toHashMap_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_userRoleArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N71151 = 1 ))
     while true; do

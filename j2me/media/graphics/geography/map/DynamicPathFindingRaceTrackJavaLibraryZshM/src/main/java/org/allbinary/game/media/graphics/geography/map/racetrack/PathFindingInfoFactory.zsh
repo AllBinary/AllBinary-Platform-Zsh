@@ -213,7 +213,7 @@ PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicG
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((jt(jb((jt(jb((l_row < jm_getRows_0(l_allBinaryTiledLayer)))) && jt(jb((l_column < jm_getColumns_0(l_allBinaryTiledLayer))))))) && jt(jb((l_row >= 0)))))) && jt(jb((l_column >= 0)))))) )); then
+        if (( (jt(jb((jt(jb((jt(jb((jt(jb((l_row < jm_getRows_0(l_allBinaryTiledLayer)))) && jt(jb((l_column < jm_getColumns_0(l_allBinaryTiledLayer))))))) && jt(jb((l_row >= 0)))))) && jt(jb((l_column >= 0)))))) && (jexc == 0)) )); then
             (( l_goingToGeographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row) ))
             if (( (jexc != 0) )); then
                 break
@@ -227,6 +227,8 @@ PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicG
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

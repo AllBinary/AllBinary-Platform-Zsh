@@ -61,7 +61,7 @@ TextItemUserIdentifierVisitor__m_visit_1__pO__xAny() {
     local -i l_anyType=0 l_value=0 l_charValue=0 l_stringValidationUtil=0 l_e=0 l_commonStrings=0
     (( l_anyType = p_anyType ))
     (( l_value = l_anyType ))
-    if (( jt(jb((jm_length_0(l_value) < 2))) )); then
+    if (( (jt(jb((jm_length_0(l_value) < 2))) && (jexc == 0)) )); then
         (( l_charValue = jm_charAt_1__hI(l_value, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -70,10 +70,14 @@ TextItemUserIdentifierVisitor__m_visit_1__pO__xAny() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isNumber_1__hS(l_stringValidationUtil, l_value)) )); then
+        if (( (jt(jm_isNumber_1__hS(l_stringValidationUtil, l_value)) && (jexc == 0)) )); then
             (( jgetf_TRUE(BooleanFactory__s_getInstance_0()) )); return
-        elif (( jt(jm_isLetter_1__hC(this, l_charValue)) )); then
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
+        elif (( (jt(jm_isLetter_1__hC(this, l_charValue)) && (jexc == 0)) )); then
             (( jgetf_TRUE(BooleanFactory__s_getInstance_0()) )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             while true; do
                 (( jm_fireError_1__hS(TextNotificationUtil__s_getInstance_0(), jr_str(jr_lit(jls_39892b388e8e3f6a))) ))
@@ -99,6 +103,8 @@ TextItemUserIdentifierVisitor__m_visit_1__pO__xAny() {
             fi
             (( jgetf_FALSE(BooleanFactory__s_getInstance_0()) )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jgetf_FALSE(BooleanFactory__s_getInstance_0()) )); return
     fi

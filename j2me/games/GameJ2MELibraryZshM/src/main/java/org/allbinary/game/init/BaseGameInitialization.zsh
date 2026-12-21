@@ -100,7 +100,7 @@ BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_
     local -i l_abeClientInformation=0 l_portion=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_portion = p_portion ))
-    if (( jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -113,6 +113,8 @@ BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -127,10 +129,12 @@ BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandLi
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jnot(jm_isInitialized_0(this))) && jt((jb((jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))))) || jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))))))))))) )); then
+    if (( (jt(jb((jt(jnot(jm_isInitialized_0(this))) && jt((jb((jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))))) || jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))))))))))) && (jexc == 0)) )); then
         (( l_localPortion = 40 ))
-        if (( jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))))) )); then
+        if (( (jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory))))) && (jexc == 0)) )); then
             (( l_localPortion = 8 ))
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jm_setInitialized_1__hZ(this, 1) ))
         if (( (jexc != 0) )); then
@@ -188,6 +192,8 @@ BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandLi
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -200,7 +206,7 @@ BaseGameInitialization__m_resourceInitialization_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jm_resourceAnimationChange_0(this)) && jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))))))) )); then
+    if (( (jt(jb((jt(jm_resourceAnimationChange_0(this)) && jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)))))))) && (jexc == 0)) )); then
         (( jm_clearResources_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -209,25 +215,31 @@ BaseGameInitialization__m_resourceInitialization_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jt(jm_resourceAnimationChange_0(this)) && jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))))))) )); then
+    if (( (jt(jb((jt(jm_resourceAnimationChange_0(this)) && jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))))))) && (jexc == 0)) )); then
         if (( jt(BaseGameInitialization__uget_allLoaded(this)) )); then
             (( jm_clearResources_0(this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
-        if (( jt(jb((jm_size_0(jm_getList_0(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0())) == 0))) )); then
+        if (( (jt(jb((jm_size_0(jm_getList_0(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0())) == 0))) && (jexc == 0)) )); then
             (( jm_init_0(jr_aget(BaseGameInitialization__uget_resourceInitializationArray(this), BaseGameInitialization__uget_EARLY_CHANGABLE_RESOURCES(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jm_init_0(jr_aget(BaseGameInitialization__uget_resourceInitializationArray(this), BaseGameInitialization__uget_GAME_CHANGABLE_RESOURCES(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( BaseGameInitialization__uset_allLoaded(this, 1) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -243,11 +255,15 @@ BaseGameInitialization__m_resourceAnimationChange_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isChangedGameConfiguration_1__hU(l_changedGameFeatureListener, jgetf_SCALE(l_gameConfigurationCentral))) )); then
+    if (( (jt(jm_isChangedGameConfiguration_1__hU(l_changedGameFeatureListener, jgetf_SCALE(l_gameConfigurationCentral))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

@@ -87,8 +87,8 @@ BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptProcessor__uget_DELETE(this)) == 0))) )); then
-        if (( jt(jb(jisa(jclass(jm_getParent_0(this)), jcid_ProfileActionScriptConditionInterface))) )); then
+    if (( (jt(jb((jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptProcessor__uget_DELETE(this)) == 0))) && (jexc == 0)) )); then
+        if (( (jt(jb(jisa(jclass(jm_getParent_0(this)), jcid_ProfileActionScriptConditionInterface))) && (jexc == 0)) )); then
             (( l_profileActionScriptConditionInterface = jm_getParent_0(this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -101,7 +101,11 @@ BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

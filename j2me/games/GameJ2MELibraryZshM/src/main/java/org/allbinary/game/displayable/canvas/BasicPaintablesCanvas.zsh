@@ -71,7 +71,7 @@ BasicPaintablesCanvas__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColor_1__hU(l_graphics, BasicPaintablesCanvas__uget_foregroundColor(this)) ))
+    (( jm_setColor_1__hI(l_graphics, BasicPaintablesCanvas__uget_foregroundColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -82,7 +82,7 @@ BasicPaintablesCanvas__m_paint_1__pO__xGraphics() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N79104 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics) ))

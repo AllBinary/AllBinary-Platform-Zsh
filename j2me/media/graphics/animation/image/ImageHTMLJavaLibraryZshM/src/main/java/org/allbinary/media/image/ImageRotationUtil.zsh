@@ -80,14 +80,16 @@ ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isMutable_0(l_image)) )); then
+    if (( (jt(jm_isMutable_0(l_image)) && (jexc == 0)) )); then
         (( l_originalPlayNImage = 0 ))
-        if (( jt(jm_isMutable_0(l_originalImage)) )); then
+        if (( (jt(jm_isMutable_0(l_originalImage)) && (jexc == 0)) )); then
             (( l_originalHTMLImage = l_originalImage ))
             (( l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_originalHTMLImage = l_originalImage ))
             (( l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage) ))
@@ -117,6 +119,8 @@ ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int() {
             (( 0 )); return
         fi
         (( l_image )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_dea9fd9f3fc99b3a)))) ))
         if (( (jexc != 0) )); then

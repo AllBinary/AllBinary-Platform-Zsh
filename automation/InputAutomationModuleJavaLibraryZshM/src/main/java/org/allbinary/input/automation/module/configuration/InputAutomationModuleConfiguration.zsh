@@ -210,7 +210,7 @@ InputAutomationModuleConfiguration__m_init_1__pO__xAbeClientInformationInterface
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this, jm_getInstance_2__hOO__xAbeClientInformationInterface_0(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this))) ))
+        (( jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this, jm_getInstance_2__hOS__xAbeClientInformationInterface_String(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -242,7 +242,7 @@ InputAutomationModuleConfiguration__m_toDomNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_classNameNode = ModDomHelper__s_createTextNode_3__hOSO__xDocument_String_0(l_document, DynamicObjectData__sget_NAME(), jm_getClassName_0(this)) ))
+    (( l_classNameNode = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, DynamicObjectData__sget_NAME(), jm_getClassName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

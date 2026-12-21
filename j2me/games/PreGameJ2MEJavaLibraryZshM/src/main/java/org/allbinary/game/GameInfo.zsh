@@ -167,8 +167,10 @@ GameInfo__m_setCurrentLevel_1__pI() {
 functions -M GameInfo__m_setCurrentLevel_1__pI 2 2
 GameInfo__m_nextGameLevel_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getCurrentLevel_0(this) < jm_getHighestLevel_0(this)))) )); then
+    if (( (jt(jb((jm_getCurrentLevel_0(this) < jm_getHighestLevel_0(this)))) && (jexc == 0)) )); then
         (( GameInfo__uset_currentLevel(this, ji((GameInfo__uget_currentLevel(this) + 1))) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_putF_3__hSOS__xString_0_String(GameInfo__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NEXT(CommonLabels__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), GameInfo__uget_NEW_LEVEL(this)), jm_getCurrentLevel_0(this))), this, GameInfo__uget_NEXT_GAME_LEVEL(this)) ))
     if (( (jexc != 0) )); then
@@ -179,16 +181,20 @@ GameInfo__m_nextGameLevel_0() {
 functions -M GameInfo__m_nextGameLevel_0 1 1
 GameInfo__m_previousGameLevel_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getCurrentLevel_0(this) > 1))) )); then
+    if (( (jt(jb((jm_getCurrentLevel_0(this) > 1))) && (jexc == 0)) )); then
         (( GameInfo__uset_currentLevel(this, ji((GameInfo__uget_currentLevel(this) - 1))) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M GameInfo__m_previousGameLevel_0 1 1
 GameInfo__m_isLastLevel_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getCurrentLevel_0(this) >= jm_getHighestLevel_0(this)))) )); then
+    if (( (jt(jb((jm_getCurrentLevel_0(this) >= jm_getHighestLevel_0(this)))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

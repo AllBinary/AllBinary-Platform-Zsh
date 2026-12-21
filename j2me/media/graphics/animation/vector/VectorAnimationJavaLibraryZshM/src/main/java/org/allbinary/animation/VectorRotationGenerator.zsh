@@ -101,7 +101,13 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int() {
     (( l_frames = p_frames ))
     while true; do
         (( l_totalAngle = jgetf_TOTAL_ANGLE(VectorRotationGenerator__uget_angleFactory(this)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_angleIncrement = jidiv(l_totalAngle, l_frames) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_pointsBasicArrayList = BasicArrayListS__new_1(jidiv(l_totalAngle, l_angleIncrement)) ))
         if (( (jexc != 0) )); then
             break
@@ -115,6 +121,9 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int() {
             break
         fi
         (( l_size = jr_alen(l_points) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_index = 0 ))
         (( jfirst_N69311 = 1 ))
         while true; do
@@ -125,7 +134,7 @@ VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1))) ))
+            (( jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hII(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1))) ))
             if (( (jexc != 0) )); then
                 break
             fi

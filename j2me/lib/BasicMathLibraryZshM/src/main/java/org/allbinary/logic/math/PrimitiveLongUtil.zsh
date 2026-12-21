@@ -124,6 +124,9 @@ PrimitiveLongUtil__m_getCharArray_1__pI() {
     (( l_lastValue = 0 ))
     while (( jt(jb((l_div >= 1))) )); do
         (( l_digit = jidiv((ji((l_value - l_lastValue))), l_div) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         if (( jt(jb((jt(jb((l_digit >= 0))) && jt(jb((l_digit < 10)))))) )); then
             if (( jt(jb((jt(jb((l_digit == 0))) && jt(jb((l_index == 0)))))) )); then
                 :

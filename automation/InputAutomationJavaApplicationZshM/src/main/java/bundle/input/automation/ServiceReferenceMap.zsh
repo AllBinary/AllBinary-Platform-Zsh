@@ -88,7 +88,7 @@ ServiceReferenceMap__m_get_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
-    (( jm_getProperty_1__hO__xString(ServiceReferenceMap__uget_serviceReference(this), l_key) )); return
+    (( jm_getProperty_1__hS(ServiceReferenceMap__uget_serviceReference(this), l_key) )); return
     (( 0 )); return
 }
 functions -M ServiceReferenceMap__m_get_1__pO__xAny 2 2

@@ -89,25 +89,31 @@ CaptionIndexedAnimation__new_9() {
 functions -M CaptionIndexedAnimation__new_9 9 9
 CaptionIndexedAnimation__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jm_isTime_1__hL(CaptionIndexedAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isTime_1__hL(CaptionIndexedAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_nextFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jm_isLastFrame_0(this)) )); then
+    if (( (jt(jm_isLastFrame_0(this)) && (jexc == 0)) )); then
         (( jm_fireEvent_1__hO(AnimationEventHandler__s_getInstance_0(), CaptionIndexedAnimation__uget_END_EVENT(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M CaptionIndexedAnimation__m_nextFrame_0 1 1
 CaptionIndexedAnimation__m_isLastFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jm_getFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this)) == ji((jm_getSize_0(this) - 1))))) )); then
+    if (( (jt(jb((jm_getFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this)) == ji((jm_getSize_0(this) - 1))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

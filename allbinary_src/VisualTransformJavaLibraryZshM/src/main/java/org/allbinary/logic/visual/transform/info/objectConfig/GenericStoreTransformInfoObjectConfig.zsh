@@ -128,7 +128,7 @@ GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_objectConfigDocument=${2/#$jMIN/$jMINX}
     local -i l_objectConfigDocument=0 l_stringBuffer=0 l_transformInfoHttpStoreInterface=0 l_objectConfigDocumentString=0 l_replaceHashMap=0
     (( l_objectConfigDocument = p_objectConfigDocument ))
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -137,11 +137,13 @@ GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jm_getTransformInfoInterface_0(this) != 0))) )); then
+        if (( (jt(jb((jm_getTransformInfoInterface_0(this) != 0))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getTransformInfoInterface_0(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_8f267ee64c521223))) ))
             if (( (jexc != 0) )); then
@@ -152,6 +154,8 @@ GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_transformInfoHttpStoreInterface = jm_getTransformInfoInterface_0(this) ))
     if (( (jexc != 0) )); then
@@ -219,15 +223,17 @@ GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHtt
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_templateNameOverride = jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(l_propertiesHashMap, jgetf_PARTIAL(TransformInfoData__s_getInstance_0()))) ))
+    (( l_templateNameOverride = jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), jm_get_1__hS(l_propertiesHashMap, jgetf_PARTIAL(TransformInfoData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a0108f803cec5440)), l_templateNameOverride), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_templateNameStringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -253,7 +259,7 @@ GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHtt
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_indexOf_1__hS(l_objectConfigDocumentString, l_templateNameKey) != ((-1))))) )); then
+    if (( (jt(jb((jm_indexOf_1__hS(l_objectConfigDocumentString, l_templateNameKey) != ((-1))))) && (jexc == 0)) )); then
         (( l_templateInterface = jm_getInstance_4__hOSUU__x0_String_0_0(TransformTemplateFactory__s_getInstance_0(), GenericStoreTransformInfoObjectConfig__uget_abeClientInformation(this), jm_toString_0(l_templateNameStringBuffer), jm_getPropertiesHashMap_0(l_transformInfoHttpStoreInterface), jm_getPageContext_0(l_transformInfoHttpStoreInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -266,6 +272,8 @@ GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHtt
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_hashMap )); return
     (( 0 )); return
@@ -284,11 +292,13 @@ GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4f4b33a74005914e)), XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument)), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_newObjectConfigDocument )); return
     (( 0 )); return

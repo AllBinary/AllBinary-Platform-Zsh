@@ -204,11 +204,13 @@ VelocityProperties__m_limitMaxPositiveYVelocity_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_maxVelocity=${2/#$jMIN/$jMINX}
     local -i l_maxVelocity=0
     (( l_maxVelocity = p_maxVelocity ))
-    if (( jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) > l_maxVelocity))) )); then
+    if (( (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) > l_maxVelocity))) && (jexc == 0)) )); then
         (( jm_setint_1__hI(VelocityProperties__uget_velocityYBasicDecimal(this), l_maxVelocity) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -217,11 +219,13 @@ VelocityProperties__m_limitMaxNegativeYVelocity_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_maxVelocity=${2/#$jMIN/$jMINX}
     local -i l_maxVelocity=0
     (( l_maxVelocity = p_maxVelocity ))
-    if (( jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) < ji((0 - l_maxVelocity))))) )); then
+    if (( (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) < ji((0 - l_maxVelocity))))) && (jexc == 0)) )); then
         (( jm_setint_1__hI(VelocityProperties__uget_velocityYBasicDecimal(this), ji((0 - l_maxVelocity))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -245,17 +249,21 @@ VelocityProperties__m_limitMaxXVelocity_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_maxVelocity=${2/#$jMIN/$jMINX}
     local -i l_maxVelocity=0
     (( l_maxVelocity = p_maxVelocity ))
-    if (( jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) > l_maxVelocity))) )); then
+    if (( (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) > l_maxVelocity))) && (jexc == 0)) )); then
         (( jm_setint_1__hI(VelocityProperties__uget_velocityXBasicDecimal(this), l_maxVelocity) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) < ji((0 - l_maxVelocity))))) )); then
+    if (( (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) < ji((0 - l_maxVelocity))))) && (jexc == 0)) )); then
         (( jm_setint_1__hI(VelocityProperties__uget_velocityXBasicDecimal(this), ji((0 - l_maxVelocity))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -264,17 +272,25 @@ VelocityProperties__m_isOverXYMaxVelocity_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_maxVelocity=${2/#$jMIN/$jMINX}
     local -i l_maxVelocity=0
     (( l_maxVelocity = p_maxVelocity ))
-    if (( jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) > l_maxVelocity))) )); then
+    if (( (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) > l_maxVelocity))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) < ji((0 - l_maxVelocity))))) )); then
+    if (( (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) < ji((0 - l_maxVelocity))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) > l_maxVelocity))) )); then
+    if (( (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) > l_maxVelocity))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) < ji((0 - l_maxVelocity))))) )); then
+    if (( (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) < ji((0 - l_maxVelocity))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

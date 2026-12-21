@@ -63,7 +63,7 @@ DeleteCloud__m_delete_3__pSII() {
     (( l_current = p_current ))
     (( l_total = p_total ))
     while true; do
-        if (( jt(jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str(jr_lit(jls_25545529c6a4d72e)))) )); then
+        if (( (jt(jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str(jr_lit(jls_25545529c6a4d72e)))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 break
@@ -113,6 +113,9 @@ DeleteCloud__m_delete_3__pSII() {
                 break
             fi
             (( l_portion = ji((jidiv(l_size, l_total) + 1)) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( l_start = ji((l_portion * l_current)) ))
             (( l_end = ji((l_start + l_portion)) ))
             if (( jt(jb((l_end > l_size))) )); then
@@ -149,16 +152,18 @@ DeleteCloud__m_delete_3__pSII() {
                 if (( (!jt(jb((l_index < l_end)))) )); then
                     break
                 fi
-                (( l_nextFile = jm_get_1__hI(l_fileBasicArrayList, l_index) ))
+                (( l_nextFile = jr_keep(jm_get_1__hI(l_fileBasicArrayList, l_index), l_nextFile) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 while true; do
-                    if (( jt(jb((jm_indexOf_1__hS(jm_getPath_0(l_nextFile), jgetf_FILE(FileUploadData__s_getInstance_0())) < 0))) )); then
+                    if (( (jt(jb((jm_indexOf_1__hS(jm_getPath_0(l_nextFile), jgetf_FILE(FileUploadData__s_getInstance_0())) < 0))) && (jexc == 0)) )); then
                         (( jm_delete_0(l_nextFile) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
+                    elif (( (jexc != 0) )); then
+                        break
                     fi
                     break
                 done
@@ -177,6 +182,8 @@ DeleteCloud__m_delete_3__pSII() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( 1 )); return
         break

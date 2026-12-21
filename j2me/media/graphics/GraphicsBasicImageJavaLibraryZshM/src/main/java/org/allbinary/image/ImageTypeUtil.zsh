@@ -109,15 +109,17 @@ ImageTypeUtil__m_isSupported_1__pS() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N66672 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_name = jm_get_1__hI(ImageTypeUtil__uget_list(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(l_mediaFileType, l_name) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(l_mediaFileType, l_name) == 0))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

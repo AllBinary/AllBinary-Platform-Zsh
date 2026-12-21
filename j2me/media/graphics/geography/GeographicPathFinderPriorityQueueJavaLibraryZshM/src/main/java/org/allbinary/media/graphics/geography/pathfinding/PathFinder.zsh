@@ -98,6 +98,9 @@ PathFinder__m_init_1__pO__xBasicGeographicMap() {
     fi
     (( l_node = 0 ))
     (( l_sizeX = jr_alen(PathFinder__uget_costArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_sizeY = jr_alen(jr_aget(PathFinder__uget_costArray(this), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -148,12 +151,16 @@ PathFinder__m_init_1__pO__xBasicGeographicMap() {
 functions -M PathFinder__m_init_1__pO__xBasicGeographicMap 2 2
 PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int() {
     local -i this=${1/#$jMIN/$jMINX} p_startPathFindingNodeList=${2/#$jMIN/$jMINX} p_endPathFindingNodeList=${3/#$jMIN/$jMINX} p_totalPaths=${4/#$jMIN/$jMINX}
-    local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_totalPaths=0 l_e=0 l_commonStrings=0
+    local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_totalPaths=0 jret_N72377=0 l_e=0 l_commonStrings=0
     (( l_startPathFindingNodeList = p_startPathFindingNodeList ))
     (( l_endPathFindingNodeList = p_endPathFindingNodeList ))
     (( l_totalPaths = p_totalPaths ))
     while true; do
-        (( jm_search_2__hOO__xPathFindingNode_PathFindingNode(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0)) )); return
+        (( jret_N72377 = jm_search_2__hOO__xPathFindingNode_PathFindingNode(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N72377 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -182,15 +189,24 @@ PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_Mult
     (( l_endPathFindingNodeList = p_endPathFindingNodeList ))
     (( l_totalPaths = p_totalPaths ))
     (( l_multipassState = p_multipassState ))
-    if (( jt(jb((jgetf_step(l_multipassState) == 0))) )); then
+    if (( (jt(jb((jgetf_step(l_multipassState) == 0))) && (jexc == 0)) )); then
         (( jsetf_step(l_multipassState, ji((jgetf_step(l_multipassState) + 1))) ))
-    elif (( jt(jb((jgetf_step(l_multipassState) == 1))) )); then
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jgetf_step(l_multipassState) == 1))) && (jexc == 0)) )); then
         (( jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((jgetf_step(l_multipassState) == 2))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jgetf_step(l_multipassState) == 2))) && (jexc == 0)) )); then
         (( jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_getImmutableInstance_0(PathFinder__uget_basicArrayListUtil(this)) )); return
     (( 0 )); return
@@ -252,7 +268,13 @@ PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState()
         (( 0 )); return
     fi
     (( jsetf_iteration(l_multipassState, 0) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_step(l_multipassState, 0) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_pathList )); return
     (( 0 )); return
 }
@@ -281,6 +303,9 @@ PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosit
         (( 0 )); return
     fi
     (( l_sizeX = jr_alen(PathFinder__uget_costArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_sizeY = jr_alen(jr_aget(PathFinder__uget_costArray(this), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -314,7 +339,13 @@ PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosit
                 break
             fi
             (( jsetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_node), 0) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( jsetf_costToEndP(jgetf_pathFindingNodeCostInfoP(l_node), l_discoveryCalculation) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         done
         if (( (jexc != 0) )); then
             break
@@ -347,7 +378,7 @@ PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosit
     (( l_current = 0 ))
     (( jfirst_N75163 = 1 ))
     while true; do
-        if (( ((!jfirst_N75163) && (!jt(jnot(jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)))))) )); then
+        if (( ((!jfirst_N75163) && ((!jt(jnot(jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this))))) || (jexc != 0))) )); then
             break
         fi
         (( jfirst_N75163 = 0 ))
@@ -359,8 +390,10 @@ PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosit
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_equals_1__hO__xPathFindingNodeCost(l_current, l_targetNode)) )); then
+        if (( (jt(jm_equals_1__hO__xPathFindingNodeCost(l_current, l_targetNode)) && (jexc == 0)) )); then
             (( jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this, l_start, l_current) )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_neighbor = 0 ))
         (( l_neighborInfo = 0 ))
@@ -372,7 +405,7 @@ PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosit
                 (( l_column = ji((l_column + 1)) ))
             fi
             (( jfirst_N75390 = 0 ))
-            if (( (!jt(jb((l_column < ji((jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) + 2)))))) )); then
+            if (( ((!jt(jb((l_column < ji((jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) + 2)))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_row = ji((jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) - 1)) ))
@@ -382,31 +415,53 @@ PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosit
                     (( l_row = ji((l_row + 1)) ))
                 fi
                 (( jfirst_N75398 = 0 ))
-                if (( (!jt(jb((l_row < ji((jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2)))))) )); then
+                if (( ((!jt(jb((l_row < ji((jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2)))))) || (jexc != 0)) )); then
                     break
                 fi
-                if (( jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((l_column > 0))) && jt(jb((l_row > 0)))))) && jt(jb((l_column < jm_getColumns_0(l_allBinaryTiledLayer))))))) && jt(jb((l_row < jm_getRows_0(l_allBinaryTiledLayer))))))) && jt(jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row)))))) )); then
+                if (( (jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((l_column > 0))) && jt(jb((l_row > 0)))))) && jt(jb((l_column < jm_getColumns_0(l_allBinaryTiledLayer))))))) && jt(jb((l_row < jm_getRows_0(l_allBinaryTiledLayer))))))) && jt(jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row)))))) && (jexc == 0)) )); then
                     (( l_neighbor = jr_aget(jr_aget(PathFinder__uget_costArray(this), l_column), l_row) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    if (( jt(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_neighbor)) )); then
+                    if (( (jt(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_neighbor)) && (jexc == 0)) )); then
                         continue
+                    elif (( (jexc != 0) )); then
+                        break
                     fi
                     (( l_neighborInfo = jgetf_pathFindingNodeCostInfoP(l_neighbor) ))
+                    if (( (jexc != 0) )); then
+                        break
+                    fi
                     (( l_calculatedCost = jladd(jladd(jgetf_costToEndP(l_neighborInfo), jgetf_costFromStartP(l_neighborInfo)), jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current))) ))
-                    if (( jt(jb((jt(jb((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)))) || jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)))))) )); then
+                    if (( (jexc != 0) )); then
+                        break
+                    fi
+                    if (( (jt(jb((jt(jb((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)))) || jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)))))) && (jexc == 0)) )); then
                         (( jsetf_totalCostP(l_neighborInfo, l_calculatedCost) ))
+                        if (( (jexc != 0) )); then
+                            break
+                        fi
                         (( jsetf_parent(l_neighbor, l_current) ))
-                        if (( jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor))) )); then
-                            if (( jt(jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor))) )); then
+                        if (( (jexc != 0) )); then
+                            break
+                        fi
+                        if (( (jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor))) && (jexc == 0)) )); then
+                            if (( (jt(jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor))) && (jexc == 0)) )); then
                                 (( jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor) ))
                                 if (( (jexc != 0) )); then
                                     break
                                 fi
+                            elif (( (jexc != 0) )); then
+                                break
                             fi
+                        elif (( (jexc != 0) )); then
+                            break
                         fi
+                    elif (( (jexc != 0) )); then
+                        break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             done
             if (( (jexc != 0) )); then
@@ -452,6 +507,9 @@ PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCel
         (( 0 )); return
     fi
     (( l_sizeX = jr_alen(PathFinder__uget_costArray(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_sizeY = jr_alen(jr_aget(PathFinder__uget_costArray(this), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -485,7 +543,13 @@ PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCel
                 break
             fi
             (( jsetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_node), 0) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( jsetf_costToEndP(jgetf_pathFindingNodeCostInfoP(l_node), l_discoveryCalculation) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         done
         if (( (jexc != 0) )); then
             break
@@ -503,6 +567,9 @@ PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCel
         (( 0 )); return
     fi
     (( jsetf_step(l_multipassState, ji((jgetf_step(l_multipassState) + 1))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState 4 4
@@ -529,7 +596,7 @@ PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellP
     (( l_total = 0 ))
     (( jfirst_N77709 = 1 ))
     while true; do
-        if (( ((!jfirst_N77709) && (!jt(jnot(jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)))))) )); then
+        if (( ((!jfirst_N77709) && ((!jt(jnot(jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this))))) || (jexc != 0))) )); then
             break
         fi
         (( jfirst_N77709 = 0 ))
@@ -541,8 +608,10 @@ PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellP
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_equals_1__hO__xPathFindingNodeCost(l_current, l_targetNode)) )); then
+        if (( (jt(jm_equals_1__hO__xPathFindingNodeCost(l_current, l_targetNode)) && (jexc == 0)) )); then
             (( jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this, l_start, l_current) )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_neighbor = 0 ))
         (( l_neighborInfo = 0 ))
@@ -554,7 +623,7 @@ PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellP
                 (( l_column = ji((l_column + 1)) ))
             fi
             (( jfirst_N77936 = 0 ))
-            if (( (!jt(jb((l_column < ji((jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) + 2)))))) )); then
+            if (( ((!jt(jb((l_column < ji((jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) + 2)))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_row = ji((jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) - 1)) ))
@@ -564,31 +633,53 @@ PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellP
                     (( l_row = ji((l_row + 1)) ))
                 fi
                 (( jfirst_N77944 = 0 ))
-                if (( (!jt(jb((l_row < ji((jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2)))))) )); then
+                if (( ((!jt(jb((l_row < ji((jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2)))))) || (jexc != 0)) )); then
                     break
                 fi
-                if (( jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((l_column > 0))) && jt(jb((l_row > 0)))))) && jt(jb((l_column < jm_getColumns_0(l_allBinaryTiledLayer))))))) && jt(jb((l_row < jm_getRows_0(l_allBinaryTiledLayer))))))) && jt(jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row)))))) )); then
+                if (( (jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((l_column > 0))) && jt(jb((l_row > 0)))))) && jt(jb((l_column < jm_getColumns_0(l_allBinaryTiledLayer))))))) && jt(jb((l_row < jm_getRows_0(l_allBinaryTiledLayer))))))) && jt(jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row)))))) && (jexc == 0)) )); then
                     (( l_neighbor = jr_aget(jr_aget(PathFinder__uget_costArray(this), l_column), l_row) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    if (( jt(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_neighbor)) )); then
+                    if (( (jt(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_neighbor)) && (jexc == 0)) )); then
                         continue
+                    elif (( (jexc != 0) )); then
+                        break
                     fi
                     (( l_neighborInfo = jgetf_pathFindingNodeCostInfoP(l_neighbor) ))
+                    if (( (jexc != 0) )); then
+                        break
+                    fi
                     (( l_calculatedCost = jladd(jladd(jgetf_costToEndP(l_neighborInfo), jgetf_costFromStartP(l_neighborInfo)), jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current))) ))
-                    if (( jt(jb((jt(jb((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)))) || jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)))))) )); then
+                    if (( (jexc != 0) )); then
+                        break
+                    fi
+                    if (( (jt(jb((jt(jb((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)))) || jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)))))) && (jexc == 0)) )); then
                         (( jsetf_totalCostP(l_neighborInfo, l_calculatedCost) ))
+                        if (( (jexc != 0) )); then
+                            break
+                        fi
                         (( jsetf_parent(l_neighbor, l_current) ))
-                        if (( jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor))) )); then
-                            if (( jt(jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor))) )); then
+                        if (( (jexc != 0) )); then
+                            break
+                        fi
+                        if (( (jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor))) && (jexc == 0)) )); then
+                            if (( (jt(jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor))) && (jexc == 0)) )); then
                                 (( jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor) ))
                                 if (( (jexc != 0) )); then
                                     break
                                 fi
+                            elif (( (jexc != 0) )); then
+                                break
                             fi
+                        elif (( (jexc != 0) )); then
+                            break
                         fi
+                    elif (( (jexc != 0) )); then
+                        break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             done
             if (( (jexc != 0) )); then
@@ -622,12 +713,15 @@ PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    while (( jt(jb((jgetf_parent(l_current) != jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); do
+    while (( (jt(jb((jgetf_parent(l_current) != jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); do
         (( jm_add_1__hU(l_path, jgetf_geographicMapCellPosition(l_current)) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_current = jgetf_parent(l_current) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
     done
     if (( (jexc != 0) )); then
         (( 0 )); return

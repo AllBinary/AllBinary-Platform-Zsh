@@ -83,6 +83,9 @@ MathUtil__m_sqrt_1__pI() {
     fi
     (( l_accumulated = jishr(l_value, 1) ))
     (( l_result = jishr((ji((l_accumulated + (jidiv(l_value, l_accumulated))))), 1) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jfirst_N66096 = 1 ))
     while true; do
         if (( ((!jfirst_N66096) && (!jt(jb((l_accumulated > l_result))))) )); then
@@ -91,7 +94,13 @@ MathUtil__m_sqrt_1__pI() {
         (( jfirst_N66096 = 0 ))
         (( l_accumulated = l_result ))
         (( l_result = jishr((ji((l_accumulated + (jidiv(l_value, l_accumulated))))), 1) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
     done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_accumulated )); return
     (( 0 )); return
 }
@@ -118,7 +127,13 @@ MathUtil__m_sqrtd_1__pI() {
             break
         fi
         (( l_result = jd((jf((jd((jf(l_result) + jf((jd((jf(jl2d(l_x)) / jf(l_result))))))))) / jf(jd(2.0)))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
     done
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_result )); return
     (( 0 )); return
 }

@@ -75,11 +75,13 @@ LicenseServerInitFileUtil__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), l_filePath)) )); then
+        if (( (jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), l_filePath)) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(LicenseServerInitFileUtil__uget_logUtil(this), jr_str(jr_lit(jls_c75e7e1d4e75f530)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_write_0(this) ))
             if (( (jexc != 0) )); then
@@ -127,14 +129,14 @@ LicenseServerInitFileUtil__m_write_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_filePath) ))
+        (( l_fileOutputStream = jr_keep(jm_getFileOutputStreamInstance_2__hSS(l_fileStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_filePath), l_fileOutputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_b = 0 ))
         (( l_index = 0 ))
         while (( jt(1) )); do
-            (( l_b = jm_read_0(l_inputStream) ))
+            (( l_b = jr_keep(jm_read_0(l_inputStream), l_b) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -160,14 +162,17 @@ LicenseServerInitFileUtil__m_write_0() {
         fi
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(LicenseServerInitFileUtil__uget_logUtil(this), jgetf_EXCEPTION(LicenseServerInitFileUtil__uget_commonStrings(this)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)), l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jm_put_4__hSOSU__xString_0_String_0(LicenseServerInitFileUtil__uget_logUtil(this), jgetf_EXCEPTION(LicenseServerInitFileUtil__uget_commonStrings(this)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)), l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-    fi
+        break
+    done
     (( jsave_N72461 = jexc ))
     (( jexc = 0 ))
     (( jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream) ))

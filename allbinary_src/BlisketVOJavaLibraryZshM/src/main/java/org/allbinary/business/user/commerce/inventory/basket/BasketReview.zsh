@@ -88,6 +88,9 @@ BasketReview__m_removeItem_1__pS() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_itemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N73337 = 1 ))
     while true; do
@@ -102,11 +105,13 @@ BasketReview__m_removeItem_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0))) && (jexc == 0)) )); then
             (( jm_remove_1__hO__xItem(BasketReview__uget_items(this), l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -125,6 +130,9 @@ BasketReview__m_adjustItem_2__pSS() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_itemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N73708 = 1 ))
     while true; do
@@ -139,11 +147,13 @@ BasketReview__m_adjustItem_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0))) && (jexc == 0)) )); then
             (( jm_setNumber_1__hS(l_item, l_num) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -161,6 +171,9 @@ BasketReview__m_getTotalWeight_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_itemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N74120 = 1 ))
     while true; do
@@ -205,6 +218,9 @@ BasketReview__m_getIds_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_itemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N74585 = 1 ))
     while true; do
@@ -240,6 +256,9 @@ BasketReview__m_getNumberOf_1__pS() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_itemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N74915 = 1 ))
     while true; do
@@ -254,8 +273,10 @@ BasketReview__m_getNumberOf_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0))) && (jexc == 0)) )); then
             (( Integer__new_1(jm_getNumber_0(l_item)) )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -278,6 +299,9 @@ BasketReview__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_itemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N75377 = 1 ))
     while true; do

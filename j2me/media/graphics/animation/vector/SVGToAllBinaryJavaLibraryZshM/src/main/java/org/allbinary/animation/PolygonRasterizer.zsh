@@ -76,7 +76,7 @@ PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int()
             (( l_i = ji((l_i + 1)) ))
         fi
         (( jfirst_N66157 = 0 ))
-        if (( (!jt(jb((l_i < jr_alen(l_pixelBuffer))))) )); then
+        if (( ((!jt(jb((l_i < jr_alen(l_pixelBuffer))))) || (jexc != 0)) )); then
             break
         fi
         (( jr_aset(l_pixelBuffer, l_i, ji(4294967295)) ))
@@ -140,17 +140,21 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jr_aget(l_y, l_i) < l_minY))) )); then
+        if (( (jt(jb((jr_aget(l_y, l_i) < l_minY))) && (jexc == 0)) )); then
             (( l_minY = jr_aget(l_y, l_i) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jr_aget(l_y, l_i) > l_maxY))) )); then
+        if (( (jt(jb((jr_aget(l_y, l_i) > l_maxY))) && (jexc == 0)) )); then
             (( l_maxY = jr_aget(l_y, l_i) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -188,6 +192,9 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
                 break
             fi
             (( l_next = jirem((ji((l_i + 1))), l_numPoints) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
             (( l_x1 = jr_aget(l_x, l_i) ))
             (( l_y1 = jr_aget(l_y, l_i) ))
             if (( (jexc != 0) )); then
@@ -201,6 +208,9 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
             if (( jt(jb((jt((jb((jt(jb((l_y1 < l_scanY))) && jt(jb((l_y2 >= l_scanY))))))) || jt((jb((jt(jb((l_y2 < l_scanY))) && jt(jb((l_y1 >= l_scanY)))))))))) )); then
                 if (( jt(jb((l_y2 != l_y1))) )); then
                     (( l_interX = ji((l_x1 + jidiv(ji(((ji((l_scanY - l_y1))) * (ji((l_x2 - l_x1))))), (ji((l_y2 - l_y1)))))) ))
+                    if (( (jexc != 0) )); then
+                        break
+                    fi
                     (( jr_aset(l_scanlineX, ((l_intersectCount = ((((l_intersectCount + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_intersectCount - 1), l_interX) ))
                     if (( (jexc != 0) )); then
                         break
@@ -231,7 +241,7 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
                 if (( (!jt(jb((l_j < l_intersectCount)))) )); then
                     break
                 fi
-                if (( jt(jb((jr_aget(l_scanlineX, l_i) > jr_aget(l_scanlineX, l_j)))) )); then
+                if (( (jt(jb((jr_aget(l_scanlineX, l_i) > jr_aget(l_scanlineX, l_j)))) && (jexc == 0)) )); then
                     (( l_temp = jr_aget(l_scanlineX, l_i) ))
                     if (( (jexc != 0) )); then
                         break
@@ -244,6 +254,8 @@ PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int() 
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
             done
             if (( (jexc != 0) )); then

@@ -81,6 +81,9 @@ UploadMediaSingleton__init_0() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_mediaDataNameArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N70017 = 1 ))
     while true; do
@@ -126,7 +129,7 @@ UploadMediaSingleton__init_0() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N70423 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_readerFileTypes))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_readerFileTypes))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_put_2__hSS(UploadMediaSingleton__uget_readerFileTypesHashMap(this), jr_aget(l_readerFileTypes, l_index), l_RESIZABLE_MEDIA) ))
@@ -148,7 +151,7 @@ UploadMediaSingleton__init_0() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N70611 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_writerFileTypes))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_writerFileTypes))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_put_2__hSS(UploadMediaSingleton__uget_writerFileTypesHashMap(this), jr_aget(l_writerFileTypes, l_index), l_RESIZABLE_MEDIA) ))
@@ -159,7 +162,7 @@ UploadMediaSingleton__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -184,6 +187,8 @@ UploadMediaSingleton__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -268,16 +273,20 @@ UploadMediaSingleton__m_isMedia_3__pSSO__xString_String_HashMap() {
     (( l_mediaFileType = p_mediaFileType ))
     (( l_aMediaType = p_aMediaType ))
     (( l_hashMap = p_hashMap ))
-    if (( jt(jm_containsKey_1__hS(l_hashMap, l_mediaFileType)) )); then
+    if (( (jt(jm_containsKey_1__hS(l_hashMap, l_mediaFileType)) && (jexc == 0)) )); then
         (( l_mediaType = jm_get_1__hS(l_hashMap, l_mediaFileType) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jm_compareTo_1__hS(l_mediaType, l_aMediaType) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(l_mediaType, l_aMediaType) == 0))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

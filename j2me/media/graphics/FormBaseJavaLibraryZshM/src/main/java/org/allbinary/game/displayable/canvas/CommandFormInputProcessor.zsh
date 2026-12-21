@@ -140,19 +140,23 @@ CommandFormInputProcessor__m_processCommand_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jt(SWTUtil__sget_isSWT()) && jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)))))) && jt(jb((l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()))))))) )); then
+    if (( (jt(jb((jt(jb((jt(SWTUtil__sget_isSWT()) && jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)))))) && jt(jb((l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()))))))) && (jexc == 0)) )); then
         (( jm_run_0(CommandRunnable__new_2(this, l_command)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    if (( jt(jb((l_command == jgetf_QUIT_COMMAND(GameCommandsFactory__s_getInstance_0())))) )); then
+    if (( (jt(jb((l_command == jgetf_QUIT_COMMAND(GameCommandsFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( ((-1)) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 1 )); return
     fi
@@ -187,18 +191,22 @@ CommandFormInputProcessor__m_processInputList_0() {
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index) ))
+            (( l_gameKeyEvent = jr_keep(jr_aget(jgetf_objectArray(l_list), l_index), l_gameKeyEvent) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_key = jm_getKey_0(l_gameKeyEvent) ))
+            (( l_key = jr_keep(jm_getKey_0(l_gameKeyEvent), l_key) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_getSourceId_0(l_gameKeyEvent) != CommandFormInputProcessor__uget_MOTION_GESTURE_SOURCE_ID(this)))) )); then
-                if (( jt(jb((jm_processInput_1__hI(this, l_key) == 1))) )); then
+            if (( (jt(jb((jm_getSourceId_0(l_gameKeyEvent) != CommandFormInputProcessor__uget_MOTION_GESTURE_SOURCE_ID(this)))) && (jexc == 0)) )); then
+                if (( (jt(jb((jm_processInput_1__hI(this, l_key) == 1))) && (jexc == 0)) )); then
+                    break
+                elif (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -267,12 +275,12 @@ CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_motionGestureInput == jgetf_RELEASED(l_touchMotionGestureFactory)))) )); then
+    if (( (jt(jb((l_motionGestureInput == jgetf_RELEASED(l_touchMotionGestureFactory)))) && (jexc == 0)) )); then
         (( l_point = jm_getCurrentPoint_0(l_motionGestureEvent) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)) )); then
+        if (( (jt(jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)) && (jexc == 0)) )); then
             (( l_index = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -282,13 +290,17 @@ CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                if (( jt(jb((l_index == jm_getSelectedIndex_0(CommandFormInputProcessor__uget_form(this))))) )); then
-                    if (( jt(jm_isTimeTNT_0(CommandFormInputProcessor__uget_clickTimeHelper(this))) )); then
+                if (( (jt(jb((l_index == jm_getSelectedIndex_0(CommandFormInputProcessor__uget_form(this))))) && (jexc == 0)) )); then
+                    if (( (jt(jm_isTimeTNT_0(CommandFormInputProcessor__uget_clickTimeHelper(this))) && (jexc == 0)) )); then
                         (( jm_processCommand_0(this) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
+                    elif (( (jexc != 0) )); then
+                        (( 0 )); return
                     fi
+                elif (( (jexc != 0) )); then
+                    (( 0 )); return
                 else
                     (( jm_setSelectedIndex_1__hI(CommandFormInputProcessor__uget_form(this), l_index) ))
                     if (( (jexc != 0) )); then
@@ -298,9 +310,11 @@ CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
             else
                 :
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         if (( jt(CommandFormInputProcessor__uget_hasPressed(this)) )); then
-            if (( jt(jnot(jm_isTimeTNT_0(CommandFormInputProcessor__uget_doubleClickTimeHelper(this)))) )); then
+            if (( (jt(jnot(jm_isTimeTNT_0(CommandFormInputProcessor__uget_doubleClickTimeHelper(this)))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(CommandFormInputProcessor__uget_logUtil(this), jr_str(jr_lit(jls_df8ab06db961d2aa)), this, jgetf_PROCESS_MOTION_INPUT(CommandFormInputProcessor__uget_gameInputStrings(this))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
@@ -309,17 +323,29 @@ CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
             (( jsetf_delay(CommandFormInputProcessor__uget_doubleClickTimeHelper(this), CommandFormInputProcessor__uget_DOUBLE_CLICK_DELAY(this)) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
             (( jm_setStartTimeTNT_0(CommandFormInputProcessor__uget_doubleClickTimeHelper(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
         (( CommandFormInputProcessor__uset_hasPressed(this, 0) ))
-    elif (( jt(jb((l_motionGestureInput == jgetf_PRESSED(l_touchMotionGestureFactory)))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_motionGestureInput == jgetf_PRESSED(l_touchMotionGestureFactory)))) && (jexc == 0)) )); then
         (( jsetf_delay(CommandFormInputProcessor__uget_doubleClickTimeHelper(this), 0) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( CommandFormInputProcessor__uset_hasPressed(this, 1) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

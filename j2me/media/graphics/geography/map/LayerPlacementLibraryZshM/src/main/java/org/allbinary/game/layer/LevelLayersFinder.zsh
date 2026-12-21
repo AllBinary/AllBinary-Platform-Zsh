@@ -94,7 +94,7 @@ LevelLayersFinder__m_get_1__pO__xABHashtable() {
     (( l_layerHashtableCanBeNull = 0 ))
     (( l_integerCanBeNull = 0 ))
     (( l_cachedIntegerCanBeNull = 0 ))
-    while (( jt(jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) )); do
+    while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
         (( l_layerHashtableCanBeNull = jm_get_1__hO__xAny(l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) ))
         if (( (jexc != 0) )); then
             break
@@ -107,11 +107,13 @@ LevelLayersFinder__m_get_1__pO__xABHashtable() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_contains_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull))) )); then
+        if (( (jt(jnot(jm_contains_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull))) && (jexc == 0)) )); then
             (( jm_add_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

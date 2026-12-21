@@ -82,30 +82,82 @@ PCComponentFactory__new_0() {
 functions -M PCComponentFactory__new_0 0 0
 PCComponentFactory__m_getInstance_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_component=${2/#$jMIN/$jMINX} p_componentData=${3/#$jMIN/$jMINX}
-    local -i l_component=0 l_componentData=0 l_e=0 l_commonStrings=0
+    local -i l_component=0 l_componentData=0 jret_N72212=0 jret_N72165=0 jret_N72118=0 jret_N72071=0 jret_N72024=0 jret_N71977=0 jret_N71930=0 jret_N71883=0 jret_N72257=0 l_e=0 l_commonStrings=0
     (( l_component = p_component ))
     (( l_componentData = p_componentData ))
     while true; do
         if (( jt(jb((l_component != 0))) )); then
-            if (( jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(PCComponentFactory__uget_componentFactory(this)))) == 0))) )); then
-                (( Ethernet__new_1(l_componentData) )); return
-            elif (( jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(PCComponentFactory__uget_componentFactory(this)))) == 0))) )); then
-                (( Bridge__new_1(l_componentData) )); return
-            elif (( jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_IDE(PCComponentFactory__uget_componentFactory(this)))) == 0))) )); then
-                (( HardDriveController__new_1(l_componentData) )); return
-            elif (( jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(PCComponentFactory__uget_componentFactory(this)))) == 0))) )); then
-                (( Media__new_1(l_componentData) )); return
-            elif (( jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_SCSI(PCComponentFactory__uget_componentFactory(this)))) == 0))) )); then
-                (( HardDriveController__new_1(l_componentData) )); return
-            elif (( jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_USB(PCComponentFactory__uget_componentFactory(this)))) == 0))) )); then
-                (( Usb__new_1(l_componentData) )); return
-            elif (( jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_VGA(PCComponentFactory__uget_componentFactory(this)))) == 0))) )); then
-                (( Video__new_1(l_componentData) )); return
-            elif (( jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_PCI(PCComponentFactory__uget_componentFactory(this)))) == 0))) )); then
-                (( PCI__new_1(l_componentData) )); return
+            if (( (jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(PCComponentFactory__uget_componentFactory(this)))) == 0))) && (jexc == 0)) )); then
+                (( jret_N72212 = Ethernet__new_1(l_componentData) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N72212 )); return
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(PCComponentFactory__uget_componentFactory(this)))) == 0))) && (jexc == 0)) )); then
+                (( jret_N72165 = Bridge__new_1(l_componentData) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N72165 )); return
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_IDE(PCComponentFactory__uget_componentFactory(this)))) == 0))) && (jexc == 0)) )); then
+                (( jret_N72118 = HardDriveController__new_1(l_componentData) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N72118 )); return
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(PCComponentFactory__uget_componentFactory(this)))) == 0))) && (jexc == 0)) )); then
+                (( jret_N72071 = Media__new_1(l_componentData) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N72071 )); return
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_SCSI(PCComponentFactory__uget_componentFactory(this)))) == 0))) && (jexc == 0)) )); then
+                (( jret_N72024 = HardDriveController__new_1(l_componentData) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N72024 )); return
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_USB(PCComponentFactory__uget_componentFactory(this)))) == 0))) && (jexc == 0)) )); then
+                (( jret_N71977 = Usb__new_1(l_componentData) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N71977 )); return
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_VGA(PCComponentFactory__uget_componentFactory(this)))) == 0))) && (jexc == 0)) )); then
+                (( jret_N71930 = Video__new_1(l_componentData) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N71930 )); return
+            elif (( (jexc != 0) )); then
+                break
+            elif (( (jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_PCI(PCComponentFactory__uget_componentFactory(this)))) == 0))) && (jexc == 0)) )); then
+                (( jret_N71883 = PCI__new_1(l_componentData) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+                (( jret_N71883 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
-        (( Unknown__new_1(l_componentData) )); return
+        (( jret_N72257 = Unknown__new_1(l_componentData) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N72257 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -115,11 +167,13 @@ PCComponentFactory__m_getInstance_2__pSS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(PCComponentFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( Unknown__new_1(jgetf_EXCEPTION(l_commonStrings)) )); return
     fi
@@ -133,22 +187,38 @@ PCComponentFactory__m_getComponentType_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_component=${2/#$jMIN/$jMINX}
     local -i l_component=0
     (( l_component = p_component ))
-    if (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(PCComponentFactory__uget_componentFactory(this)))) >= 0))) )); then
+    if (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(PCComponentFactory__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_ETHERNET(PCComponentFactory__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(PCComponentFactory__uget_componentFactory(this)))) >= 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(PCComponentFactory__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_BRIDGE(PCComponentFactory__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_IDE(PCComponentFactory__uget_componentFactory(this)))) >= 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_IDE(PCComponentFactory__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_IDE(PCComponentFactory__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(PCComponentFactory__uget_componentFactory(this)))) >= 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(PCComponentFactory__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_MULTIMEDIA(PCComponentFactory__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_SCSI(PCComponentFactory__uget_componentFactory(this)))) >= 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_SCSI(PCComponentFactory__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_SCSI(PCComponentFactory__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_USB(PCComponentFactory__uget_componentFactory(this)))) >= 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_USB(PCComponentFactory__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_USB(PCComponentFactory__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_VGA(PCComponentFactory__uget_componentFactory(this)))) >= 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_VGA(PCComponentFactory__uget_componentFactory(this)))) >= 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_VGA(PCComponentFactory__uget_componentFactory(this))) )); return
-    elif (( jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_PCI(PCComponentFactory__uget_componentFactory(this)))) == 0))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_PCI(PCComponentFactory__uget_componentFactory(this)))) == 0))) && (jexc == 0)) )); then
         (( jm_toString_0(jgetf_PCI(PCComponentFactory__uget_componentFactory(this))) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_toString_0(jgetf_UNKNOWN(PCComponentFactory__uget_componentFactory(this))) )); return
     (( 0 )); return

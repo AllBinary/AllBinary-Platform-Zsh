@@ -103,7 +103,7 @@ PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayLi
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N72942 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_startPathFindingNode = jm_get_1__hI(l_startPathFindingNodeList, l_index) ))
@@ -111,6 +111,9 @@ PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayLi
             break
         fi
         (( l_geographicMapCellPosition = jgetf_geographicMapCellPosition(l_startPathFindingNode) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( l_column = jm_getColumn_0(l_geographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             break
@@ -120,7 +123,7 @@ PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayLi
             break
         fi
         (( l_nextRow = ji((l_row + 1)) ))
-        if (( jt(jm_isOnTileLayer_2__hII(l_tiledLayer, l_column, l_nextRow)) )); then
+        if (( (jt(jm_isOnTileLayer_2__hII(l_tiledLayer, l_column, l_nextRow)) && (jexc == 0)) )); then
             (( l_geographicMapCellPositionNeighbor = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_nextRow) ))
             if (( (jexc != 0) )); then
                 break
@@ -129,6 +132,8 @@ PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayLi
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -157,7 +162,7 @@ PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N73599 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_endPathFindingNode = jm_get_1__hI(l_endPathFindingNodeList, l_index) ))
@@ -165,6 +170,9 @@ PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList
             break
         fi
         (( l_geographicMapCellPosition = jgetf_geographicMapCellPosition(l_endPathFindingNode) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
         (( jm_addVertex_1__hO__xGeographicMapCellPosition(l_graph, l_geographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             break
@@ -178,7 +186,7 @@ PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList
             break
         fi
         (( l_nextRow = ji((l_row + 1)) ))
-        if (( jt(jm_isOnTileLayer_2__hII(l_tiledLayer, l_column, l_nextRow)) )); then
+        if (( (jt(jm_isOnTileLayer_2__hII(l_tiledLayer, l_column, l_nextRow)) && (jexc == 0)) )); then
             (( l_geographicMapCellPositionNeighbor = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_nextRow) ))
             if (( (jexc != 0) )); then
                 break
@@ -187,6 +195,8 @@ PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -278,7 +288,7 @@ PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_Ba
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N75091 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_endPathFindingNode = jm_get_1__hI(l_endPathFindingNodeList, l_index) ))
@@ -289,8 +299,8 @@ PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_Ba
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isSameCellPosition_2__hUU(BasicGeographicMapUtil__s_getInstance_0(), jgetf_geographicMapCellPosition(l_startPathFindingNode), jgetf_geographicMapCellPosition(l_endPathFindingNode))) )); then
-            if (( jt(jm_remove_1__hU(l_pathList, jgetf_geographicMapCellPosition(l_endPathFindingNode))) )); then
+        if (( (jt(jm_isSameCellPosition_2__hUU(BasicGeographicMapUtil__s_getInstance_0(), jgetf_geographicMapCellPosition(l_startPathFindingNode), jgetf_geographicMapCellPosition(l_endPathFindingNode))) && (jexc == 0)) )); then
+            if (( (jt(jm_remove_1__hU(l_pathList, jgetf_geographicMapCellPosition(l_endPathFindingNode))) && (jexc == 0)) )); then
                 (( jm_remove_1__hU(l_pathList, jgetf_geographicMapCellPosition(l_startPathFindingNode)) ))
                 if (( (jexc != 0) )); then
                     break
@@ -299,7 +309,11 @@ PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_Ba
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -364,8 +378,10 @@ PathFinderGraphHackVisitor__m_isValid_1__pO__xGraphPath() {
     local -i this=${1/#$jMIN/$jMINX} p_graphPath=${2/#$jMIN/$jMINX}
     local -i l_graphPath=0
     (( l_graphPath = p_graphPath ))
-    if (( jt(jb((jt(jb((jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) > PathFinderGraphHackVisitor__uget_edgeMinimum(this)))) && jt(jb((jm_getWeight_0(l_graphPath) < PathFinderGraphHackVisitor__uget_maxPathWeight(this))))))) && jt(jb((jm_getWeight_0(l_graphPath) > PathFinderGraphHackVisitor__uget_minPathWeight(this))))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) > PathFinderGraphHackVisitor__uget_edgeMinimum(this)))) && jt(jb((jm_getWeight_0(l_graphPath) < PathFinderGraphHackVisitor__uget_maxPathWeight(this))))))) && jt(jb((jm_getWeight_0(l_graphPath) > PathFinderGraphHackVisitor__uget_minPathWeight(this))))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

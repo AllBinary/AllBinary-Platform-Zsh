@@ -75,11 +75,13 @@ OpenGLConfiguration__initFields() {
 functions -M OpenGLConfiguration__initFields 1 1
 OpenGLConfiguration__s_getInstance_0() {
     (( OpenGLConfiguration__clinit() ))
-    if (( jt(jb((OpenGLConfiguration__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((OpenGLConfiguration__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( OpenGLConfiguration__sset_instance(OpenGLConfiguration__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( OpenGLConfiguration__sget_instance() )); return
     (( 0 )); return
@@ -118,9 +120,9 @@ OpenGLConfiguration__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()))) )); then
-        if (( jt(jm_isOpenGL_0(this)) )); then
-            if (( jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) )); then
+    if (( (jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jm_isOpenGL_0(this)) && (jexc == 0)) )); then
+            if (( (jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) && (jexc == 0)) )); then
                 (( jm_putF_3__hSOS__xString_0_String(OpenGLConfiguration__uget_logUtil(this), jr_str(jr_lit(jls_3cb4096b9ffe0bed)), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
@@ -161,19 +163,27 @@ OpenGLConfiguration__m_init_0() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jm_putF_3__hSOS__xString_0_String(OpenGLConfiguration__uget_logUtil(this), jr_str(jr_lit(jls_ea8407dfccbe1ee5)), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
-        if (( jt(jb((jt(jm_isOpenGL_0(this)) && jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))))))) )); then
+        if (( (jt(jb((jt(jm_isOpenGL_0(this)) && jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))))))) && (jexc == 0)) )); then
             (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_6fb45148bf9aa3ea)), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(this), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this))) ))
@@ -197,84 +207,120 @@ OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean() {
         (( 0 )); return
     fi
     (( l_modified = 0 ))
-    if (( jt(jb((l_gameFeature == jgetf_OPENGL(l_openGLFeatureFactory)))) )); then
-        if (( jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) )); then
-            if (( jt(jnot(jm_isOpenGL_0(this))) )); then
+    if (( (jt(jb((l_gameFeature == jgetf_OPENGL(l_openGLFeatureFactory)))) && (jexc == 0)) )); then
+        if (( (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) && (jexc == 0)) )); then
+            if (( (jt(jnot(jm_isOpenGL_0(this))) && (jexc == 0)) )); then
                 (( jm_setOpenGL_1__hZ(this, 1) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
                 (( l_modified = 1 ))
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
-            if (( jt(jm_isOpenGL_0(this)) )); then
+            if (( (jt(jm_isOpenGL_0(this)) && (jexc == 0)) )); then
                 (( jm_setOpenGL_1__hZ(this, 0) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
                 (( l_modified = 1 ))
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((l_gameFeature == jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory)))) || jt(jb((l_gameFeature == jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))))))) )); then
-        if (( jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) )); then
-            if (( jt(jb((l_gameFeature != jm_getType_0(this)))) )); then
+    if (( (jt(jb((jt(jb((l_gameFeature == jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory)))) || jt(jb((l_gameFeature == jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))))))) && (jexc == 0)) )); then
+        if (( (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) && (jexc == 0)) )); then
+            if (( (jt(jb((l_gameFeature != jm_getType_0(this)))) && (jexc == 0)) )); then
                 (( jm_setType_1__hO__xOpenGLFeature(this, l_gameFeature) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
                 (( l_modified = 1 ))
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)))) || jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory))))))) || jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))))))) )); then
-        if (( jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) )); then
-            if (( jt(jb((jm_getImageColor_0(this) != l_gameFeature))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)))) || jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory))))))) || jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))))))) && (jexc == 0)) )); then
+        if (( (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_getImageColor_0(this) != l_gameFeature))) && (jexc == 0)) )); then
                 (( jm_setImageColor_1__hO__xOpenGLFeature(this, l_gameFeature) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
                 if (( jt(l_colorLocked) )); then
-                    if (( jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)))) )); then
+                    if (( (jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)))) && (jexc == 0)) )); then
                         (( jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory)) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
-                    elif (( jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory)))) )); then
+                    elif (( (jexc != 0) )); then
+                        (( 0 )); return
+                    elif (( (jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory)))) && (jexc == 0)) )); then
                         (( jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory)) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
-                    elif (( jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory)))) )); then
+                    elif (( (jexc != 0) )); then
+                        (( 0 )); return
+                    elif (( (jt(jb((l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory)))) && (jexc == 0)) )); then
                         (( jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory)) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
+                    elif (( (jexc != 0) )); then
+                        (( 0 )); return
                     fi
                 fi
                 (( l_modified = 1 ))
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jt(jb((l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory)))) || jt(jb((l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))))))) || jt(jb((l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))))))) )); then
-        if (( jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) )); then
-            if (( jt(jb((jm_getColor_0(this) != l_gameFeature))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory)))) || jt(jb((l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))))))) || jt(jb((l_gameFeature == jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))))))) && (jexc == 0)) )); then
+        if (( (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_getColor_0(this) != l_gameFeature))) && (jexc == 0)) )); then
                 (( jm_setColor_1__hO__xOpenGLFeature(this, l_gameFeature) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
                 (( l_modified = 1 ))
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((l_gameFeature == jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))) || jt(jb((l_gameFeature == jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))))))) )); then
-        if (( jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) )); then
+    if (( (jt(jb((jt(jb((l_gameFeature == jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))) || jt(jb((l_gameFeature == jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))))))) && (jexc == 0)) )); then
+        if (( (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) && (jexc == 0)) )); then
             (( jm_setVersionSelector_1__hO__xOpenGLFeature(this, l_gameFeature) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_modified = 1 ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

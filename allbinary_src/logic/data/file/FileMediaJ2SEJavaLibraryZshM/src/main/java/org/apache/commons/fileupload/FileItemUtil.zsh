@@ -83,7 +83,7 @@ FileItemUtil__m_getString_1__pO__xFileItemStream() {
 functions -M FileItemUtil__m_getString_1__pO__xFileItemStream 2 2
 FileItemUtil__m_getBytes_1__pO__xFileItemStream() {
     local -i this=${1/#$jMIN/$jMINX} p_fileItem=${2/#$jMIN/$jMINX}
-    local -i l_fileItem=0 l_streamUtil=0 l_inputStream=0 l_outputStream=0 l_stringBuffer=0 jsave_N70239=0
+    local -i l_fileItem=0 l_streamUtil=0 l_inputStream=0 l_outputStream=0 l_stringBuffer=0 jretv=0 jretf=0 jsave_N70239=0
     (( l_fileItem = p_fileItem ))
     (( l_streamUtil = StreamUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -92,19 +92,21 @@ FileItemUtil__m_getBytes_1__pO__xFileItemStream() {
     (( l_inputStream = 0 ))
     (( l_outputStream = 0 ))
     while true; do
-        (( l_inputStream = jm_openStream_0(l_fileItem) ))
+        (( l_inputStream = jr_keep(jm_openStream_0(l_fileItem), l_inputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_outputStream = ByteArrayOutputStream__new_0() ))
+        (( l_outputStream = jr_keep(ByteArrayOutputStream__new_0(), l_outputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isFormField_0(l_fileItem)) )); then
+        if (( (jt(jm_isFormField_0(l_fileItem)) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(FileItemUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_370cf8a8d7843638)), jr_strOf(jm_getFieldName_0(l_fileItem))), this, jr_str(jr_lit(jls_ebd2f01f4a55a3c0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
@@ -131,11 +133,16 @@ FileItemUtil__m_getBytes_1__pO__xFileItemStream() {
                 break
             fi
         fi
-        (( l_outputStream = jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384)) ))
+        (( l_outputStream = jr_keep(jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384)), l_outputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toByteArray_0(l_outputStream) )); return
+        (( jretv = jm_toByteArray_0(l_outputStream) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jretf = 1 ))
+        break
         break
     done
     (( jsave_N70239 = jexc ))
@@ -153,6 +160,9 @@ FileItemUtil__m_getBytes_1__pO__xFileItemStream() {
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
+    fi
+    if (( jretf )); then
+        (( jretv )); return
     fi
     (( 0 )); return
 }

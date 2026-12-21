@@ -100,6 +100,9 @@ ScreenRelationalUtil__m_getScaleWHA_3__pIII() {
         (( l_largestSize = l_height ))
     fi
     (( l_scale = jd2f(jd((jf((l_largestSize)) / jf(jd2f(jl2d(l_aWidth)))))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_scale )); return
     (( 0 )); return
 }

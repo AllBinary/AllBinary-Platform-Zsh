@@ -76,7 +76,7 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getDelayBetweenKeys_0(l_keyActionScriptInputInterface) == 0))) )); then
+    if (( (jt(jb((jm_getDelayBetweenKeys_0(l_keyActionScriptInputInterface) == 0))) && (jexc == 0)) )); then
         (( l_index = 0 ))
         (( jfirst_N70651 = 1 ))
         while true; do
@@ -84,14 +84,16 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N70651 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))))) || (jexc != 0)) )); then
                 break
             fi
-            if (( jt(jm_isPress_0(l_keyActionScriptInputInterface)) )); then
+            if (( (jt(jm_isPress_0(l_keyActionScriptInputInterface)) && (jexc == 0)) )); then
                 (( jm_keyPress_1__hO(l_inputRobotInterface, jr_aget(l_integer, l_index)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
@@ -108,19 +110,23 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
                 (( l_index = ji((l_index - 1)) ))
             fi
             (( jfirst_N70850 = 0 ))
-            if (( (!jt(jb((l_index >= 0)))) )); then
+            if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            if (( jt(jm_isRelease_0(l_keyActionScriptInputInterface)) )); then
+            if (( (jt(jm_isRelease_0(l_keyActionScriptInputInterface)) && (jexc == 0)) )); then
                 (( jm_keyRelease_1__hO(l_inputRobotInterface, jr_aget(l_integer, l_index)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_index = 0 ))
         (( jfirst_N70192 = 1 ))
@@ -129,31 +135,35 @@ KeyboardInputAutomationProcessor__s_process_1__pO() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N70192 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))))) || (jexc != 0)) )); then
                 break
             fi
-            if (( jt(jm_isPress_0(l_keyActionScriptInputInterface)) )); then
+            if (( (jt(jm_isPress_0(l_keyActionScriptInputInterface)) && (jexc == 0)) )); then
                 (( jm_keyPress_1__hO(l_inputRobotInterface, jr_aget(l_integer, l_index)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( Thread__s_sleep_1__hU(jm_getTime_0(l_keyActionScriptInputInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_isRelease_0(l_keyActionScriptInputInterface)) )); then
+            if (( (jt(jm_isRelease_0(l_keyActionScriptInputInterface)) && (jexc == 0)) )); then
                 (( jm_keyRelease_1__hO(l_inputRobotInterface, jr_aget(l_integer, l_index)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
             (( l_timeHelper = TimeDelayHelper__new_1(jm_getDelayBetweenKeys_0(l_keyActionScriptInputInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( l_toLong = 0 ))
-            while (( jt(jb((jt(jnot(jm_isTimeTNT_0(l_timeHelper))) || jt(jb((l_toLong > 6000)))))) )); do
+            while (( (jt(jb((jt(jnot(jm_isTimeTNT_0(l_timeHelper))) || jt(jb((l_toLong > 6000)))))) && (jexc == 0)) )); do
                 (( l_toLong = ji((l_toLong + 1)) ))
                 (( Thread__s_sleep_1__hI(50) ))
                 if (( (jexc != 0) )); then

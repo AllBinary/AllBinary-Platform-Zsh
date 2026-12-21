@@ -78,7 +78,7 @@ MagicalImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletRes
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_inputStream = jm_getFileAnyWhere_1__hO__xAbFile(CloudStreamUtil__s_getInstance_0(), l_file) ))
+        (( l_inputStream = jr_keep(jm_getFileAnyWhere_1__hO__xAbFile(CloudStreamUtil__s_getInstance_0(), l_file), l_inputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -100,27 +100,34 @@ MagicalImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletRes
         fi
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(MagicalImageServlet__uget_logUtil(this), jgetf_EXCEPTION(MagicalImageServlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
-            if (( (jexc != 0) )); then
-                (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_put_4__hSOSU__xString_0_String_0(MagicalImageServlet__uget_logUtil(this), jgetf_EXCEPTION(MagicalImageServlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
+                if (( (jexc != 0) )); then
+                    break
+                fi
+            elif (( (jexc != 0) )); then
+                break
             fi
         fi
-    fi
+        break
+    done
     (( jsave_N71279 = jexc ))
     (( jexc = 0 ))
     (( jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream))) )); then
+    if (( (jt(jnot(jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream))) && (jexc == 0)) )); then
         (( jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     if (( (jexc == 0) )); then
         (( jexc = jsave_N71279 ))

@@ -61,11 +61,13 @@ CustomMapGenerator__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((jr_alen(l_mapArray) != jr_alen(CustomMapGenerator__uget_customMapArray(this))))) || jt(jb((jr_alen(jr_aget(l_mapArray, 0)) != jr_alen(jr_aget(CustomMapGenerator__uget_customMapArray(this), 0)))))))) )); then
+    if (( (jt(jb((jt(jb((jr_alen(l_mapArray) != jr_alen(CustomMapGenerator__uget_customMapArray(this))))) || jt(jb((jr_alen(jr_aget(l_mapArray, 0)) != jr_alen(jr_aget(CustomMapGenerator__uget_customMapArray(this), 0)))))))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_84293361f4c859b2)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -84,7 +86,7 @@ CustomMapGenerator__new_1() {
 functions -M CustomMapGenerator__new_1 1 1
 CustomMapGenerator__m_copyMapIntoCustomMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_mapArray=0 l_startIndex2=0 l_index=0 jfirst_N77453=0 l_index2=0 jfirst_N77461=0
+    local -i l_mapArray=0 l_startIndex2=0 l_index=0 jfirst_N77459=0 l_index2=0 jfirst_N77467=0
     (( l_mapArray = jm_getMapArray_0(jm_getRaceTrackData_0(CustomMapGenerator__uget_raceTrackGeographicMap(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -94,26 +96,26 @@ CustomMapGenerator__m_copyMapIntoCustomMap_0() {
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(l_mapArray) - 1)) ))
-    (( jfirst_N77453 = 1 ))
+    (( jfirst_N77459 = 1 ))
     while true; do
-        if (( (!jfirst_N77453) )); then
+        if (( (!jfirst_N77459) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N77453 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        (( jfirst_N77459 = 0 ))
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_index2 = l_startIndex2 ))
-        (( jfirst_N77461 = 1 ))
+        (( jfirst_N77467 = 1 ))
         while true; do
-            if (( (!jfirst_N77461) )); then
+            if (( (!jfirst_N77467) )); then
                 (( l_index2 = ji((l_index2 - 1)) ))
             fi
-            (( jfirst_N77461 = 0 ))
+            (( jfirst_N77467 = 0 ))
             if (( (!jt(jb((l_index2 >= 0)))) )); then
                 break
             fi
-            (( jr_aset(jr_aget(CustomMapGenerator__uget_customMapArray(this), l_index), l_index2, jm_getCustomType_3__hIIU__xint_int_0(this, l_index2, l_index, jr_aget(jr_aget(l_mapArray, l_index), l_index2))) ))
+            (( jr_aset(jr_aget(CustomMapGenerator__uget_customMapArray(this), l_index), l_index2, jm_getCustomType_3__hIII(this, l_index2, l_index, jr_aget(jr_aget(l_mapArray, l_index), l_index2))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -146,7 +148,7 @@ CustomMapGenerator__m_getCustomType_3__pIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)) )); then
+    if (( (jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)) && (jexc == 0)) )); then
         (( l_layer = jm_getLayerInterface_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -155,9 +157,13 @@ CustomMapGenerator__m_getCustomType_3__pIII() {
             (( l_emptyType )); return
         fi
         (( l_rtsLayer = l_layer ))
-        if (( jt(jnot((jb((jm_getType_0(l_rtsLayer) == WaypointLayer__s_getStaticType_0()))))) )); then
+        if (( (jt(jnot((jb((jm_getType_0(l_rtsLayer) == WaypointLayer__s_getStaticType_0()))))) && (jexc == 0)) )); then
             (( l_emptyType )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_currentType )); return
     (( 0 )); return

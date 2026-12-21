@@ -88,25 +88,33 @@ ImageComparisonResult__init_6() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getHeight_0(l_bufferedImage) != jm_getHeight_0(l_bufferedImage2)))) )); then
+    if (( (jt(jb((jm_getHeight_0(l_bufferedImage) != jm_getHeight_0(l_bufferedImage2)))) && (jexc == 0)) )); then
         (( ImageComparisonResult__uset_isSameHeight(this, 0) ))
-        if (( jt(jb((l_imageHeight > jm_getHeight_0(l_bufferedImage2)))) )); then
+        if (( (jt(jb((l_imageHeight > jm_getHeight_0(l_bufferedImage2)))) && (jexc == 0)) )); then
             (( l_imageHeight = jm_getHeight_0(l_bufferedImage2) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( ImageComparisonResult__uset_isSameHeight(this, 1) ))
     fi
-    if (( jt(jb((jm_getWidth_0(l_bufferedImage) != jm_getWidth_0(l_bufferedImage2)))) )); then
+    if (( (jt(jb((jm_getWidth_0(l_bufferedImage) != jm_getWidth_0(l_bufferedImage2)))) && (jexc == 0)) )); then
         (( ImageComparisonResult__uset_isSameWidth(this, 0) ))
-        if (( jt(jb((l_imageWidth > jm_getWidth_0(l_bufferedImage2)))) )); then
+        if (( (jt(jb((l_imageWidth > jm_getWidth_0(l_bufferedImage2)))) && (jexc == 0)) )); then
             (( l_imageWidth = jm_getWidth_0(l_bufferedImage2) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( ImageComparisonResult__uset_isSameWidth(this, 1) ))
     fi
@@ -149,6 +157,9 @@ ImageComparisonResult__m_getMatchingPercent_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((jf(ImageComparisonResult__uget_matchingPercent(this)) == jf(jd2f(jl2d(((-1)))))))) )); then
         (( ImageComparisonResult__uset_matchingPercent(this, jd2f(jd((jf(jd2f(jl2d(ImageComparisonResult__uget_pixelsThatMatch(this)))) / jf(jd2f(jl2d((ji((ImageComparisonResult__uget_imageWidth(this) * ImageComparisonResult__uget_imageHeight(this))))))))))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     fi
     (( ImageComparisonResult__uget_matchingPercent(this) )); return
     (( 0 )); return

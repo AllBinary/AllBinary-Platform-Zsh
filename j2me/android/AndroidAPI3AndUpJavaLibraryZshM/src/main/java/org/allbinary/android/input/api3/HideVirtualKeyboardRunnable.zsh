@@ -83,12 +83,14 @@ HideVirtualKeyboardRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getWindowToken_0(l_view) == 0))) )); then
+        if (( (jt(jb((jm_getWindowToken_0(l_view) == 0))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(HideVirtualKeyboardRunnable__uget_logUtil(this), jr_str(jr_lit(jls_fd13fd9d006f082a)), this, jgetf_RUN(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( 0 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_token = jm_getWindowToken_0(l_view) ))
         if (( (jexc != 0) )); then

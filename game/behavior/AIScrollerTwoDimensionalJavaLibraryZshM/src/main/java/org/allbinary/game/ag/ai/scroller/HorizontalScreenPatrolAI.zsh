@@ -117,7 +117,7 @@ HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isTimeTNT_0(HorizontalScreenPatrolAI__uget_timeDelayHelper(this))) )); then
+    if (( (jt(jm_isTimeTNT_0(HorizontalScreenPatrolAI__uget_timeDelayHelper(this))) && (jexc == 0)) )); then
         (( l_layerInterface = jm_getOwnerLayerInterface_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -126,7 +126,7 @@ HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((l_currentOwnerLayerX < ji((0 - jm_getWidth_0(l_layerInterface)))))) )); then
+        if (( (jt(jb((l_currentOwnerLayerX < ji((0 - jm_getWidth_0(l_layerInterface)))))) && (jexc == 0)) )); then
             (( l_y = jm_getAbsoluteNextIntAllowZero_1__hI(MyRandomFactory__s_getInstance_0(), 50) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -144,8 +144,10 @@ HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
-        if (( jt(jb((jt(jb((l_currentOwnerLayerX < HorizontalScreenPatrolAI__uget_firingX(this)))) && jt(jb((l_currentOwnerLayerX > ji((0 - jm_getWidth_0(l_layerInterface))))))))) )); then
+        if (( (jt(jb((jt(jb((l_currentOwnerLayerX < HorizontalScreenPatrolAI__uget_firingX(this)))) && jt(jb((l_currentOwnerLayerX > ji((0 - jm_getWidth_0(l_layerInterface))))))))) && (jexc == 0)) )); then
             (( BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -163,7 +165,11 @@ HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
                 (( HorizontalScreenPatrolAI__uset_firingX(this, Integer__sget_MIN_VALUE()) ))
             fi
             (( HorizontalScreenPatrolAI__uset_firedIndex(this, ji((HorizontalScreenPatrolAI__uget_firedIndex(this) + 1))) ))
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

@@ -53,7 +53,7 @@ ViewCustomizersTag__new_0() {
 functions -M ViewCustomizersTag__new_0 0 0
 ViewCustomizersTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_e=0
+    local -i jret_N67071=0 l_e=0
     while true; do
         (( jm_setName_1__hS(this, jr_str(jr_lit(jls_b74841054a432619))) ))
         if (( (jexc != 0) )); then
@@ -63,7 +63,11 @@ ViewCustomizersTag__m_doStartTag_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( StoreValidationTransformTag__m_doStartTag_0(this) )); return
+        (( jret_N67071 = StoreValidationTransformTag__m_doStartTag_0(this) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N67071 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

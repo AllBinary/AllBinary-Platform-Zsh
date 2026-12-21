@@ -68,8 +68,10 @@ FilePathUtil__s_adjust_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_path)) )); then
+    if (( (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_path)) && (jexc == 0)) )); then
         (( jgetf_PATH_START(l_filePathData) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_path = String__m_replaceChar_2(l_path, jgetf_SEPARATORCHAR(l_abPathData), jgetf_SEPARATORCHAR(l_filePathData)) ))
     if (( (jexc != 0) )); then

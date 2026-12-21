@@ -80,11 +80,13 @@ ViewPositionEventHandler__m_addListener_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
-    if (( jt(jnot(jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -119,13 +121,13 @@ ViewPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M ViewPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 ViewPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N69701=0 l_layerInterface=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N69707=0 l_layerInterface=0 l_e=0
     (( l_eventObject = p_eventObject ))
     (( l_index = jm_size_0(ViewPositionEventHandler__uget_list(this)) ))
-    (( jfirst_N69701 = 1 ))
+    (( jfirst_N69707 = 1 ))
     while true; do
-        (( jfirst_N69701 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        (( jfirst_N69707 = 0 ))
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         while true; do

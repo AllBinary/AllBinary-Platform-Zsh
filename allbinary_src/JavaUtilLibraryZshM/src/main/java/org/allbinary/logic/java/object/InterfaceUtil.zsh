@@ -84,7 +84,7 @@ InterfaceUtil__s_viewAll_2__pOS() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N66867 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_interfaces))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_interfaces))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e0426d6a3fe00b10))) ))
@@ -113,7 +113,7 @@ InterfaceUtil__s_getClass_2__pSA() {
     (( InterfaceUtil__clinit() ))
     (( l_interfaceName = p_interfaceName ))
     (( l_interfaces = p_interfaces ))
-    if (( jt(jb((jt(jb((jt(jb((l_interfaceName != 0))) && jt(jb((l_interfaces != 0)))))) && jt(jb((jr_alen(l_interfaces) > 0)))))) )); then
+    if (( (jt(jb((jt(jb((jt(jb((l_interfaceName != 0))) && jt(jb((l_interfaces != 0)))))) && jt(jb((jr_alen(l_interfaces) > 0)))))) && (jexc == 0)) )); then
         (( l_index = 0 ))
         (( jfirst_N67238 = 1 ))
         while true; do
@@ -121,16 +121,20 @@ InterfaceUtil__s_getClass_2__pSA() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N67238 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_interfaces))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_interfaces))))) || (jexc != 0)) )); then
                 break
             fi
-            if (( jt(jb((jm_indexOf_1__hS(jm_getName_0(jr_aget(l_interfaces, l_index)), l_interfaceName) >= 0))) )); then
+            if (( (jt(jb((jm_indexOf_1__hS(jm_getName_0(jr_aget(l_interfaces, l_index)), l_interfaceName) >= 0))) && (jexc == 0)) )); then
                 (( jr_aget(l_interfaces, l_index) )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return
@@ -153,11 +157,13 @@ InterfaceUtil__s_isImplemented_2__pOO() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N67567 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_classes))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_classes))))) || (jexc != 0)) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getName_0(l_clazz), jm_getName_0(jr_aget(l_classes, l_index))) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_clazz), jm_getName_0(jr_aget(l_classes, l_index))) == 0))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -184,11 +190,13 @@ InterfaceUtil__s_isImplemented_2__pSO() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N67856 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_classes))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_classes))))) || (jexc != 0)) )); then
             break
         fi
-        if (( jt(jb((jm_indexOf_1__hS(jm_getName_0(jr_aget(l_classes, l_index)), l_className) == 0))) )); then
+        if (( (jt(jb((jm_indexOf_1__hS(jm_getName_0(jr_aget(l_classes, l_index)), l_className) == 0))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -223,7 +231,7 @@ InterfaceUtil__s_isImplementedView_2__pOO() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N68210 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_classes))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_classes))))) || (jexc != 0)) )); then
             break
         fi
         (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_clazz)) ))

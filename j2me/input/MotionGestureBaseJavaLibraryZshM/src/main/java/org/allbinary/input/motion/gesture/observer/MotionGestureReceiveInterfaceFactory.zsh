@@ -57,8 +57,10 @@ MotionGestureReceiveInterfaceFactory__s_getInstance_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_isExecutingActionsAllowed_0(l_configuration))) )); then
+    if (( (jt(jnot(jm_isExecutingActionsAllowed_0(l_configuration))) && (jexc == 0)) )); then
         (( NullCompleteMotionGestureReceiver__new_0() )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( ResolveCompleteMotionGestureListener__new_0() )); return
     fi

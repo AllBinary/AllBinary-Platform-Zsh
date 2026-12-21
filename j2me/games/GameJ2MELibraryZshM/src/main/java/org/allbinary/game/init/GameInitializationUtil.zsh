@@ -79,7 +79,7 @@ GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCan
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(l_mainFeatureFactory))) )); then
+    if (( (jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(l_mainFeatureFactory))) && (jexc == 0)) )); then
         (( l_gameInitializationInterface = jm_getInstance_0(l_gameInitializationInterfaceFactoryInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -88,12 +88,14 @@ GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCan
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory))) )); then
+        if (( (jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory))) && (jexc == 0)) )); then
             (( jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-        elif (( jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(l_mainFeatureFactory))) )); then
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
+        elif (( (jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(l_mainFeatureFactory))) && (jexc == 0)) )); then
             (( l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -106,6 +108,8 @@ GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCan
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jthrow(Exception__new_1(jr_str(jr_lit(jls_e9b241ff52511f48)))) ))
             if (( (jexc != 0) )); then
@@ -116,6 +120,8 @@ GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCan
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -126,7 +132,7 @@ GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCan
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_canvas = p_canvas ))
     (( l_gameInitializationInterfaceFactoryInterface = p_gameInitializationInterfaceFactoryInterface ))
-    if (( jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_gameInitializationInterface = jm_getInstance_0(l_gameInitializationInterfaceFactoryInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -151,6 +157,8 @@ GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCan
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

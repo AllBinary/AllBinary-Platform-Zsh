@@ -60,8 +60,10 @@ GraphicItemBuilder__s_getInstance_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_compareTo_1__hS(l_graphicItemName, jgetf_LINES(PointsDomUtil__s_getInstance_0())) == 0))) )); then
+    if (( (jt(jb((jm_compareTo_1__hS(l_graphicItemName, jgetf_LINES(PointsDomUtil__s_getInstance_0())) == 0))) && (jexc == 0)) )); then
         (( LinesGraphicItem__new_1(l_node) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_afccdf2ae6d0428b)), l_graphicItemName))) ))
         if (( (jexc != 0) )); then

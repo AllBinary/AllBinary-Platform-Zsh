@@ -79,8 +79,10 @@ ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isOverScan_0(l_operatingSystem)) )); then
+    if (( (jt(jm_isOverScan_0(l_operatingSystem)) && (jexc == 0)) )); then
         (( OverScanColorFillPaintable__new_1(l_basicColor) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( ColorFillPaintable__new_1(l_basicColor) )); return
     fi

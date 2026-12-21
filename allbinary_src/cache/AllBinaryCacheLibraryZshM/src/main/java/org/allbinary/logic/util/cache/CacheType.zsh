@@ -81,7 +81,7 @@ CacheType__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_stringBuffer, jr_strOf(jm_getVendor_0(this))) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getVendor_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -89,7 +89,7 @@ CacheType__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_stringBuffer, jr_strOf(jm_getType_0(this))) ))
+    (( jm_append_1__hS(l_stringBuffer, jm_getType_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

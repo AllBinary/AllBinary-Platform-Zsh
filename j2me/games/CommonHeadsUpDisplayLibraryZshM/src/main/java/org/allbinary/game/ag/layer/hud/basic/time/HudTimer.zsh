@@ -84,6 +84,9 @@ HudTimer__m_start_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( HudTimer__uset_hundredthTime(this, 0) ))
     (( HudTimer__uset_startTime(this, jgetf_startTime(HudTimer__uget_gameTickTimeDelayHelper(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( 0 )); return
 }
 functions -M HudTimer__m_start_0 1 1
@@ -98,6 +101,9 @@ HudTimer__m_update_0() {
     local -i l_lastLowerTime=0 l_currentTime=0
     (( l_lastLowerTime = HudTimer__uget_hundredthTime(this) ))
     (( l_currentTime = (jlsub((jladd(HudTimer__uget_modifier(this), jgetf_startTime(HudTimer__uget_gameTickTimeDelayHelper(this)))), HudTimer__uget_startTime(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     if (( jt(jb((l_currentTime < 0))) )); then
         (( l_currentTime = 0 ))
     fi

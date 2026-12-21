@@ -86,11 +86,13 @@ BasicStoreFrontsEntity__m_getStoreFrontInterface_1__pS() {
             (( 0 )); return
         fi
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(BasicStoreFrontsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1b3658b38f0f84e5)), jm_toString_0(l_storeHashMap)), this, jr_str(jr_lit(jls_b28002be884e0271))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( BasicStoreFront__new_1(l_storeHashMap) )); return
     (( 0 )); return

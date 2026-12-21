@@ -178,7 +178,7 @@ GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer() {
     fi
     (( l_unsigned = 0 ))
     (( l_v = 0 ))
-    while (( jt(jm_hasRemaining_0(l_byteBuffer)) )); do
+    while (( (jt(jm_hasRemaining_0(l_byteBuffer)) && (jexc == 0)) )); do
         (( l_unsigned = (((ji(jm_get_0(l_byteBuffer))) & 255)) ))
         if (( (jexc != 0) )); then
             break
@@ -235,7 +235,7 @@ GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float() {
             (( l_i = ji((l_i + 2)) ))
         fi
         (( jfirst_N67646 = 0 ))
-        if (( (!jt(jb((l_i < jr_alen(l_uvs))))) )); then
+        if (( ((!jt(jb((l_i < jr_alen(l_uvs))))) || (jexc != 0)) )); then
             break
         fi
         (( l_u = jr_aget(l_uvs, l_i) ))

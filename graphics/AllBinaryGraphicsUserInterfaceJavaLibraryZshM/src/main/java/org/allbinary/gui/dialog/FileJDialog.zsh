@@ -155,19 +155,25 @@ FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getActionCommand_0(l_evt) == jgetf_CANCEL_SELECTION(jm_getJFileChooser1_0(this))))) )); then
+    if (( (jt(jb((jm_getActionCommand_0(l_evt) == jgetf_CANCEL_SELECTION(jm_getJFileChooser1_0(this))))) && (jexc == 0)) )); then
         (( jm_setVisible_1__hZ(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_getActionCommand_0(l_evt) == jgetf_APPROVE_SELECTION(jm_getJFileChooser1_0(this))))) )); then
-        if (( jt(jb((jt(jb((l_files != 0))) && jt(jb((jr_alen(l_files) > 0)))))) )); then
+    if (( (jt(jb((jm_getActionCommand_0(l_evt) == jgetf_APPROVE_SELECTION(jm_getJFileChooser1_0(this))))) && (jexc == 0)) )); then
+        if (( (jt(jb((jt(jb((l_files != 0))) && jt(jb((jr_alen(l_files) > 0)))))) && (jexc == 0)) )); then
             (( jm_onFiles_1__hA__xFileA(FileJDialog__uget_finishedListenerInterface(this), l_files) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

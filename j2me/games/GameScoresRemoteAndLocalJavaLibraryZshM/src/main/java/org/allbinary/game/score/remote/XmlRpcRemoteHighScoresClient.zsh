@@ -84,7 +84,7 @@ XmlRpcRemoteHighScoresClient__m_get_2__pOO__xAny_CryptInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_serverUrl = jr_concat(jm_substring_2__hII(l_serverUrl, 0, ji((l_index + 1))), XmlRpcRemoteHighScoresClient__uget_page(this)) ))
+        (( l_serverUrl = jr_keep(jr_concat(jm_substring_2__hII(l_serverUrl, 0, ji((l_index + 1))), XmlRpcRemoteHighScoresClient__uget_page(this)), l_serverUrl) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -92,7 +92,7 @@ XmlRpcRemoteHighScoresClient__m_get_2__pOO__xAny_CryptInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hU(l_stringBuffer, XmlRpcRemoteHighScoresClient__uget_TRYING(this)) ))
+        (( jm_append_1__hS(l_stringBuffer, XmlRpcRemoteHighScoresClient__uget_TRYING(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -100,7 +100,7 @@ XmlRpcRemoteHighScoresClient__m_get_2__pOO__xAny_CryptInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hU(l_stringBuffer, XmlRpcRemoteHighScoresClient__uget_SEP(this)) ))
+        (( jm_append_1__hS(l_stringBuffer, XmlRpcRemoteHighScoresClient__uget_SEP(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -125,7 +125,7 @@ XmlRpcRemoteHighScoresClient__m_get_2__pOO__xAny_CryptInterface() {
             break
         fi
         (( l_hashtable = l_anyType ))
-        (( jm_putF_3__hSOS__xString_0_String(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteHighScoresClient__uget_CLIENT_INFO(this)), jm_toString_0(l_hashtable)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(XmlRpcRemoteHighScoresClient__uget_CLIENT_INFO(this), jm_toString_0(l_hashtable)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -133,11 +133,11 @@ XmlRpcRemoteHighScoresClient__m_get_2__pOO__xAny_CryptInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_executeWithCrypt_3__hUOO__x0_BasicArrayList_CryptInterface(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, l_cryptInterface) ))
+        (( l_result = jm_executeWithCrypt_3__hSOO__xString_BasicArrayList_CryptInterface(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, l_cryptInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteHighScoresClient__uget_RESULT(this)), jm_toString_0(l_result)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_0_String(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(XmlRpcRemoteHighScoresClient__uget_RESULT(this), jm_toString_0(l_result)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -148,12 +148,14 @@ XmlRpcRemoteHighScoresClient__m_get_2__pOO__xAny_CryptInterface() {
     if (( ((jexc != 0) && (jr_catch(jcid_IOException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteHighScoresClient__uget_TRYING_OTHER_SERVERS(this)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(XmlRpcRemoteHighScoresClient__uget_TRYING_OTHER_SERVERS(this), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED(this)))) )); then
+        if (( (jt(jnot(jm_startsWith_1__hS(jm_getMessage_0(l_e), XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED(this)))) && (jexc == 0)) )); then
             (( jm_tryAnother_1__hO__xAny(this, l_anyType) )); return
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jthrow(Exception__new_1(XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED_MSG(this))) ))
             if (( (jexc != 0) )); then
@@ -163,7 +165,7 @@ XmlRpcRemoteHighScoresClient__m_get_2__pOO__xAny_CryptInterface() {
     elif (( ((jexc != 0) && (jr_catch(jcid_XmlRpcException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hUOSU__x0_0_String_0(XmlRpcRemoteHighScoresClient__uget_logUtil(this), XmlRpcRemoteHighScoresClient__uget_SERVER_REPORTED_ERROR(this), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(XmlRpcRemoteHighScoresClient__uget_logUtil(this), XmlRpcRemoteHighScoresClient__uget_SERVER_REPORTED_ERROR(this), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -171,7 +173,7 @@ XmlRpcRemoteHighScoresClient__m_get_2__pOO__xAny_CryptInterface() {
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hUOSU__x0_0_String_0(XmlRpcRemoteHighScoresClient__uget_logUtil(this), XmlRpcRemoteHighScoresClient__uget_UNKNOWN_ERROR(this), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSU__xString_0_String_0(XmlRpcRemoteHighScoresClient__uget_logUtil(this), XmlRpcRemoteHighScoresClient__uget_UNKNOWN_ERROR(this), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -100,7 +100,7 @@ PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList() {
     local -i l_canvasDom=0 l_pointVector=0 l_tempPointVector=0 l_document=0 l_linesNode=0 l_size2=0 l_size=0 l_firstPoint=0 l_rotatedFirstPoint=0 l_index=0 l_lineNode=0 l_rotatedSecondPoint=0 l_secondPoint=0 l_pointOneNode=0 l_pointTwoNode=0 l_rotatedPointOneNode=0 l_rotatedPointTwoNode=0
     (( l_canvasDom = p_canvasDom ))
     (( l_pointVector = p_pointVector ))
-    (( l_tempPointVector = jm_doTransforms_3__hOOU__xBasicArrayList_Double_0(PointsUtil__s_getInstance_0(), l_pointVector, Double__new_1(jm_getAngle_0(l_canvasDom)), jm_createXY_2__hUU(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom)))) ))
+    (( l_tempPointVector = jm_doTransforms_3__hOOU__xBasicArrayList_Double_0(PointsUtil__s_getInstance_0(), l_pointVector, Double__new_1(jm_getAngle_0(l_canvasDom)), jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

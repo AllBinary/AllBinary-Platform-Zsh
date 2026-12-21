@@ -84,7 +84,7 @@ SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int() {
             (( 0 )); return
         fi
     fi
-    (( jm_drawString_4__hUIII__x0_int_int_int(l_graphics, jm_getLabel_0(this), ji((l_x + 2)), l_y, 0) ))
+    (( jm_drawString_4__hSIII(l_graphics, jm_getLabel_0(this), ji((l_x + 2)), l_y, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

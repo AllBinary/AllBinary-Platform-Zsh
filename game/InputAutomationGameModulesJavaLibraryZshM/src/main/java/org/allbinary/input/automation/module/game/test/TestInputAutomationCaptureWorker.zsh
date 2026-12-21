@@ -93,7 +93,7 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(jm_keySet_0(l_cacheInterface)) > 0))) )); then
+    if (( (jt(jb((jm_size_0(jm_keySet_0(l_cacheInterface)) > 0))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_AVAILABLE_SO_PROCESSING(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -115,6 +115,9 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
             (( 0 )); return
         fi
         (( l_size = jr_alen(l_actionNameArray) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
         (( l_index = 0 ))
         (( jfirst_N72089 = 1 ))
         while true; do
@@ -149,6 +152,8 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSOS__xString_0_String(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_NOT_AVAILABLE(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
         if (( (jexc != 0) )); then

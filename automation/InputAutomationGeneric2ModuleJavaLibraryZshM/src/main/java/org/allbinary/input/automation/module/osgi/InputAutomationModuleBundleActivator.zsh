@@ -124,7 +124,7 @@ InputAutomationModuleBundleActivator__m_addModules_1__pO__xBundleContext() {
                     (( l_index = ji((l_index + 1)) ))
                 fi
                 (( jfirst_N68921 = 0 ))
-                if (( (!jt(jb((l_index < jr_alen(jm_getInputAutomationModuleInterface_0(this)))))) )); then
+                if (( ((!jt(jb((l_index < jr_alen(jm_getInputAutomationModuleInterface_0(this)))))) || (jexc != 0)) )); then
                     break
                 fi
                 (( l_inputAutomationConfigurationModuleChangeEvent = InputAutomationConfigurationUtil__s_getChangeEvent_1__hU(jr_aget(jm_getInputAutomationModuleInterface_0(this), l_index)) ))
@@ -188,7 +188,7 @@ InputAutomationModuleBundleActivator__m_removeModules_1__pO__xBundleContext() {
                     (( l_index = ji((l_index + 1)) ))
                 fi
                 (( jfirst_N69488 = 0 ))
-                if (( (!jt(jb((l_index < jr_alen(jm_getInputAutomationModuleInterface_0(this)))))) )); then
+                if (( ((!jt(jb((l_index < jr_alen(jm_getInputAutomationModuleInterface_0(this)))))) || (jexc != 0)) )); then
                     break
                 fi
                 (( l_inputAutomationConfigurationModuleChangeEvent = InputAutomationConfigurationUtil__s_getChangeEvent_1__hU(jr_aget(jm_getInputAutomationModuleInterface_0(this), l_index)) ))

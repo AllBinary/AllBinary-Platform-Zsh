@@ -74,8 +74,10 @@ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand() {
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        if (( jt(jb((l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index)))) )); then
+        if (( (jt(jb((l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index)))) && (jexc == 0)) )); then
             (( 1 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -99,8 +101,10 @@ HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand() {
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
-        if (( jt(jb((l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index)))) )); then
+        if (( (jt(jb((l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index)))) && (jexc == 0)) )); then
             (( l_index )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

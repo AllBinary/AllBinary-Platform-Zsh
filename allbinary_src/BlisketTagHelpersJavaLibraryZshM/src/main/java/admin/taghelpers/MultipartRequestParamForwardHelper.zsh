@@ -75,7 +75,7 @@ MultipartRequestParamForwardHelper__m_forward_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_params=0 l_stringBuffer=0 l_e=0 l_commonStrings=0
     while true; do
-        if (( jt(jm_shouldForward_0(this)) )); then
+        if (( (jt(jm_shouldForward_0(this)) && (jexc == 0)) )); then
             (( l_params = jm_getParams_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -96,6 +96,8 @@ MultipartRequestParamForwardHelper__m_forward_0() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done
@@ -106,11 +108,13 @@ MultipartRequestParamForwardHelper__m_forward_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(MultipartRequestParamForwardHelper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_bc907e4206a2df22)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     if (( (jexc != 0) )); then
@@ -127,8 +131,17 @@ MultipartRequestParamForwardHelper__m_getParams_0() {
         (( 0 )); return
     fi
     (( l_AMP = jgetf_AMPERSAND(l_commonSeps) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_QUESTION = jgetf_QUESTION(l_commonSeps) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_EQUALS = jgetf_EQUALS(l_commonSeps) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_hashMap = jm_getRequestHashMap_0(MultipartRequestParamForwardHelper__uget_requestMapInterface(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -201,8 +214,10 @@ MultipartRequestParamForwardHelper__m_shouldForward_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), MultipartRequestParamForwardHelper__uget_command(this))) || jt((jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestCommand))) && jt(jb((jm_compareTo_1__hS(MultipartRequestParamForwardHelper__uget_command(this), l_requestCommand) == 0)))))))))) )); then
+    if (( (jt(jb((jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), MultipartRequestParamForwardHelper__uget_command(this))) || jt((jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestCommand))) && jt(jb((jm_compareTo_1__hS(MultipartRequestParamForwardHelper__uget_command(this), l_requestCommand) == 0)))))))))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return

@@ -178,8 +178,10 @@ LogConfigTypes__s_getInstance_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getName_0(l_logConfigType), l_name) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_logConfigType), l_name) == 0))) && (jexc == 0)) )); then
             (( l_logConfigType )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

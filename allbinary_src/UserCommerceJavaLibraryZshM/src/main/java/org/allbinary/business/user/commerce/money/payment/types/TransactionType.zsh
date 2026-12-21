@@ -60,8 +60,10 @@ TransactionType__m_isEqual_1__pO__xTransactionType() {
     local -i this=${1/#$jMIN/$jMINX} p_transactionType=${2/#$jMIN/$jMINX}
     local -i l_transactionType=0
     (( l_transactionType = p_transactionType ))
-    if (( jt(jb((jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_transactionType)) == 0))) )); then
+    if (( (jt(jb((jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_transactionType)) == 0))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

@@ -171,7 +171,7 @@ ClientInformation__m_toHashtable_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(l_clientInfoHashtable, jgetf_LICENSEID(l_abeClientInformationData), jm_getLicenseId_0(this)) ))
+    (( jm_put_2__hSS(l_clientInfoHashtable, jgetf_LICENSEID(l_abeClientInformationData), jm_getLicenseId_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -183,7 +183,7 @@ ClientInformation__m_toHashtable_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU__xString_0(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem)) ))
+    (( jm_put_2__hSS(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -211,8 +211,10 @@ ClientInformation__m_isSameId_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_alicenseId=${2/#$jMIN/$jMINX}
     local -i l_alicenseId=0
     (( l_alicenseId = p_alicenseId ))
-    if (( jt(jb((jm_compareTo_2__hOS__x0_String(ClientInformation__uget_tsUtil(this), jm_getLicenseId_0(this), l_alicenseId) == 0))) )); then
+    if (( (jt(jb((jm_compareTo_2__hSS(ClientInformation__uget_tsUtil(this), jm_getLicenseId_0(this), l_alicenseId) == 0))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi
@@ -262,8 +264,10 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_compareTo_2__hSS(ClientInformation__uget_tsUtil(this), l_newServerName, l_nextOldServerName) != 0))) )); then
+            if (( (jt(jb((jm_compareTo_2__hSS(ClientInformation__uget_tsUtil(this), l_newServerName, l_nextOldServerName) != 0))) && (jexc == 0)) )); then
                 (( 1 )); return
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then

@@ -69,7 +69,7 @@ DesktopBundle__init_0() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N67271 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_bundleArray))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_bundleArray))))) || (jexc != 0)) )); then
                 break
             fi
             (( l_bundle = jr_aget(l_bundleArray, l_index) ))
@@ -80,8 +80,10 @@ DesktopBundle__init_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_compareTo_1__hS(l_symbolicName, DesktopBundle__sget_DESKTOP_SYMBOLIC_NAME()) == 0))) )); then
+            if (( (jt(jb((jm_compareTo_1__hS(l_symbolicName, DesktopBundle__sget_DESKTOP_SYMBOLIC_NAME()) == 0))) && (jexc == 0)) )); then
                 (( DesktopBundle__uset_bundle(this, l_bundle) ))
+            elif (( (jexc != 0) )); then
+                break
             fi
         done
         if (( (jexc != 0) )); then

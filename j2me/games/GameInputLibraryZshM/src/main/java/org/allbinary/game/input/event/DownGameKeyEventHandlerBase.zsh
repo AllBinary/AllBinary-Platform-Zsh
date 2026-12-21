@@ -88,11 +88,13 @@ DownGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_playerGameInput=${2/#$jMIN/$jMINX}
     local -i l_playerGameInput=0
     (( l_playerGameInput = p_playerGameInput ))
-    if (( jt(jnot(jm_contains_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -148,7 +150,7 @@ DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject() {
     (( jfirst_N68254 = 1 ))
     while true; do
         (( jfirst_N68254 = 0 ))
-        if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
+        if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         while true; do
@@ -224,7 +226,7 @@ DownGameKeyEventHandlerBase__m_toString_0() {
     (( l_index = 0 ))
     while (( jt(jb((l_index < l_size))) )); do
         while true; do
-            (( l_eventListenerInterface = jm_get_1__hI(DownGameKeyEventHandlerBase__uget_list(this), l_index) ))
+            (( l_eventListenerInterface = jr_keep(jm_get_1__hI(DownGameKeyEventHandlerBase__uget_list(this), l_index), l_eventListenerInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi

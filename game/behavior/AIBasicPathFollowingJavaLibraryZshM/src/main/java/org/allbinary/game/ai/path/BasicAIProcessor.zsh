@@ -131,11 +131,13 @@ BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO__xGeographicMapCellPo
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_geographicMapDirectionData == jgetf_NOT_BORDERED_WITH(DirectionFactory__s_getInstance_0())))) )); then
+    if (( (jt(jb((l_geographicMapDirectionData == jgetf_NOT_BORDERED_WITH(DirectionFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( l_geographicMapDirectionData = jm_getDirectionFromCellPositionToCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(BasicAIProcessor__uget_geographicMapDirectionUtil(this), l_currentGeographicMapCellPosition, l_goToGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_keyDirection = jm_getAIKeyPressedFromDirection_1__hO__xDirection(BasicAIProcessor__uget_basicAI(this), l_geographicMapDirectionData) ))
     if (( (jexc != 0) )); then
@@ -164,7 +166,7 @@ BasicAIProcessor__m_processAI_2__pOO__xAllBinaryLayerManager_GeographicMapCellPo
     (( l_myManager = p_myManager ))
     (( l_currentGeographicMapCellPosition = p_currentGeographicMapCellPosition ))
     (( l_keyDirection = ((-1)) ))
-    if (( jt(jm_contains_1__hO__xGeographicMapCellPosition(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this), l_currentGeographicMapCellPosition)) )); then
+    if (( (jt(jm_contains_1__hO__xGeographicMapCellPosition(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this), l_currentGeographicMapCellPosition)) && (jexc == 0)) )); then
         (( jm_update_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -177,6 +179,8 @@ BasicAIProcessor__m_processAI_2__pOO__xAllBinaryLayerManager_GeographicMapCellPo
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_keyDirection = jm_goTowardNextChosenOnPathPosition_1__hO__xGeographicMapCellPosition(this, l_currentGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then

@@ -156,12 +156,12 @@ TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getMappedName_0(this) != 0))) )); then
+    if (( (jt(jb((jm_getMappedName_0(this) != 0))) && (jexc == 0)) )); then
         (( l_mappedNameAttr = jm_createAttribute_1__hS(l_document, jgetf_MAPPED(l_transformInfoData)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setValue_1__hU(l_mappedNameAttr, jm_getMappedName_0(this)) ))
+        (( jm_setValue_1__hS(l_mappedNameAttr, jm_getMappedName_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -169,6 +169,8 @@ TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_subViewNode )); return
     (( 0 )); return

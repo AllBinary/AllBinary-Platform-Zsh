@@ -103,8 +103,10 @@ JavaHelpSetNotifier__s_isNotified_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_toString_0(l_url), jm_toString_0(l_nextURL)) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_toString_0(l_url), jm_toString_0(l_nextURL)) == 0))) && (jexc == 0)) )); then
             (( l_isNotified = 1 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

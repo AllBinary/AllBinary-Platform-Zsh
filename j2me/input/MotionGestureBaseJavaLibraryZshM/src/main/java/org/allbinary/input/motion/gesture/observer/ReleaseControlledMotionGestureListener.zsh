@@ -246,16 +246,20 @@ ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGes
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())))) )); then
+    if (( (jt(jb((l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())))) && (jexc == 0)) )); then
         (( jm_released_1__hO__xMotionGestureEvent(this, l_ev) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         if (( jt(jb((ReleaseControlledMotionGestureListener__uget_currentMotionGesture(this) != l_motionGestureInput))) )); then
             (( ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this, l_motionGestureInput) ))

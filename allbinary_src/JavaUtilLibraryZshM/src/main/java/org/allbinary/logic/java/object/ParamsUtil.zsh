@@ -68,7 +68,7 @@ ParamsUtil__s_viewParams_1__pA() {
                 (( l_index = ji((l_index + 1)) ))
             fi
             (( jfirst_N66550 = 0 ))
-            if (( (!jt(jb((l_index < jr_alen(l_params))))) )); then
+            if (( ((!jt(jb((l_index < jr_alen(l_params))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_9286618fe0b2c104))) ))

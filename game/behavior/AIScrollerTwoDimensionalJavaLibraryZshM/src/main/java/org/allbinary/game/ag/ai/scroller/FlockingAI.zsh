@@ -67,7 +67,7 @@ FlockingAI__new_3() {
 functions -M FlockingAI__new_3 3 3
 FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_maxDistance=0 l_farAllbinaryLayer=0 l_groupLayerManagerListener=0 l_list=0 l_size=0 l_allBinaryLayer=0 l_ownerLayerInterface=0 l_index=0 jfirst_N80907=0 l_distance=0
+    local -i l_allBinaryLayerManager=0 l_maxDistance=0 l_farAllbinaryLayer=0 l_groupLayerManagerListener=0 l_list=0 l_size=0 l_allBinaryLayer=0 l_ownerLayerInterface=0 l_index=0 jfirst_N80913=0 l_distance=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_maxDistance = 0 ))
     (( l_farAllbinaryLayer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER() ))
@@ -86,12 +86,12 @@ FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     (( l_allBinaryLayer = 0 ))
     (( l_ownerLayerInterface = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N80907 = 1 ))
+    (( jfirst_N80913 = 1 ))
     while true; do
-        if (( (!jfirst_N80907) )); then
+        if (( (!jfirst_N80913) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80907 = 0 ))
+        (( jfirst_N80913 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -99,7 +99,7 @@ FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getType_0(l_allBinaryLayer) != WeaponLayer__s_getStaticType_0()))) )); then
+        if (( (jt(jb((jm_getType_0(l_allBinaryLayer) != WeaponLayer__s_getStaticType_0()))) && (jexc == 0)) )); then
             (( l_distance = jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer) ))
             if (( (jexc != 0) )); then
                 break
@@ -111,6 +111,8 @@ FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
                     break
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -122,26 +124,34 @@ FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( jt(jb((jm_getXP_0(l_farAllbinaryLayer) < jm_getXP_0(l_ownerLayerInterface)))) )); then
-                (( jm_processKeyAI_1__hU(this, Canvas__sget_LEFT()) ))
+            if (( (jt(jb((jm_getXP_0(l_farAllbinaryLayer) < jm_getXP_0(l_ownerLayerInterface)))) && (jexc == 0)) )); then
+                (( jm_processKeyAI_1__hI(this, Canvas__sget_LEFT()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-            elif (( jt(jb((jm_getXP_0(l_farAllbinaryLayer) > jm_getXP_0(l_ownerLayerInterface)))) )); then
-                (( jm_processKeyAI_1__hU(this, Canvas__sget_RIGHT()) ))
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
+            elif (( (jt(jb((jm_getXP_0(l_farAllbinaryLayer) > jm_getXP_0(l_ownerLayerInterface)))) && (jexc == 0)) )); then
+                (( jm_processKeyAI_1__hI(this, Canvas__sget_RIGHT()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-            elif (( jt(jb((jm_getYP_0(l_farAllbinaryLayer) > jm_getYP_0(l_ownerLayerInterface)))) )); then
-                (( jm_processKeyAI_1__hU(this, Canvas__sget_UP()) ))
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
+            elif (( (jt(jb((jm_getYP_0(l_farAllbinaryLayer) > jm_getYP_0(l_ownerLayerInterface)))) && (jexc == 0)) )); then
+                (( jm_processKeyAI_1__hI(this, Canvas__sget_UP()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-            elif (( jt(jb((jm_getYP_0(l_farAllbinaryLayer) < jm_getYP_0(l_ownerLayerInterface)))) )); then
-                (( jm_processKeyAI_1__hU(this, Canvas__sget_DOWN()) ))
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
+            elif (( (jt(jb((jm_getYP_0(l_farAllbinaryLayer) < jm_getYP_0(l_ownerLayerInterface)))) && (jexc == 0)) )); then
+                (( jm_processKeyAI_1__hI(this, Canvas__sget_DOWN()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
         fi
     fi

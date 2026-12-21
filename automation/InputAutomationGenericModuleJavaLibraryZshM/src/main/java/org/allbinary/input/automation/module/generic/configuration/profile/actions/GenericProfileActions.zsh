@@ -208,6 +208,9 @@ GenericProfileActions__m_getFile_1__pS() {
     local -i l_name=0 l_fileName=0
     (( l_name = p_name ))
     (( l_fileName = jr_concat(jr_concat(GenericProfileActions__uget_DEFAULT_PROFILE_ACTIONS_PATH(this), l_name), jgetf__XML(GenericProfileActions__uget_commonFileStrings(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( File__new_1(l_fileName) )); return
     (( 0 )); return
 }
@@ -219,7 +222,7 @@ GenericProfileActions__m_load_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isFile_0(l_file)) )); then
+    if (( (jt(jm_isFile_0(l_file)) && (jexc == 0)) )); then
         (( l_idFile = FileInputStream__new_1(l_file) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -228,6 +231,8 @@ GenericProfileActions__m_load_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSOS__xString_0_String(GenericProfileActions__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ab93fb97eddcee6a)), jr_strOf(jm_getAbsolutePath_0(l_file))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
         if (( (jexc != 0) )); then
@@ -276,7 +281,7 @@ GenericProfileActions__m_fileInit_1__pO__xFileInputStream() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N75436 = 0 ))
-        if (( (!jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) )); then
+        if (( ((!jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) || (jexc != 0)) )); then
             break
         fi
         (( l_node = jm_item_1__hI(l_nameNodeList, l_index) ))
@@ -324,7 +329,7 @@ GenericProfileActions__m_initActions_1__pO__xNodeList() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N75868 = 0 ))
-        if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+        if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
         (( l_actionNode = jm_item_1__hI(l_nodeList, l_index) ))
@@ -453,6 +458,9 @@ GenericProfileActions__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_actionNameArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N77202 = 1 ))
     while true; do

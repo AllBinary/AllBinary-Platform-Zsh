@@ -60,7 +60,7 @@ Payment__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Payment__uset_number(this, jm_decrypt_1__hO__xString(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Payment__uget_encryption(this)))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER()))) ))
+    (( Payment__uset_number(this, jm_decrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Payment__uget_encryption(this)))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -72,8 +72,10 @@ Payment__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((l_def != 0))) && jt(jb((jm_compareTo_1__hS(l_def, jgetf_DEFAULT(EntryData__s_getInstance_0())) == 0)))))) )); then
+    if (( (jt(jb((jt(jb((l_def != 0))) && jt(jb((jm_compareTo_1__hS(l_def, jgetf_DEFAULT(EntryData__s_getInstance_0())) == 0)))))) && (jexc == 0)) )); then
         (( Payment__uset_isDefault(this, 1) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( Payment__uset_isDefault(this, 0) ))
     fi
@@ -241,20 +243,30 @@ Payment__m_isValid_0() {
         (( 0 )); return
     fi
     (( l_aFalse = 0 ))
-    if (( jt(jb((jt(jb((Payment__uget_name(this) == 0))) || jt(jb((jm_compareTo_1__hS(Payment__uget_name(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))))) )); then
+    if (( (jt(jb((jt(jb((Payment__uget_name(this) == 0))) || jt(jb((jm_compareTo_1__hS(Payment__uget_name(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))))) && (jexc == 0)) )); then
         (( l_aFalse )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((Payment__uget_type(this) == 0))) || jt(jb((jm_compareTo_1__hS(Payment__uget_type(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))))) )); then
+    if (( (jt(jb((jt(jb((Payment__uget_type(this) == 0))) || jt(jb((jm_compareTo_1__hS(Payment__uget_type(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))))) && (jexc == 0)) )); then
         (( l_aFalse )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((Payment__uget_expiration(this) == 0))) || jt(jb((jm_compareTo_1__hS(Payment__uget_expiration(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))))) )); then
+    if (( (jt(jb((jt(jb((Payment__uget_expiration(this) == 0))) || jt(jb((jm_compareTo_1__hS(Payment__uget_expiration(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))))) && (jexc == 0)) )); then
         (( l_aFalse )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((Payment__uget_number(this) == 0))) || jt(jb((jm_compareTo_1__hS(Payment__uget_number(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))))) )); then
+    if (( (jt(jb((jt(jb((Payment__uget_number(this) == 0))) || jt(jb((jm_compareTo_1__hS(Payment__uget_number(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))))) && (jexc == 0)) )); then
         (( l_aFalse )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    if (( jt(jb((jm_length_0(Payment__uget_number(this)) > CreditCardType__sget_MAXLEN()))) )); then
+    if (( (jt(jb((jm_length_0(Payment__uget_number(this)) > CreditCardType__sget_MAXLEN()))) && (jexc == 0)) )); then
         (( l_aFalse )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 1 )); return
     (( 0 )); return
@@ -462,8 +474,10 @@ Payment__m_getMagneticInkCheckReader_0() {
 functions -M Payment__m_getMagneticInkCheckReader_0 1 1
 Payment__m_getLastFour_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jb((jt(jb((jm_length_0(Payment__uget_number(this)) > PaymentData__sget_MIN()))) && jt(jb((jm_length_0(Payment__uget_number(this)) <= PaymentData__sget_MAX())))))) )); then
+    if (( (jt(jb((jt(jb((jm_length_0(Payment__uget_number(this)) > PaymentData__sget_MIN()))) && jt(jb((jm_length_0(Payment__uget_number(this)) <= PaymentData__sget_MAX())))))) && (jexc == 0)) )); then
         (( jm_substring_1__hI(Payment__uget_number(this), ji((jm_length_0(Payment__uget_number(this)) - 4))) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jr_str(jr_lit(jls_34e058cfb703b72f)) )); return
     fi
@@ -495,7 +509,7 @@ Payment__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(l_hashMap, PaymentData__sget_NUMBER(), jm_getLastFour_0(this)) ))
+    (( jm_put_2__hSS(l_hashMap, PaymentData__sget_NUMBER(), jm_getLastFour_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

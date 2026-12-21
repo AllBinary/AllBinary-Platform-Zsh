@@ -55,11 +55,13 @@ GameConfigurationCentral__initFields() {
 functions -M GameConfigurationCentral__initFields 1 1
 GameConfigurationCentral__s_getInstance_0() {
     (( GameConfigurationCentral__clinit() ))
-    if (( jt(jb((GameConfigurationCentral__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((GameConfigurationCentral__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( GameConfigurationCentral__sset_SINGLETON(GameConfigurationCentral__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( GameConfigurationCentral__sget_SINGLETON() )); return
     (( 0 )); return
@@ -180,7 +182,7 @@ GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_size_0(l_list) > 0))) )); then
+        if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
             (( l_hashtable = jm_get_1__hI(l_keyValuePersistance, 0) ))
             if (( (jexc != 0) )); then
                 break
@@ -197,6 +199,8 @@ GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_putF_3__hSOS__xString_0_String(GameConfigurationCentral__uget_logUtil(this), jr_str(jr_lit(jls_d379385a34e0d34e)), this, jgetf_LOAD(l_commonStrings)) ))
             if (( (jexc != 0) )); then

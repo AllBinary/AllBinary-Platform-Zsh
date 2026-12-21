@@ -104,8 +104,10 @@ AllMotionRecognizer__m_processStartMotionEvent_4__pIIII() {
     (( l_y = p_y ))
     (( l_deviceId = p_deviceId ))
     (( l_modifiers = p_modifiers ))
-    if (( jt(jm_pressTouchButtonInput_3__hIII(AllMotionRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) )); then
+    if (( (jt(jm_pressTouchButtonInput_3__hIII(AllMotionRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) && (jexc == 0)) )); then
         (( AllMotionRecognizer__uset_touchButtonProcessing(this, 1) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     if (( jt(jnot(AllMotionRecognizer__uget_touchButtonProcessing(this))) )); then
         (( l_point = jm_getNextInstance_0(AllMotionRecognizer__sget_pointCircularPool()) ))
@@ -135,8 +137,10 @@ AllMotionRecognizer__m_processEndMotionEvent_4__pIIII() {
     (( l_y = p_y ))
     (( l_deviceId = p_deviceId ))
     (( l_modifiers = p_modifiers ))
-    if (( jt(jm_releaseTouchButtonInput_3__hIII(AllMotionRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) )); then
+    if (( (jt(jm_releaseTouchButtonInput_3__hIII(AllMotionRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) && (jexc == 0)) )); then
         :
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     if (( jt(jnot(AllMotionRecognizer__uget_touchButtonProcessing(this))) )); then
         (( l_point = jm_getNextInstance_0(AllMotionRecognizer__sget_pointCircularPool()) ))

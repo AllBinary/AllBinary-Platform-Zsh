@@ -83,11 +83,13 @@ TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_Trans
     (( l_transformInfoInterface = p_transformInfoInterface ))
     (( l_ownerTransformInfoInterface = p_ownerTransformInfoInterface ))
     while true; do
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(TransformGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f13661c91bf4ef9e)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_9589b49b5825ffb9))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_componentInterface = jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface) ))
         if (( (jexc != 0) )); then
@@ -105,11 +107,13 @@ TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_Trans
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_indexOf_1__hS(l_result, jr_str(jr_lit(jls_853d6515fb9730a2))) >= 0))) )); then
+        if (( (jt(jb((jm_indexOf_1__hS(l_result, jr_str(jr_lit(jls_853d6515fb9730a2))) >= 0))) && (jexc == 0)) )); then
             (( jm_put_2__hSS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_NAME(l_inputOutputTypeData), jgetf_DEFAULT(l_inputOutputTypeData)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jm_put_2__hSS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_NAME(l_inputOutputTypeData), jgetf_DEFAULT_FRAGMENT(l_inputOutputTypeData)) ))
             if (( (jexc != 0) )); then
@@ -125,11 +129,13 @@ TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_Trans
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(TransformGeneratorUtil__uget_logUtil(this), jr_str(jr_lit(jls_195212baa5fa7fe0)), this, jr_str(jr_lit(jls_9589b49b5825ffb9)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jthrow(l_e) ))
         if (( (jexc != 0) )); then

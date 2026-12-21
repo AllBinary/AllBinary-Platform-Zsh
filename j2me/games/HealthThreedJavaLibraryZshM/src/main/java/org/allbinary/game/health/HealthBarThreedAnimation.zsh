@@ -50,6 +50,9 @@ HealthBarThreedAnimation__init_2() {
     fi
     (( HealthBarThreedAnimation__initFields(this) ))
     (( HealthBarThreedAnimation__uset_basicColor(this, jgetf_GREEN(HealthBarThreedAnimation__uget_basicColorFactory(this))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( HealthBarThreedAnimation__uset_colorP(this, jm_intValue_0(HealthBarThreedAnimation__uget_basicColor(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -87,7 +90,7 @@ HealthBarThreedAnimation__new_2() {
 functions -M HealthBarThreedAnimation__new_2 2 2
 HealthBarThreedAnimation__m_updateColor_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_colorBufferList=0 l_size=0 l_index=0 jfirst_N73510=0
+    local -i l_colorBufferList=0 l_size=0 l_index=0 jfirst_N73516=0
     (( l_colorBufferList = jm_getColor4BufferList_0(jm_getVertices_0(HealthBarThreedAnimation__uget_rectangle(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -97,9 +100,9 @@ HealthBarThreedAnimation__m_updateColor_0() {
         (( 0 )); return
     fi
     (( l_index = l_size ))
-    (( jfirst_N73510 = 1 ))
+    (( jfirst_N73516 = 1 ))
     while true; do
-        (( jfirst_N73510 = 0 ))
+        (( jfirst_N73516 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
@@ -116,7 +119,7 @@ HealthBarThreedAnimation__m_updateColor_0() {
 functions -M HealthBarThreedAnimation__m_updateColor_0 1 1
 HealthBarThreedAnimation__m_updateSize_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_number3dBufferList=0 l_width=0 l_height=0 l_segsH=0 l_segsW=0 l_row=0 l_col=0 l_w=0 l_h=0 l_width5=0 l_height5=0 l_index=0 jfirst_N74073=0 jfirst_N74081=0
+    local -i l_number3dBufferList=0 l_width=0 l_height=0 l_segsH=0 l_segsW=0 l_row=0 l_col=0 l_w=0 l_h=0 l_width5=0 l_height5=0 l_index=0 jfirst_N74079=0 jfirst_N74087=0
     (( l_number3dBufferList = jm_getPointsOnFacesNumber3dBufferList_0(jm_getVertices_0(HealthBarThreedAnimation__uget_rectangle(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -128,27 +131,33 @@ HealthBarThreedAnimation__m_updateSize_0() {
     (( l_row = 0 ))
     (( l_col = 0 ))
     (( l_w = jd2f(jl2d(jidiv(l_width, l_segsW))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_h = jd2f(jl2d(jidiv(l_height, l_segsH))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_width5 = jd2f(jd((jf(jd2f(jl2d(l_width))) / jf(jd(2.0))))) ))
     (( l_height5 = jd2f(jd((jf(jd2f(jl2d(l_height))) / jf(jd(2.0))))) ))
     (( l_index = 0 ))
     (( l_row = 0 ))
-    (( jfirst_N74073 = 1 ))
+    (( jfirst_N74079 = 1 ))
     while true; do
-        if (( (!jfirst_N74073) )); then
+        if (( (!jfirst_N74079) )); then
             (( l_row = ji((l_row + 1)) ))
         fi
-        (( jfirst_N74073 = 0 ))
+        (( jfirst_N74079 = 0 ))
         if (( (!jt(jb((l_row <= l_segsH)))) )); then
             break
         fi
         (( l_col = 0 ))
-        (( jfirst_N74081 = 1 ))
+        (( jfirst_N74087 = 1 ))
         while true; do
-            if (( (!jfirst_N74081) )); then
+            if (( (!jfirst_N74087) )); then
                 (( l_col = ji((l_col + 1)) ))
             fi
-            (( jfirst_N74081 = 0 ))
+            (( jfirst_N74087 = 0 ))
             if (( (!jt(jb((l_col <= l_segsW)))) )); then
                 break
             fi

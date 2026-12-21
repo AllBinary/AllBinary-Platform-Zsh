@@ -172,23 +172,27 @@ HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerMana
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point)) )); then
+        if (( (jt(jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point)) && (jexc == 0)) )); then
             (( HumanRTSPlayerGameInput__uset_isDragging(this, jm_processSticky_4__hOUOO__x0_0_AllBinaryLayerManager_GPoint(l_rtsFormInput, jm_getSelectedRtsLayer_0(this), jm_getRtsPlayerLayerInterface_0(this), l_layerManager, l_point)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     elif (( jt(jb((l_motionGestureInput == HumanRTSPlayerGameInput__uget_RELEASED(this)))) )); then
         (( l_point = jm_getCurrentPoint_0(l_motionGestureEvent) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point)) )); then
+        if (( (jt(jm_isInForm_1__hO__xGPoint(jm_getCurrentScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this)), l_point)) && (jexc == 0)) )); then
             (( jm_processAtPoint_4__hOUOO__x0_0_AllBinaryLayerManager_GPoint(l_rtsFormInput, jm_getSelectedRtsLayer_0(this), jm_getRtsPlayerLayerInterface_0(this), l_layerManager, l_point) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-        elif (( jt(jm_isStickyItemSelected_0(l_rtsFormInput)) )); then
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
+        elif (( (jt(jm_isStickyItemSelected_0(l_rtsFormInput)) && (jexc == 0)) )); then
             (( l_previousRtsFormInput = l_rtsFormInput ))
             (( jm_select_1__hO__xMotionGestureEvent(this, l_motionGestureEvent) ))
             if (( (jexc != 0) )); then
@@ -206,6 +210,8 @@ HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerMana
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( jm_select_1__hO__xMotionGestureEvent(this, l_motionGestureEvent) ))
             if (( (jexc != 0) )); then
@@ -232,7 +238,7 @@ HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerMana
 functions -M HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager 2 2
 HumanRTSPlayerGameInput__m_makeSelection_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_rtsLayerList=0 l_rectX1=0 l_rectY1=0 l_rectX2=0 l_rectY2=0 l_stringBuffer=0 l_rtsLayer=0 l_index=0 jfirst_N101017=0 l_viewPosition=0 l_gameLayer=0 l_lastRTSLayer=0
+    local -i l_rtsLayerList=0 l_rectX1=0 l_rectY1=0 l_rectX2=0 l_rectY2=0 l_stringBuffer=0 l_rtsLayer=0 l_index=0 jfirst_N101023=0 l_viewPosition=0 l_gameLayer=0 l_lastRTSLayer=0
     (( l_rtsLayerList = jgetf_rtsLayerList(jm_getPlayerOwnedRTSLayers_0(jm_getRtsPlayerLayerInterface_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -309,13 +315,13 @@ HumanRTSPlayerGameInput__m_makeSelection_0() {
     fi
     (( l_rtsLayer = 0 ))
     (( l_index = ji((jm_size_0(l_rtsLayerList) - 1)) ))
-    (( jfirst_N101017 = 1 ))
+    (( jfirst_N101023 = 1 ))
     while true; do
-        if (( (!jfirst_N101017) )); then
+        if (( (!jfirst_N101023) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N101017 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        (( jfirst_N101023 = 0 ))
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_rtsLayer = jm_get_1__hI(l_rtsLayerList, l_index) ))
@@ -362,7 +368,7 @@ HumanRTSPlayerGameInput__m_makeSelection_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jm_isInside_6__hIIIIII(HumanRTSPlayerGameInput__uget_rectangleCollisionUtil(this), l_rectX1, l_rectY1, l_rectX2, l_rectY2, ji((jm_getX_0(l_viewPosition) + jm_getHalfWidth_0(l_rtsLayer))), ji((jm_getY_0(l_viewPosition) + jm_getHalfHeight_0(l_rtsLayer))))) )); then
+        if (( (jt(jm_isInside_6__hIIIIII(HumanRTSPlayerGameInput__uget_rectangleCollisionUtil(this), l_rectX1, l_rectY1, l_rectX2, l_rectY2, ji((jm_getX_0(l_viewPosition) + jm_getHalfWidth_0(l_rtsLayer))), ji((jm_getY_0(l_viewPosition) + jm_getHalfHeight_0(l_rtsLayer))))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(HumanRTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), HumanRTSPlayerGameInput__uget_ADDING(this)), jm_getName_0(l_rtsLayer))), this, HumanRTSPlayerGameInput__uget_METHOD(this)) ))
             if (( (jexc != 0) )); then
                 break
@@ -375,6 +381,8 @@ HumanRTSPlayerGameInput__m_makeSelection_0() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -384,9 +392,9 @@ HumanRTSPlayerGameInput__m_makeSelection_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_gameLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) )); then
+    if (( (jt(jb((l_gameLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && (jexc == 0)) )); then
         (( l_lastRTSLayer = l_gameLayer ))
-        if (( jt(jb((jm_getScrollSelectionForm_0(l_lastRTSLayer) != ScrollSelectionForm__s_getNullScrollSelectionForm_0()))) )); then
+        if (( (jt(jb((jm_getScrollSelectionForm_0(l_lastRTSLayer) != ScrollSelectionForm__s_getNullScrollSelectionForm_0()))) && (jexc == 0)) )); then
             (( jm_updateForm_2__hUU(this, jm_getScrollSelectionForm_0(l_lastRTSLayer), jm_getRTSFormInput_0(l_lastRTSLayer)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -395,7 +403,11 @@ HumanRTSPlayerGameInput__m_makeSelection_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_updatePaintable_0(this) ))
     if (( (jexc != 0) )); then
@@ -406,16 +418,16 @@ HumanRTSPlayerGameInput__m_makeSelection_0() {
 functions -M HumanRTSPlayerGameInput__m_makeSelection_0 1 1
 HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_index=0 jfirst_N102233=0 l_motionGestureEvent=0 l_motionGestureInput=0 l_point=0
+    local -i l_layerManager=0 l_index=0 jfirst_N102239=0 l_motionGestureEvent=0 l_motionGestureInput=0 l_point=0
     (( l_layerManager = p_layerManager ))
     (( l_index = ji((jm_size_0(jm_getMotionGestureInputList_0(this)) - 1)) ))
-    (( jfirst_N102233 = 1 ))
+    (( jfirst_N102239 = 1 ))
     while true; do
-        if (( (!jfirst_N102233) )); then
+        if (( (!jfirst_N102239) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N102233 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        (( jfirst_N102239 = 0 ))
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_motionGestureEvent = jm_get_1__hI(jm_getMotionGestureInputList_0(this), l_index) ))
@@ -430,10 +442,12 @@ HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayer
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((l_motionGestureInput == jgetf_PRESSED(HumanRTSPlayerGameInput__uget_touchMotionGestureFactory(this))))) )); then
+        if (( (jt(jb((l_motionGestureInput == jgetf_PRESSED(HumanRTSPlayerGameInput__uget_touchMotionGestureFactory(this))))) && (jexc == 0)) )); then
             (( HumanRTSPlayerGameInput__uset_startPoint(this, l_point) ))
             (( HumanRTSPlayerGameInput__uset_endPoint(this, l_point) ))
-        elif (( jt(jb((l_motionGestureInput == jgetf_RELEASED(HumanRTSPlayerGameInput__uget_touchMotionGestureFactory(this))))) )); then
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((l_motionGestureInput == jgetf_RELEASED(HumanRTSPlayerGameInput__uget_touchMotionGestureFactory(this))))) && (jexc == 0)) )); then
             (( HumanRTSPlayerGameInput__uset_endPoint(this, l_point) ))
             (( jm_makeSelection_0(this) ))
             if (( (jexc != 0) )); then
@@ -447,6 +461,8 @@ HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayer
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( HumanRTSPlayerGameInput__uset_endPoint(this, l_point) ))
         fi
@@ -461,7 +477,7 @@ HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
     local -i l_layerManager=0 l_endDrag=0
     (( l_layerManager = p_layerManager ))
-    if (( jt(jb((jm_size_0(jm_getMotionGestureInputList_0(this)) > 0))) )); then
+    if (( (jt(jb((jm_size_0(jm_getMotionGestureInputList_0(this)) > 0))) && (jexc == 0)) )); then
         (( l_endDrag = jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -475,6 +491,8 @@ HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager() {
         if (( jt(l_endDrag) )); then
             (( HumanRTSPlayerGameInput__uset_isDragging(this, 0) ))
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_clear_0(jm_getMotionGestureInputList_0(this)) ))
     if (( (jexc != 0) )); then
@@ -514,7 +532,7 @@ HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((l_scrollSelectionForm != ScrollSelectionForm__s_getNullScrollSelectionForm_0()))) && jt(jb((jr_aget(jm_getGroupInterface_0(jm_getRtsPlayerLayerInterface_0(this)), 0) == jr_aget(jm_getGroupInterface_0(l_rtsLayer), 0))))))) )); then
+    if (( (jt(jb((jt(jb((l_scrollSelectionForm != ScrollSelectionForm__s_getNullScrollSelectionForm_0()))) && jt(jb((jr_aget(jm_getGroupInterface_0(jm_getRtsPlayerLayerInterface_0(this)), 0) == jr_aget(jm_getGroupInterface_0(l_rtsLayer), 0))))))) && (jexc == 0)) )); then
         (( jm_updateForm_2__hOU__xScrollSelectionForm_0(this, l_scrollSelectionForm, jm_getRTSFormInput_0(l_rtsLayer)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -527,6 +545,8 @@ HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setCurrentScrollSelectionForm_1__hU(jm_getRtsPlayerLayerInterface_0(this), jm_getBuildingScrollSelectionForm_0(jm_getRtsPlayerLayerInterface_0(this))) ))
         if (( (jexc != 0) )); then
@@ -565,7 +585,7 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDam
     local -i l_rtSLayer=0 l_geographicMapCellPosition=0 l_gameCanvas=0 l_rtsLayer=0 l_endLevelTouchButtonsBuilder=0 l_endLevelNoBuildingSelectedTouchButtonsBuilder=0
     (( l_rtSLayer = p_rtSLayer ))
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
-    if (( jt(jb((jt(jb((l_rtSLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && jt(jb((jr_aget(jm_getGroupInterface_0(jm_getRtsPlayerLayerInterface_0(this)), 0) != jr_aget(jm_getGroupInterface_0(l_rtSLayer), 0))))))) )); then
+    if (( (jt(jb((jt(jb((l_rtSLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && jt(jb((jr_aget(jm_getGroupInterface_0(jm_getRtsPlayerLayerInterface_0(this)), 0) != jr_aget(jm_getGroupInterface_0(l_rtSLayer), 0))))))) && (jexc == 0)) )); then
         (( jm_add_1__hU(jm_getRtsPlayerLayerInterface_0(this), ErrorSound__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -575,12 +595,14 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDam
             (( 0 )); return
         fi
         (( 0 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_gameCanvas = jm_getGameCanvas_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_rtSLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) )); then
+    if (( (jt(jb((l_rtSLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && (jexc == 0)) )); then
         (( jm_add_1__hU(jm_getRtsPlayerLayerInterface_0(this), SelectBuildingSound__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -594,18 +616,22 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDam
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jm_getGameState_0(l_gameCanvas) == jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this))))) )); then
-            if (( jt(jm_isSelfUpgradeable_0(l_rtsLayer)) )); then
+        if (( (jt(jb((jm_getGameState_0(l_gameCanvas) == jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this))))) && (jexc == 0)) )); then
+            if (( (jt(jm_isSelfUpgradeable_0(l_rtsLayer)) && (jexc == 0)) )); then
                 (( jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder(l_gameCanvas, RTSTouchButtonsBuilder__new_0()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             else
                 (( jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_endLevelTouchButtonsBuilder = EndLevelTouchButtonsBuilder__new_0() ))
             if (( (jexc != 0) )); then
@@ -622,6 +648,8 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDam
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSOS__xString_0_String(HumanRTSPlayerGameInput__uget_logUtil(this), jr_str(jr_lit(jls_742911e7cceeeb09)), this, jr_str(jr_lit(jls_b70a916c95ca6fba))) ))
         if (( (jexc != 0) )); then
@@ -639,11 +667,13 @@ HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDam
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jm_getGameState_0(l_gameCanvas) == jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this))))) )); then
+        if (( (jt(jb((jm_getGameState_0(l_gameCanvas) == jgetf_PLAYING_GAME_STATE(HumanRTSPlayerGameInput__uget_gameStateFactory(this))))) && (jexc == 0)) )); then
             (( jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder(l_gameCanvas, NoBuildingSelectedTouchButtonsBuilder__new_0()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_endLevelNoBuildingSelectedTouchButtonsBuilder = EndLevelNoBuildingSelectedTouchButtonsBuilder__new_0() ))
             if (( (jexc != 0) )); then
@@ -683,7 +713,7 @@ HumanRTSPlayerGameInput__m_updatePaintable_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_size_0(l_list) > 1))) )); then
+    if (( (jt(jb((jm_size_0(l_list) > 1))) && (jexc == 0)) )); then
         (( l_geographicMapCompositeInterface = jm_getGameCanvas_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -704,7 +734,9 @@ HumanRTSPlayerGameInput__m_updatePaintable_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-    elif (( jt(jb((jm_size_0(l_list) == 1))) )); then
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    elif (( (jt(jb((jm_size_0(l_list) == 1))) && (jexc == 0)) )); then
         (( l_rtsLayer = jm_get_1__hI(l_list, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -713,6 +745,8 @@ HumanRTSPlayerGameInput__m_updatePaintable_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_updateRTSLayerInfoInit_1__hU(jm_getRTSLayerInfoPaintable_0(this), NullInitUpdatePaintable__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
@@ -730,7 +764,7 @@ HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jb((HumanRTSPlayerGameInput__uget_startPoint(this) != jgetf_ZERO_ZERO(PointFactory__s_getInstance_0())))) && jt(jb((HumanRTSPlayerGameInput__uget_endPoint(this) != jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()))))))) )); then
+    if (( (jt(jb((jt(jb((HumanRTSPlayerGameInput__uget_startPoint(this) != jgetf_ZERO_ZERO(PointFactory__s_getInstance_0())))) && jt(jb((HumanRTSPlayerGameInput__uget_endPoint(this) != jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()))))))) && (jexc == 0)) )); then
         (( jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -769,6 +803,8 @@ HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

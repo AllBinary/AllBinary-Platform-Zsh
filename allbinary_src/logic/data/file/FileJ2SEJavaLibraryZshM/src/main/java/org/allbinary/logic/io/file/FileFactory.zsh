@@ -95,8 +95,10 @@ FileFactory__m_isFile_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_exists_0(l_file)) )); then
+    if (( (jt(jm_exists_0(l_file)) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

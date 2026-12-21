@@ -89,17 +89,21 @@ LinuxOperatingSystemFactory__m_getOperatingSystemInstance_0() {
             break
         fi
         (( l_operatingSystemInterface = 0 ))
-        if (( jt(jb((jm_compareTo_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) == 0))) )); then
-            (( l_operatingSystemInterface = LinuxOS__new_0() ))
+        if (( (jt(jb((jm_compareTo_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) == 0))) && (jexc == 0)) )); then
+            (( l_operatingSystemInterface = jr_keep(LinuxOS__new_0(), l_operatingSystemInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
-            if (( jt(jm_isUnknownSpecificOSAllowed_0(l_operatingSystems)) )); then
-                (( l_operatingSystemInterface = LinuxOS__new_0() ))
+            if (( (jt(jm_isUnknownSpecificOSAllowed_0(l_operatingSystems)) && (jexc == 0)) )); then
+                (( l_operatingSystemInterface = jr_keep(LinuxOS__new_0(), l_operatingSystemInterface) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             else
                 (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_9cf7e460c6d0804f)), l_osName))) ))
                 if (( (jexc != 0) )); then
@@ -113,7 +117,7 @@ LinuxOperatingSystemFactory__m_getOperatingSystemInstance_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -122,6 +126,8 @@ LinuxOperatingSystemFactory__m_getOperatingSystemInstance_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( NoOperatingSystem__sget_NO_OPERATING_SYSTEM() )); return
     fi

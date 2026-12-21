@@ -63,19 +63,23 @@ HitPointGameObject__init_4() {
         (( 0 )); return
     fi
     (( HitPointGameObject__initFields(this) ))
-    if (( jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) < jf(jd(1.0))))) )); then
+    if (( (jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) < jf(jd(1.0))))) && (jexc == 0)) )); then
         (( jm_setDamaged_1__hZ(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_setDamaged_1__hZ(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    if (( jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) > jf(jd(0.25))))) )); then
+    if (( (jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) > jf(jd(0.25))))) && (jexc == 0)) )); then
         (( HitPointGameObject__uset_closeDeath(this, 0) ))
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( HitPointGameObject__uset_closeDeath(this, 1) ))
     fi
@@ -98,8 +102,10 @@ HitPointGameObject__m_isMoreThan_1__pD() {
     local -i this=${1/#$jMIN/$jMINX} p_aFloat=${2/#$jMIN/$jMINX}
     local -i l_aFloat=0
     (( l_aFloat = p_aFloat ))
-    if (( jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(jm_getRatios_0(this)) - 1))))) > jf(l_aFloat)))) )); then
+    if (( (jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(jm_getRatios_0(this)) - 1))))) > jf(l_aFloat)))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

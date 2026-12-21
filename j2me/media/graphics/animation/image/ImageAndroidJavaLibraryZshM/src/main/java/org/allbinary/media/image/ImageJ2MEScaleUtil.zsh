@@ -73,18 +73,18 @@ ImageJ2MEScaleUtil__new_0() {
 functions -M ImageJ2MEScaleUtil__new_0 0 0
 ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_images=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
-    local -i l_images=0 l_width=0 l_height=0 l_index=0 jfirst_N71861=0 l_image=0
+    local -i l_images=0 l_width=0 l_height=0 l_index=0 jfirst_N71902=0 l_image=0
     (( l_images = p_images ))
     (( l_width = p_width ))
     (( l_height = p_height ))
     (( l_index = 0 ))
-    (( jfirst_N71861 = 1 ))
+    (( jfirst_N71902 = 1 ))
     while true; do
-        if (( (!jfirst_N71861) )); then
+        if (( (!jfirst_N71902) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71861 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_images))))) )); then
+        (( jfirst_N71902 = 0 ))
+        if (( ((!jt(jb((l_index < jr_alen(l_images))))) || (jexc != 0)) )); then
             break
         fi
         (( l_image = jr_aget(l_images, l_index) ))

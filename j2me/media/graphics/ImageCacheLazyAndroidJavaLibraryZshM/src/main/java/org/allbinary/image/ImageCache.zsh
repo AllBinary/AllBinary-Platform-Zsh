@@ -97,7 +97,7 @@ ImageCache__m_get_3__pSII() {
         (( 0 )); return
     fi
     if (( jt(jb((l_image == NullImage__sget_NULL_IMAGE()))) )); then
-        (( ImageCache__uset_volume(this, jladd(ImageCache__uget_volume(this), ji((l_width * l_height)))) ))
+        (( ImageCache__uset_volume(this, ji((ImageCache__uget_volume(this) + ji((l_width * l_height))))) ))
         if (( jt(jb((ImageCache__uget_volume(this) > 32000))) )); then
             (( jm_gc_0(ImageCache__uget_tsUtil(this)) ))
             if (( (jexc != 0) )); then
@@ -138,7 +138,7 @@ ImageCache__m_get_1__pO__xAny() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_resourceId = jm_getResourceId_1__hO__xString(l_resourceUtil, l_key) ))
+    (( l_resourceId = jm_getResourceId_1__hS(l_resourceUtil, l_key) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -153,7 +153,7 @@ ImageCache__m_get_1__pO__xAny() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_image = jm_createImage_2__hOO__xAny_InputStream(this, l_key, l_inputStream) ))
+            (( l_image = jr_keep(jm_createImage_2__hOO__xAny_InputStream(this, l_key, l_inputStream), l_image) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -205,26 +205,34 @@ ImageCache__m_get_1__pO__xAny() {
 functions -M ImageCache__m_get_1__pO__xAny 2 2
 ImageCache__m_getIndex_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
-    local -i l_key=0 l_gdResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N77746=0
+    local -i l_key=0 l_gdResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N77787=0
     (( l_key = p_key ))
     (( l_gdResources = GDResources__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_resourceStringArray = jgetf_resourceStringArray(l_gdResources) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_size = jr_alen(l_resourceStringArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
-    (( jfirst_N77746 = 1 ))
+    (( jfirst_N77787 = 1 ))
     while true; do
-        if (( (!jfirst_N77746) )); then
+        if (( (!jfirst_N77787) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77746 = 0 ))
+        (( jfirst_N77787 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jb((jr_aget(l_resourceStringArray, l_index) == l_key))) )); then
+        if (( (jt(jb((jr_aget(l_resourceStringArray, l_index) == l_key))) && (jexc == 0)) )); then
             (( l_index )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -246,7 +254,7 @@ ImageCache__m_createImage_2__pOO__xAny_InputStream() {
     local -i l_key=0 l_inputStream=0
     (( l_key = p_key ))
     (( l_inputStream = p_inputStream ))
-    (( Image__s_createImageLater_3__hOII__xString_int_int(l_key, ((-1)), ((-1))) )); return
+    (( Image__s_createImageLater_3__hSII(l_key, ((-1)), ((-1))) )); return
     (( 0 )); return
 }
 functions -M ImageCache__m_createImage_2__pOO__xAny_InputStream 3 3

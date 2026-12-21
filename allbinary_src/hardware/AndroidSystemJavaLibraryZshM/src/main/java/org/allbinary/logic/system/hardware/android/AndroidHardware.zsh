@@ -97,24 +97,27 @@ AndroidHardware__m_init_1__pS() {
     (( l_filePath = p_filePath ))
     (( l_lineNumberReader = NullCloseable__sget_NULL_CLOSEABLE() ))
     while true; do
-        (( l_lineNumberReader = jm_get_1__hS(this, l_filePath) ))
+        (( l_lineNumberReader = jr_keep(jm_get_1__hS(this, l_filePath), l_lineNumberReader) ))
         if (( (jexc != 0) )); then
             break
         fi
         break
     done
-    if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
-        (( l_e = jexc ))
-        (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AndroidHardware__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f7e225b679b94743)), jm_toString_0(this)), this, jgetf_INIT(AndroidHardware__uget_commonStrings(this)), l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
+    while true; do
+        if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
+            (( l_e = jexc ))
+            (( jexc = 0 ))
+            (( jm_put_4__hSOSU__xString_0_String_0(AndroidHardware__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f7e225b679b94743)), jm_toString_0(this)), this, jgetf_INIT(AndroidHardware__uget_commonStrings(this)), l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jthrow(l_e) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
         fi
-        (( jthrow(l_e) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-    fi
+        break
+    done
     (( jsave_N69982 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_lineNumberReader != 0))) )); then

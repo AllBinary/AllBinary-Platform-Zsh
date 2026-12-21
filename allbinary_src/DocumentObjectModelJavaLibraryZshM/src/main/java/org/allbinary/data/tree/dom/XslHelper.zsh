@@ -101,7 +101,7 @@ XslHelper__new_0() {
 functions -M XslHelper__new_0 0 0
 XslHelper__m_translate_3__pOOO__xStreamSource_StreamSource_StreamResult() {
     local -i this=${1/#$jMIN/$jMINX} p_xsltStreamSource=${2/#$jMIN/$jMINX} p_xmlStreamSource=${3/#$jMIN/$jMINX} p_streamResult=${4/#$jMIN/$jMINX}
-    local -i l_xsltStreamSource=0 l_xmlStreamSource=0 l_streamResult=0 l_transformerFactory=0 l_transformer=0 l_e=0
+    local -i l_xsltStreamSource=0 l_xmlStreamSource=0 l_streamResult=0 l_transformerFactory=0 l_transformer=0 jret_N72435=0 l_e=0
     (( l_xsltStreamSource = p_xsltStreamSource ))
     (( l_xmlStreamSource = p_xmlStreamSource ))
     (( l_streamResult = p_streamResult ))
@@ -118,7 +118,11 @@ XslHelper__m_translate_3__pOOO__xStreamSource_StreamSource_StreamResult() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_getOutputStream_0(l_streamResult) )); return
+        (( jret_N72435 = jm_getOutputStream_0(l_streamResult) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N72435 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -137,7 +141,7 @@ XslHelper__m_translate_3__pOOO__xStreamSource_StreamSource_StreamResult() {
 functions -M XslHelper__m_translate_3__pOOO__xStreamSource_StreamSource_StreamResult 4 4
 XslHelper__m_translate_4__pOOOO__xURIResolver_StreamSource_StreamSource_StreamResult() {
     local -i this=${1/#$jMIN/$jMINX} p_resolver=${2/#$jMIN/$jMINX} p_xsltStreamSource=${3/#$jMIN/$jMINX} p_xmlStreamSource=${4/#$jMIN/$jMINX} p_streamResult=${5/#$jMIN/$jMINX}
-    local -i l_resolver=0 l_xsltStreamSource=0 l_xmlStreamSource=0 l_streamResult=0 l_tFactory=0 l_transformer=0 l_e=0
+    local -i l_resolver=0 l_xsltStreamSource=0 l_xmlStreamSource=0 l_streamResult=0 l_tFactory=0 l_transformer=0 jret_N72809=0 l_e=0
     (( l_resolver = p_resolver ))
     (( l_xsltStreamSource = p_xsltStreamSource ))
     (( l_xmlStreamSource = p_xmlStreamSource ))
@@ -159,7 +163,11 @@ XslHelper__m_translate_4__pOOOO__xURIResolver_StreamSource_StreamSource_StreamRe
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_getOutputStream_0(l_streamResult) )); return
+        (( jret_N72809 = jm_getOutputStream_0(l_streamResult) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N72809 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -178,7 +186,7 @@ XslHelper__m_translate_4__pOOOO__xURIResolver_StreamSource_StreamSource_StreamRe
 functions -M XslHelper__m_translate_4__pOOOO__xURIResolver_StreamSource_StreamSource_StreamResult 5 5
 XslHelper__m_translateTemplate_2__pOO__xTemplates_StreamSource() {
     local -i this=${1/#$jMIN/$jMINX} p_templates=${2/#$jMIN/$jMINX} p_xmlStreamSource=${3/#$jMIN/$jMINX}
-    local -i l_templates=0 l_xmlStreamSource=0 l_outputStream=0 l_streamResult=0 l_e=0
+    local -i l_templates=0 l_xmlStreamSource=0 l_outputStream=0 l_streamResult=0 jret_N73173=0 l_e=0
     (( l_templates = p_templates ))
     (( l_xmlStreamSource = p_xmlStreamSource ))
     while true; do
@@ -194,7 +202,11 @@ XslHelper__m_translateTemplate_2__pOO__xTemplates_StreamSource() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toString_0(jm_getOutputStream_0(l_streamResult)) )); return
+        (( jret_N73173 = jm_toString_0(jm_getOutputStream_0(l_streamResult)) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N73173 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -213,7 +225,7 @@ XslHelper__m_translateTemplate_2__pOO__xTemplates_StreamSource() {
 functions -M XslHelper__m_translateTemplate_2__pOO__xTemplates_StreamSource 3 3
 XslHelper__m_translate_2__pOO__xStreamSource_Document() {
     local -i this=${1/#$jMIN/$jMINX} p_xsltStreamSource=${2/#$jMIN/$jMINX} p_xmlDocument=${3/#$jMIN/$jMINX}
-    local -i l_xsltStreamSource=0 l_xmlDocument=0 l_outputStream=0 l_e=0
+    local -i l_xsltStreamSource=0 l_xmlDocument=0 l_outputStream=0 jret_N73393=0 l_e=0
     (( l_xsltStreamSource = p_xsltStreamSource ))
     (( l_xmlDocument = p_xmlDocument ))
     while true; do
@@ -221,7 +233,11 @@ XslHelper__m_translate_2__pOO__xStreamSource_Document() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO__xDocument(l_xmlDocument))), StreamResult__new_1(l_outputStream))) )); return
+        (( jret_N73393 = jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO__xDocument(l_xmlDocument))), StreamResult__new_1(l_outputStream))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N73393 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -240,7 +256,7 @@ XslHelper__m_translate_2__pOO__xStreamSource_Document() {
 functions -M XslHelper__m_translate_2__pOO__xStreamSource_Document 3 3
 XslHelper__m_translate_2__pOO__xStreamSource_StreamSource() {
     local -i this=${1/#$jMIN/$jMINX} p_xsltStreamSource=${2/#$jMIN/$jMINX} p_xmlStreamSource=${3/#$jMIN/$jMINX}
-    local -i l_xsltStreamSource=0 l_xmlStreamSource=0 l_outputStream=0 l_e=0
+    local -i l_xsltStreamSource=0 l_xmlStreamSource=0 l_outputStream=0 jret_N73699=0 l_e=0
     (( l_xsltStreamSource = p_xsltStreamSource ))
     (( l_xmlStreamSource = p_xmlStreamSource ))
     while true; do
@@ -248,7 +264,11 @@ XslHelper__m_translate_2__pOO__xStreamSource_StreamSource() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream))) )); return
+        (( jret_N73699 = jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N73699 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -267,7 +287,7 @@ XslHelper__m_translate_2__pOO__xStreamSource_StreamSource() {
 functions -M XslHelper__m_translate_2__pOO__xStreamSource_StreamSource 3 3
 XslHelper__m_translate_3__pOOO__xURIResolver_StreamSource_StreamSource() {
     local -i this=${1/#$jMIN/$jMINX} p_resolver=${2/#$jMIN/$jMINX} p_xsltStreamSource=${3/#$jMIN/$jMINX} p_xmlStreamSource=${4/#$jMIN/$jMINX}
-    local -i l_resolver=0 l_xsltStreamSource=0 l_xmlStreamSource=0 l_outputStream=0 l_e=0
+    local -i l_resolver=0 l_xsltStreamSource=0 l_xmlStreamSource=0 l_outputStream=0 jret_N73956=0 l_e=0
     (( l_resolver = p_resolver ))
     (( l_xsltStreamSource = p_xsltStreamSource ))
     (( l_xmlStreamSource = p_xmlStreamSource ))
@@ -276,7 +296,11 @@ XslHelper__m_translate_3__pOOO__xURIResolver_StreamSource_StreamSource() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_toString_0(jm_translate_4__hOOOO__xURIResolver_StreamSource_StreamSource_StreamResult(this, l_resolver, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream))) )); return
+        (( jret_N73956 = jm_toString_0(jm_translate_4__hOOOO__xURIResolver_StreamSource_StreamSource_StreamResult(this, l_resolver, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N73956 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -493,11 +517,13 @@ Processor__s_newQuiXsltFactory_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_isEmpty_0(l_factoryClass)) )); then
+    if (( (jt(jm_isEmpty_0(l_factoryClass)) && (jexc == 0)) )); then
         (( jthrow(TransformerFactoryConfigurationError__new_1(jr_concat(jr_concat(jr_str(jr_lit(jls_844320c0312e7031)), Processor__uget_QUIXSLT_FACTORY_PROPERTY(0)), jr_str(jr_lit(jls_62acc7c1fe1fd5b7))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( Processor__s_loadFactory_1__hS(l_factoryClass) )); return
     (( 0 )); return

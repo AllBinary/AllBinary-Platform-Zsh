@@ -80,20 +80,44 @@ ColorTemperatureUtil__m_getBasicColor_1__pI() {
     local -i l_thirdTemp=0 l_basicColor=0
     (( l_thirdTemp = p_thirdTemp ))
     (( l_basicColor = jgetf_RED(ColorTemperatureUtil__uget_basicColorFactory(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     if (( jt(jb((l_thirdTemp > 3700))) )); then
         (( l_basicColor = jgetf_PURPLE(ColorTemperatureUtil__uget_basicColorFactory(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     elif (( jt(jb((l_thirdTemp > 3200))) )); then
         (( l_basicColor = jgetf_BLUE(ColorTemperatureUtil__uget_basicColorFactory(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     elif (( jt(jb((l_thirdTemp > 2700))) )); then
         (( l_basicColor = jgetf_PUCE(ColorTemperatureUtil__uget_basicColorFactory(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     elif (( jt(jb((l_thirdTemp > 2200))) )); then
         (( l_basicColor = jgetf_WHITE(ColorTemperatureUtil__uget_basicColorFactory(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     elif (( jt(jb((l_thirdTemp > 1700))) )); then
         (( l_basicColor = jgetf_GREEN(ColorTemperatureUtil__uget_basicColorFactory(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     elif (( jt(jb((l_thirdTemp > 1200))) )); then
         (( l_basicColor = jgetf_YELLOW(ColorTemperatureUtil__uget_basicColorFactory(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     elif (( jt(jb((l_thirdTemp > 700))) )); then
         (( l_basicColor = jgetf_ORANGE(ColorTemperatureUtil__uget_basicColorFactory(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     fi
     (( l_basicColor )); return
     (( 0 )); return

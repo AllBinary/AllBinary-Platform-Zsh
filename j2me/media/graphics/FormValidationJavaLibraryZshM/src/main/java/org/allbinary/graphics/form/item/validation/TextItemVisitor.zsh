@@ -56,8 +56,10 @@ TextItemVisitor__m_visit_1__pO__xAny() {
     local -i l_anyType=0 l_value=0
     (( l_anyType = p_anyType ))
     (( l_value = l_anyType ))
-    if (( jt(jb((jm_length_0(l_value) < 2))) )); then
+    if (( (jt(jb((jm_length_0(l_value) < 2))) && (jexc == 0)) )); then
         (( jgetf_TRUE(BooleanFactory__s_getInstance_0()) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jgetf_FALSE(BooleanFactory__s_getInstance_0()) )); return
     fi

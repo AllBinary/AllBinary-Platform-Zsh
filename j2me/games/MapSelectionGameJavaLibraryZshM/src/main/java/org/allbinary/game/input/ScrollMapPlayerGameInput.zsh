@@ -135,7 +135,7 @@ ScrollMapPlayerGameInput__m_scrollMiddleX_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getWidth_0(l_terrainTiledLayer) < jm_getLastWidth_0(l_displayInfo)))) )); then
+    if (( (jt(jb((jm_getWidth_0(l_terrainTiledLayer) < jm_getLastWidth_0(l_displayInfo)))) && (jexc == 0)) )); then
         (( l_diffX = (jishr((ji((jm_getLastWidth_0(l_displayInfo) - jm_getWidth_0(l_terrainTiledLayer)))), 1)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -144,6 +144,8 @@ ScrollMapPlayerGameInput__m_scrollMiddleX_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_diffX = (jishr((ji((jm_getWidth_0(l_terrainTiledLayer) - jm_getLastWidth_0(l_displayInfo)))), 1)) ))
         if (( (jexc != 0) )); then
@@ -216,11 +218,13 @@ ScrollMapPlayerGameInput__m_up_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_keepOnMapMinY_1__hI(this, l_y)) )); then
+    if (( (jt(jm_keepOnMapMinY_1__hI(this, l_y)) && (jexc == 0)) )); then
         (( jm_move_2__hII(this, 0, ((-10))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -232,11 +236,13 @@ ScrollMapPlayerGameInput__m_down_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_keepOnMapMaxY_1__hI(this, l_y)) )); then
+    if (( (jt(jm_keepOnMapMaxY_1__hI(this, l_y)) && (jexc == 0)) )); then
         (( jm_move_2__hII(this, 0, 10) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -248,11 +254,13 @@ ScrollMapPlayerGameInput__m_right_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_keepOnMapMinX_1__hI(this, l_x)) )); then
+    if (( (jt(jm_keepOnMapMinX_1__hI(this, l_x)) && (jexc == 0)) )); then
         (( jm_move_2__hII(this, 10, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -264,11 +272,13 @@ ScrollMapPlayerGameInput__m_left_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_keepOnMapMaxX_1__hI(this, l_x)) )); then
+    if (( (jt(jm_keepOnMapMaxX_1__hI(this, l_x)) && (jexc == 0)) )); then
         (( jm_move_2__hII(this, ((-10)), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -333,7 +343,7 @@ ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_key = jm_getKey_0(l_gameKeyEvent) ))
+            (( l_key = jr_keep(jm_getKey_0(l_gameKeyEvent), l_key) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -383,8 +393,10 @@ ScrollMapPlayerGameInput__m_getSpecialHeight_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getHeight_0(l_terrainTiledLayer) > jm_getLastHeight_0(l_displayInfo)))) )); then
+    if (( (jt(jb((jm_getHeight_0(l_terrainTiledLayer) > jm_getLastHeight_0(l_displayInfo)))) && (jexc == 0)) )); then
         (( ji((jm_getHeight_0(l_terrainTiledLayer) - jm_getLastHeight_0(l_displayInfo))) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( ji((ji((jm_getLastHeight_0(l_displayInfo) - jm_getHeight_0(l_terrainTiledLayer))) + jm_getCellHeight_0(l_terrainTiledLayer))) )); return
     fi
@@ -402,8 +414,10 @@ ScrollMapPlayerGameInput__m_getSpecialWidth_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getWidth_0(l_terrainTiledLayer) > jm_getLastWidth_0(l_displayInfo)))) )); then
+    if (( (jt(jb((jm_getWidth_0(l_terrainTiledLayer) > jm_getLastWidth_0(l_displayInfo)))) && (jexc == 0)) )); then
         (( ji((jm_getWidth_0(l_terrainTiledLayer) - jm_getLastWidth_0(l_displayInfo))) )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( ji((ji((jm_getLastWidth_0(l_displayInfo) - jm_getWidth_0(l_terrainTiledLayer))) + jm_getCellWidth_0(l_terrainTiledLayer))) )); return
     fi

@@ -140,7 +140,7 @@ User__m_getFormData_1__pO__xHashMap() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_passwordString = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PASSWORD())) ))
+    (( l_passwordString = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PASSWORD())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -148,21 +148,23 @@ User__m_getFormData_1__pO__xHashMap() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_userName(this))) && jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_passwordString))))) )); then
-        (( User__uset_userName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME()))) ))
+    if (( (jt(jb((jt(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_userName(this))) && jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_passwordString))))) && (jexc == 0)) )); then
+        (( User__uset_userName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_passwordString = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD())) ))
+        (( l_passwordString = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
-    (( l_encryption = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0()))) ))
+    (( l_encryption = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_secret = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECRET())) ))
+    (( l_secret = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECRET())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -170,83 +172,85 @@ User__m_getFormData_1__pO__xHashMap() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_prefixName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PREFIXNAME()))) ))
+    (( User__uset_prefixName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PREFIXNAME()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_firstName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FIRSTNAME()))) ))
+    (( User__uset_firstName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FIRSTNAME()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_lastName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_LASTNAME()))) ))
+    (( User__uset_lastName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_LASTNAME()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_middleName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MIDDLENAME()))) ))
+    (( User__uset_middleName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MIDDLENAME()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_suffixName(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SUFFIXNAME()))) ))
+    (( User__uset_suffixName(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SUFFIXNAME()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_company(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_COMPANY()))) ))
+    (( User__uset_company(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_COMPANY()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_positionAtCompany(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_POSITIONATCOMPANY()))) ))
+    (( User__uset_positionAtCompany(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_POSITIONATCOMPANY()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_mainEmail(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MAINEMAIL()))) ))
+    (( User__uset_mainEmail(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MAINEMAIL()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_secondaryEmail(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECONDARYEMAIL()))) ))
+    (( User__uset_secondaryEmail(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECONDARYEMAIL()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_homePhone(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_HOMEPHONE()))) ))
+    (( User__uset_homePhone(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_HOMEPHONE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_cellPhone(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_CELLPHONE()))) ))
+    (( User__uset_cellPhone(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_CELLPHONE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_workPhone(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_WORKPHONE()))) ))
+    (( User__uset_workPhone(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_WORKPHONE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_otherContact(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_OTHERCONTACT()))) ))
+    (( User__uset_otherContact(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_OTHERCONTACT()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_electronicDevice(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_ELECTRONICDEVICE()))) ))
+    (( User__uset_electronicDevice(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_ELECTRONICDEVICE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_fax(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FAX()))) ))
+    (( User__uset_fax(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FAX()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_role(this, UserRoleB__s_getRole_1__hO__xString(jm_get_1__hS(l_userHashMap, jm_toString_0(UserRoleData__sget_NAME())))) ))
+    (( User__uset_role(this, UserRoleB__s_getRole_1__hS(jm_get_1__hS(l_userHashMap, jm_toString_0(UserRoleData__sget_NAME())))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( User__uset_permissions(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS()))) ))
+    (( User__uset_permissions(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_permissions(this)))) && jt(jb((jm_compareTo_1__hS(User__uget_permissions(this), jgetf_NAME(StoreFrontData__s_getInstance_0())) == 0)))))) )); then
-        (( User__uset_permissions(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))) ))
+    if (( (jt(jb((jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_permissions(this)))) && jt(jb((jm_compareTo_1__hS(User__uget_permissions(this), jgetf_NAME(StoreFrontData__s_getInstance_0())) == 0)))))) && (jexc == 0)) )); then
+        (( User__uset_permissions(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     elif (( jt(jb((User__uget_permissions(this) == 0))) )); then
         (( User__uset_permissions(this, jr_str(jr_lit(jls_a572a4946dbff944))) ))
     fi
-    (( User__uset_enable(this, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENABLE(EntryData__s_getInstance_0())))) ))
+    (( User__uset_enable(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENABLE(EntryData__s_getInstance_0())))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -258,24 +262,34 @@ User__m_isValid_0() {
     local -i l_valid=0 l_stringValidationUtil=0 l_e=0 l_commonStrings=0
     while true; do
         (( l_valid = 1 ))
-        if (( jt(jnot(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), User__uget_userName(this))))) )); then
+        if (( (jt(jnot(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), User__uget_userName(this))))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jnot(jm_booleanValue_0(jm_isValid_0(User__uget_password(this))))) )); then
+        if (( (jt(jnot(jm_booleanValue_0(jm_isValid_0(User__uget_password(this))))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_stringValidationUtil = StringValidationUtil__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()))) )); then
+        if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()))) )); then
+        if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) || jt(jb((jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str(jr_lit(jls_c77028ed7aef3949))) == ((-1)))))))) )); then
+        if (( (jt(jb((jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) || jt(jb((jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str(jr_lit(jls_c77028ed7aef3949))) == ((-1)))))))) && (jexc == 0)) )); then
             (( l_valid = 0 ))
+        elif (( (jexc != 0) )); then
+            break
         fi
         (( l_valid )); return
         break
@@ -283,7 +297,7 @@ User__m_isValid_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -292,6 +306,8 @@ User__m_isValid_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( 0 )); return
     fi
@@ -303,7 +319,7 @@ User__m_isValid_0() {
 functions -M User__m_isValid_0 1 1
 User__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringValidationUtil=0 l_stringBuffer=0 l_e=0
+    local -i l_stringValidationUtil=0 l_stringBuffer=0 jret_N80962=0 l_e=0
     while true; do
         (( l_stringValidationUtil = StringValidationUtil__s_getInstance_0() ))
         if (( (jexc != 0) )); then
@@ -321,35 +337,47 @@ User__m_validationInfo_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()))) )); then
+        if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_9cad715f0f87e774))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()))) )); then
+        if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5c51249a7a796dda))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        if (( jt(jb((jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) || jt(jb((jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str(jr_lit(jls_c77028ed7aef3949))) == ((-1)))))))) )); then
+        if (( (jt(jb((jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) || jt(jb((jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str(jr_lit(jls_c77028ed7aef3949))) == ((-1)))))))) && (jexc == 0)) )); then
             (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_bc5b3ec104bcd458))) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
-        (( jm_toString_0(l_stringBuffer) )); return
+        (( jret_N80962 = jm_toString_0(l_stringBuffer) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N80962 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_put_4__hSOSU__xString_0_String_0(User__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( jr_str(jr_lit(jls_131cb1af1cee80be)) )); return
     fi
@@ -868,11 +896,13 @@ User__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getRole_0(this) != 0))) )); then
+    if (( (jt(jb((jm_getRole_0(this) != 0))) && (jexc == 0)) )); then
         (( jm_put_2__hSS(l_values, jm_toString_0(UserRoleData__sget_NAME()), jm_toString_0(jm_getRole_0(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_userConfigurationDomDocumentMapping = UserConfigurationDomDocumentMapping__new_1(jm_getUserConfigurationInterface_0(this)) ))
     if (( (jexc != 0) )); then
@@ -928,7 +958,7 @@ User__m_validateSession_1__pO__xWeblisketSessionInterface() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setUserName_1__hO(l_weblisketSession, jm_getUserName_0(this)) ))
+    (( jm_setUserName_1__hS(l_weblisketSession, jm_getUserName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

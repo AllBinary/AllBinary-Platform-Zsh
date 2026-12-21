@@ -51,11 +51,13 @@ CollidableCompositeLayer__initFields() {
 functions -M CollidableCompositeLayer__initFields 1 1
 CollidableCompositeLayer__s_getNullInstance_0() {
     (( CollidableCompositeLayer__clinit() ))
-    if (( jt(jb((CollidableCompositeLayer__sget_NULL_COLLIDABLE_COMPOSITE_LAYER() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) )); then
+    if (( (jt(jb((CollidableCompositeLayer__sget_NULL_COLLIDABLE_COMPOSITE_LAYER() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
         (( CollidableCompositeLayer__sset_NULL_COLLIDABLE_COMPOSITE_LAYER(CollidableCompositeLayer__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPositionBase__sget_NULL_VIEW_POSITION(), CollidableNeverCollideBehaviorFactory__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( CollidableCompositeLayer__sget_NULL_COLLIDABLE_COMPOSITE_LAYER() )); return
     (( 0 )); return
@@ -73,11 +75,13 @@ CollidableCompositeLayer__init_4() {
         (( 0 )); return
     fi
     (( CollidableCompositeLayer__initFields(this) ))
-    if (( jt(jb((l_collidableBaseBehaviorFactory != CollidableNeverCollideBehaviorFactory__s_getInstance_0()))) )); then
+    if (( (jt(jb((l_collidableBaseBehaviorFactory != CollidableNeverCollideBehaviorFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

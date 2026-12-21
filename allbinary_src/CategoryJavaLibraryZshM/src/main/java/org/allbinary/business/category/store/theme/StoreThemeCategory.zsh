@@ -192,18 +192,20 @@ StoreThemeCategory__m_addThemes_1__pO__xNode() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N72576 = 0 ))
-        if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+        if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
         (( l_themeNode = jm_item_1__hI(l_nodeList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_themeNode), jgetf_NAME(ThemeData__s_getInstance_0())) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_themeNode), jgetf_NAME(ThemeData__s_getInstance_0())) == 0))) && (jexc == 0)) )); then
             (( jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_2(this, l_themeNode)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -231,7 +233,9 @@ StoreThemeCategory__m_getThemes_0() {
 functions -M StoreThemeCategory__m_getThemes_0 1 1
 StoreThemeCategory__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( jt(jnot(jm_booleanValue_0(Category__m_isValid_0(this)))) )); then
+    if (( (jt(jnot(jm_booleanValue_0(Category__m_isValid_0(this)))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( 1 )); return

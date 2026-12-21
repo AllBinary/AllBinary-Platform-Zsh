@@ -87,6 +87,9 @@ ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_data) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_i = 0 ))
     (( jfirst_N67577 = 1 ))
     while true; do

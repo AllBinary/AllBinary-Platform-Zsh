@@ -150,8 +150,17 @@ functions -M MultipassWaypointPathRunnable__m_run_0 1 1
 MultipassWaypointPathRunnable__m_reset2_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( jsetf_step(MultipassWaypointPathRunnable__uget_multipassState(this), 0) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_iteration(MultipassWaypointPathRunnable__uget_multipassState(this), 0) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( jsetf_iteration2(MultipassWaypointPathRunnable__uget_multipassState(this), 0) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -218,11 +227,13 @@ MultipassWaypointPathRunnable__m_processFirstRunnable_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this))))) )); then
+        if (( (jt(jb((MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this))))) && (jexc == 0)) )); then
             (( jm_run_0(MultipassWaypointPathRunnable__uget_END_RUNNABLE(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( MultipassWaypointPathRunnable__uset_currentPassRunnable(this, MultipassWaypointPathRunnable__uget_SECOND_RUNNABLE(this)) ))
         fi
@@ -267,11 +278,13 @@ MultipassWaypointPathRunnable__m_processSecondRunnable_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this))))) )); then
+        if (( (jt(jb((MultipassWaypointPathRunnable__uget_list(this) != jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this))))) && (jexc == 0)) )); then
             (( jm_run_0(MultipassWaypointPathRunnable__uget_END_RUNNABLE(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         break
     done

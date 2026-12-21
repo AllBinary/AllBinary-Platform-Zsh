@@ -136,7 +136,7 @@ InputMapping__m_remove_2__pOO__xInput_Input() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hO__xInput(l_list, l_mappedToInput)) )); then
+    if (( (jt(jm_contains_1__hO__xInput(l_list, l_mappedToInput)) && (jexc == 0)) )); then
         (( jm_remove_1__hO__xInput(l_list, l_mappedToInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -169,6 +169,8 @@ InputMapping__m_remove_2__pOO__xInput_Input() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
         if (( (jexc != 0) )); then
@@ -218,7 +220,7 @@ InputMapping__m_add_2__pOO__xInput_Input() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jnot(jm_contains_1__hO__xInput(l_list, l_mappedToInput))) )); then
+    if (( (jt(jnot(jm_contains_1__hO__xInput(l_list, l_mappedToInput))) && (jexc == 0)) )); then
         (( jm_add_1__hO__xInput(l_list, l_mappedToInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -227,6 +229,8 @@ InputMapping__m_add_2__pOO__xInput_Input() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }

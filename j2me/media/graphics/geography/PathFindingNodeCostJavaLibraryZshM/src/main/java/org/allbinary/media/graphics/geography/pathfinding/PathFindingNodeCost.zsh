@@ -67,11 +67,13 @@ PathFindingNodeCost__init_3() {
             (( 0 )); return
         fi
     fi
-    if (( jt(jb((jm_getPathFindingNodeCostInfo_0(this) == 0))) )); then
+    if (( (jt(jb((jm_getPathFindingNodeCostInfo_0(this) == 0))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_99446d78f0fb79b0)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
@@ -148,6 +150,9 @@ PathFindingNodeCost__m_toString_0() {
             break
         fi
         (( l_pathFindingNode = jgetf_parent(l_pathFindingNode) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
     done
     if (( (jexc != 0) )); then
         (( 0 )); return

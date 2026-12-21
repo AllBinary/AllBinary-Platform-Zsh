@@ -146,7 +146,7 @@ InitDb__m_getHostName_0() {
 functions -M InitDb__m_getHostName_0 1 1
 InitDb__m_addUsers_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_dynamicClass=0 l_method=0 l_result=0 l_e=0
+    local -i l_dynamicClass=0 l_method=0 l_result=0 jret_N68323=0 l_e=0
     while true; do
         (( l_dynamicClass = jr_classNameOf(InitDb__uget_anyType(this)) ))
         if (( (jexc != 0) )); then
@@ -160,7 +160,11 @@ InitDb__m_addUsers_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_booleanValue_0(l_result) )); return
+        (( jret_N68323 = jm_booleanValue_0(l_result) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N68323 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -176,7 +180,7 @@ InitDb__m_addUsers_0() {
 functions -M InitDb__m_addUsers_0 1 1
 InitDb__m_addDatabases_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_dynamicClass=0 l_method=0 l_result=0 l_e=0
+    local -i l_dynamicClass=0 l_method=0 l_result=0 jret_N68597=0 l_e=0
     while true; do
         (( l_dynamicClass = jr_classNameOf(InitDb__uget_anyType(this)) ))
         if (( (jexc != 0) )); then
@@ -190,7 +194,11 @@ InitDb__m_addDatabases_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_booleanValue_0(l_result) )); return
+        (( jret_N68597 = jm_booleanValue_0(l_result) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N68597 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -206,7 +214,7 @@ InitDb__m_addDatabases_0() {
 functions -M InitDb__m_addDatabases_0 1 1
 InitDb__m_addTables_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_dynamicClass=0 l_method=0 l_result=0 l_e=0
+    local -i l_dynamicClass=0 l_method=0 l_result=0 jret_N68871=0 l_e=0
     while true; do
         (( l_dynamicClass = jr_classNameOf(InitDb__uget_anyType(this)) ))
         if (( (jexc != 0) )); then
@@ -220,7 +228,11 @@ InitDb__m_addTables_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_booleanValue_0(l_result) )); return
+        (( jret_N68871 = jm_booleanValue_0(l_result) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N68871 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -236,7 +248,7 @@ InitDb__m_addTables_0() {
 functions -M InitDb__m_addTables_0 1 1
 InitDb__m_useTemporaryMainPath_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_dynamicClass=0 l_method=0 l_result=0 l_e=0
+    local -i l_dynamicClass=0 l_method=0 l_result=0 jret_N69145=0 l_e=0
     while true; do
         (( l_dynamicClass = jr_classNameOf(InitDb__uget_anyType(this)) ))
         if (( (jexc != 0) )); then
@@ -250,7 +262,11 @@ InitDb__m_useTemporaryMainPath_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_booleanValue_0(l_result) )); return
+        (( jret_N69145 = jm_booleanValue_0(l_result) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N69145 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -266,7 +282,7 @@ InitDb__m_useTemporaryMainPath_0() {
 functions -M InitDb__m_useTemporaryMainPath_0 1 1
 InitDb__m_useNormalMainPath_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_dynamicClass=0 l_method=0 l_result=0 l_e=0
+    local -i l_dynamicClass=0 l_method=0 l_result=0 jret_N69419=0 l_e=0
     while true; do
         (( l_dynamicClass = jr_classNameOf(InitDb__uget_anyType(this)) ))
         if (( (jexc != 0) )); then
@@ -280,7 +296,11 @@ InitDb__m_useNormalMainPath_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_booleanValue_0(l_result) )); return
+        (( jret_N69419 = jm_booleanValue_0(l_result) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( jret_N69419 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

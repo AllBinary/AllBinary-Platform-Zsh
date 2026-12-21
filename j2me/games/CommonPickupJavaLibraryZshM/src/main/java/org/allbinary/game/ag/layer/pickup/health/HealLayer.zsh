@@ -62,11 +62,13 @@ HealLayer__m_visit_1__pO__xHealthInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_healthInterface=${2/#$jMIN/$jMINX}
     local -i l_healthInterface=0
     (( l_healthInterface = p_healthInterface ))
-    if (( jt(jm_isAlive_0(l_healthInterface)) )); then
+    if (( (jt(jm_isAlive_0(l_healthInterface)) && (jexc == 0)) )); then
         (( jm_healMax_0(l_healthInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_putF_3__hSOS__xString_0_String(HealLayer__uget_logUtil(this), jr_str(jr_lit(jls_3aadde9aa20f07e2)), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
         if (( (jexc != 0) )); then

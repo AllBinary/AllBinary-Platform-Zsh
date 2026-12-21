@@ -178,14 +178,14 @@ VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayLi
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N71092 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_cellPosition = jm_get_1__hI(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_aset(jr_aget(VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition), ji((jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) + 1))) ))
+        (( jr_aset(jr_tpush(jr_aget(VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions(this), jm_getRow_0(l_cellPosition))), jr_tpush(jm_getColumn_0(l_cellPosition)), jr_tpop(2, jr_i16((jr_aget(jr_tpeek(2), jr_tpeek(1)) + 1)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -207,14 +207,14 @@ VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArra
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N71354 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_cellPosition = jm_get_1__hI(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_aset(jr_aget(VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition), ji((jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) - 1))) ))
+        (( jr_aset(jr_tpush(jr_aget(VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions(this), jm_getRow_0(l_cellPosition))), jr_tpush(jm_getColumn_0(l_cellPosition)), jr_tpop(2, jr_i16((jr_aget(jr_tpeek(2), jr_tpeek(1)) - 1)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -239,7 +239,7 @@ VisibleCellPositionsSingleton__m_update_0() {
                 (( l_index = ji((l_index - 1)) ))
             fi
             (( jfirst_N71754 = 0 ))
-            if (( (!jt(jb((l_index >= 0)))) )); then
+            if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
             (( l_index2 = ji((jr_alen(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), 0)) - 1)) ))
@@ -249,7 +249,7 @@ VisibleCellPositionsSingleton__m_update_0() {
                     (( l_index2 = ji((l_index2 - 1)) ))
                 fi
                 (( jfirst_N71762 = 0 ))
-                if (( (!jt(jb((l_index2 >= 0)))) )); then
+                if (( ((!jt(jb((l_index2 >= 0)))) || (jexc != 0)) )); then
                     break
                 fi
                 (( jr_aset(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), l_index), l_index2, jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions(this), l_index), l_index2)) ))
@@ -293,14 +293,14 @@ VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N72216 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_cellPosition = jm_get_1__hI(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_aset(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition), ji((jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) + 1))) ))
+        (( jr_aset(jr_tpush(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), jm_getRow_0(l_cellPosition))), jr_tpush(jm_getColumn_0(l_cellPosition)), jr_tpop(2, jr_i16((jr_aget(jr_tpeek(2), jr_tpeek(1)) + 1)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -315,8 +315,10 @@ VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_cellPosition=${2/#$jMIN/$jMINX}
     local -i l_cellPosition=0
     (( l_cellPosition = p_cellPosition ))
-    if (( jt(jb((jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) > 0))) )); then
+    if (( (jt(jb((jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) > 0))) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( 0 )); return
     fi

@@ -86,7 +86,7 @@ KeySpecFactory__new_0() {
 functions -M KeySpecFactory__new_0 0 0
 KeySpecFactory__m_getInstance_2__pSA__xString_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_algorithm=${2/#$jMIN/$jMINX} p_keyData=${3/#$jMIN/$jMINX}
-    local -i l_algorithm=0 l_keyData=0 l_tsUtil=0 l_e=0 l_commonStrings=0
+    local -i l_algorithm=0 l_keyData=0 l_tsUtil=0 jret_N67086=0 jret_N67051=0 l_e=0 l_commonStrings=0
     (( l_algorithm = p_algorithm ))
     (( l_keyData = p_keyData ))
     while true; do
@@ -94,10 +94,22 @@ KeySpecFactory__m_getInstance_2__pSA__xString_byteA() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this)) == 0))) )); then
-            (( DESKeySpec__new_1(l_keyData) )); return
-        elif (( jt(jb((jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this)) == 0))) )); then
-            (( DESedeKeySpec__new_1(l_keyData) )); return
+        if (( (jt(jb((jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this)) == 0))) && (jexc == 0)) )); then
+            (( jret_N67086 = DESKeySpec__new_1(l_keyData) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N67086 )); return
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jb((jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this)) == 0))) && (jexc == 0)) )); then
+            (( jret_N67051 = DESedeKeySpec__new_1(l_keyData) ))
+            if (( (jexc != 0) )); then
+                break
+            fi
+            (( jret_N67051 )); return
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jthrow(RuntimeException__new_0()) ))
             if (( (jexc != 0) )); then

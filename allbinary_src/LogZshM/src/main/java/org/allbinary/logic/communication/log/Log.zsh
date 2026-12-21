@@ -101,11 +101,13 @@ Log__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((jm_getName_0(l_clazz) != 0))) )); then
+    if (( (jt(jb((jm_getName_0(l_clazz) != 0))) && (jexc == 0)) )); then
         (( l_className = jm_getName_0(l_clazz) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( jm_get_4__hSSSO__xString_String_String_0(Log__uget_logFormatUtil(this), l_className, Log__uget_functionName(this), Log__uget_specialMessage(this), Log__uget_exception(this)) )); return
     (( 0 )); return

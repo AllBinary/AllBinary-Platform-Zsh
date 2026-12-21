@@ -74,8 +74,10 @@ StringValidationJSEUtil__s_isBlank_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((Character__s_isWhitespace_1__hC(l_c) == 0))) )); then
+        if (( (jt(jb((Character__s_isWhitespace_1__hC(l_c) == 0))) && (jexc == 0)) )); then
             (( 0 )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

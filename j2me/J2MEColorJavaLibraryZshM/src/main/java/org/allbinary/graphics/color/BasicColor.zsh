@@ -48,12 +48,16 @@ BasicColor__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jgetf_isAlpha(l_basicColorUtil)) )); then
-        if (( jt(jgetf_ffOpaque(l_basicColorUtil)) )); then
+    if (( (jt(jgetf_isAlpha(l_basicColorUtil)) && (jexc == 0)) )); then
+        if (( (jt(jgetf_ffOpaque(l_basicColorUtil)) && (jexc == 0)) )); then
             (( l_tempValue = ((l_alphaValue | l_value)) ))
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_tempValue = ((0 | l_value)) ))
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( l_tempValue = l_value ))
     fi

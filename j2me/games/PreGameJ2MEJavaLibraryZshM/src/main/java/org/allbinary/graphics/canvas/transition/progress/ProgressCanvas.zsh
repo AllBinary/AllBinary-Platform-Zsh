@@ -328,7 +328,7 @@ ProgressCanvas__m_addEarlyPortion_3__pISI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setValue_1__hU(ProgressCanvas__uget_gauge(this), jd2f(jd((jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value))))))))))) ))
+    (( jm_setValue_1__hD(ProgressCanvas__uget_gauge(this), jd2f(jd((jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value))))))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -349,7 +349,7 @@ ProgressCanvas__m_addPortion_3__pISI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setValue_1__hU(ProgressCanvas__uget_gauge(this), jd2f(jd((jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value))))))))))) ))
+    (( jm_setValue_1__hD(ProgressCanvas__uget_gauge(this), jd2f(jd((jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value))))))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -371,7 +371,7 @@ ProgressCanvas__m_addNormalPortion_2__pIS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setValue_1__hU(ProgressCanvas__uget_gauge(this), jd2f(jd((jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value))))))))))) ))
+    (( jm_setValue_1__hD(ProgressCanvas__uget_gauge(this), jd2f(jd((jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value))))))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

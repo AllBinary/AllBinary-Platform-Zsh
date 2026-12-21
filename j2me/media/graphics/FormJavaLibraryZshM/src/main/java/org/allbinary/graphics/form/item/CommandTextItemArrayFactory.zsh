@@ -106,12 +106,12 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor()
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_getPriority_0(l_command) < l_priorityLimit))) )); then
+        if (( (jt(jb((jm_getPriority_0(l_command) < l_priorityLimit))) && (jexc == 0)) )); then
             (( l_aBoolean = jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jm_booleanValue_0(l_aBoolean)) )); then
+            if (( (jt(jm_booleanValue_0(l_aBoolean)) && (jexc == 0)) )); then
                 (( l_textItem = CommandTextItem__new_5(l_command, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_backgroundBasicColor, l_foregroundBasicColor) ))
                 if (( (jexc != 0) )); then
                     break
@@ -120,7 +120,11 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor()
                 if (( (jexc != 0) )); then
                     break
                 fi
+            elif (( (jexc != 0) )); then
+                break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -131,6 +135,9 @@ CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor()
         (( 0 )); return
     fi
     (( l_size2 = jr_alen(l_textItemArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
     (( jfirst_N74303 = 1 ))
     while true; do

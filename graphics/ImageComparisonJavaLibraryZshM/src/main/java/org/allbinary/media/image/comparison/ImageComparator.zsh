@@ -102,18 +102,28 @@ ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jt(jm_isColorAllowed_3__hIOO__xint_GPoint_Color(ImageComparator__uget_imageComparatorConstraintsInterface(this), 0, l_point, l_color)) || jt(jm_isColorAllowed_3__hIOO__xint_GPoint_Color(ImageComparator__uget_imageComparatorConstraintsInterface(this), 1, l_point, l_color2))))) )); then
-            if (( jt(jb((jr_iabs(ji((l_rgb1 - l_rgb2))) <= jm_getTolerance_0(l_imageComparisonInfo)))) )); then
+        if (( (jt(jb((jt(jm_isColorAllowed_3__hIOO__xint_GPoint_Color(ImageComparator__uget_imageComparatorConstraintsInterface(this), 0, l_point, l_color)) || jt(jm_isColorAllowed_3__hIOO__xint_GPoint_Color(ImageComparator__uget_imageComparatorConstraintsInterface(this), 1, l_point, l_color2))))) && (jexc == 0)) )); then
+            if (( (jt(jb((jr_iabs(ji((l_rgb1 - l_rgb2))) <= jm_getTolerance_0(l_imageComparisonInfo)))) && (jexc == 0)) )); then
                 (( jsetf_pixelsThatMatch(l_imageComparisonInfo, ji((jgetf_pixelsThatMatch(l_imageComparisonInfo) + 1))) ))
+                if (( (jexc != 0) )); then
+                    (( 0 )); return
+                fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             else
                 (( jm_add_1__hU(l_imageComparisonInfo, PixelDeltaFactory__s_getInstance_4__hIIII(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     else
         (( jsetf_pixelsIgnored(l_imageComparisonInfo, ji((jgetf_pixelsIgnored(l_imageComparisonInfo) + 1))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     fi
     (( 0 )); return
 }
@@ -156,7 +166,7 @@ ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_in
             (( l_indexY = ji((l_indexY + 1)) ))
         fi
         (( jfirst_N70214 = 0 ))
-        if (( (!jt(jb((l_indexY < jgetf_imageHeight(l_imageComparisonInfo))))) )); then
+        if (( ((!jt(jb((l_indexY < jgetf_imageHeight(l_imageComparisonInfo))))) || (jexc != 0)) )); then
             break
         fi
         (( l_indexX = 0 ))
@@ -166,14 +176,16 @@ ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_in
                 (( l_indexX = ji((l_indexX + 1)) ))
             fi
             (( jfirst_N70222 = 0 ))
-            if (( (!jt(jb((l_indexX < jgetf_imageWidth(l_imageComparisonInfo))))) )); then
+            if (( ((!jt(jb((l_indexX < jgetf_imageWidth(l_imageComparisonInfo))))) || (jexc != 0)) )); then
                 break
             fi
             (( jm_process_2__hOU__xImageComparisonResult_0(this, l_imageComparisonInfo, jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_indexX, l_indexY)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jm_size_0(jm_getNonMatchingPixelVector_0(l_imageComparisonInfo)) > jm_getMaxNonMatchingPixelDeltas_0(ImageComparator__uget_imageComparatorConstraintsInterface(this))))) )); then
+            if (( (jt(jb((jm_size_0(jm_getNonMatchingPixelVector_0(l_imageComparisonInfo)) > jm_getMaxNonMatchingPixelDeltas_0(ImageComparator__uget_imageComparatorConstraintsInterface(this))))) && (jexc == 0)) )); then
+                break
+            elif (( (jexc != 0) )); then
                 break
             fi
         done

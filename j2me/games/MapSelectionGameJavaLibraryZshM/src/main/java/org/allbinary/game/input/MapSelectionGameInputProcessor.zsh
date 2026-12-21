@@ -114,7 +114,7 @@ MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
             break
         fi
         if (( jt(jb((jt(jb((jt(jb((jt(jb((l_key == Canvas__sget_LEFT()))) || jt(jb((l_key == Canvas__sget_RIGHT())))))) || jt(jb((l_key == Canvas__sget_UP())))))) || jt(jb((l_key == Canvas__sget_DOWN())))))) )); then
-            if (( jt(jm_isTimeTNT_0(MapSelectionGameInputProcessor__uget_inputTimeHelper(this))) )); then
+            if (( (jt(jm_isTimeTNT_0(MapSelectionGameInputProcessor__uget_inputTimeHelper(this))) && (jexc == 0)) )); then
                 (( jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
                 if (( (jexc != 0) )); then
                     break
@@ -124,14 +124,16 @@ MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
                     break
                 fi
                 break
+            elif (( (jexc != 0) )); then
+                break
             fi
         elif (( jt(jb((l_key == Canvas__sget_KEY_NUM0()))) )); then
             (( l_selectedIndex = jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(MapSelectionGameInputProcessor__uget_preGameSelectorPaintable(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((jt(jb((l_selectedIndex < MapSelectionGameInputProcessor__uget_lockedIndex(this)))) || jt(jnot(jm_isLocked_0(LockedUtil__s_getInstance_0())))))) )); then
-                if (( jt(jnot(jm_isRunning_0(MapSelectionGameInputProcessor__uget_abRunnable(this)))) )); then
+            if (( (jt(jb((jt(jb((l_selectedIndex < MapSelectionGameInputProcessor__uget_lockedIndex(this)))) || jt(jnot(jm_isLocked_0(LockedUtil__s_getInstance_0())))))) && (jexc == 0)) )); then
+                if (( (jt(jnot(jm_isRunning_0(MapSelectionGameInputProcessor__uget_abRunnable(this)))) && (jexc == 0)) )); then
                     (( jm_setRunning_1__hZ(MapSelectionGameInputProcessor__uget_abRunnable(this), 1) ))
                     if (( (jexc != 0) )); then
                         break
@@ -140,7 +142,11 @@ MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
                     if (( (jexc != 0) )); then
                         break
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
+                break
+            elif (( (jexc != 0) )); then
                 break
             else
                 (( jm_fire_0(LockedFeatureNotificationUtil__s_getInstance_0()) ))

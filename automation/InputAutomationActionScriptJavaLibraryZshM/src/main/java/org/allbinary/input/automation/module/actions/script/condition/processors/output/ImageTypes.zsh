@@ -76,14 +76,14 @@ ImageTypes__init_1() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N69802 = 0 ))
-        if (( (!jt(jb((l_index < jm_getLength_0(l_nodeList))))) )); then
+        if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
         (( l_childNode = jm_item_1__hI(l_nodeList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPE()) == 0))) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPE()) == 0))) && (jexc == 0)) )); then
             (( l_nextImageTypeString = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode) ))
             if (( (jexc != 0) )); then
                 break
@@ -92,6 +92,8 @@ ImageTypes__init_1() {
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         else
             (( jthrow(Exception__new_1(jr_str(jr_lit(jls_2f5f0626d9e4da43)))) ))
             if (( (jexc != 0) )); then
@@ -133,10 +135,10 @@ ImageTypes__s_valueOf_1__pA() {
             (( l_index = ji((l_index + 1)) ))
         fi
         (( jfirst_N70230 = 0 ))
-        if (( (!jt(jb((l_index < jr_alen(l_anyType))))) )); then
+        if (( ((!jt(jb((l_index < jr_alen(l_anyType))))) || (jexc != 0)) )); then
             break
         fi
-        (( l_imageType = InputImageType__s_getInstance_1__hO__xString(jr_aget(l_anyType, l_index)) ))
+        (( l_imageType = InputImageType__s_getInstance_1__hS(jr_aget(l_anyType, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi

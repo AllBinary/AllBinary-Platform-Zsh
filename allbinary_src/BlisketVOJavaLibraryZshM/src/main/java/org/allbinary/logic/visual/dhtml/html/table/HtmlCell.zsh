@@ -118,11 +118,17 @@ HtmlCell__m_toString_0() {
         (( 0 )); return
     fi
     (( l_result = jgetf_EMPTY_STRING(l_stringUtil) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_attributeKeys = jm_toArray_0(jm_keySet_0(HtmlCell__uget_otherAttributes(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_attributeSize = jr_alen(l_attributeKeys) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_result = HtmlCell__uget_before(this) ))
     (( l_result = jr_concat(l_result, HtmlCell__uget_START(this)) ))
     (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_9286618fe0b2c104))) ))
@@ -144,11 +150,13 @@ HtmlCell__m_toString_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) )); then
+        if (( (jt(jb((jt(jb((l_value != 0))) && jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0)))))) && (jexc == 0)) )); then
             (( l_result = jr_concat(l_result, l_key) ))
             (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_0477fc9d21efa2ec))) ))
             (( l_result = jr_concat(l_result, l_value) ))
             (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_e40cccceb7367cbb))) ))
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then

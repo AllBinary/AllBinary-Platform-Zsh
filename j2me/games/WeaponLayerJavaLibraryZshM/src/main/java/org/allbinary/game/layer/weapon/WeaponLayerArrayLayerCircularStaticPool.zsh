@@ -93,14 +93,14 @@ WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0() {
 functions -M WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0 0 0
 WeaponLayerArrayLayerCircularStaticPool__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N72132=0
+    local -i l_index=0 jfirst_N72138=0
     (( l_index = 0 ))
-    (( jfirst_N72132 = 1 ))
+    (( jfirst_N72138 = 1 ))
     while true; do
-        if (( (!jfirst_N72132) )); then
+        if (( (!jfirst_N72138) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72132 = 0 ))
+        (( jfirst_N72138 = 0 ))
         if (( (!jt(jb((l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))))) )); then
             break
         fi

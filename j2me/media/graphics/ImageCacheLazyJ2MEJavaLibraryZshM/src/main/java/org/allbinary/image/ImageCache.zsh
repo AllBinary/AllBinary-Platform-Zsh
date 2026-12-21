@@ -209,7 +209,10 @@ ImageCache__m_waitForLoadNow_0() {
             (( 0 )); return
         fi
         (( l_abCanvas = jgetf_abCanvas(l_abToGBUtil) ))
-        while (( jt(jb((jt(jb((jt(jm_isEmpty_0(ImageCache__uget_loadNowList(this))) && jt((jb((jt(jnot(jm_isInitialized_0(l_abCanvas))) || jt((jb((jt(jm_isInitialized_0(l_abCanvas)) && jt(ImageCache__uget_hasAnyLazyAnimationFactories(this))))))))))))) && jt(jnot(ImageCache__uget_progressEnded(this)))))) )); do
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        while (( (jt(jb((jt(jb((jt(jm_isEmpty_0(ImageCache__uget_loadNowList(this))) && jt((jb((jt(jnot(jm_isInitialized_0(l_abCanvas))) || jt((jb((jt(jm_isInitialized_0(l_abCanvas)) && jt(ImageCache__uget_hasAnyLazyAnimationFactories(this))))))))))))) && jt(jnot(ImageCache__uget_progressEnded(this)))))) && (jexc == 0)) )); do
             (( Thread__s_sleep_1__hI(120) ))
             if (( (jexc != 0) )); then
                 break
@@ -227,17 +230,19 @@ ImageCache__m_loadImageForAnimation_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_lazyImageRotationAnimation=0 l_list=0 l_size=0 l_progressCanvas=0 l_isHTML=0
     (( l_lazyImageRotationAnimation = 0 ))
-    if (( jt(jm_isEmpty_0(ImageCache__uget_loadNowList(this))) )); then
+    if (( (jt(jm_isEmpty_0(ImageCache__uget_loadNowList(this))) && (jexc == 0)) )); then
         (( jm_process_0(ImageCache__uget_endProcessor(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jm_isEmpty_0(ImageCache__uget_loadSoonList(this))) )); then
-            if (( jt(jm_isEmpty_0(ImageCache__uget_loadAfterList(this))) )); then
+        if (( (jt(jm_isEmpty_0(ImageCache__uget_loadSoonList(this))) && (jexc == 0)) )); then
+            if (( (jt(jm_isEmpty_0(ImageCache__uget_loadAfterList(this))) && (jexc == 0)) )); then
                 if (( jt(ImageCache__uget_firstTime(this)) )); then
                     :
-                elif (( jt(jgetf_newCanvas(ImageCache__uget_gameGlobalsFactory(this))) )); then
+                elif (( (jt(jgetf_newCanvas(ImageCache__uget_gameGlobalsFactory(this))) && (jexc == 0)) )); then
                     :
+                elif (( (jexc != 0) )); then
+                    (( 0 )); return
                 else
                     (( jm_loadNextImage_0(this) ))
                     if (( (jexc != 0) )); then
@@ -245,42 +250,52 @@ ImageCache__m_loadImageForAnimation_0() {
                     fi
                 fi
                 (( 0 )); return
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             else
                 (( l_lazyImageRotationAnimation = jm_get_1__hI(ImageCache__uget_loadAfterList(this), 0) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                if (( jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation)) )); then
+                if (( (jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation)) && (jexc == 0)) )); then
                     (( jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
+                elif (( (jexc != 0) )); then
+                    (( 0 )); return
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_lazyImageRotationAnimation = jm_get_1__hI(ImageCache__uget_loadSoonList(this), 0) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation)) )); then
+            if (( (jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation)) && (jexc == 0)) )); then
                 (( jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadSoonList(this), l_lazyImageRotationAnimation) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
         fi
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_lazyImageRotationAnimation = jm_get_1__hI(ImageCache__uget_loadNowList(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation)) )); then
+    if (( (jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation)) && (jexc == 0)) )); then
         (( jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jgetf_layoutIndex(l_lazyImageRotationAnimation) != 0))) )); then
+        if (( (jt(jb((jgetf_layoutIndex(l_lazyImageRotationAnimation) != 0))) && (jexc == 0)) )); then
             (( l_list = jm_getAssociated_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
@@ -295,6 +310,8 @@ ImageCache__m_loadImageForAnimation_0() {
                     (( 0 )); return
                 fi
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
         (( l_progressCanvas = ProgressCanvasFactory__s_getInstance_0() ))
         if (( (jexc != 0) )); then
@@ -304,11 +321,13 @@ ImageCache__m_loadImageForAnimation_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((jt(jm_isEmpty_0(ImageCache__uget_loadNowList(this))) && jt((jb((jt(jnot(l_isHTML)) || jt(ImageCache__uget_firstTime(this))))))))) )); then
+        if (( (jt(jb((jt(jm_isEmpty_0(ImageCache__uget_loadNowList(this))) && jt((jb((jt(jnot(l_isHTML)) || jt(ImageCache__uget_firstTime(this))))))))) && (jexc == 0)) )); then
             (( jm_endFromInitialLazyLoadingComplete_0(l_progressCanvas) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             if (( jt(jb((jirem(ImageCache__uget_totalLoaded(this), 10) == 0))) )); then
                 (( jm_addNormalPortion_2__hIS(l_progressCanvas, 1, ImageCache__uget_LOAD_IMAGE_FOR_ANIMATION(this)) ))
@@ -317,13 +336,15 @@ ImageCache__m_loadImageForAnimation_0() {
                 fi
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
 }
 functions -M ImageCache__m_loadImageForAnimation_0 1 1
 ImageCache__m_loadImages_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    while (( jt(jb((jt(jnot(jm_isEmpty_0(ImageCache__uget_loadList(this)))) || jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this))))))) )); do
+    while (( (jt(jb((jt(jnot(jm_isEmpty_0(ImageCache__uget_loadList(this)))) || jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this))))))) && (jexc == 0)) )); do
         (( jm_loadImageForAnimations_0(this) ))
         if (( (jexc != 0) )); then
             break
@@ -341,7 +362,7 @@ ImageCache__m_loadImages_0() {
 functions -M ImageCache__m_loadImages_0 1 1
 ImageCache__m_loadImageForAnimations_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    while (( jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this)))) )); do
+    while (( (jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this)))) && (jexc == 0)) )); do
         (( jm_loadImageForAnimation_0(this) ))
         if (( (jexc != 0) )); then
             break
@@ -356,8 +377,8 @@ functions -M ImageCache__m_loadImageForAnimations_0 1 1
 ImageCache__m_loadRemainingAnimations_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_lazyImageRotationAnimation=0
-    while (( jt(jb((jt(jnot(jm_isEmpty_0(ImageCache__uget_loadAfterList(this)))) || jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this))))))) )); do
-        while (( jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this)))) )); do
+    while (( (jt(jb((jt(jnot(jm_isEmpty_0(ImageCache__uget_loadAfterList(this)))) || jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this))))))) && (jexc == 0)) )); do
+        while (( (jt(jnot(jm_isEmpty_0(ImageCache__uget_loadNowList(this)))) && (jexc == 0)) )); do
             (( jm_loadImageForAnimation_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -367,11 +388,13 @@ ImageCache__m_loadRemainingAnimations_0() {
             break
         fi
         (( l_lazyImageRotationAnimation = 0 ))
-        if (( jt(jnot(jm_isEmpty_0(ImageCache__uget_loadAfterList(this)))) )); then
+        if (( (jt(jnot(jm_isEmpty_0(ImageCache__uget_loadAfterList(this)))) && (jexc == 0)) )); then
             (( l_lazyImageRotationAnimation = jm_removeAt_1__hI(ImageCache__uget_loadAfterList(this), 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
         if (( jt(jb((l_lazyImageRotationAnimation != 0))) )); then
             (( jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this, l_lazyImageRotationAnimation) ))
@@ -394,12 +417,14 @@ ImageCache__m_loadImageForLazyAnimation_1__pO__xLazyImageRotationAnimation() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_loadImage_1__hO__xImage(this, l_image)) )); then
+    if (( (jt(jm_loadImage_1__hO__xImage(this, l_image)) && (jexc == 0)) )); then
         (( jm_setRealAnimation_0(l_lazyImageRotationAnimation) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( 0 )); return
     (( 0 )); return
@@ -409,7 +434,9 @@ ImageCache__m_loadNextImage_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_image=0
     (( l_image = 0 ))
-    if (( jt(jb((jm_size_0(ImageCache__uget_loadList(this)) == 0))) )); then
+    if (( (jt(jb((jm_size_0(ImageCache__uget_loadList(this)) == 0))) && (jexc == 0)) )); then
+        (( 0 )); return
+    elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_image = jm_removeAt_1__hI(ImageCache__uget_loadList(this), 0) ))
@@ -427,16 +454,24 @@ ImageCache__m_loadImage_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0 l_key=0 l_image2=0
     (( l_image = p_image ))
-    if (( jt(jm_isReady_0(l_image)) )); then
+    if (( (jt(jm_isReady_0(l_image)) && (jexc == 0)) )); then
         (( 1 )); return
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
-        if (( jt(jb((jm_getImage_0(l_image) != 0))) )); then
-            if (( jt(jm_setReady_0(l_image)) )); then
-                if (( jt(jm_isReady_0(l_image)) )); then
+        if (( (jt(jb((jm_getImage_0(l_image) != 0))) && (jexc == 0)) )); then
+            if (( (jt(jm_setReady_0(l_image)) && (jexc == 0)) )); then
+                if (( (jt(jm_isReady_0(l_image)) && (jexc == 0)) )); then
                     (( ImageCache__uset_totalLoaded(this, ji((ImageCache__uget_totalLoaded(this) + 1))) ))
                     (( 1 )); return
+                elif (( (jexc != 0) )); then
+                    (( 0 )); return
                 fi
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         else
             (( l_key = jm_getName_0(l_image) ))
             if (( (jexc != 0) )); then
@@ -446,12 +481,14 @@ ImageCache__m_loadImage_1__pO__xImage() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( jt(jm_isReady_0(l_image2)) )); then
+            if (( (jt(jm_isReady_0(l_image2)) && (jexc == 0)) )); then
                 (( jm_init_2__hOO__xImage_Image(this, l_image, l_image2) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
                 (( 1 )); return
+            elif (( (jexc != 0) )); then
+                (( 0 )); return
             else
                 (( jm_setImage_1__hU(l_image, jm_getImage_0(l_image2)) ))
                 if (( (jexc != 0) )); then
@@ -511,7 +548,7 @@ ImageCache__m_get_3__pSII() {
         (( 0 )); return
     fi
     if (( jt(jb((l_image == NullImage__sget_NULL_IMAGE()))) )); then
-        (( ImageCache__uset_volume(this, jladd(ImageCache__uget_volume(this), ji((l_width * l_height)))) ))
+        (( ImageCache__uset_volume(this, ji((ImageCache__uget_volume(this) + ji((l_width * l_height))))) ))
         if (( jt(jb((ImageCache__uget_volume(this) > 32000))) )); then
             (( jm_gc_0(ImageCache__uget_tsUtil(this)) ))
             if (( (jexc != 0) )); then
@@ -523,7 +560,7 @@ ImageCache__m_get_3__pSII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( jt(jb((ImageCache__uget_nextIndex(this) > ji((jr_alen(ImageCache__uget_widths(this)) - 1))))) )); then
+        if (( (jt(jb((ImageCache__uget_nextIndex(this) > ji((jr_alen(ImageCache__uget_widths(this)) - 1))))) && (jexc == 0)) )); then
             if (( jt(jb((l_foundIndex == ((-1))))) )); then
                 (( l_foundIndex = ImageCache__uget_nextIndex(this) ))
                 (( jr_aset(ImageCache__uget_widths(this), ImageCache__uget_nextIndex(this), l_width) ))
@@ -540,6 +577,8 @@ ImageCache__m_get_3__pSII() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     (( l_image )); return
@@ -557,7 +596,7 @@ ImageCache__m_getWithKey_1__pO__xAny() {
     if (( jt(jb((l_image == NullImage__sget_NULL_IMAGE()))) )); then
         (( l_inputStream = 0 ))
         while true; do
-            (( l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_inputStream) ))
+            (( l_image = jr_keep(jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_inputStream), l_image) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -609,26 +648,34 @@ ImageCache__m_getWithKey_1__pO__xAny() {
 functions -M ImageCache__m_getWithKey_1__pO__xAny 2 2
 ImageCache__m_getIndex_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
-    local -i l_key=0 l_gdResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N99486=0
+    local -i l_key=0 l_gdResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N99527=0
     (( l_key = p_key ))
     (( l_gdResources = GDResources__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_resourceStringArray = jgetf_resourceStringArray(l_gdResources) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_size = jr_alen(l_resourceStringArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
-    (( jfirst_N99486 = 1 ))
+    (( jfirst_N99527 = 1 ))
     while true; do
-        if (( (!jfirst_N99486) )); then
+        if (( (!jfirst_N99527) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N99486 = 0 ))
+        (( jfirst_N99527 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jb((jr_aget(l_resourceStringArray, l_index) == l_key))) )); then
+        if (( (jt(jb((jr_aget(l_resourceStringArray, l_index) == l_key))) && (jexc == 0)) )); then
             (( l_index )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -647,7 +694,7 @@ ImageCache__m_getIndex_1__pO__xAny() {
 functions -M ImageCache__m_getIndex_1__pO__xAny 2 2
 ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX} p_inputStream=${3/#$jMIN/$jMINX}
-    local -i l_key=0 l_inputStream=0 l_gdLazyResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N99958=0 l_width=0 l_height=0 l_image=0
+    local -i l_key=0 l_inputStream=0 l_gdLazyResources=0 l_resourceStringArray=0 l_size=0 l_index=0 jfirst_N99999=0 l_width=0 l_height=0 l_image=0
     (( l_key = p_key ))
     (( l_inputStream = p_inputStream ))
     (( l_gdLazyResources = GDLazyResources__s_getInstance_0() ))
@@ -655,19 +702,27 @@ ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream() {
         (( 0 )); return
     fi
     (( l_resourceStringArray = jgetf_requiredResourcesBeforeLoadingArray(l_gdLazyResources) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_size = jr_alen(l_resourceStringArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index = 0 ))
-    (( jfirst_N99958 = 1 ))
+    (( jfirst_N99999 = 1 ))
     while true; do
-        if (( (!jfirst_N99958) )); then
+        if (( (!jfirst_N99999) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N99958 = 0 ))
+        (( jfirst_N99999 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        if (( jt(jb((l_key == jr_aget(l_resourceStringArray, l_index)))) )); then
-            (( jm_creatImage_1__hO__xString(this, l_key) )); return
+        if (( (jt(jb((l_key == jr_aget(l_resourceStringArray, l_index)))) && (jexc == 0)) )); then
+            (( jm_creatImage_1__hS(this, l_key) )); return
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -689,7 +744,7 @@ ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_image = jm_createImageLater_3__hOII__xString_int_int(this, l_key, l_width, l_height) ))
+    (( l_image = jm_createImageLater_3__hSII(this, l_key, l_width, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -713,7 +768,7 @@ ImageCache__m_createImageLater_3__pSII() {
 functions -M ImageCache__m_createImageLater_3__pSII 4 4
 ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_lazyImageRotationAnimation=${2/#$jMIN/$jMINX}
-    local -i l_lazyImageRotationAnimation=0 l_list=0 l_lazyImageRotationAnimation2=0 l_size=0 l_index=0 jfirst_N100852=0 l_size2=0 jfirst_N101110=0
+    local -i l_lazyImageRotationAnimation=0 l_list=0 l_lazyImageRotationAnimation2=0 l_size=0 l_index=0 jfirst_N100893=0 l_size2=0 jfirst_N101151=0
     (( l_lazyImageRotationAnimation = p_lazyImageRotationAnimation ))
     (( l_list = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -725,12 +780,12 @@ ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N100852 = 1 ))
+    (( jfirst_N100893 = 1 ))
     while true; do
-        if (( (!jfirst_N100852) )); then
+        if (( (!jfirst_N100893) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N100852 = 0 ))
+        (( jfirst_N100893 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -738,11 +793,13 @@ ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((jgetf_instanceId(l_lazyImageRotationAnimation2) == jgetf_instanceId(l_lazyImageRotationAnimation)))) )); then
+        if (( (jt(jb((jgetf_instanceId(l_lazyImageRotationAnimation2) == jgetf_instanceId(l_lazyImageRotationAnimation)))) && (jexc == 0)) )); then
             (( jm_add_1__hO__xLazyImageRotationAnimation(l_list, l_lazyImageRotationAnimation2) ))
             if (( (jexc != 0) )); then
                 break
             fi
+        elif (( (jexc != 0) )); then
+            break
         fi
     done
     if (( (jexc != 0) )); then
@@ -753,12 +810,12 @@ ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N101110 = 1 ))
+    (( jfirst_N101151 = 1 ))
     while true; do
-        if (( (!jfirst_N101110) )); then
+        if (( (!jfirst_N101151) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N101110 = 0 ))
+        (( jfirst_N101151 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
@@ -789,8 +846,10 @@ ImageCache__m_insertFirst_1__pO__xLazyImageRotationAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_lazyImageRotationAnimation=${2/#$jMIN/$jMINX}
     local -i l_lazyImageRotationAnimation=0
     (( l_lazyImageRotationAnimation = p_lazyImageRotationAnimation ))
-    if (( jt(jm_contains_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation)) )); then
+    if (( (jt(jm_contains_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation)) && (jexc == 0)) )); then
         :
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
         (( jm_add_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation) ))
         if (( (jexc != 0) )); then
@@ -984,6 +1043,9 @@ HTMLEndProcessor__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_size=0 l_progressCanvas=0
     (( l_size = jgetf_currentLayoutRequiredTotal(HTMLEndProcessor__uget_gdResources(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     if (( jt(jb((l_size == 0))) )); then
         (( l_progressCanvas = ProgressCanvasFactory__s_getInstance_0() ))
         if (( (jexc != 0) )); then

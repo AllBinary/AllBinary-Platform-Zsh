@@ -167,6 +167,9 @@ Replace__m_upTo_2__pSI() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_keyArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index2 = 0 ))
     (( jfirst_N70822 = 1 ))
     while true; do
@@ -191,7 +194,7 @@ Replace__m_upTo_2__pSI() {
         (( l_end = 0 ))
         (( l_nextSecondKey = 0 ))
         (( l_begin2 = 0 ))
-        while (( jt(jb((l_index < jm_length_0(l_replace)))) )); do
+        while (( (jt(jb((l_index < jm_length_0(l_replace)))) && (jexc == 0)) )); do
             (( l_begin = jm_indexOf_2__hSI(l_replace, jr_aget(l_keys, 0), l_index) ))
             if (( (jexc != 0) )); then
                 break
@@ -236,7 +239,7 @@ Replace__m_upTo_2__pSI() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( jt(jb((jr_alen(l_keys) > 1))) )); then
+                if (( (jt(jb((jr_alen(l_keys) > 1))) && (jexc == 0)) )); then
                     (( l_nextSecondKey = jr_aget(l_keys, 1) ))
                     if (( (jexc != 0) )); then
                         break
@@ -275,6 +278,8 @@ Replace__m_upTo_2__pSI() {
                             break
                         fi
                     fi
+                elif (( (jexc != 0) )); then
+                    break
                 fi
                 (( l_totalNumberOfReplaces = ji((l_totalNumberOfReplaces + 1)) ))
                 if (( jt(jb((jt(jb((l_total != Integer__sget_MIN_VALUE()))) && jt(jb((l_totalNumberOfReplaces >= l_total)))))) )); then
@@ -292,11 +297,13 @@ Replace__m_upTo_2__pSI() {
         (( 0 )); return
     fi
     if (( jt(jb((l_totalNumberOfReplaces > 0))) )); then
-        if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0()))) )); then
+        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( jm_putF_3__hSOS__xString_0_String(Replace__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_19e3779fc58e8bdd)), jr_strOfLong(l_totalNumberOfReplaces)), this, Replace__uget_ALL(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
+        elif (( (jexc != 0) )); then
+            (( 0 )); return
         fi
     fi
     (( l_replace )); return
@@ -319,6 +326,9 @@ Replace__m_line_1__pS() {
         (( 0 )); return
     fi
     (( l_size = jr_alen(l_keyArray) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
     (( l_index2 = 0 ))
     (( jfirst_N72830 = 1 ))
     while true; do
@@ -338,7 +348,7 @@ Replace__m_line_1__pS() {
             break
         fi
         (( l_index = 0 ))
-        while (( jt(jb((l_index < jm_length_0(l_replace)))) )); do
+        while (( (jt(jb((l_index < jm_length_0(l_replace)))) && (jexc == 0)) )); do
             (( jm_delete_2__hII(l_newStringBuffer, 0, jm_length_0(l_newStringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
@@ -386,11 +396,13 @@ Replace__m_line_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0()))) )); then
+    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_0_String(Replace__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_19e3779fc58e8bdd)), jr_strOfLong(l_totalNumberOfReplaces)), this, Replace__uget_ALL(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     fi
     (( l_replace )); return
     (( 0 )); return
@@ -427,7 +439,7 @@ Replace__s_main_1__pA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_testString = jm_all_1__hS(l_replace, l_testString) ))
+        (( l_testString = jr_keep(jm_all_1__hS(l_replace, l_testString), l_testString) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -439,7 +451,7 @@ Replace__s_main_1__pA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_testString = jm_all_1__hS(l_replaceCat, l_testString) ))
+        (( l_testString = jr_keep(jm_all_1__hS(l_replaceCat, l_testString), l_testString) ))
         if (( (jexc != 0) )); then
             break
         fi

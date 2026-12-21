@@ -104,7 +104,7 @@ GameKeyCompleteMotionGestureInputEventFactory__m_updateAll_0() {
             (( l_index = ji((l_index - 1)) ))
         fi
         (( jfirst_N68532 = 0 ))
-        if (( (!jt(jb((l_index >= 0)))) )); then
+        if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_gameKeyCompleteMotionGestureInputEvent = jr_aget(jgetf_objectArray(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this)), l_index) ))
