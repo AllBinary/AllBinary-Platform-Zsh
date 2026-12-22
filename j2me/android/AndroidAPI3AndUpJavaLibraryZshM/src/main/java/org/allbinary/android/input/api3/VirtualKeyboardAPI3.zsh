@@ -85,7 +85,7 @@ VirtualKeyboardAPI3__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListenerInterface_1__hO(l_virtualKeyboardEventHandler, this) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(l_virtualKeyboardEventHandler, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +108,7 @@ VirtualKeyboardAPI3__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -161,7 +161,7 @@ VirtualKeyboardAPI3__m_hide_0() {
 functions -M VirtualKeyboardAPI3__m_hide_0 1 1
 VirtualKeyboardAPI3__m_showVirtualKeyboard_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_runOnUiThread_1__hO(VirtualKeyboardAPI3__uget_activity(this), VirtualKeyboardAPI3__uget_showVirtualKeyboardRunnable(this)) ))
+    (( jm_runOnUiThread_1__hO__xRunnable(VirtualKeyboardAPI3__uget_activity(this), VirtualKeyboardAPI3__uget_showVirtualKeyboardRunnable(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -171,7 +171,7 @@ VirtualKeyboardAPI3__m_showVirtualKeyboard_0() {
 functions -M VirtualKeyboardAPI3__m_showVirtualKeyboard_0 1 1
 VirtualKeyboardAPI3__m_hideVirtualKeyboard_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_runOnUiThread_1__hO(VirtualKeyboardAPI3__uget_activity(this), VirtualKeyboardAPI3__uget_hideVirtualKeyboardRunnable(this)) ))
+    (( jm_runOnUiThread_1__hO__xRunnable(VirtualKeyboardAPI3__uget_activity(this), VirtualKeyboardAPI3__uget_hideVirtualKeyboardRunnable(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

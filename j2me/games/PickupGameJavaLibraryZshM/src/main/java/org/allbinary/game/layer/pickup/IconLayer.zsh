@@ -36,7 +36,7 @@ IconLayer__clinit() {
     fi
     (( IconLayer__sinit = 1 ))
     (( AllBinaryLayer__clinit() ))
-    (( IconLayer__sv_NULL_ICON_LAYER = IconLayer__new_3(jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), 0, 0) ))
+    (( IconLayer__sv_NULL_ICON_LAYER = IconLayer__new_3(jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0), 0, 0) ))
     (( 0 )); return
 }
 functions -M IconLayer__clinit 0 0

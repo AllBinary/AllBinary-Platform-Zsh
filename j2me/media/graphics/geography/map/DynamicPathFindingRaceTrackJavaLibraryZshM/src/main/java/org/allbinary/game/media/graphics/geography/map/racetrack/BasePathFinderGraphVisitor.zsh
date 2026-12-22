@@ -73,29 +73,29 @@ BasePathFinderGraphVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList
 functions -M BasePathFinderGraphVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList 4 4
 BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_startPathFindingNodeList=${2/#$jMIN/$jMINX} p_endPathFindingNodeList=${3/#$jMIN/$jMINX} p_pathList=${4/#$jMIN/$jMINX}
-    local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_pathList=0 l_index=0 jfirst_N70307=0 l_startPathFindingNode=0
+    local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_pathList=0 l_index=0 jfirst_N70339=0 l_startPathFindingNode=0
     (( l_startPathFindingNodeList = p_startPathFindingNodeList ))
     (( l_endPathFindingNodeList = p_endPathFindingNodeList ))
     (( l_pathList = p_pathList ))
     (( l_index = ji((jm_size_0(l_startPathFindingNodeList) - 1)) ))
-    (( jfirst_N70307 = 1 ))
+    (( jfirst_N70339 = 1 ))
     while true; do
-        if (( (!jfirst_N70307) )); then
+        if (( (!jfirst_N70339) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N70307 = 0 ))
+        (( jfirst_N70339 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_startPathFindingNode = jm_get_1__hI(l_startPathFindingNodeList, l_index) ))
+        (( l_startPathFindingNode = jm_get_1__hI__xint(l_startPathFindingNodeList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_remove_1__hU(l_pathList, jgetf_geographicMapCellPosition(l_startPathFindingNode)) ))
+        (( jm_remove_1__hO__xAny(l_pathList, jgetf_geographicMapCellPosition(l_startPathFindingNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addAt_2__hIU__xint_0(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode)) ))
+        (( jm_addAt_2__hIO__xint_Any(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -129,7 +129,7 @@ BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xGraphPath() {
         (( 0 )); return
     fi
     if (( (jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) < BasePathFinderGraphVisitor__uget_edgeMinimum(this)))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_fc6f49738319b48b)), jr_strOfLong(jm_size_0(jm_getEdgeList_0(l_graphPath))))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_fc6f49738319b48b)), jr_strOfLong(jm_size_0(jm_getEdgeList_0(l_graphPath))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -137,7 +137,7 @@ BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xGraphPath() {
         (( 0 )); return
     fi
     if (( (jt(jb((jm_getWeight_0(l_graphPath) <= BasePathFinderGraphVisitor__uget_minPathWeight(this)))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_6efc13e1bf6f2f02)), jr_strOfLong(jm_getWeight_0(l_graphPath)))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_6efc13e1bf6f2f02)), jr_strOfLong(jm_getWeight_0(l_graphPath)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -145,7 +145,7 @@ BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xGraphPath() {
         (( 0 )); return
     fi
     if (( (jt(jb((jm_getWeight_0(l_graphPath) >= BasePathFinderGraphVisitor__uget_maxPathWeight(this)))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_9501c9647bb5268f)), jr_strOfLong(jm_getWeight_0(l_graphPath)))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_9501c9647bb5268f)), jr_strOfLong(jm_getWeight_0(l_graphPath)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

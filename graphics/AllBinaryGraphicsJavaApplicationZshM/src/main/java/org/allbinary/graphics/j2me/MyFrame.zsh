@@ -19,8 +19,7 @@
 typeset -gi MyFrame__sinit=0
 typeset -gi MyFrame__sv_MAXWORKAREAS=0
 MyFrame__sget_MAXWORKAREAS() {
-    (( MyFrame__clinit() ))
-    (( MyFrame__sv_MAXWORKAREAS )); return
+    (( 10 )); return
 }
 functions -M MyFrame__sget_MAXWORKAREAS 0 0
 MyFrame__sset_MAXWORKAREAS() {
@@ -169,7 +168,7 @@ MyFrame__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addFinishedListener_1__hO(MyFrame__uget_fileJDialog(this), this) ))
+    (( jm_addFinishedListener_1__hO__xFileJDialogListenerInterface(MyFrame__uget_fileJDialog(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -393,7 +392,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton2(this)) ))
+    (( jm_add_1__hO__xJButton(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton2(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -405,7 +404,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_saveJButton(this)) ))
+    (( jm_add_1__hO__xJButton(MyFrame__uget_jToolBar1(this), MyFrame__uget_saveJButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -417,7 +416,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton1(this)) ))
+    (( jm_add_1__hO__xJButton(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -429,7 +428,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_openJButton(this)) ))
+    (( jm_add_1__hO__xJButton(MyFrame__uget_jToolBar1(this), MyFrame__uget_openJButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -437,7 +436,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton3(this)) ))
+    (( jm_add_1__hO__xJButton(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton3(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -445,7 +444,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton4(this)) ))
+    (( jm_add_1__hO__xJButton(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton4(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -453,7 +452,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton41(this)) ))
+    (( jm_add_1__hO__xJButton(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton41(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -461,7 +460,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton5(this)) ))
+    (( jm_add_1__hO__xJButton(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton5(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -469,7 +468,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_animateJButton(this)) ))
+    (( jm_add_1__hO__xJButton(MyFrame__uget_jToolBar1(this), MyFrame__uget_animateJButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -481,7 +480,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_playJButton(this)) ))
+    (( jm_add_1__hO__xJButton(MyFrame__uget_jToolBar1(this), MyFrame__uget_playJButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -493,11 +492,11 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_stopJjButton(this)) ))
+    (( jm_add_1__hO__xJButton(MyFrame__uget_jToolBar1(this), MyFrame__uget_stopJjButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_2__hOU(MyFrame__u_getContentPane_0(this), MyFrame__uget_jToolBar1(this), BorderLayout__sget_NORTH()) ))
+    (( jm_add_2__hOS__xJToolBar_String(MyFrame__u_getContentPane_0(this), MyFrame__uget_jToolBar1(this), BorderLayout__sget_NORTH()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -517,15 +516,15 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_mainJPanel(this), MyFrame__uget_jTabbedPane(this)) ))
+    (( jm_add_1__hO__xJTabbedPane(MyFrame__uget_mainJPanel(this), MyFrame__uget_jTabbedPane(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_jPanel1(this), MyFrame__uget_mainJPanel(this)) ))
+    (( jm_add_1__hO__xJPanel(MyFrame__uget_jPanel1(this), MyFrame__uget_mainJPanel(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_2__hOU(MyFrame__u_getContentPane_0(this), MyFrame__uget_jPanel1(this), BorderLayout__sget_CENTER()) ))
+    (( jm_add_2__hOS__xJPanel_String(MyFrame__u_getContentPane_0(this), MyFrame__uget_jPanel1(this), BorderLayout__sget_CENTER()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -537,11 +536,11 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_statusJPanel(this), MyFrame__sget_statusJLabel()) ))
+    (( jm_add_1__hO__xJLabel(MyFrame__uget_statusJPanel(this), MyFrame__sget_statusJLabel()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_2__hOU(MyFrame__u_getContentPane_0(this), MyFrame__uget_statusJPanel(this), BorderLayout__sget_SOUTH()) ))
+    (( jm_add_2__hOS__xJPanel_String(MyFrame__u_getContentPane_0(this), MyFrame__uget_statusJPanel(this), BorderLayout__sget_SOUTH()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -561,7 +560,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_newJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_fileJMenu(this), MyFrame__uget_newJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -573,7 +572,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_openJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_fileJMenu(this), MyFrame__uget_openJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -585,7 +584,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_saveJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_fileJMenu(this), MyFrame__uget_saveJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -593,7 +592,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_saveAsJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_fileJMenu(this), MyFrame__uget_saveAsJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -605,7 +604,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_exportJMenuItem1(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_fileJMenu(this), MyFrame__uget_exportJMenuItem1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -617,11 +616,11 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_exitJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_fileJMenu(this), MyFrame__uget_exitJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_fileJMenu(this)) ))
+    (( jm_add_1__hO__xJMenu(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_fileJMenu(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -637,7 +636,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_viewJMenu(this), MyFrame__uget_zoomInJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_viewJMenu(this), MyFrame__uget_zoomInJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -649,11 +648,11 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_viewJMenu(this), MyFrame__uget_zoomOutJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_viewJMenu(this), MyFrame__uget_zoomOutJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_viewJMenu(this)) ))
+    (( jm_add_1__hO__xJMenu(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_viewJMenu(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -669,11 +668,11 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_objectJMenu(this), MyFrame__uget_explodeAllJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_objectJMenu(this), MyFrame__uget_explodeAllJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_objectJMenu(this)) ))
+    (( jm_add_1__hO__xJMenu(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_objectJMenu(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -689,7 +688,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_previousFrameJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_frameJMenu(this), MyFrame__uget_previousFrameJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -697,7 +696,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_nextFrameJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_frameJMenu(this), MyFrame__uget_nextFrameJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -705,7 +704,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_removeJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_frameJMenu(this), MyFrame__uget_removeJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -713,7 +712,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_copyJMenuItem1(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_frameJMenu(this), MyFrame__uget_copyJMenuItem1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -721,7 +720,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_insertAfterJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_frameJMenu(this), MyFrame__uget_insertAfterJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -729,11 +728,11 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_insertBeforeJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_frameJMenu(this), MyFrame__uget_insertBeforeJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_frameJMenu(this)) ))
+    (( jm_add_1__hO__xJMenu(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_frameJMenu(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -749,7 +748,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_centerJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_centerJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -757,7 +756,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoDamageJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoDamageJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -769,7 +768,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoExplodeJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoExplodeJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -777,7 +776,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoGrowJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoGrowJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -789,7 +788,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_jMenuItem1(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_jMenuItem1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -801,7 +800,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoRotateGenerationJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoRotateGenerationJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -809,7 +808,7 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoSheildMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoSheildMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -817,11 +816,11 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoShrinkJMenuItem(this)) ))
+    (( jm_add_1__hO__xJMenuItem(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoShrinkJMenuItem(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_generateJMenu(this)) ))
+    (( jm_add_1__hO__xJMenu(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_generateJMenu(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -829,11 +828,11 @@ MyFrame__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_jMenu1(this)) ))
+    (( jm_add_1__hO__xJMenu(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_jMenu1(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( MyFrame__u_setJMenuBar_1__hO(this, MyFrame__uget_menuJMenuBar(this)) ))
+    (( MyFrame__u_setJMenuBar_1__hO__xJMenuBar(this, MyFrame__uget_menuJMenuBar(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -858,7 +857,7 @@ MyFrame__m_explodeAllJMenuItemMousePressed_1__pO__xMouseEvent() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d74f190d635eb189)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d74f190d635eb189)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -883,7 +882,7 @@ MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO__xMouseEvent() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_12d39531f3cbc3e0)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_12d39531f3cbc3e0)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -931,7 +930,7 @@ MyFrame__m_zoomOutJMenuItemMousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( jm_changeZoom_1__hI(jm_getSelectedWorkArea_0(this), ((-1))) ))
+    (( jm_changeZoom_1__hI__xint(jm_getSelectedWorkArea_0(this), ((-1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -942,7 +941,7 @@ MyFrame__m_zoomInJMenuItemMousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( jm_changeZoom_1__hI(jm_getSelectedWorkArea_0(this), 1) ))
+    (( jm_changeZoom_1__hI__xint(jm_getSelectedWorkArea_0(this), 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1076,7 +1075,7 @@ MyFrame__m_centerJMenuItemActionPerformed_1__pO__xActionEvent() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_647ffa73bb55adc8)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_647ffa73bb55adc8)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1123,7 +1122,7 @@ MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_647ffa73bb55adc8)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_647ffa73bb55adc8)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1136,24 +1135,24 @@ MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent() {
 functions -M MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent 2 2
 MyFrame__m_onFiles_1__pA__xFileA() {
     local -i this=${1/#$jMIN/$jMINX} p_files=${2/#$jMIN/$jMINX}
-    local -i l_files=0 l_index=0 jfirst_N89371=0 l_document=0 l_workAreaJPanel=0 l_e=0
+    local -i l_files=0 l_index=0 jfirst_N91196=0 l_document=0 l_workAreaJPanel=0 l_e=0
     (( l_files = p_files ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(MyFrame__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_181bc4ec2608d079)), jr_strOf(l_files)), this, jr_str(jr_lit(jls_ffa9ee3828a1071e))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(MyFrame__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_181bc4ec2608d079)), jr_strOf(l_files)), this, jr_str(jr_lit(jls_ffa9ee3828a1071e))) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N89371 = 1 ))
+        (( jfirst_N91196 = 1 ))
         while true; do
-            if (( (!jfirst_N89371) )); then
+            if (( (!jfirst_N91196) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N89371 = 0 ))
+            (( jfirst_N91196 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_files))))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_document = jm_createDocument_1__hO(DomHelper__s_getInstance_0(), jr_aget(l_files, l_index)) ))
+            (( l_document = jm_createDocument_1__hO__xFile(DomHelper__s_getInstance_0(), jr_aget(l_files, l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1182,7 +1181,7 @@ MyFrame__m_onFiles_1__pA__xFileA() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ffa9ee3828a1071e)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ffa9ee3828a1071e)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1211,8 +1210,8 @@ MyFrame__m_newGraphics_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3c0fe3603e5f6b5d)), l_e) ))
+        if (( (jt(LOGGING__s_contains_1__hO__xLOGGING(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3c0fe3603e5f6b5d)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1230,7 +1229,7 @@ MyFrame__m_openGraphics_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(MyFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_8132cb0d24692136))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(MyFrame__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_8132cb0d24692136))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1243,8 +1242,8 @@ MyFrame__m_openGraphics_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
+        if (( (jt(LOGGING__s_contains_1__hO__xLOGGING(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1274,7 +1273,7 @@ MyFrame__m_export_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(MyFrame__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3d3913f7e19622e8)), jm_toString_1__hO__xDocument(DomHelper__s_getInstance_0(), l_document)), this, jr_str(jr_lit(jls_298f1e0ccd0e62a2))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(MyFrame__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3d3913f7e19622e8)), jm_toString_1__hO__xDocument(DomHelper__s_getInstance_0(), l_document)), this, jr_str(jr_lit(jls_298f1e0ccd0e62a2))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1287,8 +1286,8 @@ MyFrame__m_export_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e2d68f5240c76ff7)), l_e) ))
+        if (( (jt(LOGGING__s_contains_1__hO__xLOGGING(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e2d68f5240c76ff7)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1310,7 +1309,7 @@ MyFrame__m_save_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_save_2__hOU__xFile_0(DomHelper__s_getInstance_0(), File__new_1(jr_concat(jr_concat(jr_concat(MyFrame__uget_SAVE_PATH(this), jr_str(jr_lit(jls_885bf69dc0168f36))), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_SAVEEXTENSION(this))), jm_toDocument_0(l_workAreaJPanel)) ))
+        (( jm_save_2__hOO__xFile_Document(DomHelper__s_getInstance_0(), File__new_1(jr_concat(jr_concat(jr_concat(MyFrame__uget_SAVE_PATH(this), jr_str(jr_lit(jls_885bf69dc0168f36))), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_SAVEEXTENSION(this))), jm_toDocument_0(l_workAreaJPanel)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1319,8 +1318,8 @@ MyFrame__m_save_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jgetf_SAVE(MyFrame__uget_commonStrings(this)), l_e) ))
+        if (( (jt(LOGGING__s_contains_1__hO__xLOGGING(LOGGING__sget_MENUEVENT())) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jgetf_SAVE(MyFrame__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1338,15 +1337,15 @@ MyFrame__m_onHashMap_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0 l_angleIncrementInteger=0 l_totalRotationInteger=0
     (( l_hashMap = p_hashMap ))
-    (( l_angleIncrementInteger = jm_get_1__hU(l_hashMap, Integer__s_valueOf_1__hI(0)) ))
+    (( l_angleIncrementInteger = jm_get_1__hO__xInteger(l_hashMap, Integer__s_valueOf_1__hI(0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_totalRotationInteger = jm_get_1__hU(l_hashMap, Integer__s_valueOf_1__hI(1)) ))
+    (( l_totalRotationInteger = jm_get_1__hO__xInteger(l_hashMap, Integer__s_valueOf_1__hI(1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_autoRotate_2__hII(jm_getSelectedWorkArea_0(this), jm_intValue_0(l_angleIncrementInteger), jm_intValue_0(l_totalRotationInteger)) ))
+    (( jm_autoRotate_2__hII__xint_int(jm_getSelectedWorkArea_0(this), jm_intValue_0(l_angleIncrementInteger), jm_intValue_0(l_totalRotationInteger)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1361,18 +1360,18 @@ MyFrame__m_getSelectedWorkArea_0() {
 functions -M MyFrame__m_getSelectedWorkArea_0 1 1
 MyFrame__m_updateSelectedWorkArea_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_numberOfTabs=0 l_index=0 jfirst_N91714=0 l_workAreaJPanel=0
+    local -i l_numberOfTabs=0 l_index=0 jfirst_N93957=0 l_workAreaJPanel=0
     (( l_numberOfTabs = jm_getTabCount_0(MyFrame__uget_jTabbedPane(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N91714 = 1 ))
+    (( jfirst_N93957 = 1 ))
     while true; do
-        if (( (!jfirst_N91714) )); then
+        if (( (!jfirst_N93957) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N91714 = 0 ))
+        (( jfirst_N93957 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfTabs)))) )); then
             break
         fi
@@ -1438,8 +1437,8 @@ MyFrame__m_add_1__pO__xWorkAreaJPanelInterface() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(LOGGING__s_contains_1__hU(LOGGING__sget_GRAPHICSCREATION())) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e2dab58c3ebb48b4)), l_e) ))
+        if (( (jt(LOGGING__s_contains_1__hO__xLOGGING(LOGGING__sget_GRAPHICSCREATION())) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Exception(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e2dab58c3ebb48b4)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1505,7 +1504,7 @@ MyFrame__s_main_1__pA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSNSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), 0, jr_str(jr_lit(jls_99c1c6f91bb9262d)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), 0, jr_str(jr_lit(jls_99c1c6f91bb9262d)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1548,7 +1547,7 @@ MyFrame_1__m_windowClosing_1__pO__xAwtWindowEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_1__u_exitForm_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_1__u_exitForm_1__hO__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1587,7 +1586,7 @@ MyFrame_2__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_2__u_jButton2ActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_2__u_jButton2ActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1626,7 +1625,7 @@ MyFrame_3__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_3__u_saveJButtonActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_3__u_saveJButtonActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1665,7 +1664,7 @@ MyFrame_4__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_4__u_jButton1ActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_4__u_jButton1ActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1704,7 +1703,7 @@ MyFrame_5__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_5__u_openJButtonActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_5__u_openJButtonActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1743,7 +1742,7 @@ MyFrame_6__m_mousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_6__u_playJButtonMousePressed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_6__u_playJButtonMousePressed_1__hO__xMouseEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1782,7 +1781,7 @@ MyFrame_7__m_mousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_7__u_stopJjButtonMousePressed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_7__u_stopJjButtonMousePressed_1__hO__xMouseEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1821,7 +1820,7 @@ MyFrame_8__m_stateChanged_1__pO__xChangeEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_8__u_jTabbedPaneStateChanged_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_8__u_jTabbedPaneStateChanged_1__hO__xChangeEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1860,7 +1859,7 @@ MyFrame_9__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_9__u_fileJMenuActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_9__u_fileJMenuActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1899,7 +1898,7 @@ MyFrame_10__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_10__u_newJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_10__u_newJMenuItemActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1938,7 +1937,7 @@ MyFrame_11__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_11__u_openJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_11__u_openJMenuItemActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1977,7 +1976,7 @@ MyFrame_12__m_mousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_12__u_saveJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_12__u_saveJMenuItemMousePressed_1__hO__xMouseEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2016,7 +2015,7 @@ MyFrame_13__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2055,7 +2054,7 @@ MyFrame_14__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_14__u_exitJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_14__u_exitJMenuItemActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2094,7 +2093,7 @@ MyFrame_15__m_mousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_15__u_zoomInJMenuItemMousePressed_1__hO__xMouseEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2133,7 +2132,7 @@ MyFrame_16__m_mousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hO__xMouseEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2172,7 +2171,7 @@ MyFrame_17__m_mousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hO__xMouseEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2211,7 +2210,7 @@ MyFrame_18__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_18__u_frameJMenuActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_18__u_frameJMenuActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2250,7 +2249,7 @@ MyFrame_19__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_19__u_centerJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_19__u_centerJMenuItemActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2289,7 +2288,7 @@ MyFrame_20__m_mousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hO__xMouseEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2328,7 +2327,7 @@ MyFrame_21__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_21__u_jMenuItem1ActionPerformed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_21__u_jMenuItem1ActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -2367,7 +2366,7 @@ MyFrame_22__m_mousePressed_1__pO__xMouseEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU__xAwtWindowEvent(this, l_evt) ))
+    (( MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hO__xMouseEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

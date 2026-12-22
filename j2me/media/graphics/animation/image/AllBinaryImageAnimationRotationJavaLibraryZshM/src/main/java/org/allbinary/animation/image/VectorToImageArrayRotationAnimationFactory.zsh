@@ -41,7 +41,7 @@ VectorToImageArrayRotationAnimationFactory__init_3() {
     (( l_vectorInfo = p_vectorInfo ))
     (( l_basicColor = p_basicColor ))
     (( l_animationBehaviorFactory = p_animationBehaviorFactory ))
-    (( BaseImageAnimationFactory__init_7(this, jm_getInstanceTranslate_3__hIIU__xint_int_0(AnimationFrameToImageUtil__s_getInstance_0(), jm_getWidth_0(l_vectorInfo), jm_getHeight_0(l_vectorInfo), VectorAnimation__s_createVectorAnimation_3__hUOU__x0_BasicColor_0(jm_getPoints_0(l_vectorInfo), l_basicColor, jm_getOrCreateInstance_0(l_animationBehaviorFactory))), PrimitiveIntUtil__s_getArrayInstance_0(), 0, 0, 0, 0, l_animationBehaviorFactory) ))
+    (( BaseImageAnimationFactory__init_7(this, jm_getInstanceTranslate_3__hIIO__xint_int_Animation(AnimationFrameToImageUtil__s_getInstance_0(), jm_getWidth_0(l_vectorInfo), jm_getHeight_0(l_vectorInfo), VectorAnimation__s_createVectorAnimation_3__hAOO__xintAA_BasicColor_AnimationBehavior(jm_getPoints_0(l_vectorInfo), l_basicColor, jm_getOrCreateInstance_0(l_animationBehaviorFactory))), PrimitiveIntUtil__s_getArrayInstance_0(), 0, 0, 0, 0, l_animationBehaviorFactory) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,7 +76,7 @@ VectorToImageArrayRotationAnimationFactory__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( VectorToImageArrayRotationAnimationFactory__uset_imageArray(this, jm_generate_3__hUII__x0_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), jm_getImage_0(this), jm_getAngleIncrement_0(this), jgetf_TOTAL_ANGLE(l_angleFactory))) ))
+    (( VectorToImageArrayRotationAnimationFactory__uset_imageArray(this, jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), jm_getImage_0(this), jm_getAngleIncrement_0(this), jgetf_TOTAL_ANGLE(l_angleFactory))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,11 +88,11 @@ VectorToImageArrayRotationAnimationFactory__m_getInstance_1__pI() {
     local -i l_instanceId=0
     (( l_instanceId = p_instanceId ))
     if (( (jt(jb((jt(jb((jgetf_dx(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0))) || jt(jb((jgetf_dy(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)))))) && (jexc == 0)) )); then
-        (( AdjustedImageArrayRotationAnimation__new_6(VectorToImageArrayRotationAnimationFactory__uget_imageArray(this), AngleInfo__s_getInstance_1__hI(jr_i16(jm_getAngleIncrement_0(this))), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(VectorToImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this))) )); return
+        (( AdjustedImageArrayRotationAnimation__new_6(VectorToImageArrayRotationAnimationFactory__uget_imageArray(this), AngleInfo__s_getInstance_1__hI__xshort(jr_i16(jm_getAngleIncrement_0(this))), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(VectorToImageArrayRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(VectorToImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this))) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( AdjustedImageArrayRotationAnimation__s_createAnimation_4__hAUIU__x0_0_int_0(VectorToImageArrayRotationAnimationFactory__uget_imageArray(this), AngleInfo__s_getInstance_1__hI(jr_i16(VectorToImageArrayRotationAnimationFactory__uget_angleIncrement(this))), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(VectorToImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this))) )); return
+        (( AdjustedImageArrayRotationAnimation__s_createAnimation_4__hAOIO__xImageA_AngleInfo_int_AnimationBehavior(VectorToImageArrayRotationAnimationFactory__uget_imageArray(this), AngleInfo__s_getInstance_1__hI__xshort(jr_i16(VectorToImageArrayRotationAnimationFactory__uget_angleIncrement(this))), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(VectorToImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this))) )); return
     fi
     (( 0 )); return
 }

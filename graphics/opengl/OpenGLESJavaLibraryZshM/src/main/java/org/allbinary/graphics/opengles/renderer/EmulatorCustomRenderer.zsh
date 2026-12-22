@@ -68,7 +68,7 @@ EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig() {
     local -i l_gl=0 l_eglConfig=0 l_initEmulatorFactory=0 l_WAIT_FOR_EMULATOR=0 l_e=0
     (( l_gl = p_gl ))
     (( l_eglConfig = p_eglConfig ))
-    (( jm_putF_3__hSOS__xString_0_String(EmulatorCustomRenderer__uget_logUtil(this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(EmulatorCustomRenderer__uget_logUtil(this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,7 +80,7 @@ EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig() {
         while true; do
             (( l_WAIT_FOR_EMULATOR = jr_str(jr_lit(jls_278ed6056ee3897b)) ))
             while (( (jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory))) && (jexc == 0)) )); do
-                (( PreLogUtil__s_put_3__hSOS__xString_0_String(l_WAIT_FOR_EMULATOR, this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this))) ))
+                (( PreLogUtil__s_put_3__hSOS__xString_Any_String(l_WAIT_FOR_EMULATOR, this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -97,7 +97,7 @@ EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU__xString_0_String_0(EmulatorCustomRenderer__uget_logUtil(this), jgetf_EXCEPTION(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(EmulatorCustomRenderer__uget_logUtil(this), jgetf_EXCEPTION(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

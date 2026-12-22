@@ -116,11 +116,11 @@ ModDomHelper__s_createNameValueNodes_4__pOSSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createNameNode_2__hOS__xDocument_String(l_document, l_nameText)) ))
+    (( jm_appendChild_1__hO__xNode(l_newNode, ModDomHelper__s_createNameNode_2__hOS__xDocument_String(l_document, l_nameText)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createValueNode_2__hOS__xDocument_String(l_document, l_valueText)) ))
+    (( jm_appendChild_1__hO__xNode(l_newNode, ModDomHelper__s_createValueNode_2__hOS__xDocument_String(l_document, l_valueText)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -155,7 +155,7 @@ ModDomHelper__s_createNameValueIndexNodes_4__pOSIS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createIndexNode_2__hOI__xDocument_int(l_document, l_index)) ))
+    (( jm_appendChild_1__hO__xNode(l_newNode, ModDomHelper__s_createIndexNode_2__hOI__xDocument_int(l_document, l_index)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -180,7 +180,7 @@ ModDomHelper__s_createNameValueNodes_3__pOSO() {
 functions -M ModDomHelper__s_createNameValueNodes_3__pOSO 3 3
 ModDomHelper__s_createNameValueNodes_3__pOOO() {
     local -i p_document=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX} p_hashMap=${3/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_hashMap=0 l_stringUtil=0 l_keySet=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N70728=0 l_objectKey=0 l_name=0 l_anyType=0 l_value=0
+    local -i l_document=0 l_node=0 l_hashMap=0 l_stringUtil=0 l_keySet=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N70893=0 l_objectKey=0 l_name=0 l_anyType=0 l_value=0
     (( ModDomHelper__clinit() ))
     (( l_document = p_document ))
     (( l_node = p_node ))
@@ -202,12 +202,12 @@ ModDomHelper__s_createNameValueNodes_3__pOOO() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N70728 = 1 ))
+    (( jfirst_N70893 = 1 ))
     while true; do
-        if (( (!jfirst_N70728) )); then
+        if (( (!jfirst_N70893) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N70728 = 0 ))
+        (( jfirst_N70893 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -216,7 +216,7 @@ ModDomHelper__s_createNameValueNodes_3__pOOO() {
             break
         fi
         (( l_name = l_objectKey ))
-        (( l_anyType = jm_get_1__hO__xAny(l_hashMap, l_objectKey) ))
+        (( l_anyType = jm_get_1__hO__xObject(l_hashMap, l_objectKey) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -225,26 +225,26 @@ ModDomHelper__s_createNameValueNodes_3__pOOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
+            (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb(jisa(jclass(l_anyType), jcid_String))) )); then
-            (( l_value = jm_getNonNull_1__hS(l_stringUtil, l_anyType) ))
+            (( l_value = jm_getNonNull_1__hS__xString(l_stringUtil, l_anyType) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
+            (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb(jisa(jclass(l_anyType), jcid_HashMap))) )); then
-            (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, l_name, l_hashMap)) ))
+            (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, l_name, l_hashMap)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_e012f769eb0a05da)), ClassUtil__s_viewAll_2__hOS__xAny_String(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))))) ))
+            (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_e012f769eb0a05da)), ClassUtil__s_viewAll_2__hOS__xObject_String(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -259,7 +259,7 @@ ModDomHelper__s_createNameValueNodes_3__pOOO() {
 functions -M ModDomHelper__s_createNameValueNodes_3__pOOO 3 3
 ModDomHelper__s_createNameValueNodes_4__pOSSO() {
     local -i p_document=${1/#$jMIN/$jMINX} p_rootNodeName=${2/#$jMIN/$jMINX} p_duplicateNodeName=${3/#$jMIN/$jMINX} p_valueVector=${4/#$jMIN/$jMINX}
-    local -i l_document=0 l_rootNodeName=0 l_duplicateNodeName=0 l_valueVector=0 l_stringUtil=0 l_node=0 l_size=0 l_i=0 jfirst_N71707=0 l_value=0
+    local -i l_document=0 l_rootNodeName=0 l_duplicateNodeName=0 l_valueVector=0 l_stringUtil=0 l_node=0 l_size=0 l_i=0 jfirst_N72015=0 l_value=0
     (( ModDomHelper__clinit() ))
     (( l_document = p_document ))
     (( l_rootNodeName = p_rootNodeName ))
@@ -278,20 +278,20 @@ ModDomHelper__s_createNameValueNodes_4__pOSSO() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N71707 = 1 ))
+    (( jfirst_N72015 = 1 ))
     while true; do
-        if (( (!jfirst_N71707) )); then
+        if (( (!jfirst_N72015) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N71707 = 0 ))
+        (( jfirst_N72015 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( l_value = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hI(l_valueVector, l_i)) ))
+        (( l_value = jm_getNonNull_1__hS__xString(l_stringUtil, jm_get_1__hI__xint(l_valueVector, l_i)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_duplicateNodeName, l_value)) ))
+        (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_duplicateNodeName, l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -305,7 +305,7 @@ ModDomHelper__s_createNameValueNodes_4__pOSSO() {
 functions -M ModDomHelper__s_createNameValueNodes_4__pOSSO 4 4
 ModDomHelper__s_createNameValueIndexNodes_4__pOSSO() {
     local -i p_document=${1/#$jMIN/$jMINX} p_rootNodeName=${2/#$jMIN/$jMINX} p_duplicateNodeName=${3/#$jMIN/$jMINX} p_valueVector=${4/#$jMIN/$jMINX}
-    local -i l_document=0 l_rootNodeName=0 l_duplicateNodeName=0 l_valueVector=0 l_stringUtil=0 l_node=0 l_size=0 l_index=0 jfirst_N72200=0 l_value=0
+    local -i l_document=0 l_rootNodeName=0 l_duplicateNodeName=0 l_valueVector=0 l_stringUtil=0 l_node=0 l_size=0 l_index=0 jfirst_N72571=0 l_value=0
     (( ModDomHelper__clinit() ))
     (( l_document = p_document ))
     (( l_rootNodeName = p_rootNodeName ))
@@ -324,20 +324,20 @@ ModDomHelper__s_createNameValueIndexNodes_4__pOSSO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72200 = 1 ))
+    (( jfirst_N72571 = 1 ))
     while true; do
-        if (( (!jfirst_N72200) )); then
+        if (( (!jfirst_N72571) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72200 = 0 ))
+        (( jfirst_N72571 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_value = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hI(l_valueVector, l_index)) ))
+        (( l_value = jm_getNonNull_1__hS__xString(l_stringUtil, jm_get_1__hI__xint(l_valueVector, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS__xDocument_String_int_String(l_document, l_duplicateNodeName, l_index, l_value)) ))
+        (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS__xDocument_String_int_String(l_document, l_duplicateNodeName, l_index, l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -366,7 +366,7 @@ ModDomHelper__s_createNodeWithValueNodes_3__pOSO() {
 functions -M ModDomHelper__s_createNodeWithValueNodes_3__pOSO 3 3
 ModDomHelper__s_createNodeWithValueNodes_3__pOOO() {
     local -i p_document=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX} p_hashMap=${3/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_hashMap=0 l_stringUtil=0 l_keySet=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N72938=0 l_name=0 l_anyType=0 l_value=0
+    local -i l_document=0 l_node=0 l_hashMap=0 l_stringUtil=0 l_keySet=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N73395=0 l_name=0 l_anyType=0 l_value=0
     (( ModDomHelper__clinit() ))
     (( l_document = p_document ))
     (( l_node = p_node ))
@@ -388,12 +388,12 @@ ModDomHelper__s_createNodeWithValueNodes_3__pOOO() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N72938 = 1 ))
+    (( jfirst_N73395 = 1 ))
     while true; do
-        if (( (!jfirst_N72938) )); then
+        if (( (!jfirst_N73395) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N72938 = 0 ))
+        (( jfirst_N73395 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -405,11 +405,11 @@ ModDomHelper__s_createNodeWithValueNodes_3__pOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_value = jm_getNonNull_1__hS(l_stringUtil, l_anyType) ))
+        (( l_value = jm_getNonNull_1__hS__xString(l_stringUtil, l_anyType) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
+        (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi

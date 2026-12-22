@@ -19,8 +19,7 @@
 typeset -gi CreditCardType__sinit=0
 typeset -gi CreditCardType__sv_MAXLEN=0
 CreditCardType__sget_MAXLEN() {
-    (( CreditCardType__clinit() ))
-    (( CreditCardType__sv_MAXLEN )); return
+    (( 19 )); return
 }
 functions -M CreditCardType__sget_MAXLEN 0 0
 CreditCardType__sset_MAXLEN() {

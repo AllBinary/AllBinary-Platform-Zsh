@@ -112,7 +112,7 @@ StringUtil__m_getArrayInstance_0() {
 functions -M StringUtil__m_getArrayInstance_0 1 1
 StringUtil__m_count_2__pSC() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX} p_aChar=${3/#$jMIN/$jMINX}
-    local -i l_string=0 l_aChar=0 l_count=0 l_size=0 l_index=0 jfirst_N66891=0
+    local -i l_string=0 l_aChar=0 l_count=0 l_size=0 l_index=0 jfirst_N66936=0
     (( l_string = p_string ))
     (( l_aChar = p_aChar ))
     (( l_count = 0 ))
@@ -121,12 +121,12 @@ StringUtil__m_count_2__pSC() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N66891 = 1 ))
+    (( jfirst_N66936 = 1 ))
     while true; do
-        if (( (!jfirst_N66891) )); then
+        if (( (!jfirst_N66936) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66891 = 0 ))
+        (( jfirst_N66936 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

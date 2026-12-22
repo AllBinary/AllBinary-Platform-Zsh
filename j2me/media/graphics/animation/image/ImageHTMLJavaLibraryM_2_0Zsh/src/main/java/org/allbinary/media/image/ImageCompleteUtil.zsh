@@ -99,7 +99,7 @@ ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper() {
         (( 0 )); return
     fi
     if (( (jt(jb((jt(jnot(jm_isReady_0(l_playnCoreImage))) || jt(jb((jladd(jm_width_0(l_playnCoreImage), jm_height_0(l_playnCoreImage)) <= 0)))))) && (jexc == 0)) )); then
-        (( jm_handleTimeout_1__hS(this, l_name) ))
+        (( jm_handleTimeout_1__hS__xString(this, l_name) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -108,12 +108,12 @@ ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper() {
         (( 0 )); return
     fi
     if (( (jt(jnot(jm_isReady_0(l_image))) && (jexc == 0)) )); then
-        (( jm_init_1__hU(l_image, jm_getImage_0(l_image)) ))
+        (( jm_init_1__hO__xAny(l_image, jm_getImage_0(l_image)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( (jt(jnot(jm_isReady_0(l_image))) && (jexc == 0)) )); then
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_ce94157c2954803a)), jm_getName_0(l_image)), this, ImageCompleteUtil__uget_ISREADY(this)) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_concat(jr_str(jr_lit(jls_ce94157c2954803a)), jm_getName_0(l_image)), this, ImageCompleteUtil__uget_ISREADY(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -127,7 +127,7 @@ ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(ImageCompleteUtil__uget_COMPLETE(this), jm_getName_0(l_image)), this, jgetf_SUCCESS(l_commonStrings)) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_concat(ImageCompleteUtil__uget_COMPLETE(this), jm_getName_0(l_image)), this, jgetf_SUCCESS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

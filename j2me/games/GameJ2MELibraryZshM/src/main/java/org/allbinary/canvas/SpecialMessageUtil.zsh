@@ -77,35 +77,35 @@ SpecialMessageUtil__m_get_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, Memory__s_getInfo_0()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, Memory__s_getInfo_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(GameStatisticsFactory__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(GameStatisticsFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b95f2ba81a25a6d8))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_b95f2ba81a25a6d8))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0()))) ))
+    if (( (jt(jm_isDefault_1__hO__xFeature(Features__s_getInstance_0(), jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jgetf_OPENGL_MINIMUM(OpenGLFeatureFactory__s_getInstance_0()))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jgetf_OPENGL_MINIMUM(OpenGLFeatureFactory__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

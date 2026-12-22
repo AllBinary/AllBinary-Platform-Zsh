@@ -76,7 +76,7 @@ GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState() {
     local -i this=${1/#$jMIN/$jMINX} p_currentGameState=${2/#$jMIN/$jMINX}
     local -i l_currentGameState=0
     (( l_currentGameState = p_currentGameState ))
-    (( jm_putF_3__hSOS__xString_0_String(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jr_lit(jls_66492a62e57b884a))), jm_toString_1__hO__xGameState(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_str(jr_lit(jls_d8b0b105055045b7))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(jr_lit(jls_66492a62e57b884a))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_str(jr_lit(jls_d8b0b105055045b7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -41,7 +41,7 @@ ImageIconUnique__init_2() {
         (( 0 )); return
     fi
     (( ImageIconUnique__initFields(this) ))
-    (( jm_setId_1__hI(this, l_index) ))
+    (( jm_setId_1__hI__xint(this, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -55,7 +55,7 @@ ColorAtActionScriptCondition__initFields() {
 functions -M ColorAtActionScriptCondition__initFields 1 1
 ColorAtActionScriptCondition__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N73518=0 l_childNode=0 l_locationX=0 l_locationY=0 l_string=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N73571=0 l_childNode=0 l_locationX=0 l_locationY=0 l_string=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptCondition__init_2(this, ColorAtActionScriptCondition__sget_NAME(), l_node) ))
     if (( (jexc != 0) )); then
@@ -66,7 +66,7 @@ ColorAtActionScriptCondition__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU__xString_0(ColorAtActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
+    (( l_actionNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(ColorAtActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,12 +76,12 @@ ColorAtActionScriptCondition__init_1() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N73518 = 1 ))
+        (( jfirst_N73571 = 1 ))
         while true; do
-            if (( (!jfirst_N73518) )); then
+            if (( (!jfirst_N73571) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73518 = 0 ))
+            (( jfirst_N73571 = 0 ))
             if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
                 break
             fi
@@ -94,7 +94,7 @@ ColorAtActionScriptCondition__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jsetf_x(ColorAtActionScriptCondition__uget_point(this), Integer__s_valueOfString_1(l_locationX)) ))
+                (( jsetf_x(ColorAtActionScriptCondition__uget_point(this), jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_locationX)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -105,7 +105,7 @@ ColorAtActionScriptCondition__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jsetf_y(ColorAtActionScriptCondition__uget_point(this), Integer__s_valueOfString_1(l_locationY)) ))
+                (( jsetf_y(ColorAtActionScriptCondition__uget_point(this), jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_locationY)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -116,7 +116,7 @@ ColorAtActionScriptCondition__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setMinRed_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string)) ))
+                (( jm_setMinRed_1__hI__xint(jm_getColorRangeInterface_0(this), jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_string)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -127,7 +127,7 @@ ColorAtActionScriptCondition__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setMaxRed_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string)) ))
+                (( jm_setMaxRed_1__hI__xint(jm_getColorRangeInterface_0(this), jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_string)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -138,7 +138,7 @@ ColorAtActionScriptCondition__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setMinGreen_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string)) ))
+                (( jm_setMinGreen_1__hI__xint(jm_getColorRangeInterface_0(this), jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_string)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -149,7 +149,7 @@ ColorAtActionScriptCondition__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setMaxGreen_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string)) ))
+                (( jm_setMaxGreen_1__hI__xint(jm_getColorRangeInterface_0(this), jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_string)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -160,7 +160,7 @@ ColorAtActionScriptCondition__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setMinBlue_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string)) ))
+                (( jm_setMinBlue_1__hI__xint(jm_getColorRangeInterface_0(this), jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_string)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -171,7 +171,7 @@ ColorAtActionScriptCondition__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setMaxBlue_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string)) ))
+                (( jm_setMaxBlue_1__hI__xint(jm_getColorRangeInterface_0(this), jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_string)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -307,7 +307,7 @@ ColorAtActionScriptCondition__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ColorAtActionScriptCondition__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ColorAtActionScriptCondition__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -323,7 +323,7 @@ ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_0(l_document, ColorAtActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this))) ))
+    (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, ColorAtActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -335,7 +335,7 @@ ColorAtActionScriptCondition__m_shouldProcess_1__pL() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0 l_capturedBufferedImageCacheable=0 l_bufferedImage=0 l_automaticCacheInterface=0 l_colorInteger=0 l_colorCacheable=0 l_color=0
     (( l_frame = p_frame ))
-    (( l_capturedBufferedImageCacheable = jm_get_1__hU((CapturedBufferedImagesCacheSingleton__s_getInstance_0()), Long__s_valueOf_1__hL(l_frame)) ))
+    (( l_capturedBufferedImageCacheable = jm_get_1__hO__xAny((CapturedBufferedImagesCacheSingleton__s_getInstance_0()), Long__s_valueOf_1__hL(l_frame)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -347,11 +347,11 @@ ColorAtActionScriptCondition__m_shouldProcess_1__pL() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_colorInteger = Integer__s_valueOf_1__hU(jm_getRGB_2__hII(l_bufferedImage, jgetf_x(jm_getPoint_0(this)), jgetf_y(jm_getPoint_0(this)))) ))
+    (( l_colorInteger = Integer__s_valueOf_1__hI(jm_getRGB_2__hII(l_bufferedImage, jgetf_x(jm_getPoint_0(this)), jgetf_y(jm_getPoint_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_colorCacheable = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger) ))
+    (( l_colorCacheable = jm_get_1__hO__xAny(l_automaticCacheInterface, l_colorInteger) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -360,7 +360,7 @@ ColorAtActionScriptCondition__m_shouldProcess_1__pL() {
         (( 0 )); return
     fi
     if (( (jt(jm_isInRange_1__hO__xColor(ColorAtActionScriptCondition__uget_colorRangeInterface(this), l_color)) && (jexc == 0)) )); then
-        (( BasicProfileActionScriptCondition__m_shouldProcess_1__hL(this, l_frame) )); return
+        (( BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong(this, Long__s_valueOf_1__hL(l_frame)) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -371,11 +371,11 @@ functions -M ColorAtActionScriptCondition__m_shouldProcess_1__pL 2 2
 ColorAtActionScriptCondition__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_message=0
-    (( l_message = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_1802dc063b25bb02))), jm_toString_0(jm_getPoint_0(this))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0())), jm_toString_0(jm_getColorRangeInterface_0(this)))) ))
+    (( l_message = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_1802dc063b25bb02))), jm_toString_0(jm_getPoint_0(this))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0())), jm_toString_0(jm_getColorRangeInterface_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ColorAtActionScriptCondition__uget_logUtil(this), l_message, this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ColorAtActionScriptCondition__uget_logUtil(this), l_message, this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

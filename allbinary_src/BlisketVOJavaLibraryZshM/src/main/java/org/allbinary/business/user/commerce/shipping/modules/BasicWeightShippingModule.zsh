@@ -76,15 +76,15 @@ BasicWeightShippingModule__m_getCost_1__pO__xOrderInterface() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_money, jm_getTotalWeight_0(l_basket)) ))
+    (( jm_add_1__hS__xString(l_money, jm_getTotalWeight_0(l_basket)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_multiply_1__hI(l_money, 1) ))
+    (( jm_multiply_1__hI__xint(l_money, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_money, jr_str(jr_lit(jls_b676888a2b8329cd))) ))
+    (( jm_add_1__hS__xString(l_money, jr_str(jr_lit(jls_b676888a2b8329cd))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

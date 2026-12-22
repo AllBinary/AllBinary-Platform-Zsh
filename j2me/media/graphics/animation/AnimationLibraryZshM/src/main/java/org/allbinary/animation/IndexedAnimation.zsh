@@ -76,7 +76,7 @@ IndexedAnimation__m_reset_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrame_1__hI(this, 0) ))
+    (( jm_setFrame_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -145,15 +145,15 @@ IndexedAnimation__m_setState_1__pO__xIndexedAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_indexedAnimation=${2/#$jMIN/$jMINX}
     local -i l_indexedAnimation=0
     (( l_indexedAnimation = p_indexedAnimation ))
-    (( jm_setFrame_1__hI(this, jm_getFrame_0(l_indexedAnimation)) ))
+    (( jm_setFrame_1__hI__xint(this, jm_getFrame_0(l_indexedAnimation)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDx_1__hI(this, jm_getDx_0(l_indexedAnimation)) ))
+    (( jm_setDx_1__hI__xint(this, jm_getDx_0(l_indexedAnimation)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDy_1__hI(this, jm_getDy_0(l_indexedAnimation)) ))
+    (( jm_setDy_1__hI__xint(this, jm_getDy_0(l_indexedAnimation)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

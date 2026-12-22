@@ -84,7 +84,7 @@ ScrollOverAtHalfAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         (( 0 )); return
     fi
     if (( (jt(jb((l_x > ji((jm_getLastWidth_0(l_displayInfo) - l_halfWidth))))) && (jexc == 0)) )); then
-        (( jm_setPosition_3__hIII(l_ownerLayerInterface, ji((l_halfWidth + 1)), l_y, jm_getZP_0(l_ownerLayerInterface)) ))
+        (( jm_setPosition_3__hIII__xint_int_int(l_ownerLayerInterface, ji((l_halfWidth + 1)), l_y, jm_getZP_0(l_ownerLayerInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -92,7 +92,7 @@ ScrollOverAtHalfAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         (( 0 )); return
     fi
     if (( (jt(jb((l_y > ji((jm_getLastHeight_0(l_displayInfo) - l_halfHeight))))) && (jexc == 0)) )); then
-        (( jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, ji((l_halfHeight + 1)), jm_getZP_0(l_ownerLayerInterface)) ))
+        (( jm_setPosition_3__hIII__xint_int_int(l_ownerLayerInterface, l_x, ji((l_halfHeight + 1)), jm_getZP_0(l_ownerLayerInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -100,13 +100,13 @@ ScrollOverAtHalfAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         (( 0 )); return
     fi
     if (( jt(jb((l_x < ji((0 - l_halfWidth))))) )); then
-        (( jm_setPosition_3__hIII(l_ownerLayerInterface, ji((jm_getLastWidth_0(l_displayInfo) - l_halfWidth)), l_y, jm_getZP_0(l_ownerLayerInterface)) ))
+        (( jm_setPosition_3__hIII__xint_int_int(l_ownerLayerInterface, ji((jm_getLastWidth_0(l_displayInfo) - l_halfWidth)), l_y, jm_getZP_0(l_ownerLayerInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     if (( jt(jb((l_y < ji((0 - l_halfHeight))))) )); then
-        (( jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, ji((jm_getLastHeight_0(l_displayInfo) - l_halfHeight)), jm_getZP_0(l_ownerLayerInterface)) ))
+        (( jm_setPosition_3__hIII__xint_int_int(l_ownerLayerInterface, l_x, ji((jm_getLastHeight_0(l_displayInfo) - l_halfHeight)), jm_getZP_0(l_ownerLayerInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

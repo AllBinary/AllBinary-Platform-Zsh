@@ -60,11 +60,11 @@ HudCapital__m_removeMoney_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX}
     local -i l_points=0
     (( l_points = p_points ))
-    (( Capital__m_removeMoney_1__hI(this, l_points) ))
+    (( Capital__m_removeMoney_1__hI__xint(this, l_points) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_reduce_1__hI(HudCapital__uget_capitalGraphic(this), l_points) ))
+    (( jm_reduce_1__hI__xint(HudCapital__uget_capitalGraphic(this), l_points) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -81,11 +81,11 @@ HudCapital__m_addMoney_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX}
     local -i l_points=0
     (( l_points = p_points ))
-    (( Capital__m_addMoney_1__hI(this, l_points) ))
+    (( Capital__m_addMoney_1__hI__xint(this, l_points) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hI(HudCapital__uget_capitalGraphic(this), l_points) ))
+    (( jm_add_1__hI__xint(HudCapital__uget_capitalGraphic(this), l_points) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

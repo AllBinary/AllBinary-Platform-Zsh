@@ -58,7 +58,7 @@ ImageTypes__new_0() {
 functions -M ImageTypes__new_0 0 0
 ImageTypes__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N69802=0 l_childNode=0 l_nextImageTypeString=0
+    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N69811=0 l_childNode=0 l_nextImageTypeString=0
     (( l_node = p_node ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -70,12 +70,12 @@ ImageTypes__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69802 = 1 ))
+    (( jfirst_N69811 = 1 ))
     while true; do
-        if (( (!jfirst_N69802) )); then
+        if (( (!jfirst_N69811) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69802 = 0 ))
+        (( jfirst_N69811 = 0 ))
         if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
@@ -88,7 +88,7 @@ ImageTypes__init_1() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hU(jm_getVector_0(this), InputImageType__s_getInstance_1__hS(l_nextImageTypeString)) ))
+            (( jm_add_1__hO__xAny(jm_getVector_0(this), InputImageType__s_getInstance_1__hS__xString(l_nextImageTypeString)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -121,7 +121,7 @@ ImageTypes__new_1() {
 functions -M ImageTypes__new_1 1 1
 ImageTypes__s_valueOf_1__pA() {
     local -i p_anyType=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_imageTypes=0 l_index=0 jfirst_N70230=0 l_imageType=0
+    local -i l_anyType=0 l_imageTypes=0 l_index=0 jfirst_N70303=0 l_imageType=0
     (( ImageTypes__clinit() ))
     (( l_anyType = p_anyType ))
     (( l_imageTypes = ImageTypes__new_0() ))
@@ -129,20 +129,20 @@ ImageTypes__s_valueOf_1__pA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70230 = 1 ))
+    (( jfirst_N70303 = 1 ))
     while true; do
-        if (( (!jfirst_N70230) )); then
+        if (( (!jfirst_N70303) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70230 = 0 ))
+        (( jfirst_N70303 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_anyType))))) || (jexc != 0)) )); then
             break
         fi
-        (( l_imageType = InputImageType__s_getInstance_1__hS(jr_aget(l_anyType, l_index)) ))
+        (( l_imageType = InputImageType__s_getInstance_1__hS__xString(jr_aget(l_anyType, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xInputImageType(jm_getVector_0(l_imageTypes), l_imageType) ))
+        (( jm_add_1__hO__xAny(jm_getVector_0(l_imageTypes), l_imageType) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -162,7 +162,7 @@ ImageTypes__m_getVector_0() {
 functions -M ImageTypes__m_getVector_0 1 1
 ImageTypes__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_newNode=0 l_size=0 l_index=0 jfirst_N70667=0 l_imageType=0
+    local -i l_document=0 l_newNode=0 l_size=0 l_index=0 jfirst_N70800=0 l_imageType=0
     (( l_document = p_document ))
     (( l_newNode = jm_createElement_1__hS(l_document, ImageActionScriptOutputData__sget_TYPES()) ))
     if (( (jexc != 0) )); then
@@ -173,20 +173,20 @@ ImageTypes__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70667 = 1 ))
+    (( jfirst_N70800 = 1 ))
     while true; do
-        if (( (!jfirst_N70667) )); then
+        if (( (!jfirst_N70800) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70667 = 0 ))
+        (( jfirst_N70800 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_imageType = jm_get_1__hI(ImageTypes__uget_vector(this), l_index) ))
+        (( l_imageType = jm_get_1__hI__xint(ImageTypes__uget_vector(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType))) ))
+        (( jm_appendChild_1__hO__xNode(l_newNode, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -200,12 +200,12 @@ ImageTypes__m_toXmlNode_1__pO__xDocument() {
 functions -M ImageTypes__m_toXmlNode_1__pO__xDocument 2 2
 ImageTypes__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_size=0 l_index=0 jfirst_N71087=0 l_imageType=0
+    local -i l_stringBuffer=0 l_size=0 l_index=0 jfirst_N71284=0 l_imageType=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b512f3d5cad7ac9d))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_b512f3d5cad7ac9d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -214,25 +214,25 @@ ImageTypes__m_toString_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71087 = 1 ))
+    (( jfirst_N71284 = 1 ))
     while true; do
-        if (( (!jfirst_N71087) )); then
+        if (( (!jfirst_N71284) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71087 = 0 ))
+        (( jfirst_N71284 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_imageType = jm_get_1__hI(ImageTypes__uget_vector(this), l_index) ))
+        (( l_imageType = jm_get_1__hI__xint(ImageTypes__uget_vector(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_imageType)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(l_imageType)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_index < ji((l_size - 1))))) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7e5b7db3e0de85a2))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_7e5b7db3e0de85a2))) ))
             if (( (jexc != 0) )); then
                 break
             fi

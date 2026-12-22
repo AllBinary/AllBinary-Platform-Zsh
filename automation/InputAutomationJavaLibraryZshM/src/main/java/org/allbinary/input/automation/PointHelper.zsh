@@ -18,8 +18,7 @@
 typeset -gi PointHelper__sinit=0
 typeset -gi PointHelper__sv_two=0
 PointHelper__sget_two() {
-    (( PointHelper__clinit() ))
-    (( PointHelper__sv_two )); return
+    (( jd(2.0) )); return
 }
 functions -M PointHelper__sget_two 0 0
 PointHelper__sset_two() {
@@ -70,15 +69,15 @@ PointHelper__s_getCenterPoint_1__pO() {
     local -i l_rectangle=0 l_x=0 l_y=0
     (( PointHelper__clinit() ))
     (( l_rectangle = p_rectangle ))
-    (( l_x = jd((jf(jl2d(jm_getX_0(l_rectangle))) + jf(jd((jf(jl2d(jm_getWidth_0(l_rectangle))) / jf(PointHelper__sget_two())))))) ))
+    (( l_x = jd((jf(jm_getX_0(l_rectangle)) + jf(jd((jf(jm_getWidth_0(l_rectangle)) / jf(PointHelper__sget_two())))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_y = jd((jf(jl2d(jm_getY_0(l_rectangle))) + jf(jd((jf(jl2d(jm_getHeight_0(l_rectangle))) / jf(PointHelper__sget_two())))))) ))
+    (( l_y = jd((jf(jm_getY_0(l_rectangle)) + jf(jd((jf(jm_getHeight_0(l_rectangle)) / jf(PointHelper__sget_two())))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PointFactory__s_getInstance_2__hII(jr_d2i(l_x), jr_d2i(l_y)) )); return
+    (( PointFactory__s_getInstance_2__hII__xint_int(jr_d2i(l_x), jr_d2i(l_y)) )); return
     (( 0 )); return
 }
 functions -M PointHelper__s_getCenterPoint_1__pO 1 1

@@ -78,8 +78,8 @@ ComparisonImageInputOutput__m_save_1__pO__xLong() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( jt(jb((l_frame > 0))) )); then
-        (( l_imageComparisonResultFrameCacheable = jm_get_1__hO__xLong((ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame) ))
+    if (( (jt(jb((jm_longValue_0(l_frame) > 0))) && (jexc == 0)) )); then
+        (( l_imageComparisonResultFrameCacheable = jm_get_1__hO__xAny((ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -88,18 +88,20 @@ ComparisonImageInputOutput__m_save_1__pO__xLong() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_save_2__hOU__xImageComparisonResult_0(this, l_imageComparisonResult, jm_getFrame_0(l_imageComparisonResultFrameCacheable)) ))
+            (( jm_save_2__hOO__xImageComparisonResult_Long(this, l_imageComparisonResult, jm_getFrame_0(l_imageComparisonResultFrameCacheable)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         else
-            (( jm_putF_3__hSOS__xString_0_String(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3dba5c0205876872)), jr_strOf(l_frame)), this, jgetf_SAVE(l_commonStrings)) ))
+            (( jm_putF_3__hSOS__xString_Any_String(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3dba5c0205876872)), jr_strOf(l_frame)), this, jgetf_SAVE(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
     else
-        (( jm_putF_3__hSOS__xString_0_String(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c0a45b52d6ae7733)), jr_strOf(l_frame)), this, jgetf_SAVE(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c0a45b52d6ae7733)), jr_strOf(l_frame)), this, jgetf_SAVE(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -120,15 +122,15 @@ ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH()) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(l_frame))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS__xString(jm_toString_0(l_frame))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, ComparisonImageInputOutput__sget_ROOT_NAME()) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, ComparisonImageInputOutput__sget_ROOT_NAME()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,15 +138,15 @@ ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer1, jm_toString_0(l_filePathStringBuffer)) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer1, jm_toString_0(l_filePathStringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer1, jr_str(jr_lit(jls_44302601f945a03b))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer1, jr_str(jr_lit(jls_44302601f945a03b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer1, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0()))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer1, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -156,15 +158,15 @@ ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer2, jm_toString_0(l_filePathStringBuffer)) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer2, jm_toString_0(l_filePathStringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer2, jr_str(jr_lit(jls_8af89a865228bf84))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer2, jr_str(jr_lit(jls_8af89a865228bf84))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer2, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0()))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer2, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -176,11 +178,11 @@ ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_287a6874b0c6a7d4)), l_filePath1), this, jgetf_SAVE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_287a6874b0c6a7d4)), l_filePath1), this, jgetf_SAVE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7186147dfa0ec89d)), l_filePath2), this, jgetf_SAVE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ComparisonImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7186147dfa0ec89d)), l_filePath2), this, jgetf_SAVE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -200,11 +202,11 @@ ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_saveWithImageIO_2__hSO__xString_0(l_imagePersistanceUtil, l_filePath1, jr_aget(l_bufferedImageArray, 0)) ))
+    (( jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, l_filePath1, jr_aget(l_bufferedImageArray, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_saveWithImageIO_2__hSO__xString_0(l_imagePersistanceUtil, l_filePath2, jr_aget(l_bufferedImageArray, 1)) ))
+    (( jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, l_filePath2, jr_aget(l_bufferedImageArray, 1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

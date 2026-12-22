@@ -61,7 +61,7 @@ LogConfigType__init_2() {
     (( LogConfigType__initFields(this) ))
     (( LogConfigType__uset_name(this, l_name) ))
     (( LogConfigType__uset_description(this, l_description) ))
-    (( jm_add_1__hO(LogConfigType__sget_availableLogConfigTypes(), this) ))
+    (( jm_add_1__hO__xAny(LogConfigType__sget_availableLogConfigTypes(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

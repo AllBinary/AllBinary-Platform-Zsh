@@ -37,7 +37,7 @@ TransformInfoTableTag__init_0() {
         (( 0 )); return
     fi
     (( TransformInfoTableTag__initFields(this) ))
-    (( jm_setTagHelperFactory_1__hO__xTransformInfoHelperFactory(this, TransformInfoHelperFactory__new_0()) ))
+    (( jm_setTagHelperFactory_1__hO__xTagHelperFactoryInterface(this, TransformInfoHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -117,7 +117,7 @@ LogUtil__m_putFS_3__pSSS() {
     (( l_specialMessage = p_specialMessage ))
     (( l_className = p_className ))
     (( l_functionName = p_functionName ))
-    (( FileLog__s_put_3__hSSS(l_specialMessage, l_className, l_functionName) ))
+    (( FileLog__s_put_3__hSSS__xString_String_String(l_specialMessage, l_className, l_functionName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

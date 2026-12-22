@@ -108,7 +108,7 @@ PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost() {
     local -i this=${1/#$jMIN/$jMINX} p_pathFindingNodeCost=${2/#$jMIN/$jMINX}
     local -i l_pathFindingNodeCost=0
     (( l_pathFindingNodeCost = p_pathFindingNodeCost ))
-    (( jm_compareTo_1__hU(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost)) )); return
+    (( jm_compareTo_1__hO__xPathFindingNodeCostInfo(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost)) )); return
     (( 0 )); return
 }
 functions -M PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost 2 2
@@ -119,33 +119,33 @@ PathFindingNodeCost__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_classNameOf(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_classNameOf(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getPathFindingNodeCostInfo_0(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jm_getPathFindingNodeCostInfo_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_bf45ed4a3343f8cb))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_bf45ed4a3343f8cb))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PathFindingNodeCost__uget_geographicMapCellPosition(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PathFindingNodeCost__uget_geographicMapCellPosition(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_pathFindingNode = PathFindingNodeCost__uget_parent(this) ))
     while (( jt(jb((l_pathFindingNode != 0))) )); do
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jgetf_geographicMapCellPosition(l_pathFindingNode))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jgetf_geographicMapCellPosition(l_pathFindingNode))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(PathFindingNodeCost__uget_commonSeps(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(PathFindingNodeCost__uget_commonSeps(this))) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -79,7 +79,7 @@ ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_contextConfigurationNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(l_contextConfigurationData), jm_getChildNodes_0(l_document)) ))
+    (( l_contextConfigurationNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_NAME(l_contextConfigurationData), jm_getChildNodes_0(l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,7 +91,7 @@ ContextConfigurationInterfaceFactory__m_getInstance_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_contextName=${2/#$jMIN/$jMINX}
     local -i l_contextName=0 l_abPath=0 l_contextConfigurationData=0 l_documentString=0 l_document=0
     (( l_contextName = p_contextName ))
-    (( l_abPath = ContextConfigurationPathUtil__s_getAbPath_1__hS(l_contextName) ))
+    (( l_abPath = ContextConfigurationPathUtil__s_getAbPath_1__hS__xString(l_contextName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -103,7 +103,7 @@ ContextConfigurationInterfaceFactory__m_getInstance_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_document = DomDocumentHelper__s_create_1__hS(l_documentString) ))
+    (( l_document = DomDocumentHelper__s_create_1__hS__xString(l_documentString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

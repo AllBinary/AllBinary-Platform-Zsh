@@ -116,7 +116,7 @@ functions -M RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 RTSLayerHudPaintable__m_updateSelectionInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_partInterface=0
-    (( jm_setName_1__hS(this, jm_getName_0(jm_getRtsLayer_0(this))) ))
+    (( jm_setName_1__hS__xString(this, jm_getName_0(jm_getRtsLayer_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -134,7 +134,7 @@ RTSLayerHudPaintable__m_updateSelectionInfo_0() {
 functions -M RTSLayerHudPaintable__m_updateSelectionInfo_0 1 1
 RTSLayerHudPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_size=0 l_index=0 jfirst_N77879=0
+    local -i l_graphics=0 l_size=0 l_index=0 jfirst_N78057=0
     (( l_graphics = p_graphics ))
     (( SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
@@ -145,16 +145,16 @@ RTSLayerHudPaintable__m_paint_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N77879 = 1 ))
+    (( jfirst_N78057 = 1 ))
     while true; do
-        if (( (!jfirst_N77879) )); then
+        if (( (!jfirst_N78057) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77879 = 0 ))
+        (( jfirst_N78057 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_drawString_4__hSIII(l_graphics, jr_aget(RTSLayerHudPaintable__uget_weaponProperties(this), l_index), RTSLayerHudPaintable__uget_textX(this), ji((RTSLayerHudPaintable__uget_y(this) + (ji(((ji((l_index + 1))) * RTSLayerHudPaintable__uget_fontHeight(this)))))), 0) ))
+        (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jr_aget(RTSLayerHudPaintable__uget_weaponProperties(this), l_index), RTSLayerHudPaintable__uget_textX(this), ji((RTSLayerHudPaintable__uget_y(this) + (ji(((ji((l_index + 1))) * RTSLayerHudPaintable__uget_fontHeight(this)))))), 0) ))
         if (( (jexc != 0) )); then
             break
         fi

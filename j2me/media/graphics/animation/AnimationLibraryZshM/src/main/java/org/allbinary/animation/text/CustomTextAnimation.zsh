@@ -55,7 +55,7 @@ CustomTextAnimation__init_3() {
     fi
     (( CustomTextAnimation__initFields(this) ))
     (( CustomTextAnimation__uset_fontSize(this, l_fontSize) ))
-    (( CustomTextAnimation__uset_font(this, Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), l_fontSize)) ))
+    (( CustomTextAnimation__uset_font(this, Font__s_getFont_3__hIII__xint_int_int(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), l_fontSize)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFont_2__hOO__x0_Graphics(CustomTextAnimation__uget_fontDebugFactory(this), CustomTextAnimation__uget_font(this), l_graphics) ))
+    (( jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(this), CustomTextAnimation__uget_font(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,7 +115,7 @@ CustomTextAnimation__m_setScale_2__pDD() {
         fi
     fi
     (( CustomTextAnimation__uset_hasChanged(this, 1) ))
-    (( CustomTextAnimation__uset_font(this, Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), jr_d2i((jd2f(jd((jf(jd2f(jl2d(CustomTextAnimation__uget_fontSize(this)))) * jf(l_scaleX)))))))) ))
+    (( CustomTextAnimation__uset_font(this, Font__s_getFont_3__hIII__xint_int_int(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), jr_d2i((jd2f(jd((jf(jd2f(jl2d(CustomTextAnimation__uget_fontSize(this)))) * jf(l_scaleX)))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,7 +141,7 @@ CustomTextAnimation__m_setText_1__pS() {
     if (( jt(jb((CustomTextAnimation__uget_lastText(this) != l_text))) )); then
         (( CustomTextAnimation__uset_hasChanged(this, 1) ))
         (( CustomTextAnimation__uset_lastText(this, l_text) ))
-        (( TextAnimation__m_setText_1__hS(this, l_text) ))
+        (( TextAnimation__m_setText_1__hS__xString(this, l_text) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -158,7 +158,7 @@ functions -M CustomTextAnimation__m_getText_0 1 1
 CustomTextAnimation__m_getWidth_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(CustomTextAnimation__uget_hasChanged(this)) )); then
-        (( CustomTextAnimation__uset_textWidth(this, jm_stringWidth_1__hS(CustomTextAnimation__uget_font(this), jr_aget(CustomTextAnimation__uget_textArrayP(this), 0))) ))
+        (( CustomTextAnimation__uset_textWidth(this, jm_stringWidth_1__hS__xString(CustomTextAnimation__uget_font(this), jr_aget(CustomTextAnimation__uget_textArrayP(this), 0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -98,8 +98,7 @@
 typeset -gi GL10__sinit=0
 typeset -gi GL10__sv_GL_ADD=0
 GL10__sget_GL_ADD() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ADD )); return
+    (( 260 )); return
 }
 functions -M GL10__sget_GL_ADD 0 0
 GL10__sset_GL_ADD() {
@@ -111,8 +110,7 @@ GL10__sset_GL_ADD() {
 functions -M GL10__sset_GL_ADD 1 1
 typeset -gi GL10__sv_GL_ALIASED_LINE_WIDTH_RANGE=0
 GL10__sget_GL_ALIASED_LINE_WIDTH_RANGE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ALIASED_LINE_WIDTH_RANGE )); return
+    (( 33902 )); return
 }
 functions -M GL10__sget_GL_ALIASED_LINE_WIDTH_RANGE 0 0
 GL10__sset_GL_ALIASED_LINE_WIDTH_RANGE() {
@@ -124,8 +122,7 @@ GL10__sset_GL_ALIASED_LINE_WIDTH_RANGE() {
 functions -M GL10__sset_GL_ALIASED_LINE_WIDTH_RANGE 1 1
 typeset -gi GL10__sv_GL_ALIASED_POINT_SIZE_RANGE=0
 GL10__sget_GL_ALIASED_POINT_SIZE_RANGE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ALIASED_POINT_SIZE_RANGE )); return
+    (( 33901 )); return
 }
 functions -M GL10__sget_GL_ALIASED_POINT_SIZE_RANGE 0 0
 GL10__sset_GL_ALIASED_POINT_SIZE_RANGE() {
@@ -137,8 +134,7 @@ GL10__sset_GL_ALIASED_POINT_SIZE_RANGE() {
 functions -M GL10__sset_GL_ALIASED_POINT_SIZE_RANGE 1 1
 typeset -gi GL10__sv_GL_ALPHA=0
 GL10__sget_GL_ALPHA() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ALPHA )); return
+    (( 6406 )); return
 }
 functions -M GL10__sget_GL_ALPHA 0 0
 GL10__sset_GL_ALPHA() {
@@ -150,8 +146,7 @@ GL10__sset_GL_ALPHA() {
 functions -M GL10__sset_GL_ALPHA 1 1
 typeset -gi GL10__sv_GL_ALPHA_BITS=0
 GL10__sget_GL_ALPHA_BITS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ALPHA_BITS )); return
+    (( 3413 )); return
 }
 functions -M GL10__sget_GL_ALPHA_BITS 0 0
 GL10__sset_GL_ALPHA_BITS() {
@@ -163,8 +158,7 @@ GL10__sset_GL_ALPHA_BITS() {
 functions -M GL10__sset_GL_ALPHA_BITS 1 1
 typeset -gi GL10__sv_GL_ALPHA_TEST=0
 GL10__sget_GL_ALPHA_TEST() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ALPHA_TEST )); return
+    (( 3008 )); return
 }
 functions -M GL10__sget_GL_ALPHA_TEST 0 0
 GL10__sset_GL_ALPHA_TEST() {
@@ -176,8 +170,7 @@ GL10__sset_GL_ALPHA_TEST() {
 functions -M GL10__sset_GL_ALPHA_TEST 1 1
 typeset -gi GL10__sv_GL_ALWAYS=0
 GL10__sget_GL_ALWAYS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ALWAYS )); return
+    (( 519 )); return
 }
 functions -M GL10__sget_GL_ALWAYS 0 0
 GL10__sset_GL_ALWAYS() {
@@ -189,8 +182,7 @@ GL10__sset_GL_ALWAYS() {
 functions -M GL10__sset_GL_ALWAYS 1 1
 typeset -gi GL10__sv_GL_AMBIENT=0
 GL10__sget_GL_AMBIENT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_AMBIENT )); return
+    (( 4608 )); return
 }
 functions -M GL10__sget_GL_AMBIENT 0 0
 GL10__sset_GL_AMBIENT() {
@@ -202,8 +194,7 @@ GL10__sset_GL_AMBIENT() {
 functions -M GL10__sset_GL_AMBIENT 1 1
 typeset -gi GL10__sv_GL_AMBIENT_AND_DIFFUSE=0
 GL10__sget_GL_AMBIENT_AND_DIFFUSE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_AMBIENT_AND_DIFFUSE )); return
+    (( 5634 )); return
 }
 functions -M GL10__sget_GL_AMBIENT_AND_DIFFUSE 0 0
 GL10__sset_GL_AMBIENT_AND_DIFFUSE() {
@@ -215,8 +206,7 @@ GL10__sset_GL_AMBIENT_AND_DIFFUSE() {
 functions -M GL10__sset_GL_AMBIENT_AND_DIFFUSE 1 1
 typeset -gi GL10__sv_GL_AND=0
 GL10__sget_GL_AND() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_AND )); return
+    (( 5377 )); return
 }
 functions -M GL10__sget_GL_AND 0 0
 GL10__sset_GL_AND() {
@@ -228,8 +218,7 @@ GL10__sset_GL_AND() {
 functions -M GL10__sset_GL_AND 1 1
 typeset -gi GL10__sv_GL_AND_INVERTED=0
 GL10__sget_GL_AND_INVERTED() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_AND_INVERTED )); return
+    (( 5380 )); return
 }
 functions -M GL10__sget_GL_AND_INVERTED 0 0
 GL10__sset_GL_AND_INVERTED() {
@@ -241,8 +230,7 @@ GL10__sset_GL_AND_INVERTED() {
 functions -M GL10__sset_GL_AND_INVERTED 1 1
 typeset -gi GL10__sv_GL_AND_REVERSE=0
 GL10__sget_GL_AND_REVERSE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_AND_REVERSE )); return
+    (( 5378 )); return
 }
 functions -M GL10__sget_GL_AND_REVERSE 0 0
 GL10__sset_GL_AND_REVERSE() {
@@ -254,8 +242,7 @@ GL10__sset_GL_AND_REVERSE() {
 functions -M GL10__sset_GL_AND_REVERSE 1 1
 typeset -gi GL10__sv_GL_BACK=0
 GL10__sget_GL_BACK() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_BACK )); return
+    (( 1029 )); return
 }
 functions -M GL10__sget_GL_BACK 0 0
 GL10__sset_GL_BACK() {
@@ -267,8 +254,7 @@ GL10__sset_GL_BACK() {
 functions -M GL10__sset_GL_BACK 1 1
 typeset -gi GL10__sv_GL_BLEND=0
 GL10__sget_GL_BLEND() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_BLEND )); return
+    (( 3042 )); return
 }
 functions -M GL10__sget_GL_BLEND 0 0
 GL10__sset_GL_BLEND() {
@@ -280,8 +266,7 @@ GL10__sset_GL_BLEND() {
 functions -M GL10__sset_GL_BLEND 1 1
 typeset -gi GL10__sv_GL_BLUE_BITS=0
 GL10__sget_GL_BLUE_BITS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_BLUE_BITS )); return
+    (( 3412 )); return
 }
 functions -M GL10__sget_GL_BLUE_BITS 0 0
 GL10__sset_GL_BLUE_BITS() {
@@ -293,8 +278,7 @@ GL10__sset_GL_BLUE_BITS() {
 functions -M GL10__sset_GL_BLUE_BITS 1 1
 typeset -gi GL10__sv_GL_BYTE=0
 GL10__sget_GL_BYTE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_BYTE )); return
+    (( 5120 )); return
 }
 functions -M GL10__sget_GL_BYTE 0 0
 GL10__sset_GL_BYTE() {
@@ -306,8 +290,7 @@ GL10__sset_GL_BYTE() {
 functions -M GL10__sset_GL_BYTE 1 1
 typeset -gi GL10__sv_GL_CCW=0
 GL10__sget_GL_CCW() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_CCW )); return
+    (( 2305 )); return
 }
 functions -M GL10__sget_GL_CCW 0 0
 GL10__sset_GL_CCW() {
@@ -319,8 +302,7 @@ GL10__sset_GL_CCW() {
 functions -M GL10__sset_GL_CCW 1 1
 typeset -gi GL10__sv_GL_CLAMP_TO_EDGE=0
 GL10__sget_GL_CLAMP_TO_EDGE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_CLAMP_TO_EDGE )); return
+    (( 33071 )); return
 }
 functions -M GL10__sget_GL_CLAMP_TO_EDGE 0 0
 GL10__sset_GL_CLAMP_TO_EDGE() {
@@ -332,8 +314,7 @@ GL10__sset_GL_CLAMP_TO_EDGE() {
 functions -M GL10__sset_GL_CLAMP_TO_EDGE 1 1
 typeset -gi GL10__sv_GL_CLEAR=0
 GL10__sget_GL_CLEAR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_CLEAR )); return
+    (( 5376 )); return
 }
 functions -M GL10__sget_GL_CLEAR 0 0
 GL10__sset_GL_CLEAR() {
@@ -345,8 +326,7 @@ GL10__sset_GL_CLEAR() {
 functions -M GL10__sset_GL_CLEAR 1 1
 typeset -gi GL10__sv_GL_COLOR_ARRAY=0
 GL10__sget_GL_COLOR_ARRAY() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_COLOR_ARRAY )); return
+    (( 32886 )); return
 }
 functions -M GL10__sget_GL_COLOR_ARRAY 0 0
 GL10__sset_GL_COLOR_ARRAY() {
@@ -358,8 +338,7 @@ GL10__sset_GL_COLOR_ARRAY() {
 functions -M GL10__sset_GL_COLOR_ARRAY 1 1
 typeset -gi GL10__sv_GL_COLOR_BUFFER_BIT=0
 GL10__sget_GL_COLOR_BUFFER_BIT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_COLOR_BUFFER_BIT )); return
+    (( 16384 )); return
 }
 functions -M GL10__sget_GL_COLOR_BUFFER_BIT 0 0
 GL10__sset_GL_COLOR_BUFFER_BIT() {
@@ -371,8 +350,7 @@ GL10__sset_GL_COLOR_BUFFER_BIT() {
 functions -M GL10__sset_GL_COLOR_BUFFER_BIT 1 1
 typeset -gi GL10__sv_GL_COLOR_LOGIC_OP=0
 GL10__sget_GL_COLOR_LOGIC_OP() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_COLOR_LOGIC_OP )); return
+    (( 3058 )); return
 }
 functions -M GL10__sget_GL_COLOR_LOGIC_OP 0 0
 GL10__sset_GL_COLOR_LOGIC_OP() {
@@ -384,8 +362,7 @@ GL10__sset_GL_COLOR_LOGIC_OP() {
 functions -M GL10__sset_GL_COLOR_LOGIC_OP 1 1
 typeset -gi GL10__sv_GL_COLOR_MATERIAL=0
 GL10__sget_GL_COLOR_MATERIAL() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_COLOR_MATERIAL )); return
+    (( 2903 )); return
 }
 functions -M GL10__sget_GL_COLOR_MATERIAL 0 0
 GL10__sset_GL_COLOR_MATERIAL() {
@@ -397,8 +374,7 @@ GL10__sset_GL_COLOR_MATERIAL() {
 functions -M GL10__sset_GL_COLOR_MATERIAL 1 1
 typeset -gi GL10__sv_GL_COMPRESSED_TEXTURE_FORMATS=0
 GL10__sget_GL_COMPRESSED_TEXTURE_FORMATS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_COMPRESSED_TEXTURE_FORMATS )); return
+    (( 34467 )); return
 }
 functions -M GL10__sget_GL_COMPRESSED_TEXTURE_FORMATS 0 0
 GL10__sset_GL_COMPRESSED_TEXTURE_FORMATS() {
@@ -410,8 +386,7 @@ GL10__sset_GL_COMPRESSED_TEXTURE_FORMATS() {
 functions -M GL10__sset_GL_COMPRESSED_TEXTURE_FORMATS 1 1
 typeset -gi GL10__sv_GL_CONSTANT_ATTENUATION=0
 GL10__sget_GL_CONSTANT_ATTENUATION() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_CONSTANT_ATTENUATION )); return
+    (( 4615 )); return
 }
 functions -M GL10__sget_GL_CONSTANT_ATTENUATION 0 0
 GL10__sset_GL_CONSTANT_ATTENUATION() {
@@ -423,8 +398,7 @@ GL10__sset_GL_CONSTANT_ATTENUATION() {
 functions -M GL10__sset_GL_CONSTANT_ATTENUATION 1 1
 typeset -gi GL10__sv_GL_COPY=0
 GL10__sget_GL_COPY() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_COPY )); return
+    (( 5379 )); return
 }
 functions -M GL10__sget_GL_COPY 0 0
 GL10__sset_GL_COPY() {
@@ -436,8 +410,7 @@ GL10__sset_GL_COPY() {
 functions -M GL10__sset_GL_COPY 1 1
 typeset -gi GL10__sv_GL_COPY_INVERTED=0
 GL10__sget_GL_COPY_INVERTED() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_COPY_INVERTED )); return
+    (( 5388 )); return
 }
 functions -M GL10__sget_GL_COPY_INVERTED 0 0
 GL10__sset_GL_COPY_INVERTED() {
@@ -449,8 +422,7 @@ GL10__sset_GL_COPY_INVERTED() {
 functions -M GL10__sset_GL_COPY_INVERTED 1 1
 typeset -gi GL10__sv_GL_CULL_FACE=0
 GL10__sget_GL_CULL_FACE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_CULL_FACE )); return
+    (( 2884 )); return
 }
 functions -M GL10__sget_GL_CULL_FACE 0 0
 GL10__sset_GL_CULL_FACE() {
@@ -462,8 +434,7 @@ GL10__sset_GL_CULL_FACE() {
 functions -M GL10__sset_GL_CULL_FACE 1 1
 typeset -gi GL10__sv_GL_CW=0
 GL10__sget_GL_CW() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_CW )); return
+    (( 2304 )); return
 }
 functions -M GL10__sget_GL_CW 0 0
 GL10__sset_GL_CW() {
@@ -475,8 +446,7 @@ GL10__sset_GL_CW() {
 functions -M GL10__sset_GL_CW 1 1
 typeset -gi GL10__sv_GL_DECAL=0
 GL10__sget_GL_DECAL() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_DECAL )); return
+    (( 8449 )); return
 }
 functions -M GL10__sget_GL_DECAL 0 0
 GL10__sset_GL_DECAL() {
@@ -488,8 +458,7 @@ GL10__sset_GL_DECAL() {
 functions -M GL10__sset_GL_DECAL 1 1
 typeset -gi GL10__sv_GL_DECR=0
 GL10__sget_GL_DECR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_DECR )); return
+    (( 7683 )); return
 }
 functions -M GL10__sget_GL_DECR 0 0
 GL10__sset_GL_DECR() {
@@ -501,8 +470,7 @@ GL10__sset_GL_DECR() {
 functions -M GL10__sset_GL_DECR 1 1
 typeset -gi GL10__sv_GL_DEPTH_BITS=0
 GL10__sget_GL_DEPTH_BITS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_DEPTH_BITS )); return
+    (( 3414 )); return
 }
 functions -M GL10__sget_GL_DEPTH_BITS 0 0
 GL10__sset_GL_DEPTH_BITS() {
@@ -514,8 +482,7 @@ GL10__sset_GL_DEPTH_BITS() {
 functions -M GL10__sset_GL_DEPTH_BITS 1 1
 typeset -gi GL10__sv_GL_DEPTH_BUFFER_BIT=0
 GL10__sget_GL_DEPTH_BUFFER_BIT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_DEPTH_BUFFER_BIT )); return
+    (( 256 )); return
 }
 functions -M GL10__sget_GL_DEPTH_BUFFER_BIT 0 0
 GL10__sset_GL_DEPTH_BUFFER_BIT() {
@@ -527,8 +494,7 @@ GL10__sset_GL_DEPTH_BUFFER_BIT() {
 functions -M GL10__sset_GL_DEPTH_BUFFER_BIT 1 1
 typeset -gi GL10__sv_GL_DEPTH_TEST=0
 GL10__sget_GL_DEPTH_TEST() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_DEPTH_TEST )); return
+    (( 2929 )); return
 }
 functions -M GL10__sget_GL_DEPTH_TEST 0 0
 GL10__sset_GL_DEPTH_TEST() {
@@ -540,8 +506,7 @@ GL10__sset_GL_DEPTH_TEST() {
 functions -M GL10__sset_GL_DEPTH_TEST 1 1
 typeset -gi GL10__sv_GL_DIFFUSE=0
 GL10__sget_GL_DIFFUSE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_DIFFUSE )); return
+    (( 4609 )); return
 }
 functions -M GL10__sget_GL_DIFFUSE 0 0
 GL10__sset_GL_DIFFUSE() {
@@ -553,8 +518,7 @@ GL10__sset_GL_DIFFUSE() {
 functions -M GL10__sset_GL_DIFFUSE 1 1
 typeset -gi GL10__sv_GL_DITHER=0
 GL10__sget_GL_DITHER() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_DITHER )); return
+    (( 3024 )); return
 }
 functions -M GL10__sget_GL_DITHER 0 0
 GL10__sset_GL_DITHER() {
@@ -566,8 +530,7 @@ GL10__sset_GL_DITHER() {
 functions -M GL10__sset_GL_DITHER 1 1
 typeset -gi GL10__sv_GL_DONT_CARE=0
 GL10__sget_GL_DONT_CARE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_DONT_CARE )); return
+    (( 4352 )); return
 }
 functions -M GL10__sget_GL_DONT_CARE 0 0
 GL10__sset_GL_DONT_CARE() {
@@ -579,8 +542,7 @@ GL10__sset_GL_DONT_CARE() {
 functions -M GL10__sset_GL_DONT_CARE 1 1
 typeset -gi GL10__sv_GL_DST_ALPHA=0
 GL10__sget_GL_DST_ALPHA() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_DST_ALPHA )); return
+    (( 772 )); return
 }
 functions -M GL10__sget_GL_DST_ALPHA 0 0
 GL10__sset_GL_DST_ALPHA() {
@@ -592,8 +554,7 @@ GL10__sset_GL_DST_ALPHA() {
 functions -M GL10__sset_GL_DST_ALPHA 1 1
 typeset -gi GL10__sv_GL_DST_COLOR=0
 GL10__sget_GL_DST_COLOR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_DST_COLOR )); return
+    (( 774 )); return
 }
 functions -M GL10__sget_GL_DST_COLOR 0 0
 GL10__sset_GL_DST_COLOR() {
@@ -605,8 +566,7 @@ GL10__sset_GL_DST_COLOR() {
 functions -M GL10__sset_GL_DST_COLOR 1 1
 typeset -gi GL10__sv_GL_EMISSION=0
 GL10__sget_GL_EMISSION() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_EMISSION )); return
+    (( 5632 )); return
 }
 functions -M GL10__sget_GL_EMISSION 0 0
 GL10__sset_GL_EMISSION() {
@@ -618,8 +578,7 @@ GL10__sset_GL_EMISSION() {
 functions -M GL10__sset_GL_EMISSION 1 1
 typeset -gi GL10__sv_GL_EQUAL=0
 GL10__sget_GL_EQUAL() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_EQUAL )); return
+    (( 514 )); return
 }
 functions -M GL10__sget_GL_EQUAL 0 0
 GL10__sset_GL_EQUAL() {
@@ -631,8 +590,7 @@ GL10__sset_GL_EQUAL() {
 functions -M GL10__sset_GL_EQUAL 1 1
 typeset -gi GL10__sv_GL_EQUIV=0
 GL10__sget_GL_EQUIV() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_EQUIV )); return
+    (( 5385 )); return
 }
 functions -M GL10__sget_GL_EQUIV 0 0
 GL10__sset_GL_EQUIV() {
@@ -644,8 +602,7 @@ GL10__sset_GL_EQUIV() {
 functions -M GL10__sset_GL_EQUIV 1 1
 typeset -gi GL10__sv_GL_EXP=0
 GL10__sget_GL_EXP() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_EXP )); return
+    (( 2048 )); return
 }
 functions -M GL10__sget_GL_EXP 0 0
 GL10__sset_GL_EXP() {
@@ -657,8 +614,7 @@ GL10__sset_GL_EXP() {
 functions -M GL10__sset_GL_EXP 1 1
 typeset -gi GL10__sv_GL_EXP2=0
 GL10__sget_GL_EXP2() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_EXP2 )); return
+    (( 2049 )); return
 }
 functions -M GL10__sget_GL_EXP2 0 0
 GL10__sset_GL_EXP2() {
@@ -670,8 +626,7 @@ GL10__sset_GL_EXP2() {
 functions -M GL10__sset_GL_EXP2 1 1
 typeset -gi GL10__sv_GL_EXTENSIONS=0
 GL10__sget_GL_EXTENSIONS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_EXTENSIONS )); return
+    (( 7939 )); return
 }
 functions -M GL10__sget_GL_EXTENSIONS 0 0
 GL10__sset_GL_EXTENSIONS() {
@@ -683,8 +638,7 @@ GL10__sset_GL_EXTENSIONS() {
 functions -M GL10__sset_GL_EXTENSIONS 1 1
 typeset -gi GL10__sv_GL_FALSE=0
 GL10__sget_GL_FALSE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FALSE )); return
+    (( 0 )); return
 }
 functions -M GL10__sget_GL_FALSE 0 0
 GL10__sset_GL_FALSE() {
@@ -696,8 +650,7 @@ GL10__sset_GL_FALSE() {
 functions -M GL10__sset_GL_FALSE 1 1
 typeset -gi GL10__sv_GL_FASTEST=0
 GL10__sget_GL_FASTEST() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FASTEST )); return
+    (( 4353 )); return
 }
 functions -M GL10__sget_GL_FASTEST 0 0
 GL10__sset_GL_FASTEST() {
@@ -709,8 +662,7 @@ GL10__sset_GL_FASTEST() {
 functions -M GL10__sset_GL_FASTEST 1 1
 typeset -gi GL10__sv_GL_FIXED=0
 GL10__sget_GL_FIXED() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FIXED )); return
+    (( 5132 )); return
 }
 functions -M GL10__sget_GL_FIXED 0 0
 GL10__sset_GL_FIXED() {
@@ -722,8 +674,7 @@ GL10__sset_GL_FIXED() {
 functions -M GL10__sset_GL_FIXED 1 1
 typeset -gi GL10__sv_GL_FLAT=0
 GL10__sget_GL_FLAT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FLAT )); return
+    (( 7424 )); return
 }
 functions -M GL10__sget_GL_FLAT 0 0
 GL10__sset_GL_FLAT() {
@@ -735,8 +686,7 @@ GL10__sset_GL_FLAT() {
 functions -M GL10__sset_GL_FLAT 1 1
 typeset -gi GL10__sv_GL_FLOAT=0
 GL10__sget_GL_FLOAT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FLOAT )); return
+    (( 5126 )); return
 }
 functions -M GL10__sget_GL_FLOAT 0 0
 GL10__sset_GL_FLOAT() {
@@ -748,8 +698,7 @@ GL10__sset_GL_FLOAT() {
 functions -M GL10__sset_GL_FLOAT 1 1
 typeset -gi GL10__sv_GL_FOG=0
 GL10__sget_GL_FOG() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FOG )); return
+    (( 2912 )); return
 }
 functions -M GL10__sget_GL_FOG 0 0
 GL10__sset_GL_FOG() {
@@ -761,8 +710,7 @@ GL10__sset_GL_FOG() {
 functions -M GL10__sset_GL_FOG 1 1
 typeset -gi GL10__sv_GL_FOG_COLOR=0
 GL10__sget_GL_FOG_COLOR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FOG_COLOR )); return
+    (( 2918 )); return
 }
 functions -M GL10__sget_GL_FOG_COLOR 0 0
 GL10__sset_GL_FOG_COLOR() {
@@ -774,8 +722,7 @@ GL10__sset_GL_FOG_COLOR() {
 functions -M GL10__sset_GL_FOG_COLOR 1 1
 typeset -gi GL10__sv_GL_FOG_DENSITY=0
 GL10__sget_GL_FOG_DENSITY() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FOG_DENSITY )); return
+    (( 2914 )); return
 }
 functions -M GL10__sget_GL_FOG_DENSITY 0 0
 GL10__sset_GL_FOG_DENSITY() {
@@ -787,8 +734,7 @@ GL10__sset_GL_FOG_DENSITY() {
 functions -M GL10__sset_GL_FOG_DENSITY 1 1
 typeset -gi GL10__sv_GL_FOG_END=0
 GL10__sget_GL_FOG_END() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FOG_END )); return
+    (( 2916 )); return
 }
 functions -M GL10__sget_GL_FOG_END 0 0
 GL10__sset_GL_FOG_END() {
@@ -800,8 +746,7 @@ GL10__sset_GL_FOG_END() {
 functions -M GL10__sset_GL_FOG_END 1 1
 typeset -gi GL10__sv_GL_FOG_HINT=0
 GL10__sget_GL_FOG_HINT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FOG_HINT )); return
+    (( 3156 )); return
 }
 functions -M GL10__sget_GL_FOG_HINT 0 0
 GL10__sset_GL_FOG_HINT() {
@@ -813,8 +758,7 @@ GL10__sset_GL_FOG_HINT() {
 functions -M GL10__sset_GL_FOG_HINT 1 1
 typeset -gi GL10__sv_GL_FOG_MODE=0
 GL10__sget_GL_FOG_MODE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FOG_MODE )); return
+    (( 2917 )); return
 }
 functions -M GL10__sget_GL_FOG_MODE 0 0
 GL10__sset_GL_FOG_MODE() {
@@ -826,8 +770,7 @@ GL10__sset_GL_FOG_MODE() {
 functions -M GL10__sset_GL_FOG_MODE 1 1
 typeset -gi GL10__sv_GL_FOG_START=0
 GL10__sget_GL_FOG_START() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FOG_START )); return
+    (( 2915 )); return
 }
 functions -M GL10__sget_GL_FOG_START 0 0
 GL10__sset_GL_FOG_START() {
@@ -839,8 +782,7 @@ GL10__sset_GL_FOG_START() {
 functions -M GL10__sset_GL_FOG_START 1 1
 typeset -gi GL10__sv_GL_FRONT=0
 GL10__sget_GL_FRONT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FRONT )); return
+    (( 1028 )); return
 }
 functions -M GL10__sget_GL_FRONT 0 0
 GL10__sset_GL_FRONT() {
@@ -852,8 +794,7 @@ GL10__sset_GL_FRONT() {
 functions -M GL10__sset_GL_FRONT 1 1
 typeset -gi GL10__sv_GL_FRONT_AND_BACK=0
 GL10__sget_GL_FRONT_AND_BACK() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_FRONT_AND_BACK )); return
+    (( 1032 )); return
 }
 functions -M GL10__sget_GL_FRONT_AND_BACK 0 0
 GL10__sset_GL_FRONT_AND_BACK() {
@@ -865,8 +806,7 @@ GL10__sset_GL_FRONT_AND_BACK() {
 functions -M GL10__sset_GL_FRONT_AND_BACK 1 1
 typeset -gi GL10__sv_GL_GEQUAL=0
 GL10__sget_GL_GEQUAL() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_GEQUAL )); return
+    (( 518 )); return
 }
 functions -M GL10__sget_GL_GEQUAL 0 0
 GL10__sset_GL_GEQUAL() {
@@ -878,8 +818,7 @@ GL10__sset_GL_GEQUAL() {
 functions -M GL10__sset_GL_GEQUAL 1 1
 typeset -gi GL10__sv_GL_GREATER=0
 GL10__sget_GL_GREATER() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_GREATER )); return
+    (( 516 )); return
 }
 functions -M GL10__sget_GL_GREATER 0 0
 GL10__sset_GL_GREATER() {
@@ -891,8 +830,7 @@ GL10__sset_GL_GREATER() {
 functions -M GL10__sset_GL_GREATER 1 1
 typeset -gi GL10__sv_GL_GREEN_BITS=0
 GL10__sget_GL_GREEN_BITS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_GREEN_BITS )); return
+    (( 3411 )); return
 }
 functions -M GL10__sget_GL_GREEN_BITS 0 0
 GL10__sset_GL_GREEN_BITS() {
@@ -904,8 +842,7 @@ GL10__sset_GL_GREEN_BITS() {
 functions -M GL10__sset_GL_GREEN_BITS 1 1
 typeset -gi GL10__sv_GL_IMPLEMENTATION_COLOR_READ_FORMAT_OES=0
 GL10__sget_GL_IMPLEMENTATION_COLOR_READ_FORMAT_OES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_IMPLEMENTATION_COLOR_READ_FORMAT_OES )); return
+    (( 35739 )); return
 }
 functions -M GL10__sget_GL_IMPLEMENTATION_COLOR_READ_FORMAT_OES 0 0
 GL10__sset_GL_IMPLEMENTATION_COLOR_READ_FORMAT_OES() {
@@ -917,8 +854,7 @@ GL10__sset_GL_IMPLEMENTATION_COLOR_READ_FORMAT_OES() {
 functions -M GL10__sset_GL_IMPLEMENTATION_COLOR_READ_FORMAT_OES 1 1
 typeset -gi GL10__sv_GL_IMPLEMENTATION_COLOR_READ_TYPE_OES=0
 GL10__sget_GL_IMPLEMENTATION_COLOR_READ_TYPE_OES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_IMPLEMENTATION_COLOR_READ_TYPE_OES )); return
+    (( 35738 )); return
 }
 functions -M GL10__sget_GL_IMPLEMENTATION_COLOR_READ_TYPE_OES 0 0
 GL10__sset_GL_IMPLEMENTATION_COLOR_READ_TYPE_OES() {
@@ -930,8 +866,7 @@ GL10__sset_GL_IMPLEMENTATION_COLOR_READ_TYPE_OES() {
 functions -M GL10__sset_GL_IMPLEMENTATION_COLOR_READ_TYPE_OES 1 1
 typeset -gi GL10__sv_GL_INCR=0
 GL10__sget_GL_INCR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_INCR )); return
+    (( 7682 )); return
 }
 functions -M GL10__sget_GL_INCR 0 0
 GL10__sset_GL_INCR() {
@@ -943,8 +878,7 @@ GL10__sset_GL_INCR() {
 functions -M GL10__sset_GL_INCR 1 1
 typeset -gi GL10__sv_GL_INVALID_ENUM=0
 GL10__sget_GL_INVALID_ENUM() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_INVALID_ENUM )); return
+    (( 1280 )); return
 }
 functions -M GL10__sget_GL_INVALID_ENUM 0 0
 GL10__sset_GL_INVALID_ENUM() {
@@ -956,8 +890,7 @@ GL10__sset_GL_INVALID_ENUM() {
 functions -M GL10__sset_GL_INVALID_ENUM 1 1
 typeset -gi GL10__sv_GL_INVALID_OPERATION=0
 GL10__sget_GL_INVALID_OPERATION() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_INVALID_OPERATION )); return
+    (( 1282 )); return
 }
 functions -M GL10__sget_GL_INVALID_OPERATION 0 0
 GL10__sset_GL_INVALID_OPERATION() {
@@ -969,8 +902,7 @@ GL10__sset_GL_INVALID_OPERATION() {
 functions -M GL10__sset_GL_INVALID_OPERATION 1 1
 typeset -gi GL10__sv_GL_INVALID_VALUE=0
 GL10__sget_GL_INVALID_VALUE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_INVALID_VALUE )); return
+    (( 1281 )); return
 }
 functions -M GL10__sget_GL_INVALID_VALUE 0 0
 GL10__sset_GL_INVALID_VALUE() {
@@ -982,8 +914,7 @@ GL10__sset_GL_INVALID_VALUE() {
 functions -M GL10__sset_GL_INVALID_VALUE 1 1
 typeset -gi GL10__sv_GL_INVERT=0
 GL10__sget_GL_INVERT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_INVERT )); return
+    (( 5386 )); return
 }
 functions -M GL10__sget_GL_INVERT 0 0
 GL10__sset_GL_INVERT() {
@@ -995,8 +926,7 @@ GL10__sset_GL_INVERT() {
 functions -M GL10__sset_GL_INVERT 1 1
 typeset -gi GL10__sv_GL_KEEP=0
 GL10__sget_GL_KEEP() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_KEEP )); return
+    (( 7680 )); return
 }
 functions -M GL10__sget_GL_KEEP 0 0
 GL10__sset_GL_KEEP() {
@@ -1008,8 +938,7 @@ GL10__sset_GL_KEEP() {
 functions -M GL10__sset_GL_KEEP 1 1
 typeset -gi GL10__sv_GL_LEQUAL=0
 GL10__sget_GL_LEQUAL() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LEQUAL )); return
+    (( 515 )); return
 }
 functions -M GL10__sget_GL_LEQUAL 0 0
 GL10__sset_GL_LEQUAL() {
@@ -1021,8 +950,7 @@ GL10__sset_GL_LEQUAL() {
 functions -M GL10__sset_GL_LEQUAL 1 1
 typeset -gi GL10__sv_GL_LESS=0
 GL10__sget_GL_LESS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LESS )); return
+    (( 513 )); return
 }
 functions -M GL10__sget_GL_LESS 0 0
 GL10__sset_GL_LESS() {
@@ -1034,8 +962,7 @@ GL10__sset_GL_LESS() {
 functions -M GL10__sset_GL_LESS 1 1
 typeset -gi GL10__sv_GL_LIGHT_MODEL_AMBIENT=0
 GL10__sget_GL_LIGHT_MODEL_AMBIENT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LIGHT_MODEL_AMBIENT )); return
+    (( 2899 )); return
 }
 functions -M GL10__sget_GL_LIGHT_MODEL_AMBIENT 0 0
 GL10__sset_GL_LIGHT_MODEL_AMBIENT() {
@@ -1047,8 +974,7 @@ GL10__sset_GL_LIGHT_MODEL_AMBIENT() {
 functions -M GL10__sset_GL_LIGHT_MODEL_AMBIENT 1 1
 typeset -gi GL10__sv_GL_LIGHT_MODEL_TWO_SIDE=0
 GL10__sget_GL_LIGHT_MODEL_TWO_SIDE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LIGHT_MODEL_TWO_SIDE )); return
+    (( 2898 )); return
 }
 functions -M GL10__sget_GL_LIGHT_MODEL_TWO_SIDE 0 0
 GL10__sset_GL_LIGHT_MODEL_TWO_SIDE() {
@@ -1060,8 +986,7 @@ GL10__sset_GL_LIGHT_MODEL_TWO_SIDE() {
 functions -M GL10__sset_GL_LIGHT_MODEL_TWO_SIDE 1 1
 typeset -gi GL10__sv_GL_LIGHT0=0
 GL10__sget_GL_LIGHT0() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LIGHT0 )); return
+    (( 16384 )); return
 }
 functions -M GL10__sget_GL_LIGHT0 0 0
 GL10__sset_GL_LIGHT0() {
@@ -1073,8 +998,7 @@ GL10__sset_GL_LIGHT0() {
 functions -M GL10__sset_GL_LIGHT0 1 1
 typeset -gi GL10__sv_GL_LIGHT1=0
 GL10__sget_GL_LIGHT1() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LIGHT1 )); return
+    (( 16385 )); return
 }
 functions -M GL10__sget_GL_LIGHT1 0 0
 GL10__sset_GL_LIGHT1() {
@@ -1086,8 +1010,7 @@ GL10__sset_GL_LIGHT1() {
 functions -M GL10__sset_GL_LIGHT1 1 1
 typeset -gi GL10__sv_GL_LIGHT2=0
 GL10__sget_GL_LIGHT2() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LIGHT2 )); return
+    (( 16386 )); return
 }
 functions -M GL10__sget_GL_LIGHT2 0 0
 GL10__sset_GL_LIGHT2() {
@@ -1099,8 +1022,7 @@ GL10__sset_GL_LIGHT2() {
 functions -M GL10__sset_GL_LIGHT2 1 1
 typeset -gi GL10__sv_GL_LIGHT3=0
 GL10__sget_GL_LIGHT3() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LIGHT3 )); return
+    (( 16387 )); return
 }
 functions -M GL10__sget_GL_LIGHT3 0 0
 GL10__sset_GL_LIGHT3() {
@@ -1112,8 +1034,7 @@ GL10__sset_GL_LIGHT3() {
 functions -M GL10__sset_GL_LIGHT3 1 1
 typeset -gi GL10__sv_GL_LIGHT4=0
 GL10__sget_GL_LIGHT4() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LIGHT4 )); return
+    (( 16388 )); return
 }
 functions -M GL10__sget_GL_LIGHT4 0 0
 GL10__sset_GL_LIGHT4() {
@@ -1125,8 +1046,7 @@ GL10__sset_GL_LIGHT4() {
 functions -M GL10__sset_GL_LIGHT4 1 1
 typeset -gi GL10__sv_GL_LIGHT5=0
 GL10__sget_GL_LIGHT5() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LIGHT5 )); return
+    (( 16389 )); return
 }
 functions -M GL10__sget_GL_LIGHT5 0 0
 GL10__sset_GL_LIGHT5() {
@@ -1138,8 +1058,7 @@ GL10__sset_GL_LIGHT5() {
 functions -M GL10__sset_GL_LIGHT5 1 1
 typeset -gi GL10__sv_GL_LIGHT6=0
 GL10__sget_GL_LIGHT6() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LIGHT6 )); return
+    (( 16390 )); return
 }
 functions -M GL10__sget_GL_LIGHT6 0 0
 GL10__sset_GL_LIGHT6() {
@@ -1151,8 +1070,7 @@ GL10__sset_GL_LIGHT6() {
 functions -M GL10__sset_GL_LIGHT6 1 1
 typeset -gi GL10__sv_GL_LIGHT7=0
 GL10__sget_GL_LIGHT7() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LIGHT7 )); return
+    (( 16391 )); return
 }
 functions -M GL10__sget_GL_LIGHT7 0 0
 GL10__sset_GL_LIGHT7() {
@@ -1164,8 +1082,7 @@ GL10__sset_GL_LIGHT7() {
 functions -M GL10__sset_GL_LIGHT7 1 1
 typeset -gi GL10__sv_GL_LIGHTING=0
 GL10__sget_GL_LIGHTING() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LIGHTING )); return
+    (( 2896 )); return
 }
 functions -M GL10__sget_GL_LIGHTING 0 0
 GL10__sset_GL_LIGHTING() {
@@ -1177,8 +1094,7 @@ GL10__sset_GL_LIGHTING() {
 functions -M GL10__sset_GL_LIGHTING 1 1
 typeset -gi GL10__sv_GL_LINE_LOOP=0
 GL10__sget_GL_LINE_LOOP() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LINE_LOOP )); return
+    (( 2 )); return
 }
 functions -M GL10__sget_GL_LINE_LOOP 0 0
 GL10__sset_GL_LINE_LOOP() {
@@ -1190,8 +1106,7 @@ GL10__sset_GL_LINE_LOOP() {
 functions -M GL10__sset_GL_LINE_LOOP 1 1
 typeset -gi GL10__sv_GL_LINE_SMOOTH=0
 GL10__sget_GL_LINE_SMOOTH() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LINE_SMOOTH )); return
+    (( 2848 )); return
 }
 functions -M GL10__sget_GL_LINE_SMOOTH 0 0
 GL10__sset_GL_LINE_SMOOTH() {
@@ -1203,8 +1118,7 @@ GL10__sset_GL_LINE_SMOOTH() {
 functions -M GL10__sset_GL_LINE_SMOOTH 1 1
 typeset -gi GL10__sv_GL_LINE_SMOOTH_HINT=0
 GL10__sget_GL_LINE_SMOOTH_HINT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LINE_SMOOTH_HINT )); return
+    (( 3154 )); return
 }
 functions -M GL10__sget_GL_LINE_SMOOTH_HINT 0 0
 GL10__sset_GL_LINE_SMOOTH_HINT() {
@@ -1216,8 +1130,7 @@ GL10__sset_GL_LINE_SMOOTH_HINT() {
 functions -M GL10__sset_GL_LINE_SMOOTH_HINT 1 1
 typeset -gi GL10__sv_GL_LINE_STRIP=0
 GL10__sget_GL_LINE_STRIP() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LINE_STRIP )); return
+    (( 3 )); return
 }
 functions -M GL10__sget_GL_LINE_STRIP 0 0
 GL10__sset_GL_LINE_STRIP() {
@@ -1229,8 +1142,7 @@ GL10__sset_GL_LINE_STRIP() {
 functions -M GL10__sset_GL_LINE_STRIP 1 1
 typeset -gi GL10__sv_GL_LINEAR=0
 GL10__sget_GL_LINEAR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LINEAR )); return
+    (( 9729 )); return
 }
 functions -M GL10__sget_GL_LINEAR 0 0
 GL10__sset_GL_LINEAR() {
@@ -1242,8 +1154,7 @@ GL10__sset_GL_LINEAR() {
 functions -M GL10__sset_GL_LINEAR 1 1
 typeset -gi GL10__sv_GL_LINEAR_ATTENUATION=0
 GL10__sget_GL_LINEAR_ATTENUATION() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LINEAR_ATTENUATION )); return
+    (( 4616 )); return
 }
 functions -M GL10__sget_GL_LINEAR_ATTENUATION 0 0
 GL10__sset_GL_LINEAR_ATTENUATION() {
@@ -1255,8 +1166,7 @@ GL10__sset_GL_LINEAR_ATTENUATION() {
 functions -M GL10__sset_GL_LINEAR_ATTENUATION 1 1
 typeset -gi GL10__sv_GL_LINEAR_MIPMAP_LINEAR=0
 GL10__sget_GL_LINEAR_MIPMAP_LINEAR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LINEAR_MIPMAP_LINEAR )); return
+    (( 9987 )); return
 }
 functions -M GL10__sget_GL_LINEAR_MIPMAP_LINEAR 0 0
 GL10__sset_GL_LINEAR_MIPMAP_LINEAR() {
@@ -1268,8 +1178,7 @@ GL10__sset_GL_LINEAR_MIPMAP_LINEAR() {
 functions -M GL10__sset_GL_LINEAR_MIPMAP_LINEAR 1 1
 typeset -gi GL10__sv_GL_LINEAR_MIPMAP_NEAREST=0
 GL10__sget_GL_LINEAR_MIPMAP_NEAREST() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LINEAR_MIPMAP_NEAREST )); return
+    (( 9985 )); return
 }
 functions -M GL10__sget_GL_LINEAR_MIPMAP_NEAREST 0 0
 GL10__sset_GL_LINEAR_MIPMAP_NEAREST() {
@@ -1281,8 +1190,7 @@ GL10__sset_GL_LINEAR_MIPMAP_NEAREST() {
 functions -M GL10__sset_GL_LINEAR_MIPMAP_NEAREST 1 1
 typeset -gi GL10__sv_GL_LINES=0
 GL10__sget_GL_LINES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LINES )); return
+    (( 1 )); return
 }
 functions -M GL10__sget_GL_LINES 0 0
 GL10__sset_GL_LINES() {
@@ -1294,8 +1202,7 @@ GL10__sset_GL_LINES() {
 functions -M GL10__sset_GL_LINES 1 1
 typeset -gi GL10__sv_GL_LUMINANCE=0
 GL10__sget_GL_LUMINANCE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LUMINANCE )); return
+    (( 6409 )); return
 }
 functions -M GL10__sget_GL_LUMINANCE 0 0
 GL10__sset_GL_LUMINANCE() {
@@ -1307,8 +1214,7 @@ GL10__sset_GL_LUMINANCE() {
 functions -M GL10__sset_GL_LUMINANCE 1 1
 typeset -gi GL10__sv_GL_LUMINANCE_ALPHA=0
 GL10__sget_GL_LUMINANCE_ALPHA() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_LUMINANCE_ALPHA )); return
+    (( 6410 )); return
 }
 functions -M GL10__sget_GL_LUMINANCE_ALPHA 0 0
 GL10__sset_GL_LUMINANCE_ALPHA() {
@@ -1320,8 +1226,7 @@ GL10__sset_GL_LUMINANCE_ALPHA() {
 functions -M GL10__sset_GL_LUMINANCE_ALPHA 1 1
 typeset -gi GL10__sv_GL_MAX_ELEMENTS_INDICES=0
 GL10__sget_GL_MAX_ELEMENTS_INDICES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_MAX_ELEMENTS_INDICES )); return
+    (( 33001 )); return
 }
 functions -M GL10__sget_GL_MAX_ELEMENTS_INDICES 0 0
 GL10__sset_GL_MAX_ELEMENTS_INDICES() {
@@ -1333,8 +1238,7 @@ GL10__sset_GL_MAX_ELEMENTS_INDICES() {
 functions -M GL10__sset_GL_MAX_ELEMENTS_INDICES 1 1
 typeset -gi GL10__sv_GL_MAX_ELEMENTS_VERTICES=0
 GL10__sget_GL_MAX_ELEMENTS_VERTICES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_MAX_ELEMENTS_VERTICES )); return
+    (( 33000 )); return
 }
 functions -M GL10__sget_GL_MAX_ELEMENTS_VERTICES 0 0
 GL10__sset_GL_MAX_ELEMENTS_VERTICES() {
@@ -1346,8 +1250,7 @@ GL10__sset_GL_MAX_ELEMENTS_VERTICES() {
 functions -M GL10__sset_GL_MAX_ELEMENTS_VERTICES 1 1
 typeset -gi GL10__sv_GL_MAX_LIGHTS=0
 GL10__sget_GL_MAX_LIGHTS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_MAX_LIGHTS )); return
+    (( 3377 )); return
 }
 functions -M GL10__sget_GL_MAX_LIGHTS 0 0
 GL10__sset_GL_MAX_LIGHTS() {
@@ -1359,8 +1262,7 @@ GL10__sset_GL_MAX_LIGHTS() {
 functions -M GL10__sset_GL_MAX_LIGHTS 1 1
 typeset -gi GL10__sv_GL_MAX_MODELVIEW_STACK_DEPTH=0
 GL10__sget_GL_MAX_MODELVIEW_STACK_DEPTH() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_MAX_MODELVIEW_STACK_DEPTH )); return
+    (( 3382 )); return
 }
 functions -M GL10__sget_GL_MAX_MODELVIEW_STACK_DEPTH 0 0
 GL10__sset_GL_MAX_MODELVIEW_STACK_DEPTH() {
@@ -1372,8 +1274,7 @@ GL10__sset_GL_MAX_MODELVIEW_STACK_DEPTH() {
 functions -M GL10__sset_GL_MAX_MODELVIEW_STACK_DEPTH 1 1
 typeset -gi GL10__sv_GL_MAX_PROJECTION_STACK_DEPTH=0
 GL10__sget_GL_MAX_PROJECTION_STACK_DEPTH() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_MAX_PROJECTION_STACK_DEPTH )); return
+    (( 3384 )); return
 }
 functions -M GL10__sget_GL_MAX_PROJECTION_STACK_DEPTH 0 0
 GL10__sset_GL_MAX_PROJECTION_STACK_DEPTH() {
@@ -1385,8 +1286,7 @@ GL10__sset_GL_MAX_PROJECTION_STACK_DEPTH() {
 functions -M GL10__sset_GL_MAX_PROJECTION_STACK_DEPTH 1 1
 typeset -gi GL10__sv_GL_MAX_TEXTURE_SIZE=0
 GL10__sget_GL_MAX_TEXTURE_SIZE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_MAX_TEXTURE_SIZE )); return
+    (( 3379 )); return
 }
 functions -M GL10__sget_GL_MAX_TEXTURE_SIZE 0 0
 GL10__sset_GL_MAX_TEXTURE_SIZE() {
@@ -1398,8 +1298,7 @@ GL10__sset_GL_MAX_TEXTURE_SIZE() {
 functions -M GL10__sset_GL_MAX_TEXTURE_SIZE 1 1
 typeset -gi GL10__sv_GL_MAX_TEXTURE_STACK_DEPTH=0
 GL10__sget_GL_MAX_TEXTURE_STACK_DEPTH() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_MAX_TEXTURE_STACK_DEPTH )); return
+    (( 3385 )); return
 }
 functions -M GL10__sget_GL_MAX_TEXTURE_STACK_DEPTH 0 0
 GL10__sset_GL_MAX_TEXTURE_STACK_DEPTH() {
@@ -1411,8 +1310,7 @@ GL10__sset_GL_MAX_TEXTURE_STACK_DEPTH() {
 functions -M GL10__sset_GL_MAX_TEXTURE_STACK_DEPTH 1 1
 typeset -gi GL10__sv_GL_MAX_TEXTURE_UNITS=0
 GL10__sget_GL_MAX_TEXTURE_UNITS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_MAX_TEXTURE_UNITS )); return
+    (( 34018 )); return
 }
 functions -M GL10__sget_GL_MAX_TEXTURE_UNITS 0 0
 GL10__sset_GL_MAX_TEXTURE_UNITS() {
@@ -1424,8 +1322,7 @@ GL10__sset_GL_MAX_TEXTURE_UNITS() {
 functions -M GL10__sset_GL_MAX_TEXTURE_UNITS 1 1
 typeset -gi GL10__sv_GL_MAX_VIEWPORT_DIMS=0
 GL10__sget_GL_MAX_VIEWPORT_DIMS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_MAX_VIEWPORT_DIMS )); return
+    (( 3386 )); return
 }
 functions -M GL10__sget_GL_MAX_VIEWPORT_DIMS 0 0
 GL10__sset_GL_MAX_VIEWPORT_DIMS() {
@@ -1437,8 +1334,7 @@ GL10__sset_GL_MAX_VIEWPORT_DIMS() {
 functions -M GL10__sset_GL_MAX_VIEWPORT_DIMS 1 1
 typeset -gi GL10__sv_GL_MODELVIEW=0
 GL10__sget_GL_MODELVIEW() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_MODELVIEW )); return
+    (( 5888 )); return
 }
 functions -M GL10__sget_GL_MODELVIEW 0 0
 GL10__sset_GL_MODELVIEW() {
@@ -1450,8 +1346,7 @@ GL10__sset_GL_MODELVIEW() {
 functions -M GL10__sset_GL_MODELVIEW 1 1
 typeset -gi GL10__sv_GL_MODULATE=0
 GL10__sget_GL_MODULATE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_MODULATE )); return
+    (( 8448 )); return
 }
 functions -M GL10__sget_GL_MODULATE 0 0
 GL10__sset_GL_MODULATE() {
@@ -1463,8 +1358,7 @@ GL10__sset_GL_MODULATE() {
 functions -M GL10__sset_GL_MODULATE 1 1
 typeset -gi GL10__sv_GL_MULTISAMPLE=0
 GL10__sget_GL_MULTISAMPLE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_MULTISAMPLE )); return
+    (( 32925 )); return
 }
 functions -M GL10__sget_GL_MULTISAMPLE 0 0
 GL10__sset_GL_MULTISAMPLE() {
@@ -1476,8 +1370,7 @@ GL10__sset_GL_MULTISAMPLE() {
 functions -M GL10__sset_GL_MULTISAMPLE 1 1
 typeset -gi GL10__sv_GL_NAND=0
 GL10__sget_GL_NAND() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NAND )); return
+    (( 5390 )); return
 }
 functions -M GL10__sget_GL_NAND 0 0
 GL10__sset_GL_NAND() {
@@ -1489,8 +1382,7 @@ GL10__sset_GL_NAND() {
 functions -M GL10__sset_GL_NAND 1 1
 typeset -gi GL10__sv_GL_NEAREST=0
 GL10__sget_GL_NEAREST() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NEAREST )); return
+    (( 9728 )); return
 }
 functions -M GL10__sget_GL_NEAREST 0 0
 GL10__sset_GL_NEAREST() {
@@ -1502,8 +1394,7 @@ GL10__sset_GL_NEAREST() {
 functions -M GL10__sset_GL_NEAREST 1 1
 typeset -gi GL10__sv_GL_NEAREST_MIPMAP_LINEAR=0
 GL10__sget_GL_NEAREST_MIPMAP_LINEAR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NEAREST_MIPMAP_LINEAR )); return
+    (( 9986 )); return
 }
 functions -M GL10__sget_GL_NEAREST_MIPMAP_LINEAR 0 0
 GL10__sset_GL_NEAREST_MIPMAP_LINEAR() {
@@ -1515,8 +1406,7 @@ GL10__sset_GL_NEAREST_MIPMAP_LINEAR() {
 functions -M GL10__sset_GL_NEAREST_MIPMAP_LINEAR 1 1
 typeset -gi GL10__sv_GL_NEAREST_MIPMAP_NEAREST=0
 GL10__sget_GL_NEAREST_MIPMAP_NEAREST() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NEAREST_MIPMAP_NEAREST )); return
+    (( 9984 )); return
 }
 functions -M GL10__sget_GL_NEAREST_MIPMAP_NEAREST 0 0
 GL10__sset_GL_NEAREST_MIPMAP_NEAREST() {
@@ -1528,8 +1418,7 @@ GL10__sset_GL_NEAREST_MIPMAP_NEAREST() {
 functions -M GL10__sset_GL_NEAREST_MIPMAP_NEAREST 1 1
 typeset -gi GL10__sv_GL_NEVER=0
 GL10__sget_GL_NEVER() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NEVER )); return
+    (( 512 )); return
 }
 functions -M GL10__sget_GL_NEVER 0 0
 GL10__sset_GL_NEVER() {
@@ -1541,8 +1430,7 @@ GL10__sset_GL_NEVER() {
 functions -M GL10__sset_GL_NEVER 1 1
 typeset -gi GL10__sv_GL_NICEST=0
 GL10__sget_GL_NICEST() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NICEST )); return
+    (( 4354 )); return
 }
 functions -M GL10__sget_GL_NICEST 0 0
 GL10__sset_GL_NICEST() {
@@ -1554,8 +1442,7 @@ GL10__sset_GL_NICEST() {
 functions -M GL10__sset_GL_NICEST 1 1
 typeset -gi GL10__sv_GL_NO_ERROR=0
 GL10__sget_GL_NO_ERROR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NO_ERROR )); return
+    (( 0 )); return
 }
 functions -M GL10__sget_GL_NO_ERROR 0 0
 GL10__sset_GL_NO_ERROR() {
@@ -1567,8 +1454,7 @@ GL10__sset_GL_NO_ERROR() {
 functions -M GL10__sset_GL_NO_ERROR 1 1
 typeset -gi GL10__sv_GL_NOOP=0
 GL10__sget_GL_NOOP() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NOOP )); return
+    (( 5381 )); return
 }
 functions -M GL10__sget_GL_NOOP 0 0
 GL10__sset_GL_NOOP() {
@@ -1580,8 +1466,7 @@ GL10__sset_GL_NOOP() {
 functions -M GL10__sset_GL_NOOP 1 1
 typeset -gi GL10__sv_GL_NOR=0
 GL10__sget_GL_NOR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NOR )); return
+    (( 5384 )); return
 }
 functions -M GL10__sget_GL_NOR 0 0
 GL10__sset_GL_NOR() {
@@ -1593,8 +1478,7 @@ GL10__sset_GL_NOR() {
 functions -M GL10__sset_GL_NOR 1 1
 typeset -gi GL10__sv_GL_NORMAL_ARRAY=0
 GL10__sget_GL_NORMAL_ARRAY() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NORMAL_ARRAY )); return
+    (( 32885 )); return
 }
 functions -M GL10__sget_GL_NORMAL_ARRAY 0 0
 GL10__sset_GL_NORMAL_ARRAY() {
@@ -1606,8 +1490,7 @@ GL10__sset_GL_NORMAL_ARRAY() {
 functions -M GL10__sset_GL_NORMAL_ARRAY 1 1
 typeset -gi GL10__sv_GL_NORMALIZE=0
 GL10__sget_GL_NORMALIZE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NORMALIZE )); return
+    (( 2977 )); return
 }
 functions -M GL10__sget_GL_NORMALIZE 0 0
 GL10__sset_GL_NORMALIZE() {
@@ -1619,8 +1502,7 @@ GL10__sset_GL_NORMALIZE() {
 functions -M GL10__sset_GL_NORMALIZE 1 1
 typeset -gi GL10__sv_GL_NOTEQUAL=0
 GL10__sget_GL_NOTEQUAL() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NOTEQUAL )); return
+    (( 517 )); return
 }
 functions -M GL10__sget_GL_NOTEQUAL 0 0
 GL10__sset_GL_NOTEQUAL() {
@@ -1632,8 +1514,7 @@ GL10__sset_GL_NOTEQUAL() {
 functions -M GL10__sset_GL_NOTEQUAL 1 1
 typeset -gi GL10__sv_GL_NUM_COMPRESSED_TEXTURE_FORMATS=0
 GL10__sget_GL_NUM_COMPRESSED_TEXTURE_FORMATS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_NUM_COMPRESSED_TEXTURE_FORMATS )); return
+    (( 34466 )); return
 }
 functions -M GL10__sget_GL_NUM_COMPRESSED_TEXTURE_FORMATS 0 0
 GL10__sset_GL_NUM_COMPRESSED_TEXTURE_FORMATS() {
@@ -1645,8 +1526,7 @@ GL10__sset_GL_NUM_COMPRESSED_TEXTURE_FORMATS() {
 functions -M GL10__sset_GL_NUM_COMPRESSED_TEXTURE_FORMATS 1 1
 typeset -gi GL10__sv_GL_ONE=0
 GL10__sget_GL_ONE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ONE )); return
+    (( 1 )); return
 }
 functions -M GL10__sget_GL_ONE 0 0
 GL10__sset_GL_ONE() {
@@ -1658,8 +1538,7 @@ GL10__sset_GL_ONE() {
 functions -M GL10__sset_GL_ONE 1 1
 typeset -gi GL10__sv_GL_ONE_MINUS_DST_ALPHA=0
 GL10__sget_GL_ONE_MINUS_DST_ALPHA() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ONE_MINUS_DST_ALPHA )); return
+    (( 773 )); return
 }
 functions -M GL10__sget_GL_ONE_MINUS_DST_ALPHA 0 0
 GL10__sset_GL_ONE_MINUS_DST_ALPHA() {
@@ -1671,8 +1550,7 @@ GL10__sset_GL_ONE_MINUS_DST_ALPHA() {
 functions -M GL10__sset_GL_ONE_MINUS_DST_ALPHA 1 1
 typeset -gi GL10__sv_GL_ONE_MINUS_DST_COLOR=0
 GL10__sget_GL_ONE_MINUS_DST_COLOR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ONE_MINUS_DST_COLOR )); return
+    (( 775 )); return
 }
 functions -M GL10__sget_GL_ONE_MINUS_DST_COLOR 0 0
 GL10__sset_GL_ONE_MINUS_DST_COLOR() {
@@ -1684,8 +1562,7 @@ GL10__sset_GL_ONE_MINUS_DST_COLOR() {
 functions -M GL10__sset_GL_ONE_MINUS_DST_COLOR 1 1
 typeset -gi GL10__sv_GL_ONE_MINUS_SRC_ALPHA=0
 GL10__sget_GL_ONE_MINUS_SRC_ALPHA() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ONE_MINUS_SRC_ALPHA )); return
+    (( 771 )); return
 }
 functions -M GL10__sget_GL_ONE_MINUS_SRC_ALPHA 0 0
 GL10__sset_GL_ONE_MINUS_SRC_ALPHA() {
@@ -1697,8 +1574,7 @@ GL10__sset_GL_ONE_MINUS_SRC_ALPHA() {
 functions -M GL10__sset_GL_ONE_MINUS_SRC_ALPHA 1 1
 typeset -gi GL10__sv_GL_ONE_MINUS_SRC_COLOR=0
 GL10__sget_GL_ONE_MINUS_SRC_COLOR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ONE_MINUS_SRC_COLOR )); return
+    (( 769 )); return
 }
 functions -M GL10__sget_GL_ONE_MINUS_SRC_COLOR 0 0
 GL10__sset_GL_ONE_MINUS_SRC_COLOR() {
@@ -1710,8 +1586,7 @@ GL10__sset_GL_ONE_MINUS_SRC_COLOR() {
 functions -M GL10__sset_GL_ONE_MINUS_SRC_COLOR 1 1
 typeset -gi GL10__sv_GL_OR=0
 GL10__sget_GL_OR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_OR )); return
+    (( 5383 )); return
 }
 functions -M GL10__sget_GL_OR 0 0
 GL10__sset_GL_OR() {
@@ -1723,8 +1598,7 @@ GL10__sset_GL_OR() {
 functions -M GL10__sset_GL_OR 1 1
 typeset -gi GL10__sv_GL_OR_INVERTED=0
 GL10__sget_GL_OR_INVERTED() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_OR_INVERTED )); return
+    (( 5389 )); return
 }
 functions -M GL10__sget_GL_OR_INVERTED 0 0
 GL10__sset_GL_OR_INVERTED() {
@@ -1736,8 +1610,7 @@ GL10__sset_GL_OR_INVERTED() {
 functions -M GL10__sset_GL_OR_INVERTED 1 1
 typeset -gi GL10__sv_GL_OR_REVERSE=0
 GL10__sget_GL_OR_REVERSE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_OR_REVERSE )); return
+    (( 5387 )); return
 }
 functions -M GL10__sget_GL_OR_REVERSE 0 0
 GL10__sset_GL_OR_REVERSE() {
@@ -1749,8 +1622,7 @@ GL10__sset_GL_OR_REVERSE() {
 functions -M GL10__sset_GL_OR_REVERSE 1 1
 typeset -gi GL10__sv_GL_OUT_OF_MEMORY=0
 GL10__sget_GL_OUT_OF_MEMORY() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_OUT_OF_MEMORY )); return
+    (( 1285 )); return
 }
 functions -M GL10__sget_GL_OUT_OF_MEMORY 0 0
 GL10__sset_GL_OUT_OF_MEMORY() {
@@ -1762,8 +1634,7 @@ GL10__sset_GL_OUT_OF_MEMORY() {
 functions -M GL10__sset_GL_OUT_OF_MEMORY 1 1
 typeset -gi GL10__sv_GL_PACK_ALIGNMENT=0
 GL10__sget_GL_PACK_ALIGNMENT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PACK_ALIGNMENT )); return
+    (( 3333 )); return
 }
 functions -M GL10__sget_GL_PACK_ALIGNMENT 0 0
 GL10__sset_GL_PACK_ALIGNMENT() {
@@ -1775,8 +1646,7 @@ GL10__sset_GL_PACK_ALIGNMENT() {
 functions -M GL10__sset_GL_PACK_ALIGNMENT 1 1
 typeset -gi GL10__sv_GL_PALETTE4_R5_G6_B5_OES=0
 GL10__sget_GL_PALETTE4_R5_G6_B5_OES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PALETTE4_R5_G6_B5_OES )); return
+    (( 35730 )); return
 }
 functions -M GL10__sget_GL_PALETTE4_R5_G6_B5_OES 0 0
 GL10__sset_GL_PALETTE4_R5_G6_B5_OES() {
@@ -1788,8 +1658,7 @@ GL10__sset_GL_PALETTE4_R5_G6_B5_OES() {
 functions -M GL10__sset_GL_PALETTE4_R5_G6_B5_OES 1 1
 typeset -gi GL10__sv_GL_PALETTE4_RGB5_A1_OES=0
 GL10__sget_GL_PALETTE4_RGB5_A1_OES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PALETTE4_RGB5_A1_OES )); return
+    (( 35732 )); return
 }
 functions -M GL10__sget_GL_PALETTE4_RGB5_A1_OES 0 0
 GL10__sset_GL_PALETTE4_RGB5_A1_OES() {
@@ -1801,8 +1670,7 @@ GL10__sset_GL_PALETTE4_RGB5_A1_OES() {
 functions -M GL10__sset_GL_PALETTE4_RGB5_A1_OES 1 1
 typeset -gi GL10__sv_GL_PALETTE4_RGB8_OES=0
 GL10__sget_GL_PALETTE4_RGB8_OES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PALETTE4_RGB8_OES )); return
+    (( 35728 )); return
 }
 functions -M GL10__sget_GL_PALETTE4_RGB8_OES 0 0
 GL10__sset_GL_PALETTE4_RGB8_OES() {
@@ -1814,8 +1682,7 @@ GL10__sset_GL_PALETTE4_RGB8_OES() {
 functions -M GL10__sset_GL_PALETTE4_RGB8_OES 1 1
 typeset -gi GL10__sv_GL_PALETTE4_RGBA4_OES=0
 GL10__sget_GL_PALETTE4_RGBA4_OES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PALETTE4_RGBA4_OES )); return
+    (( 35731 )); return
 }
 functions -M GL10__sget_GL_PALETTE4_RGBA4_OES 0 0
 GL10__sset_GL_PALETTE4_RGBA4_OES() {
@@ -1827,8 +1694,7 @@ GL10__sset_GL_PALETTE4_RGBA4_OES() {
 functions -M GL10__sset_GL_PALETTE4_RGBA4_OES 1 1
 typeset -gi GL10__sv_GL_PALETTE4_RGBA8_OES=0
 GL10__sget_GL_PALETTE4_RGBA8_OES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PALETTE4_RGBA8_OES )); return
+    (( 35729 )); return
 }
 functions -M GL10__sget_GL_PALETTE4_RGBA8_OES 0 0
 GL10__sset_GL_PALETTE4_RGBA8_OES() {
@@ -1840,8 +1706,7 @@ GL10__sset_GL_PALETTE4_RGBA8_OES() {
 functions -M GL10__sset_GL_PALETTE4_RGBA8_OES 1 1
 typeset -gi GL10__sv_GL_PALETTE8_R5_G6_B5_OES=0
 GL10__sget_GL_PALETTE8_R5_G6_B5_OES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PALETTE8_R5_G6_B5_OES )); return
+    (( 35735 )); return
 }
 functions -M GL10__sget_GL_PALETTE8_R5_G6_B5_OES 0 0
 GL10__sset_GL_PALETTE8_R5_G6_B5_OES() {
@@ -1853,8 +1718,7 @@ GL10__sset_GL_PALETTE8_R5_G6_B5_OES() {
 functions -M GL10__sset_GL_PALETTE8_R5_G6_B5_OES 1 1
 typeset -gi GL10__sv_GL_PALETTE8_RGB5_A1_OES=0
 GL10__sget_GL_PALETTE8_RGB5_A1_OES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PALETTE8_RGB5_A1_OES )); return
+    (( 35737 )); return
 }
 functions -M GL10__sget_GL_PALETTE8_RGB5_A1_OES 0 0
 GL10__sset_GL_PALETTE8_RGB5_A1_OES() {
@@ -1866,8 +1730,7 @@ GL10__sset_GL_PALETTE8_RGB5_A1_OES() {
 functions -M GL10__sset_GL_PALETTE8_RGB5_A1_OES 1 1
 typeset -gi GL10__sv_GL_PALETTE8_RGB8_OES=0
 GL10__sget_GL_PALETTE8_RGB8_OES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PALETTE8_RGB8_OES )); return
+    (( 35733 )); return
 }
 functions -M GL10__sget_GL_PALETTE8_RGB8_OES 0 0
 GL10__sset_GL_PALETTE8_RGB8_OES() {
@@ -1879,8 +1742,7 @@ GL10__sset_GL_PALETTE8_RGB8_OES() {
 functions -M GL10__sset_GL_PALETTE8_RGB8_OES 1 1
 typeset -gi GL10__sv_GL_PALETTE8_RGBA4_OES=0
 GL10__sget_GL_PALETTE8_RGBA4_OES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PALETTE8_RGBA4_OES )); return
+    (( 35736 )); return
 }
 functions -M GL10__sget_GL_PALETTE8_RGBA4_OES 0 0
 GL10__sset_GL_PALETTE8_RGBA4_OES() {
@@ -1892,8 +1754,7 @@ GL10__sset_GL_PALETTE8_RGBA4_OES() {
 functions -M GL10__sset_GL_PALETTE8_RGBA4_OES 1 1
 typeset -gi GL10__sv_GL_PALETTE8_RGBA8_OES=0
 GL10__sget_GL_PALETTE8_RGBA8_OES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PALETTE8_RGBA8_OES )); return
+    (( 35734 )); return
 }
 functions -M GL10__sget_GL_PALETTE8_RGBA8_OES 0 0
 GL10__sset_GL_PALETTE8_RGBA8_OES() {
@@ -1905,8 +1766,7 @@ GL10__sset_GL_PALETTE8_RGBA8_OES() {
 functions -M GL10__sset_GL_PALETTE8_RGBA8_OES 1 1
 typeset -gi GL10__sv_GL_PERSPECTIVE_CORRECTION_HINT=0
 GL10__sget_GL_PERSPECTIVE_CORRECTION_HINT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PERSPECTIVE_CORRECTION_HINT )); return
+    (( 3152 )); return
 }
 functions -M GL10__sget_GL_PERSPECTIVE_CORRECTION_HINT 0 0
 GL10__sset_GL_PERSPECTIVE_CORRECTION_HINT() {
@@ -1918,8 +1778,7 @@ GL10__sset_GL_PERSPECTIVE_CORRECTION_HINT() {
 functions -M GL10__sset_GL_PERSPECTIVE_CORRECTION_HINT 1 1
 typeset -gi GL10__sv_GL_POINT_SMOOTH=0
 GL10__sget_GL_POINT_SMOOTH() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_POINT_SMOOTH )); return
+    (( 2832 )); return
 }
 functions -M GL10__sget_GL_POINT_SMOOTH 0 0
 GL10__sset_GL_POINT_SMOOTH() {
@@ -1931,8 +1790,7 @@ GL10__sset_GL_POINT_SMOOTH() {
 functions -M GL10__sset_GL_POINT_SMOOTH 1 1
 typeset -gi GL10__sv_GL_POINT_SMOOTH_HINT=0
 GL10__sget_GL_POINT_SMOOTH_HINT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_POINT_SMOOTH_HINT )); return
+    (( 3153 )); return
 }
 functions -M GL10__sget_GL_POINT_SMOOTH_HINT 0 0
 GL10__sset_GL_POINT_SMOOTH_HINT() {
@@ -1944,8 +1802,7 @@ GL10__sset_GL_POINT_SMOOTH_HINT() {
 functions -M GL10__sset_GL_POINT_SMOOTH_HINT 1 1
 typeset -gi GL10__sv_GL_POINTS=0
 GL10__sget_GL_POINTS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_POINTS )); return
+    (( 0 )); return
 }
 functions -M GL10__sget_GL_POINTS 0 0
 GL10__sset_GL_POINTS() {
@@ -1957,8 +1814,7 @@ GL10__sset_GL_POINTS() {
 functions -M GL10__sset_GL_POINTS 1 1
 typeset -gi GL10__sv_GL_POINT_FADE_THRESHOLD_SIZE=0
 GL10__sget_GL_POINT_FADE_THRESHOLD_SIZE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_POINT_FADE_THRESHOLD_SIZE )); return
+    (( 33064 )); return
 }
 functions -M GL10__sget_GL_POINT_FADE_THRESHOLD_SIZE 0 0
 GL10__sset_GL_POINT_FADE_THRESHOLD_SIZE() {
@@ -1970,8 +1826,7 @@ GL10__sset_GL_POINT_FADE_THRESHOLD_SIZE() {
 functions -M GL10__sset_GL_POINT_FADE_THRESHOLD_SIZE 1 1
 typeset -gi GL10__sv_GL_POINT_SIZE=0
 GL10__sget_GL_POINT_SIZE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_POINT_SIZE )); return
+    (( 2833 )); return
 }
 functions -M GL10__sget_GL_POINT_SIZE 0 0
 GL10__sset_GL_POINT_SIZE() {
@@ -1983,8 +1838,7 @@ GL10__sset_GL_POINT_SIZE() {
 functions -M GL10__sset_GL_POINT_SIZE 1 1
 typeset -gi GL10__sv_GL_POLYGON_OFFSET_FILL=0
 GL10__sget_GL_POLYGON_OFFSET_FILL() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_POLYGON_OFFSET_FILL )); return
+    (( 32823 )); return
 }
 functions -M GL10__sget_GL_POLYGON_OFFSET_FILL 0 0
 GL10__sset_GL_POLYGON_OFFSET_FILL() {
@@ -1996,8 +1850,7 @@ GL10__sset_GL_POLYGON_OFFSET_FILL() {
 functions -M GL10__sset_GL_POLYGON_OFFSET_FILL 1 1
 typeset -gi GL10__sv_GL_POLYGON_SMOOTH_HINT=0
 GL10__sget_GL_POLYGON_SMOOTH_HINT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_POLYGON_SMOOTH_HINT )); return
+    (( 3155 )); return
 }
 functions -M GL10__sget_GL_POLYGON_SMOOTH_HINT 0 0
 GL10__sset_GL_POLYGON_SMOOTH_HINT() {
@@ -2009,8 +1862,7 @@ GL10__sset_GL_POLYGON_SMOOTH_HINT() {
 functions -M GL10__sset_GL_POLYGON_SMOOTH_HINT 1 1
 typeset -gi GL10__sv_GL_POSITION=0
 GL10__sget_GL_POSITION() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_POSITION )); return
+    (( 4611 )); return
 }
 functions -M GL10__sget_GL_POSITION 0 0
 GL10__sset_GL_POSITION() {
@@ -2022,8 +1874,7 @@ GL10__sset_GL_POSITION() {
 functions -M GL10__sset_GL_POSITION 1 1
 typeset -gi GL10__sv_GL_PROJECTION=0
 GL10__sget_GL_PROJECTION() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_PROJECTION )); return
+    (( 5889 )); return
 }
 functions -M GL10__sget_GL_PROJECTION 0 0
 GL10__sset_GL_PROJECTION() {
@@ -2035,8 +1886,7 @@ GL10__sset_GL_PROJECTION() {
 functions -M GL10__sset_GL_PROJECTION 1 1
 typeset -gi GL10__sv_GL_QUADRATIC_ATTENUATION=0
 GL10__sget_GL_QUADRATIC_ATTENUATION() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_QUADRATIC_ATTENUATION )); return
+    (( 4617 )); return
 }
 functions -M GL10__sget_GL_QUADRATIC_ATTENUATION 0 0
 GL10__sset_GL_QUADRATIC_ATTENUATION() {
@@ -2048,8 +1898,7 @@ GL10__sset_GL_QUADRATIC_ATTENUATION() {
 functions -M GL10__sset_GL_QUADRATIC_ATTENUATION 1 1
 typeset -gi GL10__sv_GL_RED_BITS=0
 GL10__sget_GL_RED_BITS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_RED_BITS )); return
+    (( 3410 )); return
 }
 functions -M GL10__sget_GL_RED_BITS 0 0
 GL10__sset_GL_RED_BITS() {
@@ -2061,8 +1910,7 @@ GL10__sset_GL_RED_BITS() {
 functions -M GL10__sset_GL_RED_BITS 1 1
 typeset -gi GL10__sv_GL_RENDERER=0
 GL10__sget_GL_RENDERER() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_RENDERER )); return
+    (( 7937 )); return
 }
 functions -M GL10__sget_GL_RENDERER 0 0
 GL10__sset_GL_RENDERER() {
@@ -2074,8 +1922,7 @@ GL10__sset_GL_RENDERER() {
 functions -M GL10__sset_GL_RENDERER 1 1
 typeset -gi GL10__sv_GL_REPEAT=0
 GL10__sget_GL_REPEAT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_REPEAT )); return
+    (( 10497 )); return
 }
 functions -M GL10__sget_GL_REPEAT 0 0
 GL10__sset_GL_REPEAT() {
@@ -2087,8 +1934,7 @@ GL10__sset_GL_REPEAT() {
 functions -M GL10__sset_GL_REPEAT 1 1
 typeset -gi GL10__sv_GL_REPLACE=0
 GL10__sget_GL_REPLACE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_REPLACE )); return
+    (( 7681 )); return
 }
 functions -M GL10__sget_GL_REPLACE 0 0
 GL10__sset_GL_REPLACE() {
@@ -2100,8 +1946,7 @@ GL10__sset_GL_REPLACE() {
 functions -M GL10__sset_GL_REPLACE 1 1
 typeset -gi GL10__sv_GL_RESCALE_NORMAL=0
 GL10__sget_GL_RESCALE_NORMAL() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_RESCALE_NORMAL )); return
+    (( 32826 )); return
 }
 functions -M GL10__sget_GL_RESCALE_NORMAL 0 0
 GL10__sset_GL_RESCALE_NORMAL() {
@@ -2113,8 +1958,7 @@ GL10__sset_GL_RESCALE_NORMAL() {
 functions -M GL10__sset_GL_RESCALE_NORMAL 1 1
 typeset -gi GL10__sv_GL_RGB=0
 GL10__sget_GL_RGB() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_RGB )); return
+    (( 6407 )); return
 }
 functions -M GL10__sget_GL_RGB 0 0
 GL10__sset_GL_RGB() {
@@ -2126,8 +1970,7 @@ GL10__sset_GL_RGB() {
 functions -M GL10__sset_GL_RGB 1 1
 typeset -gi GL10__sv_GL_RGBA=0
 GL10__sget_GL_RGBA() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_RGBA )); return
+    (( 6408 )); return
 }
 functions -M GL10__sget_GL_RGBA 0 0
 GL10__sset_GL_RGBA() {
@@ -2139,8 +1982,7 @@ GL10__sset_GL_RGBA() {
 functions -M GL10__sset_GL_RGBA 1 1
 typeset -gi GL10__sv_GL_SAMPLE_ALPHA_TO_COVERAGE=0
 GL10__sget_GL_SAMPLE_ALPHA_TO_COVERAGE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SAMPLE_ALPHA_TO_COVERAGE )); return
+    (( 32926 )); return
 }
 functions -M GL10__sget_GL_SAMPLE_ALPHA_TO_COVERAGE 0 0
 GL10__sset_GL_SAMPLE_ALPHA_TO_COVERAGE() {
@@ -2152,8 +1994,7 @@ GL10__sset_GL_SAMPLE_ALPHA_TO_COVERAGE() {
 functions -M GL10__sset_GL_SAMPLE_ALPHA_TO_COVERAGE 1 1
 typeset -gi GL10__sv_GL_SAMPLE_ALPHA_TO_ONE=0
 GL10__sget_GL_SAMPLE_ALPHA_TO_ONE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SAMPLE_ALPHA_TO_ONE )); return
+    (( 32927 )); return
 }
 functions -M GL10__sget_GL_SAMPLE_ALPHA_TO_ONE 0 0
 GL10__sset_GL_SAMPLE_ALPHA_TO_ONE() {
@@ -2165,8 +2006,7 @@ GL10__sset_GL_SAMPLE_ALPHA_TO_ONE() {
 functions -M GL10__sset_GL_SAMPLE_ALPHA_TO_ONE 1 1
 typeset -gi GL10__sv_GL_SAMPLE_COVERAGE=0
 GL10__sget_GL_SAMPLE_COVERAGE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SAMPLE_COVERAGE )); return
+    (( 32928 )); return
 }
 functions -M GL10__sget_GL_SAMPLE_COVERAGE 0 0
 GL10__sset_GL_SAMPLE_COVERAGE() {
@@ -2178,8 +2018,7 @@ GL10__sset_GL_SAMPLE_COVERAGE() {
 functions -M GL10__sset_GL_SAMPLE_COVERAGE 1 1
 typeset -gi GL10__sv_GL_SCISSOR_TEST=0
 GL10__sget_GL_SCISSOR_TEST() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SCISSOR_TEST )); return
+    (( 3089 )); return
 }
 functions -M GL10__sget_GL_SCISSOR_TEST 0 0
 GL10__sset_GL_SCISSOR_TEST() {
@@ -2191,8 +2030,7 @@ GL10__sset_GL_SCISSOR_TEST() {
 functions -M GL10__sset_GL_SCISSOR_TEST 1 1
 typeset -gi GL10__sv_GL_SET=0
 GL10__sget_GL_SET() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SET )); return
+    (( 5391 )); return
 }
 functions -M GL10__sget_GL_SET 0 0
 GL10__sset_GL_SET() {
@@ -2204,8 +2042,7 @@ GL10__sset_GL_SET() {
 functions -M GL10__sset_GL_SET 1 1
 typeset -gi GL10__sv_GL_SHININESS=0
 GL10__sget_GL_SHININESS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SHININESS )); return
+    (( 5633 )); return
 }
 functions -M GL10__sget_GL_SHININESS 0 0
 GL10__sset_GL_SHININESS() {
@@ -2217,8 +2054,7 @@ GL10__sset_GL_SHININESS() {
 functions -M GL10__sset_GL_SHININESS 1 1
 typeset -gi GL10__sv_GL_SHORT=0
 GL10__sget_GL_SHORT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SHORT )); return
+    (( 5122 )); return
 }
 functions -M GL10__sget_GL_SHORT 0 0
 GL10__sset_GL_SHORT() {
@@ -2230,8 +2066,7 @@ GL10__sset_GL_SHORT() {
 functions -M GL10__sset_GL_SHORT 1 1
 typeset -gi GL10__sv_GL_SMOOTH=0
 GL10__sget_GL_SMOOTH() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SMOOTH )); return
+    (( 7425 )); return
 }
 functions -M GL10__sget_GL_SMOOTH 0 0
 GL10__sset_GL_SMOOTH() {
@@ -2243,8 +2078,7 @@ GL10__sset_GL_SMOOTH() {
 functions -M GL10__sset_GL_SMOOTH 1 1
 typeset -gi GL10__sv_GL_SMOOTH_LINE_WIDTH_RANGE=0
 GL10__sget_GL_SMOOTH_LINE_WIDTH_RANGE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SMOOTH_LINE_WIDTH_RANGE )); return
+    (( 2850 )); return
 }
 functions -M GL10__sget_GL_SMOOTH_LINE_WIDTH_RANGE 0 0
 GL10__sset_GL_SMOOTH_LINE_WIDTH_RANGE() {
@@ -2256,8 +2090,7 @@ GL10__sset_GL_SMOOTH_LINE_WIDTH_RANGE() {
 functions -M GL10__sset_GL_SMOOTH_LINE_WIDTH_RANGE 1 1
 typeset -gi GL10__sv_GL_SMOOTH_POINT_SIZE_RANGE=0
 GL10__sget_GL_SMOOTH_POINT_SIZE_RANGE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SMOOTH_POINT_SIZE_RANGE )); return
+    (( 2834 )); return
 }
 functions -M GL10__sget_GL_SMOOTH_POINT_SIZE_RANGE 0 0
 GL10__sset_GL_SMOOTH_POINT_SIZE_RANGE() {
@@ -2269,8 +2102,7 @@ GL10__sset_GL_SMOOTH_POINT_SIZE_RANGE() {
 functions -M GL10__sset_GL_SMOOTH_POINT_SIZE_RANGE 1 1
 typeset -gi GL10__sv_GL_SPECULAR=0
 GL10__sget_GL_SPECULAR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SPECULAR )); return
+    (( 4610 )); return
 }
 functions -M GL10__sget_GL_SPECULAR 0 0
 GL10__sset_GL_SPECULAR() {
@@ -2282,8 +2114,7 @@ GL10__sset_GL_SPECULAR() {
 functions -M GL10__sset_GL_SPECULAR 1 1
 typeset -gi GL10__sv_GL_SPOT_CUTOFF=0
 GL10__sget_GL_SPOT_CUTOFF() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SPOT_CUTOFF )); return
+    (( 4614 )); return
 }
 functions -M GL10__sget_GL_SPOT_CUTOFF 0 0
 GL10__sset_GL_SPOT_CUTOFF() {
@@ -2295,8 +2126,7 @@ GL10__sset_GL_SPOT_CUTOFF() {
 functions -M GL10__sset_GL_SPOT_CUTOFF 1 1
 typeset -gi GL10__sv_GL_SPOT_DIRECTION=0
 GL10__sget_GL_SPOT_DIRECTION() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SPOT_DIRECTION )); return
+    (( 4612 )); return
 }
 functions -M GL10__sget_GL_SPOT_DIRECTION 0 0
 GL10__sset_GL_SPOT_DIRECTION() {
@@ -2308,8 +2138,7 @@ GL10__sset_GL_SPOT_DIRECTION() {
 functions -M GL10__sset_GL_SPOT_DIRECTION 1 1
 typeset -gi GL10__sv_GL_SPOT_EXPONENT=0
 GL10__sget_GL_SPOT_EXPONENT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SPOT_EXPONENT )); return
+    (( 4613 )); return
 }
 functions -M GL10__sget_GL_SPOT_EXPONENT 0 0
 GL10__sset_GL_SPOT_EXPONENT() {
@@ -2321,8 +2150,7 @@ GL10__sset_GL_SPOT_EXPONENT() {
 functions -M GL10__sset_GL_SPOT_EXPONENT 1 1
 typeset -gi GL10__sv_GL_SRC_ALPHA=0
 GL10__sget_GL_SRC_ALPHA() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SRC_ALPHA )); return
+    (( 770 )); return
 }
 functions -M GL10__sget_GL_SRC_ALPHA 0 0
 GL10__sset_GL_SRC_ALPHA() {
@@ -2334,8 +2162,7 @@ GL10__sset_GL_SRC_ALPHA() {
 functions -M GL10__sset_GL_SRC_ALPHA 1 1
 typeset -gi GL10__sv_GL_SRC_ALPHA_SATURATE=0
 GL10__sget_GL_SRC_ALPHA_SATURATE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SRC_ALPHA_SATURATE )); return
+    (( 776 )); return
 }
 functions -M GL10__sget_GL_SRC_ALPHA_SATURATE 0 0
 GL10__sset_GL_SRC_ALPHA_SATURATE() {
@@ -2347,8 +2174,7 @@ GL10__sset_GL_SRC_ALPHA_SATURATE() {
 functions -M GL10__sset_GL_SRC_ALPHA_SATURATE 1 1
 typeset -gi GL10__sv_GL_SRC_COLOR=0
 GL10__sget_GL_SRC_COLOR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SRC_COLOR )); return
+    (( 768 )); return
 }
 functions -M GL10__sget_GL_SRC_COLOR 0 0
 GL10__sset_GL_SRC_COLOR() {
@@ -2360,8 +2186,7 @@ GL10__sset_GL_SRC_COLOR() {
 functions -M GL10__sset_GL_SRC_COLOR 1 1
 typeset -gi GL10__sv_GL_STACK_OVERFLOW=0
 GL10__sget_GL_STACK_OVERFLOW() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_STACK_OVERFLOW )); return
+    (( 1283 )); return
 }
 functions -M GL10__sget_GL_STACK_OVERFLOW 0 0
 GL10__sset_GL_STACK_OVERFLOW() {
@@ -2373,8 +2198,7 @@ GL10__sset_GL_STACK_OVERFLOW() {
 functions -M GL10__sset_GL_STACK_OVERFLOW 1 1
 typeset -gi GL10__sv_GL_STACK_UNDERFLOW=0
 GL10__sget_GL_STACK_UNDERFLOW() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_STACK_UNDERFLOW )); return
+    (( 1284 )); return
 }
 functions -M GL10__sget_GL_STACK_UNDERFLOW 0 0
 GL10__sset_GL_STACK_UNDERFLOW() {
@@ -2386,8 +2210,7 @@ GL10__sset_GL_STACK_UNDERFLOW() {
 functions -M GL10__sset_GL_STACK_UNDERFLOW 1 1
 typeset -gi GL10__sv_GL_STENCIL_BITS=0
 GL10__sget_GL_STENCIL_BITS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_STENCIL_BITS )); return
+    (( 3415 )); return
 }
 functions -M GL10__sget_GL_STENCIL_BITS 0 0
 GL10__sset_GL_STENCIL_BITS() {
@@ -2399,8 +2222,7 @@ GL10__sset_GL_STENCIL_BITS() {
 functions -M GL10__sset_GL_STENCIL_BITS 1 1
 typeset -gi GL10__sv_GL_STENCIL_BUFFER_BIT=0
 GL10__sget_GL_STENCIL_BUFFER_BIT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_STENCIL_BUFFER_BIT )); return
+    (( 1024 )); return
 }
 functions -M GL10__sget_GL_STENCIL_BUFFER_BIT 0 0
 GL10__sset_GL_STENCIL_BUFFER_BIT() {
@@ -2412,8 +2234,7 @@ GL10__sset_GL_STENCIL_BUFFER_BIT() {
 functions -M GL10__sset_GL_STENCIL_BUFFER_BIT 1 1
 typeset -gi GL10__sv_GL_STENCIL_TEST=0
 GL10__sget_GL_STENCIL_TEST() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_STENCIL_TEST )); return
+    (( 2960 )); return
 }
 functions -M GL10__sget_GL_STENCIL_TEST 0 0
 GL10__sset_GL_STENCIL_TEST() {
@@ -2425,8 +2246,7 @@ GL10__sset_GL_STENCIL_TEST() {
 functions -M GL10__sset_GL_STENCIL_TEST 1 1
 typeset -gi GL10__sv_GL_SUBPIXEL_BITS=0
 GL10__sget_GL_SUBPIXEL_BITS() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_SUBPIXEL_BITS )); return
+    (( 3408 )); return
 }
 functions -M GL10__sget_GL_SUBPIXEL_BITS 0 0
 GL10__sset_GL_SUBPIXEL_BITS() {
@@ -2438,8 +2258,7 @@ GL10__sset_GL_SUBPIXEL_BITS() {
 functions -M GL10__sset_GL_SUBPIXEL_BITS 1 1
 typeset -gi GL10__sv_GL_TEXTURE=0
 GL10__sget_GL_TEXTURE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE )); return
+    (( 5890 )); return
 }
 functions -M GL10__sget_GL_TEXTURE 0 0
 GL10__sset_GL_TEXTURE() {
@@ -2451,8 +2270,7 @@ GL10__sset_GL_TEXTURE() {
 functions -M GL10__sset_GL_TEXTURE 1 1
 typeset -gi GL10__sv_GL_TEXTURE_2D=0
 GL10__sget_GL_TEXTURE_2D() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE_2D )); return
+    (( 3553 )); return
 }
 functions -M GL10__sget_GL_TEXTURE_2D 0 0
 GL10__sset_GL_TEXTURE_2D() {
@@ -2464,8 +2282,7 @@ GL10__sset_GL_TEXTURE_2D() {
 functions -M GL10__sset_GL_TEXTURE_2D 1 1
 typeset -gi GL10__sv_GL_TEXTURE_COORD_ARRAY=0
 GL10__sget_GL_TEXTURE_COORD_ARRAY() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE_COORD_ARRAY )); return
+    (( 32888 )); return
 }
 functions -M GL10__sget_GL_TEXTURE_COORD_ARRAY 0 0
 GL10__sset_GL_TEXTURE_COORD_ARRAY() {
@@ -2477,8 +2294,7 @@ GL10__sset_GL_TEXTURE_COORD_ARRAY() {
 functions -M GL10__sset_GL_TEXTURE_COORD_ARRAY 1 1
 typeset -gi GL10__sv_GL_TEXTURE_ENV=0
 GL10__sget_GL_TEXTURE_ENV() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE_ENV )); return
+    (( 8960 )); return
 }
 functions -M GL10__sget_GL_TEXTURE_ENV 0 0
 GL10__sset_GL_TEXTURE_ENV() {
@@ -2490,8 +2306,7 @@ GL10__sset_GL_TEXTURE_ENV() {
 functions -M GL10__sset_GL_TEXTURE_ENV 1 1
 typeset -gi GL10__sv_GL_TEXTURE_ENV_COLOR=0
 GL10__sget_GL_TEXTURE_ENV_COLOR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE_ENV_COLOR )); return
+    (( 8705 )); return
 }
 functions -M GL10__sget_GL_TEXTURE_ENV_COLOR 0 0
 GL10__sset_GL_TEXTURE_ENV_COLOR() {
@@ -2503,8 +2318,7 @@ GL10__sset_GL_TEXTURE_ENV_COLOR() {
 functions -M GL10__sset_GL_TEXTURE_ENV_COLOR 1 1
 typeset -gi GL10__sv_GL_TEXTURE_ENV_MODE=0
 GL10__sget_GL_TEXTURE_ENV_MODE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE_ENV_MODE )); return
+    (( 8704 )); return
 }
 functions -M GL10__sget_GL_TEXTURE_ENV_MODE 0 0
 GL10__sset_GL_TEXTURE_ENV_MODE() {
@@ -2516,8 +2330,7 @@ GL10__sset_GL_TEXTURE_ENV_MODE() {
 functions -M GL10__sset_GL_TEXTURE_ENV_MODE 1 1
 typeset -gi GL10__sv_GL_TEXTURE_MAG_FILTER=0
 GL10__sget_GL_TEXTURE_MAG_FILTER() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE_MAG_FILTER )); return
+    (( 10240 )); return
 }
 functions -M GL10__sget_GL_TEXTURE_MAG_FILTER 0 0
 GL10__sset_GL_TEXTURE_MAG_FILTER() {
@@ -2529,8 +2342,7 @@ GL10__sset_GL_TEXTURE_MAG_FILTER() {
 functions -M GL10__sset_GL_TEXTURE_MAG_FILTER 1 1
 typeset -gi GL10__sv_GL_TEXTURE_MIN_FILTER=0
 GL10__sget_GL_TEXTURE_MIN_FILTER() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE_MIN_FILTER )); return
+    (( 10241 )); return
 }
 functions -M GL10__sget_GL_TEXTURE_MIN_FILTER 0 0
 GL10__sset_GL_TEXTURE_MIN_FILTER() {
@@ -2542,8 +2354,7 @@ GL10__sset_GL_TEXTURE_MIN_FILTER() {
 functions -M GL10__sset_GL_TEXTURE_MIN_FILTER 1 1
 typeset -gi GL10__sv_GL_TEXTURE_WRAP_S=0
 GL10__sget_GL_TEXTURE_WRAP_S() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE_WRAP_S )); return
+    (( 10242 )); return
 }
 functions -M GL10__sget_GL_TEXTURE_WRAP_S 0 0
 GL10__sset_GL_TEXTURE_WRAP_S() {
@@ -2555,8 +2366,7 @@ GL10__sset_GL_TEXTURE_WRAP_S() {
 functions -M GL10__sset_GL_TEXTURE_WRAP_S 1 1
 typeset -gi GL10__sv_GL_TEXTURE_WRAP_T=0
 GL10__sget_GL_TEXTURE_WRAP_T() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE_WRAP_T )); return
+    (( 10243 )); return
 }
 functions -M GL10__sget_GL_TEXTURE_WRAP_T 0 0
 GL10__sset_GL_TEXTURE_WRAP_T() {
@@ -2568,8 +2378,7 @@ GL10__sset_GL_TEXTURE_WRAP_T() {
 functions -M GL10__sset_GL_TEXTURE_WRAP_T 1 1
 typeset -gi GL10__sv_GL_TEXTURE0=0
 GL10__sget_GL_TEXTURE0() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE0 )); return
+    (( 33984 )); return
 }
 functions -M GL10__sget_GL_TEXTURE0 0 0
 GL10__sset_GL_TEXTURE0() {
@@ -2581,8 +2390,7 @@ GL10__sset_GL_TEXTURE0() {
 functions -M GL10__sset_GL_TEXTURE0 1 1
 typeset -gi GL10__sv_GL_TEXTURE1=0
 GL10__sget_GL_TEXTURE1() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE1 )); return
+    (( 33985 )); return
 }
 functions -M GL10__sget_GL_TEXTURE1 0 0
 GL10__sset_GL_TEXTURE1() {
@@ -2594,8 +2402,7 @@ GL10__sset_GL_TEXTURE1() {
 functions -M GL10__sset_GL_TEXTURE1 1 1
 typeset -gi GL10__sv_GL_TEXTURE2=0
 GL10__sget_GL_TEXTURE2() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE2 )); return
+    (( 33986 )); return
 }
 functions -M GL10__sget_GL_TEXTURE2 0 0
 GL10__sset_GL_TEXTURE2() {
@@ -2607,8 +2414,7 @@ GL10__sset_GL_TEXTURE2() {
 functions -M GL10__sset_GL_TEXTURE2 1 1
 typeset -gi GL10__sv_GL_TEXTURE3=0
 GL10__sget_GL_TEXTURE3() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE3 )); return
+    (( 33987 )); return
 }
 functions -M GL10__sget_GL_TEXTURE3 0 0
 GL10__sset_GL_TEXTURE3() {
@@ -2620,8 +2426,7 @@ GL10__sset_GL_TEXTURE3() {
 functions -M GL10__sset_GL_TEXTURE3 1 1
 typeset -gi GL10__sv_GL_TEXTURE4=0
 GL10__sget_GL_TEXTURE4() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE4 )); return
+    (( 33988 )); return
 }
 functions -M GL10__sget_GL_TEXTURE4 0 0
 GL10__sset_GL_TEXTURE4() {
@@ -2633,8 +2438,7 @@ GL10__sset_GL_TEXTURE4() {
 functions -M GL10__sset_GL_TEXTURE4 1 1
 typeset -gi GL10__sv_GL_TEXTURE5=0
 GL10__sget_GL_TEXTURE5() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE5 )); return
+    (( 33989 )); return
 }
 functions -M GL10__sget_GL_TEXTURE5 0 0
 GL10__sset_GL_TEXTURE5() {
@@ -2646,8 +2450,7 @@ GL10__sset_GL_TEXTURE5() {
 functions -M GL10__sset_GL_TEXTURE5 1 1
 typeset -gi GL10__sv_GL_TEXTURE6=0
 GL10__sget_GL_TEXTURE6() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE6 )); return
+    (( 33990 )); return
 }
 functions -M GL10__sget_GL_TEXTURE6 0 0
 GL10__sset_GL_TEXTURE6() {
@@ -2659,8 +2462,7 @@ GL10__sset_GL_TEXTURE6() {
 functions -M GL10__sset_GL_TEXTURE6 1 1
 typeset -gi GL10__sv_GL_TEXTURE7=0
 GL10__sget_GL_TEXTURE7() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE7 )); return
+    (( 33991 )); return
 }
 functions -M GL10__sget_GL_TEXTURE7 0 0
 GL10__sset_GL_TEXTURE7() {
@@ -2672,8 +2474,7 @@ GL10__sset_GL_TEXTURE7() {
 functions -M GL10__sset_GL_TEXTURE7 1 1
 typeset -gi GL10__sv_GL_TEXTURE8=0
 GL10__sget_GL_TEXTURE8() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE8 )); return
+    (( 33992 )); return
 }
 functions -M GL10__sget_GL_TEXTURE8 0 0
 GL10__sset_GL_TEXTURE8() {
@@ -2685,8 +2486,7 @@ GL10__sset_GL_TEXTURE8() {
 functions -M GL10__sset_GL_TEXTURE8 1 1
 typeset -gi GL10__sv_GL_TEXTURE9=0
 GL10__sget_GL_TEXTURE9() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE9 )); return
+    (( 33993 )); return
 }
 functions -M GL10__sget_GL_TEXTURE9 0 0
 GL10__sset_GL_TEXTURE9() {
@@ -2698,8 +2498,7 @@ GL10__sset_GL_TEXTURE9() {
 functions -M GL10__sset_GL_TEXTURE9 1 1
 typeset -gi GL10__sv_GL_TEXTURE10=0
 GL10__sget_GL_TEXTURE10() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE10 )); return
+    (( 33994 )); return
 }
 functions -M GL10__sget_GL_TEXTURE10 0 0
 GL10__sset_GL_TEXTURE10() {
@@ -2711,8 +2510,7 @@ GL10__sset_GL_TEXTURE10() {
 functions -M GL10__sset_GL_TEXTURE10 1 1
 typeset -gi GL10__sv_GL_TEXTURE11=0
 GL10__sget_GL_TEXTURE11() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE11 )); return
+    (( 33995 )); return
 }
 functions -M GL10__sget_GL_TEXTURE11 0 0
 GL10__sset_GL_TEXTURE11() {
@@ -2724,8 +2522,7 @@ GL10__sset_GL_TEXTURE11() {
 functions -M GL10__sset_GL_TEXTURE11 1 1
 typeset -gi GL10__sv_GL_TEXTURE12=0
 GL10__sget_GL_TEXTURE12() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE12 )); return
+    (( 33996 )); return
 }
 functions -M GL10__sget_GL_TEXTURE12 0 0
 GL10__sset_GL_TEXTURE12() {
@@ -2737,8 +2534,7 @@ GL10__sset_GL_TEXTURE12() {
 functions -M GL10__sset_GL_TEXTURE12 1 1
 typeset -gi GL10__sv_GL_TEXTURE13=0
 GL10__sget_GL_TEXTURE13() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE13 )); return
+    (( 33997 )); return
 }
 functions -M GL10__sget_GL_TEXTURE13 0 0
 GL10__sset_GL_TEXTURE13() {
@@ -2750,8 +2546,7 @@ GL10__sset_GL_TEXTURE13() {
 functions -M GL10__sset_GL_TEXTURE13 1 1
 typeset -gi GL10__sv_GL_TEXTURE14=0
 GL10__sget_GL_TEXTURE14() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE14 )); return
+    (( 33998 )); return
 }
 functions -M GL10__sget_GL_TEXTURE14 0 0
 GL10__sset_GL_TEXTURE14() {
@@ -2763,8 +2558,7 @@ GL10__sset_GL_TEXTURE14() {
 functions -M GL10__sset_GL_TEXTURE14 1 1
 typeset -gi GL10__sv_GL_TEXTURE15=0
 GL10__sget_GL_TEXTURE15() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE15 )); return
+    (( 33999 )); return
 }
 functions -M GL10__sget_GL_TEXTURE15 0 0
 GL10__sset_GL_TEXTURE15() {
@@ -2776,8 +2570,7 @@ GL10__sset_GL_TEXTURE15() {
 functions -M GL10__sset_GL_TEXTURE15 1 1
 typeset -gi GL10__sv_GL_TEXTURE16=0
 GL10__sget_GL_TEXTURE16() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE16 )); return
+    (( 34000 )); return
 }
 functions -M GL10__sget_GL_TEXTURE16 0 0
 GL10__sset_GL_TEXTURE16() {
@@ -2789,8 +2582,7 @@ GL10__sset_GL_TEXTURE16() {
 functions -M GL10__sset_GL_TEXTURE16 1 1
 typeset -gi GL10__sv_GL_TEXTURE17=0
 GL10__sget_GL_TEXTURE17() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE17 )); return
+    (( 34001 )); return
 }
 functions -M GL10__sget_GL_TEXTURE17 0 0
 GL10__sset_GL_TEXTURE17() {
@@ -2802,8 +2594,7 @@ GL10__sset_GL_TEXTURE17() {
 functions -M GL10__sset_GL_TEXTURE17 1 1
 typeset -gi GL10__sv_GL_TEXTURE18=0
 GL10__sget_GL_TEXTURE18() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE18 )); return
+    (( 34002 )); return
 }
 functions -M GL10__sget_GL_TEXTURE18 0 0
 GL10__sset_GL_TEXTURE18() {
@@ -2815,8 +2606,7 @@ GL10__sset_GL_TEXTURE18() {
 functions -M GL10__sset_GL_TEXTURE18 1 1
 typeset -gi GL10__sv_GL_TEXTURE19=0
 GL10__sget_GL_TEXTURE19() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE19 )); return
+    (( 34003 )); return
 }
 functions -M GL10__sget_GL_TEXTURE19 0 0
 GL10__sset_GL_TEXTURE19() {
@@ -2828,8 +2618,7 @@ GL10__sset_GL_TEXTURE19() {
 functions -M GL10__sset_GL_TEXTURE19 1 1
 typeset -gi GL10__sv_GL_TEXTURE20=0
 GL10__sget_GL_TEXTURE20() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE20 )); return
+    (( 34004 )); return
 }
 functions -M GL10__sget_GL_TEXTURE20 0 0
 GL10__sset_GL_TEXTURE20() {
@@ -2841,8 +2630,7 @@ GL10__sset_GL_TEXTURE20() {
 functions -M GL10__sset_GL_TEXTURE20 1 1
 typeset -gi GL10__sv_GL_TEXTURE21=0
 GL10__sget_GL_TEXTURE21() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE21 )); return
+    (( 34005 )); return
 }
 functions -M GL10__sget_GL_TEXTURE21 0 0
 GL10__sset_GL_TEXTURE21() {
@@ -2854,8 +2642,7 @@ GL10__sset_GL_TEXTURE21() {
 functions -M GL10__sset_GL_TEXTURE21 1 1
 typeset -gi GL10__sv_GL_TEXTURE22=0
 GL10__sget_GL_TEXTURE22() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE22 )); return
+    (( 34006 )); return
 }
 functions -M GL10__sget_GL_TEXTURE22 0 0
 GL10__sset_GL_TEXTURE22() {
@@ -2867,8 +2654,7 @@ GL10__sset_GL_TEXTURE22() {
 functions -M GL10__sset_GL_TEXTURE22 1 1
 typeset -gi GL10__sv_GL_TEXTURE23=0
 GL10__sget_GL_TEXTURE23() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE23 )); return
+    (( 34007 )); return
 }
 functions -M GL10__sget_GL_TEXTURE23 0 0
 GL10__sset_GL_TEXTURE23() {
@@ -2880,8 +2666,7 @@ GL10__sset_GL_TEXTURE23() {
 functions -M GL10__sset_GL_TEXTURE23 1 1
 typeset -gi GL10__sv_GL_TEXTURE24=0
 GL10__sget_GL_TEXTURE24() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE24 )); return
+    (( 34008 )); return
 }
 functions -M GL10__sget_GL_TEXTURE24 0 0
 GL10__sset_GL_TEXTURE24() {
@@ -2893,8 +2678,7 @@ GL10__sset_GL_TEXTURE24() {
 functions -M GL10__sset_GL_TEXTURE24 1 1
 typeset -gi GL10__sv_GL_TEXTURE25=0
 GL10__sget_GL_TEXTURE25() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE25 )); return
+    (( 34009 )); return
 }
 functions -M GL10__sget_GL_TEXTURE25 0 0
 GL10__sset_GL_TEXTURE25() {
@@ -2906,8 +2690,7 @@ GL10__sset_GL_TEXTURE25() {
 functions -M GL10__sset_GL_TEXTURE25 1 1
 typeset -gi GL10__sv_GL_TEXTURE26=0
 GL10__sget_GL_TEXTURE26() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE26 )); return
+    (( 34010 )); return
 }
 functions -M GL10__sget_GL_TEXTURE26 0 0
 GL10__sset_GL_TEXTURE26() {
@@ -2919,8 +2702,7 @@ GL10__sset_GL_TEXTURE26() {
 functions -M GL10__sset_GL_TEXTURE26 1 1
 typeset -gi GL10__sv_GL_TEXTURE27=0
 GL10__sget_GL_TEXTURE27() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE27 )); return
+    (( 34011 )); return
 }
 functions -M GL10__sget_GL_TEXTURE27 0 0
 GL10__sset_GL_TEXTURE27() {
@@ -2932,8 +2714,7 @@ GL10__sset_GL_TEXTURE27() {
 functions -M GL10__sset_GL_TEXTURE27 1 1
 typeset -gi GL10__sv_GL_TEXTURE28=0
 GL10__sget_GL_TEXTURE28() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE28 )); return
+    (( 34012 )); return
 }
 functions -M GL10__sget_GL_TEXTURE28 0 0
 GL10__sset_GL_TEXTURE28() {
@@ -2945,8 +2726,7 @@ GL10__sset_GL_TEXTURE28() {
 functions -M GL10__sset_GL_TEXTURE28 1 1
 typeset -gi GL10__sv_GL_TEXTURE29=0
 GL10__sget_GL_TEXTURE29() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE29 )); return
+    (( 34013 )); return
 }
 functions -M GL10__sget_GL_TEXTURE29 0 0
 GL10__sset_GL_TEXTURE29() {
@@ -2958,8 +2738,7 @@ GL10__sset_GL_TEXTURE29() {
 functions -M GL10__sset_GL_TEXTURE29 1 1
 typeset -gi GL10__sv_GL_TEXTURE30=0
 GL10__sget_GL_TEXTURE30() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE30 )); return
+    (( 34014 )); return
 }
 functions -M GL10__sget_GL_TEXTURE30 0 0
 GL10__sset_GL_TEXTURE30() {
@@ -2971,8 +2750,7 @@ GL10__sset_GL_TEXTURE30() {
 functions -M GL10__sset_GL_TEXTURE30 1 1
 typeset -gi GL10__sv_GL_TEXTURE31=0
 GL10__sget_GL_TEXTURE31() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TEXTURE31 )); return
+    (( 34015 )); return
 }
 functions -M GL10__sget_GL_TEXTURE31 0 0
 GL10__sset_GL_TEXTURE31() {
@@ -2984,8 +2762,7 @@ GL10__sset_GL_TEXTURE31() {
 functions -M GL10__sset_GL_TEXTURE31 1 1
 typeset -gi GL10__sv_GL_TRIANGLE_FAN=0
 GL10__sget_GL_TRIANGLE_FAN() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TRIANGLE_FAN )); return
+    (( 6 )); return
 }
 functions -M GL10__sget_GL_TRIANGLE_FAN 0 0
 GL10__sset_GL_TRIANGLE_FAN() {
@@ -2997,8 +2774,7 @@ GL10__sset_GL_TRIANGLE_FAN() {
 functions -M GL10__sset_GL_TRIANGLE_FAN 1 1
 typeset -gi GL10__sv_GL_TRIANGLE_STRIP=0
 GL10__sget_GL_TRIANGLE_STRIP() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TRIANGLE_STRIP )); return
+    (( 5 )); return
 }
 functions -M GL10__sget_GL_TRIANGLE_STRIP 0 0
 GL10__sset_GL_TRIANGLE_STRIP() {
@@ -3010,8 +2786,7 @@ GL10__sset_GL_TRIANGLE_STRIP() {
 functions -M GL10__sset_GL_TRIANGLE_STRIP 1 1
 typeset -gi GL10__sv_GL_TRIANGLES=0
 GL10__sget_GL_TRIANGLES() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TRIANGLES )); return
+    (( 4 )); return
 }
 functions -M GL10__sget_GL_TRIANGLES 0 0
 GL10__sset_GL_TRIANGLES() {
@@ -3023,8 +2798,7 @@ GL10__sset_GL_TRIANGLES() {
 functions -M GL10__sset_GL_TRIANGLES 1 1
 typeset -gi GL10__sv_GL_TRUE=0
 GL10__sget_GL_TRUE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_TRUE )); return
+    (( 1 )); return
 }
 functions -M GL10__sget_GL_TRUE 0 0
 GL10__sset_GL_TRUE() {
@@ -3036,8 +2810,7 @@ GL10__sset_GL_TRUE() {
 functions -M GL10__sset_GL_TRUE 1 1
 typeset -gi GL10__sv_GL_UNPACK_ALIGNMENT=0
 GL10__sget_GL_UNPACK_ALIGNMENT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_UNPACK_ALIGNMENT )); return
+    (( 3317 )); return
 }
 functions -M GL10__sget_GL_UNPACK_ALIGNMENT 0 0
 GL10__sset_GL_UNPACK_ALIGNMENT() {
@@ -3049,8 +2822,7 @@ GL10__sset_GL_UNPACK_ALIGNMENT() {
 functions -M GL10__sset_GL_UNPACK_ALIGNMENT 1 1
 typeset -gi GL10__sv_GL_UNSIGNED_BYTE=0
 GL10__sget_GL_UNSIGNED_BYTE() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_UNSIGNED_BYTE )); return
+    (( 5121 )); return
 }
 functions -M GL10__sget_GL_UNSIGNED_BYTE 0 0
 GL10__sset_GL_UNSIGNED_BYTE() {
@@ -3062,8 +2834,7 @@ GL10__sset_GL_UNSIGNED_BYTE() {
 functions -M GL10__sset_GL_UNSIGNED_BYTE 1 1
 typeset -gi GL10__sv_GL_UNSIGNED_SHORT=0
 GL10__sget_GL_UNSIGNED_SHORT() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_UNSIGNED_SHORT )); return
+    (( 5123 )); return
 }
 functions -M GL10__sget_GL_UNSIGNED_SHORT 0 0
 GL10__sset_GL_UNSIGNED_SHORT() {
@@ -3075,8 +2846,7 @@ GL10__sset_GL_UNSIGNED_SHORT() {
 functions -M GL10__sset_GL_UNSIGNED_SHORT 1 1
 typeset -gi GL10__sv_GL_UNSIGNED_SHORT_4_4_4_4=0
 GL10__sget_GL_UNSIGNED_SHORT_4_4_4_4() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_UNSIGNED_SHORT_4_4_4_4 )); return
+    (( 32819 )); return
 }
 functions -M GL10__sget_GL_UNSIGNED_SHORT_4_4_4_4 0 0
 GL10__sset_GL_UNSIGNED_SHORT_4_4_4_4() {
@@ -3088,8 +2858,7 @@ GL10__sset_GL_UNSIGNED_SHORT_4_4_4_4() {
 functions -M GL10__sset_GL_UNSIGNED_SHORT_4_4_4_4 1 1
 typeset -gi GL10__sv_GL_UNSIGNED_SHORT_5_5_5_1=0
 GL10__sget_GL_UNSIGNED_SHORT_5_5_5_1() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_UNSIGNED_SHORT_5_5_5_1 )); return
+    (( 32820 )); return
 }
 functions -M GL10__sget_GL_UNSIGNED_SHORT_5_5_5_1 0 0
 GL10__sset_GL_UNSIGNED_SHORT_5_5_5_1() {
@@ -3101,8 +2870,7 @@ GL10__sset_GL_UNSIGNED_SHORT_5_5_5_1() {
 functions -M GL10__sset_GL_UNSIGNED_SHORT_5_5_5_1 1 1
 typeset -gi GL10__sv_GL_UNSIGNED_SHORT_5_6_5=0
 GL10__sget_GL_UNSIGNED_SHORT_5_6_5() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_UNSIGNED_SHORT_5_6_5 )); return
+    (( 33635 )); return
 }
 functions -M GL10__sget_GL_UNSIGNED_SHORT_5_6_5 0 0
 GL10__sset_GL_UNSIGNED_SHORT_5_6_5() {
@@ -3114,8 +2882,7 @@ GL10__sset_GL_UNSIGNED_SHORT_5_6_5() {
 functions -M GL10__sset_GL_UNSIGNED_SHORT_5_6_5 1 1
 typeset -gi GL10__sv_GL_VENDOR=0
 GL10__sget_GL_VENDOR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_VENDOR )); return
+    (( 7936 )); return
 }
 functions -M GL10__sget_GL_VENDOR 0 0
 GL10__sset_GL_VENDOR() {
@@ -3127,8 +2894,7 @@ GL10__sset_GL_VENDOR() {
 functions -M GL10__sset_GL_VENDOR 1 1
 typeset -gi GL10__sv_GL_VERSION=0
 GL10__sget_GL_VERSION() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_VERSION )); return
+    (( 7938 )); return
 }
 functions -M GL10__sget_GL_VERSION 0 0
 GL10__sset_GL_VERSION() {
@@ -3140,8 +2906,7 @@ GL10__sset_GL_VERSION() {
 functions -M GL10__sset_GL_VERSION 1 1
 typeset -gi GL10__sv_GL_VERTEX_ARRAY=0
 GL10__sget_GL_VERTEX_ARRAY() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_VERTEX_ARRAY )); return
+    (( 32884 )); return
 }
 functions -M GL10__sget_GL_VERTEX_ARRAY 0 0
 GL10__sset_GL_VERTEX_ARRAY() {
@@ -3153,8 +2918,7 @@ GL10__sset_GL_VERTEX_ARRAY() {
 functions -M GL10__sset_GL_VERTEX_ARRAY 1 1
 typeset -gi GL10__sv_GL_XOR=0
 GL10__sget_GL_XOR() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_XOR )); return
+    (( 5382 )); return
 }
 functions -M GL10__sget_GL_XOR 0 0
 GL10__sset_GL_XOR() {
@@ -3166,8 +2930,7 @@ GL10__sset_GL_XOR() {
 functions -M GL10__sset_GL_XOR 1 1
 typeset -gi GL10__sv_GL_ZERO=0
 GL10__sget_GL_ZERO() {
-    (( GL10__clinit() ))
-    (( GL10__sv_GL_ZERO )); return
+    (( 0 )); return
 }
 functions -M GL10__sget_GL_ZERO 0 0
 GL10__sset_GL_ZERO() {

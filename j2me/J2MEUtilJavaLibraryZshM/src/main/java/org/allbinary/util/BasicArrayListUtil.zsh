@@ -99,13 +99,13 @@ BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
     local -i l_list=0
     (( l_list = p_list ))
-    (( jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(this), jm_size_0(l_list)) )); return
+    (( jm_getAbsoluteNextInt_1__hI__xint(BasicArrayListUtil__uget_myRandomFactory(this), jm_size_0(l_list)) )); return
     (( 0 )); return
 }
 functions -M BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList 2 2
 BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_lastMinusOneIndex=0 l_temp=0 l_size=0 l_secondSwapIndex=0 l_index=0 jfirst_N68114=0
+    local -i l_list=0 l_lastMinusOneIndex=0 l_temp=0 l_size=0 l_secondSwapIndex=0 l_index=0 jfirst_N68183=0
     (( l_list = p_list ))
     (( l_lastMinusOneIndex = ji((jm_size_0(l_list) - 2)) ))
     if (( (jexc != 0) )); then
@@ -115,21 +115,21 @@ BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList() {
     (( l_size = jidiv(l_lastMinusOneIndex, 2) ))
     (( l_secondSwapIndex = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N68114 = 1 ))
+    (( jfirst_N68183 = 1 ))
     while true; do
-        if (( (!jfirst_N68114) )); then
+        if (( (!jfirst_N68183) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68114 = 0 ))
+        (( jfirst_N68183 = 0 ))
         if (( (!jt(jb((l_index <= l_size)))) )); then
             break
         fi
         (( l_secondSwapIndex = ji((l_lastMinusOneIndex - l_index)) ))
-        (( l_temp = jm_removeAt_1__hI(l_list, l_index) ))
+        (( l_temp = jm_removeAt_1__hI__xint(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addAt_2__hIU__xint_0(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex)) ))
+        (( jm_addAt_2__hIO__xint_Any(l_list, l_index, jm_removeAt_1__hI__xint(l_list, l_secondSwapIndex)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -146,7 +146,7 @@ BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList() {
 functions -M BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList 2 2
 BasicArrayListUtil__m_log_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_S_LABEL=0 l_size=0 l_stringBuffer=0 l_index=0 jfirst_N68640=0 l_usedList=0
+    local -i l_list=0 l_S_LABEL=0 l_size=0 l_stringBuffer=0 l_index=0 jfirst_N68802=0 l_usedList=0
     (( l_list = p_list ))
     (( l_S_LABEL = jr_str(jr_lit(jls_fff68f98414677f1)) ))
     (( l_size = jm_size_0(l_list) ))
@@ -157,21 +157,21 @@ BasicArrayListUtil__m_log_1__pO__xBasicArrayList() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_size) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_size) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((l_size - 1)) ))
-    (( jfirst_N68640 = 1 ))
+    (( jfirst_N68802 = 1 ))
     while true; do
-        if (( (!jfirst_N68640) )); then
+        if (( (!jfirst_N68802) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N68640 = 0 ))
+        (( jfirst_N68802 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -179,11 +179,11 @@ BasicArrayListUtil__m_log_1__pO__xBasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_S_LABEL) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_S_LABEL) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_usedList)) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(l_usedList)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -214,39 +214,39 @@ BasicArrayListUtil__s_main_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_list, jgetf_ONE(l_commonPhoneStrings)) ))
+    (( jm_add_1__hO__xAny(l_list, jgetf_ONE(l_commonPhoneStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_list, jgetf_TWO(l_commonPhoneStrings)) ))
+    (( jm_add_1__hO__xAny(l_list, jgetf_TWO(l_commonPhoneStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_list, jgetf_THREE(l_commonPhoneStrings)) ))
+    (( jm_add_1__hO__xAny(l_list, jgetf_THREE(l_commonPhoneStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_list, jgetf_FOUR(l_commonPhoneStrings)) ))
+    (( jm_add_1__hO__xAny(l_list, jgetf_FOUR(l_commonPhoneStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_list, jgetf_FIVE(l_commonPhoneStrings)) ))
+    (( jm_add_1__hO__xAny(l_list, jgetf_FIVE(l_commonPhoneStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_list, jgetf_SIX(l_commonPhoneStrings)) ))
+    (( jm_add_1__hO__xAny(l_list, jgetf_SIX(l_commonPhoneStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_list, jgetf_SEVEN(l_commonPhoneStrings)) ))
+    (( jm_add_1__hO__xAny(l_list, jgetf_SEVEN(l_commonPhoneStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_list, jgetf_EIGHT(l_commonPhoneStrings)) ))
+    (( jm_add_1__hO__xAny(l_list, jgetf_EIGHT(l_commonPhoneStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_list, jgetf_NINE(l_commonPhoneStrings)) ))
+    (( jm_add_1__hO__xAny(l_list, jgetf_NINE(l_commonPhoneStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -36,17 +36,17 @@ Driver__clinit() {
     fi
     (( Driver__sinit = 1 ))
     (( Object__clinit() ))
-    (( Driver__sv_NULL_DRIVER = Driver__new_3(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0), Aggression__new_3(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0))) ))
+    (( Driver__sv_NULL_DRIVER = Driver__new_3(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0), Aggression__new_3(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0))) ))
     (( 0 )); return
 }
 functions -M Driver__clinit 0 0
 Driver__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( Driver__uset_turnSpeed(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
+    (( Driver__uset_turnSpeed(this, jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Driver__uset_trackPathSelectionSkill(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
+    (( Driver__uset_trackPathSelectionSkill(this, jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

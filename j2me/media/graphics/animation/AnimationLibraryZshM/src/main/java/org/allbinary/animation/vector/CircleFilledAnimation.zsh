@@ -74,11 +74,11 @@ CircleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setBasicColorP3_3__hOOI__xGraphics_0_int(CircleFilledAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
+    (( jm_setBasicColorP3_3__hOOI__xGraphics_BasicColor_int(CircleFilledAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fillRect_4__hIIII(l_graphics, l_x, l_y, CircleFilledAnimation__uget_width(this), CircleFilledAnimation__uget_height(this)) ))
+    (( jm_fillRect_4__hIIII__xint_int_int_int(l_graphics, l_x, l_y, CircleFilledAnimation__uget_width(this), CircleFilledAnimation__uget_height(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

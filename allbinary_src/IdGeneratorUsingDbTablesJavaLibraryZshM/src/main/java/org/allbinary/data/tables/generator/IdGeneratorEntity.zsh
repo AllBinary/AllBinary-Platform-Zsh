@@ -54,11 +54,11 @@ IdGeneratorEntity__init_0() {
         (( 0 )); return
     fi
     (( IdGeneratorEntity__initFields(this) ))
-    (( IdGeneratorEntity__uset_tableData(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CREATE_TABLE(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_tableName(this)), jgetf_START(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_NAME(this)), jgetf_MAX_CHAR_COLUMN_NOT_NULL(IdGeneratorEntity__uget_sqlTypeStrings(this))), IdGeneratorEntity__uget_VALUE(this)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(IdGeneratorEntity__uget_sqlTypeStrings(this))), jgetf_PRIMARY_KEY(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_NAME(this)), jgetf_END(IdGeneratorEntity__uget_sqlStrings(this))))) ))
+    (( IdGeneratorEntity__uset_tableData(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_CREATE_TABLE(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_tableName(this)), jgetf_START(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_NAME(this)), jgetf_MAX_CHAR_COLUMN_NOT_NULL(IdGeneratorEntity__uget_sqlTypeStrings(this))), IdGeneratorEntity__uget_VALUE(this)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(IdGeneratorEntity__uget_sqlTypeStrings(this))), jgetf_PRIMARY_KEY(IdGeneratorEntity__uget_sqlStrings(this))), IdGeneratorEntity__uget_NAME(this)), jgetf_END(IdGeneratorEntity__uget_sqlStrings(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AbSqlBean__m_setTableName_1__hS(this, IdGeneratorEntity__uget_tableName(this)) ))
+    (( AbSqlBean__m_setTableName_1__hS__xString(this, IdGeneratorEntity__uget_tableName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -104,7 +104,7 @@ IdGeneratorEntity__m_get_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Long__s_parseLong_1__hS(l_value) )); return
+    (( Long__s_valueOf_1__hL(Long__s_parseLong_1__hS(l_value)) )); return
     (( 0 )); return
 }
 functions -M IdGeneratorEntity__m_get_1__pS 2 2
@@ -117,7 +117,7 @@ IdGeneratorEntity__m_insert_1__pO__xBasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(IdGeneratorEntity__uget_logUtil(this), jgetf_SUCCESS(IdGeneratorEntity__uget_commonStrings(this)), this, IdGeneratorEntity__uget_INSERT(this)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(IdGeneratorEntity__uget_logUtil(this), jgetf_SUCCESS(IdGeneratorEntity__uget_commonStrings(this)), this, IdGeneratorEntity__uget_INSERT(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -126,7 +126,7 @@ IdGeneratorEntity__m_insert_1__pO__xBasicArrayList() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(IdGeneratorEntity__uget_logUtil(this), jgetf_FAILURE(IdGeneratorEntity__uget_commonStrings(this)), this, IdGeneratorEntity__uget_INSERT(this), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(IdGeneratorEntity__uget_logUtil(this), jgetf_FAILURE(IdGeneratorEntity__uget_commonStrings(this)), this, IdGeneratorEntity__uget_INSERT(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -142,11 +142,11 @@ IdGeneratorEntity__m_delete_1__pS() {
     local -i l_value=0 l_e=0
     (( l_value = p_value ))
     while true; do
-        (( AbSqlBean__m_deleteWhere_2__hSS(this, IdGeneratorEntity__uget_NAME(this), l_value) ))
+        (( AbSqlBean__m_deleteWhere_2__hSS__xString_String(this, IdGeneratorEntity__uget_NAME(this), l_value) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(IdGeneratorEntity__uget_logUtil(this), jgetf_SUCCESS(IdGeneratorEntity__uget_commonStrings(this)), this, jgetf_delete(IdGeneratorEntity__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(IdGeneratorEntity__uget_logUtil(this), jgetf_SUCCESS(IdGeneratorEntity__uget_commonStrings(this)), this, jgetf_delete(IdGeneratorEntity__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -155,7 +155,7 @@ IdGeneratorEntity__m_delete_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(IdGeneratorEntity__uget_logUtil(this), jgetf_FAILURE(IdGeneratorEntity__uget_commonStrings(this)), this, jgetf_delete(IdGeneratorEntity__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(IdGeneratorEntity__uget_logUtil(this), jgetf_FAILURE(IdGeneratorEntity__uget_commonStrings(this)), this, jgetf_delete(IdGeneratorEntity__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -204,7 +204,7 @@ functions -M IdGeneratorEntity__m_update_1__pO__xHashMap 2 2
 IdGeneratorEntity__m_createTable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_returnStr=0
-    (( l_returnStr = AbSqlBean__m_createTable_1__hS(this, IdGeneratorEntity__uget_tableData(this)) ))
+    (( l_returnStr = AbSqlBean__m_createTable_1__hS__xString(this, IdGeneratorEntity__uget_tableData(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -223,7 +223,7 @@ IdGeneratorEntity__m_deleteWhere_2__pSS() {
     local -i l_key=0 l_value=0
     (( l_key = p_key ))
     (( l_value = p_value ))
-    (( AbSqlBean__m_deleteWhere_2__hSS(this, l_key, l_value) ))
+    (( AbSqlBean__m_deleteWhere_2__hSS__xString_String(this, l_key, l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

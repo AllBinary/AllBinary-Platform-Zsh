@@ -52,7 +52,7 @@ TouchButtonAndroidResources__new_0() {
 functions -M TouchButtonAndroidResources__new_0 0 0
 TouchButtonAndroidResources__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_resourceUtil=0 l_androidResources=0 l_RESOURCE_STRING_ARRAY=0 l_RESOURCE_ARRAY=0 l_index=0 jfirst_N70449=0
+    local -i l_resourceUtil=0 l_androidResources=0 l_RESOURCE_STRING_ARRAY=0 l_RESOURCE_ARRAY=0 l_index=0 jfirst_N70792=0
     (( l_resourceUtil = ResourceUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -107,7 +107,7 @@ TouchButtonAndroidResources__m_init_0() {
             (( 0 )); return
         fi
         if (( (jt(jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_addResource_2__hSU__xString_0(l_resourceUtil, jgetf_HINT(jr_aget(l_RESOURCE_STRING_ARRAY, 2)), Integer__s_valueOf_1__hI(jgetf_ouya_o(jgetf_raw(l_androidResources)))) ))
+            (( jm_addResource_2__hSO__xString_Integer(l_resourceUtil, jgetf_HINT(jr_aget(l_RESOURCE_STRING_ARRAY, 2)), Integer__s_valueOf_1__hI(jgetf_ouya_o(jgetf_raw(l_androidResources)))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -155,16 +155,16 @@ TouchButtonAndroidResources__m_init_0() {
         fi
     fi
     (( l_index = 0 ))
-    (( jfirst_N70449 = 1 ))
+    (( jfirst_N70792 = 1 ))
     while true; do
-        if (( (!jfirst_N70449) )); then
+        if (( (!jfirst_N70792) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70449 = 0 ))
+        (( jfirst_N70792 = 0 ))
         if (( (!jt(jb((l_index < jr_alen(l_RESOURCE_ARRAY))))) )); then
             break
         fi
-        (( jm_addResource_2__hSU__xString_0(l_resourceUtil, jgetf_RESOURCE(jr_aget(l_RESOURCE_STRING_ARRAY, l_index)), Integer__s_valueOf_1__hI(jr_aget(l_RESOURCE_ARRAY, l_index))) ))
+        (( jm_addResource_2__hSO__xString_Integer(l_resourceUtil, jgetf_RESOURCE(jr_aget(l_RESOURCE_STRING_ARRAY, l_index)), Integer__s_valueOf_1__hI(jr_aget(l_RESOURCE_ARRAY, l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi

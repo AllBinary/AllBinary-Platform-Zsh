@@ -67,7 +67,7 @@ OnlyTouchButtonRecognizer__m_processStartMotionEvent_4__pIIII() {
     (( l_y = p_y ))
     (( l_deviceId = p_deviceId ))
     (( l_modifiers = p_modifiers ))
-    if (( (jt(jm_pressTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) && (jexc == 0)) )); then
+    if (( (jt(jm_pressTouchButtonInput_3__hIII__xint_int_int(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) && (jexc == 0)) )); then
         (( OnlyTouchButtonRecognizer__uset_touchButtonProcessing(this, 1) ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -85,7 +85,7 @@ OnlyTouchButtonRecognizer__m_processEndMotionEvent_4__pIIII() {
     if (( jt(OnlyTouchButtonRecognizer__uget_touchButtonProcessing(this)) )); then
         (( OnlyTouchButtonRecognizer__uset_touchButtonProcessing(this, 0) ))
     fi
-    if (( (jt(jm_releaseTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) && (jexc == 0)) )); then
+    if (( (jt(jm_releaseTouchButtonInput_3__hIII__xint_int_int(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) && (jexc == 0)) )); then
         (( 0 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -101,7 +101,7 @@ OnlyTouchButtonRecognizer__m_processDraggedMotionEvent_4__pIIII() {
     (( l_deviceId = p_deviceId ))
     (( l_modifiers = p_modifiers ))
     if (( jt(OnlyTouchButtonRecognizer__uget_touchButtonProcessing(this)) )); then
-        (( jm_pressTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId) ))
+        (( jm_pressTouchButtonInput_3__hIII__xint_int_int(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

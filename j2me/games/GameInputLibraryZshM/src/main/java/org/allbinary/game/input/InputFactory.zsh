@@ -89,7 +89,7 @@ InputFactory__s_getInstance_0() {
 functions -M InputFactory__s_getInstance_0 0 0
 InputFactory__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N68488=0
+    local -i l_size=0 l_index=0 jfirst_N68548=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -100,12 +100,12 @@ InputFactory__init_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68488 = 1 ))
+    (( jfirst_N68548 = 1 ))
     while true; do
-        if (( (!jfirst_N68488) )); then
+        if (( (!jfirst_N68548) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68488 = 0 ))
+        (( jfirst_N68548 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -151,7 +151,7 @@ InputFactory__m_getInstanceById_1__pI() {
         (( l_id = ji((0 - l_id)) ))
     fi
     if (( (jt(jb((l_id > jr_alen(InputFactory__uget_inputIntegerArray(this))))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(InputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_40bf372778d346e5))), l_id)), this, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_40bf372778d346e5))), l_id)), this, jgetf_GET_INSTANCE(InputFactory__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

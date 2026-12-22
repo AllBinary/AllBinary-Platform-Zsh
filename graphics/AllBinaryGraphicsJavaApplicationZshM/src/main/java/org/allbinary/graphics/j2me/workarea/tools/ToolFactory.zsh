@@ -96,7 +96,7 @@ ToolFactory__m_setSelectedTool_1__pS() {
     local -i l_tool=0 l_e=0
     (( l_tool = p_tool ))
     while true; do
-        (( jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_concat(ToolFactory__uget_SELECTED_LABEL(this), l_tool)) ))
+        (( jm_setStatus_1__hS__xString(StatusFactory__s_getInstance_0(), jr_concat(ToolFactory__uget_SELECTED_LABEL(this), l_tool)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -106,7 +106,7 @@ ToolFactory__m_setSelectedTool_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(ToolFactory__uget_logUtil(this), jgetf_EXCEPTION(ToolFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f6f84a9c2bf5bda2)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ToolFactory__uget_logUtil(this), jgetf_EXCEPTION(ToolFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f6f84a9c2bf5bda2)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -119,16 +119,16 @@ ToolFactory__m_setSelectedTool_1__pS() {
 functions -M ToolFactory__m_setSelectedTool_1__pS 2 2
 ToolFactory__m_getSelectedToolFactory_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jr_str(jr_lit(jls_a77379b36f390231)), ToolFactory__uget_tool(this))) ))
+    (( jm_setStatus_1__hS__xString(StatusFactory__s_getInstance_0(), jr_concat(jr_str(jr_lit(jls_a77379b36f390231)), ToolFactory__uget_tool(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((ToolFactory__uget_tool(this) != 0))) )); then
-        (( ToolFactory__uset_selectedTool(this, jm_getInstance_1__hS(GraphicItemFactory__s_getInstance_0(), ToolFactory__uget_tool(this))) ))
+        (( ToolFactory__uset_selectedTool(this, jm_getInstance_1__hS__xString(GraphicItemFactory__s_getInstance_0(), ToolFactory__uget_tool(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(ToolFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a64e10ea1382f76f)), jr_strOf(ToolFactory__uget_selectedTool(this))), this, jr_str(jr_lit(jls_58484a7cb90b24bb))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ToolFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a64e10ea1382f76f)), jr_strOf(ToolFactory__uget_selectedTool(this))), this, jr_str(jr_lit(jls_58484a7cb90b24bb))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

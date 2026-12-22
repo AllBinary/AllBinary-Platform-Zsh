@@ -47,23 +47,23 @@ OrderItemIdGenerator__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getMainPath_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderItemIdGenerator__uget_IDFILE(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderItemIdGenerator__uget_IDFILE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, UniqueIdGenerator__sget_EXT()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, UniqueIdGenerator__sget_EXT()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( UniqueIdGenerator__m_setFile_2__hSS(this, jm_toString_0(l_stringBuffer), OrderItemIdGenerator__uget_IDFILE(this)) ))
+    (( UniqueIdGenerator__m_setFile_2__hSS__xString_String(this, jm_toString_0(l_stringBuffer), OrderItemIdGenerator__uget_IDFILE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -66,7 +66,7 @@ WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initXYZ_3__hIII(l_weaponLayer, l_x, l_y, l_z) ))
+    (( jm_initXYZ_3__hIII__xint_int_int(l_weaponLayer, l_x, l_y, l_z) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

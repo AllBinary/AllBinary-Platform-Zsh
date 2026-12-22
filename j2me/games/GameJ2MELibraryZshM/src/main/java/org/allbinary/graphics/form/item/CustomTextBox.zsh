@@ -59,12 +59,12 @@ CustomTextBox__init_8() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setString_1__hS(l_textFieldItem, l_text) ))
+    (( jm_setString_1__hS__xString(l_textFieldItem, l_text) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( CustomTextBox__uset_textFieldItem(this, l_textFieldItem) ))
-    (( jm_setTitle_1__hS(this, l_label) ))
+    (( jm_setTitle_1__hS__xString(this, l_label) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -94,11 +94,11 @@ CustomTextBox__m_onEventRaw_3__pIIZ() {
     (( l_keyCode = p_keyCode ))
     (( l_deviceId = p_deviceId ))
     (( l_repeated = p_repeated ))
-    (( jm_putF_3__hSOS__xString_0_String(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CustomTextBox__uget_commonStrings(this))), l_keyCode)), this, jr_str(jr_lit(jls_83f7c317d3bd9cbf))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START(CustomTextBox__uget_commonStrings(this))), l_keyCode)), this, jr_str(jr_lit(jls_83f7c317d3bd9cbf))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_keyPressedByDevice_2__hII(this, l_keyCode, l_deviceId) ))
+    (( jm_keyPressedByDevice_2__hII__xint_int(this, l_keyCode, l_deviceId) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,7 +109,7 @@ CustomTextBox__m_keyPressed_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_keyCode=${2/#$jMIN/$jMINX}
     local -i l_keyCode=0
     (( l_keyCode = p_keyCode ))
-    (( jm_keyPressedByDevice_2__hII(this, l_keyCode, 0) ))
+    (( jm_keyPressedByDevice_2__hII__xint_int(this, l_keyCode, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -120,7 +120,7 @@ CustomTextBox__m_keyReleased_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_keyCode=${2/#$jMIN/$jMINX}
     local -i l_keyCode=0
     (( l_keyCode = p_keyCode ))
-    (( jm_keyReleasedByDevice_2__hII(this, l_keyCode, 0) ))
+    (( jm_keyReleasedByDevice_2__hII__xint_int(this, l_keyCode, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -131,7 +131,7 @@ CustomTextBox__m_keyRepeated_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_keyCode=${2/#$jMIN/$jMINX}
     local -i l_keyCode=0
     (( l_keyCode = p_keyCode ))
-    (( jm_keyRepeatedByDevice_2__hII(this, l_keyCode, 0) ))
+    (( jm_keyRepeatedByDevice_2__hII__xint_int(this, l_keyCode, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -144,7 +144,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII() {
     (( l_keyCode = p_keyCode ))
     (( l_deviceId = p_deviceId ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -152,7 +152,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_input = jm_getInstanceById_1__hI(CustomTextBox__uget_inputFactory(this), l_keyCode) ))
+        (( l_input = jm_getInstanceById_1__hI__xint(CustomTextBox__uget_inputFactory(this), l_keyCode) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -164,7 +164,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII() {
         elif (( (jexc != 0) )); then
             break
         else
-            (( jm_keyPressed_1__hI(CustomTextBox__uget_textFieldItem(this), l_keyCode) ))
+            (( jm_keyPressed_1__hI__xint(CustomTextBox__uget_textFieldItem(this), l_keyCode) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -174,7 +174,7 @@ CustomTextBox__m_keyPressedByDevice_2__pII() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(CustomTextBox__uget_logUtil(this), jgetf_EXCEPTION(CustomTextBox__uget_commonStrings(this)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(CustomTextBox__uget_logUtil(this), jgetf_EXCEPTION(CustomTextBox__uget_commonStrings(this)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -197,20 +197,20 @@ CustomTextBox__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_setColor_1__hI(l_graphics, CustomTextBox__uget_backgroundColor(this)) ))
+    (( jm_setColor_1__hI__xint(l_graphics, CustomTextBox__uget_backgroundColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(CustomTextBox__uget_displayInfo(this)), jm_getLastHeight_0(CustomTextBox__uget_displayInfo(this))) ))
+    (( jm_fillRect_4__hIIII__xint_int_int_int(l_graphics, 0, 0, jm_getLastWidth_0(CustomTextBox__uget_displayInfo(this)), jm_getLastHeight_0(CustomTextBox__uget_displayInfo(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColor_1__hI(l_graphics, CustomTextBox__uget_foregroundColor(this)) ))
+    (( jm_setColor_1__hI__xint(l_graphics, CustomTextBox__uget_foregroundColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jnot(J2MEUtil__s_isJ2ME_0())) && (jexc == 0)) )); then
-        (( jm_drawString_4__hSIII(l_graphics, jm_getTitle_0(this), 8, 1, 0) ))
+        (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jm_getTitle_0(this), 8, 1, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -72,7 +72,7 @@ ImageAnimationFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
     local -i l_instanceId=0 l_scaledImage=0 l_openGLUtil=0
     (( l_instanceId = p_instanceId ))
-    (( l_scaledImage = jm_createImage_5__hUIIII__x0_int_int_int_int(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ImageAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageAnimationFactory__uget_scaleProperties(this))) ))
+    (( l_scaledImage = jm_createImage_5__hOIIII__xImage_int_int_int_int(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ImageAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageAnimationFactory__uget_scaleProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,7 +85,7 @@ ImageAnimationFactory__m_getInstance_1__pI() {
         (( 0 )); return
     fi
     if (( (jt(jb((jt(jb((jgetf_dx(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0))) || jt(jb((jgetf_dy(ImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)))))) && (jexc == 0)) )); then
-        (( jm_processAdjust_1__hO(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), this) ))
+        (( jm_processAdjust_1__hO__xBaseImageAnimationFactory(ImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

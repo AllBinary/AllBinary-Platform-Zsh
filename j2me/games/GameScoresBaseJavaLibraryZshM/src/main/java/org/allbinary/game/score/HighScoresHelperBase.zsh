@@ -68,7 +68,7 @@ HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(HighScoresHelperBase__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_highScoresArrayP))), this, jr_str(jr_lit(jls_5ad080838834e5db))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(HighScoresHelperBase__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_highScoresArrayP))), this, jr_str(jr_lit(jls_5ad080838834e5db))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -77,7 +77,7 @@ HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(HighScoresHelperBase__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str(jr_lit(jls_5ad080838834e5db))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(HighScoresHelperBase__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_str(jr_lit(jls_5ad080838834e5db))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

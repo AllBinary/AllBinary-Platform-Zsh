@@ -54,7 +54,7 @@ RequestParams__init_0() {
         (( 0 )); return
     fi
     (( RequestParams__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(RequestParams__uget_logUtil(this), jr_str(jr_lit(jls_79825bf407f4e27f)), this, jgetf_CONSTRUCTOR(RequestParams__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RequestParams__uget_logUtil(this), jr_str(jr_lit(jls_79825bf407f4e27f)), this, jgetf_CONSTRUCTOR(RequestParams__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,7 +85,7 @@ RequestParams__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(RequestParams__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f2fc44c707a0d9fd)), jr_strOfLong(jm_size_0(jm_keySet_0(jm_getMap_0(this))))), this, jgetf_CONSTRUCTOR(RequestParams__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RequestParams__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f2fc44c707a0d9fd)), jr_strOfLong(jm_size_0(jm_keySet_0(jm_getMap_0(this))))), this, jgetf_CONSTRUCTOR(RequestParams__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,7 +117,7 @@ RequestParams__init_b_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(RequestParams__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b4a598f1a265b30c)), jr_strOfLong(jm_size_0(jm_keySet_0(jm_getMap_0(this))))), this, jgetf_CONSTRUCTOR(RequestParams__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RequestParams__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b4a598f1a265b30c)), jr_strOfLong(jm_size_0(jm_keySet_0(jm_getMap_0(this))))), this, jgetf_CONSTRUCTOR(RequestParams__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -152,7 +152,7 @@ RequestParams__m_getMap_0() {
 functions -M RequestParams__m_getMap_0 1 1
 RequestParams__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_stringBuffer=0 l_keys=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N71672=0 l_key=0 l_values=0 l_e=0
+    local -i l_document=0 l_node=0 l_stringBuffer=0 l_keys=0 l_keyArray=0 l_size=0 l_i=0 jfirst_N71818=0 l_key=0 l_values=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_node = jm_createElement_1__hS(l_document, RequestData__sget_REQUEST()) ))
@@ -176,12 +176,12 @@ RequestParams__m_toXmlNode_1__pO__xDocument() {
             break
         fi
         (( l_i = 0 ))
-        (( jfirst_N71672 = 1 ))
+        (( jfirst_N71818 = 1 ))
         while true; do
-            if (( (!jfirst_N71672) )); then
+            if (( (!jfirst_N71818) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N71672 = 0 ))
+            (( jfirst_N71818 = 0 ))
             if (( (!jt(jb((l_i < l_size)))) )); then
                 break
             fi
@@ -193,31 +193,31 @@ RequestParams__m_toXmlNode_1__pO__xDocument() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+            (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, RequestParams__uget_KEY(this)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, RequestParams__uget_KEY(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_key) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_key) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, RequestParams__uget_VALUE(this)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, RequestParams__uget_VALUE(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_aget(l_values, 0)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_aget(l_values, 0)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(RequestParams__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_030501350e24ae1b))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(RequestParams__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_030501350e24ae1b))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)))) ))
+            (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -231,7 +231,7 @@ RequestParams__m_toXmlNode_1__pO__xDocument() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(RequestParams__uget_logUtil(this), jgetf_EXCEPTION(RequestParams__uget_commonStrings(this)), this, jr_str(jr_lit(jls_030501350e24ae1b)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(RequestParams__uget_logUtil(this), jgetf_EXCEPTION(RequestParams__uget_commonStrings(this)), this, jr_str(jr_lit(jls_030501350e24ae1b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -245,7 +245,7 @@ RequestParams__m_toXmlNode_1__pO__xDocument() {
 functions -M RequestParams__m_toXmlNode_1__pO__xDocument 2 2
 RequestParams__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_keys=0 l_keyArray=0 l_size=0 l_stringBuffer=0 l_i=0 jfirst_N72624=0 l_key=0 l_values=0
+    local -i l_hashMap=0 l_keys=0 l_keyArray=0 l_size=0 l_stringBuffer=0 l_i=0 jfirst_N72945=0 l_key=0 l_values=0
     (( l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -267,12 +267,12 @@ RequestParams__m_toHashMap_0() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N72624 = 1 ))
+    (( jfirst_N72945 = 1 ))
     while true; do
-        if (( (!jfirst_N72624) )); then
+        if (( (!jfirst_N72945) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N72624 = 0 ))
+        (( jfirst_N72945 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -292,27 +292,27 @@ RequestParams__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_33d39c5355cec65c))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_33d39c5355cec65c))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(RequestParams__uget_map(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(RequestParams__uget_map(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ba4a26bc7395b730))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ba4a26bc7395b730))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_hashMap)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_hashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(RequestParams__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RequestParams__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -86,7 +86,7 @@ PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory() {
             break
         fi
         if (( jt(jb((l_gatewayName != 0))) )); then
-            (( l_paymentType = jm_get_1__hS(PaymentTypeUtil__s_getInstance_0(), l_gatewayName) ))
+            (( l_paymentType = jm_get_1__hS__xString(PaymentTypeUtil__s_getInstance_0(), l_gatewayName) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -109,12 +109,12 @@ PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU__xString_0_String_0(PaymentTransactionInterfaceFactory__uget_logUtil(this), jr_str(jr_lit(jls_c118278bbcdf8908)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(PaymentTransactionInterfaceFactory__uget_logUtil(this), jr_str(jr_lit(jls_c118278bbcdf8908)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

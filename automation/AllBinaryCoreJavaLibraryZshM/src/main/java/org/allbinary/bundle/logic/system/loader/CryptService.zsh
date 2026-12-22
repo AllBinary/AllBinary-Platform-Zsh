@@ -50,11 +50,11 @@ CryptService__init_0() {
         (( 0 )); return
     fi
     (( CryptService__initFields(this) ))
-    (( jm_init_2__hUS__x0_String(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), jr_str(jr_lit(jls_75cee90185b1b7ee))) ))
+    (( jm_init_2__hOS__xClassLoader_String(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), jr_str(jr_lit(jls_75cee90185b1b7ee))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(CryptService__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f8feddfcb7af80ec)), URLGLOBALS__s_getWebappPath_0()), this, jgetf_CONSTRUCTOR(CryptService__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(CryptService__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f8feddfcb7af80ec)), URLGLOBALS__s_getWebappPath_0()), this, jgetf_CONSTRUCTOR(CryptService__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -74,7 +74,7 @@ CryptService__new_0() {
 functions -M CryptService__new_0 0 0
 CryptService__m_getDecryptedInputStream_3__pOSO__xAbeClientInformationInterface_String_InputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_inputStream=${4/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_name=0 l_inputStream=0 l_key=0 l_decrypted=0 jret_N70653=0 l_e=0
+    local -i l_abeClientInformation=0 l_name=0 l_inputStream=0 l_key=0 l_decrypted=0 jret_N70717=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_name = p_name ))
     (( l_inputStream = p_inputStream ))
@@ -87,24 +87,24 @@ CryptService__m_getDecryptedInputStream_3__pOSO__xAbeClientInformationInterface_
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70653 = ByteArrayInputStream__new_1(l_decrypted) ))
+        (( jret_N70717 = ByteArrayInputStream__new_1(l_decrypted) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70653 )); return
+        (( jret_N70717 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this, l_abeClientInformation, l_e) ))
+        (( jm_showLicenseDialog_2__hOO__xAbeClientInformationInterface_Exception(this, l_abeClientInformation, l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this, l_abeClientInformation, l_e) ))
+        (( jm_showLicenseDialog_2__hOO__xAbeClientInformationInterface_Exception(this, l_abeClientInformation, l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -122,7 +122,7 @@ CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Excepti
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_e = p_e ))
     while true; do
-        (( jm_put_4__hSOSO__xString_0_String_Exception(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -137,7 +137,7 @@ CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Excepti
             fi
             if (( (jt(jb((l_abeLicenseInterface != AbeNoLicense__s_getInstance_0()))) && (jexc == 0)) )); then
                 if (( (jt(jm_isValid_0(l_abeLicenseInterface)) && (jexc == 0)) )); then
-                    (( jm_setText_1__hS(l_basicTextJDialog, jr_str(jr_lit(jls_e5701a0172f9eb75))) ))
+                    (( jm_setText_1__hS__xString(l_basicTextJDialog, jr_str(jr_lit(jls_e5701a0172f9eb75))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -152,7 +152,7 @@ CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Excepti
         if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
             (( l_e2 = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU__xString_0_String_0(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e2) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e2) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -160,7 +160,7 @@ CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Excepti
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addCloseListener_1__hO__xExitCloseListener(l_basicTextJDialog, ExitCloseListener__new_0()) ))
+        (( jm_addCloseListener_1__hO__xCloseJDialogListenerInterface(l_basicTextJDialog, ExitCloseListener__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -173,7 +173,7 @@ CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Excepti
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e3 = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e3) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e3) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

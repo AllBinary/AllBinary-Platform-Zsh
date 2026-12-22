@@ -167,7 +167,7 @@ ByteUtil__m_xorByte_2__pAI__xbyteA_int() {
 functions -M ByteUtil__m_xorByte_2__pAI__xbyteA_int 3 3
 ByteUtil__m_compare_2__pAA__xbyteA_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_newByteArray=${2/#$jMIN/$jMINX} p_oldByteArray=${3/#$jMIN/$jMINX}
-    local -i l_newByteArray=0 l_oldByteArray=0 l_size=0 l_index=0 jfirst_N67088=0
+    local -i l_newByteArray=0 l_oldByteArray=0 l_size=0 l_index=0 jfirst_N67330=0
     (( l_newByteArray = p_newByteArray ))
     (( l_oldByteArray = p_oldByteArray ))
     if (( (jt(jb((jr_alen(l_newByteArray) != jr_alen(l_oldByteArray)))) && (jexc == 0)) )); then
@@ -182,12 +182,12 @@ ByteUtil__m_compare_2__pAA__xbyteA_byteA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67088 = 1 ))
+    (( jfirst_N67330 = 1 ))
     while true; do
-        if (( (!jfirst_N67088) )); then
+        if (( (!jfirst_N67330) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67088 = 0 ))
+        (( jfirst_N67330 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -206,7 +206,7 @@ ByteUtil__m_compare_2__pAA__xbyteA_byteA() {
 functions -M ByteUtil__m_compare_2__pAA__xbyteA_byteA 3 3
 ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA() {
     local -i this=${1/#$jMIN/$jMINX} p_newByteArray=${2/#$jMIN/$jMINX} p_newSize=${3/#$jMIN/$jMINX} p_oldByteArray=${4/#$jMIN/$jMINX} p_stats=${5/#$jMIN/$jMINX}
-    local -i l_newByteArray=0 l_newSize=0 l_oldByteArray=0 l_stats=0 l_size=0 l_index=0 jfirst_N67576=0
+    local -i l_newByteArray=0 l_newSize=0 l_oldByteArray=0 l_stats=0 l_size=0 l_index=0 jfirst_N67918=0
     (( l_newByteArray = p_newByteArray ))
     (( l_newSize = p_newSize ))
     (( l_oldByteArray = p_oldByteArray ))
@@ -239,12 +239,12 @@ ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA() {
     fi
     (( l_size = l_newSize ))
     (( l_index = 0 ))
-    (( jfirst_N67576 = 1 ))
+    (( jfirst_N67918 = 1 ))
     while true; do
-        if (( (!jfirst_N67576) )); then
+        if (( (!jfirst_N67918) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67576 = 0 ))
+        (( jfirst_N67918 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

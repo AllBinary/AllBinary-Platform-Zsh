@@ -54,11 +54,11 @@ TerrainPatrolAI__init_3() {
         (( 0 )); return
     fi
     (( TerrainPatrolAI__initFields(this) ))
-    (( jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this)) ))
+    (( jm_addListener_1__hO__xTerrainEventListener(TerrainEventHandler__s_getInstance_1__hO__xAny(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_onTerrainEvent_1__hU(TerrainPatrolAI__uget_terrainEventListener(this), jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), TerrainPatrolAI__uget_CLIFF(this))) ))
+    (( jm_onTerrainEvent_1__hO__xTerrainEvent(TerrainPatrolAI__uget_terrainEventListener(this), jm_getNext_1__hO__xBasicTerrainInfo(TerrainEventCircularStaticPool__s_getInstance_0(), TerrainPatrolAI__uget_CLIFF(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,7 +92,7 @@ TerrainPatrolAI__m_update_0() {
 functions -M TerrainPatrolAI__m_update_0 1 1
 TerrainPatrolAI__m_changeDirectionIfCliffReached_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N71657=0 l_terrainEvent=0 l_basicTerrainInfo=0 l_angle=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N71727=0 l_terrainEvent=0 l_basicTerrainInfo=0 l_angle=0
     (( l_list = jm_getList_0(TerrainPatrolAI__uget_terrainEventListener(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -102,16 +102,16 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71657 = 1 ))
+    (( jfirst_N71727 = 1 ))
     while true; do
-        if (( (!jfirst_N71657) )); then
+        if (( (!jfirst_N71727) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71657 = 0 ))
+        (( jfirst_N71727 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_terrainEvent = jm_removeAt_1__hI(l_list, l_index) ))
+        (( l_terrainEvent = jm_removeAt_1__hI__xint(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -129,7 +129,7 @@ TerrainPatrolAI__m_changeDirectionIfCliffReached_0() {
                 break
             fi
             if (( jt(jnot(TerrainPatrolAI__uget_isFollowLimitedByTerrain(this))) )); then
-                (( jm_putF_3__hSOS__xString_0_String(TerrainPatrolAI__uget_logUtil(this), jr_str(jr_lit(jls_40777b450ae52fc8)), this, jr_str(jr_lit(jls_30aacec03300e913))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(TerrainPatrolAI__uget_logUtil(this), jr_str(jr_lit(jls_40777b450ae52fc8)), this, jr_str(jr_lit(jls_30aacec03300e913))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

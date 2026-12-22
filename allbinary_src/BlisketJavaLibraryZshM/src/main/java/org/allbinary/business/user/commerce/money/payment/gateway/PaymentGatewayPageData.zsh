@@ -116,15 +116,15 @@ PaymentGatewayPageData__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_location) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_location) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_580f44f85ea64ea1))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_580f44f85ea64ea1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,19 +132,19 @@ PaymentGatewayPageData__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_paymentMethodString) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_paymentMethodString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f6b1b4f2f9ad47f1))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_f6b1b4f2f9ad47f1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -152,19 +152,19 @@ PaymentGatewayPageData__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_paymentMethodString) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_paymentMethodString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f99b6401c2041c9a))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_f99b6401c2041c9a))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -172,19 +172,19 @@ PaymentGatewayPageData__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_paymentMethodString) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_paymentMethodString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_dbc35237d4fe2c0c))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_dbc35237d4fe2c0c))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -192,19 +192,19 @@ PaymentGatewayPageData__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_paymentMethodString) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_paymentMethodString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_87c479a4b4275a89))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_87c479a4b4275a89))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -212,19 +212,19 @@ PaymentGatewayPageData__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_paymentMethodString) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_paymentMethodString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_665e1bf7d90e3d9a))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_665e1bf7d90e3d9a))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -232,19 +232,19 @@ PaymentGatewayPageData__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_paymentMethodString) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_paymentMethodString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1883afcc42727142))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1883afcc42727142))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -252,19 +252,19 @@ PaymentGatewayPageData__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_paymentMethodString) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_paymentMethodString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_11fcdf771cc54967))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_11fcdf771cc54967))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -272,19 +272,19 @@ PaymentGatewayPageData__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_paymentMethodString) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_paymentMethodString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ac9e5ae9de6d625b))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ac9e5ae9de6d625b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -134,7 +134,7 @@ AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -143,7 +143,7 @@ AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject() {
 functions -M AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 AllBinaryGameLayer__m_onViewPositionChangeEvent_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_onChangeEvent_1__hU(this, AllBinaryGameLayer__uget_viewPositionEvent(this)) ))
+    (( jm_onChangeEvent_1__hO__xViewPositionEvent(this, AllBinaryGameLayer__uget_viewPositionEvent(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -154,15 +154,15 @@ AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManagerEvent=${2/#$jMIN/$jMINX}
     local -i l_layerManagerEvent=0
     (( l_layerManagerEvent = p_layerManagerEvent ))
-    if (( (jt(GameLayerUtil__s_isOnScreen_1__hO(this)) && (jexc == 0)) )); then
-        (( jm_setVisible_1__hZ(this, 1) ))
+    if (( (jt(GameLayerUtil__s_isOnScreen_1__hO__xAllBinaryLayer(this)) && (jexc == 0)) )); then
+        (( jm_setVisible_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setVisible_1__hZ(this, 0) ))
+        (( jm_setVisible_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -197,11 +197,11 @@ AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_2__hOO__xGraphics_0(AllBinaryGameLayer__uget_basicSetColorUtil(this), l_graphics, AllBinaryGameLayer__uget_RED(this)) ))
+    (( jm_setBasicColorP_2__hOO__xGraphics_BasicColor(AllBinaryGameLayer__uget_basicSetColorUtil(this), l_graphics, AllBinaryGameLayer__uget_RED(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawRect_4__hIIII(l_graphics, l_viewX, l_viewY, jm_getWidth_0(this), jm_getHeight_0(this)) ))
+    (( jm_drawRect_4__hIIII__xint_int_int_int(l_graphics, l_viewX, l_viewY, jm_getWidth_0(this), jm_getHeight_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -212,11 +212,11 @@ AllBinaryGameLayer__m_setWidth_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX}
     local -i l_width=0
     (( l_width = p_width ))
-    (( AllBinaryLayer__m_setLayerWidth_1__hI(this, l_width) ))
+    (( AllBinaryLayer__m_setLayerWidth_1__hI__xint(this, l_width) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHalfWidth_1__hI(this, jishr(l_width, 1)) ))
+    (( jm_setHalfWidth_1__hI__xint(this, jishr(l_width, 1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -227,11 +227,11 @@ AllBinaryGameLayer__m_setHeight_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_height=${2/#$jMIN/$jMINX}
     local -i l_height=0
     (( l_height = p_height ))
-    (( AllBinaryLayer__m_setLayerHeight_1__hI(this, l_height) ))
+    (( AllBinaryLayer__m_setLayerHeight_1__hI__xint(this, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHalfHeight_1__hI(this, jishr(l_height, 1)) ))
+    (( jm_setHalfHeight_1__hI__xint(this, jishr(l_height, 1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

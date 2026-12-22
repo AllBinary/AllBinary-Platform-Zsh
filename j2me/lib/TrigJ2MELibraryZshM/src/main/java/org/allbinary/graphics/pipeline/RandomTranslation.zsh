@@ -60,11 +60,11 @@ RandomTranslation__s_getInstance_2__pOI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_x = ji((0 - jm_getNextInt_1__hI(l_myRandomFactory, l_howMuch))) ))
+    (( l_x = ji((0 - jm_getNextInt_1__hI__xint(l_myRandomFactory, l_howMuch))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_y = jm_getNextInt_1__hI(l_myRandomFactory, l_howMuch) ))
+    (( l_y = jm_getNextInt_1__hI__xint(l_myRandomFactory, l_howMuch) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,7 +76,7 @@ RandomTranslation__s_getInstance_2__pOI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_translate_2__hII(l_graphicsPipe, l_x, l_y) ))
+    (( jm_translate_2__hII__xint_int(l_graphicsPipe, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

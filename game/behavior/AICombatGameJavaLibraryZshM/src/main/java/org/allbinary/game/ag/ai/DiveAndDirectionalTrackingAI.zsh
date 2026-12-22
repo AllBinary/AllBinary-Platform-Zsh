@@ -52,7 +52,7 @@ DiveAndDirectionalTrackingAI__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( DiveAndDirectionalTrackingAI__uset_directionOfTarget(this, Direction__s_getInstance_1__hI(0)) ))
+    (( DiveAndDirectionalTrackingAI__uset_directionOfTarget(this, Direction__s_getInstance_1__hI__xint(0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,7 +101,7 @@ DiveAndDirectionalTrackingAI__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListenerInterface_1__hO(DestroyedEventHandler__s_getInstance_0(), this) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(DestroyedEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -169,7 +169,7 @@ DiveAndDirectionalTrackingAI__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListenerInterface_1__hO(TrackingEventHandler__s_getInstance_0(), this) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(TrackingEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -185,7 +185,7 @@ DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_lastTrackingEvent = jm_removeAt_1__hI(DiveAndDirectionalTrackingAI__uget_list(this), 0) ))
+    (( l_lastTrackingEvent = jm_removeAt_1__hI__xint(DiveAndDirectionalTrackingAI__uget_list(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -229,7 +229,7 @@ DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jm_abs_1__hI(DiveAndDirectionalTrackingAI__uget_mathUtil(this), l_yDistance) > jm_abs_1__hI(DiveAndDirectionalTrackingAI__uget_mathUtil(this), l_xDistance)))) && (jexc == 0)) )); then
+    if (( (jt(jb((jm_abs_1__hI__xint(DiveAndDirectionalTrackingAI__uget_mathUtil(this), l_yDistance) > jm_abs_1__hI__xint(DiveAndDirectionalTrackingAI__uget_mathUtil(this), l_xDistance)))) && (jexc == 0)) )); then
         if (( jt(jb((l_yDistance > DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this)))) )); then
             (( DiveAndDirectionalTrackingAI__uset_directionOfTarget(this, jgetf_UP(l_directionFactory)) ))
             if (( (jexc != 0) )); then
@@ -266,14 +266,14 @@ DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager() {
     fi
     if (( jt(DiveAndDirectionalTrackingAI__uget_initialDropped(this)) )); then
         if (( (jt(jb((jt(jb((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) == jgetf_UP(l_directionFactory)))) || jt(jb((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) == jgetf_DOWN(l_directionFactory))))))) && (jexc == 0)) )); then
-            (( jm_verticalTargeting_1__hI(this, l_x) ))
+            (( jm_verticalTargeting_1__hI__xint(this, l_x) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         elif (( (jt(jb((jt(jb((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) == jgetf_LEFT(l_directionFactory)))) || jt(jb((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) == jgetf_RIGHT(l_directionFactory))))))) && (jexc == 0)) )); then
-            (( jm_horizontalTargeting_1__hI(this, l_y) ))
+            (( jm_horizontalTargeting_1__hI__xint(this, l_y) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -366,7 +366,7 @@ DiveAndDirectionalTrackingAI__m_setDive_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this) ))
+    (( jm_removeListener_1__hO__xEventListenerInterface(TrackingEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -375,15 +375,15 @@ DiveAndDirectionalTrackingAI__m_setDive_0() {
 functions -M DiveAndDirectionalTrackingAI__m_setDive_0 1 1
 DiveAndDirectionalTrackingAI__m_moveRight_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setLastDirection_1__hU(this, jgetf_RIGHT(DiveAndDirectionalTrackingAI__uget_directionFactory(this))) ))
+    (( jm_setLastDirection_1__hO__xDirection(this, jgetf_RIGHT(DiveAndDirectionalTrackingAI__uget_directionFactory(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_lastDirection(this)) ))
+    (( jm_setFrameByDirection_1__hO__xDirection(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_lastDirection(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
+    (( jm_visit_1__hO__xAny(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -392,15 +392,15 @@ DiveAndDirectionalTrackingAI__m_moveRight_0() {
 functions -M DiveAndDirectionalTrackingAI__m_moveRight_0 1 1
 DiveAndDirectionalTrackingAI__m_moveLeft_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setLastDirection_1__hU(this, jgetf_LEFT(DiveAndDirectionalTrackingAI__uget_directionFactory(this))) ))
+    (( jm_setLastDirection_1__hO__xDirection(this, jgetf_LEFT(DiveAndDirectionalTrackingAI__uget_directionFactory(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_lastDirection(this)) ))
+    (( jm_setFrameByDirection_1__hO__xDirection(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_lastDirection(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
+    (( jm_visit_1__hO__xAny(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -409,15 +409,15 @@ DiveAndDirectionalTrackingAI__m_moveLeft_0() {
 functions -M DiveAndDirectionalTrackingAI__m_moveLeft_0 1 1
 DiveAndDirectionalTrackingAI__m_moveDown_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setLastDirection_1__hU(this, jgetf_DOWN(DiveAndDirectionalTrackingAI__uget_directionFactory(this))) ))
+    (( jm_setLastDirection_1__hO__xDirection(this, jgetf_DOWN(DiveAndDirectionalTrackingAI__uget_directionFactory(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_lastDirection(this)) ))
+    (( jm_setFrameByDirection_1__hO__xDirection(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_lastDirection(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
+    (( jm_visit_1__hO__xAny(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -426,15 +426,15 @@ DiveAndDirectionalTrackingAI__m_moveDown_0() {
 functions -M DiveAndDirectionalTrackingAI__m_moveDown_0 1 1
 DiveAndDirectionalTrackingAI__m_moveUp_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setLastDirection_1__hU(this, jgetf_UP(DiveAndDirectionalTrackingAI__uget_directionFactory(this))) ))
+    (( jm_setLastDirection_1__hO__xDirection(this, jgetf_UP(DiveAndDirectionalTrackingAI__uget_directionFactory(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_lastDirection(this)) ))
+    (( jm_setFrameByDirection_1__hO__xDirection(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_lastDirection(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
+    (( jm_visit_1__hO__xAny(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -443,11 +443,11 @@ DiveAndDirectionalTrackingAI__m_moveUp_0() {
 functions -M DiveAndDirectionalTrackingAI__m_moveUp_0 1 1
 DiveAndDirectionalTrackingAI__m_dive_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_directionOfTarget(this)) ))
+    (( jm_setFrameByDirection_1__hO__xDirection(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_directionOfTarget(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
+    (( jm_visit_1__hO__xAny(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -456,7 +456,7 @@ DiveAndDirectionalTrackingAI__m_dive_0() {
 functions -M DiveAndDirectionalTrackingAI__m_dive_0 1 1
 DiveAndDirectionalTrackingAI__m_attack_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1()) ))
+    (( BasicAI__m_processKeyAI_1__hI__xint(this, Canvas__sget_KEY_NUM1()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -465,9 +465,9 @@ DiveAndDirectionalTrackingAI__m_attack_0() {
 functions -M DiveAndDirectionalTrackingAI__m_attack_0 1 1
 DiveAndDirectionalTrackingAI__m_drop_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_isTime_1__hL(DiveAndDirectionalTrackingAI__uget_timeDelayHelper(this), jgetf_startTime(DiveAndDirectionalTrackingAI__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
+    if (( (jt(jm_isTime_1__hL__xlong(DiveAndDirectionalTrackingAI__uget_timeDelayHelper(this), jgetf_startTime(DiveAndDirectionalTrackingAI__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
         (( DiveAndDirectionalTrackingAI__uset_initialDropped(this, 1) ))
-        (( jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
+        (( jm_visit_1__hO__xAny(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -529,7 +529,7 @@ DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -540,7 +540,7 @@ DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_trackingEvent=${2/#$jMIN/$jMINX}
     local -i l_trackingEvent=0
     (( l_trackingEvent = p_trackingEvent ))
-    (( jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent) ))
+    (( jm_add_1__hO__xAny(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -552,11 +552,11 @@ DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent() {
     local -i l_destroyedEvent=0
     (( l_destroyedEvent = p_destroyedEvent ))
     if (( (jt(jb((jm_getOwnerLayerInterface_0(this) == jm_getLayerInterface_0(l_destroyedEvent)))) && (jexc == 0)) )); then
-        (( jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this) ))
+        (( jm_removeListener_1__hO__xEventListenerInterface(TrackingEventHandler__s_getInstance_0(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_removeListener_1__hO(DestroyedEventHandler__s_getInstance_0(), this) ))
+        (( jm_removeListener_1__hO__xEventListenerInterface(DestroyedEventHandler__s_getInstance_0(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -580,7 +580,7 @@ DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection() {
         (( 0 )); return
     fi
     if (( jt(jb((l_value < 4))) )); then
-        (( BasicAI__m_setLastKey_1__hI(this, jr_aget(DiveAndDirectionalTrackingAI__uget_directionToKeyMap(this), l_value)) ))
+        (( BasicAI__m_setLastKey_1__hI__xint(this, jr_aget(DiveAndDirectionalTrackingAI__uget_directionToKeyMap(this), l_value)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -592,7 +592,7 @@ DiveAndDirectionalTrackingAI__m_setLastKey_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_lastKey=${2/#$jMIN/$jMINX}
     local -i l_lastKey=0
     (( l_lastKey = p_lastKey ))
-    (( BasicAI__m_setLastKey_1__hI(this, l_lastKey) ))
+    (( BasicAI__m_setLastKey_1__hI__xint(this, l_lastKey) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -641,15 +641,15 @@ DiveAndDirectionalTrackingAI__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, BasicAI__m_toString_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, BasicAI__m_toString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c0a7aea212839e2f))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c0a7aea212839e2f))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getLastDirection_0(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), jm_getLastDirection_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -18,8 +18,7 @@
 typeset -gi FinalPositionRaceTrackFactory__sinit=0
 typeset -gi FinalPositionRaceTrackFactory__sv_FIRST_POSITION=0
 FinalPositionRaceTrackFactory__sget_FIRST_POSITION() {
-    (( FinalPositionRaceTrackFactory__clinit() ))
-    (( FinalPositionRaceTrackFactory__sv_FIRST_POSITION )); return
+    (( 1 )); return
 }
 functions -M FinalPositionRaceTrackFactory__sget_FIRST_POSITION 0 0
 FinalPositionRaceTrackFactory__sset_FIRST_POSITION() {

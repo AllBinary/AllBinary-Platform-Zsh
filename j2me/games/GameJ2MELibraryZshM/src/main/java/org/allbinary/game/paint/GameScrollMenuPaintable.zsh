@@ -46,7 +46,7 @@ GameScrollMenuPaintable__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListenerInterface_1__hO(ColorChangeEventHandler__s_getInstance_0(), this) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(ColorChangeEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -69,7 +69,7 @@ GameScrollMenuPaintable__m_setState_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_state=${2/#$jMIN/$jMINX}
     local -i l_state=0
     (( l_state = p_state ))
-    (( jm_setCurrentStatePaintable_1__hU(this, jm_getMainDemoStatePaintable_0(this)) ))
+    (( jm_setCurrentStatePaintable_1__hO__xPaintable(this, jm_getMainDemoStatePaintable_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,7 +85,7 @@ GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject() {
 functions -M GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject 2 2
 GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
-    local -i l_basicColor=0 l_mainGameDemoStatePaintable=0 l_formPaintable=0 l_scrollSelectionForm=0 l_item=0 l_stringComponent=0 l_index=0 jfirst_N74595=0
+    local -i l_basicColor=0 l_mainGameDemoStatePaintable=0 l_formPaintable=0 l_scrollSelectionForm=0 l_item=0 l_stringComponent=0 l_index=0 jfirst_N74669=0
     (( l_basicColor = p_basicColor ))
     (( l_mainGameDemoStatePaintable = jm_getMainDemoStatePaintable_0(this) ))
     if (( (jexc != 0) )); then
@@ -110,16 +110,16 @@ GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor() {
     (( l_item = 0 ))
     (( l_stringComponent = 0 ))
     (( l_index = ji((jm_size_0(l_scrollSelectionForm) - 1)) ))
-    (( jfirst_N74595 = 1 ))
+    (( jfirst_N74669 = 1 ))
     while true; do
-        if (( (!jfirst_N74595) )); then
+        if (( (!jfirst_N74669) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N74595 = 0 ))
+        (( jfirst_N74669 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_item = jm_get_1__hI(l_scrollSelectionForm, l_index) ))
+        (( l_item = jm_get_1__hI__xint(l_scrollSelectionForm, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -100,23 +100,23 @@ PlatformFormInputMappingFactory__m_getOrCreate_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_gameKeyFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_gameKeyFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_gameKeyFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_gameKeyFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_gameKeyFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_gameKeyFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_gameKeyFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_gameKeyFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_GAME_A(l_gameKeyFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_GAME_A(l_gameKeyFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -133,7 +133,7 @@ PlatformFormInputMappingFactory__m_getOrCreate_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(PlatformFormInputMappingFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(PlatformFormInputMappingFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

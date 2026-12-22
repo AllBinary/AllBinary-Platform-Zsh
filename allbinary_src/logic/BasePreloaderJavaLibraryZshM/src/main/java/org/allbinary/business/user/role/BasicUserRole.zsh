@@ -72,7 +72,7 @@ BasicUserRole__init_5() {
     (( BasicUserRole__uset_displayValue(this, l_aDisplayValue) ))
     (( BasicUserRole__uset_sessionTimeout(this, l_aSessionTimeout) ))
     (( BasicUserRole__uset_sessionInactivityTimeout(this, l_aSessionInactivityTimeout) ))
-    (( jm_add_1__hO(jgetf_roleVector(BasicUserRoles__s_getInstance_0()), this) ))
+    (( jm_add_1__hO__xAny(jgetf_roleVector(BasicUserRoles__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

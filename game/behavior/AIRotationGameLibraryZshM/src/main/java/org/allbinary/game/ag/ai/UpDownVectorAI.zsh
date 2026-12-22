@@ -53,7 +53,7 @@ UpDownVectorAI__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(UpDownVectorAI__uget_velocityInterface(this)), 0) ))
+    (( jm_setint_1__hI__xint(jm_getVelocityYBasicDecimalP_0(UpDownVectorAI__uget_velocityInterface(this)), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,11 +85,11 @@ UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setint_1__hI(l_basicDecimal, 0) ))
+        (( jm_setint_1__hI__xint(l_basicDecimal, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_addint_1__hI(l_basicDecimal, l_y) ))
+        (( jm_addint_1__hI__xint(l_basicDecimal, l_y) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -99,11 +99,11 @@ UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setint_1__hI(l_basicDecimal, 0) ))
+        (( jm_setint_1__hI__xint(l_basicDecimal, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_subtractint_1__hI(l_basicDecimal, l_y) ))
+        (( jm_subtractint_1__hI__xint(l_basicDecimal, l_y) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

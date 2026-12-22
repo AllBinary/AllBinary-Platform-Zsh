@@ -62,15 +62,15 @@ HighScoreCommandsBaseFactory__new_1() {
 functions -M HighScoreCommandsBaseFactory__new_1 1 1
 HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
-    local -i l_command=0 l_index=0 jfirst_N69178=0
+    local -i l_command=0 l_index=0 jfirst_N69188=0
     (( l_command = p_command ))
     (( l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)) ))
-    (( jfirst_N69178 = 1 ))
+    (( jfirst_N69188 = 1 ))
     while true; do
-        if (( (!jfirst_N69178) )); then
+        if (( (!jfirst_N69188) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N69178 = 0 ))
+        (( jfirst_N69188 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -89,15 +89,15 @@ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand() {
 functions -M HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand 2 2
 HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
-    local -i l_command=0 l_index=0 jfirst_N69381=0
+    local -i l_command=0 l_index=0 jfirst_N69429=0
     (( l_command = p_command ))
     (( l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)) ))
-    (( jfirst_N69381 = 1 ))
+    (( jfirst_N69429 = 1 ))
     while true; do
-        if (( (!jfirst_N69381) )); then
+        if (( (!jfirst_N69429) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N69381 = 0 ))
+        (( jfirst_N69429 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi

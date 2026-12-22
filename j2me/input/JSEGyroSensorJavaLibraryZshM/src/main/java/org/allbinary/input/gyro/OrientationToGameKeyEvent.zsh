@@ -42,7 +42,7 @@ OrientationToGameKeyEvent__init_0() {
         (( 0 )); return
     fi
     (( OrientationToGameKeyEvent__initFields(this) ))
-    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, NoGyroSensor__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

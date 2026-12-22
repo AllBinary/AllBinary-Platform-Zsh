@@ -271,7 +271,7 @@ RotationImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_filePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), l_name), jgetf_PNG_EXTENSION(RotationImageJPanel__uget_imageStrings(this)))) ))
+        (( l_filePath = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), l_name), jgetf_PNG_EXTENSION(RotationImageJPanel__uget_imageStrings(this)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -286,7 +286,7 @@ RotationImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(RotationImageJPanel__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_f7140518dbd0003e)), jr_strOf(l_file)), jr_str(jr_lit(jls_921d6e3407d2d836))), jr_strOfBool(l_isWritten)), this, jgetf_RUN(RotationImageJPanel__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RotationImageJPanel__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_f7140518dbd0003e)), jr_strOf(l_file)), jr_str(jr_lit(jls_921d6e3407d2d836))), jr_strOfBool(l_isWritten)), this, jgetf_RUN(RotationImageJPanel__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -329,11 +329,11 @@ RotationImageJPanel_1__m_run_0() {
         (( 0 )); return
     fi
     while true; do
-        (( l_angleAsString = jm_getSelectedItem_0(RotationImageJPanel_1__uget_totalAngleJComboBox(this)) ))
+        (( l_angleAsString = jm_getSelectedItem_0(jgetf_totalAngleJComboBox(RotationImageJPanel_1__uget_jouter(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_process_3__hUSO__x0_String_0(ImageArrayRotationUtil__s_getInstance_0(), jm_getImageProcessorInput_0(RotationImageJPanel_1__uget_jouter(this)), l_angleAsString, RotationImageJPanel_1__uget_jouter(this)) ))
+        (( jm_process_3__hOSO__xImageProcessorInput_String_ImageProcessedVisitor(ImageArrayRotationUtil__s_getInstance_0(), jm_getImageProcessorInput_0(RotationImageJPanel_1__uget_jouter(this)), l_angleAsString, RotationImageJPanel_1__uget_jouter(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -342,7 +342,7 @@ RotationImageJPanel_1__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(RotationImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(RotationImageJPanel_1__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(RotationImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(RotationImageJPanel_1__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -385,8 +385,8 @@ RotationImageJPanel_2__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    if (( jt(jb((RotationImageJPanel_2__uget_result(this) != 0))) )); then
-        (( jm_drawImage_6__hUIIUUN__x0_int_int_0_0_0(l_graphics, RotationImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(RotationImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(RotationImageJPanel_2__uget_result(this), 0), 0) ))
+    if (( jt(jb((jgetf_result(RotationImageJPanel_2__uget_jouter(this)) != 0))) )); then
+        (( jm_drawImage_6__hOIIIIN__xBufferedImage_int_int_int_int_0(l_graphics, jgetf_result(RotationImageJPanel_2__uget_jouter(this)), 0, 0, jm_getWidth_1__hN(jgetf_result(RotationImageJPanel_2__uget_jouter(this)), 0), jm_getHeight_1__hN(jgetf_result(RotationImageJPanel_2__uget_jouter(this)), 0), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -426,7 +426,7 @@ RotationImageJPanel_3__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( RotationImageJPanel_3__u_generateJButtonActionPerformed_1__hU__xActionEvent(this, l_evt) ))
+    (( RotationImageJPanel_3__u_generateJButtonActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -465,7 +465,7 @@ RotationImageJPanel_4__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( RotationImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU__xActionEvent(this, l_evt) ))
+    (( RotationImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

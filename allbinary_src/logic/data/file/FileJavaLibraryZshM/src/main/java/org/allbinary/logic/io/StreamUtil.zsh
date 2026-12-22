@@ -107,13 +107,13 @@ StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA() {
 functions -M StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA 4 4
 StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_outputStream2=${3/#$jMIN/$jMINX} p_byteArray=${4/#$jMIN/$jMINX}
-    local -i l_inputStream=0 l_outputStream2=0 l_byteArray=0 l_outputStream=0 jretv=0 jretf=0 l_e=0 jsave_N69233=0
+    local -i l_inputStream=0 l_outputStream2=0 l_byteArray=0 l_outputStream=0 jretv=0 jretf=0 l_e=0 jsave_N69286=0
     (( l_inputStream = p_inputStream ))
     (( l_outputStream2 = p_outputStream2 ))
     (( l_byteArray = p_byteArray ))
     (( l_outputStream = l_outputStream2 ))
     while true; do
-        (( jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(this, l_inputStream, l_outputStream, l_byteArray) ))
+        (( jm_get_3__hOOA__xInputStream_OutputStream_byteA(this, l_inputStream, l_outputStream, l_byteArray) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -136,14 +136,14 @@ StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA() {
         fi
         break
     done
-    (( jsave_N69233 = jexc ))
+    (( jsave_N69286 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream) ))
+    (( jm_close_1__hO__xCloseable(this, l_outputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N69233 ))
+        (( jexc = jsave_N69286 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -175,7 +175,7 @@ StreamUtil__m_close_1__pO__xCloseable() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(StreamUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CLOSE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(StreamUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CLOSE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

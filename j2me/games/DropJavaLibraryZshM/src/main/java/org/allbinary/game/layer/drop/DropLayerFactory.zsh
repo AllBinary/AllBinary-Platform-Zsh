@@ -97,7 +97,7 @@ DropLayerFactory__m_getSize_0() {
 functions -M DropLayerFactory__m_getSize_0 1 1
 DropLayerFactory__m_getRandomInstance_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_getRandom_1__hO(DropLayerFactory__uget_basicArrayListUtil(this), DropLayerFactory__uget_list(this)) )); return
+    (( jm_getRandom_1__hO__xBasicArrayList(DropLayerFactory__uget_basicArrayListUtil(this), DropLayerFactory__uget_list(this)) )); return
     (( 0 )); return
 }
 functions -M DropLayerFactory__m_getRandomInstance_0 1 1
@@ -105,7 +105,7 @@ DropLayerFactory__m_add_1__pO__xPickedUpLayerInterfaceFactoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterfaceFactoryInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterfaceFactoryInterface=0
     (( l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface ))
-    (( jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface) ))
+    (( jm_add_1__hO__xAny(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

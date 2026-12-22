@@ -46,7 +46,7 @@ WeaponLayerArrayLayerCircularStaticPool__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( WeaponLayerArrayLayerCircularStaticPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))) ))
+    (( WeaponLayerArrayLayerCircularStaticPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -93,14 +93,14 @@ WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0() {
 functions -M WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0 0 0
 WeaponLayerArrayLayerCircularStaticPool__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N72138=0
+    local -i l_index=0 jfirst_N72173=0
     (( l_index = 0 ))
-    (( jfirst_N72138 = 1 ))
+    (( jfirst_N72173 = 1 ))
     while true; do
-        if (( (!jfirst_N72138) )); then
+        if (( (!jfirst_N72173) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72138 = 0 ))
+        (( jfirst_N72173 = 0 ))
         if (( (!jt(jb((l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))))) )); then
             break
         fi
@@ -148,7 +148,7 @@ WeaponLayerArrayLayerCircularStaticPool__m_getInstanceArray_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_size=${2/#$jMIN/$jMINX}
     local -i l_size=0 l_weaponLayerArray=0
     (( l_size = p_size ))
-    (( l_weaponLayerArray = jr_aget(jm_getWeaponLayerArrays_1__hI(this, l_size), jm_getIndex_0(WeaponLayerArrayLayerCircularStaticPool__uget_circularIndexUtil(this))) ))
+    (( l_weaponLayerArray = jr_aget(jm_getWeaponLayerArrays_1__hI__xint(this, l_size), jm_getIndex_0(WeaponLayerArrayLayerCircularStaticPool__uget_circularIndexUtil(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

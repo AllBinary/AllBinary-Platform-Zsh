@@ -42,11 +42,11 @@ UserConfiguration__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( UserConfiguration__uset_timeCreated(this, TimeCreated__new_1(0)) ))
+    (( UserConfiguration__uset_timeCreated(this, TimeCreated__new_b_1(0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( UserConfiguration__uset_timeLastModified(this, TimeLastModified__new_1(0)) ))
+    (( UserConfiguration__uset_timeLastModified(this, TimeLastModified__new_b_1(0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

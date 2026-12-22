@@ -59,7 +59,7 @@ SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinary
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,7 +76,7 @@ SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureIn
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent) ))
+        (( jm_fireEvent_1__hO__xAllBinaryEventObject(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -89,7 +89,7 @@ SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureIn
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(SingleKeyPressGameKeyFromMotionGestureEventListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_0dc656ae0e2d8f4c)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(SingleKeyPressGameKeyFromMotionGestureEventListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_0dc656ae0e2d8f4c)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

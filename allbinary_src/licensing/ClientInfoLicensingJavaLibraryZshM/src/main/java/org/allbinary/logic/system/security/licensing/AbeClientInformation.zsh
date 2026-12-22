@@ -66,7 +66,7 @@ AbeClientInformation__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_licenseInitInfo=0 l_stringValidationUtil=0 l_NONE=0 l_commonStrings=0 l_e=0 l_logUtil=0
     while true; do
-        (( jm_setOperatingSystemInterface_1__hU(this, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())) ))
+        (( jm_setOperatingSystemInterface_1__hO__xGenericOperatingSystem(this, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -74,11 +74,11 @@ AbeClientInformation__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setLicenseId_1__hS(this, jm_getLicenseId_0(l_licenseInitInfo)) ))
+        (( jm_setLicenseId_1__hS__xString(this, jm_getLicenseId_0(l_licenseInitInfo)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setLicenseServers_1__hU(this, jm_getServerList_0(l_licenseInitInfo)) ))
+        (( jm_setLicenseServers_1__hO__xBasicArrayList(this, jm_getServerList_0(l_licenseInitInfo)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -86,9 +86,9 @@ AbeClientInformation__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getLicenseId_0(this))) && (jexc == 0)) )); then
+        if (( (jt(jm_isEmpty_1__hS__xString(l_stringValidationUtil, jm_getLicenseId_0(this))) && (jexc == 0)) )); then
             (( l_NONE = jr_str(jr_lit(jls_e8f10a4bbd08c5e5)) ))
-            (( jm_setLicenseId_1__hS(this, l_NONE) ))
+            (( jm_setLicenseId_1__hS__xString(this, l_NONE) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -99,7 +99,7 @@ AbeClientInformation__m_init_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5ee0621ace0f8c81))), jm_getSpecialName_0(this))), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_5ee0621ace0f8c81))), jm_getSpecialName_0(this))), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -116,7 +116,7 @@ AbeClientInformation__m_init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

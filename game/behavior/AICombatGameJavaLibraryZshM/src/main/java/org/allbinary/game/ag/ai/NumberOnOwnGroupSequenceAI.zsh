@@ -72,7 +72,7 @@ NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         (( 0 )); return
     fi
     if (( (jt(jb((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index))) && (jexc == 0)) )); then
-        (( l_size = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface) ))
+        (( l_size = jm_getGroupSizeFromInterface_1__hO__xGroupInterfaceCompositeInterface(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

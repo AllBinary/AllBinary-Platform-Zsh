@@ -48,7 +48,7 @@ GameDifficultyOptions__init_5() {
         (( 0 )); return
     fi
     (( GameDifficultyOptions__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(GameDifficultyOptions__uget_logUtil(this), jgetf_START(GameDifficultyOptions__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameDifficultyOptions__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GameDifficultyOptions__uget_logUtil(this), jgetf_START(GameDifficultyOptions__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameDifficultyOptions__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -65,7 +65,7 @@ GameDifficultyOptions__init_5() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSelectedId_1__hI(this, jm_getLevel_0(l_gameDifficultyFactory)) ))
+    (( jm_setSelectedId_1__hI__xint(this, jm_getLevel_0(l_gameDifficultyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -113,7 +113,7 @@ GameDifficultyOptions__m_save_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLevel_1__hI(l_gameDifficultyFactory, jm_getSelectedId_0(this)) ))
+    (( jm_setLevel_1__hI__xint(l_gameDifficultyFactory, jm_getSelectedId_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,7 +132,7 @@ GameDifficultyOptions__m_initCommands_1__pO__xCommandListener() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory)) ))
+    (( jm_addCommand_1__hO__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -149,7 +149,7 @@ GameDifficultyOptions__m_update_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_3__hOSI__x0_String_int(this, GameDifficultyOptions__uget_list(this), jr_str(jr_lit(jls_a2377820dadfaff2)), Choice__sget_EXCLUSIVE()) ))
+    (( jm_add_3__hOSI__xBasicArrayList_String_int(this, GameDifficultyOptions__uget_list(this), jr_str(jr_lit(jls_a2377820dadfaff2)), Choice__sget_EXCLUSIVE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -171,14 +171,14 @@ GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int() {
         (( 0 )); return
     fi
     if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
-        (( jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1) ))
+        (( jm_setSelectedIndex_2__hIZ__xint_boolean(l_choiceGroup, 0, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendItem_2__hOO__x0_ChoiceGroup(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup) ))
+    (( jm_appendItem_2__hOO__xForm_LcduiItem(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -187,7 +187,7 @@ GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int() {
 functions -M GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int 4 4
 GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_NAME=0 l_choiceGroup=0 l_size=0 l_anyType=0 l_index=0 jfirst_N80178=0
+    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_NAME=0 l_choiceGroup=0 l_size=0 l_anyType=0 l_index=0 jfirst_N80384=0
     (( l_list = p_list ))
     (( l_name = p_name ))
     (( l_option = p_option ))
@@ -203,12 +203,12 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
     fi
     (( l_anyType = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N80178 = 1 ))
+    (( jfirst_N80384 = 1 ))
     while true; do
-        if (( (!jfirst_N80178) )); then
+        if (( (!jfirst_N80384) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80178 = 0 ))
+        (( jfirst_N80384 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -216,11 +216,11 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(GameDifficultyOptions__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NAME), jm_toString_0(l_anyType))), this, l_METHOD_NAME) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GameDifficultyOptions__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), l_NAME), jm_toString_0(l_anyType))), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_2__hSU__xString_0(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE()) ))
+        (( jm_append_2__hSO__xString_Image(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -236,11 +236,11 @@ GameDifficultyOptions__m_setSelectedId_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
     local -i l_id=0 l_choiceGroup=0
     (( l_id = p_id ))
-    (( l_choiceGroup = jm_get_1__hI(this, 0) ))
+    (( l_choiceGroup = jm_get_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_id, 1) ))
+    (( jm_setSelectedIndex_2__hIZ__xint_boolean(l_choiceGroup, l_id, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -250,7 +250,7 @@ functions -M GameDifficultyOptions__m_setSelectedId_1__pI 2 2
 GameDifficultyOptions__m_getSelectedId_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_choiceGroup=0
-    (( l_choiceGroup = jm_get_1__hI(this, 0) ))
+    (( l_choiceGroup = jm_get_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -261,11 +261,11 @@ functions -M GameDifficultyOptions__m_getSelectedId_0 1 1
 GameDifficultyOptions__m_getSelectedText_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_choiceGroup=0 l_value=0
-    (( l_choiceGroup = jm_get_1__hI(this, 0) ))
+    (( l_choiceGroup = jm_get_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_value = jm_intValue_0(Integer__s_valueOfString_1(jm_getString_1__hI(l_choiceGroup, jm_getSelectedIndex_0(l_choiceGroup)))) ))
+    (( l_value = jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(jm_getString_1__hI__xint(l_choiceGroup, jm_getSelectedIndex_0(l_choiceGroup))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

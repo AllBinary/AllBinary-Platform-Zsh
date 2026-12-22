@@ -78,7 +78,7 @@ ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_f
     (( l_green = p_green ))
     (( l_blue = p_blue ))
     (( l_alpha = p_alpha ))
-    (( jm_glColor4f_4__hDDDD(l_gl, l_red, l_green, l_blue, l_alpha) ))
+    (( jm_glColor4f_4__hDDDD__xfloat_float_float_float(l_gl, l_red, l_green, l_blue, l_alpha) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

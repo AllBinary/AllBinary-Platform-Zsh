@@ -122,7 +122,7 @@ OpenGLBitmap__m_getHeight_0() {
 functions -M OpenGLBitmap__m_getHeight_0 1 1
 OpenGLBitmap__m_recycle_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), OpenGLBitmap__uget_image(this)) ))
+    (( jm_disposeImage_1__hO__xImage(DisposalUtil__s_getInstance_0(), OpenGLBitmap__uget_image(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -71,7 +71,7 @@ CompoundContextTransformInfoObjectConfig__init_3() {
         (( 0 )); return
     fi
     (( CompoundContextTransformInfoObjectConfig__initFields(this) ))
-    (( jm_setDocument_1__hU(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this))) ))
+    (( jm_setDocument_1__hO__xDocument(this, jm_generate_1__hO__xDocument(this, jm_toXmlDoc_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,7 +102,7 @@ CompoundContextTransformInfoObjectConfig__init_4() {
         (( 0 )); return
     fi
     (( CompoundContextTransformInfoObjectConfig__initFields(this) ))
-    (( jm_setDocument_1__hU(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this))) ))
+    (( jm_setDocument_1__hO__xDocument(this, jm_generate_1__hO__xDocument(this, jm_toXmlDoc_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -123,7 +123,7 @@ CompoundContextTransformInfoObjectConfig__new_4() {
 functions -M CompoundContextTransformInfoObjectConfig__new_4 4 4
 CompoundContextTransformInfoObjectConfig__m_get_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_storeName=0 l_httpTransformInfoInterface=0 l_templateNameOverride=0 l_stringBuffer=0 l_rootComponentInterface=0 l_viewVector=0 l_rootView=0 l_startXMLHeader=0 l_endXMLHeader=0 l_size=0 l_index=0 jfirst_N75101=0 l_objectConfigTransformInfoDomNode=0 l_templateKey=0 l_componentInterface=0 l_replacementViewString=0 l_templateValue=0 l_replace=0
+    local -i l_storeName=0 l_httpTransformInfoInterface=0 l_templateNameOverride=0 l_stringBuffer=0 l_rootComponentInterface=0 l_viewVector=0 l_rootView=0 l_startXMLHeader=0 l_endXMLHeader=0 l_size=0 l_index=0 jfirst_N75293=0 l_objectConfigTransformInfoDomNode=0 l_templateKey=0 l_componentInterface=0 l_replacementViewString=0 l_templateValue=0 l_replace=0
     (( l_storeName = jm_getStoreName_0(jm_getTransformInfoInterface_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -132,7 +132,7 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_templateNameOverride = jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0()))) ))
+    (( l_templateNameOverride = jm_getNonNull_1__hS__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -140,23 +140,23 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_storeName) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_storeName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_templateNameOverride) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_templateNameOverride) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, RootTransformInfoData__sget_NAME()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, RootTransformInfoData__sget_NAME()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_rootComponentInterface = jm_getInstance_3__hUSU__xAbeClientInformationInterface_String_0(TransformFactory__s_getInstance_0(), CompoundContextTransformInfoObjectConfig__uget_abeClientInformation(this), jm_toString_0(l_stringBuffer), jm_getTransformInfoInterface_0(this)) ))
+    (( l_rootComponentInterface = jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), CompoundContextTransformInfoObjectConfig__uget_abeClientInformation(this), jm_toString_0(l_stringBuffer), jm_getTransformInfoInterface_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -164,8 +164,8 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_16949afddc2239b9)), jr_strOfLong(jm_size_0(l_viewVector))), this, jr_str(jr_lit(jls_430cc90411766328))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_16949afddc2239b9)), jr_strOfLong(jm_size_0(l_viewVector))), this, jr_str(jr_lit(jls_430cc90411766328))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -183,16 +183,16 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75101 = 1 ))
+    (( jfirst_N75293 = 1 ))
     while true; do
-        if (( (!jfirst_N75101) )); then
+        if (( (!jfirst_N75293) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75101 = 0 ))
+        (( jfirst_N75293 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_objectConfigTransformInfoDomNode = jm_get_1__hI(l_viewVector, l_index) ))
+        (( l_objectConfigTransformInfoDomNode = jm_get_1__hI__xint(l_viewVector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -200,7 +200,7 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_componentInterface = jm_getInstance_3__hUSU__xAbeClientInformationInterface_String_0(TransformFactory__s_getInstance_0(), CompoundContextTransformInfoObjectConfig__uget_abeClientInformation(this), jm_getName_0(jm_getTransformInfoInterface_0(l_objectConfigTransformInfoDomNode)), jm_getTransformInfoInterface_0(this)) ))
+        (( l_componentInterface = jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), CompoundContextTransformInfoObjectConfig__uget_abeClientInformation(this), jm_getName_0(jm_getTransformInfoInterface_0(l_objectConfigTransformInfoDomNode)), jm_getTransformInfoInterface_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -208,23 +208,23 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_replacementViewString = DocumentToNode__s_convertDocumentToNodeString_1__hS(l_replacementViewString) ))
+        (( l_replacementViewString = DocumentToNode__s_convertDocumentToNodeString_1__hS__xString(l_replacementViewString) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+        (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_startXMLHeader) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_startXMLHeader) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_replacementViewString) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_replacementViewString) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_endXMLHeader) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_endXMLHeader) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -232,28 +232,28 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_faaf2b2db8af1531))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_faaf2b2db8af1531))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_templateKey) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_templateKey) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_21989ec32a29c9d0))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_21989ec32a29c9d0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_templateValue) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_templateValue) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_2ed604f302e577dd))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_2ed604f302e577dd))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -264,7 +264,7 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_rootView = jm_all_1__hS(l_replace, l_rootView) ))
+        (( l_rootView = jm_all_1__hS__xString(l_replace, l_rootView) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -272,8 +272,8 @@ CompoundContextTransformInfoObjectConfig__m_get_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b12089f470591b0e)), l_rootView), this, jr_str(jr_lit(jls_2ed604f302e577dd))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b12089f470591b0e)), l_rootView), this, jr_str(jr_lit(jls_2ed604f302e577dd))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -295,8 +295,8 @@ CompoundContextTransformInfoObjectConfig__m_createInputStream_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7574fd998cc28f6f)), jm_toString_0(jr_newString1(l_completeTemplateViewBytes))), this, jr_str(jr_lit(jls_50860da002e6e439))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7574fd998cc28f6f)), jm_toString_0(jr_newString1(l_completeTemplateViewBytes))), this, jr_str(jr_lit(jls_50860da002e6e439))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

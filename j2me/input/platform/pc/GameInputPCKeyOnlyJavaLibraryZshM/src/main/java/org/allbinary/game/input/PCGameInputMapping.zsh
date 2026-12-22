@@ -55,7 +55,7 @@ PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0
     (( l_abeClientInformation = p_abeClientInformation ))
-    (( jm_putF_3__hSOS__xString_0_String(PCGameInputMapping__uget_logUtil(this), jgetf_START(PCGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PCGameInputMapping__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(PCGameInputMapping__uget_logUtil(this), jgetf_START(PCGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PCGameInputMapping__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -68,7 +68,7 @@ PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface() {
         (( 0 )); return
     fi
     if (( (jt(jb((jt(jb((jm_getTotalMapped_0(this) == 0))) || jt(jm_isDefaultNew_0(this))))) && (jexc == 0)) )); then
-        (( jm_addMapping_1__hU(jm_getInputMapping_0(this), jm_getDefault_0(this)) ))
+        (( jm_addMapping_1__hO__xInputToGameKeyMapping(jm_getInputMapping_0(this), jm_getDefault_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

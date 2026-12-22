@@ -36,12 +36,12 @@ VectorRotationAnimation__init_3() {
     (( l_currentPoints = p_currentPoints ))
     (( l_basicColor = p_basicColor ))
     (( l_animationBehavior = p_animationBehavior ))
-    (( VectorBaseRotationAnimation__init_4(this, AngleInfo__s_getInstance_1__hI(jr_i16((jidiv(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jr_alen(l_currentPoints))))), l_currentPoints, l_basicColor, l_animationBehavior) ))
+    (( VectorBaseRotationAnimation__init_4(this, AngleInfo__s_getInstance_1__hI__xshort(jr_i16((jidiv(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jr_alen(l_currentPoints))))), l_currentPoints, l_basicColor, l_animationBehavior) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( VectorRotationAnimation__initFields(this) ))
-    (( jm_adjustAngle_1__hI(VectorRotationAnimation__uget_angleInfo(this), jm_getFrame_0(this)) ))
+    (( jm_adjustAngle_1__hI__xint(VectorRotationAnimation__uget_angleInfo(this), jm_getFrame_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -90,11 +90,11 @@ VectorRotationAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( VectorBaseRotationAnimation__m_setFrame_1__hI(this, l_index) ))
+    (( VectorBaseRotationAnimation__m_setFrame_1__hI__xint(this, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_adjustAngle_1__hI(VectorRotationAnimation__uget_angleInfo(this), jm_getFrame_0(this)) ))
+    (( jm_adjustAngle_1__hI__xint(VectorRotationAnimation__uget_angleInfo(this), jm_getFrame_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -105,7 +105,7 @@ VectorRotationAnimation__m_adjustFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_newAngle=${2/#$jMIN/$jMINX}
     local -i l_newAngle=0
     (( l_newAngle = p_newAngle ))
-    (( jm_setFrame_1__hI(this, jm_getFrameForAngle_2__hII(VectorRotationAnimation__uget_frameUtil(this), l_newAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(VectorRotationAnimation__uget_angleInfo(this))))) ))
+    (( jm_setFrame_1__hI__xint(this, jm_getFrameForAngle_2__hII__xshort_int(VectorRotationAnimation__uget_frameUtil(this), l_newAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(VectorRotationAnimation__uget_angleInfo(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,7 +116,7 @@ VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_newAngle=${2/#$jMIN/$jMINX}
     local -i l_newAngle=0
     (( l_newAngle = p_newAngle ))
-    (( jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle)) ))
+    (( jm_adjustFrame_1__hI__xshort(this, jm_getValue_0(l_newAngle)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

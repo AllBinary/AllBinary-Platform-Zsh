@@ -18,8 +18,7 @@
 typeset -gi ArtificialIntelligence__sinit=0
 typeset -gi ArtificialIntelligence__sv_AI_ID=0
 ArtificialIntelligence__sget_AI_ID() {
-    (( ArtificialIntelligence__clinit() ))
-    (( ArtificialIntelligence__sv_AI_ID )); return
+    (( 2 )); return
 }
 functions -M ArtificialIntelligence__sget_AI_ID 0 0
 ArtificialIntelligence__sset_AI_ID() {

@@ -61,7 +61,7 @@ SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLo
     local -i l_allbinaryLayerManager=0 l_analogLocationInputProcessor=0 l_analogLocationInput=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_analogLocationInputProcessor = p_analogLocationInputProcessor ))
-    (( l_analogLocationInput = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this)) ))
+    (( l_analogLocationInput = jm_getInstanceForPlayer_1__hI__xint(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

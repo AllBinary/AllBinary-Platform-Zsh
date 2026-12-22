@@ -112,7 +112,7 @@ OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10() {
     while true; do
         if (( jt(jnot(OpenGLUtil__uget_created(this))) )); then
             (( OpenGLUtil__uset_created(this, 1) ))
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jgetf_START_LABEL(CommonLabels__s_getInstance_0()), jm_toString_0(OpenGLCapabilities__s_getInstance_0())), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this))) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_concat(jgetf_START_LABEL(CommonLabels__s_getInstance_0()), jm_toString_0(OpenGLCapabilities__s_getInstance_0())), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -122,7 +122,7 @@ OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(OpenGLUtil__uget_logUtil(this), jgetf_EXCEPTION(OpenGLUtil__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(OpenGLUtil__uget_logUtil(this), jgetf_EXCEPTION(OpenGLUtil__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -152,7 +152,7 @@ OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(OpenGLUtil__uget_logUtil(this), jgetf_EXCEPTION(OpenGLUtil__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(OpenGLUtil__uget_logUtil(this), jgetf_EXCEPTION(OpenGLUtil__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -183,7 +183,7 @@ OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_1__hO__xOpenGLESGraphics(l_progressCanvas, l_graphics) ))
+    (( jm_update_1__hO__xGraphics(l_progressCanvas, l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -211,7 +211,7 @@ OpenGLUtil__m_addImage_1__pO__xImage() {
         (( 0 )); return
     fi
     if (( jt(jb((l_encapsulateImage != l_image))) )); then
-        (( jm_add_1__hO__xImage(OpenGLUtil__uget_list(this), l_encapsulateImage) ))
+        (( jm_add_1__hO__xAny(OpenGLUtil__uget_list(this), l_encapsulateImage) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -234,12 +234,12 @@ OpenGLUtil__m_addRunnable_1__pO__xRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_runnable=${2/#$jMIN/$jMINX}
     local -i l_runnable=0
     (( l_runnable = p_runnable ))
-    if (( (jt(jnot(jm_contains_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable) ))
+    if (( (jt(jnot(jm_contains_1__hO__xAny(OpenGLUtil__uget_runnableList(this), l_runnable))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(OpenGLUtil__uget_runnableList(this), l_runnable) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hS(OpenGLUtil__uget_displayInfoSingleton(this), jgetf_SCALED_IMAGES(OpenGLUtil__uget_canvasStrings(this))) ))
+        (( jm_add_1__hS__xString(OpenGLUtil__uget_displayInfoSingleton(this), jgetf_SCALED_IMAGES(OpenGLUtil__uget_canvasStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -251,23 +251,23 @@ OpenGLUtil__m_addRunnable_1__pO__xRunnable() {
 functions -M OpenGLUtil__m_addRunnable_1__pO__xRunnable 2 2
 OpenGLUtil__m_processRunnables_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_runnable=0 l_size=0 l_index=0 jfirst_N88972=0
+    local -i l_runnable=0 l_size=0 l_index=0 jfirst_N89231=0
     (( l_runnable = 0 ))
     (( l_size = jm_size_0(OpenGLUtil__uget_runnableList(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N88972 = 1 ))
+    (( jfirst_N89231 = 1 ))
     while true; do
-        if (( (!jfirst_N88972) )); then
+        if (( (!jfirst_N89231) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N88972 = 0 ))
+        (( jfirst_N89231 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_runnable = jm_get_1__hI(OpenGLUtil__uget_runnableList(this), l_index) ))
+        (( l_runnable = jm_get_1__hI__xint(OpenGLUtil__uget_runnableList(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -288,7 +288,7 @@ OpenGLUtil__m_processRunnables_0() {
 functions -M OpenGLUtil__m_processRunnables_0 1 1
 OpenGLUtil__m_set_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_size=0 l_image=0 l_index2=0 jfirst_N89271=0
+    local -i l_gl=0 l_size=0 l_image=0 l_index2=0 jfirst_N89579=0
     (( l_gl = p_gl ))
     (( l_size = jm_size_0(OpenGLUtil__uget_list(this)) ))
     if (( (jexc != 0) )); then
@@ -296,20 +296,20 @@ OpenGLUtil__m_set_1__pO__xGL10() {
     fi
     (( l_image = 0 ))
     (( l_index2 = 0 ))
-    (( jfirst_N89271 = 1 ))
+    (( jfirst_N89579 = 1 ))
     while true; do
-        if (( (!jfirst_N89271) )); then
+        if (( (!jfirst_N89579) )); then
             (( l_index2 = ji((l_index2 + 1)) ))
         fi
-        (( jfirst_N89271 = 0 ))
+        (( jfirst_N89579 = 0 ))
         if (( (!jt(jb((l_index2 < l_size)))) )); then
             break
         fi
-        (( l_image = jm_get_1__hI(OpenGLUtil__uget_list(this), l_index2) ))
+        (( l_image = jm_get_1__hI__xint(OpenGLUtil__uget_list(this), l_index2) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_set_1__hO__xGL10(l_image, l_gl) ))
+        (( jm_set_1__hO__xGL(l_image, l_gl) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -80,7 +80,7 @@ FileListFetcher__m_getFiles_1__pS() {
     local -i l_path=0 l_files=0 l_e=0
     (( l_path = p_path ))
     while true; do
-        (( l_files = jm_search_1__hU(FileListFetcher__uget_subDirectory(this), AbFile__s_createAbFile_1__hS(l_path)) ))
+        (( l_files = jm_search_1__hO__xAbFile(FileListFetcher__uget_subDirectory(this), AbFile__s_createAbFile_1__hS__xString(l_path)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -108,7 +108,7 @@ FileListFetcher__m_getFiles_1__pS() {
 functions -M FileListFetcher__m_getFiles_1__pS 2 2
 FileListFetcher__m_getFiles_2__pSA__xString_StringA() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX} p_includeExtensions=${3/#$jMIN/$jMINX}
-    local -i l_path=0 l_includeExtensions=0 l_includeExtensionBasicArrayList=0 l_size=0 l_index=0 jfirst_N69323=0 l_visitorFileFilter=0 l_files=0 l_e=0
+    local -i l_path=0 l_includeExtensions=0 l_includeExtensionBasicArrayList=0 l_size=0 l_index=0 jfirst_N69382=0 l_visitorFileFilter=0 l_files=0 l_e=0
     (( l_path = p_path ))
     (( l_includeExtensions = p_includeExtensions ))
     while true; do
@@ -121,16 +121,16 @@ FileListFetcher__m_getFiles_2__pSA__xString_StringA() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N69323 = 1 ))
+        (( jfirst_N69382 = 1 ))
         while true; do
-            if (( (!jfirst_N69323) )); then
+            if (( (!jfirst_N69382) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N69323 = 0 ))
+            (( jfirst_N69382 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( jm_add_1__hS(l_includeExtensionBasicArrayList, jr_aget(l_includeExtensions, l_index)) ))
+            (( jm_add_1__hO__xAny(l_includeExtensionBasicArrayList, jr_aget(l_includeExtensions, l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -142,7 +142,7 @@ FileListFetcher__m_getFiles_2__pSA__xString_StringA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_files = jm_search_2__hOU__xVisitorFileFilter_0(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path)) ))
+        (( l_files = jm_search_2__hOO__xFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS__xString(l_path)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -178,7 +178,7 @@ FileListFetcher__m_getFiles_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_includeExtensionBasicArrayList, l_includeExtension) ))
+        (( jm_add_1__hO__xAny(l_includeExtensionBasicArrayList, l_includeExtension) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -186,7 +186,7 @@ FileListFetcher__m_getFiles_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_files = jm_search_2__hOU__xVisitorFileFilter_0(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path)) ))
+        (( l_files = jm_search_2__hOO__xFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS__xString(l_path)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -223,7 +223,7 @@ FileListFetcher__m_getFiles_3__pSSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_includeExtensionBasicArrayList, l_includeExtension) ))
+        (( jm_add_1__hO__xAny(l_includeExtensionBasicArrayList, l_includeExtension) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -231,7 +231,7 @@ FileListFetcher__m_getFiles_3__pSSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_files = jm_search_2__hOU__xVisitorFileFilter_0(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path)) ))
+        (( l_files = jm_search_2__hOO__xFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS__xString(l_path)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -259,7 +259,7 @@ FileListFetcher__m_getFiles_3__pSSS() {
 functions -M FileListFetcher__m_getFiles_3__pSSS 4 4
 FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX} p_includeExtensions=${3/#$jMIN/$jMINX}
-    local -i l_path=0 l_includeExtensions=0 l_includeExtensionBasicArrayList=0 l_size=0 l_index=0 jfirst_N70932=0 l_visitorFileFilter=0 l_files=0 l_e=0
+    local -i l_path=0 l_includeExtensions=0 l_includeExtensionBasicArrayList=0 l_size=0 l_index=0 jfirst_N71215=0 l_visitorFileFilter=0 l_files=0 l_e=0
     (( l_path = p_path ))
     (( l_includeExtensions = p_includeExtensions ))
     while true; do
@@ -272,16 +272,16 @@ FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N70932 = 1 ))
+        (( jfirst_N71215 = 1 ))
         while true; do
-            if (( (!jfirst_N70932) )); then
+            if (( (!jfirst_N71215) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70932 = 0 ))
+            (( jfirst_N71215 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( jm_add_1__hS(l_includeExtensionBasicArrayList, jr_aget(l_includeExtensions, l_index)) ))
+            (( jm_add_1__hO__xAny(l_includeExtensionBasicArrayList, jr_aget(l_includeExtensions, l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -293,7 +293,7 @@ FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_files = jm_search_2__hOU__xVisitorFileFilter_0(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path)) ))
+        (( l_files = jm_search_2__hOO__xFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS__xString(l_path)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -329,7 +329,7 @@ FileListFetcher__m_getTrackedFiles_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_includeExtensionBasicArrayList, l_includeExtension) ))
+        (( jm_add_1__hO__xAny(l_includeExtensionBasicArrayList, l_includeExtension) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -337,7 +337,7 @@ FileListFetcher__m_getTrackedFiles_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_files = jm_search_2__hOU__xVisitorFileFilter_0(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path)) ))
+        (( l_files = jm_search_2__hOO__xFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS__xString(l_path)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -372,7 +372,7 @@ FileListFetcher__m_getDirectories_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_files = jm_search_2__hOU__xVisitorFileFilter_0(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path)) ))
+        (( l_files = jm_search_2__hOO__xFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS__xString(l_path)) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -73,30 +73,30 @@ BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(
 functions -M BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList 4 4
 BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_startPathFindingNodeList=${2/#$jMIN/$jMINX} p_endPathFindingNodeList=${3/#$jMIN/$jMINX} p_pathList=${4/#$jMIN/$jMINX}
-    local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_pathList=0 l_startPathFindingNode=0 l_index=0 jfirst_N68980=0
+    local -i l_startPathFindingNodeList=0 l_endPathFindingNodeList=0 l_pathList=0 l_startPathFindingNode=0 l_index=0 jfirst_N69014=0
     (( l_startPathFindingNodeList = p_startPathFindingNodeList ))
     (( l_endPathFindingNodeList = p_endPathFindingNodeList ))
     (( l_pathList = p_pathList ))
     (( l_startPathFindingNode = 0 ))
     (( l_index = ji((jm_size_0(l_startPathFindingNodeList) - 1)) ))
-    (( jfirst_N68980 = 1 ))
+    (( jfirst_N69014 = 1 ))
     while true; do
-        if (( (!jfirst_N68980) )); then
+        if (( (!jfirst_N69014) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N68980 = 0 ))
+        (( jfirst_N69014 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_startPathFindingNode = jm_get_1__hI(l_startPathFindingNodeList, l_index) ))
+        (( l_startPathFindingNode = jm_get_1__hI__xint(l_startPathFindingNodeList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_remove_1__hU(l_pathList, jgetf_geographicMapCellPosition(l_startPathFindingNode)) ))
+        (( jm_remove_1__hO__xAny(l_pathList, jgetf_geographicMapCellPosition(l_startPathFindingNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addAt_2__hIU__xint_0(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode)) ))
+        (( jm_addAt_2__hIO__xint_Any(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode)) ))
         if (( (jexc != 0) )); then
             break
         fi

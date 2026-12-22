@@ -63,35 +63,35 @@ GameFeatureItemStateListener__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameFeatureItemStateListener__s_add_1__hU(jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory)) ))
+    (( GameFeatureItemStateListener__s_add_1__hO__xGameFeature(jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameFeatureItemStateListener__s_add_1__hU(jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory)) ))
+    (( GameFeatureItemStateListener__s_add_1__hO__xGameFeature(jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameFeatureItemStateListener__s_add_1__hU(jgetf_DAMAGE_FLOATERS(l_gameFeatureFactory)) ))
+    (( GameFeatureItemStateListener__s_add_1__hO__xGameFeature(jgetf_DAMAGE_FLOATERS(l_gameFeatureFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameFeatureItemStateListener__s_add_1__hU(jgetf_DROPPED_ITEMS(l_gameFeatureFactory)) ))
+    (( GameFeatureItemStateListener__s_add_1__hO__xGameFeature(jgetf_DROPPED_ITEMS(l_gameFeatureFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameFeatureItemStateListener__s_add_1__hU(jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory)) ))
+    (( GameFeatureItemStateListener__s_add_1__hO__xGameFeature(jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameFeatureItemStateListener__s_add_1__hU(jgetf_HEALTH_BARS(l_gameFeatureFactory)) ))
+    (( GameFeatureItemStateListener__s_add_1__hO__xGameFeature(jgetf_HEALTH_BARS(l_gameFeatureFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameFeatureItemStateListener__s_add_1__hU(jgetf_SOUND(l_gameFeatureFactory)) ))
+    (( GameFeatureItemStateListener__s_add_1__hO__xGameFeature(jgetf_SOUND(l_gameFeatureFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameFeatureItemStateListener__s_add_1__hU(jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory)) ))
+    (( GameFeatureItemStateListener__s_add_1__hO__xGameFeature(jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,8 +115,8 @@ GameFeatureItemStateListener__s_add_1__pO() {
     local -i l_gameFeature=0
     (( GameFeatureItemStateListener__clinit() ))
     (( l_gameFeature = p_gameFeature ))
-    if (( (jt(jnot(jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature) ))
+    if (( (jt(jnot(jm_contains_1__hO__xAny(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -135,12 +135,12 @@ GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(GameFeatureItemStateListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jr_str(jr_lit(jls_7d018ff03cd4a5d2))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GameFeatureItemStateListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jr_str(jr_lit(jls_7d018ff03cd4a5d2))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) )); then
-            (( jm_change_2__hOO__x0_GameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemStateListener__uget_gameOptionsForm(this), l_item) ))
+            (( jm_change_2__hOO__xGameOptionsForm_GameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemStateListener__uget_gameOptionsForm(this), l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -149,7 +149,7 @@ GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) && (jexc == 0)) )); then
+            if (( (jt(jm_isExclusive_1__hS__xString(l_gameFeatureUtil, l_itemLabel)) && (jexc == 0)) )); then
                 (( jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item) ))
                 if (( (jexc != 0) )); then
                     break
@@ -172,7 +172,7 @@ GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(GameFeatureItemStateListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_7d018ff03cd4a5d2)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(GameFeatureItemStateListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_7d018ff03cd4a5d2)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

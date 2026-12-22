@@ -110,17 +110,17 @@ LurchAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     elif (( jt(jb((LurchAI__uget_currentRelativeAngle(this) == 180))) )); then
         (( l_x = ji((l_x - LurchAI__uget_currentSpeed(this))) ))
     fi
-    (( jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, jm_getYP_0(l_ownerLayerInterface), jm_getZP_0(l_ownerLayerInterface)) ))
+    (( jm_setPosition_3__hIII__xint_int_int(l_ownerLayerInterface, l_x, jm_getYP_0(l_ownerLayerInterface), jm_getZP_0(l_ownerLayerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((LurchAI__uget_currentRelativeAngle(this) == 0))) )); then
-        (( BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM0()) ))
+        (( BasicAI__m_processKeyAI_1__hI__xint(this, Canvas__sget_KEY_NUM0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((LurchAI__uget_currentRelativeAngle(this) == 180))) )); then
-        (( BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_POUND()) ))
+        (( BasicAI__m_processKeyAI_1__hI__xint(this, Canvas__sget_KEY_POUND()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -167,7 +167,7 @@ LurchAI__m_drop_0() {
             (( 0 )); return
         fi
     fi
-    (( jm_setPosition_3__hIII(l_ownerLayerInterface, jm_getXP_0(l_ownerLayerInterface), l_y, jm_getZP_0(l_ownerLayerInterface)) ))
+    (( jm_setPosition_3__hIII__xint_int_int(l_ownerLayerInterface, jm_getXP_0(l_ownerLayerInterface), l_y, jm_getZP_0(l_ownerLayerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

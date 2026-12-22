@@ -67,7 +67,7 @@ RandomPatrolAI__new_3() {
 functions -M RandomPatrolAI__new_3 3 3
 RandomPatrolAI__m_updateRandomDistance_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( RandomPatrolAI__uset_currentDistance(this, jm_getAbsoluteNextInt_1__hI(MyRandomFactory__s_getInstance_0(), jm_intValue_0(RandomPatrolAI__uget_maxDistance(this)))) ))
+    (( RandomPatrolAI__uset_currentDistance(this, jm_getAbsoluteNextInt_1__hI__xint(MyRandomFactory__s_getInstance_0(), jm_intValue_0(RandomPatrolAI__uget_maxDistance(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -82,12 +82,12 @@ RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasePatrolAI__m_processKeyAI_1__hI(this, RandomPatrolAI__uget_keyDirection(this)) ))
+    (( BasePatrolAI__m_processKeyAI_1__hI__xint(this, RandomPatrolAI__uget_keyDirection(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(RandomPatrolAI__uget_changedDirection(this)) )); then
-        (( BasePatrolAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1()) ))
+        (( BasePatrolAI__m_processKeyAI_1__hI__xint(this, Canvas__sget_KEY_NUM1()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

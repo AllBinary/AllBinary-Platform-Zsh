@@ -88,7 +88,7 @@ BooleanUtil__m_getFromString_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_booleanString)) && (jexc == 0)) )); then
+    if (( (jt(jm_isEmpty_1__hS__xString(l_stringValidationUtil, l_booleanString)) && (jexc == 0)) )); then
         (( 0 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -97,11 +97,11 @@ BooleanUtil__m_getFromString_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this), l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0))) && (jexc == 0)) )); then
+    if (( (jt(jb((jm_compareTo_2__hSS__xString_String(BooleanUtil__uget_tsUtil(this), l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0))) && (jexc == 0)) )); then
         (( 1 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jb((jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this), l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0))) && (jexc == 0)) )); then
+    elif (( (jt(jb((jm_compareTo_2__hSS__xString_String(BooleanUtil__uget_tsUtil(this), l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0))) && (jexc == 0)) )); then
         (( 0 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -137,7 +137,7 @@ BooleanUtil__m_isStringBoolean_1__pS() {
 functions -M BooleanUtil__m_isStringBoolean_1__pS 2 2
 BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA() {
     local -i this=${1/#$jMIN/$jMINX} p_booleanArray=${2/#$jMIN/$jMINX}
-    local -i l_booleanArray=0 l_stringMaker=0 l_size=0 l_index=0 jfirst_N67537=0
+    local -i l_booleanArray=0 l_stringMaker=0 l_size=0 l_index=0 jfirst_N67660=0
     (( l_booleanArray = p_booleanArray ))
     (( l_stringMaker = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -148,16 +148,16 @@ BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67537 = 1 ))
+    (( jfirst_N67660 = 1 ))
     while true; do
-        if (( (!jfirst_N67537) )); then
+        if (( (!jfirst_N67660) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67537 = 0 ))
+        (( jfirst_N67660 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_appendboolean_1__hZ(l_stringMaker, jr_aget(l_booleanArray, l_index)) ))
+        (( jm_appendboolean_1__hZ__xboolean(l_stringMaker, jr_aget(l_booleanArray, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi

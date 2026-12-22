@@ -57,7 +57,7 @@ NumberOnOwnGroupSequenceAIFactory__new_0() {
 functions -M NumberOnOwnGroupSequenceAIFactory__new_0 0 0
 NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_artificialIntelligenceInterface=${3/#$jMIN/$jMINX} p_ownerLayerInterface=${4/#$jMIN/$jMINX} p_gameInput=${5/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_artificialIntelligenceInterface=0 l_ownerLayerInterface=0 l_gameInput=0 l_integerArray=0 l_list=0 l_index=0 jfirst_N71284=0 l_integerCanBeNull=0 l_stringBuffer=0 l_commonStrings=0 l_numberOnSameTeam=0 jfirst_N72048=0
+    local -i l_hashtable=0 l_artificialIntelligenceInterface=0 l_ownerLayerInterface=0 l_gameInput=0 l_integerArray=0 l_list=0 l_index=0 jfirst_N71297=0 l_integerCanBeNull=0 l_stringBuffer=0 l_commonStrings=0 l_numberOnSameTeam=0 jfirst_N72214=0
     (( l_hashtable = p_hashtable ))
     (( l_artificialIntelligenceInterface = p_artificialIntelligenceInterface ))
     (( l_ownerLayerInterface = p_ownerLayerInterface ))
@@ -71,12 +71,12 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71284 = 1 ))
+    (( jfirst_N71297 = 1 ))
     while true; do
-        if (( (!jfirst_N71284) )); then
+        if (( (!jfirst_N71297) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71284 = 0 ))
+        (( jfirst_N71297 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_integerArray))))) || (jexc != 0)) )); then
             break
         fi
@@ -99,23 +99,23 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5a2ea375b48c6453))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5a2ea375b48c6453))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_list)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(l_list)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4e64019b47b84a16))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_4e64019b47b84a16))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jr_alen(l_artificialIntelligenceInterface)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jr_alen(l_artificialIntelligenceInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c0aa03f5a9c76c7f))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c0aa03f5a9c76c7f))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -123,7 +123,7 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(NumberOnOwnGroupSequenceAIFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(NumberOnOwnGroupSequenceAIFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -148,12 +148,12 @@ NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_Artifici
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72048 = 1 ))
+    (( jfirst_N72214 = 1 ))
     while true; do
-        if (( (!jfirst_N72048) )); then
+        if (( (!jfirst_N72214) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72048 = 0 ))
+        (( jfirst_N72214 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_numberOnSameTeam))))) || (jexc != 0)) )); then
             break
         fi

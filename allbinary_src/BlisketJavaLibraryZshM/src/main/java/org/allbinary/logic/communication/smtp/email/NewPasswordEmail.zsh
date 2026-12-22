@@ -85,8 +85,8 @@ NewPasswordEmail__m_notifyStoreAdmin_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_emailSubject=0 l_emailBody=0 l_basicEmailInfo=0 l_emailInfo=0 l_adminUserEmailEventHandler=0 l_e=0
     while true; do
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(NewPasswordEmail__uget_logUtil(this), jr_str(jr_lit(jls_7ebf1a94024b0b48)), this, jr_str(jr_lit(jls_7ebf1a94024b0b48))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(NewPasswordEmail__uget_logUtil(this), jr_str(jr_lit(jls_7ebf1a94024b0b48)), this, jr_str(jr_lit(jls_7ebf1a94024b0b48))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -106,11 +106,11 @@ NewPasswordEmail__m_notifyStoreAdmin_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_adminUserEmailEventHandler = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), NewPasswordEmail__uget_abeClientInformation(this), UserEmailEventNameData__sget_NEWPASSWORD()) ))
+        (( l_adminUserEmailEventHandler = jm_getInstance_2__hOO__xAbeClientInformationInterface_UserEmailEventNameData(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), NewPasswordEmail__uget_abeClientInformation(this), UserEmailEventNameData__sget_NEWPASSWORD()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_receiveEmailInfo_2__hUO__x0_EmailInfo(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_NEWPASSWORD(), l_emailInfo) ))
+        (( jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_NEWPASSWORD(), l_emailInfo) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -119,8 +119,8 @@ NewPasswordEmail__m_notifyStoreAdmin_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c88b6b5c55adaa02)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c88b6b5c55adaa02)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -138,8 +138,8 @@ NewPasswordEmail__m_notifyUser_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_subject=0 l_body=0 l_basicEmailInfo=0 l_emailInfo=0 l_userEmailEventHandler=0 l_e=0
     while true; do
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(NewPasswordEmail__uget_logUtil(this), jr_str(jr_lit(jls_078dbd110742c542)), this, jr_str(jr_lit(jls_bc143f796158b15d))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(NewPasswordEmail__uget_logUtil(this), jr_str(jr_lit(jls_078dbd110742c542)), this, jr_str(jr_lit(jls_bc143f796158b15d))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -156,11 +156,11 @@ NewPasswordEmail__m_notifyUser_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_userEmailEventHandler = jm_getInstance_3__hOUO(UserEmailEventHandlerSingletons__s_getInstance_0(), NewPasswordEmail__uget_abeClientInformation(this), UserEmailEventNameData__sget_NEWPASSWORD(), NewPasswordEmail__uget_userInterface(this)) ))
+        (( l_userEmailEventHandler = jm_getInstance_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(UserEmailEventHandlerSingletons__s_getInstance_0(), NewPasswordEmail__uget_abeClientInformation(this), UserEmailEventNameData__sget_NEWPASSWORD(), NewPasswordEmail__uget_userInterface(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_receiveEmailInfo_2__hUO__x0_EmailInfo(l_userEmailEventHandler, UserEmailEventNameData__sget_NEWPASSWORD(), l_emailInfo) ))
+        (( jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo(l_userEmailEventHandler, UserEmailEventNameData__sget_NEWPASSWORD(), l_emailInfo) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -169,8 +169,8 @@ NewPasswordEmail__m_notifyUser_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b0bb67df0f805b54)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(NewPasswordEmail__uget_logUtil(this), jgetf_EXCEPTION(NewPasswordEmail__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b0bb67df0f805b54)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

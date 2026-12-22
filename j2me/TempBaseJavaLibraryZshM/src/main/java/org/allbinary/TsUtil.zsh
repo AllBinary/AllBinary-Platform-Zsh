@@ -100,7 +100,7 @@ TsUtil__m_waitFor_2__pOL__xAny_long() {
     (( l_any = p_any ))
     (( l_timeoutMillis = p_timeoutMillis ))
     (( l_anyType = l_any ))
-    (( jm_wait_1__hL(l_anyType, l_timeoutMillis) ))
+    (( jm_wait_1__hO__xObject(l_anyType, l_timeoutMillis) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

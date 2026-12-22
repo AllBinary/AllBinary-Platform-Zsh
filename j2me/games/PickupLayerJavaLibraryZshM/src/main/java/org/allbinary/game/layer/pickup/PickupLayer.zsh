@@ -32,7 +32,7 @@ PickupLayer__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PickupLayer__uset_animationInterface(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( PickupLayer__uset_animationInterface(this, jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -54,15 +54,15 @@ PickupLayer__init_7() {
         (( 0 )); return
     fi
     (( PickupLayer__initFields(this) ))
-    (( jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0())) ))
+    (( jm_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayerWidth_1__hI(this, 10) ))
+    (( jm_setLayerWidth_1__hI__xint(this, 10) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayerHeight_1__hI(this, 10) ))
+    (( jm_setLayerHeight_1__hI__xint(this, 10) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,7 +92,7 @@ PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation() 
     (( l_animationInterface = p_animationInterface ))
     (( PickupLayer__uset_pickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface) ))
     (( PickupLayer__uset_animationInterface(this, l_animationInterface) ))
-    (( jm_setDestroyed_1__hZ(this, 0) ))
+    (( jm_setDestroyed_1__hZ__xboolean(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -105,7 +105,7 @@ PickupLayer__m_initXYZ_3__pIII() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_z = p_z ))
-    (( jm_setPosition_3__hIII(this, l_x, l_y, l_z) ))
+    (( jm_setPosition_3__hIII__xint_int_int(this, l_x, l_y, l_z) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -166,7 +166,7 @@ PickupLayer__m_getPickedUpLayerInterfaceFactoryInterface_0() {
 functions -M PickupLayer__m_getPickedUpLayerInterfaceFactoryInterface_0 1 1
 PickupLayer__m_setPickedUp_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setDestroyed_1__hZ(this, 1) ))
+    (( jm_setDestroyed_1__hZ__xboolean(this, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -185,7 +185,7 @@ PickupLayer__m_setDestroyed_1__pZ() {
     (( l_destroyed = p_destroyed ))
     (( PickupLayer__uset_destroyed(this, l_destroyed) ))
     if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
-        (( jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), this) ))
+        (( jm_add_1__hO__xAllBinaryLayer(DestroyedLayerProcessor__s_getInstance_0(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

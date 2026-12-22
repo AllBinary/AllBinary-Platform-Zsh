@@ -68,7 +68,7 @@ ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor() {
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
     (( ColorFillBasePaintable__uset_basicColor(this, l_basicColor) ))
-    (( jm_setColor_1__hI(this, jm_intValue_0(jm_getBasicColorP_0(this))) ))
+    (( jm_setColor_1__hI__xint(this, jm_intValue_0(jm_getBasicColorP_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

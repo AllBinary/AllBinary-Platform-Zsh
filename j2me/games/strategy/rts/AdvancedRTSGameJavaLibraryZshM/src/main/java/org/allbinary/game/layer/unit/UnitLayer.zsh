@@ -32,8 +32,7 @@ UnitLayer__sset_partialPositionList() {
 functions -M UnitLayer__sset_partialPositionList 1 1
 typeset -gi UnitLayer__sv_SENSOR_RANGE_MULTIPLIER=0
 UnitLayer__sget_SENSOR_RANGE_MULTIPLIER() {
-    (( UnitLayer__clinit() ))
-    (( UnitLayer__sv_SENSOR_RANGE_MULTIPLIER )); return
+    (( 6 )); return
 }
 functions -M UnitLayer__sget_SENSOR_RANGE_MULTIPLIER 0 0
 UnitLayer__sset_SENSOR_RANGE_MULTIPLIER() {
@@ -102,15 +101,15 @@ UnitLayer__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( UnitLayer__uset_resourceAnimation(this, jm_getInstance_1__hI(NullIndexedAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( UnitLayer__uset_resourceAnimation(this, jm_getInstance_1__hI__xint(NullIndexedAnimationFactory__s_getFactoryInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( UnitLayer__uset_pathAnimation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( UnitLayer__uset_pathAnimation(this, jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( UnitLayer__uset_captionAnimationHelper(this, CaptionAnimationHelper__new_5(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LayerCaptionResources__s_getInstance_0())), 0), ((-23)), ((-25)), 6, 0)) ))
+    (( UnitLayer__uset_captionAnimationHelper(this, CaptionAnimationHelper__new_5(jm_getInstance_1__hI__xint(jm_get_1__hS__xString(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(LayerCaptionResources__s_getInstance_0())), 0), ((-23)), ((-25)), 6, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -174,7 +173,7 @@ UnitLayer__init_25() {
         (( 0 )); return
     fi
     (( UnitLayer__initFields(this) ))
-    (( jm_setCollidableInferface_1__hO__xCollidableUnitBehavior(this, CollidableUnitBehavior__new_1(1)) ))
+    (( jm_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, CollidableUnitBehavior__new_1(1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -184,7 +183,7 @@ UnitLayer__init_25() {
         (( 0 )); return
     fi
     (( UnitLayer__uset_moveSoundInterface(this, l_moveSoundInterface) ))
-    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_DAMAGE_FLOATERS(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_DAMAGE_FLOATERS(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( UnitLayer__uset_damageFloaters(this, PtsDamageFloaters__new_1(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -202,7 +201,7 @@ UnitLayer__init_25() {
             (( 0 )); return
         fi
     fi
-    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_HEALTH_BARS(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_HEALTH_BARS(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( UnitLayer__uset_healthBar(this, HealthBar__new_4(this, jm_getHealthInterface_0(this), HealthBarTwodAnimation__new_2(this, jgetf_BOTTOMLEFT(BasicHudFactory__s_getInstance_0())), ((-1)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -215,11 +214,11 @@ UnitLayer__init_25() {
             (( 0 )); return
         fi
     fi
-    (( UnitLayer__uset_decalAnimation(this, jm_getInstance_1__hI(l_decalAnimationInterfaceFactoryInterface, 0)) ))
+    (( UnitLayer__uset_decalAnimation(this, jm_getInstance_1__hI__xint(l_decalAnimationInterfaceFactoryInterface, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( UnitLayer__uset_initResourceAnimation(this, jm_getInstance_1__hI(l_resourceAnimationInterfaceFactoryInterface, 0)) ))
+    (( UnitLayer__uset_initResourceAnimation(this, jm_getInstance_1__hI__xint(l_resourceAnimationInterfaceFactoryInterface, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -236,7 +235,7 @@ UnitLayer__init_25() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMaxLevel_1__hI(this, 12) ))
+    (( jm_setMaxLevel_1__hI__xint(this, 12) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -287,19 +286,19 @@ UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hUU(l_hashtable, jgetf_ID(UnitLayer__uget_groupCommonFactory(this)), jm_getGroupInterface_0(this)) ))
+    (( jm_put_2__hOA__xInteger_GroupA(l_hashtable, jgetf_ID(UnitLayer__uget_groupCommonFactory(this)), jm_getGroupInterface_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hUO(l_hashtable, Layer__sget_ID(), this) ))
+    (( jm_put_2__hOO__xInteger_UnitLayer(l_hashtable, Layer__sget_ID(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hUU(l_hashtable, AllBinaryGameLayerManager__sget_ID(), UnitLayer__uget_allBinaryGameLayerManagerP(this)) ))
+    (( jm_put_2__hOO__xInteger_AllBinaryGameLayerManager(l_hashtable, AllBinaryGameLayerManager__sget_ID(), UnitLayer__uget_allBinaryGameLayerManagerP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2(this, UnitWaypointBehavior2__new_2(this, jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this), l_hashtable, UnitLayer__uget_x(this), UnitLayer__uget_y(this), UnitLayer__uget_z(this)))) ))
+    (( jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(this, UnitWaypointBehavior2__new_2(this, jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this), l_hashtable, UnitLayer__uget_x(this), UnitLayer__uget_y(this), UnitLayer__uget_z(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -334,19 +333,19 @@ UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListenerInterface_1__hO(TrackingEventHandler__s_getInstance_0(), this) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(TrackingEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListenerInterface_1__hO(WaypointEventHandlerFactory__s_getInstance_1__hU(jr_aget(jm_getGroupInterface_0(this), 0)), jm_getUnitWaypointBehavior_0(this)) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(WaypointEventHandlerFactory__s_getInstance_1__hO__xGroup(jr_aget(jm_getGroupInterface_0(this), 0)), jm_getUnitWaypointBehavior_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListenerInterface_1__hO(BuildingEventHandler__s_getInstance_0(), this) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(BuildingEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCurrentPathGeographicMapCellPosition_1__hO(jm_getUnitWaypointBehavior_0(this), jm_getCurrentGeographicMapCellPosition_0(this)) ))
+    (( jm_setCurrentPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(jm_getUnitWaypointBehavior_0(this), jm_getCurrentGeographicMapCellPosition_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -354,7 +353,7 @@ UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLastPathGeographicMapCellPosition_1__hU(jm_getUnitWaypointBehavior_0(this), jm_getCurrentPathGeographicMapCellPosition_0(jm_getUnitWaypointBehavior_0(this))) ))
+    (( jm_setLastPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(jm_getUnitWaypointBehavior_0(this), jm_getCurrentPathGeographicMapCellPosition_0(jm_getUnitWaypointBehavior_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -363,7 +362,7 @@ UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface() {
 functions -M UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface 2 2
 UnitLayer__m_updateSensorGeographicMapCellPositionList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_currentGeographicMapCellPosition=0 l_sensorRange=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_tiledLayer=0 l_totalCells=0 l_geographicMapCellPositionFactory=0 l_column=0 l_row=0 l_lastColumn=0 l_lastRow=0 l_firstColumn=0 l_firstRow=0 l_index=0 jfirst_N106241=0 l_index2=0 jfirst_N106249=0 l_geographicMapCellPosition=0
+    local -i l_currentGeographicMapCellPosition=0 l_sensorRange=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_tiledLayer=0 l_totalCells=0 l_geographicMapCellPositionFactory=0 l_column=0 l_row=0 l_lastColumn=0 l_lastRow=0 l_firstColumn=0 l_firstRow=0 l_index=0 jfirst_N106988=0 l_index2=0 jfirst_N106996=0 l_geographicMapCellPosition=0
     if (( (jt(jm_shouldProcess_0(VisibleCellPositionsSingleton__s_getInstance_0())) && (jexc == 0)) )); then
         (( l_currentGeographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(this) ))
         if (( (jexc != 0) )); then
@@ -373,7 +372,7 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_currentGeographicMapCellPosition) ))
+        (( jm_add_1__hO__xAny(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_currentGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -430,31 +429,31 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0() {
             (( l_firstRow = 0 ))
         fi
         (( l_index = ji((l_lastColumn - 1)) ))
-        (( jfirst_N106241 = 1 ))
+        (( jfirst_N106988 = 1 ))
         while true; do
-            if (( (!jfirst_N106241) )); then
+            if (( (!jfirst_N106988) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N106241 = 0 ))
+            (( jfirst_N106988 = 0 ))
             if (( (!jt(jb((l_index >= l_firstColumn)))) )); then
                 break
             fi
             (( l_index2 = ji((l_lastRow - 1)) ))
-            (( jfirst_N106249 = 1 ))
+            (( jfirst_N106996 = 1 ))
             while true; do
-                if (( (!jfirst_N106249) )); then
+                if (( (!jfirst_N106996) )); then
                     (( l_index2 = ji((l_index2 - 1)) ))
                 fi
-                (( jfirst_N106249 = 0 ))
+                (( jfirst_N106996 = 0 ))
                 if (( (!jt(jb((l_index2 >= l_firstRow)))) )); then
                     break
                 fi
-                (( l_geographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_index, l_index2) ))
+                (( l_geographicMapCellPosition = jm_getAt_2__hII__xint_int(l_geographicMapCellPositionFactory, l_index, l_index2) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( (jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition))) && (jexc == 0)) )); then
-                    (( jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition) ))
+                if (( (jt(jnot(jm_contains_1__hO__xAny(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition))) && (jexc == 0)) )); then
+                    (( jm_add_1__hO__xAny(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -493,7 +492,7 @@ UnitLayer__m_select_0() {
 functions -M UnitLayer__m_select_0 1 1
 UnitLayer__m_deselect_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( UnitLayer__uset_pathAnimation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( UnitLayer__uset_pathAnimation(this, jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -508,7 +507,7 @@ UnitLayer__m_setSelected_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_selected=${2/#$jMIN/$jMINX}
     local -i l_selected=0
     (( l_selected = p_selected ))
-    (( AdvancedRTSGameLayer__m_setSelected_1__hZ(this, l_selected) ))
+    (( AdvancedRTSGameLayer__m_setSelected_1__hZ__xboolean(this, l_selected) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -540,9 +539,9 @@ UnitLayer__m_setSelected_1__pZ() {
 functions -M UnitLayer__m_setSelected_1__pZ 2 2
 UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_pathsList=${2/#$jMIN/$jMINX}
-    local -i l_pathsList=0 l_closestIndex=0 l_shortestDistance=0 l_currentDistance=0 l_index=0 jfirst_N107275=0 l_geographicMapCellPositionBasicArrayList=0 l_geographicMapCellPosition=0
+    local -i l_pathsList=0 l_closestIndex=0 l_shortestDistance=0 l_currentDistance=0 l_index=0 jfirst_N108198=0 l_geographicMapCellPositionBasicArrayList=0 l_geographicMapCellPosition=0
     (( l_pathsList = p_pathsList ))
-    (( jm_setClosestGeographicMapCellHistory_2__hOO__x0_BasicArrayList(UnitLayer__uget_rtsLogHelper(this), this, l_pathsList) ))
+    (( jm_setClosestGeographicMapCellHistory_2__hOO__xPathFindingLayerInterface_BasicArrayList(UnitLayer__uget_rtsLogHelper(this), this, l_pathsList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -550,24 +549,24 @@ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList() {
     (( l_shortestDistance = Integer__sget_MAX_VALUE() ))
     (( l_currentDistance = Integer__sget_MAX_VALUE() ))
     (( l_index = ji((jm_size_0(l_pathsList) - 1)) ))
-    (( jfirst_N107275 = 1 ))
+    (( jfirst_N108198 = 1 ))
     while true; do
-        if (( (!jfirst_N107275) )); then
+        if (( (!jfirst_N108198) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N107275 = 0 ))
+        (( jfirst_N108198 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_geographicMapCellPositionBasicArrayList = jm_get_1__hI(l_pathsList, l_index) ))
+        (( l_geographicMapCellPositionBasicArrayList = jm_get_1__hI__xint(l_pathsList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_geographicMapCellPosition = jm_get_1__hI(l_geographicMapCellPositionBasicArrayList, ji((jm_size_0(l_geographicMapCellPositionBasicArrayList) - 1))) ))
+        (( l_geographicMapCellPosition = jm_get_1__hI__xint(l_geographicMapCellPositionBasicArrayList, ji((jm_size_0(l_geographicMapCellPositionBasicArrayList) - 1))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_currentDistance = jm_getDistanceAt_2__hOU(UnitLayer__uget_layerDistanceUtil(this), this, jm_getMidPoint_0(l_geographicMapCellPosition)) ))
+        (( l_currentDistance = jm_getDistanceAt_2__hOO__xAllBinaryLayer_GPoint(UnitLayer__uget_layerDistanceUtil(this), this, jm_getMidPoint_0(l_geographicMapCellPosition)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -580,11 +579,11 @@ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList() {
         (( 0 )); return
     fi
     if (( jt(jb((l_closestIndex >= 0))) )); then
-        (( l_geographicMapCellPositionBasicArrayList = jm_get_1__hI(l_pathsList, l_closestIndex) ))
+        (( l_geographicMapCellPositionBasicArrayList = jm_get_1__hI__xint(l_pathsList, l_closestIndex) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_geographicMapCellPosition = jm_get_1__hI(l_geographicMapCellPositionBasicArrayList, 0) ))
+        (( l_geographicMapCellPosition = jm_get_1__hI__xint(l_geographicMapCellPositionBasicArrayList, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -618,11 +617,11 @@ UnitLayer__m_onMovement_1__pO__xTrackingEvent() {
             break
         fi
         if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(this), 0)))) && (jexc == 0)) )); then
-            (( jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface) ))
+            (( jm_add_1__hO__xAny(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_onMovementFound_1__hO(l_layerInterface, jm_getTrackingEvent_0(this)) ))
+            (( jm_onMovementFound_1__hO__xTrackingEvent(l_layerInterface, jm_getTrackingEvent_0(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -634,7 +633,7 @@ UnitLayer__m_onMovement_1__pO__xTrackingEvent() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(UnitLayer__uget_logUtil(this), jgetf_EXCEPTION(UnitLayer__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0bccdced015d3a0a)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(UnitLayer__uget_logUtil(this), jgetf_EXCEPTION(UnitLayer__uget_commonStrings(this)), this, jr_str(jr_lit(jls_0bccdced015d3a0a)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -654,7 +653,7 @@ UnitLayer__m_onMovementFound_1__pO__xTrackingEvent() {
         (( 0 )); return
     fi
     if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) != jr_aget(jm_getGroupInterface_0(this), 0)))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface) ))
+        (( jm_add_1__hO__xAny(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -679,16 +678,16 @@ UnitLayer__m_initRangeHack_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( UnitLayer__uset_initRangeAnimation(this, AdjustedCircleAnimation__s_createW_4__hIIIU__xint_int_int_0(UnitLayer__uget_weaponRange(this), UnitLayer__uget_weaponRange(this), jm_getWidth_0(this), jgetf_GREEN(UnitLayer__uget_basicColorFactory(this)))) ))
+    (( UnitLayer__uset_initRangeAnimation(this, AdjustedCircleAnimation__s_createW_4__hIIIO__xint_int_int_BasicColor(UnitLayer__uget_weaponRange(this), UnitLayer__uget_weaponRange(this), jm_getWidth_0(this), jgetf_GREEN(UnitLayer__uget_basicColorFactory(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_sensorRange = ji((UnitLayer__uget_weaponRange(this) * UnitLayer__sget_SENSOR_RANGE_MULTIPLIER())) ))
-    (( UnitLayer__uset_initSensorRangeAnimation(this, AdjustedCircleAnimation__s_createW_4__hIIIU__xint_int_int_0(l_sensorRange, l_sensorRange, jm_getWidth_0(this), jgetf_RED(UnitLayer__uget_basicColorFactory(this)))) ))
+    (( UnitLayer__uset_initSensorRangeAnimation(this, AdjustedCircleAnimation__s_createW_4__hIIIO__xint_int_int_BasicColor(l_sensorRange, l_sensorRange, jm_getWidth_0(this), jgetf_RED(UnitLayer__uget_basicColorFactory(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initRange_1__hI(jm_getUnitWaypointBehavior_0(this), UnitLayer__uget_weaponRange(this)) ))
+    (( jm_initRange_1__hI__xint(jm_getUnitWaypointBehavior_0(this), UnitLayer__uget_weaponRange(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -715,7 +714,7 @@ UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager() {
             fi
             if (( jt(jb((l_currentFrame == l_size))) )); then
                 if (( (jt(jnot(jm_isAlive_0(jm_getHealthInterface_0(this)))) && (jexc == 0)) )); then
-                    (( jm_setDestroyed_1__hZ(this, 1) ))
+                    (( jm_setDestroyed_1__hZ__xboolean(this, 1) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
@@ -731,11 +730,11 @@ UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager() {
         elif (( (jexc != 0) )); then
             (( 0 )); return
         else
-            (( jm_setAnimationInterface_1__hU(this, UnitLayer__uget_destroyAnimationInterface(this)) ))
+            (( jm_setAnimationInterface_1__hO__xAnimation(this, UnitLayer__uget_destroyAnimationInterface(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0()) ))
+            (( jm_add_1__hO__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -743,11 +742,11 @@ UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_vibrate_3__hIII(UnitLayer__uget_vibration(this), UnitLayer__uget_duration(this), 0, 0) ))
+            (( jm_vibrate_3__hIII__xint_int_int(UnitLayer__uget_vibration(this), UnitLayer__uget_duration(this), 0, 0) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_setReadyForExplosion_1__hZ(this, 1) ))
+            (( jm_setReadyForExplosion_1__hZ__xboolean(this, 1) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -779,7 +778,7 @@ UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPosition_3__hIII(this, ji((jm_getX_0(l_point) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_point) - jm_getHalfHeight_0(this))), UnitLayer__uget_z(this)) ))
+    (( jm_setPosition_3__hIII__xint_int_int(this, ji((jm_getX_0(l_point) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_point) - jm_getHalfHeight_0(this))), UnitLayer__uget_z(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -794,7 +793,7 @@ UnitLayer__m_getCurrentGeographicMapCellPosition_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_geographicMapCellPosition = jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, ji((UnitLayer__uget_x(this) + jm_getHalfWidth_0(this))), ji((UnitLayer__uget_y(this) + jm_getHalfHeight_0(this)))) ))
+    (( l_geographicMapCellPosition = jm_getCellPositionAtXY_2__hII__xint_int(l_geographicMapInterface, ji((UnitLayer__uget_x(this) + jm_getHalfWidth_0(this))), ji((UnitLayer__uget_y(this) + jm_getHalfHeight_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -874,7 +873,7 @@ UnitLayer__m_down_0() {
         (( 0 )); return
     fi
     if (( (jt(jnot(jm_isOverXYMaxForwardVelocity_0(l_velocityProperties))) && (jexc == 0)) )); then
-        (( jm_accelerate_1__hO(this, UnitLayer__uget_decelerationBasicDecimal(this)) ))
+        (( jm_accelerate_1__hO__xBasicDecimal(this, UnitLayer__uget_decelerationBasicDecimal(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -892,7 +891,7 @@ UnitLayer__m_up_0() {
         (( 0 )); return
     fi
     if (( (jt(jnot(jm_isOverXYMaxForwardVelocity_0(l_velocityProperties))) && (jexc == 0)) )); then
-        (( jm_accelerate_1__hO(this, UnitLayer__uget_accelerationBasicDecimal(this)) ))
+        (( jm_accelerate_1__hO__xBasicDecimal(this, UnitLayer__uget_accelerationBasicDecimal(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -937,7 +936,7 @@ UnitLayer__m_initInputProcessors_0() {
 functions -M UnitLayer__m_initInputProcessors_0 1 1
 UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_list=0 l_size=0 l_index=0 jfirst_N111740=0 l_anyType=0 l_key=0
+    local -i l_layerManager=0 l_list=0 l_size=0 l_index=0 jfirst_N113445=0 l_anyType=0 l_key=0
     (( l_layerManager = p_layerManager ))
     (( l_list = jm_getGameKeyEventList_0(this) ))
     if (( (jexc != 0) )); then
@@ -948,16 +947,16 @@ UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N111740 = 1 ))
+    (( jfirst_N113445 = 1 ))
     while true; do
-        if (( (!jfirst_N111740) )); then
+        if (( (!jfirst_N113445) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N111740 = 0 ))
+        (( jfirst_N113445 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_anyType = jm_get_1__hI(l_list, l_index) ))
+        (( l_anyType = jm_get_1__hI__xint(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -965,7 +964,7 @@ UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_processEvent_2__hOU__xAllBinaryLayerManager_0(jr_aget(UnitLayer__uget_inputProcessorArray(this), l_key), l_layerManager, GameKeyEvent__sget_NONE()) ))
+        (( jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(UnitLayer__uget_inputProcessorArray(this), l_key), l_layerManager, GameKeyEvent__sget_NONE()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -992,7 +991,7 @@ UnitLayer__m_accelerate_1__pO__xBasicDecimal() {
     local -i this=${1/#$jMIN/$jMINX} p_accelerate=${2/#$jMIN/$jMINX}
     local -i l_accelerate=0
     (( l_accelerate = p_accelerate ))
-    (( jm_addVelocityi_3__hLII(jm_getVelocityProperties_0(jm_getVehicleProperties_0(this)), jm_getUnscaled_0(l_accelerate), jm_getAngle_0(jm_getAngleInfoP_0(UnitLayer__uget_rotationAnimationInterfaceP(this))), 90) ))
+    (( jm_addVelocityi_3__hLII__xlong_int_int(jm_getVelocityProperties_0(jm_getVehicleProperties_0(this)), jm_getUnscaled_0(l_accelerate), jm_getAngle_0(jm_getAngleInfoP_0(UnitLayer__uget_rotationAnimationInterfaceP(this))), 90) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1011,7 +1010,7 @@ UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hUU(UnitLayer__uget_hashtable(this), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), jm_getValue_0(jm_getAt_1__hI(AngleFactory__s_getInstance_0(), l_angle)))) ))
+    (( jm_put_2__hOO__xInteger_Integer(UnitLayer__uget_hashtable(this), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 1), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), jm_getValue_0(jm_getAt_1__hI__xint(AngleFactory__s_getInstance_0(), l_angle)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1059,7 +1058,7 @@ UnitLayer__m_groundFriction_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_friction_2__hUI__x0_int(jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(this)), jm_getVelocityProperties_0(jm_getVehicleProperties_0(this)), jm_getTireFrictionNominator_0(l_vehicleFrictionProperties)) ))
+    (( jm_friction_2__hOI__xVelocityProperties_int(jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(this)), jm_getVelocityProperties_0(jm_getVehicleProperties_0(this)), jm_getTireFrictionNominator_0(l_vehicleFrictionProperties)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1087,11 +1086,11 @@ UnitLayer__m_trackTo_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_trackTo_5__hOOIIS__x0_GeographicMapCellPosition_int_int_String(UnitLayer__uget_rtsLogHelper(this), this, l_nextUnvisitedPathGeographicMapCellPosition, l_dx, l_dy, l_reason) ))
+    (( jm_trackTo_5__hOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String(UnitLayer__uget_rtsLogHelper(this), this, l_nextUnvisitedPathGeographicMapCellPosition, l_dx, l_dy, l_reason) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_trackToDXY_2__hII(this, l_dx, l_dy) ))
+    (( jm_trackToDXY_2__hII__xint_int(this, l_dx, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1104,7 +1103,7 @@ UnitLayer__m_trackToDXY_2__pII() {
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
     (( l_angleOfTarget = 0 ))
-    (( jm_trackToDXYTargetAngle_3__hIII(this, l_dx, l_dy, l_angleOfTarget) ))
+    (( jm_trackToDXYTargetAngle_3__hIII__xint_int_int(this, l_dx, l_dy, l_angleOfTarget) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1124,7 +1123,7 @@ UnitLayer__m_turnTo_3__pIII() {
     fi
     (( l_evading = 0 ))
     if (( (jt(jb((jm_getSensorAction_0(jm_getUnitWaypointBehavior_0(this)) == jgetf_EVADE(SensorActionFactory__s_getInstance_0())))) && (jexc == 0)) )); then
-        (( jm_evade_1__hO(UnitLayer__uget_rtsLogHelper(this), this) ))
+        (( jm_evade_1__hO__xPathFindingLayerInterface(UnitLayer__uget_rtsLogHelper(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1137,11 +1136,11 @@ UnitLayer__m_turnTo_3__pIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_angle = jm_adjustAngleToFrameAngle_1__hI(FrameUtil__s_getInstance_0(), ji((jm_getAngle_0(l_angleInfo) - 270))) ))
+    (( l_angle = jm_adjustAngleToFrameAngle_1__hI__xint(FrameUtil__s_getInstance_0(), ji((jm_getAngle_0(l_angleInfo) - 270))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_turnTo_8__hOIIOIOZI__x0_int_int_AngleInfo_int_0_boolean_int(UnitLayer__uget_rtsLogHelper(this), this, l_dx, l_dy, l_angleInfo, l_angle, UnitLayer__uget_movementAngle(this), l_evading, l_targetAngle) ))
+    (( jm_turnTo_8__hOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int(UnitLayer__uget_rtsLogHelper(this), this, l_dx, l_dy, l_angleInfo, l_angle, UnitLayer__uget_movementAngle(this), l_evading, l_targetAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1150,14 +1149,14 @@ UnitLayer__m_turnTo_3__pIII() {
         (( 0 )); return
     fi
     if (( jt(jb((jt(jb((l_dx == 0))) && jt(jb((l_dy == 0)))))) )); then
-        (( jm_doneMoving_1__hO(UnitLayer__uget_rtsLogHelper(this), this) ))
+        (( jm_doneMoving_1__hO__xPathFindingLayerInterface(UnitLayer__uget_rtsLogHelper(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( 1 )); return
     elif (( (jt(jb(((jm_getValue_0(UnitLayer__uget_movementAngle(this))) == l_angle))) && (jexc == 0)) )); then
         if (( (jt(jb((jt(jb((l_dx > 0))) && jt(jb((UnitLayer__uget_movementAngle(this) == jgetf_LEFT(UnitLayer__uget_angleFactory(this)))))))) && (jexc == 0)) )); then
-            (( jm_movingLeft_1__hO(UnitLayer__uget_rtsLogHelper(this), this) ))
+            (( jm_movingLeft_1__hO__xPathFindingLayerInterface(UnitLayer__uget_rtsLogHelper(this), this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1166,7 +1165,7 @@ UnitLayer__m_turnTo_3__pIII() {
             (( 0 )); return
         fi
         if (( (jt(jb((jt(jb((l_dx < 0))) && jt(jb((UnitLayer__uget_movementAngle(this) == jgetf_RIGHT(UnitLayer__uget_angleFactory(this)))))))) && (jexc == 0)) )); then
-            (( jm_movingRight_1__hO(UnitLayer__uget_rtsLogHelper(this), this) ))
+            (( jm_movingRight_1__hO__xPathFindingLayerInterface(UnitLayer__uget_rtsLogHelper(this), this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1175,7 +1174,7 @@ UnitLayer__m_turnTo_3__pIII() {
             (( 0 )); return
         fi
         if (( (jt(jb((jt(jb((l_dy > 0))) && jt(jb((UnitLayer__uget_movementAngle(this) == jgetf_UP(UnitLayer__uget_angleFactory(this)))))))) && (jexc == 0)) )); then
-            (( jm_movingUp_1__hO(UnitLayer__uget_rtsLogHelper(this), this) ))
+            (( jm_movingUp_1__hO__xPathFindingLayerInterface(UnitLayer__uget_rtsLogHelper(this), this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1184,7 +1183,7 @@ UnitLayer__m_turnTo_3__pIII() {
             (( 0 )); return
         fi
         if (( (jt(jb((jt(jb((l_dy < 0))) && jt(jb((UnitLayer__uget_movementAngle(this) == jgetf_DOWN(UnitLayer__uget_angleFactory(this)))))))) && (jexc == 0)) )); then
-            (( jm_movingDown_1__hO(UnitLayer__uget_rtsLogHelper(this), this) ))
+            (( jm_movingDown_1__hO__xPathFindingLayerInterface(UnitLayer__uget_rtsLogHelper(this), this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1192,19 +1191,19 @@ UnitLayer__m_turnTo_3__pIII() {
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_currentMoveEnded_1__hO(UnitLayer__uget_rtsLogHelper(this), this) ))
+        (( jm_currentMoveEnded_1__hO__xPathFindingLayerInterface(UnitLayer__uget_rtsLogHelper(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( (jt(jb((jt(jb((UnitLayer__uget_movementAngle(this) == jgetf_LEFT(UnitLayer__uget_angleFactory(this))))) || jt(jb((UnitLayer__uget_movementAngle(this) == jgetf_RIGHT(UnitLayer__uget_angleFactory(this)))))))) && (jexc == 0)) )); then
-            (( jm_handleDeltalY_2__hII(this, l_dx, l_dy) ))
+            (( jm_handleDeltalY_2__hII__xint_int(this, l_dx, l_dy) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         elif (( (jt(jb((jt(jb((UnitLayer__uget_movementAngle(this) == jgetf_UP(UnitLayer__uget_angleFactory(this))))) || jt(jb((UnitLayer__uget_movementAngle(this) == jgetf_DOWN(UnitLayer__uget_angleFactory(this)))))))) && (jexc == 0)) )); then
-            (( jm_handleDeltalX_2__hII(this, l_dx, l_dy) ))
+            (( jm_handleDeltalX_2__hII__xint_int(this, l_dx, l_dy) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1218,19 +1217,19 @@ UnitLayer__m_turnTo_3__pIII() {
         if (( jt(jb((l_nextUnvisitedPathGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) )); then
             if (( jt(jb((UnitLayer__uget_steeringInsideGeographicMapCellPosition(this) != l_nextUnvisitedPathGeographicMapCellPosition))) )); then
                 if (( (jt(jb((jt(jb((jr_iabs(l_dx) > jr_iabs(l_dy)))) && jt(jb((l_dy != 0)))))) && (jexc == 0)) )); then
-                    (( jm_handleDeltalY_2__hII(this, l_dx, l_dy) ))
+                    (( jm_handleDeltalY_2__hII__xint_int(this, l_dx, l_dy) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
                 elif (( (jexc != 0) )); then
                     (( 0 )); return
                 elif (( jt(jb((l_dx != 0))) )); then
-                    (( jm_handleDeltalX_2__hII(this, l_dx, l_dy) ))
+                    (( jm_handleDeltalX_2__hII__xint_int(this, l_dx, l_dy) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
                 else
-                    (( jm_handleDeltalY_2__hII(this, l_dx, l_dy) ))
+                    (( jm_handleDeltalY_2__hII__xint_int(this, l_dx, l_dy) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
@@ -1241,27 +1240,27 @@ UnitLayer__m_turnTo_3__pIII() {
                 (( 0 )); return
             fi
             if (( jt(jb((l_deltaAngle2 > 0))) )); then
-                (( jm_rotateRight_1__hO(UnitLayer__uget_rtsLogHelper(this), this) ))
+                (( jm_rotateRight_1__hO__xPathFindingLayerInterface(UnitLayer__uget_rtsLogHelper(this), this) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__x0_int(l_gameKeyEventFactory, this, Canvas__sget_RIGHT())) ))
+                (( jm_add_1__hO__xAny(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__xGameKeyEventSourceInterface_int(l_gameKeyEventFactory, this, Canvas__sget_RIGHT())) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             else
-                (( jm_rotateLeft_1__hO(UnitLayer__uget_rtsLogHelper(this), this) ))
+                (( jm_rotateLeft_1__hO__xPathFindingLayerInterface(UnitLayer__uget_rtsLogHelper(this), this) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__x0_int(l_gameKeyEventFactory, this, Canvas__sget_LEFT())) ))
+                (( jm_add_1__hO__xAny(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__xGameKeyEventSourceInterface_int(l_gameKeyEventFactory, this, Canvas__sget_LEFT())) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             fi
             (( 1 )); return
         else
-            (( jm_noRotation_1__hO(UnitLayer__uget_rtsLogHelper(this), this) ))
+            (( jm_noRotation_1__hO__xPathFindingLayerInterface(UnitLayer__uget_rtsLogHelper(this), this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1294,7 +1293,7 @@ UnitLayer__m_handleDeltalX_2__pII() {
         fi
         (( UnitLayer__uset_steeringInsideGeographicMapCellPosition(this, l_nextUnvisitedPathGeographicMapCellPosition) ))
     fi
-    (( jm_handle_2__hOO(UnitLayer__uget_rtsLogHelper(this), this, UnitLayer__uget_movementAngle(this)) ))
+    (( jm_handle_2__hOO__xPathFindingLayerInterface_NamedAngle(UnitLayer__uget_rtsLogHelper(this), this, UnitLayer__uget_movementAngle(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1324,7 +1323,7 @@ UnitLayer__m_handleDeltalY_2__pII() {
         fi
         (( UnitLayer__uset_steeringInsideGeographicMapCellPosition(this, l_nextUnvisitedPathGeographicMapCellPosition) ))
     fi
-    (( jm_handle_2__hOO(UnitLayer__uget_rtsLogHelper(this), this, UnitLayer__uget_movementAngle(this)) ))
+    (( jm_handle_2__hOO__xPathFindingLayerInterface_NamedAngle(UnitLayer__uget_rtsLogHelper(this), this, UnitLayer__uget_movementAngle(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1333,7 +1332,7 @@ UnitLayer__m_handleDeltalY_2__pII() {
 functions -M UnitLayer__m_handleDeltalY_2__pII 3 3
 UnitLayer__m_trackToDXYTargetAngle_3__pIII() {
     local -i this=${1/#$jMIN/$jMINX} p_dx=${2/#$jMIN/$jMINX} p_dy=${3/#$jMIN/$jMINX} p_targetAngle=${4/#$jMIN/$jMINX}
-    local -i l_dx=0 l_dy=0 l_targetAngle=0 l_list=0 l_index=0 jfirst_N116705=0 l_steeringVisitor=0 l_anyType=0
+    local -i l_dx=0 l_dy=0 l_targetAngle=0 l_list=0 l_index=0 jfirst_N119392=0 l_steeringVisitor=0 l_anyType=0
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
     (( l_targetAngle = p_targetAngle ))
@@ -1343,25 +1342,25 @@ UnitLayer__m_trackToDXYTargetAngle_3__pIII() {
     fi
     if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
         (( l_index = ji((jm_size_0(l_list) - 1)) ))
-        (( jfirst_N116705 = 1 ))
+        (( jfirst_N119392 = 1 ))
         while true; do
-            if (( (!jfirst_N116705) )); then
+            if (( (!jfirst_N119392) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N116705 = 0 ))
+            (( jfirst_N119392 = 0 ))
             if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_steeringVisitor = jm_get_1__hI(l_list, l_index) ))
+            (( l_steeringVisitor = jm_get_1__hI__xint(l_list, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_anyType = jm_visit_1__hO(l_steeringVisitor, this) ))
+            (( l_anyType = jm_visit_1__hO__xAny(l_steeringVisitor, this) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_anyType == 0))) )); then
-                (( jm_removeAt_1__hI(l_list, l_index) ))
+                (( jm_removeAt_1__hI__xint(l_list, l_index) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -1376,7 +1375,7 @@ UnitLayer__m_trackToDXYTargetAngle_3__pIII() {
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jnot(jm_turnTo_3__hIII(this, l_dx, l_dy, l_targetAngle))) && (jexc == 0)) )); then
+    elif (( (jt(jnot(jm_turnTo_3__hIII__xint_int_int(this, l_dx, l_dy, l_targetAngle))) && (jexc == 0)) )); then
         (( jm_fireOrMove_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -1395,30 +1394,30 @@ UnitLayer__m_fireOrMove_0() {
         (( 0 )); return
     fi
     if (( (jt(jm_needToMove_0(jm_getUnitWaypointBehavior_0(this))) && (jexc == 0)) )); then
-        (( jm_steeringUp_1__hO(UnitLayer__uget_rtsLayer2LogHelper(this), this) ))
+        (( jm_steeringUp_1__hO__xPathFindingLayerInterface(UnitLayer__uget_rtsLayer2LogHelper(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( (jt(jb((jt(UnitLayer__uget_showMoreCaptionStates(this)) && jt(jnot(jm_isShowing_0(UnitLayer__uget_captionAnimationHelper(this))))))) && (jexc == 0)) )); then
-            (( jm_update_2__hSU__xString_0(UnitLayer__uget_captionAnimationHelper(this), UnitLayer__sget_MOVE(), jgetf_GREEN(UnitLayer__uget_basicColorFactory(this))) ))
+            (( jm_update_2__hSO__xString_BasicColor(UnitLayer__uget_captionAnimationHelper(this), UnitLayer__sget_MOVE(), jgetf_GREEN(UnitLayer__uget_basicColorFactory(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__x0_int(l_gameKeyEventFactory, this, Canvas__sget_UP())) ))
+        (( jm_add_1__hO__xAny(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__xGameKeyEventSourceInterface_int(l_gameKeyEventFactory, this, Canvas__sget_UP())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_update_2__hSU__xString_0(UnitLayer__uget_captionAnimationHelper(this), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(this))) ))
+        (( jm_update_2__hSO__xString_BasicColor(UnitLayer__uget_captionAnimationHelper(this), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_steeringFireOrStop_1__hO(UnitLayer__uget_rtsLayer2LogHelper(this), this) ))
+        (( jm_steeringFireOrStop_1__hO__xPathFindingLayerInterface(UnitLayer__uget_rtsLayer2LogHelper(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1426,11 +1425,11 @@ UnitLayer__m_fireOrMove_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__x0_int(l_gameKeyEventFactory, this, Canvas__sget_KEY_NUM0())) ))
+        (( jm_add_1__hO__xAny(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI__xGameKeyEventSourceInterface_int(l_gameKeyEventFactory, this, Canvas__sget_KEY_NUM0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_fireEvent_1__hO(TrackingEventHandler__s_getInstance_0(), jm_getTrackingEvent_0(this)) ))
+        (( jm_fireEvent_1__hO__xAllBinaryEventObject(TrackingEventHandler__s_getInstance_0(), jm_getTrackingEvent_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1459,7 +1458,7 @@ UnitLayer__m_move_0() {
             break
         fi
         if (( jt(jb((jt(jb((l_velocityXScaled != 0))) || jt(jb((l_velocityYScaled != 0)))))) )); then
-            (( jm_setMoving_1__hZ(jm_getUnitWaypointBehavior_0(this), 1) ))
+            (( jm_setMoving_1__hZ__xboolean(jm_getUnitWaypointBehavior_0(this), 1) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1468,11 +1467,11 @@ UnitLayer__m_move_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_getAllDXY_5__hOOIIU__xBasicGeographicMap_0_int_int_0(UnitLayer__uget_layerPartialCellPositionsUtil(this), l_geographicMapInterface, this, ji(l_velocityXScaled), ji(l_velocityYScaled), UnitLayer__s_getPartialpositionlist_0()) ))
+            (( jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList(UnitLayer__uget_layerPartialCellPositionsUtil(this), l_geographicMapInterface, this, ji(l_velocityXScaled), ji(l_velocityYScaled), UnitLayer__s_getPartialpositionlist_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_cellPosition = jm_getCellPositionWithDrop_1__hU(DropCellPositionHistory__s_getInstance_0(), UnitLayer__s_getPartialpositionlist_0()) ))
+            (( l_cellPosition = jm_getCellPositionWithDrop_1__hO__xBasicArrayList(DropCellPositionHistory__s_getInstance_0(), UnitLayer__s_getPartialpositionlist_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1495,18 +1494,18 @@ UnitLayer__m_move_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setPosition_3__hIII(this, l_x, l_y, UnitLayer__uget_z(this)) ))
+                (( jm_setPosition_3__hIII__xint_int_int(this, l_x, l_y, UnitLayer__uget_z(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             else
-                (( l_allbinaryLayer = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_cellPosition) ))
+                (( l_allbinaryLayer = jm_getLayerInterface_1__hO__xCellPosition(DropCellPositionHistory__s_getInstance_0(), l_cellPosition) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setMovingFromStopped_1__hZ(jm_getUnitWaypointBehavior_0(this), 0) ))
+                (( jm_setMovingFromStopped_1__hZ__xboolean(jm_getUnitWaypointBehavior_0(this), 0) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -1517,20 +1516,20 @@ UnitLayer__m_move_0() {
             fi
         fi
         if (( (jt(jm_isMoving_0(jm_getUnitWaypointBehavior_0(this))) && (jexc == 0)) )); then
-            (( jm_fireEvent_1__hO(TrackingEventHandler__s_getInstance_0(), jm_getTrackingEvent_0(this)) ))
+            (( jm_fireEvent_1__hO__xAllBinaryEventObject(TrackingEventHandler__s_getInstance_0(), jm_getTrackingEvent_0(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         else
-            (( jm_setMovingFromStopped_1__hZ(jm_getUnitWaypointBehavior_0(this), 0) ))
+            (( jm_setMovingFromStopped_1__hZ__xboolean(jm_getUnitWaypointBehavior_0(this), 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( (jt(jb((jt(jm_isMovingFromStopped_0(jm_getUnitWaypointBehavior_0(this))) && jt(jm_isVisible_0(this))))) && (jexc == 0)) )); then
-            (( jm_add_1__hO(SecondaryPlayerQueueFactory__s_getInstance_0(), UnitLayer__uget_moveSoundInterface(this)) ))
+            (( jm_add_1__hO__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), UnitLayer__uget_moveSoundInterface(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1542,7 +1541,7 @@ UnitLayer__m_move_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(UnitLayer__uget_logUtil(this), jgetf_EXCEPTION(UnitLayer__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b666ca520f25ce9a)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(UnitLayer__uget_logUtil(this), jgetf_EXCEPTION(UnitLayer__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b666ca520f25ce9a)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1560,11 +1559,11 @@ UnitLayer__m_allStop_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setint_1__hI(jm_getVelocityXBasicDecimalP_0(l_velocityProperties), 0) ))
+    (( jm_setint_1__hI__xint(jm_getVelocityXBasicDecimalP_0(l_velocityProperties), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0) ))
+    (( jm_setint_1__hI__xint(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1656,16 +1655,16 @@ UnitLayer__m_damage_2__pII() {
     local -i l_damage=0 l_damageType=0
     (( l_damage = p_damage ))
     (( l_damageType = p_damageType ))
-    (( AdvancedRTSGameLayer__m_damage_2__hII(this, l_damage, l_damageType) ))
+    (( AdvancedRTSGameLayer__m_damage_2__hII__xint_int(this, l_damage, l_damageType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hI(UnitLayer__uget_damageFloaters(this), l_damage) ))
+    (( jm_add_1__hI__xint(UnitLayer__uget_damageFloaters(this), l_damage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_damage > 0))) )); then
-        (( jm_damage_1__hI(jm_getHealthInterface_0(this), l_damage) ))
+        (( jm_damage_1__hI__xint(jm_getHealthInterface_0(this), l_damage) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1685,24 +1684,24 @@ UnitLayer__m_setDestroyed_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_destroyed=${2/#$jMIN/$jMINX}
     local -i l_destroyed=0 l_damage=0
     (( l_destroyed = p_destroyed ))
-    (( jm_putF_3__hSOS__xString_0_String(UnitLayer__uget_logUtil(this), jgetf_START(UnitLayer__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c4e0e35b5bb987d6))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(UnitLayer__uget_logUtil(this), jgetf_START(UnitLayer__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c4e0e35b5bb987d6))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AdvancedRTSGameLayer__m_setDestroyed_1__hZ(this, l_destroyed) ))
+    (( AdvancedRTSGameLayer__m_setDestroyed_1__hZ__xboolean(this, l_destroyed) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
-        (( jm_removeListener_1__hO(WaypointEventHandlerFactory__s_getInstance_1__hU(jr_aget(jm_getGroupInterface_0(this), 0)), jm_getUnitWaypointBehavior_0(this)) ))
+        (( jm_removeListener_1__hO__xEventListenerInterface(WaypointEventHandlerFactory__s_getInstance_1__hO__xGroup(jr_aget(jm_getGroupInterface_0(this), 0)), jm_getUnitWaypointBehavior_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this) ))
+        (( jm_removeListener_1__hO__xEventListenerInterface(TrackingEventHandler__s_getInstance_0(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_removeListener_1__hO(BuildingEventHandler__s_getInstance_0(), this) ))
+        (( jm_removeListener_1__hO__xEventListenerInterface(BuildingEventHandler__s_getInstance_0(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1712,7 +1711,7 @@ UnitLayer__m_setDestroyed_1__pZ() {
                 (( 0 )); return
             fi
             if (( jt(jb((l_damage > 10))) )); then
-                (( jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0()) ))
+                (( jm_add_1__hO__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -1721,7 +1720,7 @@ UnitLayer__m_setDestroyed_1__pZ() {
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_vibrate_3__hIII(UnitLayer__uget_vibration(this), UnitLayer__uget_duration(this), 0, 0) ))
+                    (( jm_vibrate_3__hIII__xint_int_int(UnitLayer__uget_vibration(this), UnitLayer__uget_duration(this), 0, 0) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
@@ -1730,7 +1729,7 @@ UnitLayer__m_setDestroyed_1__pZ() {
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_vibrate_3__hIII(UnitLayer__uget_vibration(this), ji((UnitLayer__uget_duration(this) * 2)), 0, 0) ))
+                    (( jm_vibrate_3__hIII__xint_int_int(UnitLayer__uget_vibration(this), ji((UnitLayer__uget_duration(this) * 2)), 0, 0) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
@@ -1739,7 +1738,7 @@ UnitLayer__m_setDestroyed_1__pZ() {
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_vibrate_3__hIII(UnitLayer__uget_vibration(this), ji((UnitLayer__uget_duration(this) * 4)), 0, 0) ))
+                    (( jm_vibrate_3__hIII__xint_int_int(UnitLayer__uget_vibration(this), ji((UnitLayer__uget_duration(this) * 4)), 0, 0) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
@@ -1762,7 +1761,7 @@ UnitLayer__m_getLoad_0() {
 functions -M UnitLayer__m_getLoad_0 1 1
 UnitLayer__m_clearResourceAnimation_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( UnitLayer__uset_resourceAnimation(this, jm_getInstance_1__hI(NullIndexedAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( UnitLayer__uset_resourceAnimation(this, jm_getInstance_1__hI__xint(NullIndexedAnimationFactory__s_getFactoryInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1798,15 +1797,15 @@ UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface() {
     local -i l_ownerLayer=0
     (( l_ownerLayer = p_ownerLayer ))
     if (( (jt(jb((jm_getLoad_0(this) > 0))) && (jexc == 0)) )); then
-        (( jm_setValue_1__hI(UnitLayer__uget_CAPITAL_EVENT(this), jm_getLoad_0(this)) ))
+        (( jm_setValue_1__hI__xint(UnitLayer__uget_CAPITAL_EVENT(this), jm_getLoad_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_fireEvent_1__hO(CapitalEventHandlerFactory__s_getInstance_1__hU(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0)), UnitLayer__uget_CAPITAL_EVENT(this)) ))
+        (( jm_fireEvent_1__hO__xAllBinaryEventObject(CapitalEventHandlerFactory__s_getInstance_1__hO__xGroup(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0)), UnitLayer__uget_CAPITAL_EVENT(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setLoad_1__hI(this, 0) ))
+        (( jm_setLoad_1__hI__xint(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -1823,11 +1822,11 @@ UnitLayer__m_createHudPaintable_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_1__hU(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(UnitLayer__uget_allBinaryGameLayerManagerP(this))) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(UnitLayer__uget_allBinaryGameLayerManagerP(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRtsLayer_1__hO(l_rtsLayerHudPaintable, this) ))
+    (( jm_setRtsLayer_1__hO__xRTSLayer(l_rtsLayerHudPaintable, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

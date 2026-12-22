@@ -78,15 +78,15 @@ Orientation__s_getInstance_3__pIII() {
     (( l_yaw = p_yaw ))
     (( l_pitch = p_pitch ))
     (( l_roll = p_roll ))
-    (( jm_setint_1__hI(jgetf_yaw(Orientation__sget_SINGLETON()), l_yaw) ))
+    (( jm_setint_1__hI__xint(jgetf_yaw(Orientation__sget_SINGLETON()), l_yaw) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setint_1__hI(jgetf_pitch(Orientation__sget_SINGLETON()), l_pitch) ))
+    (( jm_setint_1__hI__xint(jgetf_pitch(Orientation__sget_SINGLETON()), l_pitch) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setint_1__hI(jgetf_roll(Orientation__sget_SINGLETON()), l_roll) ))
+    (( jm_setint_1__hI__xint(jgetf_roll(Orientation__sget_SINGLETON()), l_roll) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -105,15 +105,15 @@ Orientation__init_3() {
         (( 0 )); return
     fi
     (( Orientation__initFields(this) ))
-    (( jm_setint_1__hI(Orientation__uget_yaw(this), l_yaw) ))
+    (( jm_setint_1__hI__xint(Orientation__uget_yaw(this), l_yaw) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setint_1__hI(Orientation__uget_pitch(this), l_pitch) ))
+    (( jm_setint_1__hI__xint(Orientation__uget_pitch(this), l_pitch) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setint_1__hI(Orientation__uget_roll(this), l_roll) ))
+    (( jm_setint_1__hI__xint(Orientation__uget_roll(this), l_roll) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -139,27 +139,27 @@ Orientation__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_dd5a19c51bdd02fd))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_dd5a19c51bdd02fd))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(Orientation__uget_yaw(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(Orientation__uget_yaw(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ca73bb63edab88e5))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ca73bb63edab88e5))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(Orientation__uget_pitch(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(Orientation__uget_pitch(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_9f2bcbbae71b9106))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_9f2bcbbae71b9106))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(Orientation__uget_roll(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(Orientation__uget_roll(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

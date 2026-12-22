@@ -69,7 +69,7 @@ AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface() {
     local -i l_abeClientInformation=0 l_xmlRpcAbeLicenseClient=0 l_abeLicenseInterface=0 l_licenseId=0 l_servers=0 l_isNewLicenseId=0 l_isBetterServerList=0 l_stringValidationUtil=0 l_initInfo=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(AbeLicenseClient__uget_logUtil(this), jgetf_START(AbeLicenseClient__uget_commonStrings(this)), this, jgetf_GET(AbeLicenseClient__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(AbeLicenseClient__uget_logUtil(this), jgetf_START(AbeLicenseClient__uget_commonStrings(this)), this, jgetf_GET(AbeLicenseClient__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -77,7 +77,7 @@ AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_abeLicenseInterface = jm_get_1__hN(l_xmlRpcAbeLicenseClient, 0) ))
+        (( l_abeLicenseInterface = jm_get_1__hO__xAny(l_xmlRpcAbeLicenseClient, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -95,7 +95,7 @@ AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getLicenseId_0(l_abeClientInformation))) && jt(jnot(jm_isSameId_1__hS(l_abeClientInformation, l_licenseId)))))) && (jexc == 0)) )); then
+        if (( (jt(jb((jt(jm_isEmpty_1__hS__xString(l_stringValidationUtil, jm_getLicenseId_0(l_abeClientInformation))) && jt(jnot(jm_isSameId_1__hS__xString(l_abeClientInformation, l_licenseId)))))) && (jexc == 0)) )); then
             (( l_isNewLicenseId = 1 ))
         elif (( (jexc != 0) )); then
             break
@@ -110,7 +110,7 @@ AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setLicenseId_1__hS(l_initInfo, l_licenseId) ))
+            (( jm_setLicenseId_1__hS__xString(l_initInfo, l_licenseId) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -127,7 +127,7 @@ AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface() {
                 break
             fi
         fi
-        (( jm_putF_3__hSOS__xString_0_String(AbeLicenseClient__uget_logUtil(this), jgetf_END(AbeLicenseClient__uget_commonStrings(this)), this, jgetf_GET(AbeLicenseClient__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(AbeLicenseClient__uget_logUtil(this), jgetf_END(AbeLicenseClient__uget_commonStrings(this)), this, jgetf_GET(AbeLicenseClient__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi

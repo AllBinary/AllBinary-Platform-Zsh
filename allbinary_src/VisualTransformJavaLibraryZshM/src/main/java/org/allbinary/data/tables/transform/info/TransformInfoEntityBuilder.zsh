@@ -52,7 +52,7 @@ TransformInfoEntityBuilder__new_0() {
 functions -M TransformInfoEntityBuilder__new_0 0 0
 TransformInfoEntityBuilder__s_getInstance_0() {
     (( TransformInfoEntityBuilder__clinit() ))
-    (( TransformInfoEntityFactory__s_getInstance_3__hUUU(TransformInfoObjectConfigGeneratorFactory__s_getInstance_0(), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfoHttpStoreFactory__s_getInstance_0()) )); return
+    (( TransformInfoEntityFactory__s_getInstance_3__hOOO__xTransformInfoObjectConfigGeneratorFactoryInterface_TransformInfoObjectConfigAndManipulatorFactoryBase_TransformInfoFactoryInterface(TransformInfoObjectConfigGeneratorFactory__s_getInstance_0(), TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfoHttpStoreFactory__s_getInstance_0()) )); return
     (( 0 )); return
 }
 functions -M TransformInfoEntityBuilder__s_getInstance_0 0 0

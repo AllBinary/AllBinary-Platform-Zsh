@@ -102,7 +102,7 @@ LicenseInitInfo__m_setServer_2__pSI() {
     local -i l_value=0 l_index=0
     (( l_value = p_value ))
     (( l_index = p_index ))
-    (( jm_addAt_2__hIS(LicenseInitInfo__uget_serverVector(this), l_index, l_value) ))
+    (( jm_addAt_2__hIO__xint_Any(LicenseInitInfo__uget_serverVector(this), l_index, l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -113,7 +113,7 @@ LicenseInitInfo__m_addServer_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( jm_add_1__hS(LicenseInitInfo__uget_serverVector(this), l_value) ))
+    (( jm_add_1__hO__xAny(LicenseInitInfo__uget_serverVector(this), l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

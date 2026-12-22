@@ -57,8 +57,7 @@ SearchData__sset_TOTAL_NUMBER_ITEMS() {
 functions -M SearchData__sset_TOTAL_NUMBER_ITEMS 1 1
 typeset -gi SearchData__sv_DEFAULT_PAGE_LENGTH=0
 SearchData__sget_DEFAULT_PAGE_LENGTH() {
-    (( SearchData__clinit() ))
-    (( SearchData__sv_DEFAULT_PAGE_LENGTH )); return
+    (( 10 )); return
 }
 functions -M SearchData__sget_DEFAULT_PAGE_LENGTH 0 0
 SearchData__sset_DEFAULT_PAGE_LENGTH() {

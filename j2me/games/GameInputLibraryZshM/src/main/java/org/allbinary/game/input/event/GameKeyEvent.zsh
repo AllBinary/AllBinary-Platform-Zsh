@@ -71,16 +71,16 @@ GameKeyEvent__init_6() {
     fi
     (( GameKeyEvent__initFields(this) ))
     (( GameKeyEvent__uset_sourceId(this, l_sourceId) ))
-    (( jm_setOriginalKey_1__hI(this, l_originalKey) ))
+    (( jm_setOriginalKey_1__hI__xint(this, l_originalKey) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( GameKeyEvent__uset_key(this, l_key) ))
-    (( jm_setGameActionKey_1__hI(this, l_gameActionKey) ))
+    (( jm_setGameActionKey_1__hI__xint(this, l_gameActionKey) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRepeatEvents_1__hZ(this, l_repeated) ))
+    (( jm_setRepeatEvents_1__hZ__xboolean(this, l_repeated) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -137,11 +137,11 @@ GameKeyEvent__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_d5ae3986e4529aec))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_d5ae3986e4529aec))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getKey_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getKey_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

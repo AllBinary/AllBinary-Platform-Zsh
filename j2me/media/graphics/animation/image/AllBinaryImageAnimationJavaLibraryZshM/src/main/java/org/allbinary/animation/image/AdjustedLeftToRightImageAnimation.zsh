@@ -44,7 +44,7 @@ AdjustedLeftToRightImageAnimation__init_5() {
         (( 0 )); return
     fi
     (( AdjustedLeftToRightImageAnimation__initFields(this) ))
-    (( jm_init_2__hII(this, l_dx, l_dy) ))
+    (( jm_init_2__hII__xint_int(this, l_dx, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

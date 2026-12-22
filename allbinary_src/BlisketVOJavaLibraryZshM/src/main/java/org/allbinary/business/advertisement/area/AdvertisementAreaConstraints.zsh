@@ -40,7 +40,7 @@ AdvertisementAreaConstraints__init_1() {
         (( 0 )); return
     fi
     (( AdvertisementAreaConstraints__initFields(this) ))
-    (( l_node = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(AdvertisementAreaData__s_getInstance_0()), jm_getChildNodes_0(l_document)) ))
+    (( l_node = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_NAME(AdvertisementAreaData__s_getInstance_0()), jm_getChildNodes_0(l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

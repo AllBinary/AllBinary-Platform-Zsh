@@ -57,19 +57,19 @@ Memory__s_getInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2417e2c35f2437f1))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_2417e2c35f2437f1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_stringBuffer, jr_strOfLong(jm_freeMemory_0(Runtime__s_getRuntime_0()))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, Long__s_valueOf_1__hL(jm_freeMemory_0(Runtime__s_getRuntime_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3db6dcc6f7c9a322))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3db6dcc6f7c9a322))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_stringBuffer, jr_strOfLong(jm_totalMemory_0(Runtime__s_getRuntime_0()))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, Long__s_valueOf_1__hL(jm_totalMemory_0(Runtime__s_getRuntime_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

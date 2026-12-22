@@ -38,7 +38,7 @@ HackRotationSpriteIndexedAnimation__init_4() {
     (( l_image = p_image ))
     (( l_angleInfo = p_angleInfo ))
     (( l_animationBehavior = p_animationBehavior ))
-    (( RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI(jidiv(360, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior) ))
+    (( RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI__xint(jidiv(360, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,7 +73,7 @@ HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int
     (( l_frame = p_frame ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setFrame_1__hI(this, l_frame) ))
+    (( jm_setFrame_1__hI__xint(this, l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -90,7 +90,7 @@ HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_g = p_g ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setPosition_2__hII(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_x, l_y) ))
+    (( jm_setPosition_2__hII__xint_int(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -140,7 +140,7 @@ HackRotationSpriteIndexedAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
     (( l_frame = p_frame ))
-    (( jm_setFrame_1__hI(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_frame) ))
+    (( jm_setFrame_1__hI__xint(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

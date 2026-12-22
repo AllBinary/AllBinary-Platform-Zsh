@@ -77,19 +77,19 @@ CacheType__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_fd3a0b9b387cdf1c))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_fd3a0b9b387cdf1c))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getVendor_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getVendor_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0af29f8e15d2fad5))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0af29f8e15d2fad5))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getType_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getType_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

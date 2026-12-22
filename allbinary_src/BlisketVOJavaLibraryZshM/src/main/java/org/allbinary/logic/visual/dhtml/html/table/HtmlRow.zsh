@@ -88,7 +88,7 @@ HtmlRow__m_addCell_1__pO__xHtmlCell() {
     local -i this=${1/#$jMIN/$jMINX} p_htmlCell=${2/#$jMIN/$jMINX}
     local -i l_htmlCell=0
     (( l_htmlCell = p_htmlCell ))
-    (( jm_add_1__hO__xHtmlCell(HtmlRow__uget_htmlCellsVector(this), l_htmlCell) ))
+    (( jm_add_1__hO__xAny(HtmlRow__uget_htmlCellsVector(this), l_htmlCell) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -104,7 +104,7 @@ HtmlRow__m_getNumberOfColumns_0() {
 functions -M HtmlRow__m_getNumberOfColumns_0 1 1
 HtmlRow__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringUtil=0 l_result=0 l_attributeKeys=0 l_attributeSize=0 l_cellSize=0 l_i=0 jfirst_N68501=0 l_key=0 l_value=0 jfirst_N68896=0
+    local -i l_stringUtil=0 l_result=0 l_attributeKeys=0 l_attributeSize=0 l_cellSize=0 l_i=0 jfirst_N68613=0 l_key=0 l_value=0 jfirst_N69094=0
     (( l_stringUtil = StringUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -129,12 +129,12 @@ HtmlRow__m_toString_0() {
     (( l_result = jr_concat(l_result, HtmlRow__uget_START(this)) ))
     (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_9286618fe0b2c104))) ))
     (( l_i = 0 ))
-    (( jfirst_N68501 = 1 ))
+    (( jfirst_N68613 = 1 ))
     while true; do
-        if (( (!jfirst_N68501) )); then
+        if (( (!jfirst_N68613) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N68501 = 0 ))
+        (( jfirst_N68613 = 0 ))
         if (( (!jt(jb((l_i < l_attributeSize)))) )); then
             break
         fi
@@ -160,16 +160,16 @@ HtmlRow__m_toString_0() {
     fi
     (( l_result = jr_concat(l_result, HtmlRow__uget_END(this)) ))
     (( l_i = 0 ))
-    (( jfirst_N68896 = 1 ))
+    (( jfirst_N69094 = 1 ))
     while true; do
-        if (( (!jfirst_N68896) )); then
+        if (( (!jfirst_N69094) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N68896 = 0 ))
+        (( jfirst_N69094 = 0 ))
         if (( (!jt(jb((l_i < l_cellSize)))) )); then
             break
         fi
-        (( l_result = jr_concat(l_result, jm_toString_0(jm_get_1__hI(HtmlRow__uget_htmlCellsVector(this), l_i))) ))
+        (( l_result = jr_concat(l_result, jm_toString_0(jm_get_1__hI__xint(HtmlRow__uget_htmlCellsVector(this), l_i))) ))
         if (( (jexc != 0) )); then
             break
         fi

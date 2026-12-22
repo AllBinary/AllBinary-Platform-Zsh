@@ -105,11 +105,11 @@ LicenseRegistrationTextBox__m_initCommands_1__pO__xCommandListener() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0())) ))
+    (( jm_addCommand_1__hO__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, jgetf_TOGGLE_KEYBOARD(GameCommandsFactory__s_getInstance_0())) ))
+    (( jm_addCommand_1__hO__xCommand(this, jgetf_TOGGLE_KEYBOARD(GameCommandsFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,7 +132,7 @@ LicenseRegistrationTextBox__m_open_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_SHOW_EVENT(l_virtualKeyboardEventHandler)) ))
+        (( jm_fireEvent_1__hO__xAllBinaryEventObject(l_virtualKeyboardEventHandler, jgetf_SHOW_EVENT(l_virtualKeyboardEventHandler)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -141,7 +141,7 @@ LicenseRegistrationTextBox__m_open_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -172,7 +172,7 @@ LicenseRegistrationTextBox__m_close_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_HIDE_EVENT(l_virtualKeyboardEventHandler)) ))
+        (( jm_fireEvent_1__hO__xAllBinaryEventObject(l_virtualKeyboardEventHandler, jgetf_HIDE_EVENT(l_virtualKeyboardEventHandler)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -181,7 +181,7 @@ LicenseRegistrationTextBox__m_close_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -223,7 +223,7 @@ LicenseRegistrationTextBox__m_submit_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_commandAction_2__hOO__xCommand_0(l_commandListener, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this), this) ))
+    (( jm_commandAction_2__hOO__xCommand_Displayable(l_commandListener, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

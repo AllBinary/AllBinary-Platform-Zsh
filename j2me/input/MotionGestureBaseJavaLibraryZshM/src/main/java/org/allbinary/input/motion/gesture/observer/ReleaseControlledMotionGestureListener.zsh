@@ -60,7 +60,7 @@ ReleaseControlledMotionGestureListener__init_1() {
         (( 0 )); return
     fi
     (( ReleaseControlledMotionGestureListener__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(ReleaseControlledMotionGestureListener__uget_logUtil(this), jgetf_START(ReleaseControlledMotionGestureListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ReleaseControlledMotionGestureListener__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ReleaseControlledMotionGestureListener__uget_logUtil(this), jgetf_START(ReleaseControlledMotionGestureListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ReleaseControlledMotionGestureListener__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,7 +84,7 @@ ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject()
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(ReleaseControlledMotionGestureListener__uget_commonStrings(this)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_NOT_IMPLEMENTED(ReleaseControlledMotionGestureListener__uget_commonStrings(this)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -211,7 +211,7 @@ ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent() 
             (( 0 )); return
         fi
         (( ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring(this, 0) ))
-        (( jm_onMotionGestureCompleted_1__hO(ReleaseControlledMotionGestureListener__uget_signed(this), ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this)) ))
+        (( jm_onMotionGestureCompleted_1__hO__xBasicArrayList(ReleaseControlledMotionGestureListener__uget_signed(this), ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -224,7 +224,7 @@ ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent() 
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(ReleaseControlledMotionGestureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this))), jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this, jr_str(jr_lit(jls_07f0f8afd997460f)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ReleaseControlledMotionGestureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ReleaseControlledMotionGestureListener__uget_commonStrings(this))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))), this, jr_str(jr_lit(jls_07f0f8afd997460f)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -263,7 +263,7 @@ ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGes
     else
         if (( jt(jb((ReleaseControlledMotionGestureListener__uget_currentMotionGesture(this) != l_motionGestureInput))) )); then
             (( ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this, l_motionGestureInput) ))
-            (( jm_add_1__hU(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this), jm_getMotionGesture_0(l_ev)) ))
+            (( jm_add_1__hO__xAny(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this), jm_getMotionGesture_0(l_ev)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

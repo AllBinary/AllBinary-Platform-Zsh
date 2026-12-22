@@ -76,7 +76,7 @@ FrameUtil__m_getFrameForAngle_2__pII() {
     local -i l_angle=0 l_angleIncrement=0
     (( l_angle = p_angle ))
     (( l_angleIncrement = p_angleIncrement ))
-    (( jidiv(jm_adjustAngleToFrameAngle_1__hI(this, l_angle), l_angleIncrement) )); return
+    (( jidiv(jm_adjustAngleToFrameAngle_1__hI__xint(this, l_angle), l_angleIncrement) )); return
     (( 0 )); return
 }
 functions -M FrameUtil__m_getFrameForAngle_2__pII 3 3
@@ -86,7 +86,7 @@ FrameUtil__m_getFrameAngle_2__pII() {
     (( l_frame = p_frame ))
     (( l_angleIncrement = p_angleIncrement ))
     (( l_frameAngle = ji((ji((l_angleIncrement * l_frame)) - 90)) ))
-    (( jm_adjustAngleToFrameAngle_1__hI(this, l_frameAngle) )); return
+    (( jm_adjustAngleToFrameAngle_1__hI__xint(this, l_frameAngle) )); return
     (( 0 )); return
 }
 functions -M FrameUtil__m_getFrameAngle_2__pII 3 3

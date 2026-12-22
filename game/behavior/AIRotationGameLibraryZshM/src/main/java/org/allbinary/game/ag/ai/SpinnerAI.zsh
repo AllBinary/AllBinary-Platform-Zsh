@@ -63,13 +63,13 @@ SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     if (( jt(SpinnerAI__uget_isEven(this)) )); then
-        (( BasicAI__m_processKeyAI_1__hI(this, jr_aget(SpinnerAI__uget_direction(this), 0)) ))
+        (( BasicAI__m_processKeyAI_1__hI__xint(this, jr_aget(SpinnerAI__uget_direction(this), 0)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( SpinnerAI__uset_isEven(this, 0) ))
     else
-        (( BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1()) ))
+        (( BasicAI__m_processKeyAI_1__hI__xint(this, Canvas__sget_KEY_NUM1()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

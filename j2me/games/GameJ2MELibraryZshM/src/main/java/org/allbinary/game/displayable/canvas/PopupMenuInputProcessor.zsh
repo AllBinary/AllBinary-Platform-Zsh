@@ -100,7 +100,7 @@ PopupMenuInputProcessor__m_processInput_1__pI() {
 functions -M PopupMenuInputProcessor__m_processInput_1__pI 2 2
 PopupMenuInputProcessor__m_processInputList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_motionInputsIndex=0 l_list=0 l_size=0 l_key=0 l_gameKeyEvent=0 l_index=0 jfirst_N82909=0 l_e=0
+    local -i l_motionInputsIndex=0 l_list=0 l_size=0 l_key=0 l_gameKeyEvent=0 l_index=0 jfirst_N82989=0 l_e=0
     while true; do
         (( l_motionInputsIndex = jm_processMotionInputs_0(this) ))
         if (( (jexc != 0) )); then
@@ -117,12 +117,12 @@ PopupMenuInputProcessor__m_processInputList_0() {
         (( l_key = 0 ))
         (( l_gameKeyEvent = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N82909 = 1 ))
+        (( jfirst_N82989 = 1 ))
         while true; do
-            if (( (!jfirst_N82909) )); then
+            if (( (!jfirst_N82989) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N82909 = 0 ))
+            (( jfirst_N82989 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -135,7 +135,7 @@ PopupMenuInputProcessor__m_processInputList_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( (jt(jb((jm_processInput_1__hI(this, l_key) == 1))) && (jexc == 0)) )); then
+                if (( (jt(jb((jm_processInput_1__hI__xint(this, l_key) == 1))) && (jexc == 0)) )); then
                     break
                 elif (( (jexc != 0) )); then
                     break
@@ -159,7 +159,7 @@ PopupMenuInputProcessor__m_processInputList_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(PopupMenuInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(PopupMenuInputProcessor__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(PopupMenuInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(PopupMenuInputProcessor__uget_commonStrings(this)), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -201,7 +201,7 @@ PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
     local -i l_motionGestureEvent=0 l_touchMotionGestureFactory=0 l_motionGestureInput=0 l_point=0 l_rectPoint=0 l_gameCanvas=0
     (( l_motionGestureEvent = p_motionGestureEvent ))
     if (( jt(jb((l_motionGestureEvent == 0))) )); then
-        (( jm_putF_3__hSOS__xString_0_String(PopupMenuInputProcessor__uget_logUtil(this), jr_str(jr_lit(jls_a55b4b391ed5edec)), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(PopupMenuInputProcessor__uget_logUtil(this), jr_str(jr_lit(jls_a55b4b391ed5edec)), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -224,7 +224,7 @@ PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jm_isInside_6__hIIIIII(PopupMenuInputProcessor__uget_rectangleCollisionUtil(this), jm_getX_0(l_rectPoint), jm_getY_0(l_rectPoint), ji((jm_getMaxX_0(PopupMenuInputProcessor__uget_rectangle(this)) + 20)), jm_getMaxY_0(PopupMenuInputProcessor__uget_rectangle(this)), jm_getX_0(l_point), jm_getY_0(l_point))) && (jexc == 0)) )); then
+        if (( (jt(jm_isInside_6__hIIIIII__xint_int_int_int_int_int(PopupMenuInputProcessor__uget_rectangleCollisionUtil(this), jm_getX_0(l_rectPoint), jm_getY_0(l_rectPoint), ji((jm_getMaxX_0(PopupMenuInputProcessor__uget_rectangle(this)) + 20)), jm_getMaxY_0(PopupMenuInputProcessor__uget_rectangle(this)), jm_getX_0(l_point), jm_getY_0(l_point))) && (jexc == 0)) )); then
             if (( (jt(jm_isTimeTNT_0(PopupMenuInputProcessor__uget_clickTimeHelper(this))) && (jexc == 0)) )); then
                 (( l_gameCanvas = jm_getCanvas_0(this) ))
                 if (( (jexc != 0) )); then

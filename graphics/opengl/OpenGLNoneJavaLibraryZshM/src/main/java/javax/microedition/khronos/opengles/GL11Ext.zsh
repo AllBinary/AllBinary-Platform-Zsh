@@ -25,8 +25,7 @@
 typeset -gi GL11Ext__sinit=0
 typeset -gi GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES=0
 GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES )); return
+    (( 35742 )); return
 }
 functions -M GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES 0 0
 GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES() {
@@ -38,8 +37,7 @@ GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES() {
 functions -M GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_BUFFER_BINDING_OES 1 1
 typeset -gi GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_OES=0
 GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_OES )); return
+    (( 34884 )); return
 }
 functions -M GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_OES 0 0
 GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_OES() {
@@ -51,8 +49,7 @@ GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_OES() {
 functions -M GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_OES 1 1
 typeset -gi GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_POINTER_OES=0
 GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_POINTER_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_POINTER_OES )); return
+    (( 34889 )); return
 }
 functions -M GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_POINTER_OES 0 0
 GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_POINTER_OES() {
@@ -64,8 +61,7 @@ GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_POINTER_OES() {
 functions -M GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_POINTER_OES 1 1
 typeset -gi GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_SIZE_OES=0
 GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_SIZE_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_SIZE_OES )); return
+    (( 34886 )); return
 }
 functions -M GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_SIZE_OES 0 0
 GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_SIZE_OES() {
@@ -77,8 +73,7 @@ GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_SIZE_OES() {
 functions -M GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_SIZE_OES 1 1
 typeset -gi GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_STRIDE_OES=0
 GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_STRIDE_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_STRIDE_OES )); return
+    (( 34888 )); return
 }
 functions -M GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_STRIDE_OES 0 0
 GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_STRIDE_OES() {
@@ -90,8 +85,7 @@ GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_STRIDE_OES() {
 functions -M GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_STRIDE_OES 1 1
 typeset -gi GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_TYPE_OES=0
 GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_TYPE_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_MATRIX_INDEX_ARRAY_TYPE_OES )); return
+    (( 34887 )); return
 }
 functions -M GL11Ext__sget_GL_MATRIX_INDEX_ARRAY_TYPE_OES 0 0
 GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_TYPE_OES() {
@@ -103,8 +97,7 @@ GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_TYPE_OES() {
 functions -M GL11Ext__sset_GL_MATRIX_INDEX_ARRAY_TYPE_OES 1 1
 typeset -gi GL11Ext__sv_GL_MATRIX_PALETTE_OES=0
 GL11Ext__sget_GL_MATRIX_PALETTE_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_MATRIX_PALETTE_OES )); return
+    (( 34880 )); return
 }
 functions -M GL11Ext__sget_GL_MATRIX_PALETTE_OES 0 0
 GL11Ext__sset_GL_MATRIX_PALETTE_OES() {
@@ -116,8 +109,7 @@ GL11Ext__sset_GL_MATRIX_PALETTE_OES() {
 functions -M GL11Ext__sset_GL_MATRIX_PALETTE_OES 1 1
 typeset -gi GL11Ext__sv_GL_MAX_PALETTE_MATRICES_OES=0
 GL11Ext__sget_GL_MAX_PALETTE_MATRICES_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_MAX_PALETTE_MATRICES_OES )); return
+    (( 34882 )); return
 }
 functions -M GL11Ext__sget_GL_MAX_PALETTE_MATRICES_OES 0 0
 GL11Ext__sset_GL_MAX_PALETTE_MATRICES_OES() {
@@ -129,8 +121,7 @@ GL11Ext__sset_GL_MAX_PALETTE_MATRICES_OES() {
 functions -M GL11Ext__sset_GL_MAX_PALETTE_MATRICES_OES 1 1
 typeset -gi GL11Ext__sv_GL_MAX_VERTEX_UNITS_OES=0
 GL11Ext__sget_GL_MAX_VERTEX_UNITS_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_MAX_VERTEX_UNITS_OES )); return
+    (( 34468 )); return
 }
 functions -M GL11Ext__sget_GL_MAX_VERTEX_UNITS_OES 0 0
 GL11Ext__sset_GL_MAX_VERTEX_UNITS_OES() {
@@ -142,8 +133,7 @@ GL11Ext__sset_GL_MAX_VERTEX_UNITS_OES() {
 functions -M GL11Ext__sset_GL_MAX_VERTEX_UNITS_OES 1 1
 typeset -gi GL11Ext__sv_GL_TEXTURE_CROP_RECT_OES=0
 GL11Ext__sget_GL_TEXTURE_CROP_RECT_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_TEXTURE_CROP_RECT_OES )); return
+    (( 35741 )); return
 }
 functions -M GL11Ext__sget_GL_TEXTURE_CROP_RECT_OES 0 0
 GL11Ext__sset_GL_TEXTURE_CROP_RECT_OES() {
@@ -155,8 +145,7 @@ GL11Ext__sset_GL_TEXTURE_CROP_RECT_OES() {
 functions -M GL11Ext__sset_GL_TEXTURE_CROP_RECT_OES 1 1
 typeset -gi GL11Ext__sv_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES=0
 GL11Ext__sget_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES )); return
+    (( 34974 )); return
 }
 functions -M GL11Ext__sget_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES 0 0
 GL11Ext__sset_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES() {
@@ -168,8 +157,7 @@ GL11Ext__sset_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES() {
 functions -M GL11Ext__sset_GL_WEIGHT_ARRAY_BUFFER_BINDING_OES 1 1
 typeset -gi GL11Ext__sv_GL_WEIGHT_ARRAY_OES=0
 GL11Ext__sget_GL_WEIGHT_ARRAY_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_WEIGHT_ARRAY_OES )); return
+    (( 34477 )); return
 }
 functions -M GL11Ext__sget_GL_WEIGHT_ARRAY_OES 0 0
 GL11Ext__sset_GL_WEIGHT_ARRAY_OES() {
@@ -181,8 +169,7 @@ GL11Ext__sset_GL_WEIGHT_ARRAY_OES() {
 functions -M GL11Ext__sset_GL_WEIGHT_ARRAY_OES 1 1
 typeset -gi GL11Ext__sv_GL_WEIGHT_ARRAY_POINTER_OES=0
 GL11Ext__sget_GL_WEIGHT_ARRAY_POINTER_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_WEIGHT_ARRAY_POINTER_OES )); return
+    (( 34476 )); return
 }
 functions -M GL11Ext__sget_GL_WEIGHT_ARRAY_POINTER_OES 0 0
 GL11Ext__sset_GL_WEIGHT_ARRAY_POINTER_OES() {
@@ -194,8 +181,7 @@ GL11Ext__sset_GL_WEIGHT_ARRAY_POINTER_OES() {
 functions -M GL11Ext__sset_GL_WEIGHT_ARRAY_POINTER_OES 1 1
 typeset -gi GL11Ext__sv_GL_WEIGHT_ARRAY_SIZE_OES=0
 GL11Ext__sget_GL_WEIGHT_ARRAY_SIZE_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_WEIGHT_ARRAY_SIZE_OES )); return
+    (( 34475 )); return
 }
 functions -M GL11Ext__sget_GL_WEIGHT_ARRAY_SIZE_OES 0 0
 GL11Ext__sset_GL_WEIGHT_ARRAY_SIZE_OES() {
@@ -207,8 +193,7 @@ GL11Ext__sset_GL_WEIGHT_ARRAY_SIZE_OES() {
 functions -M GL11Ext__sset_GL_WEIGHT_ARRAY_SIZE_OES 1 1
 typeset -gi GL11Ext__sv_GL_WEIGHT_ARRAY_STRIDE_OES=0
 GL11Ext__sget_GL_WEIGHT_ARRAY_STRIDE_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_WEIGHT_ARRAY_STRIDE_OES )); return
+    (( 34474 )); return
 }
 functions -M GL11Ext__sget_GL_WEIGHT_ARRAY_STRIDE_OES 0 0
 GL11Ext__sset_GL_WEIGHT_ARRAY_STRIDE_OES() {
@@ -220,8 +205,7 @@ GL11Ext__sset_GL_WEIGHT_ARRAY_STRIDE_OES() {
 functions -M GL11Ext__sset_GL_WEIGHT_ARRAY_STRIDE_OES 1 1
 typeset -gi GL11Ext__sv_GL_WEIGHT_ARRAY_TYPE_OES=0
 GL11Ext__sget_GL_WEIGHT_ARRAY_TYPE_OES() {
-    (( GL11Ext__clinit() ))
-    (( GL11Ext__sv_GL_WEIGHT_ARRAY_TYPE_OES )); return
+    (( 34473 )); return
 }
 functions -M GL11Ext__sget_GL_WEIGHT_ARRAY_TYPE_OES 0 0
 GL11Ext__sset_GL_WEIGHT_ARRAY_TYPE_OES() {

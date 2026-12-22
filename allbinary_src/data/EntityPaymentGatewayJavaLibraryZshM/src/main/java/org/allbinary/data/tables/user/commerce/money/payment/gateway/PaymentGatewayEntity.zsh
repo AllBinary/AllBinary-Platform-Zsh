@@ -46,12 +46,12 @@ PaymentGatewayEntity__init_0() {
         (( 0 )); return
     fi
     (( PaymentGatewayEntity__initFields(this) ))
-    (( jm_setTableName_1__hS(this, PaymentGatewayEntity__uget_tableName(this)) ))
+    (( jm_setTableName_1__hS__xString(this, PaymentGatewayEntity__uget_tableName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_CONSTRUCTOR(PaymentGatewayEntity__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(PaymentGatewayEntity__uget_commonStrings(this))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_CONSTRUCTOR(PaymentGatewayEntity__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(PaymentGatewayEntity__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -77,8 +77,8 @@ PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface() {
     local -i l_paymentGatewayInterface=0 l_vector=0 l_calendar=0 l_time=0 l_e=0
     (( l_paymentGatewayInterface = p_paymentGatewayInterface ))
     while true; do
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_START(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca677246a9cde1b0))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_START(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca677246a9cde1b0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -89,11 +89,11 @@ PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_getNext_0(PaymentGatewayIdGenerator__new_0())) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_getNext_0(PaymentGatewayIdGenerator__new_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addAllList_1__hU(l_vector, jm_toVector_0(PaymentGatewayEncryptedMapping__new_1(l_paymentGatewayInterface))) ))
+        (( jm_addAllList_1__hO__xBasicArrayList(l_vector, jm_toVector_0(PaymentGatewayEncryptedMapping__new_1(l_paymentGatewayInterface))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -105,11 +105,11 @@ PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, l_time) ))
+        (( jm_add_1__hO__xAny(l_vector, l_time) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, l_time) ))
+        (( jm_add_1__hO__xAny(l_vector, l_time) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -117,8 +117,8 @@ PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_END(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca677246a9cde1b0))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_END(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca677246a9cde1b0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -130,8 +130,8 @@ PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca677246a9cde1b0)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca677246a9cde1b0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -158,7 +158,7 @@ PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setLastModified_1__hS(l_paymentGatewayInterface, l_time) ))
+        (( jm_setLastModified_1__hS__xString(l_paymentGatewayInterface, l_time) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -190,8 +190,8 @@ PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_59d9346e5db0e70c))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_59d9346e5db0e70c))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -203,8 +203,8 @@ PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_59d9346e5db0e70c)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_59d9346e5db0e70c)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -220,7 +220,7 @@ PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface() {
 functions -M PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface 2 2
 PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentType() {
     local -i this=${1/#$jMIN/$jMINX} p_storeName=${2/#$jMIN/$jMINX} p_paymentType=${3/#$jMIN/$jMINX}
-    local -i l_storeName=0 l_paymentType=0 l_paymentGatewayHashMap=0 l_whereKeyAndValue=0 l_userName=0 l_password=0 l_special1=0 l_special2=0 l_special3=0 l_special4=0 l_special5=0 l_special6=0 l_special7=0 l_special8=0 l_special9=0 l_superCrypt=0 l_paymentGatewayInterface=0 jret_N78108=0 l_e=0
+    local -i l_storeName=0 l_paymentType=0 l_paymentGatewayHashMap=0 l_whereKeyAndValue=0 l_userName=0 l_password=0 l_special1=0 l_special2=0 l_special3=0 l_special4=0 l_special5=0 l_special6=0 l_special7=0 l_special8=0 l_special9=0 l_superCrypt=0 l_paymentGatewayInterface=0 jret_N78495=0 l_e=0
     (( l_storeName = p_storeName ))
     (( l_paymentType = p_paymentType ))
     while true; do
@@ -293,47 +293,47 @@ PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentT
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_USERNAME()), jm_decrypt_1__hS(l_superCrypt, l_userName)) ))
+            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_USERNAME()), jm_decrypt_1__hS__xString(l_superCrypt, l_userName)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_PASSWORD()), jm_decrypt_1__hS(l_superCrypt, l_password)) ))
+            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_PASSWORD()), jm_decrypt_1__hS__xString(l_superCrypt, l_password)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL1()), jm_decrypt_1__hS(l_superCrypt, l_special1)) ))
+            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL1()), jm_decrypt_1__hS__xString(l_superCrypt, l_special1)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL2()), jm_decrypt_1__hS(l_superCrypt, l_special2)) ))
+            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL2()), jm_decrypt_1__hS__xString(l_superCrypt, l_special2)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL3()), jm_decrypt_1__hS(l_superCrypt, l_special3)) ))
+            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL3()), jm_decrypt_1__hS__xString(l_superCrypt, l_special3)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL4()), jm_decrypt_1__hS(l_superCrypt, l_special4)) ))
+            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL4()), jm_decrypt_1__hS__xString(l_superCrypt, l_special4)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL5()), jm_decrypt_1__hS(l_superCrypt, l_special5)) ))
+            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL5()), jm_decrypt_1__hS__xString(l_superCrypt, l_special5)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL6()), jm_decrypt_1__hS(l_superCrypt, l_special6)) ))
+            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL6()), jm_decrypt_1__hS__xString(l_superCrypt, l_special6)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL7()), jm_decrypt_1__hS(l_superCrypt, l_special7)) ))
+            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL7()), jm_decrypt_1__hS__xString(l_superCrypt, l_special7)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL8()), jm_decrypt_1__hS(l_superCrypt, l_special8)) ))
+            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL8()), jm_decrypt_1__hS__xString(l_superCrypt, l_special8)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL9()), jm_decrypt_1__hS(l_superCrypt, l_special9)) ))
+            (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL9()), jm_decrypt_1__hS__xString(l_superCrypt, l_special9)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -341,8 +341,8 @@ PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentT
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f0f6f1f1847e1749))) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_putF_3__hSOS__xString_Any_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f0f6f1f1847e1749))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -351,19 +351,19 @@ PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentT
             fi
             (( l_paymentGatewayInterface )); return
         else
-            (( jret_N78108 = jm_getInstance_1__hO__xBasicPaymentType(PaymentGatewayInterfaceFactory__new_0(), l_paymentType) ))
+            (( jret_N78495 = jm_getInstance_1__hO__xBasicPaymentType(PaymentGatewayInterfaceFactory__new_0(), l_paymentType) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N78108 )); return
+            (( jret_N78495 )); return
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(PaymentGatewayEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_da0b6f32d852a116)), jm_getName_0(l_paymentType)), this, jr_str(jr_lit(jls_8f641a407e8c04b2)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(PaymentGatewayEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_da0b6f32d852a116)), jm_getName_0(l_paymentType)), this, jr_str(jr_lit(jls_8f641a407e8c04b2)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -380,14 +380,14 @@ PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentT
 functions -M PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentType 3 3
 PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_storeName=${2/#$jMIN/$jMINX}
-    local -i l_storeName=0 l_paymentGatewayNameVector=0 l_paymentGatewayVector=0 l_size=0 l_i=0 jfirst_N80618=0 l_paymentTypeString=0 l_paymentType=0 jret_N80517=0 l_e=0
+    local -i l_storeName=0 l_paymentGatewayNameVector=0 l_paymentGatewayVector=0 l_size=0 l_i=0 jfirst_N81433=0 l_paymentTypeString=0 l_paymentType=0 jret_N81318=0 l_e=0
     (( l_storeName = p_storeName ))
     while true; do
         (( l_paymentGatewayNameVector = BasicArrayListD__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_paymentGatewayNameVector = jr_keep(AbSqlBean__m_getColumnWhere_3__hSSS(this, jm_toString_0(PaymentGatewayData__sget_NAME()), jm_toString_0(jgetf_NAME(StoreFrontData__s_getInstance_0())), l_storeName), l_paymentGatewayNameVector) ))
+        (( l_paymentGatewayNameVector = jr_keep(AbSqlBean__m_getColumnWhere_3__hSSS__xString_String_String(this, jm_toString_0(PaymentGatewayData__sget_NAME()), jm_toString_0(jgetf_NAME(StoreFrontData__s_getInstance_0())), l_storeName), l_paymentGatewayNameVector) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -401,24 +401,24 @@ PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS() {
                 break
             fi
             (( l_i = 0 ))
-            (( jfirst_N80618 = 1 ))
+            (( jfirst_N81433 = 1 ))
             while true; do
-                if (( (!jfirst_N80618) )); then
+                if (( (!jfirst_N81433) )); then
                     (( l_i = ji((l_i + 1)) ))
                 fi
-                (( jfirst_N80618 = 0 ))
+                (( jfirst_N81433 = 0 ))
                 if (( (!jt(jb((l_i < l_size)))) )); then
                     break
                 fi
-                (( l_paymentTypeString = jm_get_1__hI(l_paymentGatewayNameVector, l_i) ))
+                (( l_paymentTypeString = jm_get_1__hI__xint(l_paymentGatewayNameVector, l_i) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_paymentType = jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), l_paymentTypeString) ))
+                (( l_paymentType = jm_get_1__hS__xString(BasicPaymentTypeUtil__s_getInstance_0(), l_paymentTypeString) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_add_1__hO__xBasicPaymentType(l_paymentGatewayVector, l_paymentType) ))
+                (( jm_add_1__hO__xAny(l_paymentGatewayVector, l_paymentType) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -426,8 +426,8 @@ PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_52133c417ceb9ac4))) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_putF_3__hSOS__xString_Any_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_52133c417ceb9ac4))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -436,19 +436,19 @@ PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS() {
             fi
             (( l_paymentGatewayVector )); return
         else
-            (( jret_N80517 = BasicArrayListD__new_0() ))
+            (( jret_N81318 = BasicArrayListD__new_0() ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N80517 )); return
+            (( jret_N81318 )); return
         fi
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_02172bdeeb538c1e)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_02172bdeeb538c1e)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -485,8 +485,8 @@ PaymentGatewayEntity__m_remove_2__pSO__xString_BasicPaymentType() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4c644a517cef73f9))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(PaymentGatewayEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4c644a517cef73f9))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -498,8 +498,8 @@ PaymentGatewayEntity__m_remove_2__pSO__xString_BasicPaymentType() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4c644a517cef73f9)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(PaymentGatewayEntity__uget_logUtil(this), jgetf_FAILURE(PaymentGatewayEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4c644a517cef73f9)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -520,307 +520,307 @@ PaymentGatewayEntity__m_createTableStatement_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_CREATE_TABLE(PaymentGatewayEntity__uget_sqlStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_CREATE_TABLE(PaymentGatewayEntity__uget_sqlStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentGatewayEntity__uget_tableName(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentGatewayEntity__uget_tableName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_START(PaymentGatewayEntity__uget_sqlStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_START(PaymentGatewayEntity__uget_sqlStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_ID())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_ID())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_AUTO_INCREMENT_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_AUTO_INCREMENT_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_ENABLE(EntryData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ENABLE(EntryData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_NAME())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_NAME())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentData__sget_METHOD()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentData__sget_METHOD()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_MODE())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_MODE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_TESTPROTOCOL())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_TESTPROTOCOL())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_TESTSERVER())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_TESTSERVER())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_TESTPORT())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_TESTPORT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_TESTPATH())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_TESTPATH())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SERVERPROTOCOL())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SERVERPROTOCOL())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SERVER())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SERVER())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SERVERPORT())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SERVERPORT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SERVERPATH())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SERVERPATH())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, UserData__sget_USERNAME()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, UserData__sget_USERNAME()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, UserData__sget_PASSWORD()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, UserData__sget_PASSWORD()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_TIMEOUT())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_TIMEOUT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYPROTOCOL())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYPROTOCOL())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYSERVER())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYSERVER())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYPORT())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYPORT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYPATH())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYPATH())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYUSERNAME())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYUSERNAME())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYPASSWORD())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYPASSWORD())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYTIMEOUT())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_PROXYTIMEOUT())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL1())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL1())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL2())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL2())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL3())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL3())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL4())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL4())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL5())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL5())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL6())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL6())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL7())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL7())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL8())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL8())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL9())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_SPECIAL9())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_LASTMODIFIED(EntryData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_LASTMODIFIED(EntryData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_TIMECREATED(EntryData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_TIMECREATED(EntryData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(PaymentGatewayEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_PRIMARY_KEY(PaymentGatewayEntity__uget_sqlStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_PRIMARY_KEY(PaymentGatewayEntity__uget_sqlStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_ID())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(PaymentGatewayData__sget_ID())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_END(PaymentGatewayEntity__uget_sqlStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_END(PaymentGatewayEntity__uget_sqlStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -830,7 +830,7 @@ PaymentGatewayEntity__m_createTableStatement_0() {
 functions -M PaymentGatewayEntity__m_createTableStatement_0 1 1
 PaymentGatewayEntity__m_createTable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this)) )); return
+    (( AbSqlBean__m_createTable_1__hS__xString(this, jm_createTableStatement_0(this)) )); return
     (( 0 )); return
 }
 functions -M PaymentGatewayEntity__m_createTable_0 1 1

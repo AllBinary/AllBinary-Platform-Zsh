@@ -51,14 +51,14 @@ MouseActionScriptInput__initFields() {
 functions -M MouseActionScriptInput__initFields 1 1
 MouseActionScriptInput__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N72221=0 l_childNode=0 l_buttons=0 l_mouseXNode=0 l_mouseXString=0 l_mouseXInteger=0 l_mouseYNode=0 l_mouseYString=0 l_mouseYInteger=0 l_newPoint=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N72286=0 l_childNode=0 l_buttons=0 l_mouseXNode=0 l_mouseXString=0 l_mouseXInteger=0 l_mouseYNode=0 l_mouseYString=0 l_mouseYInteger=0 l_newPoint=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptInput__init_2(this, MouseActionScriptInput__uget_NAME(this), l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( MouseActionScriptInput__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(MouseActionScriptInput__uget_logUtil(this), jgetf_START(MouseActionScriptInput__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(MouseActionScriptInput__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(MouseActionScriptInput__uget_logUtil(this), jgetf_START(MouseActionScriptInput__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(MouseActionScriptInput__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -66,7 +66,7 @@ MouseActionScriptInput__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU__xString_0(MouseActionScriptInputData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
+    (( l_actionNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(MouseActionScriptInputData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,12 +76,12 @@ MouseActionScriptInput__init_1() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N72221 = 1 ))
+        (( jfirst_N72286 = 1 ))
         while true; do
-            if (( (!jfirst_N72221) )); then
+            if (( (!jfirst_N72286) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N72221 = 0 ))
+            (( jfirst_N72286 = 0 ))
             if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
                 break
             fi
@@ -94,14 +94,14 @@ MouseActionScriptInput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setButtonClicks_1__hI(this, jm_intValue_0(Integer__s_valueOfString_1(l_buttons))) ))
+                (( jm_setButtonClicks_1__hI__xint(this, jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_buttons)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             elif (( (jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_MOVE()) == 0))) && (jexc == 0)) )); then
-                (( l_mouseXNode = DomSearchHelper__s_getNode_2__hSU__xString_0(MouseActionScriptInputData__sget_MOVE_X(), jm_getChildNodes_0(l_childNode)) ))
+                (( l_mouseXNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(MouseActionScriptInputData__sget_MOVE_X(), jm_getChildNodes_0(l_childNode)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -109,11 +109,11 @@ MouseActionScriptInput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_mouseXInteger = Integer__s_valueOfString_1(l_mouseXString) ))
+                (( l_mouseXInteger = Integer__s_valueOf_1(Integer__s_parseInt_1(l_mouseXString)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_mouseYNode = DomSearchHelper__s_getNode_2__hSU__xString_0(MouseActionScriptInputData__sget_MOVE_Y(), jm_getChildNodes_0(l_childNode)) ))
+                (( l_mouseYNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(MouseActionScriptInputData__sget_MOVE_Y(), jm_getChildNodes_0(l_childNode)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -121,7 +121,7 @@ MouseActionScriptInput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_mouseYInteger = Integer__s_valueOfString_1(l_mouseYString) ))
+                (( l_mouseYInteger = Integer__s_valueOf_1(Integer__s_parseInt_1(l_mouseYString)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -255,7 +255,7 @@ MouseActionScriptInput__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(MouseActionScriptInput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(MouseActionScriptInput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -271,7 +271,7 @@ MouseActionScriptInput__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_mouseNode = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_0(l_document, MouseActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)) ))
+    (( l_mouseNode = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -291,7 +291,7 @@ MouseActionScriptInput__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap)) ))
+    (( jm_appendChild_1__hO__xNode(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -303,7 +303,7 @@ MouseActionScriptInput__m_process_1__pO__xLong() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
     (( l_frame = p_frame ))
-    (( MouseInputAutomationProcessor__s_process_1__hO(this) ))
+    (( MouseInputAutomationProcessor__s_process_1__hO__xMouseActionScriptInputInterface(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -317,7 +317,7 @@ MouseActionScriptInput__m_log_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_buttonStringBuffer, jr_str(jr_lit(jls_ff0b9da417c2a626))) ))
+    (( jm_append_1__hS__xString(l_buttonStringBuffer, jr_str(jr_lit(jls_ff0b9da417c2a626))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -326,53 +326,53 @@ MouseActionScriptInput__m_log_0() {
         (( 0 )); return
     fi
     if (( (jt(jb(((((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON1_MASK()))) != 0))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory)) ))
+        (( jm_append_1__hS__xString(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_append_1__hS(l_buttonStringBuffer, jgetf_FALSE_STRING(l_booleanFactory)) ))
+        (( jm_append_1__hS__xString(l_buttonStringBuffer, jgetf_FALSE_STRING(l_booleanFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_append_1__hS(l_buttonStringBuffer, jr_str(jr_lit(jls_9a3d9e5da3532d0d))) ))
+    (( jm_append_1__hS__xString(l_buttonStringBuffer, jr_str(jr_lit(jls_9a3d9e5da3532d0d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jb(((((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON2_MASK()))) != 0))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory)) ))
+        (( jm_append_1__hS__xString(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_append_1__hS(l_buttonStringBuffer, jgetf_FALSE_STRING(l_booleanFactory)) ))
+        (( jm_append_1__hS__xString(l_buttonStringBuffer, jgetf_FALSE_STRING(l_booleanFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_append_1__hS(l_buttonStringBuffer, jr_str(jr_lit(jls_97abd51f07f41157))) ))
+    (( jm_append_1__hS__xString(l_buttonStringBuffer, jr_str(jr_lit(jls_97abd51f07f41157))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jb(((((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON3_MASK()))) != 0))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory)) ))
+        (( jm_append_1__hS__xString(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_append_1__hS(l_buttonStringBuffer, jgetf_FALSE_STRING(l_booleanFactory)) ))
+        (( jm_append_1__hS__xString(l_buttonStringBuffer, jgetf_FALSE_STRING(l_booleanFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_putF_3__hSOS__xString_0_String(MouseActionScriptInput__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_8d7e9bd52c8be8ce)), jm_getName_0(jm_getInputRobotInterface_0(this))), jr_str(jr_lit(jls_fc1c5ad3b8402567))), jr_strOf(jm_getPoint_0(this))), jr_str(jr_lit(jls_074c5991b7836848))), jm_toString_0(l_buttonStringBuffer)), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(MouseActionScriptInput__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_8d7e9bd52c8be8ce)), jm_getName_0(jm_getInputRobotInterface_0(this))), jr_str(jr_lit(jls_fc1c5ad3b8402567))), jr_strOf(jm_getPoint_0(this))), jr_str(jr_lit(jls_074c5991b7836848))), jm_toString_0(l_buttonStringBuffer)), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

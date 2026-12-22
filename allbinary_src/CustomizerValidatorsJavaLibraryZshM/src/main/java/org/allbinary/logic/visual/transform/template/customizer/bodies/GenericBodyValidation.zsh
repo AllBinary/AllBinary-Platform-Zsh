@@ -62,7 +62,7 @@ GenericBodyValidation__new_0() {
 functions -M GenericBodyValidation__new_0 0 0
 GenericBodyValidation__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_nodeList=0 l_index=0 jfirst_N71252=0 l_aBodyNode=0 l_aBodyValueNode=0
+    local -i l_document=0 l_nodeList=0 l_index=0 jfirst_N71274=0 l_aBodyNode=0 l_aBodyValueNode=0
     (( l_document = p_document ))
     (( Validation__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -74,12 +74,12 @@ GenericBodyValidation__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71252 = 1 ))
+    (( jfirst_N71274 = 1 ))
     while true; do
-        if (( (!jfirst_N71252) )); then
+        if (( (!jfirst_N71274) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71252 = 0 ))
+        (( jfirst_N71274 = 0 ))
         if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
@@ -87,7 +87,7 @@ GenericBodyValidation__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_aBodyValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(DomData__sget_VALUE(), jm_getChildNodes_0(l_aBodyNode)) ))
+        (( l_aBodyValueNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(DomData__sget_VALUE(), jm_getChildNodes_0(l_aBodyNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -157,22 +157,22 @@ GenericBodyValidation__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_isValid=0 l_e=0
     while true; do
-        (( l_isValid = 1 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(GenericBodyValidation__uget_logUtil(this), jgetf_START(GenericBodyValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(GenericBodyValidation__uget_commonStrings(this))) ))
+        (( l_isValid = Boolean__sget_TRUE() ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(GenericBodyValidation__uget_logUtil(this), jgetf_START(GenericBodyValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(GenericBodyValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jnot(jm_isValidNotRequired_3__hSII(StringValidationUtil__s_getInstance_0(), GenericBodyValidation__uget_body(this), jgetf_MIN(BodyData__s_getInstance_0()), AbSqlData__sget_MAXBLOB()))) && (jexc == 0)) )); then
-            (( l_isValid = 0 ))
+        if (( (jt(jnot(jm_isValidNotRequired_3__hSII__xString_int_int(StringValidationUtil__s_getInstance_0(), GenericBodyValidation__uget_body(this), jgetf_MIN(BodyData__s_getInstance_0()), AbSqlData__sget_MAXBLOB()))) && (jexc == 0)) )); then
+            (( l_isValid = Boolean__sget_FALSE() ))
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(GenericBodyValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_2cdb1cfd690562e4)), jr_strOf(l_isValid)), this, jgetf_IS_VALID(GenericBodyValidation__uget_commonStrings(this))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(GenericBodyValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_2cdb1cfd690562e4)), jr_strOf(l_isValid)), this, jgetf_IS_VALID(GenericBodyValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -185,15 +185,15 @@ GenericBodyValidation__m_isValid_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(GenericBodyValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(GenericBodyValidation__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(GenericBodyValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(GenericBodyValidation__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -203,40 +203,40 @@ GenericBodyValidation__m_isValid_0() {
 functions -M GenericBodyValidation__m_isValid_0 1 1
 GenericBodyValidation__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 jret_N72630=0 l_e=0
+    local -i l_stringBuffer=0 jret_N72875=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_9cf24dfb0ca62f5a))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_9cf24dfb0ca62f5a))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, jgetf_MIN(BodyData__s_getInstance_0())) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, jgetf_MIN(BodyData__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3ec86d8f61ed679d))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3ec86d8f61ed679d))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXBLOB()) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, AbSqlData__sget_MAXBLOB()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72630 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N72875 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72630 )); return
+        (( jret_N72875 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(GenericBodyValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(GenericBodyValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

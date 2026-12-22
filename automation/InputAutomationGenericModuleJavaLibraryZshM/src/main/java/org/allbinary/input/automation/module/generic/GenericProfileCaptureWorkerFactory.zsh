@@ -53,7 +53,7 @@ GenericProfileCaptureWorkerFactory__new_0() {
 functions -M GenericProfileCaptureWorkerFactory__new_0 0 0
 GenericProfileCaptureWorkerFactory__s_getInstance_1__pO() {
     local -i p_genericProfile=${1/#$jMIN/$jMINX}
-    local -i l_genericProfile=0 l_vector=0 l_size=0 l_index=0 jfirst_N68150=0 l_genericProfileDataWorkerType=0
+    local -i l_genericProfile=0 l_vector=0 l_size=0 l_index=0 jfirst_N68162=0 l_genericProfileDataWorkerType=0
     (( GenericProfileCaptureWorkerFactory__clinit() ))
     (( l_genericProfile = p_genericProfile ))
     (( l_vector = jm_getGenericProfileDataWorkerTypeVector_0(l_genericProfile) ))
@@ -65,16 +65,16 @@ GenericProfileCaptureWorkerFactory__s_getInstance_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68150 = 1 ))
+    (( jfirst_N68162 = 1 ))
     while true; do
-        if (( (!jfirst_N68150) )); then
+        if (( (!jfirst_N68162) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68150 = 0 ))
+        (( jfirst_N68162 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_genericProfileDataWorkerType = jm_get_1__hI(l_vector, l_index) ))
+        (( l_genericProfileDataWorkerType = jm_get_1__hI__xint(l_vector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -19,8 +19,7 @@
 typeset -gi DemoGameStartupRunnable__sinit=0
 typeset -gi DemoGameStartupRunnable__sv_TYPE=0
 DemoGameStartupRunnable__sget_TYPE() {
-    (( DemoGameStartupRunnable__clinit() ))
-    (( DemoGameStartupRunnable__sv_TYPE )); return
+    (( 4 )); return
 }
 functions -M DemoGameStartupRunnable__sget_TYPE 0 0
 DemoGameStartupRunnable__sset_TYPE() {
@@ -78,7 +77,7 @@ DemoGameStartupRunnable__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0 l_commonStrings=0
     while true; do
-        (( jm_setRunning_1__hZ(this, 1) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -94,7 +93,7 @@ DemoGameStartupRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setRunning_1__hZ(this, 0) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -103,7 +102,7 @@ DemoGameStartupRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_setRunning_1__hZ(this, 0) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -111,7 +110,7 @@ DemoGameStartupRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(DemoGameStartupRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(DemoGameStartupRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

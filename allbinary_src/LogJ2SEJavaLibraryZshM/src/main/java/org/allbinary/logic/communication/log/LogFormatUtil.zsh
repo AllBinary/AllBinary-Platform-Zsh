@@ -131,23 +131,23 @@ LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any() {
     (( l_functionName = p_functionName ))
     (( l_specialMessage = p_specialMessage ))
     (( l_exception = p_exception ))
-    (( l_stringBuffer = jm_getF_2__hSS(this, l_className, l_functionName) ))
+    (( l_stringBuffer = jm_getF_2__hSS__xString_String(this, l_className, l_functionName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_specialMessage) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_specialMessage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -161,19 +161,19 @@ LogFormatUtil__m_getS_3__pSSS() {
     (( l_className = p_className ))
     (( l_functionName = p_functionName ))
     (( l_specialMessage = p_specialMessage ))
-    (( l_stringBuffer = jm_getF_2__hSS(this, l_className, l_functionName) ))
+    (( l_stringBuffer = jm_getF_2__hSS__xString_String(this, l_className, l_functionName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_specialMessage) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_specialMessage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -190,27 +190,27 @@ LogFormatUtil__m_getF_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_TIME(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, LogFormatUtil__uget_TIME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getAsString_0(LogFormatUtil__uget_timeStampUtil(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getAsString_0(LogFormatUtil__uget_timeStampUtil(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_CLASS_NAME(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, LogFormatUtil__uget_CLASS_NAME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_className) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_className) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_FUNCTION_CALL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, LogFormatUtil__uget_FUNCTION_CALL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_functionName) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_functionName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -227,7 +227,7 @@ LogFormatUtil__m_getO_1__pO__xAny() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_LOG_ERROR(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, LogFormatUtil__uget_LOG_ERROR(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -235,23 +235,23 @@ LogFormatUtil__m_getO_1__pO__xAny() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_exceptionAsString) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_exceptionAsString) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_STACK_TRACE(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, LogFormatUtil__uget_STACK_TRACE(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( (jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this), l_exception)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         else
-            (( jm_append_1__hS(l_stringBuffer, jgetf_NULL_STRING(LogFormatUtil__uget_stringUtil(this))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NULL_STRING(LogFormatUtil__uget_stringUtil(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

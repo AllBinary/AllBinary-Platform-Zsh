@@ -66,7 +66,7 @@ ABHashMap__m_get_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
-    (( HashMap__m_get_1__hO__xAny(this, l_key) )); return
+    (( HashMap__m_get_1__hO__xObject(this, l_key) )); return
     (( 0 )); return
 }
 functions -M ABHashMap__m_get_1__pO__xAny 2 2
@@ -74,7 +74,7 @@ ABHashMap__m_containsKey_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
-    (( HashMap__m_containsKey_1__hO__xAny(this, l_key) )); return
+    (( HashMap__m_containsKey_1__hO__xObject(this, l_key) )); return
     (( 0 )); return
 }
 functions -M ABHashMap__m_containsKey_1__pO__xAny 2 2
@@ -83,7 +83,7 @@ ABHashMap__m_put_2__pOO__xK_V() {
     local -i l_key=0 l_value=0
     (( l_key = p_key ))
     (( l_value = p_value ))
-    (( HashMap__m_put_2__hOO__xK_V(this, l_key, l_value) )); return
+    (( HashMap__m_put_2__hOO__xObject_Object(this, l_key, l_value) )); return
     (( 0 )); return
 }
 functions -M ABHashMap__m_put_2__pOO__xK_V 3 3
@@ -102,7 +102,7 @@ ABHashMap__m_remove_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
-    (( HashMap__m_remove_1__hO__xAny(this, l_key) )); return
+    (( HashMap__m_remove_1__hO__xObject(this, l_key) )); return
     (( 0 )); return
 }
 functions -M ABHashMap__m_remove_1__pO__xAny 2 2
@@ -119,7 +119,7 @@ ABHashMap__m_containsValue_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( HashMap__m_containsValue_1__hO__xAny(this, l_value) )); return
+    (( HashMap__m_containsValue_1__hO__xObject(this, l_value) )); return
     (( 0 )); return
 }
 functions -M ABHashMap__m_containsValue_1__pO__xAny 2 2
@@ -140,7 +140,7 @@ ABHashMap__m_getOrDefault_2__pOO__xAny_V() {
     local -i l_key=0 l_defaultValue=0
     (( l_key = p_key ))
     (( l_defaultValue = p_defaultValue ))
-    (( HashMap__m_getOrDefault_2__hOO__xAny_V(this, l_key, l_defaultValue) )); return
+    (( HashMap__m_getOrDefault_2__hOO__xObject_Object(this, l_key, l_defaultValue) )); return
     (( 0 )); return
 }
 functions -M ABHashMap__m_getOrDefault_2__pOO__xAny_V 3 3
@@ -149,7 +149,7 @@ ABHashMap__m_putIfAbsent_2__pOO__xK_V() {
     local -i l_key=0 l_value=0
     (( l_key = p_key ))
     (( l_value = p_value ))
-    (( HashMap__m_putIfAbsent_2__hOO__xK_V(this, l_key, l_value) )); return
+    (( HashMap__m_putIfAbsent_2__hOO__xObject_Object(this, l_key, l_value) )); return
     (( 0 )); return
 }
 functions -M ABHashMap__m_putIfAbsent_2__pOO__xK_V 3 3

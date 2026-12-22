@@ -73,7 +73,7 @@ RotationAnimationFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
     local -i l_instanceId=0
     (( l_instanceId = p_instanceId ))
-    (( NullRotationAnimation__s_createTotalAngle_3__hUIU__x0_short_0(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0()) )); return
+    (( NullRotationAnimation__s_createTotalAngle_3__hOIO__xAngleInfo_short_AnimationBehavior(AngleInfo__s_getInstance_1__hI__xshort(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0()) )); return
     (( 0 )); return
 }
 functions -M RotationAnimationFactory__m_getInstance_1__pI 2 2
@@ -81,7 +81,7 @@ RotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation() {
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX}
     local -i l_animationInterface=0
     (( l_animationInterface = p_animationInterface ))
-    (( NullRotationAnimation__s_createTotalAngle_3__hUIU__x0_short_0(AngleInfo__s_getInstance_1__hI(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0()) )); return
+    (( NullRotationAnimation__s_createTotalAngle_3__hOIO__xAngleInfo_short_AnimationBehavior(AngleInfo__s_getInstance_1__hI__xshort(RotationAnimationFactory__uget_angleIncrement(this)), RotationAnimationFactory__uget_totalAngle(this), AnimationBehavior__s_getInstance_0()) )); return
     (( 0 )); return
 }
 functions -M RotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2 2

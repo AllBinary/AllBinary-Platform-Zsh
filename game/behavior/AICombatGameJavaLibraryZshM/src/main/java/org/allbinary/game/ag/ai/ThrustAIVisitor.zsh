@@ -66,7 +66,7 @@ ThrustAIVisitor__m_visit_1__pO__xAny() {
     (( l_anyType = p_anyType ))
     while true; do
         (( l_basicAI = l_anyType ))
-        (( jm_processKeyAI_1__hI(l_basicAI, Canvas__sget_UP()) ))
+        (( jm_processKeyAI_1__hI__xint(l_basicAI, Canvas__sget_UP()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -79,7 +79,7 @@ ThrustAIVisitor__m_visit_1__pO__xAny() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(ThrustAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ThrustAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

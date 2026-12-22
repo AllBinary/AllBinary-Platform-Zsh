@@ -88,15 +88,15 @@ OrderProcessorUtil__m_process_2__pSO__xString_Order() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setId_1__hS(l_order, jm_getNext_0(OrderIdGenerator__new_0())) ))
+    (( jm_setId_1__hS__xString(l_order, jm_getNext_0(OrderIdGenerator__new_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_insert_2(l_orderItems, l_userName, jr_strOf(l_order)) ))
+    (( jm_insert_2__hSO__xString_OrderInterface(l_orderItems, l_userName, l_order) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_insert_2(l_orderHistory, l_userName, jr_strOf(l_order)) ))
+    (( jm_insert_2__hSO__xString_Order(l_orderHistory, l_userName, l_order) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

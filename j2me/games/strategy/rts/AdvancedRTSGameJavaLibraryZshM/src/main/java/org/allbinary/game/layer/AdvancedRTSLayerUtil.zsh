@@ -77,7 +77,7 @@ AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeograp
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hUU(l_hashtable, WorkWaypoint__sget_ID(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 50)) ))
+    (( jm_put_2__hOO__xInteger_Integer(l_hashtable, WorkWaypoint__sget_ID(), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 50)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

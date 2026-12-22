@@ -85,7 +85,7 @@ OrderHistoryView__new_1() {
 functions -M OrderHistoryView__new_1 1 1
 OrderHistoryView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_orderHistoryEntity=0 l_orderReviewVector=0 l_size=0 l_index=0 jfirst_N77550=0 l_orderHistory=0 l_orderHistoryNode=0 l_orderNode=0 l_e=0
+    local -i l_document=0 l_node=0 l_orderHistoryEntity=0 l_orderReviewVector=0 l_size=0 l_index=0 jfirst_N77671=0 l_orderHistory=0 l_orderHistoryNode=0 l_orderNode=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_node = jm_createElement_1__hS(l_document, OrderData__sget_ORDERS()) ))
@@ -96,7 +96,7 @@ OrderHistoryView__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_orderReviewVector = jm_getOrders_1__hS(l_orderHistoryEntity, jm_getUserName_0(jm_getWeblisketSession_0(this))) ))
+        (( l_orderReviewVector = jm_getOrders_1__hS__xString(l_orderHistoryEntity, jm_getUserName_0(jm_getWeblisketSession_0(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -105,16 +105,16 @@ OrderHistoryView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N77550 = 1 ))
+        (( jfirst_N77671 = 1 ))
         while true; do
-            if (( (!jfirst_N77550) )); then
+            if (( (!jfirst_N77671) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N77550 = 0 ))
+            (( jfirst_N77671 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_orderHistory = jm_get_1__hI(l_orderReviewVector, l_index) ))
+            (( l_orderHistory = jm_get_1__hI__xint(l_orderReviewVector, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -126,7 +126,7 @@ OrderHistoryView__m_toXmlNode_1__pO__xDocument() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document)) ))
+            (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -134,35 +134,35 @@ OrderHistoryView__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(OrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_cd2eb5d160aa33b5)), this, jr_str(jr_lit(jls_ff60c592e56c3339))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(OrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_cd2eb5d160aa33b5)), this, jr_str(jr_lit(jls_ff60c592e56c3339))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING())) ))
+        (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING())) ))
+        (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED())) ))
+        (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED())) ))
+        (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED())) ))
+        (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW())) ))
+        (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -172,8 +172,8 @@ OrderHistoryView__m_toXmlNode_1__pO__xDocument() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryView__uget_logUtil(this), jgetf_FAILURE(OrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderHistoryView__uget_logUtil(this), jgetf_FAILURE(OrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -202,24 +202,24 @@ OrderHistoryView__m_addDomNodeInterfaces_0() {
 functions -M OrderHistoryView__m_addDomNodeInterfaces_0 1 1
 OrderHistoryView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N78776=0 l_e=0
+    local -i jret_N79097=0 l_e=0
     while true; do
         (( jm_addDomNodeInterfaces_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N78776 = HttpStoreComponentView__m_view_0(this) ))
+        (( jret_N79097 = HttpStoreComponentView__m_view_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N78776 )); return
+        (( jret_N79097 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryView__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderHistoryView__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

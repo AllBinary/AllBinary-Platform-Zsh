@@ -47,7 +47,7 @@ DesktopBundle__initFields() {
 functions -M DesktopBundle__initFields 1 1
 DesktopBundle__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_bundleContext=0 l_bundleArray=0 l_index=0 jfirst_N67271=0 l_bundle=0 l_symbolicName=0 l_textJDialog=0
+    local -i l_bundleContext=0 l_bundleArray=0 l_index=0 jfirst_N67302=0 l_bundle=0 l_symbolicName=0 l_textJDialog=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -63,12 +63,12 @@ DesktopBundle__init_0() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N67271 = 1 ))
+        (( jfirst_N67302 = 1 ))
         while true; do
-            if (( (!jfirst_N67271) )); then
+            if (( (!jfirst_N67302) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N67271 = 0 ))
+            (( jfirst_N67302 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_bundleArray))))) || (jexc != 0)) )); then
                 break
             fi

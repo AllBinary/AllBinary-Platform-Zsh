@@ -80,7 +80,7 @@ PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_Strin
     local -i l_abeClientInformation=0 l_baseRecordId=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_baseRecordId = p_baseRecordId ))
-    (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(this)), l_baseRecordId)) )); return
+    (( jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(this)), l_baseRecordId)) )); return
     (( 0 )); return
 }
 functions -M PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String 3 3

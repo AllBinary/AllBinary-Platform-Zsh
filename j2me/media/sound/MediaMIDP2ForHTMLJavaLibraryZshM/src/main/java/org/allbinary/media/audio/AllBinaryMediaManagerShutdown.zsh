@@ -77,7 +77,7 @@ AllBinaryMediaManagerShutdown__s_shutdown_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jr_lit(jls_aa08f4c243a0cad2))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jr_lit(jls_aa08f4c243a0cad2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

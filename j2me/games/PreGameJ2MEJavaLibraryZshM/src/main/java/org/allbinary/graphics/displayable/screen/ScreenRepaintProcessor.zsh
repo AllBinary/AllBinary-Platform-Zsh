@@ -58,7 +58,7 @@ ScreenRepaintProcessor__new_1() {
 functions -M ScreenRepaintProcessor__new_1 1 1
 ScreenRepaintProcessor__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( ScreenRepaintUtil__s_repaint_1__hO(ScreenRepaintProcessor__uget_displayable(this)) ))
+    (( ScreenRepaintUtil__s_repaint_1__hO__xDisplayable(ScreenRepaintProcessor__uget_displayable(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

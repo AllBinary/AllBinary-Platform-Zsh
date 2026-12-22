@@ -58,11 +58,11 @@ OverScanColorFillPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_setColor_1__hI(l_graphics, OverScanColorFillPaintable__uget_colorP(this)) ))
+    (( jm_setColor_1__hI__xint(l_graphics, OverScanColorFillPaintable__uget_colorP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fillRect_4__hIIII(l_graphics, ji((0 - jm_getClipX_0(l_graphics))), ji((0 - jm_getClipY_0(l_graphics))), ji((jm_getLastWidth_0(OverScanColorFillPaintable__uget_displayInfoSingleton(this)) + (ji((jm_getClipX_0(l_graphics) * 2))))), ji((jm_getLastHeight_0(OverScanColorFillPaintable__uget_displayInfoSingleton(this)) + (ji((jm_getClipY_0(l_graphics) * 2)))))) ))
+    (( jm_fillRect_4__hIIII__xint_int_int_int(l_graphics, ji((0 - jm_getClipX_0(l_graphics))), ji((0 - jm_getClipY_0(l_graphics))), ji((jm_getLastWidth_0(OverScanColorFillPaintable__uget_displayInfoSingleton(this)) + (ji((jm_getClipX_0(l_graphics) * 2))))), ji((jm_getLastHeight_0(OverScanColorFillPaintable__uget_displayInfoSingleton(this)) + (ji((jm_getClipY_0(l_graphics) * 2)))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

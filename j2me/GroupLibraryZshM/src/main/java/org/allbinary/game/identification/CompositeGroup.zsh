@@ -89,27 +89,27 @@ CompositeGroup__m_add_1__pO__xGroup() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_ADDING_LABEL(l_groupCommonFactory)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ADDING_LABEL(l_groupCommonFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_groupInterface)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_groupInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_TO_LABEL(l_groupCommonFactory)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_TO_LABEL(l_groupCommonFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), CompositeGroup__uget_groupInterface(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), CompositeGroup__uget_groupInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(CompositeGroup__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_ADD(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(CompositeGroup__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_ADD(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface) ))
+    (( jm_add_1__hO__xAny(CompositeGroup__uget_list(this), l_groupInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -120,7 +120,7 @@ CompositeGroup__m_isInGroup_1__pO__xGroup() {
     local -i this=${1/#$jMIN/$jMINX} p_groupInterface=${2/#$jMIN/$jMINX}
     local -i l_groupInterface=0
     (( l_groupInterface = p_groupInterface ))
-    if (( (jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)) && (jexc == 0)) )); then
+    if (( (jt(jm_contains_1__hO__xAny(CompositeGroup__uget_list(this), l_groupInterface)) && (jexc == 0)) )); then
         (( 1 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return

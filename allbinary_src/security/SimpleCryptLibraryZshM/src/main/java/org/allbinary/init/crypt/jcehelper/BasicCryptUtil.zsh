@@ -109,7 +109,7 @@ BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface() 
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_decrypted = jm_decrypt_1__hU(l_cryptInterface, jm_toByteArray_0(l_buffer)) ))
+    (( l_decrypted = jm_decrypt_1__hA__xbyteA(l_cryptInterface, jm_toByteArray_0(l_buffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,7 +127,7 @@ BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface() 
             (( 0 )); return
         fi
     fi
-    (( ByteArrayInputStream__new_1(jm_getByteArray_1__hS(BasicCryptUtil__uget_tsUtil(this), l_decryptedString)) )); return
+    (( ByteArrayInputStream__new_1(jm_getByteArray_1__hS__xString(BasicCryptUtil__uget_tsUtil(this), l_decryptedString)) )); return
     (( 0 )); return
 }
 functions -M BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface 3 3

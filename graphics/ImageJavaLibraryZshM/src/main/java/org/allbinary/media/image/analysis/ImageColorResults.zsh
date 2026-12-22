@@ -42,27 +42,27 @@ ImageColorResults__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMaxRed_1__hI(jm_getColorRange_0(this), ((-1))) ))
+    (( jm_setMaxRed_1__hI__xint(jm_getColorRange_0(this), ((-1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMaxGreen_1__hI(jm_getColorRange_0(this), ((-1))) ))
+    (( jm_setMaxGreen_1__hI__xint(jm_getColorRange_0(this), ((-1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMaxBlue_1__hI(jm_getColorRange_0(this), ((-1))) ))
+    (( jm_setMaxBlue_1__hI__xint(jm_getColorRange_0(this), ((-1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMinRed_1__hI(jm_getColorRange_0(this), 256) ))
+    (( jm_setMinRed_1__hI__xint(jm_getColorRange_0(this), 256) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMinGreen_1__hI(jm_getColorRange_0(this), 256) ))
+    (( jm_setMinGreen_1__hI__xint(jm_getColorRange_0(this), 256) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMinBlue_1__hI(jm_getColorRange_0(this), 256) ))
+    (( jm_setMinBlue_1__hI__xint(jm_getColorRange_0(this), 256) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

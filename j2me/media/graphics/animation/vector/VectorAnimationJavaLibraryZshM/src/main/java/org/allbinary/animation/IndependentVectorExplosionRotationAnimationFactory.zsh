@@ -74,7 +74,7 @@ IndependentVectorExplosionRotationAnimationFactory__new_3() {
 functions -M IndependentVectorExplosionRotationAnimationFactory__new_3 3 3
 IndependentVectorExplosionRotationAnimationFactory__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( IndependentVectorExplosionRotationAnimationFactory__uset_framePoints(this, jm_getInstance_1__hO(VectorRotationGenerator__s_getInstance_0(), IndependentVectorExplosionRotationAnimationFactory__uget_vectorInfo(this))) ))
+    (( IndependentVectorExplosionRotationAnimationFactory__uset_framePoints(this, jm_getInstance_1__hO__xVectorInfo(VectorRotationGenerator__s_getInstance_0(), IndependentVectorExplosionRotationAnimationFactory__uget_vectorInfo(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -93,11 +93,11 @@ IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO
             (( 0 )); return
         fi
     fi
-    (( l_points = jm_getInstance_3__hAIU__x0_int_0(IndependentVectorExplosionRotationAnimationFactory__uget_vectorExplosionGenerator(this), jr_aget(IndependentVectorExplosionRotationAnimationFactory__uget_framePoints(this), l_frame), 6, jgetf_ROTATION(IndependentVectorExplosionRotationAnimationFactory__uget_vectorExplosionGenerator(this))) ))
+    (( l_points = jm_getInstance_3__hAIO__xintAA_int_VectorExplosionType(IndependentVectorExplosionRotationAnimationFactory__uget_vectorExplosionGenerator(this), jr_aget(IndependentVectorExplosionRotationAnimationFactory__uget_framePoints(this), l_frame), 6, jgetf_ROTATION(IndependentVectorExplosionRotationAnimationFactory__uget_vectorExplosionGenerator(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getInstance_2__hAO__xintAAA_0(IndependentVectorExplosionRotationAnimationFactory__uget_vectorAnimationFactoryInterface(this), l_points, IndependentVectorExplosionRotationAnimationFactory__uget_basicColor(this)) )); return
+    (( jm_getInstance_2__hAO__xintAAA_BasicColor(IndependentVectorExplosionRotationAnimationFactory__uget_vectorAnimationFactoryInterface(this), l_points, IndependentVectorExplosionRotationAnimationFactory__uget_basicColor(this)) )); return
     (( 0 )); return
 }
 functions -M IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2 2

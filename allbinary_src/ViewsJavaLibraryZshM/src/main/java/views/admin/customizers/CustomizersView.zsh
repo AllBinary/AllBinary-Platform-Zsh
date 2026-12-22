@@ -48,7 +48,7 @@ CustomizersView__init_1() {
         (( 0 )); return
     fi
     (( CustomizersView__initFields(this) ))
-    (( CustomizersView__uset_customizersVector(this, jm_getNames_1__hS(TransformInfoEntityBuilder__s_getInstance_0(), jm_getStoreName_0(jm_getWeblisketSession_0(this)))) ))
+    (( CustomizersView__uset_customizersVector(this, jm_getNames_1__hS__xString(TransformInfoEntityBuilder__s_getInstance_0(), jm_getStoreName_0(jm_getWeblisketSession_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -69,7 +69,7 @@ CustomizersView__new_1() {
 functions -M CustomizersView__new_1 1 1
 CustomizersView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_unsortedCustomizerViewVector=0 l_size=0 l_index=0 jfirst_N74451=0 l_viewName=0 l_objectArray=0 jfirst_N74973=0 l_viewNameNode=0 l_e=0
+    local -i l_document=0 l_node=0 l_unsortedCustomizerViewVector=0 l_size=0 l_index=0 jfirst_N74496=0 l_viewName=0 l_objectArray=0 jfirst_N75117=0 l_viewNameNode=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_node = jm_createElement_1__hS(l_document, TransformTemplateCustomizersData__sget_NAME()) ))
@@ -85,21 +85,21 @@ CustomizersView__m_toXmlNode_1__pO__xDocument() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N74451 = 1 ))
+        (( jfirst_N74496 = 1 ))
         while true; do
-            if (( (!jfirst_N74451) )); then
+            if (( (!jfirst_N74496) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N74451 = 0 ))
+            (( jfirst_N74496 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_viewName = jm_get_1__hI(CustomizersView__uget_customizersVector(this), l_index) ))
+            (( l_viewName = jm_get_1__hI__xint(CustomizersView__uget_customizersVector(this), l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_indexOf_1__hS(l_viewName, CustomizerTransformInfoData__sget_NAME()) > 0))) && jt(jb((jm_indexOf_1__hS(l_viewName, GLOBALS2__sget_EDIT()) > 0)))))) && jt(jb((jm_indexOf_1__hS(l_viewName, jgetf_VIEWNAMEKEY(BodyData__s_getInstance_0())) > 0)))))) && jt(jb((jm_indexOf_1__hS(l_viewName, jgetf_VIEWNAMEKEY(TitleData__s_getInstance_0())) > 0)))))) && (jexc == 0)) )); then
-                (( jm_add_1__hS(l_unsortedCustomizerViewVector, l_viewName) ))
+                (( jm_add_1__hO__xAny(l_unsortedCustomizerViewVector, l_viewName) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -114,17 +114,17 @@ CustomizersView__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( Arrays__s_sort_2__hAO__xAnyA_StringComparator(l_objectArray, StringComparator__new_0()) ))
+        (( Arrays__s_sort_2__hAO__xObjectA_StringComparator(l_objectArray, StringComparator__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N74973 = 1 ))
+        (( jfirst_N75117 = 1 ))
         while true; do
-            if (( (!jfirst_N74973) )); then
+            if (( (!jfirst_N75117) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N74973 = 0 ))
+            (( jfirst_N75117 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_objectArray))))) || (jexc != 0)) )); then
                 break
             fi
@@ -132,7 +132,7 @@ CustomizersView__m_toXmlNode_1__pO__xDocument() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_viewNameNode = ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this)))) ))
+            (( l_viewNameNode = ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName, jm_getPageNameHack_2__hSS__xString_String(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -150,8 +150,8 @@ CustomizersView__m_toXmlNode_1__pO__xDocument() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(CustomizersView__uget_logUtil(this), jgetf_FAILURE(CustomizersView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(CustomizersView__uget_logUtil(this), jgetf_FAILURE(CustomizersView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -177,24 +177,24 @@ CustomizersView__m_addDomNodeInterfaces_0() {
 functions -M CustomizersView__m_addDomNodeInterfaces_0 1 1
 CustomizersView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N75608=0 l_e=0
+    local -i jret_N75853=0 l_e=0
     while true; do
         (( jm_addDomNodeInterfaces_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N75608 = HttpStoreComponentView__m_view_0(this) ))
+        (( jret_N75853 = HttpStoreComponentView__m_view_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N75608 )); return
+        (( jret_N75853 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(CustomizersView__uget_logUtil(this), jgetf_EXCEPTION(CustomizersView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(CustomizersView__uget_logUtil(this), jgetf_EXCEPTION(CustomizersView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

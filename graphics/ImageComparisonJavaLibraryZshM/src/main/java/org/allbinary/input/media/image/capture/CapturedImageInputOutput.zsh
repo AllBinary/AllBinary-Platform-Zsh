@@ -63,15 +63,15 @@ CapturedImageInputOutput__m_save_1__pO__xLong() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_capturedBufferedImageCacheable = (jm_get_1__hO__xLong((CapturedBufferedImagesCacheSingleton__s_getInstance_0()), l_frame)) ))
+    (( l_capturedBufferedImageCacheable = (jm_get_1__hO__xAny((CapturedBufferedImagesCacheSingleton__s_getInstance_0()), l_frame)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(CapturedImageInputOutput__uget_logUtil(this), (jr_concat(jr_str(jr_lit(jls_efc14d861a9870f1)), jm_toString_0(l_capturedBufferedImageCacheable))), this, jgetf_SAVE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(CapturedImageInputOutput__uget_logUtil(this), (jr_concat(jr_str(jr_lit(jls_efc14d861a9870f1)), jm_toString_0(l_capturedBufferedImageCacheable))), this, jgetf_SAVE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_save_2__hUO__x0_Long(this, jm_getBufferedImage_0(l_capturedBufferedImageCacheable), l_frame) ))
+    (( jm_save_2__hOO__xBufferedImage_Long(this, jm_getBufferedImage_0(l_capturedBufferedImageCacheable), l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -95,15 +95,15 @@ CapturedImageInputOutput__m_save_2__pOO__xBufferedImage_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH()) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(l_frame))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS__xString(jm_toString_0(l_frame))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0()))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -111,7 +111,7 @@ CapturedImageInputOutput__m_save_2__pOO__xBufferedImage_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(CapturedImageInputOutput__uget_logUtil(this), (jr_concat(jr_concat(jr_str(jr_lit(jls_32a81872b34447d5)), l_filePath), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage))), this, jgetf_SAVE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(CapturedImageInputOutput__uget_logUtil(this), (jr_concat(jr_concat(jr_str(jr_lit(jls_32a81872b34447d5)), l_filePath), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage))), this, jgetf_SAVE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

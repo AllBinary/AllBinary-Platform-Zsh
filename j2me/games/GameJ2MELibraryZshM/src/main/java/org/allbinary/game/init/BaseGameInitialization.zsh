@@ -100,16 +100,16 @@ BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_
     local -i l_abeClientInformation=0 l_portion=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_portion = p_portion ))
-    if (( (jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_isChangedFeature_1__hO__xFeature(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit(jls_61b6802087093666))) ))
+        (( jm_addNormalPortion_2__hIS__xint_String(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit(jls_61b6802087093666))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_remove_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())) ))
+        (( jm_remove_1__hO__xFeature(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -136,11 +136,11 @@ BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandLi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setInitialized_1__hZ(this, 1) ))
+        (( jm_setInitialized_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_initKey_1__hI(this, jm_getPortion_0(this)) ))
+        (( jm_initKey_1__hI__xint(this, jm_getPortion_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -156,11 +156,11 @@ BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandLi
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str(jr_lit(jls_58be4def4fc8b001))) ))
+        (( jm_addNormalPortion_2__hIS__xint_String(l_progressCanvas, l_localPortion, jr_str(jr_lit(jls_58be4def4fc8b001))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_init_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()))) ))
+        (( jm_init_1__hO__xInputToGameKeyMapping(BasicTouchInputFactory__s_getInstance_0(), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -168,7 +168,7 @@ BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandLi
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str(jr_lit(jls_d72bcb799d4419e4))) ))
+        (( jm_addNormalPortion_2__hIS__xint_String(l_progressCanvas, l_localPortion, jr_str(jr_lit(jls_d72bcb799d4419e4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -176,7 +176,7 @@ BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandLi
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str(jr_lit(jls_965498d76430d855))) ))
+        (( jm_addNormalPortion_2__hIS__xint_String(l_progressCanvas, l_localPortion, jr_str(jr_lit(jls_965498d76430d855))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -184,7 +184,7 @@ BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandLi
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_addNormalPortion_2__hIS(l_progressCanvas, l_localPortion, jr_str(jr_lit(jls_d411f05cc6f3b90b))) ))
+        (( jm_addNormalPortion_2__hIS__xint_String(l_progressCanvas, l_localPortion, jr_str(jr_lit(jls_d411f05cc6f3b90b))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -255,12 +255,12 @@ BaseGameInitialization__m_resourceAnimationChange_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isChangedGameConfiguration_1__hU(l_changedGameFeatureListener, jgetf_SCALE(l_gameConfigurationCentral))) && (jexc == 0)) )); then
+    if (( (jt(jm_isChangedGameConfiguration_1__hO__xGameConfiguration(l_changedGameFeatureListener, jgetf_SCALE(l_gameConfigurationCentral))) && (jexc == 0)) )); then
         (( 1 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_isChangedFeature_1__hO__xFeature(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( 1 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return

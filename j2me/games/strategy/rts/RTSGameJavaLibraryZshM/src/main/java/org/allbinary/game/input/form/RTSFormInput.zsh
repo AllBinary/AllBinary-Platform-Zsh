@@ -57,7 +57,7 @@ RTSFormInput__initFields() {
 functions -M RTSFormInput__initFields 1 1
 RTSFormInput__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_groupInterfaceArray=${2/#$jMIN/$jMINX}
-    local -i l_groupInterfaceArray=0 l_size=0 l_index=0 jfirst_N84411=0
+    local -i l_groupInterfaceArray=0 l_size=0 l_index=0 jfirst_N84435=0
     (( l_groupInterfaceArray = p_groupInterfaceArray ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -69,12 +69,12 @@ RTSFormInput__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N84411 = 1 ))
+    (( jfirst_N84435 = 1 ))
     while true; do
-        if (( (!jfirst_N84411) )); then
+        if (( (!jfirst_N84435) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N84411 = 0 ))
+        (( jfirst_N84435 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -87,12 +87,12 @@ RTSFormInput__init_1() {
         (( 0 )); return
     fi
     (( RTSFormInput__uset_groupInterfaceArray(this, l_groupInterfaceArray) ))
-    (( jm_put_2__hSU__xString_0(RTSFormInput__uget_hashtable(this), jgetf_NAME(DirectionFactory__s_getInstance_0()), jgetf_DOWN(DirectionFactory__s_getInstance_0())) ))
+    (( jm_put_2__hSO__xString_Direction(RTSFormInput__uget_hashtable(this), jgetf_NAME(DirectionFactory__s_getInstance_0()), jgetf_DOWN(DirectionFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_groupInterfaceArray != 0))) )); then
-        (( jm_put_2__hUA__x0_GroupA(RTSFormInput__uget_hashtable(this), jgetf_ID(RTSFormInput__uget_groupCommonFactory(this)), l_groupInterfaceArray) ))
+        (( jm_put_2__hOA__xInteger_GroupA(RTSFormInput__uget_hashtable(this), jgetf_ID(RTSFormInput__uget_groupCommonFactory(this)), l_groupInterfaceArray) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -137,7 +137,7 @@ RTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_R
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_item = jm_get_1__hI(l_scrollSelectionForm, l_index) ))
+    (( l_item = jm_get_1__hI__xint(l_scrollSelectionForm, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -191,7 +191,7 @@ RTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RT
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_item = jm_get_1__hI(l_scrollSelectionForm, l_index) ))
+    (( l_item = jm_get_1__hI__xint(l_scrollSelectionForm, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -222,7 +222,7 @@ RTSFormInput__m_getItemAt_2__pOO__xRTSPlayerLayerInterface_GPoint() {
     local -i l_rtsPlayerLayerInterface=0 l_point=0 l_scrollSelectionForm=0
     (( l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface ))
     (( l_point = p_point ))
-    (( jm_putF_3__hSOS__xString_0_String(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_dedbd8b2c5c4ecd6))), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jr_lit(jls_a88c50cd97cab755))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_dedbd8b2c5c4ecd6))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jr_lit(jls_a88c50cd97cab755))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -239,7 +239,7 @@ RTSFormInput__m_getIndexAt_2__pOO__xRTSPlayerLayerInterface_GPoint() {
     local -i l_rtsPlayerLayerInterface=0 l_point=0 l_scrollSelectionForm=0
     (( l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface ))
     (( l_point = p_point ))
-    (( jm_putF_3__hSOS__xString_0_String(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_dedbd8b2c5c4ecd6))), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jr_lit(jls_a88c50cd97cab755))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_dedbd8b2c5c4ecd6))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jr_lit(jls_a88c50cd97cab755))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -267,11 +267,11 @@ RTSFormInput__m_getInstance_3__pOOO__xAllBinaryLayerManager_ABCustomItem_Geograp
         (( 0 )); return
     fi
     if (( jt(jb((l_layerInterfaceFactoryInterface != 0))) )); then
-        (( jm_put_2__hUO__x0_AllBinaryLayerManager(RTSFormInput__uget_hashtable(this), AllBinaryGameLayerManager__sget_ID(), l_layerManager) ))
+        (( jm_put_2__hOO__xInteger_AllBinaryLayerManager(RTSFormInput__uget_hashtable(this), AllBinaryGameLayerManager__sget_ID(), l_layerManager) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_getNextInstance_4__hOIII__x0_int_int_int(l_layerInterfaceFactoryInterface, jm_getHashtable_0(this), jm_getX_0(l_cellPoint), jm_getY_0(l_cellPoint), jm_getZ_0(l_cellPoint)) )); return
+        (( jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface, jm_getHashtable_0(this), jm_getX_0(l_cellPoint), jm_getY_0(l_cellPoint), jm_getZ_0(l_cellPoint)) )); return
     fi
     (( CollidableDestroyableDamageableLayer__s_getNullInstance_0() )); return
     (( 0 )); return
@@ -287,7 +287,7 @@ RTSFormInput__m_setSelectedGeographicCellPosition_1__pO__xGeographicMapCellPosit
     local -i this=${1/#$jMIN/$jMINX} p_selectedGeographicCellPosition=${2/#$jMIN/$jMINX}
     local -i l_selectedGeographicCellPosition=0
     (( l_selectedGeographicCellPosition = p_selectedGeographicCellPosition ))
-    (( jm_putF_3__hSOS__xString_0_String(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_ad48c7f61be3e032))), jm_toString_0(l_selectedGeographicCellPosition))), this, jr_str(jr_lit(jls_13ffcd24de51951e))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_ad48c7f61be3e032))), jm_toString_0(l_selectedGeographicCellPosition))), this, jr_str(jr_lit(jls_13ffcd24de51951e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

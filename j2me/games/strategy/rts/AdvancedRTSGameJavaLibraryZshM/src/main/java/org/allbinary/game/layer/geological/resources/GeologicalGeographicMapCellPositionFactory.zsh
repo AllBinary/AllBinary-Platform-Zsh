@@ -70,7 +70,7 @@ GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeo
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_resources = ji((jr_aget(GeologicalGeographicMapCellPositionFactory__uget_resourcePerMapCellType(this), jm_getCell_2__hII(l_tiledLayer, l_i_column, l_i_row)) + jm_getAbsoluteNextInt_1__hI(MyRandomFactory__s_getInstance_0(), 1000))) ))
+    (( l_resources = ji((jr_aget(GeologicalGeographicMapCellPositionFactory__uget_resourcePerMapCellType(this), jm_getCell_2__hII__xint_int(l_tiledLayer, l_i_column, l_i_row)) + jm_getAbsoluteNextInt_1__hI__xint(MyRandomFactory__s_getInstance_0(), 1000))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -117,31 +117,31 @@ Item__m_setData_1__pO__xHashMap() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU__xString_0(l_itemHashMap, StreetAddressData__sget_NAME(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_NAME())) ))
+    (( jm_put_2__hSO__xString_Object(l_itemHashMap, StreetAddressData__sget_NAME(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_NAME())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU__xString_0(l_itemHashMap, StreetAddressData__sget_STREET(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_STREET())) ))
+    (( jm_put_2__hSO__xString_Object(l_itemHashMap, StreetAddressData__sget_STREET(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_STREET())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU__xString_0(l_itemHashMap, StreetAddressData__sget_CITY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_CITY())) ))
+    (( jm_put_2__hSO__xString_Object(l_itemHashMap, StreetAddressData__sget_CITY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_CITY())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU__xString_0(l_itemHashMap, StreetAddressData__sget_STATE(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_STATE())) ))
+    (( jm_put_2__hSO__xString_Object(l_itemHashMap, StreetAddressData__sget_STATE(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_STATE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU__xString_0(l_itemHashMap, StreetAddressData__sget_CODE(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_CODE())) ))
+    (( jm_put_2__hSO__xString_Object(l_itemHashMap, StreetAddressData__sget_CODE(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_CODE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSU__xString_0(l_itemHashMap, StreetAddressData__sget_COUNTRY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_COUNTRY())) ))
+    (( jm_put_2__hSO__xString_Object(l_itemHashMap, StreetAddressData__sget_COUNTRY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_COUNTRY())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Item__uset_shippingAddress(this, StreetAddress__new_1(l_itemHashMap)) ))
+    (( Item__uset_shippingAddress(this, StreetAddress__new_d_1(l_itemHashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

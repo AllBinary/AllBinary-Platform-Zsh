@@ -42,15 +42,15 @@ RaceGameStateFactory__clinit() {
 functions -M RaceGameStateFactory__clinit 0 0
 RaceGameStateFactory__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( RaceGameStateFactory__uset_START_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_548712d903565425)))) ))
+    (( RaceGameStateFactory__uset_START_GAME_STATE(this, jm_createGameState_1__hS__xString(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_548712d903565425)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RaceGameStateFactory__uset_YELLOW_LIGHT_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_d152dd062f15a047)))) ))
+    (( RaceGameStateFactory__uset_YELLOW_LIGHT_GAME_STATE(this, jm_createGameState_1__hS__xString(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_d152dd062f15a047)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RaceGameStateFactory__uset_RED_LIGHT_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_9f2e280371f57694)))) ))
+    (( RaceGameStateFactory__uset_RED_LIGHT_GAME_STATE(this, jm_createGameState_1__hS__xString(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_9f2e280371f57694)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

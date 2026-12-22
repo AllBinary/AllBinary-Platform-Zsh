@@ -53,7 +53,7 @@ InterfaceUtil__new_0() {
 functions -M InterfaceUtil__new_0 0 0
 InterfaceUtil__s_viewAll_2__pOS() {
     local -i p_myClass=${1/#$jMIN/$jMINX} p_lineBreak=${2/#$jMIN/$jMINX}
-    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_interfaces=0 l_index=0 jfirst_N66867=0
+    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_interfaces=0 l_index=0 jfirst_N66899=0
     (( InterfaceUtil__clinit() ))
     (( l_myClass = p_myClass ))
     (( l_lineBreak = p_lineBreak ))
@@ -65,37 +65,37 @@ InterfaceUtil__s_viewAll_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_d1dbb10494dfd2be))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_d1dbb10494dfd2be))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N66867 = 1 ))
+    (( jfirst_N66899 = 1 ))
     while true; do
-        if (( (!jfirst_N66867) )); then
+        if (( (!jfirst_N66899) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66867 = 0 ))
+        (( jfirst_N66899 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_interfaces))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e0426d6a3fe00b10))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_e0426d6a3fe00b10))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_interfaces, l_index))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jr_aget(l_interfaces, l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -109,18 +109,18 @@ InterfaceUtil__s_viewAll_2__pOS() {
 functions -M InterfaceUtil__s_viewAll_2__pOS 2 2
 InterfaceUtil__s_getClass_2__pSA() {
     local -i p_interfaceName=${1/#$jMIN/$jMINX} p_interfaces=${2/#$jMIN/$jMINX}
-    local -i l_interfaceName=0 l_interfaces=0 l_index=0 jfirst_N67238=0
+    local -i l_interfaceName=0 l_interfaces=0 l_index=0 jfirst_N67341=0
     (( InterfaceUtil__clinit() ))
     (( l_interfaceName = p_interfaceName ))
     (( l_interfaces = p_interfaces ))
     if (( (jt(jb((jt(jb((jt(jb((l_interfaceName != 0))) && jt(jb((l_interfaces != 0)))))) && jt(jb((jr_alen(l_interfaces) > 0)))))) && (jexc == 0)) )); then
         (( l_index = 0 ))
-        (( jfirst_N67238 = 1 ))
+        (( jfirst_N67341 = 1 ))
         while true; do
-            if (( (!jfirst_N67238) )); then
+            if (( (!jfirst_N67341) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N67238 = 0 ))
+            (( jfirst_N67341 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_interfaces))))) || (jexc != 0)) )); then
                 break
             fi
@@ -142,7 +142,7 @@ InterfaceUtil__s_getClass_2__pSA() {
 functions -M InterfaceUtil__s_getClass_2__pSA 2 2
 InterfaceUtil__s_isImplemented_2__pOO() {
     local -i p_clazz=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_clazz=0 l_anyType=0 l_classes=0 l_index=0 jfirst_N67567=0
+    local -i l_clazz=0 l_anyType=0 l_classes=0 l_index=0 jfirst_N67718=0
     (( InterfaceUtil__clinit() ))
     (( l_clazz = p_clazz ))
     (( l_anyType = p_anyType ))
@@ -151,12 +151,12 @@ InterfaceUtil__s_isImplemented_2__pOO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67567 = 1 ))
+    (( jfirst_N67718 = 1 ))
     while true; do
-        if (( (!jfirst_N67567) )); then
+        if (( (!jfirst_N67718) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67567 = 0 ))
+        (( jfirst_N67718 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_classes))))) || (jexc != 0)) )); then
             break
         fi
@@ -175,7 +175,7 @@ InterfaceUtil__s_isImplemented_2__pOO() {
 functions -M InterfaceUtil__s_isImplemented_2__pOO 2 2
 InterfaceUtil__s_isImplemented_2__pSO() {
     local -i p_className=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_className=0 l_anyType=0 l_classes=0 l_index=0 jfirst_N67856=0
+    local -i l_className=0 l_anyType=0 l_classes=0 l_index=0 jfirst_N68053=0
     (( InterfaceUtil__clinit() ))
     (( l_className = p_className ))
     (( l_anyType = p_anyType ))
@@ -184,12 +184,12 @@ InterfaceUtil__s_isImplemented_2__pSO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67856 = 1 ))
+    (( jfirst_N68053 = 1 ))
     while true; do
-        if (( (!jfirst_N67856) )); then
+        if (( (!jfirst_N68053) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67856 = 0 ))
+        (( jfirst_N68053 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_classes))))) || (jexc != 0)) )); then
             break
         fi
@@ -208,7 +208,7 @@ InterfaceUtil__s_isImplemented_2__pSO() {
 functions -M InterfaceUtil__s_isImplemented_2__pSO 2 2
 InterfaceUtil__s_isImplementedView_2__pOO() {
     local -i p_clazz=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_clazz=0 l_anyType=0 l_stringBuffer=0 l_classes=0 l_index=0 jfirst_N68210=0
+    local -i l_clazz=0 l_anyType=0 l_stringBuffer=0 l_classes=0 l_index=0 jfirst_N68463=0
     (( InterfaceUtil__clinit() ))
     (( l_clazz = p_clazz ))
     (( l_anyType = p_anyType ))
@@ -220,37 +220,37 @@ InterfaceUtil__s_isImplementedView_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_050d327a9064af0e))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_050d327a9064af0e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68210 = 1 ))
+    (( jfirst_N68463 = 1 ))
     while true; do
-        if (( (!jfirst_N68210) )); then
+        if (( (!jfirst_N68463) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68210 = 0 ))
+        (( jfirst_N68463 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_classes))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_clazz)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(l_clazz)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_050ebdccf932331f))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_050ebdccf932331f))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_classes, l_index))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jr_aget(l_classes, l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_classes, l_index))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jr_aget(l_classes, l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi

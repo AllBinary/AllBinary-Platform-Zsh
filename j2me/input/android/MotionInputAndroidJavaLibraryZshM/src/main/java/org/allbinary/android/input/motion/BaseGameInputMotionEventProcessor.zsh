@@ -78,7 +78,7 @@ BaseGameInputMotionEventProcessor__m_addListener_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListenerInterface_1__hO(l_motionGesturesHandler, BaseGameInputMotionEventProcessor__uget_gameMotionGestureListener(this)) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(l_motionGesturesHandler, BaseGameInputMotionEventProcessor__uget_gameMotionGestureListener(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

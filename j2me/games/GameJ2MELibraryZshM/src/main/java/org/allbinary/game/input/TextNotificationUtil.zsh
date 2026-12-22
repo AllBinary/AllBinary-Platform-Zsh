@@ -42,7 +42,7 @@ TextNotificationUtil__clinit() {
 functions -M TextNotificationUtil__clinit 0 0
 TextNotificationUtil__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( TextNotificationUtil__uset_TWO(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2)) ))
+    (( TextNotificationUtil__uset_TWO(this, jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 2)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,11 +87,11 @@ TextNotificationUtil__m_fireError_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_message=${2/#$jMIN/$jMINX}
     local -i l_message=0
     (( l_message = p_message ))
-    (( jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0()) ))
+    (( jm_add_1__hO__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fire_1__hS(this, l_message) ))
+    (( jm_fire_1__hS__xString(this, l_message) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,11 +102,11 @@ TextNotificationUtil__m_fireNew_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_message=${2/#$jMIN/$jMINX}
     local -i l_message=0
     (( l_message = p_message ))
-    (( jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
+    (( jm_add_1__hO__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fire_1__hS(this, l_message) ))
+    (( jm_fire_1__hS__xString(this, l_message) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,11 +117,11 @@ TextNotificationUtil__m_fireSuccess_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_message=${2/#$jMIN/$jMINX}
     local -i l_message=0
     (( l_message = p_message ))
-    (( jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
+    (( jm_add_1__hO__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fire_1__hS(this, l_message) ))
+    (( jm_fire_1__hS__xString(this, l_message) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,7 +136,7 @@ TextNotificationUtil__m_fire_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent) ))
+    (( jm_fireEvent_1__hO__xAllBinaryEventObject(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

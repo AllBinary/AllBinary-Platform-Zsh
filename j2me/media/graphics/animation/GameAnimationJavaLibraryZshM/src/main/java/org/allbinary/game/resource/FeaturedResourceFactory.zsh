@@ -102,19 +102,19 @@ FeaturedResourceFactory__new_0() {
 functions -M FeaturedResourceFactory__new_0 0 0
 FeaturedResourceFactory__m_init_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_level=${2/#$jMIN/$jMINX}
-    local -i l_level=0 l_size=0 l_index=0 jfirst_N68986=0 l_featureInterface=0 l_isLoadingLevel=0 l_isFeature=0 l_features=0 l_graphicsFeatureFactory=0 l_stringBuffer=0
+    local -i l_level=0 l_size=0 l_index=0 jfirst_N69019=0 l_featureInterface=0 l_isLoadingLevel=0 l_isFeature=0 l_features=0 l_graphicsFeatureFactory=0 l_stringBuffer=0
     (( l_level = p_level ))
     (( l_size = jm_size_0(FeaturedResourceFactory__uget_list(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68986 = 1 ))
+    (( jfirst_N69019 = 1 ))
     while true; do
-        if (( (!jfirst_N68986) )); then
+        if (( (!jfirst_N69019) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68986 = 0 ))
+        (( jfirst_N69019 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -122,7 +122,7 @@ FeaturedResourceFactory__m_init_1__pI() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_isLoadingLevel = jm_isLoadingLevel_1__hI(l_featureInterface, l_level) ))
+        (( l_isLoadingLevel = jm_isLoadingLevel_1__hI__xint(l_featureInterface, l_level) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -130,12 +130,12 @@ FeaturedResourceFactory__m_init_1__pI() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), FeaturedResourceFactory__uget_GAME_FEATURE_CONTROLLED(this)), jm_toString_0(l_featureInterface)), FeaturedResourceFactory__uget_IS_LOADING_LEVEL_LABEL(this)), jm_getLevelString_1__hI(ResourceLoadingLevelFactory__s_getInstance_0(), l_level)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), l_isLoadingLevel), FeaturedResourceFactory__uget_IS_FEATURE(this)), l_isFeature)), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ__xboolean(jm_append_1__hS__xString(jm_appendboolean_1__hZ__xboolean(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), FeaturedResourceFactory__uget_GAME_FEATURE_CONTROLLED(this)), jm_toString_0(l_featureInterface)), FeaturedResourceFactory__uget_IS_LOADING_LEVEL_LABEL(this)), jm_getLevelString_1__hI__xint(ResourceLoadingLevelFactory__s_getInstance_0(), l_level)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), l_isLoadingLevel), FeaturedResourceFactory__uget_IS_FEATURE(this)), l_isFeature)), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((jt(l_isLoadingLevel) && jt(l_isFeature)))) )); then
-            (( jm_init_1__hI(l_featureInterface, l_level) ))
+            (( jm_init_1__hI__xint(l_featureInterface, l_level) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -156,64 +156,64 @@ FeaturedResourceFactory__m_init_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_ANIMATION_FEATURES(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, FeaturedResourceFactory__uget_ANIMATION_FEATURES(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_VECTOR_GRAPHICS(l_graphicsFeatureFactory))) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isFeature_1__hO__xFeature(l_features, jgetf_VECTOR_GRAPHICS(l_graphicsFeatureFactory))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_LABEL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_LABEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory))) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isFeature_1__hO__xFeature(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
-        (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    if (( (jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
+        (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_GRAPHICS_ARRAY(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_GRAPHICS_ARRAY(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory))) ))
+        (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isFeature_1__hO__xFeature(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_GRAPHICS_ROTATION(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_GRAPHICS_ROTATION(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory))) ))
+        (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isFeature_1__hO__xFeature(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_SPRITE_QUARTER(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, FeaturedResourceFactory__uget_SPRITE_QUARTER(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory))) ))
+        (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isFeature_1__hO__xFeature(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_SPRITE_FULL(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, FeaturedResourceFactory__uget_SPRITE_FULL(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory))) ))
+        (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isFeature_1__hO__xFeature(l_features, jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -236,11 +236,11 @@ FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_featureInterface=${2/#$jMIN/$jMINX}
     local -i l_featureInterface=0
     (( l_featureInterface = p_featureInterface ))
-    (( jm_putF_3__hSOS__xString_0_String(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xGameFeatureControlledInterface(StringUtil__s_getInstance_0(), l_featureInterface))), this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_featureInterface))), this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xGameFeatureControlledInterface(FeaturedResourceFactory__uget_list(this), l_featureInterface) ))
+    (( jm_add_1__hO__xAny(FeaturedResourceFactory__uget_list(this), l_featureInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

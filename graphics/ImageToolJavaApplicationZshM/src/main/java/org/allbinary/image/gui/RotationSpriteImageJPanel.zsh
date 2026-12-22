@@ -289,7 +289,7 @@ RotationSpriteImageJPanel_1__new_1() {
 functions -M RotationSpriteImageJPanel_1__new_1 1 1
 RotationSpriteImageJPanel_1__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logUtil=0 l_generatedBufferedImageArray=0 l_imageProcessorInput=0 l_bufferedImageArray=0 l_index=0 jfirst_N71768=0 l_totalFrames=0 l_totalAngle=0 l_file=0 l_filePath=0 l_extensionIndex=0 l_isWritten=0 l_e=0
+    local -i l_logUtil=0 l_generatedBufferedImageArray=0 l_imageProcessorInput=0 l_bufferedImageArray=0 l_index=0 jfirst_N71809=0 l_totalFrames=0 l_totalAngle=0 l_file=0 l_filePath=0 l_extensionIndex=0 l_isWritten=0 l_e=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -305,28 +305,28 @@ RotationSpriteImageJPanel_1__m_run_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N71768 = 1 ))
+        (( jfirst_N71809 = 1 ))
         while true; do
-            if (( (!jfirst_N71768) )); then
+            if (( (!jfirst_N71809) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71768 = 0 ))
+            (( jfirst_N71809 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_totalFrames = Integer__s_valueOfString_1(jm_getSelectedItem_0(RotationSpriteImageJPanel_1__uget_totalFramesJComboBox(this))) ))
+            (( l_totalFrames = Integer__s_valueOf_1(Integer__s_parseInt_1(jm_getSelectedItem_0(jgetf_totalFramesJComboBox(RotationSpriteImageJPanel_1__uget_jouter(this))))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_totalAngle = Integer__s_valueOfString_1(jm_getSelectedItem_0(RotationSpriteImageJPanel_1__uget_totalAngleJComboBox(this))) ))
+            (( l_totalAngle = Integer__s_valueOf_1(Integer__s_parseInt_1(jm_getSelectedItem_0(jgetf_totalAngleJComboBox(RotationSpriteImageJPanel_1__uget_jouter(this))))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_generatedBufferedImageArray = jr_keep(jm_getRotatedImages_3__hOOO__x0_Integer_Integer(ImageJ2SERotationUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), l_totalFrames, l_totalAngle), l_generatedBufferedImageArray) ))
+            (( l_generatedBufferedImageArray = jr_keep(jm_getRotatedImages_3__hOII__xImage_int_int(ImageJ2SERotationUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_intValue_0(l_totalFrames), jm_intValue_0(l_totalAngle)), l_generatedBufferedImageArray) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( RotationSpriteImageJPanel_1__uset_result(this, jm_createSpriteImage_1__hA__xBufferedImageA(ImageJ2SERotationUtil__s_getInstance_0(), l_generatedBufferedImageArray)) ))
+            (( jsetf_result(RotationSpriteImageJPanel_1__uget_jouter(this), jm_createSpriteImage_1__hA__xBufferedImageA(ImageJ2SERotationUtil__s_getInstance_0(), l_generatedBufferedImageArray)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -338,7 +338,7 @@ RotationSpriteImageJPanel_1__m_run_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jnot(jm_isSelected_0(RotationSpriteImageJPanel_1__uget_writeOverOriginalJCheckBox(this)))) && (jexc == 0)) )); then
+            if (( (jt(jnot(jm_isSelected_0(jgetf_writeOverOriginalJCheckBox(RotationSpriteImageJPanel_1__uget_jouter(this))))) && (jexc == 0)) )); then
                 (( l_filePath = jm_getAbsolutePath_0(l_file) ))
                 if (( (jexc != 0) )); then
                     break
@@ -347,11 +347,11 @@ RotationSpriteImageJPanel_1__m_run_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_filePath = jr_keep(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jr_str(jr_lit(jls_8dfc2a2355f09012))), jgetf_PNG_EXTENSION(RotationSpriteImageJPanel_1__uget_imageStrings(this)))), l_filePath) ))
+                (( l_filePath = jr_keep(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jr_str(jr_lit(jls_8dfc2a2355f09012))), jgetf_PNG_EXTENSION(RotationSpriteImageJPanel_1__uget_imageStrings(this)))), l_filePath) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jr_concat(jr_str(jr_lit(jls_8e504f86aaae4153)), l_filePath), this, jgetf_RUN(RotationSpriteImageJPanel_1__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jr_concat(jr_str(jr_lit(jls_8e504f86aaae4153)), l_filePath), this, jgetf_RUN(RotationSpriteImageJPanel_1__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -362,11 +362,11 @@ RotationSpriteImageJPanel_1__m_run_0() {
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( l_isWritten = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(RotationSpriteImageJPanel_1__uget_result(this), jgetf_PNG(RotationSpriteImageJPanel_1__uget_imageStrings(this)), l_file) ))
+            (( l_isWritten = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(jgetf_result(RotationSpriteImageJPanel_1__uget_jouter(this)), jgetf_PNG(RotationSpriteImageJPanel_1__uget_imageStrings(this)), l_file) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_f7140518dbd0003e)), jr_strOf(l_file)), jr_str(jr_lit(jls_921d6e3407d2d836))), jr_strOfBool(l_isWritten)), this, jgetf_RUN(RotationSpriteImageJPanel_1__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_f7140518dbd0003e)), jr_strOf(l_file)), jr_str(jr_lit(jls_921d6e3407d2d836))), jr_strOfBool(l_isWritten)), this, jgetf_RUN(RotationSpriteImageJPanel_1__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -379,7 +379,7 @@ RotationSpriteImageJPanel_1__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(RotationSpriteImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(RotationSpriteImageJPanel_1__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(RotationSpriteImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(RotationSpriteImageJPanel_1__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -422,8 +422,8 @@ RotationSpriteImageJPanel_2__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    if (( jt(jb((RotationSpriteImageJPanel_2__uget_result(this) != 0))) )); then
-        (( jm_drawImage_6__hUIIUUN__x0_int_int_0_0_0(l_graphics, RotationSpriteImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(RotationSpriteImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(RotationSpriteImageJPanel_2__uget_result(this), 0), 0) ))
+    if (( jt(jb((jgetf_result(RotationSpriteImageJPanel_2__uget_jouter(this)) != 0))) )); then
+        (( jm_drawImage_6__hOIIIIN__xBufferedImage_int_int_int_int_0(l_graphics, jgetf_result(RotationSpriteImageJPanel_2__uget_jouter(this)), 0, 0, jm_getWidth_1__hN(jgetf_result(RotationSpriteImageJPanel_2__uget_jouter(this)), 0), jm_getHeight_1__hN(jgetf_result(RotationSpriteImageJPanel_2__uget_jouter(this)), 0), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -463,7 +463,7 @@ RotationSpriteImageJPanel_3__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( RotationSpriteImageJPanel_3__u_generateJButtonActionPerformed_1__hU__xActionEvent(this, l_evt) ))
+    (( RotationSpriteImageJPanel_3__u_generateJButtonActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -502,7 +502,7 @@ RotationSpriteImageJPanel_4__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( RotationSpriteImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU__xActionEvent(this, l_evt) ))
+    (( RotationSpriteImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

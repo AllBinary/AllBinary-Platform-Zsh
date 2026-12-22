@@ -51,14 +51,14 @@ TimeIntervalActionScriptCondition__initFields() {
 functions -M TimeIntervalActionScriptCondition__initFields 1 1
 TimeIntervalActionScriptCondition__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N71645=0 l_childNode=0 l_interval=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N71681=0 l_childNode=0 l_interval=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptCondition__init_2(this, TimeIntervalActionScriptCondition__sget_NAME(), l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( TimeIntervalActionScriptCondition__initFields(this) ))
-    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU__xString_0(TimeIntervalActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
+    (( l_actionNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(TimeIntervalActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -68,12 +68,12 @@ TimeIntervalActionScriptCondition__init_1() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N71645 = 1 ))
+        (( jfirst_N71681 = 1 ))
         while true; do
-            if (( (!jfirst_N71645) )); then
+            if (( (!jfirst_N71681) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71645 = 0 ))
+            (( jfirst_N71681 = 0 ))
             if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
                 break
             fi
@@ -86,7 +86,7 @@ TimeIntervalActionScriptCondition__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setTimeDelayHelper_1__hO__xTimeDelayHelper(this, TimeDelayHelper__new_1(Integer__s_valueOfString_1(l_interval))) ))
+                (( jm_setTimeDelayHelper_1__hO__xTimeDelayHelper(this, TimeDelayHelper__new_1(jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_interval))))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -185,7 +185,7 @@ TimeIntervalActionScriptCondition__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(TimeIntervalActionScriptCondition__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(TimeIntervalActionScriptCondition__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -201,7 +201,7 @@ TimeIntervalActionScriptCondition__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_0(l_document, TimeIntervalActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this))) ))
+    (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, TimeIntervalActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -211,7 +211,7 @@ TimeIntervalActionScriptCondition__m_toXmlNode_1__pO__xDocument() {
 functions -M TimeIntervalActionScriptCondition__m_toXmlNode_1__pO__xDocument 2 2
 TimeIntervalActionScriptCondition__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(TimeIntervalActionScriptCondition__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1509b7a2524e60fd)), jr_strOfLong(jgetf_delay(TimeIntervalActionScriptCondition__uget_timeHelper(this)))), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(TimeIntervalActionScriptCondition__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1509b7a2524e60fd)), jr_strOfLong(jgetf_delay(TimeIntervalActionScriptCondition__uget_timeHelper(this)))), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

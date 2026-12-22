@@ -66,7 +66,7 @@ ColorChooser__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ColorChooser__u_add_2__hOU(this, ColorChooser__uget_jColorChooser1(this), BorderLayout__sget_CENTER()) ))
+    (( ColorChooser__u_add_2__hOS__xJColorChooser_String(this, ColorChooser__uget_jColorChooser1(this), BorderLayout__sget_CENTER()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

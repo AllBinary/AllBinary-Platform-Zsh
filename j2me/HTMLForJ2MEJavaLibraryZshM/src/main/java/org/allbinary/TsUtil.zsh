@@ -113,7 +113,7 @@ TsUtil__m_getRecord_2__pOI__xAny_int() {
     (( l_recordId = p_recordId ))
     (( l_recordStore = l_anyType ))
     (( l_data = 0 ))
-    (( l_data = jr_newArray(jm_getRecordSize_1__hI(l_recordStore, l_recordId)) ))
+    (( l_data = jr_newArray(jm_getRecordSize_1__hI__xint(l_recordStore, l_recordId)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -148,7 +148,7 @@ TsUtil__m_equalsNotstring_2__pOO__xAny_Any() {
     local -i l_anyType=0 l_object2=0
     (( l_anyType = p_anyType ))
     (( l_object2 = p_object2 ))
-    (( jm_equals_1__hO__xAny(l_anyType, l_object2) )); return
+    (( jm_equals_1__hO__xObject(l_anyType, l_object2) )); return
     (( 0 )); return
 }
 functions -M TsUtil__m_equalsNotstring_2__pOO__xAny_Any 3 3

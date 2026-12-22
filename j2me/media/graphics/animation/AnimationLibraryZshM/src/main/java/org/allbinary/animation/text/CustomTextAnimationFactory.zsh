@@ -97,7 +97,7 @@ CustomTextAnimationFactory__init_3() {
         (( 0 )); return
     fi
     (( CustomTextAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory) ))
-    (( CustomTextAnimationFactory__uset_font(this, Font__s_getFont_3__hIII(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), CustomTextAnimationFactory__uget_initScaleHeight(this))) ))
+    (( CustomTextAnimationFactory__uset_font(this, Font__s_getFont_3__hIII__xint_int_int(Font__sget_FACE_SYSTEM(), Font__sget_STYLE_PLAIN(), CustomTextAnimationFactory__uget_initScaleHeight(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,7 +132,7 @@ CustomTextAnimationFactory__m_getInstance_1__pI() {
             (( 0 )); return
         fi
     fi
-    (( jm_setBasicColorP_1__hO(l_customTextAnimation, CustomTextAnimationFactory__uget_basicColor(this)) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(l_customTextAnimation, CustomTextAnimationFactory__uget_basicColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -149,7 +149,7 @@ CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties() {
 functions -M CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties 2 2
 CustomTextAnimationFactory__m_getWidth_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_stringWidth_1__hS(CustomTextAnimationFactory__uget_font(this), CustomTextAnimationFactory__uget_text(this)) )); return
+    (( jm_stringWidth_1__hS__xString(CustomTextAnimationFactory__uget_font(this), CustomTextAnimationFactory__uget_text(this)) )); return
     (( 0 )); return
 }
 functions -M CustomTextAnimationFactory__m_getWidth_0 1 1

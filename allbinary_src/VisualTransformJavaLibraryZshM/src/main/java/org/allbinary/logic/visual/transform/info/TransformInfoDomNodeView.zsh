@@ -59,7 +59,7 @@ TransformInfoDomNodeView__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX}
     local -i l_transformInfoInterface=0
     (( l_transformInfoInterface = p_transformInfoInterface ))
-    (( TransformInfoDomNode__init_1(this, l_transformInfoInterface) ))
+    (( TransformInfoDomNode__init_b_1(this, l_transformInfoInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,7 +84,7 @@ TransformInfoDomNodeView__init_b_2() {
     local -i l_name=0 l_mappedName=0
     (( l_name = p_name ))
     (( l_mappedName = p_mappedName ))
-    (( TransformInfoDomNode__init_2(this, l_name, l_mappedName) ))
+    (( TransformInfoDomNode__init_b_2(this, l_name, l_mappedName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +108,7 @@ TransformInfoDomNodeView__init_b_1() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
     local -i l_name=0
     (( l_name = p_name ))
-    (( TransformInfoDomNode__init_2(this, l_name, 0) ))
+    (( TransformInfoDomNode__init_b_2(this, l_name, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

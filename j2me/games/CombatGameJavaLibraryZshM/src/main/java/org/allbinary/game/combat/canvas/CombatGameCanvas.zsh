@@ -74,11 +74,11 @@ CombatGameCanvas__new_5() {
 functions -M CombatGameCanvas__new_5 5 5
 CombatGameCanvas__m_CombatGameCanvas_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_init_1__hO(DestroyEventCircularStaticPool__s_getInstance_0(), this) ))
+    (( jm_init_1__hO__xAllBinaryGameCanvas(DestroyEventCircularStaticPool__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit(jls_2cd50d7ea3e8d0f3))) ))
+    (( jm_addNormalPortion_2__hIS__xint_String(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit(jls_2cd50d7ea3e8d0f3))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +108,7 @@ CombatGameCanvas__m_initConfigurablePortion_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), l_portion, jr_str(jr_lit(jls_b0c467b869739d7f))) ))
+    (( jm_addNormalPortion_2__hIS__xint_String(ProgressCanvasFactory__s_getInstance_0(), l_portion, jr_str(jr_lit(jls_b0c467b869739d7f))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -120,7 +120,7 @@ CombatGameCanvas__m_initConfigurablePortion_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jt(jm_isFeature_1__hU(l_features, jgetf_DROPPED_ITEMS(l_gameFeatureFactory))) && jt(jm_isFeature_1__hU(l_features, jgetf_DROPPED_ITEMS_FROM_DEATH(l_gameFeatureFactory)))))) && (jexc == 0)) )); then
+    if (( (jt(jb((jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_DROPPED_ITEMS(l_gameFeatureFactory))) && jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_DROPPED_ITEMS_FROM_DEATH(l_gameFeatureFactory)))))) && (jexc == 0)) )); then
         (( CombatGameCanvas__sset_basicLayerProcessor(jr_newArray(2)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -150,19 +150,19 @@ CombatGameCanvas__m_initConfigurablePortion_1__pI() {
 functions -M CombatGameCanvas__m_initConfigurablePortion_1__pI 2 2
 CombatGameCanvas__m_processPlayingGame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N84503=0
+    local -i l_index=0 jfirst_N84634=0
     (( AllBinaryGameCanvas__m_processPlayingGame_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor()) ))
-    (( jfirst_N84503 = 1 ))
+    (( jfirst_N84634 = 1 ))
     while true; do
-        (( jfirst_N84503 = 0 ))
+        (( jfirst_N84634 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_process_1__hU(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index), CombatGameCanvas__uget_gameLayerManager(this)) ))
+        (( jm_process_1__hO__xAllBinaryLayerManager(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index), CombatGameCanvas__uget_gameLayerManager(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -175,15 +175,15 @@ CombatGameCanvas__m_processPlayingGame_0() {
 functions -M CombatGameCanvas__m_processPlayingGame_0 1 1
 CombatGameCanvas__m_cleanupGame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N84698=0
+    local -i l_index=0 jfirst_N84860=0
     (( AllBinaryGameCanvas__m_cleanupGame_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor()) ))
-    (( jfirst_N84698 = 1 ))
+    (( jfirst_N84860 = 1 ))
     while true; do
-        (( jfirst_N84698 = 0 ))
+        (( jfirst_N84860 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi

@@ -64,7 +64,7 @@ LogBuffer__m_add_1__pO__xLog() {
     local -i this=${1/#$jMIN/$jMINX} p_log=${2/#$jMIN/$jMINX}
     local -i l_log=0
     (( l_log = p_log ))
-    (( jm_add_1__hO__xLog(LogBuffer__uget_logEntryVector(this), l_log) ))
+    (( jm_add_1__hO__xAny(LogBuffer__uget_logEntryVector(this), l_log) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,22 +73,22 @@ LogBuffer__m_add_1__pO__xLog() {
 functions -M LogBuffer__m_add_1__pO__xLog 2 2
 LogBuffer__m_logAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N68526=0 l_log=0
+    local -i l_size=0 l_index=0 jfirst_N68554=0 l_log=0
     (( l_size = jm_size_0(LogBuffer__uget_logEntryVector(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68526 = 1 ))
+    (( jfirst_N68554 = 1 ))
     while true; do
-        if (( (!jfirst_N68526) )); then
+        if (( (!jfirst_N68554) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68526 = 0 ))
+        (( jfirst_N68554 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_log = jm_get_1__hI(LogBuffer__uget_logEntryVector(this), l_index) ))
+        (( l_log = jm_get_1__hI__xint(LogBuffer__uget_logEntryVector(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi

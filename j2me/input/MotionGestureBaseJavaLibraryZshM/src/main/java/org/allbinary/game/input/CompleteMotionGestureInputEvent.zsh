@@ -53,7 +53,7 @@ CompleteMotionGestureInputEvent__init_2() {
         (( 0 )); return
     fi
     (( CompleteMotionGestureInputEvent__initFields(this) ))
-    (( jm_setName_1__hS(this, l_name) ))
+    (( jm_setName_1__hS__xString(this, l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -71,7 +71,7 @@ CompleteMotionGestureInputEvent__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(CompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_30b10470b229940f)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(CompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_30b10470b229940f)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -105,7 +105,7 @@ DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
-    (( jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0()) ))
+    (( jm_setTouchPaintableP_1__hO__xPaintable(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -148,7 +148,7 @@ DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(DemoGameBehavior__uget_logUtil(this), jm_toString_0(jgetf_BOT(GameTypeFactory__s_getInstance_0())), this, jgetf_RUN(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(DemoGameBehavior__uget_logUtil(this), jm_toString_0(jgetf_BOT(GameTypeFactory__s_getInstance_0())), this, jgetf_RUN(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

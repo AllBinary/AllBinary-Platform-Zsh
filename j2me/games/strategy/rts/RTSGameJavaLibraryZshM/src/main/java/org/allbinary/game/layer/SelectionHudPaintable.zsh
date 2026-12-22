@@ -48,7 +48,7 @@ SelectionHudPaintable__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( SelectionHudPaintable__uset_animationInterface(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( SelectionHudPaintable__uset_animationInterface(this, jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -70,7 +70,7 @@ SelectionHudPaintable__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( SelectionHudPaintable__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(10000)) ))
+    (( SelectionHudPaintable__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI__xint(10000)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -100,7 +100,7 @@ SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHeight_1__hI(this, ji((jgetf_STANDARD_BUTTON_SIZE(l_commonButtons) + jm_getHeight_0(l_font)))) ))
+    (( jm_setHeight_1__hI__xint(this, ji((jgetf_STANDARD_BUTTON_SIZE(l_commonButtons) + jm_getHeight_0(l_font)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -195,7 +195,7 @@ SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor() {
     local -i l_basicColor=0
     (( l_basicColor = p_basicColor ))
     (( SelectionHudPaintable__uset_basicColor(this, l_basicColor) ))
-    (( jm_setColor_1__hI(this, jm_intValue_0(l_basicColor)) ))
+    (( jm_setColor_1__hI__xint(this, jm_intValue_0(l_basicColor)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -256,19 +256,19 @@ SelectionHudPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColor_1__hI(l_graphics, SelectionHudPaintable__uget_backgroundColor(this)) ))
+    (( jm_setColor_1__hI__xint(l_graphics, SelectionHudPaintable__uget_backgroundColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawRect_4__hIIII(l_graphics, jm_getX_0(this), SelectionHudPaintable__uget_y(this), jm_getWidth_0(this), jm_getHeight_0(this)) ))
+    (( jm_drawRect_4__hIIII__xint_int_int_int(l_graphics, jm_getX_0(this), SelectionHudPaintable__uget_y(this), jm_getWidth_0(this), jm_getHeight_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColor_1__hI(l_graphics, jm_getColor_0(this)) ))
+    (( jm_setColor_1__hI__xint(l_graphics, jm_getColor_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hSIII(l_graphics, jm_getName_0(this), SelectionHudPaintable__uget_textX(this), SelectionHudPaintable__uget_y(this), 0) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jm_getName_0(this), SelectionHudPaintable__uget_textX(this), SelectionHudPaintable__uget_y(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

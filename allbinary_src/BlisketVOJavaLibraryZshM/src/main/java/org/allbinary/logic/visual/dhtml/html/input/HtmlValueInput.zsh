@@ -56,7 +56,7 @@ HtmlValueInput__init_5() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( HtmlValueInput__u_addAttribute_2__hSS(this, HtmlValueInput__uget_VALUE(this), l_value) ))
+    (( HtmlValueInput__u_addAttribute_2__hSS__xString_String(this, HtmlValueInput__uget_VALUE(this), l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

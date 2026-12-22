@@ -67,11 +67,11 @@ CircularIndexUtil__init_2() {
         (( 0 )); return
     fi
     (( CircularIndexUtil__initFields(this) ))
-    (( jm_setSize_1__hI(this, l_size) ))
+    (( jm_setSize_1__hI__xint(this, l_size) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setIndex_1__hI(this, l_index) ))
+    (( jm_setIndex_1__hI__xint(this, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -166,7 +166,7 @@ CircularIndexUtil__m_getSize_0() {
 functions -M CircularIndexUtil__m_getSize_0 1 1
 CircularIndexUtil__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0())), CircularIndexUtil__uget_index(this)), jr_str(jr_lit(jls_2b85d3c548a81321))), CircularIndexUtil__uget_lastIndex(this)), jr_str(jr_lit(jls_2257b428471ae8ef))), CircularIndexUtil__uget_size(this))) )); return
+    (( jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0())), CircularIndexUtil__uget_index(this)), jr_str(jr_lit(jls_2b85d3c548a81321))), CircularIndexUtil__uget_lastIndex(this)), jr_str(jr_lit(jls_2257b428471ae8ef))), CircularIndexUtil__uget_size(this))) )); return
     (( 0 )); return
 }
 functions -M CircularIndexUtil__m_toString_0 1 1

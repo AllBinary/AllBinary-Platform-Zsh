@@ -111,11 +111,11 @@ CategoryHierarchy__init_b_3() {
         (( 0 )); return
     fi
     (( CategoryHierarchy__initFields(this) ))
-    (( l_levelString = jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0()))) ))
+    (( l_levelString = jm_getNonNull_1__hS__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CategoryHierarchy__uset_level(this, jm_intValue_0(Integer__s_valueOfString_1(l_levelString))) ))
+    (( CategoryHierarchy__uset_level(this, jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_levelString)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

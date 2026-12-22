@@ -66,7 +66,7 @@ ClientInformation__init_4() {
     (( ClientInformation__uset_name(this, l_name) ))
     (( ClientInformation__uset_version(this, l_version) ))
     (( ClientInformation__uset_specialName(this, l_specialName) ))
-    (( ClientInformation__uset_shortName(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), l_version))) ))
+    (( ClientInformation__uset_shortName(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), l_shortName), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), l_version))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -211,7 +211,7 @@ ClientInformation__m_isSameId_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_alicenseId=${2/#$jMIN/$jMINX}
     local -i l_alicenseId=0
     (( l_alicenseId = p_alicenseId ))
-    if (( (jt(jb((jm_compareTo_2__hSS(ClientInformation__uget_tsUtil(this), jm_getLicenseId_0(this), l_alicenseId) == 0))) && (jexc == 0)) )); then
+    if (( (jt(jb((jm_compareTo_2__hSS__xString_String(ClientInformation__uget_tsUtil(this), jm_getLicenseId_0(this), l_alicenseId) == 0))) && (jexc == 0)) )); then
         (( 1 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -223,7 +223,7 @@ ClientInformation__m_isSameId_1__pS() {
 functions -M ClientInformation__m_isSameId_1__pS 2 2
 ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_currentSize=0 l_index=0 jfirst_N89949=0 l_newServerName=0 l_index2=0 jfirst_N90031=0 l_nextOldServerName=0
+    local -i l_list=0 l_size=0 l_currentSize=0 l_index=0 jfirst_N90251=0 l_newServerName=0 l_index2=0 jfirst_N90345=0 l_nextOldServerName=0
     (( l_list = p_list ))
     (( l_size = ji((jm_size_0(l_list) - 1)) ))
     if (( (jexc != 0) )); then
@@ -237,12 +237,12 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
         (( 1 )); return
     fi
     (( l_index = l_size ))
-    (( jfirst_N89949 = 1 ))
+    (( jfirst_N90251 = 1 ))
     while true; do
-        if (( (!jfirst_N89949) )); then
+        if (( (!jfirst_N90251) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N89949 = 0 ))
+        (( jfirst_N90251 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -251,12 +251,12 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
             break
         fi
         (( l_index2 = l_currentSize ))
-        (( jfirst_N90031 = 1 ))
+        (( jfirst_N90345 = 1 ))
         while true; do
-            if (( (!jfirst_N90031) )); then
+            if (( (!jfirst_N90345) )); then
                 (( l_index2 = ji((l_index2 - 1)) ))
             fi
-            (( jfirst_N90031 = 0 ))
+            (( jfirst_N90345 = 0 ))
             if (( (!jt(jb((l_index2 >= 0)))) )); then
                 break
             fi
@@ -264,7 +264,7 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jb((jm_compareTo_2__hSS(ClientInformation__uget_tsUtil(this), l_newServerName, l_nextOldServerName) != 0))) && (jexc == 0)) )); then
+            if (( (jt(jb((jm_compareTo_2__hSS__xString_String(ClientInformation__uget_tsUtil(this), l_newServerName, l_nextOldServerName) != 0))) && (jexc == 0)) )); then
                 (( 1 )); return
             elif (( (jexc != 0) )); then
                 break

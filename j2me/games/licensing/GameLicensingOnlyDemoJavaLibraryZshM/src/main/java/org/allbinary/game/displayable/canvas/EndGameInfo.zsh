@@ -77,22 +77,22 @@ EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas() {
     (( l_gameInfo = p_gameInfo ))
     (( l_myCanvas = p_myCanvas ))
     if (( (jt(jm_isLastLevel_0(l_gameInfo)) && (jexc == 0)) )); then
-        (( jm_setWinStr_1__hS(this, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this)) ))
+        (( jm_setWinStr_1__hS__xString(this, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setGameOverStr_1__hS(this, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this)) ))
+        (( jm_setGameOverStr_1__hS__xString(this, EndGameInfo__uget_TEASER_DEMO_GAME_END_LAST_LEVEL(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setWinStr_1__hS(this, EndGameInfo__uget_NORMAL_GAME_OVER_WIN(this)) ))
+        (( jm_setWinStr_1__hS__xString(this, EndGameInfo__uget_NORMAL_GAME_OVER_WIN(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setGameOverStr_1__hS(this, EndGameInfo__uget_TEASER_DEMO_GAME_END(this)) ))
+        (( jm_setGameOverStr_1__hS__xString(this, EndGameInfo__uget_TEASER_DEMO_GAME_END(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

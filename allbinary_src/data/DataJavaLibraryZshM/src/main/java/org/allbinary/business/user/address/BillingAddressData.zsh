@@ -18,8 +18,7 @@
 typeset -gi BillingAddressData__sinit=0
 typeset -gi BillingAddressData__sv_MAX=0
 BillingAddressData__sget_MAX() {
-    (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_MAX )); return
+    (( 255 )); return
 }
 functions -M BillingAddressData__sget_MAX 0 0
 BillingAddressData__sset_MAX() {
@@ -31,8 +30,7 @@ BillingAddressData__sset_MAX() {
 functions -M BillingAddressData__sset_MAX 1 1
 typeset -gi BillingAddressData__sv_MIN=0
 BillingAddressData__sget_MIN() {
-    (( BillingAddressData__clinit() ))
-    (( BillingAddressData__sv_MIN )); return
+    (( 0 )); return
 }
 functions -M BillingAddressData__sget_MIN 0 0
 BillingAddressData__sset_MIN() {

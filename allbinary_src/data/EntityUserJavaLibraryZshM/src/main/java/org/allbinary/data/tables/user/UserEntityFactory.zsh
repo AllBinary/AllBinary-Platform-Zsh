@@ -52,18 +52,18 @@ UserEntityFactory__new_0() {
 }
 functions -M UserEntityFactory__new_0 0 0
 UserEntityFactory__s_getInstance_0() {
-    local -i l_logUtil=0 jret_N71488=0 l_e=0 l_commonStrings=0
+    local -i l_logUtil=0 jret_N71492=0 l_e=0 l_commonStrings=0
     (( UserEntityFactory__clinit() ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     while true; do
-        (( jret_N71488 = UserEntity__new_0() ))
+        (( jret_N71492 = UserEntity__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71488 )); return
+        (( jret_N71492 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -73,8 +73,8 @@ UserEntityFactory__s_getInstance_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_49b9816b876ec169)), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_49b9816b876ec169)), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

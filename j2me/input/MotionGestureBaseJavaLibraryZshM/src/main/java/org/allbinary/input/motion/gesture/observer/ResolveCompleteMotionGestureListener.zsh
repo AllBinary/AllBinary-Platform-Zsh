@@ -47,11 +47,11 @@ ResolveCompleteMotionGestureListener__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ResolveCompleteMotionGestureListener__uget_logUtil(this), jr_str(jr_lit(jls_0c968e9e561d2786)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ResolveCompleteMotionGestureListener__uget_logUtil(this), jr_str(jr_lit(jls_0c968e9e561d2786)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0()) ))
+    (( jm_addListener_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -71,7 +71,7 @@ ResolveCompleteMotionGestureListener__new_0() {
 functions -M ResolveCompleteMotionGestureListener__new_0 0 0
 ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_configuration=0 l_commandActionsList=0 l_size=0 l_index=0 jfirst_N69522=0 l_association=0 l_completeMotionGestureInputEvent=0
+    local -i l_list=0 l_configuration=0 l_commandActionsList=0 l_size=0 l_index=0 jfirst_N69566=0 l_association=0 l_completeMotionGestureInputEvent=0
     (( l_list = p_list ))
     (( l_configuration = MotionGestureConfigurationFactory__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -86,12 +86,12 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicAr
         (( 0 )); return
     fi
     (( l_index = ji((l_size - 1)) ))
-    (( jfirst_N69522 = 1 ))
+    (( jfirst_N69566 = 1 ))
     while true; do
-        if (( (!jfirst_N69522) )); then
+        if (( (!jfirst_N69566) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N69522 = 0 ))
+        (( jfirst_N69566 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -104,7 +104,7 @@ ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicAr
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent) ))
+            (( jm_fireEvent_1__hO__xAllBinaryEventObject(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent) ))
             if (( (jexc != 0) )); then
                 break
             fi

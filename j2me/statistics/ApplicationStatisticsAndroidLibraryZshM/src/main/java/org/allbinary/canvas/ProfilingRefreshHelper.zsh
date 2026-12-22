@@ -118,7 +118,7 @@ ProfilingRefreshHelper__m_nextFrame_0() {
 functions -M ProfilingRefreshHelper__m_nextFrame_0 1 1
 ProfilingRefreshHelper__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AndroidGameStatistics__m_toString_0(this)), jr_str(jr_lit(jls_58b6ae651de7ecfa))), ProfilingRefreshHelper__uget_worstFrameProcessingTime(this)), jr_str(jr_lit(jls_a6171bce14483206))), ProfilingRefreshHelper__uget_bestFrameProcessingTime(this))) )); return
+    (( jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), AndroidGameStatistics__m_toString_0(this)), jr_str(jr_lit(jls_58b6ae651de7ecfa))), ProfilingRefreshHelper__uget_worstFrameProcessingTime(this)), jr_str(jr_lit(jls_a6171bce14483206))), ProfilingRefreshHelper__uget_bestFrameProcessingTime(this))) )); return
     (( 0 )); return
 }
 functions -M ProfilingRefreshHelper__m_toString_0 1 1

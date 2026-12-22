@@ -82,17 +82,17 @@ functions -M EditValidationView__m_getFormData_0 1 1
 EditValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_downloadable=0 l_downloadItemsEntity=0
-    if (( (jt(jb((jt(jb((EditValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this))))))) && (jexc == 0)) )); then
-        (( 0 )); return
+    if (( (jt(jb((jt(jb((EditValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS__xString(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this))))))) && (jexc == 0)) )); then
+        (( Boolean__sget_FALSE() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( EditValidationView__uset_itemInterface(this, jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this))) ))
+    (( EditValidationView__uset_itemInterface(this, jm_getItem_1__hS__xString(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((EditValidationView__uget_itemInterface(this) == 0))) )); then
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     (( l_downloadable = Integer__s_parseInt_1__hS(jm_getDownloads_0(EditValidationView__uget_itemInterface(this))) ))
     if (( (jexc != 0) )); then
@@ -103,12 +103,12 @@ EditValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( EditValidationView__uset_downloadableItemVector(this, jm_getForItem_1__hS(l_downloadItemsEntity, jm_getId_0(EditValidationView__uget_itemInterface(this)))) ))
+        (( EditValidationView__uset_downloadableItemVector(this, jm_getForItem_1__hS__xString(l_downloadItemsEntity, jm_getId_0(EditValidationView__uget_itemInterface(this)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M EditValidationView__m_isValid_0 1 1
@@ -133,16 +133,16 @@ EditValidationView__m_validationInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jt(jb((EditValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this))))))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5a4fe8e98c6cc97f))) ))
+    if (( (jt(jb((jt(jb((EditValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS__xString(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this))))))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5a4fe8e98c6cc97f))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)) == 0))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_cec479ff5852a886))) ))
+    if (( (jt(jb((jm_getItem_1__hS__xString(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)) == 0))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_cec479ff5852a886))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

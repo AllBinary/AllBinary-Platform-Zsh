@@ -93,11 +93,11 @@ RootStoreCategoryProperties__init_2() {
     (( RootStoreCategoryProperties__initFields(this) ))
     (( RootStoreCategoryProperties__uset_transformInfoInterface(this, l_transformInfoInterface) ))
     (( RootStoreCategoryProperties__uset_abPath(this, l_categoryAbPath) ))
-    (( RootStoreCategoryProperties__uset_category(this, jm_getNameFromPath_1__hS(RootStoreCategoryProperties__uget_pathData(this), jm_toString_0(l_categoryAbPath))) ))
+    (( RootStoreCategoryProperties__uset_category(this, jm_getNameFromPath_1__hS__xString(RootStoreCategoryProperties__uget_pathData(this), jm_toString_0(l_categoryAbPath))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), RootStoreCategoryProperties__uget_category(this))) && (jexc == 0)) )); then
+    if (( (jt(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), RootStoreCategoryProperties__uget_category(this))) && (jexc == 0)) )); then
         (( RootStoreCategoryProperties__uset_isRealRoot(this, 1) ))
         (( RootStoreCategoryProperties__uset_category(this, jgetf_ROOTCATEGORY(CategoryData__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
@@ -148,11 +148,11 @@ RootStoreCategoryProperties__init_b_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RootStoreCategoryProperties__uset_category(this, jm_getNameFromPath_1__hS(RootStoreCategoryProperties__uget_pathData(this), l_categoryPath)) ))
+    (( RootStoreCategoryProperties__uset_category(this, jm_getNameFromPath_1__hS__xString(RootStoreCategoryProperties__uget_pathData(this), l_categoryPath)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), RootStoreCategoryProperties__uget_category(this))) && (jexc == 0)) )); then
+    if (( (jt(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), RootStoreCategoryProperties__uget_category(this))) && (jexc == 0)) )); then
         (( RootStoreCategoryProperties__uset_isRealRoot(this, 1) ))
         (( RootStoreCategoryProperties__uset_category(this, jgetf_ROOTCATEGORY(CategoryData__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
@@ -203,11 +203,11 @@ RootStoreCategoryProperties__init_c_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RootStoreCategoryProperties__uset_category(this, jm_getNameFromPath_1__hS(RootStoreCategoryProperties__uget_pathData(this), l_categoryPath)) ))
+    (( RootStoreCategoryProperties__uset_category(this, jm_getNameFromPath_1__hS__xString(RootStoreCategoryProperties__uget_pathData(this), l_categoryPath)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), RootStoreCategoryProperties__uget_category(this))) && (jexc == 0)) )); then
+    if (( (jt(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), RootStoreCategoryProperties__uget_category(this))) && (jexc == 0)) )); then
         (( RootStoreCategoryProperties__uset_isRealRoot(this, 1) ))
         (( RootStoreCategoryProperties__uset_category(this, jgetf_ROOTCATEGORY(CategoryData__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
@@ -243,7 +243,7 @@ RootStoreCategoryProperties__m_initPath_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_transformInfoHttpStoreInterface=0 l_storeFrontInterface=0 l_postPath=0 l_httpServletRequest=0
     (( l_transformInfoHttpStoreInterface = RootStoreCategoryProperties__uget_transformInfoInterface(this) ))
-    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(l_transformInfoHttpStoreInterface)) ))
+    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS__xString(jm_getStoreName_0(l_transformInfoHttpStoreInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -342,7 +342,7 @@ RootStoreCategoryProperties__m_setValue_1__pS() {
 functions -M RootStoreCategoryProperties__m_setValue_1__pS 2 2
 RootStoreCategoryProperties__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M RootStoreCategoryProperties__m_isValid_0 1 1
@@ -368,7 +368,7 @@ RootStoreCategoryProperties__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_categoryVector, jm_getValue_0(this)) ))
+    (( jm_add_1__hO__xAny(l_categoryVector, jm_getValue_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -398,8 +398,8 @@ RootStoreCategoryProperties__m_validationInfo_0() {
 functions -M RootStoreCategoryProperties__m_validationInfo_0 1 1
 RootStoreCategoryProperties__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(RootStoreCategoryProperties__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_80d18bb5743f7f71))), jm_toString_0(RootStoreCategoryProperties__uget_fileAbPath(this))), jr_str(jr_lit(jls_d7955523d77a587b))), jm_toString_0(RootStoreCategoryProperties__uget_abPath(this))), jr_str(jr_lit(jls_4c6f948991c3c020))), RootStoreCategoryProperties__uget_category(this))), this, jr_str(jr_lit(jls_475e6636f03757e3))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(RootStoreCategoryProperties__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_80d18bb5743f7f71))), jm_toString_0(RootStoreCategoryProperties__uget_fileAbPath(this))), jr_str(jr_lit(jls_d7955523d77a587b))), jm_toString_0(RootStoreCategoryProperties__uget_abPath(this))), jr_str(jr_lit(jls_4c6f948991c3c020))), RootStoreCategoryProperties__uget_category(this))), this, jr_str(jr_lit(jls_475e6636f03757e3))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

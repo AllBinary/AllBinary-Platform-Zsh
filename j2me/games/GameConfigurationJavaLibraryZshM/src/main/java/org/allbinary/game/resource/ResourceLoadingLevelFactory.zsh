@@ -101,15 +101,15 @@ ResourceLoadingLevelFactory__s_getInstance_0() {
 functions -M ResourceLoadingLevelFactory__s_getInstance_0 0 0
 ResourceLoadingLevelFactory__m_getLevelString_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_level=${2/#$jMIN/$jMINX}
-    local -i l_level=0 l_index=0 jfirst_N66737=0
+    local -i l_level=0 l_index=0 jfirst_N66827=0
     (( l_level = p_level ))
     (( l_index = 0 ))
-    (( jfirst_N66737 = 1 ))
+    (( jfirst_N66827 = 1 ))
     while true; do
-        if (( (!jfirst_N66737) )); then
+        if (( (!jfirst_N66827) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66737 = 0 ))
+        (( jfirst_N66827 = 0 ))
         if (( (!jt(jb((l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this)))))) )); then
             break
         fi

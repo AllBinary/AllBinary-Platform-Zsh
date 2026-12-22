@@ -86,7 +86,7 @@ GameMode__init_1() {
         (( 0 )); return
     fi
     (( GameMode__initFields(this) ))
-    (( jm_setName_1__hS(this, l_name) ))
+    (( jm_setName_1__hS__xString(this, l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

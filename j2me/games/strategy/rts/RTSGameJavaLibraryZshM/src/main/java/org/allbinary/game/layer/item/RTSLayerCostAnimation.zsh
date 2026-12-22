@@ -32,7 +32,7 @@ RTSLayerCostAnimation__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RTSLayerCostAnimation__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(10000)) ))
+    (( RTSLayerCostAnimation__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI__xint(10000)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -98,7 +98,7 @@ RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RTSLayerCostAnimation__uset_adjustedCostX(this, jm_stringWidth_1__hS(l_font, RTSLayerCostAnimation__uget_DOLLAR(this))) ))
+    (( RTSLayerCostAnimation__uset_adjustedCostX(this, jm_stringWidth_1__hS__xString(l_font, RTSLayerCostAnimation__uget_DOLLAR(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -113,7 +113,7 @@ RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_event=${2/#$jMIN/$jMINX}
     local -i l_event=0
     (( l_event = p_event ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -138,7 +138,7 @@ RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(RTSLayerCostAnimation__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_591db2311f70106c)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(RTSLayerCostAnimation__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_591db2311f70106c)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -152,7 +152,7 @@ functions -M RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject 2
 RTSLayerCostAnimation__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RTSLayerCostAnimation__uset_len(this, 0) ))
-    (( RTSLayerCostAnimation__uset_costString(this, jm_getCharArray_1__hI(RTSLayerCostAnimation__uget_primitiveLongUtil(this), jm_getCost_0(RTSLayerCostAnimation__uget_layerInterfaceFactoryInterface(this)))) ))
+    (( RTSLayerCostAnimation__uset_costString(this, jm_getCharArray_1__hI__xint(RTSLayerCostAnimation__uget_primitiveLongUtil(this), jm_getCost_0(RTSLayerCostAnimation__uget_layerInterfaceFactoryInterface(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -182,11 +182,11 @@ RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
         (( 0 )); return
     fi
     (( l_xa = ji((l_x + 2)) ))
-    (( jm_drawString_4__hSIII(l_graphics, RTSLayerCostAnimation__uget_DOLLAR(this), l_xa, ji((l_y + l_adjustedCostY)), 0) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, RTSLayerCostAnimation__uget_DOLLAR(this), l_xa, ji((l_y + l_adjustedCostY)), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawChars_6__hAIIIII__x0_int_int_int_int_int(l_graphics, RTSLayerCostAnimation__uget_costString(this), 0, RTSLayerCostAnimation__uget_len(this), ji((l_x + RTSLayerCostAnimation__uget_adjustedCostX(this))), ji((l_y + l_adjustedCostY)), 0) ))
+    (( jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, RTSLayerCostAnimation__uget_costString(this), 0, RTSLayerCostAnimation__uget_len(this), ji((l_x + RTSLayerCostAnimation__uget_adjustedCostX(this))), ji((l_y + l_adjustedCostY)), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

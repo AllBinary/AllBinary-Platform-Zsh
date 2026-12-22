@@ -74,21 +74,21 @@ GlobalsView__m_addDomNodeInterfaces_0() {
 functions -M GlobalsView__m_addDomNodeInterfaces_0 1 1
 GlobalsView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 jret_N71913=0 l_e=0
+    local -i l_document=0 jret_N71944=0 l_e=0
     (( l_document = p_document ))
     while true; do
-        (( jret_N71913 = jm_toXmlNode_1__hO__xDocument(GlobalsView__uget_globalsValidation(this), l_document) ))
+        (( jret_N71944 = jm_toXmlNode_1__hO__xDocument(GlobalsView__uget_globalsValidation(this), l_document) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71913 )); return
+        (( jret_N71944 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(GlobalsView__uget_logUtil(this), jgetf_FAILURE(GlobalsView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(GlobalsView__uget_logUtil(this), jgetf_FAILURE(GlobalsView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_54c2c814e0bd60a8)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -108,24 +108,24 @@ GlobalsView__m_toXmlNode_1__pO__xDocument() {
 functions -M GlobalsView__m_toXmlNode_1__pO__xDocument 2 2
 GlobalsView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N72199=0 l_e=0
+    local -i jret_N72273=0 l_e=0
     while true; do
         (( jm_addDomNodeInterfaces_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72199 = HttpStoreComponentView__m_view_0(this) ))
+        (( jret_N72273 = HttpStoreComponentView__m_view_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72199 )); return
+        (( jret_N72273 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(GlobalsView__uget_logUtil(this), jgetf_EXCEPTION(GlobalsView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(GlobalsView__uget_logUtil(this), jgetf_EXCEPTION(GlobalsView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

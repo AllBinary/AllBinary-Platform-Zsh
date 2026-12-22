@@ -92,12 +92,12 @@ BufferedWriterUtil__m_overwrite_2__pSS() {
     local -i l_path=0 l_data=0 l_abFile=0 l_name=0 l_abFileDirectory=0 l_stringBuilder=0 l_result=0
     (( l_path = p_path ))
     (( l_data = p_data ))
-    (( l_abFile = AbFile__s_createAbFile_1__hS(l_path) ))
+    (( l_abFile = AbFile__s_createAbFile_1__hS__xString(l_path) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jm_exists_0(l_abFile)) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), l_path), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), l_path), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -108,11 +108,11 @@ BufferedWriterUtil__m_overwrite_2__pSS() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( l_name = jm_removeNameFromPath_1__hS(AbPathData__s_getInstance_0(), l_path) ))
+        (( l_name = jm_removeNameFromPath_1__hS__xString(AbPathData__s_getInstance_0(), l_path) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_abFileDirectory = AbFile__s_createAbFile_1__hS(l_name) ))
+        (( l_abFileDirectory = AbFile__s_createAbFile_1__hS__xString(l_name) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -125,7 +125,7 @@ BufferedWriterUtil__m_overwrite_2__pSS() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS__xString_0_String(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuilder, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))), jgetf_COLON_SEP(BufferedWriterUtil__uget_commonLabels(this))), l_name)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringBuilder, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))), jgetf_COLON_SEP(BufferedWriterUtil__uget_commonLabels(this))), l_name)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -133,11 +133,11 @@ BufferedWriterUtil__m_overwrite_2__pSS() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder)) ))
+            (( jm_delete_2__hII__xint_int(l_stringBuilder, 0, jm_length_0(l_stringBuilder)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS__xString_0_String(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringBuilder, jgetf_RESULT_(BufferedWriterUtil__uget_commonLabels(this))), l_result)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ__xboolean(jm_append_1__hS__xString(l_stringBuilder, jgetf_RESULT_(BufferedWriterUtil__uget_commonLabels(this))), l_result)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -156,7 +156,7 @@ BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String() {
     (( l_abFile = p_abFile ))
     (( l_data = p_data ))
     if (( (jt(jm_exists_0(l_abFile)) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), jm_getPath_0(l_abFile)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BufferedWriterUtil__uget_logUtil(this), jr_concat(BufferedWriterUtil__uget_REMOVING_OLD(this), jm_getPath_0(l_abFile)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -167,11 +167,11 @@ BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( l_name = jm_removeNameFromPath_1__hS(AbPathData__s_getInstance_0(), jm_getAbsolutePath_0(l_abFile)) ))
+        (( l_name = jm_removeNameFromPath_1__hS__xString(AbPathData__s_getInstance_0(), jm_getAbsolutePath_0(l_abFile)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_abFileDirectory = AbFile__s_createAbFile_1__hS(l_name) ))
+        (( l_abFileDirectory = AbFile__s_createAbFile_1__hS__xString(l_name) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -184,7 +184,7 @@ BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS__xString_0_String(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuilder, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))), jgetf_COLON_SEP(BufferedWriterUtil__uget_commonLabels(this))), l_name)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringBuilder, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))), jgetf_COLON_SEP(BufferedWriterUtil__uget_commonLabels(this))), l_name)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -192,11 +192,11 @@ BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder)) ))
+            (( jm_delete_2__hII__xint_int(l_stringBuilder, 0, jm_length_0(l_stringBuilder)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS__xString_0_String(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringBuilder, jgetf_RESULT_(BufferedWriterUtil__uget_commonLabels(this))), l_result)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(BufferedWriterUtil__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ__xboolean(jm_append_1__hS__xString(l_stringBuilder, jgetf_RESULT_(BufferedWriterUtil__uget_commonLabels(this))), l_result)), this, jgetf_CREATE(BufferedWriterUtil__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

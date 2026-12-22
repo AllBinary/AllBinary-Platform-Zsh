@@ -40,7 +40,7 @@ BasicArrayListS__init_1() {
     fi
     (( BasicArrayListS__initFields(this) ))
     if (( jt(jb((l_size < 0))) )); then
-        (( jthrow(IllegalArgumentException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_7c248a63701fb5c5))), l_size)))) ))
+        (( jthrow(IllegalArgumentException__new_1(jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_7c248a63701fb5c5))), l_size)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

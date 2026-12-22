@@ -113,7 +113,7 @@ TimeTypeUtil__m_isNight_1__pL() {
     local -i this=${1/#$jMIN/$jMINX} p_timeInMillis=${2/#$jMIN/$jMINX}
     local -i l_timeInMillis=0 l_hoursOfDay=0
     (( l_timeInMillis = p_timeInMillis ))
-    (( l_hoursOfDay = jm_getHourOfDay_1__hL(this, l_timeInMillis) ))
+    (( l_hoursOfDay = jm_getHourOfDay_1__hL__xlong(this, l_timeInMillis) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -125,7 +125,7 @@ TimeTypeUtil__m_getNightOrDay_1__pL() {
     local -i this=${1/#$jMIN/$jMINX} p_timeInMillis=${2/#$jMIN/$jMINX}
     local -i l_timeInMillis=0
     (( l_timeInMillis = p_timeInMillis ))
-    (( (jt(jm_isNight_1__hL(this, l_timeInMillis)) ? TimeTypeUtil__uget_NIGHT(this) : TimeTypeUtil__uget_DAY(this)) )); return
+    (( (jt(jm_isNight_1__hL__xlong(this, l_timeInMillis)) ? TimeTypeUtil__uget_NIGHT(this) : TimeTypeUtil__uget_DAY(this)) )); return
     (( 0 )); return
 }
 functions -M TimeTypeUtil__m_getNightOrDay_1__pL 2 2

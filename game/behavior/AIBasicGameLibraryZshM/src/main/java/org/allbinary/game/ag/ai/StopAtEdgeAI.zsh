@@ -97,11 +97,11 @@ StopAtEdgeAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         (( 0 )); return
     fi
     if (( (jt(jb((ji((l_x2 + jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)))) > jm_getLastWidth_0(l_displayInfo)))) && (jexc == 0)) )); then
-        (( jm_setPosition_3__hIII(l_ownerLayerInterface, ji((jm_getLastWidth_0(l_displayInfo) - l_width)), l_y, jm_getZP_0(l_ownerLayerInterface)) ))
+        (( jm_setPosition_3__hIII__xint_int_int(l_ownerLayerInterface, ji((jm_getLastWidth_0(l_displayInfo) - l_width)), l_y, jm_getZP_0(l_ownerLayerInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0) ))
+        (( jm_setint_1__hI__xint(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -109,11 +109,11 @@ StopAtEdgeAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         (( 0 )); return
     fi
     if (( (jt(jb((ji((l_y2 + jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)))) > jm_getLastHeight_0(l_displayInfo)))) && (jexc == 0)) )); then
-        (( jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, ji((jm_getLastHeight_0(l_displayInfo) - l_height)), jm_getZP_0(l_ownerLayerInterface)) ))
+        (( jm_setPosition_3__hIII__xint_int_int(l_ownerLayerInterface, l_x, ji((jm_getLastHeight_0(l_displayInfo) - l_height)), jm_getZP_0(l_ownerLayerInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setint_1__hI(jm_getVelocityXBasicDecimalP_0(l_velocityProperties), 0) ))
+        (( jm_setint_1__hI__xint(jm_getVelocityXBasicDecimalP_0(l_velocityProperties), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -121,11 +121,11 @@ StopAtEdgeAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         (( 0 )); return
     fi
     if (( (jt(jb((ji((l_x + jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)))) < 0))) && (jexc == 0)) )); then
-        (( jm_setPosition_3__hIII(l_ownerLayerInterface, 0, l_y, jm_getZP_0(l_ownerLayerInterface)) ))
+        (( jm_setPosition_3__hIII__xint_int_int(l_ownerLayerInterface, 0, l_y, jm_getZP_0(l_ownerLayerInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0) ))
+        (( jm_setint_1__hI__xint(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -133,11 +133,11 @@ StopAtEdgeAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         (( 0 )); return
     fi
     if (( (jt(jb((ji((l_y + jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)))) < 0))) && (jexc == 0)) )); then
-        (( jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, 0, jm_getZP_0(l_ownerLayerInterface)) ))
+        (( jm_setPosition_3__hIII__xint_int_int(l_ownerLayerInterface, l_x, 0, jm_getZP_0(l_ownerLayerInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setint_1__hI(jm_getVelocityXBasicDecimalP_0(l_velocityProperties), 0) ))
+        (( jm_setint_1__hI__xint(jm_getVelocityXBasicDecimalP_0(l_velocityProperties), 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

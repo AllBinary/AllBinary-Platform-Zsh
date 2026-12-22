@@ -52,7 +52,7 @@ TweenedImageAnimation__init_5() {
     (( TweenedImageAnimation__uset_dx(this, l_dx) ))
     (( TweenedImageAnimation__uset_dy(this, l_dy) ))
     (( TweenedImageAnimation__uset_totalFrames(this, l_totalFrames) ))
-    (( TweenedImageAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(TweenedImageAnimation__uget_totalFrames(this))) ))
+    (( TweenedImageAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(TweenedImageAnimation__uget_totalFrames(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -99,7 +99,7 @@ TweenedImageAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_setIndex_1__hI(TweenedImageAnimation__uget_circularIndexUtil(this), l_index) ))
+    (( jm_setIndex_1__hI__xint(TweenedImageAnimation__uget_circularIndexUtil(this), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -143,7 +143,7 @@ TweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     fi
     (( l_currentX = ji((TweenedImageAnimation__uget_dx(this) * l_frame)) ))
     (( l_currentY = ji((TweenedImageAnimation__uget_dy(this) * l_frame)) ))
-    (( jm_drawImage_4__hOIII__x0_int_int_int(l_graphics, TweenedImageAnimation__uget_image(this), ji((l_x + l_currentX)), ji((l_y + l_currentY)), TweenedImageAnimation__uget_anchor(this)) ))
+    (( jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, TweenedImageAnimation__uget_image(this), ji((l_x + l_currentX)), ji((l_y + l_currentY)), TweenedImageAnimation__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -152,7 +152,7 @@ TweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
 functions -M TweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 TweenedImageAnimation__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), TweenedImageAnimation__uget_image(this)) ))
+    (( jm_disposeImage_1__hO__xImage(DisposalUtil__s_getInstance_0(), TweenedImageAnimation__uget_image(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -161,7 +161,7 @@ TweenedImageAnimation__m_close_0() {
 functions -M TweenedImageAnimation__m_close_0 1 1
 TweenedImageAnimation__m_finalize_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), TweenedImageAnimation__uget_image(this)) ))
+    (( jm_disposeImage_1__hO__xImage(DisposalUtil__s_getInstance_0(), TweenedImageAnimation__uget_image(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

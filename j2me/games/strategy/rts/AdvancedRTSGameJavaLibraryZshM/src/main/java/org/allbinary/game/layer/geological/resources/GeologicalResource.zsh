@@ -62,7 +62,7 @@ GeologicalResource__new_1() {
 functions -M GeologicalResource__new_1 1 1
 GeologicalResource__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setTotal_1__hI(this, GeologicalResource__uget_initTotal(this)) ))
+    (( jm_setTotal_1__hI__xint(this, GeologicalResource__uget_initTotal(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -75,14 +75,14 @@ GeologicalResource__m_add_1__pI() {
     (( l_value = p_value ))
     (( l_max = Integer__sget_MAX_VALUE() ))
     if (( (jt(jb((ji((jm_getTotal_0(this) + l_value)) > l_max))) && (jexc == 0)) )); then
-        (( jm_setTotal_1__hI(this, l_max) ))
+        (( jm_setTotal_1__hI__xint(this, l_max) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setTotal_1__hI(this, ji((jm_getTotal_0(this) + l_value))) ))
+        (( jm_setTotal_1__hI__xint(this, ji((jm_getTotal_0(this) + l_value))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -95,14 +95,14 @@ GeologicalResource__m_remove_1__pI() {
     local -i l_value=0
     (( l_value = p_value ))
     if (( (jt(jb((ji((jm_getTotal_0(this) - l_value)) < 0))) && (jexc == 0)) )); then
-        (( jm_setTotal_1__hI(this, 0) ))
+        (( jm_setTotal_1__hI__xint(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setTotal_1__hI(this, ji((jm_getTotal_0(this) - l_value))) ))
+        (( jm_setTotal_1__hI__xint(this, ji((jm_getTotal_0(this) - l_value))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

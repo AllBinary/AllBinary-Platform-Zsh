@@ -63,7 +63,7 @@ SimpleGravityVelocityMovement__m_process_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX}
     local -i l_layer=0
     (( l_layer = p_layer ))
-    (( jm_process_2__hUI__x0_int(SimpleGravityVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(SimpleGravityVelocityMovement__uget_gravityUtil(this))) ))
+    (( jm_process_2__hOI__xBasicVelocityProperties_int(SimpleGravityVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(SimpleGravityVelocityMovement__uget_gravityUtil(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

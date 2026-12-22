@@ -113,11 +113,11 @@ InputImageType__init_2() {
     (( InputImageType__initFields(this) ))
     (( InputImageType__uset_name(this, l_name) ))
     (( InputImageType__uset_index(this, l_index) ))
-    (( jm_add_1__hO(InputImageType__sget_TYPE_VECTOR(), this) ))
+    (( jm_add_1__hO__xAny(InputImageType__sget_TYPE_VECTOR(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(InputImageType__sget_hashMap(), jm_getName_0(this), this) ))
+    (( jm_put_2__hSO__xString_InputImageType(InputImageType__sget_hashMap(), jm_getName_0(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

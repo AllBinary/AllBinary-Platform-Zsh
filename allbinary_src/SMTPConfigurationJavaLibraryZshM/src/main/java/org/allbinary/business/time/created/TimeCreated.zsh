@@ -34,7 +34,7 @@ TimeCreated__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_time=${2/#$jMIN/$jMINX}
     local -i l_time=0
     (( l_time = p_time ))
-    (( Time__init_1(this, Long__s_parseLong_1__hS(l_time)) ))
+    (( Time__init_b_1(this, Long__s_parseLong_1__hS(l_time)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -58,7 +58,7 @@ TimeCreated__init_b_1() {
     local -i this=${1/#$jMIN/$jMINX} p_time=${2/#$jMIN/$jMINX}
     local -i l_time=0
     (( l_time = p_time ))
-    (( Time__init_1(this, l_time) ))
+    (( Time__init_b_1(this, l_time) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

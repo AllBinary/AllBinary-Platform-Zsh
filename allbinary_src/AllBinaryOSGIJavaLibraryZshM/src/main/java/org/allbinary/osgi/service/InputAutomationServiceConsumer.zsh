@@ -54,7 +54,7 @@ InputAutomationServiceConsumer__init_3() {
         (( 0 )); return
     fi
     (( InputAutomationServiceConsumer__initFields(this) ))
-    (( jm_setRegistryName_1__hS(this, l_registryName) ))
+    (( jm_setRegistryName_1__hS__xString(this, l_registryName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -83,16 +83,16 @@ InputAutomationServiceConsumer__new_3() {
 functions -M InputAutomationServiceConsumer__new_3 3 3
 InputAutomationServiceConsumer__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_vector=0 l_size=0 l_osgiServiceInterface=0 l_index=0 jfirst_N68744=0
-    (( jm_putF_3__hSOS__xString_0_String(InputAutomationServiceConsumer__uget_logUtil(this), jgetf_START(InputAutomationServiceConsumer__uget_commonStrings(this)), this, jgetf_PROCESS(InputAutomationServiceConsumer__uget_commonStrings(this))) ))
+    local -i l_vector=0 l_size=0 l_osgiServiceInterface=0 l_index=0 jfirst_N68844=0
+    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationServiceConsumer__uget_logUtil(this), jgetf_START(InputAutomationServiceConsumer__uget_commonStrings(this)), this, jgetf_PROCESS(InputAutomationServiceConsumer__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_vector = jm_getServicesObjectVector_2__hOA(InputAutomationServiceConsumer__uget_osgiServiceUtil(this), jm_getBundleContext_0(this), jm_getServiceReferences_0(this)) ))
+    (( l_vector = jm_getServicesObjectVector_2__hOA__xBundleContext_ServiceReferenceA(InputAutomationServiceConsumer__uget_osgiServiceUtil(this), jm_getBundleContext_0(this), jm_getServiceReferences_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(InputAutomationServiceConsumer__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_75b7af2917501cea)), jr_strOfLong(jm_size_0(l_vector))), jr_str(jr_lit(jls_876138526c8da383))), this, jgetf_PROCESS(InputAutomationServiceConsumer__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationServiceConsumer__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_75b7af2917501cea)), jr_strOfLong(jm_size_0(l_vector))), jr_str(jr_lit(jls_876138526c8da383))), this, jgetf_PROCESS(InputAutomationServiceConsumer__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,20 +102,20 @@ InputAutomationServiceConsumer__m_process_0() {
     fi
     (( l_osgiServiceInterface = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N68744 = 1 ))
+    (( jfirst_N68844 = 1 ))
     while true; do
-        if (( (!jfirst_N68744) )); then
+        if (( (!jfirst_N68844) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68744 = 0 ))
+        (( jfirst_N68844 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_osgiServiceInterface = jm_get_1__hI(l_vector, l_index) ))
+        (( l_osgiServiceInterface = jm_get_1__hI__xint(l_vector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jnot(jm_visit_1__hO__xOSGIServiceInterface(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this), l_osgiServiceInterface))) && (jexc == 0)) )); then
+        if (( (jt(jnot(jm_booleanValue_0(jm_visit_1__hO__xOSGIServiceInterface(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this), l_osgiServiceInterface)))) && (jexc == 0)) )); then
             (( jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_b5ddcdf170d00a98)), jr_strOf(l_osgiServiceInterface)))) ))
             if (( (jexc != 0) )); then
                 break
@@ -132,7 +132,7 @@ InputAutomationServiceConsumer__m_process_0() {
 functions -M InputAutomationServiceConsumer__m_process_0 1 1
 InputAutomationServiceConsumer__m_getServiceReferences_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_getServiceReferences_2__hSN(jm_getBundleContext_0(this), jm_getRegistryName_0(this), 0) )); return
+    (( jm_getServiceReferences_2__hSS__xString_String(jm_getBundleContext_0(this), jm_getRegistryName_0(this), 0) )); return
     (( 0 )); return
 }
 functions -M InputAutomationServiceConsumer__m_getServiceReferences_0 1 1

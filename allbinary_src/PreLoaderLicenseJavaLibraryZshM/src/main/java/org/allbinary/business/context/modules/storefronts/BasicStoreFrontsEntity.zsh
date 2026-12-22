@@ -46,7 +46,7 @@ BasicStoreFrontsEntity__init_0() {
         (( 0 )); return
     fi
     (( BasicStoreFrontsEntity__initFields(this) ))
-    (( jm_setTable_1__hS(this, BasicStoreFrontsEntity__uget_tableName(this)) ))
+    (( jm_setTable_1__hS__xString(this, BasicStoreFrontsEntity__uget_tableName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -86,8 +86,8 @@ BasicStoreFrontsEntity__m_getStoreFrontInterface_1__pS() {
             (( 0 )); return
         fi
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(BasicStoreFrontsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1b3658b38f0f84e5)), jm_toString_0(l_storeHashMap)), this, jr_str(jr_lit(jls_b28002be884e0271))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(BasicStoreFrontsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1b3658b38f0f84e5)), jm_toString_0(l_storeHashMap)), this, jr_str(jr_lit(jls_b28002be884e0271))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

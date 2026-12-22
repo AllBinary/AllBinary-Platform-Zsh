@@ -42,7 +42,7 @@ PreGameLockablePaintable__init_2() {
     fi
     (( PreGameLockablePaintable__initFields(this) ))
     (( PreGameLockablePaintable__uset_paintableForm(this, l_paintableForm) ))
-    (( PreGameLockablePaintable__uset_halfWidth(this, jidiv(jm_getWidth_0(jm_getWithKey_1__hS(GameFeatureImageCacheFactory__s_getInstance_0(), jgetf_LOCKED_DEMO_GAME_FEATURE_RESOURCE(LockedResources__s_getInstance_0()))), 2)) ))
+    (( PreGameLockablePaintable__uset_halfWidth(this, jidiv(jm_getWidth_0(jm_getWithKey_1__hO__xAny(GameFeatureImageCacheFactory__s_getInstance_0(), jgetf_LOCKED_DEMO_GAME_FEATURE_RESOURCE(LockedResources__s_getInstance_0()))), 2)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

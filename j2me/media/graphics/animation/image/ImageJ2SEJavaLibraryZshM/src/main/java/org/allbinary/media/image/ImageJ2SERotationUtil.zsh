@@ -98,11 +98,11 @@ ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double() {
     local -i l_bufferedImage=0 l_radians=0 l_newBufferedImage=0
     (( l_bufferedImage = p_bufferedImage ))
     (( l_radians = p_radians ))
-    (( l_newBufferedImage = jm_create_2__hUU(ImageJ2SERotationUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0)) ))
+    (( l_newBufferedImage = jm_create_2__hII__xint_int(ImageJ2SERotationUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawRotatedImageRadians_4__hOOUD__xImage_BufferedImage_0_double(this, l_bufferedImage, l_newBufferedImage, jm_createGraphics_0(l_newBufferedImage), l_radians) )); return
+    (( jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double(this, l_bufferedImage, l_newBufferedImage, jm_createGraphics_0(l_newBufferedImage), l_radians) )); return
     (( 0 )); return
 }
 functions -M ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double 3 3
@@ -113,11 +113,11 @@ ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD__xImage_BufferedImage_
     (( l_newBufferedImage = p_newBufferedImage ))
     (( l_g = p_g ))
     (( l_radians = p_radians ))
-    (( jm_rotate_3__hDUU__xdouble_0_0(l_g, l_radians, jidiv(jm_getWidth_1__hN(l_newBufferedImage, 0), 2), jidiv(jm_getHeight_1__hN(l_newBufferedImage, 0), 2)) ))
+    (( jm_rotate_3__hDDD(l_g, l_radians, jl2d(jidiv(jm_getWidth_1__hN(l_newBufferedImage, 0), 2)), jl2d(jidiv(jm_getHeight_1__hN(l_newBufferedImage, 0), 2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawImage_6__hOIIUUN__xImage_int_int_0_0_0(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0) ))
+    (( jm_drawImage_6__hOIIIIN__xImage_int_int_int_int_0(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -139,7 +139,7 @@ ImageJ2SERotationUtil__m_rotateImage_3__pOOI__xImage_BufferedImage_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBackground_1__hU(l_g, jgetf_TRANSPARENT_COLOR(ImageJ2SERotationUtil__uget_imageJ2SEUtil(this))) ))
+    (( jm_setBackground_1__hO__xColor(l_g, jgetf_TRANSPARENT_COLOR(ImageJ2SERotationUtil__uget_imageJ2SEUtil(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -167,7 +167,7 @@ ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int() 
 functions -M ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int 4 4
 ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX} p_numberOfFrames=${3/#$jMIN/$jMINX} p_totalAngle=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_numberOfFrames=0 l_totalAngle=0 l_bufferedImageArray=0 l_arc=0 l_size=0 l_index=0 jfirst_N72973=0 l_radians=0
+    local -i l_bufferedImage=0 l_numberOfFrames=0 l_totalAngle=0 l_bufferedImageArray=0 l_arc=0 l_size=0 l_index=0 jfirst_N73217=0 l_radians=0
     (( l_bufferedImage = p_bufferedImage ))
     (( l_numberOfFrames = p_numberOfFrames ))
     (( l_totalAngle = p_totalAngle ))
@@ -181,12 +181,12 @@ ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72973 = 1 ))
+    (( jfirst_N73217 = 1 ))
     while true; do
-        if (( (!jfirst_N72973) )); then
+        if (( (!jfirst_N73217) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72973 = 0 ))
+        (( jfirst_N73217 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -208,7 +208,7 @@ ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int() {
 functions -M ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int 4 4
 ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_columns=0 l_rows=0 l_size=0 l_firstBufferedImage=0 l_bufferedImage=0 l_g=0 l_columnIndex=0 l_rowIndex=0 l_nextBufferedImage=0 l_index=0 jfirst_N73860=0
+    local -i l_bufferedImageArray=0 l_columns=0 l_rows=0 l_size=0 l_firstBufferedImage=0 l_bufferedImage=0 l_g=0 l_columnIndex=0 l_rowIndex=0 l_nextBufferedImage=0 l_index=0 jfirst_N74256=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_columns = 9 ))
     (( l_rows = 0 ))
@@ -232,7 +232,7 @@ ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_bufferedImage = jm_create_2__hUU(ImageJ2SERotationUtil__uget_imageUtil(this), ji((jm_getWidth_1__hN(l_firstBufferedImage, 0) * l_columns)), ji((jm_getHeight_1__hN(l_firstBufferedImage, 0) * l_rows))) ))
+    (( l_bufferedImage = jm_create_2__hII__xint_int(ImageJ2SERotationUtil__uget_imageUtil(this), ji((jm_getWidth_1__hN(l_firstBufferedImage, 0) * l_columns)), ji((jm_getHeight_1__hN(l_firstBufferedImage, 0) * l_rows))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -244,12 +244,12 @@ ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA() {
     (( l_rowIndex = 0 ))
     (( l_nextBufferedImage = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N73860 = 1 ))
+    (( jfirst_N74256 = 1 ))
     while true; do
-        if (( (!jfirst_N73860) )); then
+        if (( (!jfirst_N74256) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73860 = 0 ))
+        (( jfirst_N74256 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -261,7 +261,7 @@ ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_drawImage_6__hOUUUUN__xBufferedImage_0_0_0_0_0(l_g, l_nextBufferedImage, ji((jm_getWidth_1__hN(l_nextBufferedImage, 0) * l_columnIndex)), ji((jm_getHeight_1__hN(l_nextBufferedImage, 0) * l_rowIndex)), jm_getWidth_1__hN(l_nextBufferedImage, 0), jm_getHeight_1__hN(l_nextBufferedImage, 0), 0) ))
+        (( jm_drawImage_6__hOIIIIN__xBufferedImage_int_int_int_int_0(l_g, l_nextBufferedImage, ji((jm_getWidth_1__hN(l_nextBufferedImage, 0) * l_columnIndex)), ji((jm_getHeight_1__hN(l_nextBufferedImage, 0) * l_rowIndex)), jm_getWidth_1__hN(l_nextBufferedImage, 0), jm_getHeight_1__hN(l_nextBufferedImage, 0), 0) ))
         if (( (jexc != 0) )); then
             break
         fi

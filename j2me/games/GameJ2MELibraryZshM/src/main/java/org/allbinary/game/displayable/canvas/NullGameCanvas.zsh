@@ -45,8 +45,7 @@ NullGameCanvas__sset_NO_GAME() {
 functions -M NullGameCanvas__sset_NO_GAME 1 1
 typeset -gi NullGameCanvas__sv_TYPE=0
 NullGameCanvas__sget_TYPE() {
-    (( NullGameCanvas__clinit() ))
-    (( NullGameCanvas__sv_TYPE )); return
+    (( 1 )); return
 }
 functions -M NullGameCanvas__sget_TYPE 0 0
 NullGameCanvas__sset_TYPE() {
@@ -91,7 +90,7 @@ NullGameCanvas__s_createNull_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSSSU__xString_String_String_0(LogUtil__s_getInstance_0(), jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_5b7e462e3a1b527a)), jgetf_GET_INSTANCE(CommonStrings__s_getInstance_0()), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(LogUtil__s_getInstance_0(), jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_5b7e462e3a1b527a)), jgetf_GET_INSTANCE(CommonStrings__s_getInstance_0()), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -129,11 +128,11 @@ NullGameCanvas__s_createCanvas_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setInitialized_1__hZ(l_nullGameCanvas, 1) ))
+    (( jm_setInitialized_1__hZ__xboolean(l_nullGameCanvas, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTitle_1__hS(l_nullGameCanvas, NullGameCanvas__sget_NO_GAME()) ))
+    (( jm_setTitle_1__hS__xString(l_nullGameCanvas, NullGameCanvas__sget_NO_GAME()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -150,7 +149,7 @@ NullGameCanvas__init_1() {
         (( 0 )); return
     fi
     (( NullGameCanvas__initFields(this) ))
-    (( AllBinaryGameCanvas__m_setWait_1__hI(this, 1200) ))
+    (( AllBinaryGameCanvas__m_setWait_1__hI__xint(this, 1200) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -191,7 +190,7 @@ NullGameCanvas__m_isRunning_0() {
 functions -M NullGameCanvas__m_isRunning_0 1 1
 NullGameCanvas__m_pause_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setPaused_1__hZ(this, 1) ))
+    (( jm_setPaused_1__hZ__xboolean(this, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -200,7 +199,7 @@ NullGameCanvas__m_pause_0() {
 functions -M NullGameCanvas__m_pause_0 1 1
 NullGameCanvas__m_unPause_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setPaused_1__hZ(this, 0) ))
+    (( jm_setPaused_1__hZ__xboolean(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -240,11 +239,11 @@ NullGameCanvas__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(NullGameCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(NullGameCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(NullGameCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(NullGameCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -253,7 +252,7 @@ NullGameCanvas__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(NullGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(NullGameCanvas__uget_logUtil(this), jgetf_EXCEPTION(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

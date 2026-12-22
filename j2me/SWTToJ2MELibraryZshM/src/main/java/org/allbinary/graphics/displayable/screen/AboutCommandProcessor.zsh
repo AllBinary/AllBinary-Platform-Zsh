@@ -76,7 +76,7 @@ AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas() {
     (( l_midletCommandListener = p_midletCommandListener ))
     (( l_command = p_command ))
     (( l_canvas = p_canvas ))
-    (( jm_commandAction_2__hOO__xCommand_Canvas(l_midletCommandListener, l_command, l_canvas) ))
+    (( jm_commandAction_2__hOO__xCommand_Displayable(l_midletCommandListener, l_command, l_canvas) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -42,7 +42,7 @@ PointFactory__clinit() {
 functions -M PointFactory__clinit 0 0
 PointFactory__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( PointFactory__uset_ZERO_ZERO(this, jm_createXYZ_3__hIII(this, 0, 0, 0)) ))
+    (( PointFactory__uset_ZERO_ZERO(this, jm_createXYZ_3__hIII__xint_int_int(this, 0, 0, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

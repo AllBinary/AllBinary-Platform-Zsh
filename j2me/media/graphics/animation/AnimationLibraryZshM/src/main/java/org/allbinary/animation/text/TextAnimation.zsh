@@ -69,7 +69,7 @@ TextAnimation__init_2() {
         (( 0 )); return
     fi
     (( TextAnimation__initFields(this) ))
-    (( jm_setText_1__hS(this, l_text) ))
+    (( jm_setText_1__hS__xString(this, l_text) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -100,7 +100,7 @@ TextAnimation__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_adjustedFontHeight = jr_d2i(jd((0.0 - jf((jd((jf(jl2d(TextAnimation__uget_fontHeight(this))) * jf(jd(2.00))))))))) ))
+    (( l_adjustedFontHeight = jr_d2i(jd((-jf((jd((jf(jl2d(TextAnimation__uget_fontHeight(this))) * jf(jd(2.00))))))))) ))
     (( TextAnimation__uset_offsetY(this, (jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) ? l_adjustedFontHeight : 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -144,11 +144,11 @@ TextAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
 functions -M TextAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_size=0 l_index=0 jfirst_N77461=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_size=0 l_index=0 jfirst_N77607=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setBasicColorP3_3__hOUI__xGraphics_0_int(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
+    (( jm_setBasicColorP3_3__hOOI__xGraphics_BasicColor_int(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -157,16 +157,16 @@ TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N77461 = 1 ))
+    (( jfirst_N77607 = 1 ))
     while true; do
-        if (( (!jfirst_N77461) )); then
+        if (( (!jfirst_N77607) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77461 = 0 ))
+        (( jfirst_N77607 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_drawString_4__hSIII(l_graphics, jr_aget(TextAnimation__uget_textArrayP(this), l_index), l_x, ji((ji((l_y + TextAnimation__uget_offsetY(this))) + (ji((l_index * TextAnimation__uget_fontHeight(this)))))), TextAnimation__uget_anchor(this)) ))
+        (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jr_aget(TextAnimation__uget_textArrayP(this), l_index), l_x, ji((ji((l_y + TextAnimation__uget_offsetY(this))) + (ji((l_index * TextAnimation__uget_fontHeight(this)))))), TextAnimation__uget_anchor(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -182,7 +182,7 @@ TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener() {
     local -i l_text=0 l_textChangeListener=0
     (( l_text = p_text ))
     (( l_textChangeListener = p_textChangeListener ))
-    (( jm_setText_1__hS(this, l_text) ))
+    (( jm_setText_1__hS__xString(this, l_text) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -192,7 +192,7 @@ TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener() {
 functions -M TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener 3 3
 TextAnimation__m_setText_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_text=${2/#$jMIN/$jMINX}
-    local -i l_text=0 l_list=0 l_index=0 l_startIndex=0 l_endIndex=0 l_textArray=0 l_size=0 jfirst_N78534=0
+    local -i l_text=0 l_list=0 l_index=0 l_startIndex=0 l_endIndex=0 l_textArray=0 l_size=0 jfirst_N78872=0
     (( l_text = p_text ))
     (( l_list = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -215,7 +215,7 @@ TextAnimation__m_setText_1__pS() {
                     break
                 fi
             fi
-            (( jm_add_1__hS(l_list, jm_substring_2__hII(l_text, l_startIndex, l_endIndex)) ))
+            (( jm_add_1__hO__xAny(l_list, jm_substring_2__hII(l_text, l_startIndex, l_endIndex)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -240,16 +240,16 @@ TextAnimation__m_setText_1__pS() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N78534 = 1 ))
+        (( jfirst_N78872 = 1 ))
         while true; do
-            if (( (!jfirst_N78534) )); then
+            if (( (!jfirst_N78872) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N78534 = 0 ))
+            (( jfirst_N78872 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( jr_aset(l_textArray, l_index, jm_get_1__hI(l_list, l_index)) ))
+            (( jr_aset(l_textArray, l_index, jm_get_1__hI__xint(l_list, l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi

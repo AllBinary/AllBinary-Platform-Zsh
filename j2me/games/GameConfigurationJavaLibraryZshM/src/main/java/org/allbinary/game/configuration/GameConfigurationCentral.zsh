@@ -79,63 +79,63 @@ GameConfigurationCentral__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_SCALE(this, GameConfiguration__new_4(jr_str(jr_lit(jls_c82e4de859fb5205)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 2), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 3))) ))
+    (( GameConfigurationCentral__uset_SCALE(this, GameConfiguration__new_4(jr_str(jr_lit(jls_c82e4de859fb5205)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 2), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 2), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 3))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_ORIENTATION(this, GameConfiguration__new_4(jr_str(jr_lit(jls_dc23ee7957bd9662)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 8))) ))
+    (( GameConfigurationCentral__uset_ORIENTATION(this, GameConfiguration__new_4(jr_str(jr_lit(jls_dc23ee7957bd9662)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 8))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_SENSOR_UPDATE_RATE(this, GameConfiguration__new_4(jr_str(jr_lit(jls_c675180bd5d3f6b6)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 3))) ))
+    (( GameConfigurationCentral__uset_SENSOR_UPDATE_RATE(this, GameConfiguration__new_4(jr_str(jr_lit(jls_c675180bd5d3f6b6)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 3))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_VIBRATION(this, GameConfiguration__new_4(jr_str(jr_lit(jls_41ddf6b272c9082c)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 3))) ))
+    (( GameConfigurationCentral__uset_VIBRATION(this, GameConfiguration__new_4(jr_str(jr_lit(jls_41ddf6b272c9082c)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 3))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_CHALLENGE_LEVEL(this, GameConfiguration__new_4(jr_str(jr_lit(jls_e17dc472494f3221)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 3), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10))) ))
+    (( GameConfigurationCentral__uset_CHALLENGE_LEVEL(this, GameConfiguration__new_4(jr_str(jr_lit(jls_e17dc472494f3221)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 3), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 10))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_COLLIDE_DAMAGE(this, GameConfiguration__new_4(jr_str(jr_lit(jls_732b0827687bd37a)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 3), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10))) ))
+    (( GameConfigurationCentral__uset_COLLIDE_DAMAGE(this, GameConfiguration__new_4(jr_str(jr_lit(jls_732b0827687bd37a)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 3), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 10))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_DURABILITY_CHALLENGE_LEVEL(this, GameConfiguration__new_4(jr_str(jr_lit(jls_d8cd0f5638d2f265)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 3), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10))) ))
+    (( GameConfigurationCentral__uset_DURABILITY_CHALLENGE_LEVEL(this, GameConfiguration__new_4(jr_str(jr_lit(jls_d8cd0f5638d2f265)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 3), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 10))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_SPEED_CHALLENGE_LEVEL(this, GameConfiguration__new_4(jr_str(jr_lit(jls_d5b3add9521b888d)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 3), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10))) ))
+    (( GameConfigurationCentral__uset_SPEED_CHALLENGE_LEVEL(this, GameConfiguration__new_4(jr_str(jr_lit(jls_d5b3add9521b888d)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 3), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 10))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_ATTACK_CHALLENGE_LEVEL(this, GameConfiguration__new_4(jr_str(jr_lit(jls_6b05569a86f42139)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 3), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10))) ))
+    (( GameConfigurationCentral__uset_ATTACK_CHALLENGE_LEVEL(this, GameConfiguration__new_4(jr_str(jr_lit(jls_6b05569a86f42139)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 3), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 10))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_CONTROL_LEVEL(this, GameConfiguration__new_4(jr_str(jr_lit(jls_e3b18485a9a5a7d6)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 5), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10))) ))
+    (( GameConfigurationCentral__uset_CONTROL_LEVEL(this, GameConfiguration__new_4(jr_str(jr_lit(jls_e3b18485a9a5a7d6)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 5), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 10))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_PLAYER_INPUT_WAIT(this, GameConfiguration__new_4(jr_str(jr_lit(jls_729b4a3c38145c2c)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 5), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10))) ))
+    (( GameConfigurationCentral__uset_PLAYER_INPUT_WAIT(this, GameConfiguration__new_4(jr_str(jr_lit(jls_729b4a3c38145c2c)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 5), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 10))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_SPEED(this, GameConfiguration__new_4(jr_str(jr_lit(jls_9f5d65778cce7c69)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 5), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10))) ))
+    (( GameConfigurationCentral__uset_SPEED(this, GameConfiguration__new_4(jr_str(jr_lit(jls_9f5d65778cce7c69)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 5), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 10))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_SOUND_VOLUME(this, GameConfiguration__new_4(jr_str(jr_lit(jls_6cc1587222afe06a)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 6), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10))) ))
+    (( GameConfigurationCentral__uset_SOUND_VOLUME(this, GameConfiguration__new_4(jr_str(jr_lit(jls_6cc1587222afe06a)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 6), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 10))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_MAX_GAME_OBJECTS(this, GameConfiguration__new_4(jr_str(jr_lit(jls_ae56f0c160b23d71)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 20), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 50))) ))
+    (( GameConfigurationCentral__uset_MAX_GAME_OBJECTS(this, GameConfiguration__new_4(jr_str(jr_lit(jls_ae56f0c160b23d71)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 20), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 50))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfigurationCentral__uset_MAX_LAYERS(this, GameConfiguration__new_4(jr_str(jr_lit(jls_d7c572300eb17bac)), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 20), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 50))) ))
+    (( GameConfigurationCentral__uset_MAX_LAYERS(this, GameConfiguration__new_4(jr_str(jr_lit(jls_d7c572300eb17bac)), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 20), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 1), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 50))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -183,7 +183,7 @@ GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface() {
             break
         fi
         if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
-            (( l_hashtable = jm_get_1__hI(l_keyValuePersistance, 0) ))
+            (( l_hashtable = jm_get_1__hI__xint(l_keyValuePersistance, 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -195,14 +195,14 @@ GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value)))) ))
+            (( jm_setValue_1__hO__xInteger(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_value))))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         else
-            (( jm_putF_3__hSOS__xString_0_String(GameConfigurationCentral__uget_logUtil(this), jr_str(jr_lit(jls_d379385a34e0d34e)), this, jgetf_LOAD(l_commonStrings)) ))
+            (( jm_putF_3__hSOS__xString_Any_String(GameConfigurationCentral__uget_logUtil(this), jr_str(jr_lit(jls_d379385a34e0d34e)), this, jgetf_LOAD(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -212,7 +212,7 @@ GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(GameConfigurationCentral__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_LOAD(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(GameConfigurationCentral__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_LOAD(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -248,211 +248,211 @@ GameConfigurationCentral__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_SCALE(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_SCALE(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SCALE(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SCALE(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_ORIENTATION(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_ORIENTATION(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_ORIENTATION(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_ORIENTATION(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_SENSOR_UPDATE_RATE(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_SENSOR_UPDATE_RATE(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SENSOR_UPDATE_RATE(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SENSOR_UPDATE_RATE(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_VIBRATION(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_VIBRATION(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_VIBRATION(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_VIBRATION(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_CHALLENGE_LEVEL(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_CHALLENGE_LEVEL(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_CHALLENGE_LEVEL(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_CHALLENGE_LEVEL(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_COLLIDE_DAMAGE(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_COLLIDE_DAMAGE(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_COLLIDE_DAMAGE(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_COLLIDE_DAMAGE(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_DURABILITY_CHALLENGE_LEVEL(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_DURABILITY_CHALLENGE_LEVEL(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_DURABILITY_CHALLENGE_LEVEL(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_DURABILITY_CHALLENGE_LEVEL(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_SPEED_CHALLENGE_LEVEL(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_SPEED_CHALLENGE_LEVEL(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SPEED_CHALLENGE_LEVEL(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SPEED_CHALLENGE_LEVEL(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_ATTACK_CHALLENGE_LEVEL(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_ATTACK_CHALLENGE_LEVEL(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_ATTACK_CHALLENGE_LEVEL(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_ATTACK_CHALLENGE_LEVEL(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_CONTROL_LEVEL(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_CONTROL_LEVEL(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_CONTROL_LEVEL(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_CONTROL_LEVEL(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_SPEED(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_SPEED(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SPEED(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_SPEED(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_MAX_GAME_OBJECTS(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_MAX_GAME_OBJECTS(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_MAX_GAME_OBJECTS(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_MAX_GAME_OBJECTS(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_MAX_LAYERS(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(GameConfigurationCentral__uget_MAX_LAYERS(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_MAX_LAYERS(this)))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(GameConfigurationCentral__uget_MAX_LAYERS(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

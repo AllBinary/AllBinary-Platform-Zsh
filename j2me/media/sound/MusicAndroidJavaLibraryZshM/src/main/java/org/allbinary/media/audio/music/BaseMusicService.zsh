@@ -77,7 +77,7 @@ BaseMusicService__m_onBind_1__pO__xIntent() {
     local -i this=${1/#$jMIN/$jMINX} p_intent=${2/#$jMIN/$jMINX}
     local -i l_intent=0
     (( l_intent = p_intent ))
-    (( jm_putF_3__hSOS__xString_0_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_BIND(BaseMusicService__uget_commonStateStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_BIND(BaseMusicService__uget_commonStateStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,7 +87,7 @@ BaseMusicService__m_onBind_1__pO__xIntent() {
 functions -M BaseMusicService__m_onBind_1__pO__xIntent 2 2
 BaseMusicService__m_onCreate_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_CREATE(BaseMusicService__uget_commonStateStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_CREATE(BaseMusicService__uget_commonStateStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -96,12 +96,12 @@ BaseMusicService__m_onCreate_0() {
 functions -M BaseMusicService__m_onCreate_0 1 1
 BaseMusicService__m_onDestroy_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_DESTROY(BaseMusicService__uget_commonStateStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_DESTROY(BaseMusicService__uget_commonStateStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((BaseMusicService__uget_player(this) != NullAndroidCanvas__sget_NULL_MEDIA_PLAYER()))) )); then
-        (( jm_putF_3__hSOS__xString_0_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_PAUSE(BaseMusicService__uget_commonStateStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_PAUSE(BaseMusicService__uget_commonStateStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -124,7 +124,7 @@ functions -M BaseMusicService__m_onDestroy_0 1 1
 BaseMusicService__m_pause_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((BaseMusicService__uget_player(this) != NullAndroidCanvas__sget_NULL_MEDIA_PLAYER()))) )); then
-        (( jm_putF_3__hSOS__xString_0_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_PAUSE(BaseMusicService__uget_commonStateStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_PAUSE(BaseMusicService__uget_commonStateStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -139,7 +139,7 @@ functions -M BaseMusicService__m_pause_0 1 1
 BaseMusicService__m_resume_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( (jt(jb((jt(jb((BaseMusicService__uget_player(this) != NullAndroidCanvas__sget_NULL_MEDIA_PLAYER()))) && jt(jnot(jm_isPlaying_0(BaseMusicService__uget_player(this))))))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_RESUME(BaseMusicService__uget_commonStateStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_RESUME(BaseMusicService__uget_commonStateStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -155,7 +155,7 @@ BaseMusicService__m_resume_0() {
 functions -M BaseMusicService__m_resume_0 1 1
 BaseMusicService__m_start_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( BaseMusicService__uset_player(this, MediaPlayer__s_create_2__hOI__x0_int(this, BaseMusicService__uget_songId(this))) ))
+    (( BaseMusicService__uset_player(this, MediaPlayer__s_create_2__hOI__xBaseMusicService_int(this, BaseMusicService__uget_songId(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -183,7 +183,7 @@ BaseMusicService__m_onStart_2__pOI__xIntent_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_START(BaseMusicService__uget_commonStateStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_START(BaseMusicService__uget_commonStateStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -208,7 +208,7 @@ BaseMusicService__m_onStartCommandIntent_1__pO__xIntent() {
     local -i this=${1/#$jMIN/$jMINX} p_intent=${2/#$jMIN/$jMINX}
     local -i l_intent=0 l_musicStrings=0 l_command=0 l_player=0 l_runnable=0 l_thread=0
     (( l_intent = p_intent ))
-    (( jm_putF_3__hSOS__xString_0_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -221,7 +221,7 @@ BaseMusicService__m_onStartCommandIntent_1__pO__xIntent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(BaseMusicService__uget_logUtil(this), jr_concat(jgetf_COMMAND_LABEL(CommonLabels__s_getInstance_0()), jr_strOfLong(l_command)), this, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BaseMusicService__uget_logUtil(this), jr_concat(jgetf_COMMAND_LABEL(CommonLabels__s_getInstance_0()), jr_strOfLong(l_command)), this, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -264,7 +264,7 @@ BaseMusicService__m_onStartCommandIntent_1__pO__xIntent() {
         fi
         if (( (jt(jb((jt(jb((BaseMusicService__uget_player(this) != NullAndroidCanvas__sget_NULL_MEDIA_PLAYER()))) && jt(jm_isPlaying_0(BaseMusicService__uget_player(this)))))) && (jexc == 0)) )); then
             (( l_player = BaseMusicService__uget_player(this) ))
-            (( jm_putF_3__hSOS__xString_0_String(BaseMusicService__uget_logUtil(this), BaseMusicService__uget_ALREADY_PLAYING(this), this, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(BaseMusicService__uget_logUtil(this), BaseMusicService__uget_ALREADY_PLAYING(this), this, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -356,7 +356,7 @@ MusicRunnable__m_run_0() {
     fi
     while true; do
         while (( (jt(jm_isPlaying_0(MusicRunnable__uget_player(this))) && (jexc == 0)) )); do
-            (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jgetf_WAITING_FOR_MUSIC_TO_END(MusicRunnable__uget_baseMusicService(this)), this, jgetf_ON_START_COMMAND(l_commonStateStrings)) ))
+            (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_WAITING_FOR_MUSIC_TO_END(MusicRunnable__uget_baseMusicService(this)), this, jgetf_ON_START_COMMAND(l_commonStateStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -368,7 +368,7 @@ MusicRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_onStartCommandIntent_1__hO(MusicRunnable__uget_baseMusicService(this), MusicRunnable__uget_intent(this)) ))
+        (( jm_onStartCommandIntent_1__hO__xIntent(MusicRunnable__uget_baseMusicService(this), MusicRunnable__uget_intent(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -377,7 +377,7 @@ MusicRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_ON_START_COMMAND(l_commonStateStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_ON_START_COMMAND(l_commonStateStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

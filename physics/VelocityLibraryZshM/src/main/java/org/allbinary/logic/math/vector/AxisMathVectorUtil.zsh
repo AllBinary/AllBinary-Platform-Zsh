@@ -80,7 +80,7 @@ AxisMathVectorUtil__m_calculateX_2__pLI() {
     local -i l_magnitude=0 l_angle=0
     (( l_magnitude = p_magnitude ))
     (( l_angle = p_angle ))
-    (( jldiv(jlmul(l_magnitude, jm_cos_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10) )); return
+    (( jldiv(jlmul(l_magnitude, jm_cos_1__hI__xint(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10) )); return
     (( 0 )); return
 }
 functions -M AxisMathVectorUtil__m_calculateX_2__pLI 3 3
@@ -89,7 +89,7 @@ AxisMathVectorUtil__m_calculateY_2__pLI() {
     local -i l_magnitude=0 l_angle=0
     (( l_magnitude = p_magnitude ))
     (( l_angle = p_angle ))
-    (( jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10) )); return
+    (( jldiv(jlmul(l_magnitude, jm_sin_1__hI__xint(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10) )); return
     (( 0 )); return
 }
 functions -M AxisMathVectorUtil__m_calculateY_2__pLI 3 3
@@ -98,7 +98,7 @@ AxisMathVectorUtil__m_calculateZ_2__pLI() {
     local -i l_magnitude=0 l_otherAngle=0
     (( l_magnitude = p_magnitude ))
     (( l_otherAngle = p_otherAngle ))
-    (( jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_otherAngle)), 10) )); return
+    (( jldiv(jlmul(l_magnitude, jm_sin_1__hI__xint(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_otherAngle)), 10) )); return
     (( 0 )); return
 }
 functions -M AxisMathVectorUtil__m_calculateZ_2__pLI 3 3

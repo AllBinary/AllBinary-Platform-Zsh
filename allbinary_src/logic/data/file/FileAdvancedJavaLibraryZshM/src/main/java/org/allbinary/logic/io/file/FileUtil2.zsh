@@ -101,7 +101,7 @@ FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(FileUtil2__uget_logUtil(this), jgetf_EXCEPTION(FileUtil2__uget_commonStrings(this)), this, jgetf_ADD(FileUtil2__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(FileUtil2__uget_logUtil(this), jgetf_EXCEPTION(FileUtil2__uget_commonStrings(this)), this, jgetf_ADD(FileUtil2__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -109,7 +109,7 @@ FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_loadFileAsList_3__hOIA__xAbFileInputStream_int_byteA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1) )); return
+    (( jm_loadFileAsList_3__hOIA__xInputStream_int_byteA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1) )); return
     (( 0 )); return
 }
 functions -M FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA 4 4

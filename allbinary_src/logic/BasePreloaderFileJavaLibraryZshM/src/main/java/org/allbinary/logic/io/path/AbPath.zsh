@@ -82,18 +82,18 @@ AbPath__initFields() {
 }
 functions -M AbPath__initFields 1 1
 AbPath__s_createAbPath_0() {
-    local -i l_EMPTY_STRING=0 jret_N67067=0 l_ex=0
+    local -i l_EMPTY_STRING=0 jret_N67073=0 l_ex=0
     (( AbPath__clinit() ))
     while true; do
         (( l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N67067 = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING) ))
+        (( jret_N67073 = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N67067 )); return
+        (( jret_N67073 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -124,13 +124,13 @@ AbPath__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_aPath))) && (jexc == 0)) )); then
-        (( AbPath__uset_schema(this, jm_getSchema_1__hS(this, l_aPath)) ))
+    if (( (jt(jnot(jm_isEmpty_1__hS__xString(l_stringValidationUtil, l_aPath))) && (jexc == 0)) )); then
+        (( AbPath__uset_schema(this, jm_getSchema_1__hS__xString(this, l_aPath)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( AbPath__uset_nameP(this, l_name) ))
-        (( AbPath__uset_path(this, jm_adjustEnd_1__hS(AbPath__uget_abPathUtil(this), jm_adjust_1__hS(AbPath__uget_abPathUtil(this), jm_getPathFromPath_1__hS(this, l_aPath)))) ))
+        (( AbPath__uset_path(this, jm_adjustEnd_1__hS__xString(AbPath__uget_abPathUtil(this), jm_adjust_1__hS__xString(AbPath__uget_abPathUtil(this), jm_getPathFromPath_1__hS__xString(this, l_aPath)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -141,7 +141,7 @@ AbPath__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_name))) && (jexc == 0)) )); then
+        if (( (jt(jnot(jm_isEmpty_1__hS__xString(l_stringValidationUtil, l_name))) && (jexc == 0)) )); then
             (( AbPath__uset_nameP(this, l_name) ))
         elif (( (jexc != 0) )); then
             (( 0 )); return
@@ -165,7 +165,7 @@ functions -M AbPath__new_2 2 2
 AbPath__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( AbPath__uset_schema(this, AbPath__uget_EMPTY_STRING(this)) ))
-    (( jm_setPath_1__hS(this, jgetf_SEPARATOR(AbPath__uget_abPathData(this))) ))
+    (( jm_setPath_1__hS__xString(this, jgetf_SEPARATOR(AbPath__uget_abPathData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -206,7 +206,7 @@ AbPath__m_getPathFromPath_1__pS() {
     fi
     (( l_tempPath = l_aPath ))
     if (( (jt(jnot(jm_hasSchema_0(this))) && (jexc == 0)) )); then
-        (( l_tempPath = jm_adjustStart_1__hS(AbPath__uget_abPathUtil(this), l_tempPath) ))
+        (( l_tempPath = jm_adjustStart_1__hS__xString(AbPath__uget_abPathUtil(this), l_tempPath) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -264,22 +264,22 @@ AbPath__m_toString_0() {
         (( 0 )); return
     fi
     if (( (jt(jm_hasSchema_0(this)) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, AbPath__uget_schema(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, AbPath__uget_schema(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, AbPath__sget_NETWORK_SEP()) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, AbPath__sget_NETWORK_SEP()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, AbPath__uget_nameP(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, AbPath__uget_nameP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -299,23 +299,23 @@ AbPath__m_toFileSystemString_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, AbPath__uget_schema(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, AbPath__uget_schema(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_COLON(AbPath__uget_commonSeps(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COLON(AbPath__uget_commonSeps(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_PATH_START(l_filePathData)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_PATH_START(l_filePathData)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, FilePathUtil__s_adjust_1__hS(jm_getPath_0(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, FilePathUtil__s_adjust_1__hS__xString(jm_getPath_0(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, AbPath__uget_nameP(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, AbPath__uget_nameP(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -323,7 +323,7 @@ AbPath__m_toFileSystemString_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jr_concat(FilePathUtil__s_adjust_1__hS(jm_getPath_0(this)), AbPath__uget_nameP(this)) )); return
+        (( jr_concat(FilePathUtil__s_adjust_1__hS__xString(jm_getPath_0(this)), AbPath__uget_nameP(this)) )); return
     fi
     (( 0 )); return
 }

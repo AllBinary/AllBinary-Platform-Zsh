@@ -334,7 +334,7 @@ LogConfigTypeFactory__init_0() {
         (( 0 )); return
     fi
     (( LogConfigTypeFactory__initFields(this) ))
-    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_d84d2c660908e734)), this, jgetf_CONSTRUCTOR(CommonStrings__s_getInstance_0())) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_str(jr_lit(jls_d84d2c660908e734)), this, jgetf_CONSTRUCTOR(CommonStrings__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

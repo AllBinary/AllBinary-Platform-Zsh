@@ -160,11 +160,11 @@ InstallerInfo__m_write_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_cryptedUserName = jm_getBytes_0(jm_encrypt_1__hS(WeakCrypt__new_1(1), jm_getUserName_0(this))) ))
+        (( l_cryptedUserName = jm_getBytes_0(jm_encrypt_1__hS__xString(WeakCrypt__new_1(1), jm_getUserName_0(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_cryptedPassword = jm_getBytes_0(jm_encrypt_1__hS(WeakCrypt__new_1(2), jm_getPassword_0(this))) ))
+        (( l_cryptedPassword = jm_getBytes_0(jm_encrypt_1__hS__xString(WeakCrypt__new_1(2), jm_getPassword_0(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -182,8 +182,8 @@ InstallerInfo__m_write_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(InstallerInfo__uget_logUtil(this), jr_str(jr_lit(jls_8c016918c402658d)), this, jr_str(jr_lit(jls_80d0afcb851477df))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(InstallerInfo__uget_logUtil(this), jr_str(jr_lit(jls_8c016918c402658d)), this, jr_str(jr_lit(jls_80d0afcb851477df))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -222,27 +222,27 @@ InstallerInfo__m_read_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_decryptedUserName = jr_newString1(DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData))) ))
+            (( l_decryptedUserName = jr_newString1(DatabaseEncoder__s_decode_1__hS__xString(jm_readUTF_0(l_iData))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_decryptedPassword = jr_newString1(DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData))) ))
+            (( l_decryptedPassword = jr_newString1(DatabaseEncoder__s_decode_1__hS__xString(jm_readUTF_0(l_iData))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setUserName_1__hS(this, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_decryptedUserName)) ))
+            (( jm_setUserName_1__hS__xString(this, jm_decrypt_1__hS__xString(WeakCrypt__new_1(1), l_decryptedUserName)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setPassword_1__hS(this, jm_decrypt_1__hS(WeakCrypt__new_1(2), l_decryptedPassword)) ))
+            (( jm_setPassword_1__hS__xString(this, jm_decrypt_1__hS__xString(WeakCrypt__new_1(2), l_decryptedPassword)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         else
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(InstallerInfo__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9a5737b524e62429)), jm_toString_0(l_FILEABPATH)), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_putF_3__hSOS__xString_Any_String(InstallerInfo__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9a5737b524e62429)), jm_toString_0(l_FILEABPATH)), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -255,8 +255,8 @@ InstallerInfo__m_read_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(InstallerInfo__uget_logUtil(this), jr_str(jr_lit(jls_8c016918c402658d)), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(InstallerInfo__uget_logUtil(this), jr_str(jr_lit(jls_8c016918c402658d)), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -304,8 +304,8 @@ InstallerInfo__m_updateIfNeeded_0() {
             (( 0 )); return
         fi
         if (( jt(jb((jt(jb((InstallerInfo__sget_userName() == 0))) || jt(jb((InstallerInfo__sget_password() == 0)))))) )); then
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(InstallerInfo__uget_logUtil(this), jr_str(jr_lit(jls_8c016918c402658d)), this, jr_str(jr_lit(jls_7baea45d7bb81817))) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_putF_3__hSOS__xString_Any_String(InstallerInfo__uget_logUtil(this), jr_str(jr_lit(jls_8c016918c402658d)), this, jr_str(jr_lit(jls_7baea45d7bb81817))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi

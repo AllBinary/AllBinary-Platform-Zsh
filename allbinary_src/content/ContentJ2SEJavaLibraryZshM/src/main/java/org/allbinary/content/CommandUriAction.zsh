@@ -105,7 +105,7 @@ CommandUriAction__m_process_1__pO__xCommand() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(CommandUriAction__uget_logUtil(this), jgetf_EXCEPTION(CommandUriAction__uget_commonStrings(this)), this, jgetf_PROCESS(CommandUriAction__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(CommandUriAction__uget_logUtil(this), jgetf_EXCEPTION(CommandUriAction__uget_commonStrings(this)), this, jgetf_PROCESS(CommandUriAction__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -120,7 +120,7 @@ CommandUriAction__m_getIntent_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0 l_url=0
     (( l_command = p_command ))
-    (( l_url = jm_get_1__hO__xCommand(CommandUriAction__uget_hashtable(this), l_command) ))
+    (( l_url = jm_get_1__hO__xAny(CommandUriAction__uget_hashtable(this), l_command) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

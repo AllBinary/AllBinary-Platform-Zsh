@@ -88,7 +88,7 @@ ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor() {
 functions -M ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor 2 2
 ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_unusedOriginalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_imageIndex=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX}
-    local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_basicColor=0 l_newBufferedImage=0 l_r=0 l_g=0 l_b=0 l_width=0 l_height=0 l_colorModel=0 l_dataElements=0 l_ax=0 l_rx=0 l_gx=0 l_bx=0 l_index=0 jfirst_N72350=0 l_index2=0 jfirst_N72358=0
+    local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_basicColor=0 l_newBufferedImage=0 l_r=0 l_g=0 l_b=0 l_width=0 l_height=0 l_colorModel=0 l_dataElements=0 l_ax=0 l_rx=0 l_gx=0 l_bx=0 l_index=0 jfirst_N72413=0 l_index2=0 jfirst_N72421=0
     (( l_unusedOriginalImage = p_unusedOriginalImage ))
     (( l_image = p_image ))
     (( l_imageIndex = p_imageIndex ))
@@ -124,22 +124,22 @@ ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor() {
     (( l_gx = 0 ))
     (( l_bx = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N72350 = 1 ))
+    (( jfirst_N72413 = 1 ))
     while true; do
-        if (( (!jfirst_N72350) )); then
+        if (( (!jfirst_N72413) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72350 = 0 ))
+        (( jfirst_N72413 = 0 ))
         if (( (!jt(jb((l_index < l_width)))) )); then
             break
         fi
         (( l_index2 = 0 ))
-        (( jfirst_N72358 = 1 ))
+        (( jfirst_N72421 = 1 ))
         while true; do
-            if (( (!jfirst_N72358) )); then
+            if (( (!jfirst_N72421) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
-            (( jfirst_N72358 = 0 ))
+            (( jfirst_N72421 = 0 ))
             if (( (!jt(jb((l_index2 < l_height)))) )); then
                 break
             fi
@@ -151,19 +151,19 @@ ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_ax = jm_getAlpha_1__hO__xAny(l_colorModel, l_dataElements) ))
+            (( l_ax = jm_getAlpha_1__hO__xObject(l_colorModel, l_dataElements) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_rx = jm_getRed_1__hO__xAny(l_colorModel, l_dataElements) ))
+            (( l_rx = jm_getRed_1__hO__xObject(l_colorModel, l_dataElements) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_gx = jm_getGreen_1__hO__xAny(l_colorModel, l_dataElements) ))
+            (( l_gx = jm_getGreen_1__hO__xObject(l_colorModel, l_dataElements) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_bx = jm_getBlue_1__hO__xAny(l_colorModel, l_dataElements) ))
+            (( l_bx = jm_getBlue_1__hO__xObject(l_colorModel, l_dataElements) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -186,7 +186,7 @@ ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor() {
 functions -M ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor 5 5
 ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_unusedOriginalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_imageIndex=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX}
-    local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_basicColor=0 l_newBufferedImage=0 l_MAX=0 l_r=0 l_g=0 l_b=0 l_width=0 l_height=0 l_colorModel=0 l_dataElements=0 l_ax=0 l_rx=0 l_gx=0 l_bx=0 l_index=0 jfirst_N73644=0 l_index2=0 jfirst_N73652=0
+    local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_basicColor=0 l_newBufferedImage=0 l_MAX=0 l_r=0 l_g=0 l_b=0 l_width=0 l_height=0 l_colorModel=0 l_dataElements=0 l_ax=0 l_rx=0 l_gx=0 l_bx=0 l_index=0 jfirst_N73944=0 l_index2=0 jfirst_N73952=0
     (( l_unusedOriginalImage = p_unusedOriginalImage ))
     (( l_image = p_image ))
     (( l_imageIndex = p_imageIndex ))
@@ -223,22 +223,22 @@ ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor() {
     (( l_gx = 0 ))
     (( l_bx = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N73644 = 1 ))
+    (( jfirst_N73944 = 1 ))
     while true; do
-        if (( (!jfirst_N73644) )); then
+        if (( (!jfirst_N73944) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73644 = 0 ))
+        (( jfirst_N73944 = 0 ))
         if (( (!jt(jb((l_index < l_width)))) )); then
             break
         fi
         (( l_index2 = 0 ))
-        (( jfirst_N73652 = 1 ))
+        (( jfirst_N73952 = 1 ))
         while true; do
-            if (( (!jfirst_N73652) )); then
+            if (( (!jfirst_N73952) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
-            (( jfirst_N73652 = 0 ))
+            (( jfirst_N73952 = 0 ))
             if (( (!jt(jb((l_index2 < l_height)))) )); then
                 break
             fi
@@ -250,25 +250,25 @@ ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_ax = jm_getAlpha_1__hO__xAny(l_colorModel, l_dataElements) ))
+            (( l_ax = jm_getAlpha_1__hO__xObject(l_colorModel, l_dataElements) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_rx = jm_getRed_1__hO__xAny(l_colorModel, l_dataElements) ))
+            (( l_rx = jm_getRed_1__hO__xObject(l_colorModel, l_dataElements) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_gx = jm_getGreen_1__hO__xAny(l_colorModel, l_dataElements) ))
+            (( l_gx = jm_getGreen_1__hO__xObject(l_colorModel, l_dataElements) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_bx = jm_getBlue_1__hO__xAny(l_colorModel, l_dataElements) ))
+            (( l_bx = jm_getBlue_1__hO__xObject(l_colorModel, l_dataElements) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_rx = jr_d2i(jd2f(jd((jf(l_rx) * jf(l_r))))) ))
-            (( l_gx = jr_d2i(jd2f(jd((jf(l_gx) * jf(l_g))))) ))
-            (( l_bx = jr_d2i(jd2f(jd((jf(l_bx) * jf(l_b))))) ))
+            (( l_rx = jr_d2i(jd2f(jd((jf(jd2f(jl2d(l_rx))) * jf(l_r))))) ))
+            (( l_gx = jr_d2i(jd2f(jd((jf(jd2f(jl2d(l_gx))) * jf(l_g))))) ))
+            (( l_bx = jr_d2i(jd2f(jd((jf(jd2f(jl2d(l_bx))) * jf(l_b))))) ))
             (( jm_setRGB_3__hIII(l_newBufferedImage, l_index, l_index2, (((((((jishl(l_ax, 24)) | (jishl(l_rx, 16)))) | (jishl(l_gx, 8)))) | (l_bx)))) ))
             if (( (jexc != 0) )); then
                 break
@@ -286,7 +286,7 @@ ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor() {
 functions -M ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor 5 5
 ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_unusedOriginalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_imageIndex=${4/#$jMIN/$jMINX} p_alphaInt=${5/#$jMIN/$jMINX}
-    local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_alphaInt=0 l_alpha=0 l_newBufferedImage=0 l_width=0 l_height=0 l_raster=0 l_index=0 jfirst_N74641=0 l_index2=0 jfirst_N74649=0
+    local -i l_unusedOriginalImage=0 l_image=0 l_imageIndex=0 l_alphaInt=0 l_alpha=0 l_newBufferedImage=0 l_width=0 l_height=0 l_raster=0 l_index=0 jfirst_N75128=0 l_index2=0 jfirst_N75136=0
     (( l_unusedOriginalImage = p_unusedOriginalImage ))
     (( l_image = p_image ))
     (( l_imageIndex = p_imageIndex ))
@@ -309,26 +309,26 @@ ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74641 = 1 ))
+    (( jfirst_N75128 = 1 ))
     while true; do
-        if (( (!jfirst_N74641) )); then
+        if (( (!jfirst_N75128) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74641 = 0 ))
+        (( jfirst_N75128 = 0 ))
         if (( (!jt(jb((l_index < l_width)))) )); then
             break
         fi
         (( l_index2 = 0 ))
-        (( jfirst_N74649 = 1 ))
+        (( jfirst_N75136 = 1 ))
         while true; do
-            if (( (!jfirst_N74649) )); then
+            if (( (!jfirst_N75136) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
-            (( jfirst_N74649 = 0 ))
+            (( jfirst_N75136 = 0 ))
             if (( (!jt(jb((l_index2 < l_height)))) )); then
                 break
             fi
-            (( jm_getPixel_3__hIIA__xint_int_0(l_raster, l_index, l_index2, ImageModifierUtil__uget_colorArray(this)) ))
+            (( jm_getPixel_3__hIIA__xint_int_intA(l_raster, l_index, l_index2, ImageModifierUtil__uget_colorArray(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -336,7 +336,7 @@ ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setPixel_3__hIIA__xint_int_0(l_raster, l_index, l_index2, ImageModifierUtil__uget_colorArray(this)) ))
+            (( jm_setPixel_3__hIIA__xint_int_intA(l_raster, l_index, l_index2, ImageModifierUtil__uget_colorArray(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -353,7 +353,7 @@ ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int() {
 functions -M ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int 5 5
 ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImageArray=${2/#$jMIN/$jMINX}
-    local -i l_originalImageArray=0 l_newImageArray=0 l_size=0 l_originalImage=0 l_index=0 jfirst_N75224=0 l_image=0 l_e=0 l_commonStrings=0
+    local -i l_originalImageArray=0 l_newImageArray=0 l_size=0 l_originalImage=0 l_index=0 jfirst_N75801=0 l_image=0 l_e=0 l_commonStrings=0
     (( l_originalImageArray = p_originalImageArray ))
     while true; do
         (( l_newImageArray = jr_newArray(jr_alen(l_originalImageArray)) ))
@@ -366,12 +366,12 @@ ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
         fi
         (( l_originalImage = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N75224 = 1 ))
+        (( jfirst_N75801 = 1 ))
         while true; do
-            if (( (!jfirst_N75224) )); then
+            if (( (!jfirst_N75801) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N75224 = 0 ))
+            (( jfirst_N75801 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -379,7 +379,7 @@ ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_image = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
+            (( l_image = jm_createImageWH_2__hII__xint_int(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -405,7 +405,7 @@ ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_69ec0a32d9bc4412)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_69ec0a32d9bc4412)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

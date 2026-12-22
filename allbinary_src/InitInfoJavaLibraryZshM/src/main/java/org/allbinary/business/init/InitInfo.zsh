@@ -108,8 +108,8 @@ InitInfo__m_set_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( PreLogUtil__s_put_3__hSSS(jr_str(jr_lit(jls_01e542fdac3c6bc6)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_str(jr_lit(jls_01e542fdac3c6bc6)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -117,8 +117,8 @@ InitInfo__m_set_0() {
             break
         fi
         if (( (jt(jnot(jm_is_0(l_initInfoEntity))) && (jexc == 0)) )); then
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( PreLogUtil__s_put_3__hSSS(jr_str(jr_lit(jls_0c7af7078d2e2782)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067))) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_str(jr_lit(jls_0c7af7078d2e2782)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -132,8 +132,8 @@ InitInfo__m_set_0() {
         elif (( (jexc != 0) )); then
             break
         else
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( PreLogUtil__s_put_3__hSSS(jr_str(jr_lit(jls_59d9346e5db0e70c)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067))) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_str(jr_lit(jls_59d9346e5db0e70c)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -151,8 +151,8 @@ InitInfo__m_set_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -188,8 +188,8 @@ InitInfo__m_set_1__pO__xHashMap() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -223,8 +223,8 @@ InitInfo__m_get_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_dd973e016f0a8067)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -263,8 +263,8 @@ InitInfo__m_updateIfNeeded_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_bb423ea020dd4bd5)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_bb423ea020dd4bd5)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -281,24 +281,24 @@ InitInfo__m_updateIfNeeded_0() {
 functions -M InitInfo__m_updateIfNeeded_0 1 1
 InitInfo__m_isTesting_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N73572=0 l_e=0
+    local -i jret_N73877=0 l_e=0
     while true; do
         (( jm_updateIfNeeded_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N73572 = jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), InitInfo__uget_testing(this)) ))
+        (( jret_N73877 = jm_getFromString_1__hS__xString(BooleanUtil__s_getInstance_0(), InitInfo__uget_testing(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N73572 )); return
+        (( jret_N73877 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_bb423ea020dd4bd5)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jr_str(jr_lit(jls_81dda427909d1792)), jr_str(jr_lit(jls_1e89ab9d09916f47)), jr_str(jr_lit(jls_bb423ea020dd4bd5)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -395,7 +395,7 @@ InitInfo__m_isTestingValid_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_testing=${2/#$jMIN/$jMINX}
     local -i l_testing=0
     (( l_testing = p_testing ))
-    (( jm_isStringBoolean_1__hS(BooleanUtil__s_getInstance_0(), l_testing) )); return
+    (( jm_isStringBoolean_1__hS__xString(BooleanUtil__s_getInstance_0(), l_testing) )); return
     (( 0 )); return
 }
 functions -M InitInfo__m_isTestingValid_1__pS 2 2

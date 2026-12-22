@@ -58,22 +58,22 @@ QuoteRequestHelperFactory__new_0() {
 functions -M QuoteRequestHelperFactory__new_0 0 0
 QuoteRequestHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX} p_pageContext=${3/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_pageContext=0 jret_N69482=0 l_e=0
+    local -i l_hashMap=0 l_pageContext=0 jret_N69484=0 l_e=0
     (( l_hashMap = p_hashMap ))
     (( l_pageContext = p_pageContext ))
     while true; do
-        (( jret_N69482 = QuoteRequestHelper__new_2(l_hashMap, l_pageContext) ))
+        (( jret_N69484 = QuoteRequestHelper__new_2(l_hashMap, l_pageContext) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N69482 )); return
+        (( jret_N69484 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(QuoteRequestHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(QuoteRequestHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(QuoteRequestHelperFactory__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(QuoteRequestHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(QuoteRequestHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(QuoteRequestHelperFactory__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

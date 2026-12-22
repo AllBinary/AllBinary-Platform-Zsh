@@ -36,7 +36,7 @@ CategoryRequestHelper__clinit() {
     fi
     (( CategoryRequestHelper__sinit = 1 ))
     (( ModifyTable__clinit() ))
-    (( CategoryRequestHelper__sv_categoryRequest = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a6ccbd9f07424f42))), jgetf_REQUEST(CategoryData__s_getInstance_0())), jr_str(jr_lit(jls_60f0933a262c16b7)))) ))
+    (( CategoryRequestHelper__sv_categoryRequest = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_a6ccbd9f07424f42))), jgetf_REQUEST(CategoryData__s_getInstance_0())), jr_str(jr_lit(jls_60f0933a262c16b7)))) ))
     (( 0 )); return
 }
 functions -M CategoryRequestHelper__clinit 0 0
@@ -75,8 +75,8 @@ CategoryRequestHelper__init_2() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c64bfa1a9c39d2ad)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c64bfa1a9c39d2ad)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -146,24 +146,24 @@ CategoryRequestHelper__m_getXmlData_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(CategoryRequestHelper__uget_logUtil(this), l_xmlRequest, this, jr_str(jr_lit(jls_30267f62f600045c))) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_putF_3__hSOS__xString_Any_String(CategoryRequestHelper__uget_logUtil(this), l_xmlRequest, this, jr_str(jr_lit(jls_30267f62f600045c))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( l_document = DomDocumentHelper__s_create_1__hS(l_xmlRequest) ))
+            (( l_document = DomDocumentHelper__s_create_1__hS__xString(l_xmlRequest) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_requestNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_REQUEST(l_categoryData), jm_getChildNodes_0(l_document)) ))
+            (( l_requestNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_REQUEST(l_categoryData), jm_getChildNodes_0(l_document)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(CategoryRequestHelper__uget_logUtil(this), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document), this, jr_str(jr_lit(jls_30267f62f600045c))) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_putF_3__hSOS__xString_Any_String(CategoryRequestHelper__uget_logUtil(this), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document), this, jr_str(jr_lit(jls_30267f62f600045c))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -174,11 +174,11 @@ CategoryRequestHelper__m_getXmlData_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_parentCategoryNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_PARENT(l_categoryData), jm_getChildNodes_0(l_requestNode)) ))
+            (( l_parentCategoryNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_PARENT(l_categoryData), jm_getChildNodes_0(l_requestNode)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_categoryNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(l_categoryData), jm_getChildNodes_0(l_parentCategoryNode)) ))
+            (( l_categoryNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_NAME(l_categoryData), jm_getChildNodes_0(l_parentCategoryNode)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -186,29 +186,29 @@ CategoryRequestHelper__m_getXmlData_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( CategoryRequestHelper__uset_categoryInterface(this, jm_get_1__hO(CategoryRequestHelper__uget_categoryLoaderInterface(this), CategoryRequestHelper__uget_categoryInterface(this))) ))
+            (( CategoryRequestHelper__uset_categoryInterface(this, jm_get_1__hO__xCategoryInterface(CategoryRequestHelper__uget_categoryLoaderInterface(this), CategoryRequestHelper__uget_categoryInterface(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( jm_log_0(CategoryRequestHelper__uget_categoryInterface(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_0ebcdcb4e3bb6ec9)), this, jr_str(jr_lit(jls_30267f62f600045c))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_0ebcdcb4e3bb6ec9)), this, jr_str(jr_lit(jls_30267f62f600045c))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( l_childCategoryNode = DomSearchHelper__s_getNodeNoThrow_2__hSU__xString_0(jgetf_NAME(l_categoryData), jm_getChildNodes_0(l_requestNode)) ))
+            (( l_childCategoryNode = DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList(jgetf_NAME(l_categoryData), jm_getChildNodes_0(l_requestNode)) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_childCategoryNode != 0))) )); then
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                    (( jm_putF_3__hSOS__xString_0_String(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_6ea760e8a89f3595)), this, jr_str(jr_lit(jls_30267f62f600045c))) ))
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                    (( jm_putF_3__hSOS__xString_Any_String(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_6ea760e8a89f3595)), this, jr_str(jr_lit(jls_30267f62f600045c))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -219,12 +219,12 @@ CategoryRequestHelper__m_getXmlData_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                     (( jm_log_0(CategoryRequestHelper__uget_childCategoryInterface(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_putF_3__hSOS__xString_0_String(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_6e4b634f29f5dee8)), this, jr_str(jr_lit(jls_30267f62f600045c))) ))
+                    (( jm_putF_3__hSOS__xString_Any_String(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_6e4b634f29f5dee8)), this, jr_str(jr_lit(jls_30267f62f600045c))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -240,8 +240,8 @@ CategoryRequestHelper__m_getXmlData_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_30267f62f600045c)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_30267f62f600045c)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -259,7 +259,7 @@ CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode() {
     local -i this=${1/#$jMIN/$jMINX} p_requestNode=${2/#$jMIN/$jMINX}
     local -i l_requestNode=0 l_storeNameNode=0 l_storeName=0 l_storeFrontInterface=0 l_storeCategoryFactory=0
     (( l_requestNode = p_requestNode ))
-    (( l_storeNameNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_getChildNodes_0(l_requestNode)) ))
+    (( l_storeNameNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_getChildNodes_0(l_requestNode)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -269,7 +269,7 @@ CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode() {
             (( 0 )); return
         fi
         if (( jt(jb((l_storeName != 0))) )); then
-            (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(l_storeName) ))
+            (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS__xString(l_storeName) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -287,7 +287,7 @@ CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( CategoryRequestHelper__uset_categoryLoaderInterface(this, CategoryLoaderFactory__s_getInstance_1__hO__xStoreCategoryFactory(l_storeCategoryFactory)) ))
+            (( CategoryRequestHelper__uset_categoryLoaderInterface(this, CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface(l_storeCategoryFactory)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -306,20 +306,20 @@ CategoryRequestHelper__m_insert_0() {
     local -i l_success=0 l_e=0 l_error=0
     while true; do
         (( l_success = jr_str(jr_lit(jls_c3e9e4ce89b5491f)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_61aff219db959903)), this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_61aff219db959903)), this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_insert_2__hOO(CategoryRequestHelper__uget_categoryLoaderInterface(this), CategoryRequestHelper__uget_categoryInterface(this), CategoryRequestHelper__uget_childCategoryInterface(this)) ))
+        (( jm_insert_2__hOO__xCategoryInterface_CategoryInterface(CategoryRequestHelper__uget_categoryLoaderInterface(this), CategoryRequestHelper__uget_categoryInterface(this), CategoryRequestHelper__uget_childCategoryInterface(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(CategoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(CategoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -333,8 +333,8 @@ CategoryRequestHelper__m_insert_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_4315c5b156e1c9a4)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_90f51d2511b08461)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_90f51d2511b08461)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -357,20 +357,20 @@ CategoryRequestHelper__m_delete_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_045e8ecd8b48bc84)), this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_045e8ecd8b48bc84)), this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_delete_2__hOO(CategoryRequestHelper__uget_categoryLoaderInterface(this), CategoryRequestHelper__uget_categoryInterface(this), CategoryRequestHelper__uget_childCategoryInterface(this)) ))
+        (( jm_delete_2__hOO__xCategoryInterface_CategoryInterface(CategoryRequestHelper__uget_categoryLoaderInterface(this), CategoryRequestHelper__uget_categoryInterface(this), CategoryRequestHelper__uget_childCategoryInterface(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(CategoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(CategoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -388,8 +388,8 @@ CategoryRequestHelper__m_delete_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_put_4__hSOSU__xString_0_String_0(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2)), l_e) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_put_4__hSOSO__xString_Any_String_Any(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2)), l_e) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -403,8 +403,8 @@ CategoryRequestHelper__m_delete_0() {
             (( l_e2 = jexc ))
             (( jexc = 0 ))
             (( l_error = jr_str(jr_lit(jls_14815f6394341782)) ))
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_put_4__hSOSU__xString_0_String_0(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2)), l_e2) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_put_4__hSOSO__xString_Any_String_Any(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2)), l_e2) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -435,8 +435,8 @@ CategoryRequestHelper__m_viewCategory_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(CategoryRequestHelper__uget_logUtil(this), l_xmlString, this, jr_str(jr_lit(jls_a56b6a27edef854c))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(CategoryRequestHelper__uget_logUtil(this), l_xmlString, this, jr_str(jr_lit(jls_a56b6a27edef854c))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -450,8 +450,8 @@ CategoryRequestHelper__m_viewCategory_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_8b2ce3ab188c49c5)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_a56b6a27edef854c)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_a56b6a27edef854c)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -474,8 +474,8 @@ CategoryRequestHelper__m_viewCategories_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(CategoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_3751ea8a2d6fad16))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(CategoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_3751ea8a2d6fad16))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -489,8 +489,8 @@ CategoryRequestHelper__m_viewCategories_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_76d7b9c0dc81af87)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3751ea8a2d6fad16)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3751ea8a2d6fad16)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -510,8 +510,8 @@ CategoryRequestHelper__m_update_0() {
     local -i l_success=0 l_e=0 l_error=0
     while true; do
         (( l_success = jr_str(jr_lit(jls_15253e762e53ccc9)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(CategoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_8d46c0eba03b9e90))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(CategoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_8d46c0eba03b9e90))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -525,8 +525,8 @@ CategoryRequestHelper__m_update_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_18109940dce3e1d8)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

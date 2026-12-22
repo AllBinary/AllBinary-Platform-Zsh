@@ -74,7 +74,7 @@ TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographi
 functions -M TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int 5 5
 TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_geographicMapCellTypeArray=${3/#$jMIN/$jMINX}
-    local -i l_geographicMapInterfaceArray=0 l_geographicMapCellTypeArray=0 l_size=0 l_basicTopViewGeographicMapCellTypeFactory=0 l_index=0 jfirst_N70396=0
+    local -i l_geographicMapInterfaceArray=0 l_geographicMapCellTypeArray=0 l_size=0 l_basicTopViewGeographicMapCellTypeFactory=0 l_index=0 jfirst_N70404=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
     (( l_geographicMapCellTypeArray = p_geographicMapCellTypeArray ))
     (( l_size = jr_alen(l_geographicMapInterfaceArray) ))
@@ -83,12 +83,12 @@ TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_Geographi
     fi
     (( l_basicTopViewGeographicMapCellTypeFactory = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N70396 = 1 ))
+    (( jfirst_N70404 = 1 ))
     while true; do
-        if (( (!jfirst_N70396) )); then
+        if (( (!jfirst_N70404) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70396 = 0 ))
+        (( jfirst_N70404 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -96,7 +96,7 @@ TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_Geographi
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index))) && (jexc == 0)) )); then
+        if (( (jt(jm_isType_1__hO__xGeographicMapCellType(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index))) && (jexc == 0)) )); then
             (( 1 )); return
         elif (( (jexc != 0) )); then
             break

@@ -70,7 +70,7 @@ VelocityWidget__init_4() {
     (( VelocityWidget__uset_powerOfTenVelocity(this, l_powerOfTenVelocity) ))
     (( VelocityWidget__uset_maxVelocity(this, l_powerOfTenVelocity) ))
     (( VelocityWidget__uset_velocity(this, 0) ))
-    (( VelocityWidget__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(l_powerOfTenVelocity)) ))
+    (( VelocityWidget__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI__xint(l_powerOfTenVelocity)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -98,7 +98,7 @@ VelocityWidget__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( VelocityWidget__uset_updateMaxWidth(this, ji((jm_getSize_0(l_font) * (ji((ji((5 + jm_getTotalDigits_1__hI(MathUtil__s_getInstance_0(), VelocityWidget__uget_powerOfTenVelocity(this)))) + 1)))))) ))
+    (( VelocityWidget__uset_updateMaxWidth(this, ji((jm_getSize_0(l_font) * (ji((ji((5 + jm_getTotalDigits_1__hI__xint(MathUtil__s_getInstance_0(), VelocityWidget__uget_powerOfTenVelocity(this)))) + 1)))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,7 +127,7 @@ VelocityWidget__m_add_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( jm_set_1__hI(this, ji((VelocityWidget__uget_velocity(this) + l_value))) ))
+    (( jm_set_1__hI__xint(this, ji((VelocityWidget__uget_velocity(this) + l_value))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -144,7 +144,7 @@ VelocityWidget__m_set_1__pI() {
         (( VelocityWidget__uset_velocity(this, 0) ))
     fi
     if (( jt(jb((l_lastVelocity != VelocityWidget__uget_velocity(this)))) )); then
-        (( VelocityWidget__uset_string(this, jm_getCharArray_1__hI(VelocityWidget__uget_primitiveLongUtil(this), ji((VelocityWidget__uget_velocity(this) * 18)))) ))
+        (( VelocityWidget__uset_string(this, jm_getCharArray_1__hI__xint(VelocityWidget__uget_primitiveLongUtil(this), ji((VelocityWidget__uget_velocity(this) * 18)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -170,7 +170,7 @@ VelocityWidget__m_reduce_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( jm_set_1__hI(this, ji((VelocityWidget__uget_velocity(this) - l_value))) ))
+    (( jm_set_1__hI__xint(this, ji((VelocityWidget__uget_velocity(this) - l_value))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -181,7 +181,7 @@ VelocityWidget__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( BasicHud__m_paintDXY_9__hOAIIAIIII__xGraphics_0_int_int_0_int_int_int_int(this, l_graphics, VelocityWidget__uget_string(this), 0, VelocityWidget__uget_totalDigits(this), VelocityWidget__uget_KILOMETERS_PER_HOUR_STR(this), 0, VelocityWidget__uget_totalChars(this), VelocityWidget__uget_offset2(this), VelocityWidget__uget_offset(this)) ))
+    (( BasicHud__m_paintDXY_9__hOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int(this, l_graphics, VelocityWidget__uget_string(this), 0, VelocityWidget__uget_totalDigits(this), VelocityWidget__uget_KILOMETERS_PER_HOUR_STR(this), 0, VelocityWidget__uget_totalChars(this), VelocityWidget__uget_offset2(this), VelocityWidget__uget_offset(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

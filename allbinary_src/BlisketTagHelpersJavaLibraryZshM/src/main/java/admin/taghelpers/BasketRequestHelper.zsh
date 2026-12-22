@@ -64,7 +64,7 @@ BasketRequestHelper__init_2() {
         (( 0 )); return
     fi
     if (( jt(jb((l_storeName != 0))) )); then
-        (( BasketRequestHelper__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(l_storeName)) ))
+        (( BasketRequestHelper__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS__xString(l_storeName)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -119,39 +119,39 @@ BasketRequestHelper__m_addItemToBasket_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jb((jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), BasketRequestHelper__uget_id(this)) == 0))) && (jexc == 0)) )); then
-                (( 0 )); return
+            if (( (jt(jb((jm_getItem_1__hS__xString(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), BasketRequestHelper__uget_id(this)) == 0))) && (jexc == 0)) )); then
+                (( Boolean__sget_FALSE() )); return
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( jm_addItem_2__hSS(l_basket, BasketRequestHelper__uget_id(this), BasketRequestHelper__uget_num(this)) ))
+            (( jm_addItem_2__hSS__xString_String(l_basket, BasketRequestHelper__uget_id(this), BasketRequestHelper__uget_num(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(BasketRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_703f397f4a4aeb82)), this, jr_str(jr_lit(jls_3e9d19e0c8159517))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(BasketRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_703f397f4a4aeb82)), this, jr_str(jr_lit(jls_3e9d19e0c8159517))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( 1 )); return
+        (( Boolean__sget_TRUE() )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(BasketRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3e9d19e0c8159517)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(BasketRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3e9d19e0c8159517)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -168,34 +168,34 @@ BasketRequestHelper__m_removeItemFromBasket_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_removeItem_1__hS(l_basket, BasketRequestHelper__uget_id(this)) ))
+            (( jm_removeItem_1__hS__xString(l_basket, BasketRequestHelper__uget_id(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(BasketRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_5a8bf818d375a274)), this, jr_str(jr_lit(jls_748e145d968db9be))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(BasketRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_5a8bf818d375a274)), this, jr_str(jr_lit(jls_748e145d968db9be))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( 1 )); return
+        (( Boolean__sget_TRUE() )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(BasketRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_748e145d968db9be)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(BasketRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_748e145d968db9be)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -212,34 +212,34 @@ BasketRequestHelper__m_adjustBasket_0() {
             break
         fi
         if (( jt(jb((jt(jb((BasketRequestHelper__uget_id(this) != 0))) && jt(jb((BasketRequestHelper__uget_num(this) != 0)))))) )); then
-            (( jm_adjustItem_2__hSS(l_basket, BasketRequestHelper__uget_id(this), BasketRequestHelper__uget_num(this)) ))
+            (( jm_adjustItem_2__hSS__xString_String(l_basket, BasketRequestHelper__uget_id(this), BasketRequestHelper__uget_num(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(BasketRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_d000be39ab420bf7)), this, jr_str(jr_lit(jls_afdc2ea485c0db38))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(BasketRequestHelper__uget_logUtil(this), jr_str(jr_lit(jls_d000be39ab420bf7)), this, jr_str(jr_lit(jls_afdc2ea485c0db38))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( 1 )); return
+        (( Boolean__sget_TRUE() )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(BasketRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_afdc2ea485c0db38)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(BasketRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_afdc2ea485c0db38)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

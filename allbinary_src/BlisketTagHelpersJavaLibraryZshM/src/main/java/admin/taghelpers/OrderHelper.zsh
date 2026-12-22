@@ -55,8 +55,8 @@ OrderHelper__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_storeName))) && (jexc == 0)) )); then
-        (( OrderHelper__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(l_storeName)) ))
+    if (( (jt(jnot(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_storeName))) && (jexc == 0)) )); then
+        (( OrderHelper__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS__xString(l_storeName)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -86,7 +86,7 @@ OrderHelper__m_setPaymentGateway_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_paymentGatewayBoolean=0 l_orderInterface=0 l_requestPaymentGateway=0 l_paymentGatewayEntityInterface=0 l_paymentTypeVector=0 l_paymentType=0 l_paymentGatewayInterface=0 l_paymentGateway=0 l_stringBuffer=0 l_e=0 l_ex=0
     while true; do
-        (( l_paymentGatewayBoolean = 0 ))
+        (( l_paymentGatewayBoolean = Boolean__sget_FALSE() ))
         (( l_orderInterface = jm_getOrder_0(OrderHelper__uget_weblisketSession(this)) ))
         if (( (jexc != 0) )); then
             break
@@ -95,16 +95,16 @@ OrderHelper__m_setPaymentGateway_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestPaymentGateway))) && (jexc == 0)) )); then
-            (( jm_setPaymentMethod_1__hS(OrderHelper__uget_weblisketSession(this), l_requestPaymentGateway) ))
+        if (( (jt(jnot(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_requestPaymentGateway))) && (jexc == 0)) )); then
+            (( jm_setPaymentMethod_1__hS__xString(OrderHelper__uget_weblisketSession(this), l_requestPaymentGateway) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setPaymentMethod_1__hS(l_orderInterface, l_requestPaymentGateway) ))
+            (( jm_setPaymentMethod_1__hS__xString(l_orderInterface, l_requestPaymentGateway) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_paymentGatewayBoolean = 1 ))
+            (( l_paymentGatewayBoolean = Boolean__sget_TRUE() ))
         elif (( (jexc != 0) )); then
             break
         fi
@@ -112,12 +112,12 @@ OrderHelper__m_setPaymentGateway_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_paymentTypeVector = jm_findPaymentTypeVectorByStore_1__hS(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this))) ))
+        (( l_paymentTypeVector = jm_findPaymentTypeVectorByStore_1__hS__xString(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jm_size_0(l_paymentTypeVector) == 1))) && (jexc == 0)) )); then
-            (( l_paymentType = jm_get_1__hI(l_paymentTypeVector, 0) ))
+            (( l_paymentType = jm_get_1__hI__xint(l_paymentTypeVector, 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -129,40 +129,40 @@ OrderHelper__m_setPaymentGateway_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setPaymentMethod_1__hS(OrderHelper__uget_weblisketSession(this), l_paymentGateway) ))
+            (( jm_setPaymentMethod_1__hS__xString(OrderHelper__uget_weblisketSession(this), l_paymentGateway) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setPaymentMethod_1__hS(l_orderInterface, l_paymentGateway) ))
+            (( jm_setPaymentMethod_1__hS__xString(l_orderInterface, l_paymentGateway) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_paymentGatewayBoolean = 1 ))
+            (( l_paymentGatewayBoolean = Boolean__sget_TRUE() ))
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7d8d523532f7b261))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_7d8d523532f7b261))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getId_0(l_orderInterface)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getId_0(l_orderInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getPaymentMethod_0(l_orderInterface)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getPaymentMethod_0(l_orderInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(OrderHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_1162964b5af04770))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(OrderHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_1162964b5af04770))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -175,12 +175,12 @@ OrderHelper__m_setPaymentGateway_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_55339748be9b00b2))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_55339748be9b00b2))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -190,15 +190,15 @@ OrderHelper__m_setPaymentGateway_0() {
                     break
                 fi
                 if (( jt(jb((l_orderInterface != 0))) )); then
-                    (( jm_append_1__hS(l_stringBuffer, jm_getId_0(l_orderInterface)) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jm_getId_0(l_orderInterface)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jm_getPaymentMethod_0(l_orderInterface)) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jm_getPaymentMethod_0(l_orderInterface)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -208,7 +208,7 @@ OrderHelper__m_setPaymentGateway_0() {
             if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
                 (( l_ex = jexc ))
                 (( jexc = 0 ))
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_bb5186b1612b0031))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_bb5186b1612b0031))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -216,14 +216,14 @@ OrderHelper__m_setPaymentGateway_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_1162964b5af04770)), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_1162964b5af04770)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -239,7 +239,7 @@ OrderHelper__m_process_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setStoreName_1__hS(l_order, jm_getName_0(OrderHelper__uget_storeFrontInterface(this))) ))
+        (( jm_setStoreName_1__hS__xString(l_order, jm_getName_0(OrderHelper__uget_storeFrontInterface(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -247,8 +247,8 @@ OrderHelper__m_process_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(OrderHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7da287844902d9c7)), l_result), this, jr_str(jr_lit(jls_eb572238c722ce50))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(OrderHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7da287844902d9c7)), l_result), this, jr_str(jr_lit(jls_eb572238c722ce50))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -265,12 +265,12 @@ OrderHelper__m_process_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b6fa569a77eb57c3))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_b6fa569a77eb57c3))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         while true; do
-            (( jm_append_1__hS(l_stringBuffer, jm_getId_0(jm_getOrder_0(OrderHelper__uget_weblisketSession(this)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getId_0(jm_getOrder_0(OrderHelper__uget_weblisketSession(this)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -279,7 +279,7 @@ OrderHelper__m_process_0() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_ex = jexc ))
             (( jexc = 0 ))
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_001c621318d11919))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_001c621318d11919))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -291,8 +291,8 @@ OrderHelper__m_process_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderHelper__uget_commonStrings(this)), this, jgetf_PROCESS(OrderHelper__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderHelper__uget_commonStrings(this)), this, jgetf_PROCESS(OrderHelper__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

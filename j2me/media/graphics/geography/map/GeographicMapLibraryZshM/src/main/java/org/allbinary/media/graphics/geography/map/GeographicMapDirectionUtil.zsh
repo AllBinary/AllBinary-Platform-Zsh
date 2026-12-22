@@ -228,15 +228,15 @@ GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO_
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition)), jr_str(jr_lit(jls_b94c0891000282f6))), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition))) ))
+    (( l_string = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xCellPosition(l_fromGeographicMapCellPosition)), jr_str(jr_lit(jls_b94c0891000282f6))), CellPosition__s_toStringCellPosition_1__hO__xCellPosition(l_toGeographicMapCellPosition))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+    (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_8dfdd94fc8cfef0e))), l_string)))) ))
+    (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, jr_str(jr_lit(jls_8dfdd94fc8cfef0e))), l_string)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -297,19 +297,19 @@ GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2_
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, GeographicMapDirectionUtil__uget_ERROR(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, GeographicMapDirectionUtil__uget_ERROR(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xCellPosition(l_fromGeographicMapCellPosition)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, GeographicMapDirectionUtil__uget_EQUAL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, GeographicMapDirectionUtil__uget_EQUAL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xCellPosition(l_toGeographicMapCellPosition)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

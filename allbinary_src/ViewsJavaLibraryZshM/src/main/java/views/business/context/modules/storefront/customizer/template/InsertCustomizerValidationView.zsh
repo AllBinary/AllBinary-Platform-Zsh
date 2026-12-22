@@ -44,8 +44,8 @@ InsertCustomizerValidationView__init_1() {
         (( 0 )); return
     fi
     (( InsertCustomizerValidationView__initFields(this) ))
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(InsertCustomizerValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(InsertCustomizerValidationView__uget_commonStrings(this))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(InsertCustomizerValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(InsertCustomizerValidationView__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -77,19 +77,19 @@ InsertCustomizerValidationView__new_1() {
 functions -M InsertCustomizerValidationView__new_1 1 1
 InsertCustomizerValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_isValid=0 l_objectConfig=0 l_componentVector=0 l_size=0 l_stringBuffer=0 l_index=0 jfirst_N74795=0 l_transformInfo=0 l_transformInfoName=0 l_componentInterface=0 l_templateViewObjectConfig=0 l_storeName=0 l_endIndex=0 l_storePrepend=0 l_viewNamePostfix=0 l_newViewNameStringBuffer=0 l_commonSeps=0 l_transformInfosData=0 l_newViewName=0 l_updatedTransformInfoHashMap=0 l_e=0
+    local -i l_isValid=0 l_objectConfig=0 l_componentVector=0 l_size=0 l_stringBuffer=0 l_index=0 jfirst_N74982=0 l_transformInfo=0 l_transformInfoName=0 l_componentInterface=0 l_templateViewObjectConfig=0 l_storeName=0 l_endIndex=0 l_storePrepend=0 l_viewNamePostfix=0 l_newViewNameStringBuffer=0 l_commonSeps=0 l_transformInfosData=0 l_newViewName=0 l_updatedTransformInfoHashMap=0 l_e=0
     while true; do
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(InsertCustomizerValidationView__uget_logUtil(this), jr_str(jr_lit(jls_62414c80922aa012)), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(InsertCustomizerValidationView__uget_logUtil(this), jr_str(jr_lit(jls_62414c80922aa012)), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( l_isValid = 1 ))
-        if (( (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), InsertCustomizerValidationView__uget_viewName(this))) && (jexc == 0)) )); then
-            (( l_isValid = 0 ))
+        (( l_isValid = Boolean__sget_TRUE() ))
+        if (( (jt(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), InsertCustomizerValidationView__uget_viewName(this))) && (jexc == 0)) )); then
+            (( l_isValid = Boolean__sget_FALSE() ))
         elif (( (jexc != 0) )); then
             break
         else
@@ -105,24 +105,24 @@ InsertCustomizerValidationView__m_isValid_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( l_stringBuffer = StringMaker__new_0() ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1e5066343c34136f))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1e5066343c34136f))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_componentVector)) ))
+                (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(l_componentVector)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_caee6a7ebfa83858))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_caee6a7ebfa83858))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(InsertCustomizerValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(InsertCustomizerValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -130,16 +130,16 @@ InsertCustomizerValidationView__m_isValid_0() {
                 break
             fi
             (( l_index = 0 ))
-            (( jfirst_N74795 = 1 ))
+            (( jfirst_N74982 = 1 ))
             while true; do
-                if (( (!jfirst_N74795) )); then
+                if (( (!jfirst_N74982) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N74795 = 0 ))
+                (( jfirst_N74982 = 0 ))
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
-                (( l_transformInfo = jm_get_1__hI(l_componentVector, l_index) ))
+                (( l_transformInfo = jm_get_1__hI__xint(l_componentVector, l_index) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -147,15 +147,15 @@ InsertCustomizerValidationView__m_isValid_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                    (( jm_putF_3__hSOS__xString_0_String(InsertCustomizerValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c37df41ac327f4cc)), l_transformInfoName), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this))) ))
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                    (( jm_putF_3__hSOS__xString_Any_String(InsertCustomizerValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c37df41ac327f4cc)), l_transformInfoName), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 elif (( (jexc != 0) )); then
                     break
                 fi
-                (( l_componentInterface = jm_getInstance_3__hUSO__x0_String_0(TransformFactory__s_getInstance_0(), InsertCustomizerValidationView__uget_abeClientInformation(this), l_transformInfoName, jm_getTransformInfoInterface_0(this)) ))
+                (( l_componentInterface = jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), InsertCustomizerValidationView__uget_abeClientInformation(this), l_transformInfoName, jm_getTransformInfoInterface_0(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -183,7 +183,7 @@ InsertCustomizerValidationView__m_isValid_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_newViewNameStringBuffer, l_storePrepend) ))
+                (( jm_append_1__hS__xString(l_newViewNameStringBuffer, l_storePrepend) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -196,42 +196,42 @@ InsertCustomizerValidationView__m_isValid_0() {
                     break
                 fi
                 if (( (jt(jb((jm_indexOf_1__hS(l_transformInfoName, jgetf_SMALL_PREVIEW(l_transformInfosData)) >= 0))) && (jexc == 0)) )); then
-                    (( jm_append_1__hS(l_newViewNameStringBuffer, jgetf_SPACE(l_commonSeps)) ))
+                    (( jm_append_1__hS__xString(l_newViewNameStringBuffer, jgetf_SPACE(l_commonSeps)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_newViewNameStringBuffer, jgetf_SMALL_PREVIEW(l_transformInfosData)) ))
+                    (( jm_append_1__hS__xString(l_newViewNameStringBuffer, jgetf_SMALL_PREVIEW(l_transformInfosData)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 elif (( (jexc != 0) )); then
                     break
                 elif (( (jt(jb((jm_indexOf_1__hS(l_transformInfoName, jgetf_PREVIEW(l_transformInfosData)) >= 0))) && (jexc == 0)) )); then
-                    (( jm_append_1__hS(l_newViewNameStringBuffer, jgetf_SPACE(l_commonSeps)) ))
+                    (( jm_append_1__hS__xString(l_newViewNameStringBuffer, jgetf_SPACE(l_commonSeps)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_newViewNameStringBuffer, jgetf_PREVIEW(l_transformInfosData)) ))
+                    (( jm_append_1__hS__xString(l_newViewNameStringBuffer, jgetf_PREVIEW(l_transformInfosData)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 elif (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_newViewNameStringBuffer, jgetf_SPACE(l_commonSeps)) ))
+                (( jm_append_1__hS__xString(l_newViewNameStringBuffer, jgetf_SPACE(l_commonSeps)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_newViewNameStringBuffer, l_viewNamePostfix) ))
+                (( jm_append_1__hS__xString(l_newViewNameStringBuffer, l_viewNamePostfix) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 if (( (jt(jb((jm_indexOf_1__hS(l_transformInfoName, GeneratorTransformInfoData__sget_NAME()) >= 0))) && (jexc == 0)) )); then
-                    (( jm_append_1__hS(l_newViewNameStringBuffer, jgetf_SPACE(l_commonSeps)) ))
+                    (( jm_append_1__hS__xString(l_newViewNameStringBuffer, jgetf_SPACE(l_commonSeps)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_newViewNameStringBuffer, GeneratorTransformInfoData__sget_NAME()) ))
+                    (( jm_append_1__hS__xString(l_newViewNameStringBuffer, GeneratorTransformInfoData__sget_NAME()) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -242,67 +242,67 @@ InsertCustomizerValidationView__m_isValid_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                     (( l_stringBuffer = StringMaker__new_0() ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_fb30cbaed7ccb207))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_fb30cbaed7ccb207))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, l_transformInfoName) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, l_transformInfoName) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a68ceb98e9ae973e))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_a68ceb98e9ae973e))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, l_newViewName) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, l_newViewName) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_putF_3__hSOS__xString_0_String(InsertCustomizerValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this))) ))
+                    (( jm_putF_3__hSOS__xString_Any_String(InsertCustomizerValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 elif (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_set_1__hS(l_templateViewObjectConfig, l_newViewName) ))
+                (( jm_set_1__hS__xString(l_templateViewObjectConfig, l_newViewName) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                     (( l_stringBuffer = StringMaker__new_0() ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_fb30cbaed7ccb207))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_fb30cbaed7ccb207))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, l_transformInfoName) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, l_transformInfoName) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0c2ef681a2422f75))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0c2ef681a2422f75))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_templateViewObjectConfig)) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_templateViewObjectConfig)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_putF_3__hSOS__xString_0_String(InsertCustomizerValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this))) ))
+                    (( jm_putF_3__hSOS__xString_Any_String(InsertCustomizerValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 elif (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setObjectConfigInterface_1__hO__xInsertTemplateCustomizerTransformInfoObjectConfig(jm_getTransformInfoInterface_0(l_componentInterface), l_templateViewObjectConfig) ))
+                (( jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfigInterface(jm_getTransformInfoInterface_0(l_componentInterface), l_templateViewObjectConfig) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -325,15 +325,15 @@ InsertCustomizerValidationView__m_isValid_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(InsertCustomizerValidationView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(InsertCustomizerValidationView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -343,28 +343,28 @@ InsertCustomizerValidationView__m_isValid_0() {
 functions -M InsertCustomizerValidationView__m_isValid_0 1 1
 InsertCustomizerValidationView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 jret_N77280=0 l_e=0
+    local -i l_stringBuffer=0 jret_N77947=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_457ef58c1dd6b194))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_457ef58c1dd6b194))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N77280 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N77947 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N77280 )); return
+        (( jret_N77947 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(InsertCustomizerValidationView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(InsertCustomizerValidationView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -395,7 +395,7 @@ InsertCustomizerValidationView__m_toValidationInfoNode_1__pO__xDocument() {
 functions -M InsertCustomizerValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 InsertCustomizerValidationView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_view_1__hO(ValidationOnlyTempUtil__s_getInstance_0(), this) )); return
+    (( jm_view_1__hO__xValidationComponentInterface(ValidationOnlyTempUtil__s_getInstance_0(), this) )); return
     (( 0 )); return
 }
 functions -M InsertCustomizerValidationView__m_view_0 1 1

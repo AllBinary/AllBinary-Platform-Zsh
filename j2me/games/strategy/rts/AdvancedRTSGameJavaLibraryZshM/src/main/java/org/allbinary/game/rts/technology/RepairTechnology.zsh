@@ -129,7 +129,7 @@ RepairTechnology__m_upgrade_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRepair_1__hI(l_unitTechnologySingletonFactory, ji((jm_getRepair_0(l_unitTechnologySingletonFactory) + (ji((jm_getLevel_0(this) * 10)))))) ))
+    (( jm_setRepair_1__hI__xint(l_unitTechnologySingletonFactory, ji((jm_getRepair_0(l_unitTechnologySingletonFactory) + (ji((jm_getLevel_0(this) * 10)))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

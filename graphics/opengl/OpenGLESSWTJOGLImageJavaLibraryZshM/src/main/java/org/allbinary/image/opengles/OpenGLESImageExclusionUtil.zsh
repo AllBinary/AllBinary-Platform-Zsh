@@ -82,7 +82,7 @@ OpenGLESImageExclusionUtil__new_0() {
 functions -M OpenGLESImageExclusionUtil__new_0 0 0
 OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
-    local -i l_image=0 l_imageName=0 l_isNormalScaling=0 l_size=0 l_name=0 l_index=0 jfirst_N70803=0
+    local -i l_image=0 l_imageName=0 l_isNormalScaling=0 l_size=0 l_name=0 l_index=0 jfirst_N70853=0
     (( l_image = p_image ))
     (( l_imageName = jm_getName_0(l_image) ))
     if (( (jexc != 0) )); then
@@ -101,16 +101,16 @@ OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage() {
         fi
         (( l_name = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N70803 = 1 ))
+        (( jfirst_N70853 = 1 ))
         while true; do
-            if (( (!jfirst_N70803) )); then
+            if (( (!jfirst_N70853) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70803 = 0 ))
+            (( jfirst_N70853 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_name = jm_get_1__hI(OpenGLESImageExclusionUtil__uget_list(this), l_index) ))
+            (( l_name = jm_get_1__hI__xint(OpenGLESImageExclusionUtil__uget_list(this), l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi

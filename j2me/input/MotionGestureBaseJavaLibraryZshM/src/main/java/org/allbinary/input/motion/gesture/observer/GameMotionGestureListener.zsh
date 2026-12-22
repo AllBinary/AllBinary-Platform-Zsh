@@ -56,7 +56,7 @@ GameMotionGestureListener__init_1() {
         (( 0 )); return
     fi
     (( GameMotionGestureListener__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(GameMotionGestureListener__uget_logUtil(this), jgetf_START(GameMotionGestureListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameMotionGestureListener__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GameMotionGestureListener__uget_logUtil(this), jgetf_START(GameMotionGestureListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameMotionGestureListener__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,7 +80,7 @@ GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(GameMotionGestureListener__uget_commonStrings(this)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_NOT_IMPLEMENTED(GameMotionGestureListener__uget_commonStrings(this)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -179,7 +179,7 @@ GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEv
     local -i this=${1/#$jMIN/$jMINX} p_ev=${2/#$jMIN/$jMINX}
     local -i l_ev=0
     (( l_ev = p_ev ))
-    (( jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev)) ))
+    (( jm_add_1__hO__xAny(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -191,11 +191,11 @@ GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent() {
     local -i l_ev=0 l_e=0 l_stringBuffer=0
     (( l_ev = p_ev ))
     while true; do
-        (( jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev)) ))
+        (( jm_add_1__hO__xAny(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_onMotionGestureCompleted_1__hO(GameMotionGestureListener__uget_signed(this), GameMotionGestureListener__uget_touchGestureCollection(this)) ))
+        (( jm_onMotionGestureCompleted_1__hO__xBasicArrayList(GameMotionGestureListener__uget_signed(this), GameMotionGestureListener__uget_touchGestureCollection(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -212,15 +212,15 @@ GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_EXCEPTION_LABEL(GameMotionGestureListener__uget_commonStrings(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EXCEPTION_LABEL(GameMotionGestureListener__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_07f0f8afd997460f)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_07f0f8afd997460f)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -262,11 +262,11 @@ GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent() {
         elif (( (jexc != 0) )); then
             break
         else
-            (( jm_add_1__hO__xMotionGestureInput(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput) ))
+            (( jm_add_1__hO__xAny(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_onMotionGestureCompleted_1__hO(GameMotionGestureListener__uget_signed(this), GameMotionGestureListener__uget_motionGestureCollection(this)) ))
+            (( jm_onMotionGestureCompleted_1__hO__xBasicArrayList(GameMotionGestureListener__uget_signed(this), GameMotionGestureListener__uget_motionGestureCollection(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -288,15 +288,15 @@ GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_EXCEPTION_LABEL(GameMotionGestureListener__uget_commonStrings(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EXCEPTION_LABEL(GameMotionGestureListener__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_954246a088ceb8b6)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(GameMotionGestureListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_954246a088ceb8b6)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

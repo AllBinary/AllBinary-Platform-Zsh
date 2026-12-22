@@ -72,7 +72,7 @@ PointsUtil__s_getInstance_0() {
 functions -M PointsUtil__s_getInstance_0 0 0
 PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_points=0 l_x=0 l_y=0 l_size=0 l_newPoints=0 l_index=0 jfirst_N66026=0 l_size2=0 l_index2=0 jfirst_N66152=0
+    local -i l_points=0 l_x=0 l_y=0 l_size=0 l_newPoints=0 l_index=0 jfirst_N66046=0 l_size2=0 l_index2=0 jfirst_N66196=0
     (( l_points = p_points ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -85,12 +85,12 @@ PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N66026 = 1 ))
+    (( jfirst_N66046 = 1 ))
     while true; do
-        if (( (!jfirst_N66026) )); then
+        if (( (!jfirst_N66046) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66026 = 0 ))
+        (( jfirst_N66046 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -103,12 +103,12 @@ PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int() {
             break
         fi
         (( l_index2 = 0 ))
-        (( jfirst_N66152 = 1 ))
+        (( jfirst_N66196 = 1 ))
         while true; do
-            if (( (!jfirst_N66152) )); then
+            if (( (!jfirst_N66196) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
-            (( jfirst_N66152 = 0 ))
+            (( jfirst_N66196 = 0 ))
             if (( (!jt(jb((l_index2 < l_size2)))) )); then
                 break
             fi
@@ -156,7 +156,7 @@ PointsUtil__m_adjust_2__pAI__xintAA_int() {
 functions -M PointsUtil__m_adjust_2__pAI__xintAA_int 3 3
 PointsUtil__m_adjust_3__pAII__xintAA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_points=0 l_x=0 l_y=0 l_newPoints=0 l_index2=0 jfirst_N67001=0
+    local -i l_points=0 l_x=0 l_y=0 l_newPoints=0 l_index2=0 jfirst_N67218=0
     (( l_points = p_points ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -165,12 +165,12 @@ PointsUtil__m_adjust_3__pAII__xintAA_int_int() {
         (( 0 )); return
     fi
     (( l_index2 = 0 ))
-    (( jfirst_N67001 = 1 ))
+    (( jfirst_N67218 = 1 ))
     while true; do
-        if (( (!jfirst_N67001) )); then
+        if (( (!jfirst_N67218) )); then
             (( l_index2 = ji((l_index2 + 1)) ))
         fi
-        (( jfirst_N67001 = 0 ))
+        (( jfirst_N67218 = 0 ))
         if (( ((!jt(jb((l_index2 < jr_alen(l_points))))) || (jexc != 0)) )); then
             break
         fi

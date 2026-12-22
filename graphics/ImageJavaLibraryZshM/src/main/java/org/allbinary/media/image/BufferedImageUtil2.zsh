@@ -63,7 +63,7 @@ BufferedImageUtil2__s_getInstance_0() {
 functions -M BufferedImageUtil2__s_getInstance_0 0 0
 BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_columns=0 l_max=0 l_rows=0 l_bufferedImage=0 l_g=0 l_columnIndex=0 l_rowIndex=0 l_index=0 jfirst_N68820=0
+    local -i l_bufferedImageArray=0 l_columns=0 l_max=0 l_rows=0 l_bufferedImage=0 l_g=0 l_columnIndex=0 l_rowIndex=0 l_index=0 jfirst_N68937=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_columns = jr_alen(l_bufferedImageArray) ))
     if (( (jexc != 0) )); then
@@ -88,7 +88,7 @@ BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_bufferedImage = jm_create_2__hUU(BufferedImageUtil2__uget_imageUtil(this), ji((jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, 0), 0) * l_columns)), ji((jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, 0), 0) * l_rows))) ))
+    (( l_bufferedImage = jm_create_2__hII__xint_int(BufferedImageUtil2__uget_imageUtil(this), ji((jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, 0), 0) * l_columns)), ji((jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, 0), 0) * l_rows))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -99,12 +99,12 @@ BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA() {
     (( l_columnIndex = 0 ))
     (( l_rowIndex = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N68820 = 1 ))
+    (( jfirst_N68937 = 1 ))
     while true; do
-        if (( (!jfirst_N68820) )); then
+        if (( (!jfirst_N68937) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68820 = 0 ))
+        (( jfirst_N68937 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageArray))))) || (jexc != 0)) )); then
             break
         fi
@@ -114,7 +114,7 @@ BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_drawImage_6__hOUUUUN(l_g, jr_aget(l_bufferedImageArray, l_index), ji((jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, l_index), 0) * l_columnIndex)), ji((jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, l_index), 0) * l_rowIndex)), jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), 0) ))
+        (( jm_drawImage_6__hOIIIIN__xBufferedImage_int_int_int_int_0(l_g, jr_aget(l_bufferedImageArray, l_index), ji((jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, l_index), 0) * l_columnIndex)), ji((jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, l_index), 0) * l_rowIndex)), jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), 0) ))
         if (( (jexc != 0) )); then
             break
         fi

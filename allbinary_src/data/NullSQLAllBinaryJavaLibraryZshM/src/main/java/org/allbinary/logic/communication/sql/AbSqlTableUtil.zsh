@@ -116,15 +116,15 @@ AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, AbSqlTableUtil__uget_TABLE_LABEL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, AbSqlTableUtil__uget_TABLE_LABEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_tableName) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_tableName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_856c6e0e9512b5b5))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_856c6e0e9512b5b5))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

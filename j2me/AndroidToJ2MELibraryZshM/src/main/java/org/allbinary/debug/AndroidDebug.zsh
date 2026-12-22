@@ -65,7 +65,7 @@ AndroidDebug__new_0() {
 functions -M AndroidDebug__new_0 0 0
 AndroidDebug__m_start_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setStartTime_1__hL(this, System__s_currentTimeMillis_0()) ))
+    (( jm_setStartTime_1__hL__xlong(this, System__s_currentTimeMillis_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,7 +73,7 @@ AndroidDebug__m_start_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRunning_1__hZ(this, 1) ))
+    (( jm_setRunning_1__hZ__xboolean(this, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,7 +87,7 @@ AndroidDebug__m_stop_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRunning_1__hZ(this, 0) ))
+    (( jm_setRunning_1__hZ__xboolean(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

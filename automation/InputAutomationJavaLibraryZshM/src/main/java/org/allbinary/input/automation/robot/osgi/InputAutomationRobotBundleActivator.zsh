@@ -77,7 +77,7 @@ InputAutomationRobotBundleActivator__m_registerAsService_1__pO__xBundleContext()
     local -i this=${1/#$jMIN/$jMINX} p_bundleContext=${2/#$jMIN/$jMINX}
     local -i l_bundleContext=0
     (( l_bundleContext = p_bundleContext ))
-    (( OSGIActivatorUtil__s_registerAsService_3__hOOS__xBundleContext_0_String(l_bundleContext, InputAutomationRobotBundleActivator__u_getServiceFactory_0(this), jm_getName_0(jr_str(jr_lit(jls_0ffed60da496064d)))) ))
+    (( OSGIActivatorUtil__s_registerAsService_3__hOOS__xBundleContext_Any_String(l_bundleContext, InputAutomationRobotBundleActivator__u_getServiceFactory_0(this), jm_getName_0(jr_str(jr_lit(jls_0ffed60da496064d)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
     local -i l_context=0 l_serviceReference=0 l_inputAutomationRobotChangeListener=0
     (( l_context = p_context ))
-    (( l_serviceReference = jm_getServiceReference_1__hS(l_context, jm_getName_0(jr_str(jr_lit(jls_9c1e1a6562b80b7c)))) ))
+    (( l_serviceReference = jm_getServiceReference_1__hS__xString(l_context, jm_getName_0(jr_str(jr_lit(jls_9c1e1a6562b80b7c)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -105,7 +105,7 @@ InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__
         fi
         (( l_inputAutomationRobotChangeListener )); return
     else
-        (( jm_putF_3__hSOS__xString_0_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ac14788457979a8a)), jm_getName_0(jr_str(jr_lit(jls_9c1e1a6562b80b7c)))), this, jr_str(jr_lit(jls_b5acd8e7069ecff9))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ac14788457979a8a)), jm_getName_0(jr_str(jr_lit(jls_9c1e1a6562b80b7c)))), this, jr_str(jr_lit(jls_b5acd8e7069ecff9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -116,10 +116,10 @@ InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__
 functions -M InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO__xBundleContext 2 2
 InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
-    local -i l_context=0 l_inputAutomationRobotChangeListener=0 l_index=0 jfirst_N69417=0 l_inputAutomationRobotChangeEvent=0 l_e=0
+    local -i l_context=0 l_inputAutomationRobotChangeListener=0 l_index=0 jfirst_N69531=0 l_inputAutomationRobotChangeEvent=0 l_e=0
     (( l_context = p_context ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_88f8a73fff5adfbd))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_88f8a73fff5adfbd))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -129,16 +129,16 @@ InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext() {
         fi
         if (( jt(jb((l_inputAutomationRobotChangeListener != 0))) )); then
             (( l_index = 0 ))
-            (( jfirst_N69417 = 1 ))
+            (( jfirst_N69531 = 1 ))
             while true; do
-                if (( (!jfirst_N69417) )); then
+                if (( (!jfirst_N69531) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N69417 = 0 ))
+                (( jfirst_N69531 = 0 ))
                 if (( ((!jt(jb((l_index < jr_alen(jm_getInputRobotInterface_0(this)))))) || (jexc != 0)) )); then
                     break
                 fi
-                (( l_inputAutomationRobotChangeEvent = InputAutomationRobotUtil__s_getChangeEvent_1__hU(jr_aget(jm_getInputRobotInterface_0(this), l_index)) ))
+                (( l_inputAutomationRobotChangeEvent = InputAutomationRobotUtil__s_getChangeEvent_1__hO__xInputRobotInterface(jr_aget(jm_getInputRobotInterface_0(this), l_index)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -156,7 +156,7 @@ InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_putF_3__hSOS__xString_0_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_50cd1bddc3a704b6))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_50cd1bddc3a704b6))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -169,10 +169,10 @@ InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext() {
 functions -M InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext 2 2
 InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
-    local -i l_context=0 l_inputAutomationRobotChangeListener=0 l_index=0 jfirst_N69869=0 l_inputAutomationRobotChangeEvent=0 l_e=0
+    local -i l_context=0 l_inputAutomationRobotChangeListener=0 l_index=0 jfirst_N70070=0 l_inputAutomationRobotChangeEvent=0 l_e=0
     (( l_context = p_context ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_451716f4e48eafaf))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_451716f4e48eafaf))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -182,16 +182,16 @@ InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext() {
         fi
         if (( jt(jb((l_inputAutomationRobotChangeListener != 0))) )); then
             (( l_index = 0 ))
-            (( jfirst_N69869 = 1 ))
+            (( jfirst_N70070 = 1 ))
             while true; do
-                if (( (!jfirst_N69869) )); then
+                if (( (!jfirst_N70070) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N69869 = 0 ))
+                (( jfirst_N70070 = 0 ))
                 if (( ((!jt(jb((l_index < jr_alen(jm_getInputRobotInterface_0(this)))))) || (jexc != 0)) )); then
                     break
                 fi
-                (( l_inputAutomationRobotChangeEvent = InputAutomationRobotUtil__s_getChangeEvent_1__hU(jr_aget(jm_getInputRobotInterface_0(this), l_index)) ))
+                (( l_inputAutomationRobotChangeEvent = InputAutomationRobotUtil__s_getChangeEvent_1__hO__xInputRobotInterface(jr_aget(jm_getInputRobotInterface_0(this), l_index)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -209,7 +209,7 @@ InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_putF_3__hSOS__xString_0_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_451716f4e48eafaf))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jr_str(jr_lit(jls_451716f4e48eafaf))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -224,7 +224,7 @@ InputAutomationRobotBundleActivator__m_start_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
     local -i l_context=0
     (( l_context = p_context ))
-    (( jm_putF_3__hSOS__xString_0_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -243,7 +243,7 @@ InputAutomationRobotBundleActivator__m_stop_1__pO__xBundleContext() {
     local -i this=${1/#$jMIN/$jMINX} p_context=${2/#$jMIN/$jMINX}
     local -i l_context=0
     (( l_context = p_context ))
-    (( jm_putF_3__hSOS__xString_0_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jr_str(jr_lit(jls_c08517d2de686fb9)), this, jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationRobotBundleActivator__uget_logUtil(this), jr_str(jr_lit(jls_c08517d2de686fb9)), this, jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

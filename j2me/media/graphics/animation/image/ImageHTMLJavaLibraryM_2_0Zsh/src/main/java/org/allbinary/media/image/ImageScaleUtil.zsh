@@ -131,7 +131,7 @@ ImageScaleUtil__m_createImageInternal_3__pODD__xImage_float_float() {
     (( l_originalImage = p_originalImage ))
     (( l_scaleX = p_scaleX ))
     (( l_scaleY = p_scaleY ))
-    (( l_image = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_scaleY))))))) ))
+    (( l_image = jm_createImageWH_2__hII__xint_int(ImageCreationUtil__s_getInstance_0(), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_scaleY))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

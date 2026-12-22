@@ -75,99 +75,99 @@ GameKeyMappingFactory__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_NONE(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_NONE(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_UP(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_UP(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_DOWN(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_DOWN(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_LEFT(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_LEFT(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_RIGHT(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_RIGHT(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_KEY_POUND(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_KEY_POUND(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_KEY_STAR(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_KEY_STAR(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_KEY_NUM0(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_KEY_NUM0(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_KEY_NUM1(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_KEY_NUM1(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_KEY_NUM2(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_KEY_NUM2(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_KEY_NUM3(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_KEY_NUM3(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_KEY_NUM4(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_KEY_NUM4(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_KEY_NUM5(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_KEY_NUM5(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_KEY_NUM6(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_KEY_NUM6(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_KEY_NUM7(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_KEY_NUM7(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_KEY_NUM8(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_KEY_NUM8(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_KEY_NUM9(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_KEY_NUM9(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_GAME_A(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_GAME_A(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_GAME_B(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_GAME_B(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_GAME_C(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_GAME_C(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_GAME_D(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_GAME_D(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_FIRE(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_FIRE(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_LEVEL_DOWN(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_LEVEL_DOWN(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setGameKey_1__hU(this, jgetf_LEVEL_UP(l_gameKeyFactory)) ))
+    (( jm_setGameKey_1__hO__xGameKey(this, jgetf_LEVEL_UP(l_gameKeyFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

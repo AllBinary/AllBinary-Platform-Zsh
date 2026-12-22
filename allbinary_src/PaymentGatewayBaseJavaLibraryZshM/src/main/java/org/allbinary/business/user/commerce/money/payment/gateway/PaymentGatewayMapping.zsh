@@ -58,13 +58,13 @@ PaymentGatewayMapping__new_1() {
 functions -M PaymentGatewayMapping__new_1 1 1
 PaymentGatewayMapping__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toHashMap_1__hZ(PaymentGatewayMapping__uget_paymentGatewayInterface(this), 0) )); return
+    (( jm_toHashMap_1__hZ__xboolean(PaymentGatewayMapping__uget_paymentGatewayInterface(this), 0) )); return
     (( 0 )); return
 }
 functions -M PaymentGatewayMapping__m_toHashMap_0 1 1
 PaymentGatewayMapping__m_toVector_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toVector_1__hZ(PaymentGatewayMapping__uget_paymentGatewayInterface(this), 0) )); return
+    (( jm_toVector_1__hZ__xboolean(PaymentGatewayMapping__uget_paymentGatewayInterface(this), 0) )); return
     (( 0 )); return
 }
 functions -M PaymentGatewayMapping__m_toVector_0 1 1

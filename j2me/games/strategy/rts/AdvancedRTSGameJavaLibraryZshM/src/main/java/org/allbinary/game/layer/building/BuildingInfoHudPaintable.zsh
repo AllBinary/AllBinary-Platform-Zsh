@@ -131,7 +131,7 @@ BuildingInfoHudPaintable__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(BuildingInfoHudPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(BuildingInfoHudPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -165,11 +165,11 @@ BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_totalLength = ji((jm_length_0(BuildingInfoHudPaintable__uget_HEALTH(this)) + jm_getTotalDigits_1__hI(MathUtil__s_getInstance_0(), BuildingInfoHudPaintable__uget_currentHealth(this)))) ))
+    (( l_totalLength = ji((jm_length_0(BuildingInfoHudPaintable__uget_HEALTH(this)) + jm_getTotalDigits_1__hI__xint(MathUtil__s_getInstance_0(), BuildingInfoHudPaintable__uget_currentHealth(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setX_1__hI(BuildingInfoHudPaintable__uget_maxHealthHud(this), ji((BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_totalLength)))) ))
+    (( jm_setX_1__hI__xint(BuildingInfoHudPaintable__uget_maxHealthHud(this), ji((BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_totalLength)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -246,19 +246,19 @@ BuildingInfoHudPaintable__m_updateSelectionInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_buildingLayer=0
     (( l_buildingLayer = BuildingInfoHudPaintable__uget_rtsLayer(this) ))
-    (( jm_setName_1__hS(this, jm_getName_0(l_buildingLayer)) ))
+    (( jm_setName_1__hS__xString(this, jm_getName_0(l_buildingLayer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAnimationInterface_1__hU(this, jm_getVerticleBuildAnimationInterface_0(l_buildingLayer)) ))
+    (( jm_setAnimationInterface_1__hO__xAnimation(this, jm_getVerticleBuildAnimationInterface_0(l_buildingLayer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_set_1__hI(BuildingInfoHudPaintable__uget_productivityHud(this), jm_getProductivity_0(l_buildingLayer)) ))
+    (( jm_set_1__hI__xint(BuildingInfoHudPaintable__uget_productivityHud(this), jm_getProductivity_0(l_buildingLayer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_set_1__hI(BuildingInfoHudPaintable__uget_efficiencyHud(this), jidiv(jm_getEfficiency_0(l_buildingLayer), 100)) ))
+    (( jm_set_1__hI__xint(BuildingInfoHudPaintable__uget_efficiencyHud(this), jidiv(jm_getEfficiency_0(l_buildingLayer), 100)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -266,12 +266,12 @@ BuildingInfoHudPaintable__m_updateSelectionInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_set_1__hI(BuildingInfoHudPaintable__uget_healthHud(this), BuildingInfoHudPaintable__uget_currentHealth(this)) ))
+    (( jm_set_1__hI__xint(BuildingInfoHudPaintable__uget_healthHud(this), BuildingInfoHudPaintable__uget_currentHealth(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( BuildingInfoHudPaintable__uset_myFontProcessor(this, BuildingInfoHudPaintable__uget_updateMyFontProcessor(this)) ))
-    (( jm_set_1__hI(BuildingInfoHudPaintable__uget_maxHealthHud(this), jm_getMaxHealth_0(jm_getHealthInterface_0(l_buildingLayer))) ))
+    (( jm_set_1__hI__xint(BuildingInfoHudPaintable__uget_maxHealthHud(this), jm_getMaxHealth_0(jm_getHealthInterface_0(l_buildingLayer))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -69,26 +69,26 @@ XYOscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer() {
     fi
     if (( jt(jb((XYOscillateVelocityMovement__uget_oscillate(this) < XYOscillateVelocityMovement__uget_oscillateMin(this)))) )); then
         (( XYOscillateVelocityMovement__uset_oscillatePositive(this, 1) ))
-        (( jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(jm_getVelocityProperties_0(this)), 3000) ))
+        (( jm_addint_1__hI__xint(jm_getVelocityYBasicDecimalP_0(jm_getVelocityProperties_0(this)), 3000) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((XYOscillateVelocityMovement__uget_oscillate(this) > XYOscillateVelocityMovement__uget_oscillateMax(this)))) )); then
         (( XYOscillateVelocityMovement__uset_oscillatePositive(this, 0) ))
-        (( jm_subtractint_1__hI(jm_getVelocityYBasicDecimalP_0(jm_getVelocityProperties_0(this)), 3000) ))
+        (( jm_subtractint_1__hI__xint(jm_getVelocityYBasicDecimalP_0(jm_getVelocityProperties_0(this)), 3000) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     if (( jt(XYOscillateVelocityMovement__uget_oscillatePositive(this)) )); then
         (( XYOscillateVelocityMovement__uset_oscillate(this, ji((XYOscillateVelocityMovement__uget_oscillate(this) + 1))) ))
-        (( jm_addint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 5000) ))
+        (( jm_addint_1__hI__xint(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 5000) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
         (( XYOscillateVelocityMovement__uset_oscillate(this, ji((XYOscillateVelocityMovement__uget_oscillate(this) - 1))) ))
-        (( jm_subtractint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 5000) ))
+        (( jm_subtractint_1__hI__xint(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 5000) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

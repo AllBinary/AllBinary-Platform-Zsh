@@ -112,8 +112,8 @@ ImageCopyUtil__m_createImage_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0
     (( l_originalImage = p_originalImage ))
-    if (( (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
-        (( jm_put_4__hSOSO__xString_0_String_Exception(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0()) ))
+    if (( (jt(jnot(jm_isFeature_1__hO__xFeature(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -121,7 +121,7 @@ ImageCopyUtil__m_createImage_1__pO__xImage() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_image = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
+    (( l_image = jm_createImageWH_2__hII__xint_int(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -148,8 +148,8 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
     (( l_originalImage = p_originalImage ))
     (( l_canvasScale = p_canvasScale ))
     (( l_resize = p_resize ))
-    if (( (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
-        (( jm_put_4__hSOSO__xString_0_String_Exception(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0()) ))
+    if (( (jt(jnot(jm_isFeature_1__hO__xFeature(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -173,7 +173,7 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
             (( l_newHeight = l_newWidth ))
         fi
     fi
-    (( l_image = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), l_newWidth, l_newHeight) ))
+    (( l_image = jm_createImageWH_2__hII__xint_int(ImageCopyUtil__uget_imageCreationUtil(this), l_newWidth, l_newHeight) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

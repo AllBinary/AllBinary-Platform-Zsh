@@ -123,17 +123,17 @@ SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_cellTypeId = jm_getCell_2__hII(SimpleGeographicMap__uget_tiledLayer(this), l_i_column, l_i_row) ))
+    (( l_cellTypeId = jm_getCell_2__hII__xint_int(SimpleGeographicMap__uget_tiledLayer(this), l_i_column, l_i_row) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_cellTypeId < 0))) )); then
-        (( l_cellTypeId = jm_getAnimatedTile_1__hI(SimpleGeographicMap__uget_tiledLayer(this), l_cellTypeId) ))
+        (( l_cellTypeId = jm_getAnimatedTile_1__hI__xint(SimpleGeographicMap__uget_tiledLayer(this), l_cellTypeId) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_get_1__hI(SimpleGeographicMap__uget_geographicMapCellTypeFactory(this), jr_aget(SimpleGeographicMap__uget_cellTypeIdToGeographicMapCellType(this), l_cellTypeId)) )); return
+    (( jm_get_1__hI__xint(SimpleGeographicMap__uget_geographicMapCellTypeFactory(this), jr_aget(SimpleGeographicMap__uget_cellTypeIdToGeographicMapCellType(this), l_cellTypeId)) )); return
     (( 0 )); return
 }
 functions -M SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition 2 2

@@ -32,8 +32,7 @@ AbPathUtilOld__sset_instance() {
 functions -M AbPathUtilOld__sset_instance 1 1
 typeset -gi AbPathUtilOld__sv_MIN=0
 AbPathUtilOld__sget_MIN() {
-    (( AbPathUtilOld__clinit() ))
-    (( AbPathUtilOld__sv_MIN )); return
+    (( 4 )); return
 }
 functions -M AbPathUtilOld__sget_MIN 0 0
 AbPathUtilOld__sset_MIN() {
@@ -102,7 +101,7 @@ AbPathUtilOld__m_getExtension_1__pO__xAbFilePath() {
     local -i this=${1/#$jMIN/$jMINX} p_abFilePath=${2/#$jMIN/$jMINX}
     local -i l_abFilePath=0
     (( l_abFilePath = p_abFilePath ))
-    (( jm_getExtension_1__hS(this, jm_toString_0(l_abFilePath)) )); return
+    (( jm_getExtension_1__hS__xString(this, jm_toString_0(l_abFilePath)) )); return
     (( 0 )); return
 }
 functions -M AbPathUtilOld__m_getExtension_1__pO__xAbFilePath 2 2
@@ -110,7 +109,7 @@ AbPathUtilOld__m_getExtension_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_abPath=${2/#$jMIN/$jMINX}
     local -i l_abPath=0
     (( l_abPath = p_abPath ))
-    (( jm_getExtension_1__hS(this, jm_toString_0(l_abPath)) )); return
+    (( jm_getExtension_1__hS__xString(this, jm_toString_0(l_abPath)) )); return
     (( 0 )); return
 }
 functions -M AbPathUtilOld__m_getExtension_1__pO__xAbPath 2 2
@@ -134,8 +133,8 @@ AbPathUtilOld__m_getExtension_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c4677b7a102d157c)), l_extension), this, jr_str(jr_lit(jls_b74a550046542f13))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c4677b7a102d157c)), l_extension), this, jr_str(jr_lit(jls_b74a550046542f13))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -150,7 +149,7 @@ AbPathUtilOld__m_getWithoutExtension_1__pO__xAbFilePath() {
     local -i this=${1/#$jMIN/$jMINX} p_abFilePath=${2/#$jMIN/$jMINX}
     local -i l_abFilePath=0
     (( l_abFilePath = p_abFilePath ))
-    (( jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath)) )); return
+    (( jm_getWithoutExtension_1__hS__xString(this, jm_toString_0(l_abFilePath)) )); return
     (( 0 )); return
 }
 functions -M AbPathUtilOld__m_getWithoutExtension_1__pO__xAbFilePath 2 2
@@ -158,7 +157,7 @@ AbPathUtilOld__m_getWithoutExtension_1__pO__xAbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_abPath=${2/#$jMIN/$jMINX}
     local -i l_abPath=0
     (( l_abPath = p_abPath ))
-    (( jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath)) )); return
+    (( jm_getWithoutExtension_1__hS__xString(this, jm_toString_0(l_abPath)) )); return
     (( 0 )); return
 }
 functions -M AbPathUtilOld__m_getWithoutExtension_1__pO__xAbPath 2 2
@@ -182,8 +181,8 @@ AbPathUtilOld__m_getWithoutExtension_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a1f7a3a00d41d933)), l_pathWithoutExtension), this, jr_str(jr_lit(jls_238cb5beaa336721))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a1f7a3a00d41d933)), l_pathWithoutExtension), this, jr_str(jr_lit(jls_238cb5beaa336721))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -198,8 +197,8 @@ AbPathUtilOld__m_isValid_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX}
     local -i l_path=0
     (( l_path = p_path ))
-    if (( (jt(jm_isValidStart_1__hS(this, l_path)) && (jexc == 0)) )); then
-        if (( (jt(jm_isValidEnd_1__hS(this, l_path)) && (jexc == 0)) )); then
+    if (( (jt(jm_isValidStart_1__hS__xString(this, l_path)) && (jexc == 0)) )); then
+        if (( (jt(jm_isValidEnd_1__hS__xString(this, l_path)) && (jexc == 0)) )); then
             (( 1 )); return
         elif (( (jexc != 0) )); then
             (( 0 )); return
@@ -229,7 +228,7 @@ AbPathUtilOld__m_isValidEnd_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX}
     local -i l_path=0
     (( l_path = p_path ))
-    if (( (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path)) && (jexc == 0)) )); then
+    if (( (jt(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_path)) && (jexc == 0)) )); then
         (( 0 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -248,7 +247,7 @@ AbPathUtilOld__m_adjustStart_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX}
     local -i l_path=0
     (( l_path = p_path ))
-    if (( (jt(jnot(jm_isValidStart_1__hS(this, l_path))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidStart_1__hS__xString(this, l_path))) && (jexc == 0)) )); then
         (( l_path = jr_concat(jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)), l_path) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -264,7 +263,7 @@ AbPathUtilOld__m_adjustEnd_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX}
     local -i l_path=0
     (( l_path = p_path ))
-    if (( (jt(jnot(jm_isValidEnd_1__hS(this, l_path))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidEnd_1__hS__xString(this, l_path))) && (jexc == 0)) )); then
         (( l_path = jr_concat(l_path, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -280,7 +279,7 @@ AbPathUtilOld__m_adjust_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX}
     local -i l_path=0
     (( l_path = p_path ))
-    if (( (jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path)) && (jexc == 0)) )); then
+    if (( (jt(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_path)) && (jexc == 0)) )); then
         (( jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -319,7 +318,7 @@ AbPathUtilOld__m_getNameFromPath_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_getNameFromPath_1__hS(this, l_categoryName) )); return
+        (( jm_getNameFromPath_1__hS__xString(this, l_categoryName) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
@@ -350,7 +349,7 @@ AbPathUtilOld__m_removeNameFromPath_1__pS() {
         (( AbPath__s_createAbPath_0() )); return
     fi
     if (( (jt(jb((jm_length_0(l_categoryPath) == ji((l_endIndex + 1))))) && (jexc == 0)) )); then
-        (( jm_removeNameFromPath_1__hS(this, jm_substring_2__hII(l_categoryPath, 0, ji((l_endIndex - 1)))) )); return
+        (( jm_removeNameFromPath_1__hS__xString(this, jm_substring_2__hII(l_categoryPath, 0, ji((l_endIndex - 1)))) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else

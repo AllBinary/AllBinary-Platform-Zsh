@@ -86,7 +86,7 @@ CustomMapGenerator__new_1() {
 functions -M CustomMapGenerator__new_1 1 1
 CustomMapGenerator__m_copyMapIntoCustomMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_mapArray=0 l_startIndex2=0 l_index=0 jfirst_N77459=0 l_index2=0 jfirst_N77467=0
+    local -i l_mapArray=0 l_startIndex2=0 l_index=0 jfirst_N77573=0 l_index2=0 jfirst_N77581=0
     (( l_mapArray = jm_getMapArray_0(jm_getRaceTrackData_0(CustomMapGenerator__uget_raceTrackGeographicMap(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -96,26 +96,26 @@ CustomMapGenerator__m_copyMapIntoCustomMap_0() {
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(l_mapArray) - 1)) ))
-    (( jfirst_N77459 = 1 ))
+    (( jfirst_N77573 = 1 ))
     while true; do
-        if (( (!jfirst_N77459) )); then
+        if (( (!jfirst_N77573) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N77459 = 0 ))
+        (( jfirst_N77573 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_index2 = l_startIndex2 ))
-        (( jfirst_N77467 = 1 ))
+        (( jfirst_N77581 = 1 ))
         while true; do
-            if (( (!jfirst_N77467) )); then
+            if (( (!jfirst_N77581) )); then
                 (( l_index2 = ji((l_index2 - 1)) ))
             fi
-            (( jfirst_N77467 = 0 ))
+            (( jfirst_N77581 = 0 ))
             if (( (!jt(jb((l_index2 >= 0)))) )); then
                 break
             fi
-            (( jr_aset(jr_aget(CustomMapGenerator__uget_customMapArray(this), l_index), l_index2, jm_getCustomType_3__hIII(this, l_index2, l_index, jr_aget(jr_aget(l_mapArray, l_index), l_index2))) ))
+            (( jr_aset(jr_aget(CustomMapGenerator__uget_customMapArray(this), l_index), l_index2, jm_getCustomType_3__hIII__xint_int_int(this, l_index2, l_index, jr_aget(jr_aget(l_mapArray, l_index), l_index2))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -144,7 +144,7 @@ CustomMapGenerator__m_getCustomType_3__pIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_cellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row) ))
+    (( l_cellPosition = jm_getAt_2__hII__xint_int(l_geographicMapCellPositionFactory, l_column, l_row) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

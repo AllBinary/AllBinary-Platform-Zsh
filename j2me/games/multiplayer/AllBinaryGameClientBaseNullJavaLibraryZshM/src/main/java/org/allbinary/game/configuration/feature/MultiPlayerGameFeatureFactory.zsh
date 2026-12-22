@@ -66,7 +66,7 @@ MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny() {
         (( 0 )); return
     fi
     (( l_canvas = l_anyType ))
-    (( jm_addCommand_1__hU(l_canvas, jgetf_QUIT_COMMAND(l_gameCommandsFactory)) ))
+    (( jm_addCommand_1__hO__xCommand(l_canvas, jgetf_QUIT_COMMAND(l_gameCommandsFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -70,7 +70,7 @@ UserConfigurationInterfaceFactory__s_getInstance_1__pO__xDocument() {
     local -i l_document=0 l_configurationNode=0
     (( UserConfigurationInterfaceFactory__clinit() ))
     (( l_document = p_document ))
-    (( l_configurationNode = DomSearchHelper__s_getNode_2__hSU__xString_0(UserConfigurationData__sget_NAME(), jm_getChildNodes_0(l_document)) ))
+    (( l_configurationNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(UserConfigurationData__sget_NAME(), jm_getChildNodes_0(l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,7 +91,7 @@ UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_document = DomDocumentHelper__s_create_1__hS(l_documentString) ))
+    (( l_document = DomDocumentHelper__s_create_1__hS__xString(l_documentString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

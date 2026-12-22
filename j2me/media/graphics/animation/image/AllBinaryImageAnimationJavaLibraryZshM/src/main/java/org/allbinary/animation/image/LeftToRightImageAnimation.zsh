@@ -48,7 +48,7 @@ LeftToRightImageAnimation__init_3() {
     (( LeftToRightImageAnimation__initFields(this) ))
     (( LeftToRightImageAnimation__uset_currentWidth(this, 0) ))
     if (( (jt(jb((jr_aget(jm_getSequence_0(this), 0) == ((-1))))) && (jexc == 0)) )); then
-        (( jm_setFrame_1__hI(this, ji((jm_getSize_0(this) - 1))) ))
+        (( jm_setFrame_1__hI__xint(this, ji((jm_getSize_0(this) - 1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -118,7 +118,7 @@ LeftToRightImageAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( ImageSegmentAnimation__m_setFrame_1__hI(this, l_index) ))
+    (( ImageSegmentAnimation__m_setFrame_1__hI__xint(this, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -144,7 +144,7 @@ LeftToRightImageAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_drawRegion_9__hUIIIIIIII__x0_int_int_int_int_int_int_int_int(l_graphics, jm_getImage_0(this), jm_getStartX_0(this), jm_getStartY_0(this), LeftToRightImageAnimation__uget_currentWidth(this), jm_getDrawHeight_0(this), Sprite__sget_TRANS_NONE(), l_x, l_y, LeftToRightImageAnimation__uget_anchor(this)) ))
+    (( jm_drawRegion_9__hOIIIIIIII__xImage_int_int_int_int_int_int_int_int(l_graphics, jm_getImage_0(this), jm_getStartX_0(this), jm_getStartY_0(this), LeftToRightImageAnimation__uget_currentWidth(this), jm_getDrawHeight_0(this), Sprite__sget_TRANS_NONE(), l_x, l_y, LeftToRightImageAnimation__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

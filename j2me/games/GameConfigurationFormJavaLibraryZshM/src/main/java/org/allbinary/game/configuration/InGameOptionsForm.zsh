@@ -84,7 +84,7 @@ InGameOptionsForm__init_4() {
         (( 0 )); return
     fi
     (( InGameOptionsForm__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(InGameOptionsForm__uget_logUtil(this), jgetf_START(InGameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InGameOptionsForm__uget_logUtil(this), jgetf_START(InGameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,11 +92,11 @@ InGameOptionsForm__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addChoiceGroup_3__hOUI__x0_0_int(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE()) ))
+    (( jm_addChoiceGroup_3__hOOI__xCommandForm_ABHashtable_int(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addChoiceGroup_3__hOUI__x0_0_int(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE()) ))
+    (( jm_addChoiceGroup_3__hOOI__xCommandForm_ABHashtable_int(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,11 +127,11 @@ InGameOptionsForm__m_initCommands_1__pO__xCommandListener() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0())) ))
+    (( jm_addCommand_1__hO__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hO(this, InGameOptionsForm__sget_DEFAULT()) ))
+    (( jm_addCommand_1__hO__xCommand(this, InGameOptionsForm__sget_DEFAULT()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

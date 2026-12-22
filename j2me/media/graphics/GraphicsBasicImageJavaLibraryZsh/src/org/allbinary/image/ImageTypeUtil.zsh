@@ -68,15 +68,15 @@ ImageTypeUtil__init_0() {
         (( 0 )); return
     fi
     (( ImageTypeUtil__initFields(this) ))
-    (( jm_add_1__hS(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_JPG(this)) ))
+    (( jm_add_1__hO__xAny(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_JPG(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_GIF(this)) ))
+    (( jm_add_1__hO__xAny(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_GIF(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_PNG(this)) ))
+    (( jm_add_1__hO__xAny(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_PNG(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -96,19 +96,19 @@ ImageTypeUtil__new_0() {
 functions -M ImageTypeUtil__new_0 0 0
 ImageTypeUtil__m_isSupported_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_mediaFileType=${2/#$jMIN/$jMINX}
-    local -i l_mediaFileType=0 l_index=0 jfirst_N66647=0 l_name=0
+    local -i l_mediaFileType=0 l_index=0 jfirst_N66693=0 l_name=0
     (( l_mediaFileType = p_mediaFileType ))
     (( l_mediaFileType = jm_toLowerCase_0(l_mediaFileType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((jm_size_0(ImageTypeUtil__uget_list(this)) - 1)) ))
-    (( jfirst_N66647 = 1 ))
+    (( jfirst_N66693 = 1 ))
     while true; do
-        if (( (!jfirst_N66647) )); then
+        if (( (!jfirst_N66693) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N66647 = 0 ))
+        (( jfirst_N66693 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi

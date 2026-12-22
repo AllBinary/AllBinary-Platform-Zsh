@@ -91,7 +91,7 @@ CategoryComponent__m_toXmlDoc_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(CategoryView__new_1(jm_getCategoryInterface_0(this)), l_document)) ))
+    (( jm_appendChild_1__hO__xNode(l_document, jm_toXmlNode_1__hO__xDocument(CategoryView__new_1(jm_getCategoryInterface_0(this)), l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

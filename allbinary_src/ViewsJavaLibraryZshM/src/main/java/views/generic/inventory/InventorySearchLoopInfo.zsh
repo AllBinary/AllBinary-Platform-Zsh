@@ -86,27 +86,27 @@ InventorySearchLoopInfo__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, InventorySearchLoopInfo__uget_CURRENT(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, InventorySearchLoopInfo__uget_CURRENT(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, InventorySearchLoopInfo__uget_currentPage(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, InventorySearchLoopInfo__uget_currentPage(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, InventorySearchLoopInfo__uget_NUM(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, InventorySearchLoopInfo__uget_NUM(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, InventorySearchLoopInfo__uget_numberOfResults(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, InventorySearchLoopInfo__uget_numberOfResults(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, InventorySearchLoopInfo__uget_LAST(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, InventorySearchLoopInfo__uget_LAST(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, InventorySearchLoopInfo__uget_lastPage(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, InventorySearchLoopInfo__uget_lastPage(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -159,31 +159,31 @@ MotionGestureEvent__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, MotionGestureEvent__uget_motionGesture(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(l_stringUtil, MotionGestureEvent__uget_motionGesture(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_CURRENT(MotionGestureEvent__uget_commonLabels(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_CURRENT(MotionGestureEvent__uget_commonLabels(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, MotionGestureEvent__uget_currentPoint(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(l_stringUtil, MotionGestureEvent__uget_currentPoint(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, MotionGestureEvent__sget_PREVIOUS()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, MotionGestureEvent__sget_PREVIOUS()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, MotionGestureEvent__uget_previousPoint(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(l_stringUtil, MotionGestureEvent__uget_previousPoint(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, MotionGestureEvent__sget_HASHCODE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, MotionGestureEvent__sget_HASHCODE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

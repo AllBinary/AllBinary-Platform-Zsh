@@ -70,7 +70,7 @@ RegistrationConfiguration__init_0() {
     fi
     (( RegistrationConfiguration__initFields(this) ))
     while true; do
-        if (( (jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), RegistrationConfiguration__uget_FILE(this))) && (jexc == 0)) )); then
+        if (( (jt(jm_isFile_1__hS__xString(FileFactory__s_getInstance_0(), RegistrationConfiguration__uget_FILE(this))) && (jexc == 0)) )); then
             (( jm_read_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -92,7 +92,7 @@ RegistrationConfiguration__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(RegistrationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(RegistrationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -127,7 +127,7 @@ RegistrationConfiguration__m_read_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_fileInputStream = jm_getFileInputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RegistrationConfiguration__uget_FILE(this)) ))
+    (( l_fileInputStream = jm_getFileInputStreamInstance_2__hSS__xString_String(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RegistrationConfiguration__uget_FILE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -135,11 +135,11 @@ RegistrationConfiguration__m_read_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRegistrationCode_1__hS(this, jm_readUTF_0(l_dataInputStream)) ))
+    (( jm_setRegistrationCode_1__hS__xString(this, jm_readUTF_0(l_dataInputStream)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a2327e2f172ca7df))), jm_toString_0(this))), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_a2327e2f172ca7df))), jm_toString_0(this))), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -148,10 +148,10 @@ RegistrationConfiguration__m_read_0() {
 functions -M RegistrationConfiguration__m_read_0 1 1
 RegistrationConfiguration__m_write_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_dataOutputStream=0 l_fileInputStreamFactory=0 l_fileOutputStream=0 jsave_N71595=0
+    local -i l_dataOutputStream=0 l_fileInputStreamFactory=0 l_fileOutputStream=0 jsave_N71710=0
     (( l_dataOutputStream = 0 ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(RegistrationConfiguration__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6bcb755cd2c2cbdb))), jm_toString_0(this))), this, jr_str(jr_lit(jls_80d0afcb851477df))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(RegistrationConfiguration__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_6bcb755cd2c2cbdb))), jm_toString_0(this))), this, jr_str(jr_lit(jls_80d0afcb851477df))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -159,7 +159,7 @@ RegistrationConfiguration__m_write_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RegistrationConfiguration__uget_FILE(this)) ))
+        (( l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS__xString_String(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RegistrationConfiguration__uget_FILE(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -177,14 +177,14 @@ RegistrationConfiguration__m_write_0() {
         fi
         break
     done
-    (( jsave_N71595 = jexc ))
+    (( jsave_N71710 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+    (( jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N71595 ))
+        (( jexc = jsave_N71710 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -194,7 +194,7 @@ RegistrationConfiguration__m_write_0() {
 functions -M RegistrationConfiguration__m_write_0 1 1
 RegistrationConfiguration__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_3b63dd50e795ef73))), jm_getRegistrationCode_0(this))) )); return
+    (( jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_3b63dd50e795ef73))), jm_getRegistrationCode_0(this))) )); return
     (( 0 )); return
 }
 functions -M RegistrationConfiguration__m_toString_0 1 1

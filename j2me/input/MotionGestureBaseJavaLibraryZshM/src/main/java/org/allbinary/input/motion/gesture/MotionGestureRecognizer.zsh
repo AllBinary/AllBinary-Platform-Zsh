@@ -64,7 +64,7 @@ MotionGestureRecognizer__init_1() {
         (( 0 )); return
     fi
     (( MotionGestureRecognizer__initFields(this) ))
-    (( MotionGestureRecognizer__uset_motionEventCircularPool(this, MotionEventCircularPool__s_createPool_1__hI(l_id)) ))
+    (( MotionGestureRecognizer__uset_motionEventCircularPool(this, MotionEventCircularPool__s_createPool_1__hI__xint(l_id)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -96,7 +96,7 @@ MotionGestureRecognizer__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(MotionGestureRecognizer__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(MotionGestureRecognizer__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -130,11 +130,11 @@ MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int() 
     (( l_button = p_button ))
     (( MotionGestureRecognizer__uset_intermediate(this, MotionGestureRecognizer__uget_origin(this)) ))
     (( MotionGestureRecognizer__uset_previous(this, MotionGestureRecognizer__uget_origin(this)) ))
-    (( l_event = jm_getInstance_1__hU(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())) ))
+    (( l_event = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPreviousPoint_1__hO(l_event, MotionGestureRecognizer__uget_previous(this)) ))
+    (( jm_setPreviousPoint_1__hO__xGPoint(l_event, MotionGestureRecognizer__uget_previous(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -142,7 +142,7 @@ MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int() 
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event) ))
+    (( jm_fireEvent_1__hO__xAllBinaryEventObject(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -156,11 +156,11 @@ MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int()
     (( l_current = p_current ))
     (( l_deviceId = p_deviceId ))
     (( l_button = p_button ))
-    (( l_event = jm_getInstance_1__hU(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())) ))
+    (( l_event = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPreviousPoint_1__hO(l_event, MotionGestureRecognizer__uget_previous(this)) ))
+    (( jm_setPreviousPoint_1__hO__xGPoint(l_event, MotionGestureRecognizer__uget_previous(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -168,7 +168,7 @@ MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int()
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event) ))
+    (( jm_fireEvent_1__hO__xAllBinaryEventObject(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -187,7 +187,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int() 
         (( MotionGestureRecognizer__uset_intermediate(this, l_current) ))
         (( 0 )); return
     fi
-    (( jm_setP1_1__hO(MotionGestureRecognizer__uget_line(this), MotionGestureRecognizer__uget_previous(this)) ))
+    (( jm_setP1_1__hO__xGPoint(MotionGestureRecognizer__uget_line(this), MotionGestureRecognizer__uget_previous(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -199,7 +199,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int() 
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jt(jb((jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture)))))) && jt(jb((jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture))))))))) && (jexc == 0)) )); then
+    if (( (jt(jb((jt(jb((jf(jm_abs_1__hD__xfloat(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture)))))) && jt(jb((jf(jm_abs_1__hD__xfloat(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture))))))))) && (jexc == 0)) )); then
         (( MotionGestureRecognizer__uset_intermediate(this, l_current) ))
         (( 0 )); return
     elif (( (jexc != 0) )); then
@@ -209,7 +209,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int() 
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_absGradient = jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(l_gradient)) ))
+    (( l_absGradient = jm_abs_1__hD__xfloat(MotionGestureRecognizer__uget_j2seMath(this), jd2f(l_gradient)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -310,7 +310,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int() 
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPreviousPoint_1__hO(l_event, MotionGestureRecognizer__uget_previous(this)) ))
+    (( jm_setPreviousPoint_1__hO__xGPoint(l_event, MotionGestureRecognizer__uget_previous(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -318,7 +318,7 @@ MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int() 
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event) ))
+    (( jm_fireEvent_1__hO__xAllBinaryEventObject(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -332,11 +332,11 @@ MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int() {
     (( l_current = p_current ))
     (( l_deviceId = p_deviceId ))
     (( l_button = p_button ))
-    (( l_event = jm_getInstance_1__hU(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0())) ))
+    (( l_event = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPreviousPoint_1__hO(l_event, MotionGestureRecognizer__uget_previous(this)) ))
+    (( jm_setPreviousPoint_1__hO__xGPoint(l_event, MotionGestureRecognizer__uget_previous(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -344,7 +344,7 @@ MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_movedMotionGesturesHandler(this), l_event) ))
+    (( jm_fireEvent_1__hO__xAllBinaryEventObject(MotionGestureRecognizer__uget_movedMotionGesturesHandler(this), l_event) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -381,7 +381,7 @@ MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int()
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPreviousPoint_1__hO(l_event, MotionGestureRecognizer__uget_previous(this)) ))
+    (( jm_setPreviousPoint_1__hO__xGPoint(l_event, MotionGestureRecognizer__uget_previous(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -389,7 +389,7 @@ MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int()
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this), l_event) ))
+    (( jm_fireEvent_1__hO__xAllBinaryEventObject(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this), l_event) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

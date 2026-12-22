@@ -181,7 +181,7 @@ DisplayInfoSingleton__s_getInstance_0() {
 functions -M DisplayInfoSingleton__s_getInstance_0 0 0
 DisplayInfoSingleton__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N79040=0
+    local -i l_size=0 l_index=0 jfirst_N79091=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -192,12 +192,12 @@ DisplayInfoSingleton__init_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N79040 = 1 ))
+    (( jfirst_N79091 = 1 ))
     while true; do
-        if (( (!jfirst_N79040) )); then
+        if (( (!jfirst_N79091) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79040 = 0 ))
+        (( jfirst_N79091 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -277,7 +277,7 @@ DisplayInfoSingleton__m_setLastSize_3__pIIS() {
     (( l_aLastHeight = p_aLastHeight ))
     (( l_reason = p_reason ))
     if (( (jt(jb((jt(jb((jr_aget(DisplayInfoSingleton__uget_full(this), DisplayInfoSingleton__uget_WIDTH(this)) != l_aLastWidth))) || jt(jb((jr_aget(DisplayInfoSingleton__uget_full(this), DisplayInfoSingleton__uget_HEIGHT(this)) != l_aLastHeight)))))) && (jexc == 0)) )); then
-        (( jm_setLastSizeForce_3__hIIS(this, l_aLastWidth, l_aLastHeight, l_reason) ))
+        (( jm_setLastSizeForce_3__hIIS__xint_int_String(this, l_aLastWidth, l_aLastHeight, l_reason) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -297,17 +297,17 @@ DisplayInfoSingleton__m_setLastSizeForce_3__pIIS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), l_reason)), this, DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), l_reason)), this, DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_aFullWidth = l_aLastWidth ))
     (( l_aFullHeight = l_aLastHeight ))
-    (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+    (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, DisplayInfoSingleton__uget_FULL_WIDTH(this)), l_aFullWidth), DisplayInfoSingleton__uget_FULL_HEIGHT(this)), l_aFullHeight), jm_toString_0(this))), this, DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(l_stringMaker, DisplayInfoSingleton__uget_FULL_WIDTH(this)), l_aFullWidth), DisplayInfoSingleton__uget_FULL_HEIGHT(this)), l_aFullHeight), jm_toString_0(this))), this, DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -328,7 +328,7 @@ DisplayInfoSingleton__m_setLastSizeForce_3__pIIS() {
         (( 0 )); return
     fi
     if (( (jt(jm_isScalable_0(l_operatingSystemInterface)) && (jexc == 0)) )); then
-        if (( (jt(jm_isPortraitWH_2__hII(this, l_aLastWidth, l_aLastHeight)) && (jexc == 0)) )); then
+        if (( (jt(jm_isPortraitWH_2__hII__xint_int(this, l_aLastWidth, l_aLastHeight)) && (jexc == 0)) )); then
             if (( jt(jb((jf(jd2f(jl2d(l_aLastHeight))) > jf(DisplayInfoSingleton__uget_scaleLargestTo(this))))) )); then
                 (( DisplayInfoSingleton__uset_displayRatio(this, jd2f(jd((jf(DisplayInfoSingleton__uget_scaleLargestTo(this)) / jf(jd2f(jl2d(l_aLastHeight))))))) ))
                 if (( (jexc != 0) )); then
@@ -338,23 +338,23 @@ DisplayInfoSingleton__m_setLastSizeForce_3__pIIS() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(l_stringMaker, DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_PORTRAIT(this)), DisplayInfoSingleton__uget_displayRatio(this))), this, DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME(this)) ))
+                (( jm_putF_3__hSOS__xString_Any_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD__xfloat(jm_append_1__hS__xString(l_stringMaker, DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_PORTRAIT(this)), DisplayInfoSingleton__uget_displayRatio(this))), this, DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
                 (( l_aLastWidth = jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_aLastWidth))) * jf(DisplayInfoSingleton__uget_displayRatio(this))))))) ))
                 (( l_aLastHeight = jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_aLastHeight))) * jf(DisplayInfoSingleton__uget_displayRatio(this))))))) ))
-                (( jm_scale_1__hD(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
+                (( jm_scale_1__hD__xfloat(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             else
                 (( DisplayInfoSingleton__uset_ratio(this, jd(1.0)) ))
-                (( jm_scale_1__hD(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
+                (( jm_scale_1__hD__xfloat(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -371,23 +371,23 @@ DisplayInfoSingleton__m_setLastSizeForce_3__pIIS() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(l_stringMaker, DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_LANDSCAPE(this)), DisplayInfoSingleton__uget_displayRatio(this))), this, DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME(this)) ))
+                (( jm_putF_3__hSOS__xString_Any_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD__xfloat(jm_append_1__hS__xString(l_stringMaker, DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_LANDSCAPE(this)), DisplayInfoSingleton__uget_displayRatio(this))), this, DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
                 (( l_aLastWidth = jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_aLastWidth))) * jf(DisplayInfoSingleton__uget_displayRatio(this))))))) ))
                 (( l_aLastHeight = jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_aLastHeight))) * jf(DisplayInfoSingleton__uget_displayRatio(this))))))) ))
-                (( jm_scale_1__hD(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
+                (( jm_scale_1__hD__xfloat(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             else
                 (( DisplayInfoSingleton__uset_ratio(this, jd(1.0)) ))
-                (( jm_scale_1__hD(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
+                (( jm_scale_1__hD__xfloat(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -396,21 +396,21 @@ DisplayInfoSingleton__m_setLastSizeForce_3__pIIS() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+    (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, DisplayInfoSingleton__uget_LAST_WIDTH(this)), l_aLastWidth), DisplayInfoSingleton__uget_LAST_HEIGHT(this)), l_aLastHeight)), this, DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(l_stringMaker, DisplayInfoSingleton__uget_LAST_WIDTH(this)), l_aLastWidth), DisplayInfoSingleton__uget_LAST_HEIGHT(this)), l_aLastHeight)), this, DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( DisplayInfoSingleton__uset_xOffset(this, ji((l_aFullWidth - l_aLastWidth))) ))
     (( DisplayInfoSingleton__uset_yOffset(this, ji((l_aFullHeight - l_aLastHeight))) ))
-    (( DisplayInfoSingleton__uset_left(this, jm_getLeft_1__hI(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_xOffset(this))) ))
+    (( DisplayInfoSingleton__uset_left(this, jm_getLeft_1__hI__xint(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_xOffset(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( DisplayInfoSingleton__uset_top(this, jm_getTop_1__hI(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_yOffset(this))) ))
+    (( DisplayInfoSingleton__uset_top(this, jm_getTop_1__hI__xint(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_yOffset(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -438,11 +438,11 @@ DisplayInfoSingleton__m_setLastSizeForce_3__pIIS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCustom_3__hIID(SWTJOGLProcessor__s_getInstance_0(), l_aLastWidth, l_aLastHeight, DisplayInfoSingleton__uget_ratio(this)) ))
+    (( jm_setCustom_3__hIID__xint_int_float(SWTJOGLProcessor__s_getInstance_0(), l_aLastWidth, l_aLastHeight, DisplayInfoSingleton__uget_ratio(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(this, DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME(this)) ))
+    (( jm_add_1__hS__xString(this, DisplayInfoSingleton__uget_SET_LAST_SIZE_METHOD_NAME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -464,7 +464,7 @@ DisplayInfoSingleton__m_isPortraitWH_2__pII() {
 functions -M DisplayInfoSingleton__m_isPortraitWH_2__pII 3 3
 DisplayInfoSingleton__m_isPortrait_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_isPortraitWH_2__hII(this, jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_WIDTH(this)), jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_HEIGHT(this))) )); return
+    (( jm_isPortraitWH_2__hII__xint_int(this, jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_WIDTH(this)), jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_HEIGHT(this))) )); return
     (( 0 )); return
 }
 functions -M DisplayInfoSingleton__m_isPortrait_0 1 1
@@ -476,19 +476,19 @@ DisplayInfoSingleton__m_add_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, DisplayInfoSingleton__uget_REASON(this)), l_reason)), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, DisplayInfoSingleton__uget_REASON(this)), l_reason)), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+    (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(DisplayInfoSingleton__uget_list(this), l_reason) ))
+    (( jm_add_1__hO__xAny(DisplayInfoSingleton__uget_list(this), l_reason) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -516,7 +516,7 @@ DisplayInfoSingleton__m_process_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(DisplayInfoSingleton__uget_commonStrings(this)), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jgetf_EXCEPTION(DisplayInfoSingleton__uget_commonStrings(this)), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -539,11 +539,11 @@ DisplayInfoSingleton__m_processForced_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_fireEvent_1__hO(DisplayChangeEventHandler__s_getInstance_0(), DisplayInfoSingleton__uget_displayChangeEvent(this)) ))
+        (( jm_fireEvent_1__hO__xAllBinaryEventObject(DisplayChangeEventHandler__s_getInstance_0(), DisplayInfoSingleton__uget_displayChangeEvent(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_fireEvent_1__hO(LastDisplayChangeEventHandler__s_getInstance_0(), DisplayInfoSingleton__uget_displayChangeEvent(this)) ))
+        (( jm_fireEvent_1__hO__xAllBinaryEventObject(LastDisplayChangeEventHandler__s_getInstance_0(), DisplayInfoSingleton__uget_displayChangeEvent(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -556,7 +556,7 @@ DisplayInfoSingleton__m_processForced_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(DisplayInfoSingleton__uget_commonStrings(this)), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jgetf_EXCEPTION(DisplayInfoSingleton__uget_commonStrings(this)), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -586,7 +586,7 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), l_reason), DisplayInfoSingleton__uget_LAST_WIDTH(this)), l_aLastWidth), DisplayInfoSingleton__uget_LAST_HEIGHT(this)), l_aLastHeight), jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))), jm_toString_0(this))), this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), l_reason), DisplayInfoSingleton__uget_LAST_WIDTH(this)), l_aLastWidth), DisplayInfoSingleton__uget_LAST_HEIGHT(this)), l_aLastHeight), jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))), jm_toString_0(this))), this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -599,12 +599,12 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jb((jt(jb((jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)))) || jt(jb((jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_WIDTH(this)) != l_aLastWidth)))))) || jt(jb((jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_HEIGHT(this)) != l_aLastHeight)))))) && (jexc == 0)) )); then
-            (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+        if (( (jt(jb((jt(jb((jt(jnot(jm_isDefault_1__hO__xFeature(l_features, jgetf_OPENGL(l_openGLFeatureFactory)))) || jt(jb((jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_WIDTH(this)) != l_aLastWidth)))))) || jt(jb((jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_HEIGHT(this)) != l_aLastHeight)))))) && (jexc == 0)) )); then
+            (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(l_stringMaker, DisplayInfoSingleton__uget_UPDATE_FROM_ORIENTATION_CHANGE(this))), this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(l_stringMaker, DisplayInfoSingleton__uget_UPDATE_FROM_ORIENTATION_CHANGE(this))), this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -625,7 +625,7 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
                 (( 0 )); return
             fi
             if (( (jt(jm_isScalable_0(l_operatingSystemInterface)) && (jexc == 0)) )); then
-                if (( (jt(jm_isPortraitWH_2__hII(this, l_aLastWidth, l_aLastHeight)) && (jexc == 0)) )); then
+                if (( (jt(jm_isPortraitWH_2__hII__xint_int(this, l_aLastWidth, l_aLastHeight)) && (jexc == 0)) )); then
                     if (( jt(jb((jf(jd2f(jl2d(l_aLastHeight))) > jf(DisplayInfoSingleton__uget_scaleLargestTo(this))))) )); then
                         (( DisplayInfoSingleton__uset_displayRatio(this, jd2f(jd((jf(DisplayInfoSingleton__uget_scaleLargestTo(this)) / jf(jd2f(jl2d(l_aLastHeight))))))) ))
                         if (( (jexc != 0) )); then
@@ -635,23 +635,23 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
-                        (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                        (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
-                        (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(l_stringMaker, DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_PORTRAIT(this)), DisplayInfoSingleton__uget_displayRatio(this))), this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this))) ))
+                        (( jm_putF_3__hSOS__xString_Any_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD__xfloat(jm_append_1__hS__xString(l_stringMaker, DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_PORTRAIT(this)), DisplayInfoSingleton__uget_displayRatio(this))), this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this))) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
                         (( l_aLastWidth = jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_aLastWidth))) * jf(DisplayInfoSingleton__uget_displayRatio(this))))))) ))
                         (( l_aLastHeight = jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_aLastHeight))) * jf(DisplayInfoSingleton__uget_displayRatio(this))))))) ))
-                        (( jm_scale_1__hD(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
+                        (( jm_scale_1__hD__xfloat(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
                     else
                         (( DisplayInfoSingleton__uset_ratio(this, jd(1.0)) ))
-                        (( jm_scale_1__hD(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
+                        (( jm_scale_1__hD__xfloat(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
@@ -668,23 +668,23 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
-                        (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                        (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
-                        (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(l_stringMaker, DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_LANDSCAPE(this)), DisplayInfoSingleton__uget_displayRatio(this))), this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this))) ))
+                        (( jm_putF_3__hSOS__xString_Any_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD__xfloat(jm_append_1__hS__xString(l_stringMaker, DisplayInfoSingleton__uget_ADJUSTING_FOR_SCALING_IN_LANDSCAPE(this)), DisplayInfoSingleton__uget_displayRatio(this))), this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this))) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
                         (( l_aLastWidth = jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_aLastWidth))) * jf(DisplayInfoSingleton__uget_displayRatio(this))))))) ))
                         (( l_aLastHeight = jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_aLastHeight))) * jf(DisplayInfoSingleton__uget_displayRatio(this))))))) ))
-                        (( jm_scale_1__hD(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
+                        (( jm_scale_1__hD__xfloat(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
                     else
                         (( DisplayInfoSingleton__uset_ratio(this, jd(1.0)) ))
-                        (( jm_scale_1__hD(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
+                        (( jm_scale_1__hD__xfloat(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_ratio(this)) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
@@ -693,21 +693,21 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
             elif (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+            (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS__xString_0_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(l_stringMaker, DisplayInfoSingleton__uget_UPDATE_FROM_ORIENTATION_CHANGE(this)), DisplayInfoSingleton__uget_LAST_WIDTH(this)), l_aLastWidth), DisplayInfoSingleton__uget_LAST_HEIGHT(this)), l_aLastHeight)), this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(DisplayInfoSingleton__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, DisplayInfoSingleton__uget_UPDATE_FROM_ORIENTATION_CHANGE(this)), DisplayInfoSingleton__uget_LAST_WIDTH(this)), l_aLastWidth), DisplayInfoSingleton__uget_LAST_HEIGHT(this)), l_aLastHeight)), this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
             (( DisplayInfoSingleton__uset_xOffset(this, ji((l_aFullWidth - l_aLastWidth))) ))
             (( DisplayInfoSingleton__uset_yOffset(this, ji((l_aFullHeight - l_aLastHeight))) ))
-            (( DisplayInfoSingleton__uset_left(this, jm_getLeft_1__hI(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_xOffset(this))) ))
+            (( DisplayInfoSingleton__uset_left(this, jm_getLeft_1__hI__xint(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_xOffset(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( DisplayInfoSingleton__uset_top(this, jm_getTop_1__hI(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_yOffset(this))) ))
+            (( DisplayInfoSingleton__uset_top(this, jm_getTop_1__hI__xint(DisplayInfoSingleton__uget_scalableListener(this), DisplayInfoSingleton__uget_yOffset(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -735,11 +735,11 @@ DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_setCustom_3__hIID(SWTJOGLProcessor__s_getInstance_0(), l_aLastWidth, l_aLastHeight, DisplayInfoSingleton__uget_ratio(this)) ))
+            (( jm_setCustom_3__hIID__xint_int_float(SWTJOGLProcessor__s_getInstance_0(), l_aLastWidth, l_aLastHeight, DisplayInfoSingleton__uget_ratio(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hS(this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this))) ))
+            (( jm_add_1__hS__xString(this, jgetf_UPDATE(DisplayInfoSingleton__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -765,107 +765,107 @@ DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_stringBuffer=${2/#$jMIN/$jMINX}
     local -i l_stringBuffer=0
     (( l_stringBuffer = p_stringBuffer ))
-    (( jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_FULL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, DisplayInfoSingleton__uget_FULL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(DisplayInfoSingleton__uget_commonLabels(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_WIDTH_LABEL(DisplayInfoSingleton__uget_commonLabels(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jr_aget(DisplayInfoSingleton__uget_full(this), DisplayInfoSingleton__uget_WIDTH(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jr_aget(DisplayInfoSingleton__uget_full(this), DisplayInfoSingleton__uget_WIDTH(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_FULL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, DisplayInfoSingleton__uget_FULL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(DisplayInfoSingleton__uget_commonLabels(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_HEIGHT_LABEL(DisplayInfoSingleton__uget_commonLabels(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jr_aget(DisplayInfoSingleton__uget_full(this), DisplayInfoSingleton__uget_HEIGHT(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jr_aget(DisplayInfoSingleton__uget_full(this), DisplayInfoSingleton__uget_HEIGHT(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_LAST(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, DisplayInfoSingleton__uget_LAST(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(DisplayInfoSingleton__uget_commonLabels(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_WIDTH_LABEL(DisplayInfoSingleton__uget_commonLabels(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_WIDTH(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_WIDTH(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_LAST(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, DisplayInfoSingleton__uget_LAST(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(DisplayInfoSingleton__uget_commonLabels(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_HEIGHT_LABEL(DisplayInfoSingleton__uget_commonLabels(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_HEIGHT(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_HEIGHT(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_LAST_HALF(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, DisplayInfoSingleton__uget_LAST_HALF(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(DisplayInfoSingleton__uget_commonLabels(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_WIDTH_LABEL(DisplayInfoSingleton__uget_commonLabels(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jr_aget(DisplayInfoSingleton__uget_lastHalf(this), DisplayInfoSingleton__uget_WIDTH(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jr_aget(DisplayInfoSingleton__uget_lastHalf(this), DisplayInfoSingleton__uget_WIDTH(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_LAST_HALF(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, DisplayInfoSingleton__uget_LAST_HALF(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(DisplayInfoSingleton__uget_commonLabels(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_HEIGHT_LABEL(DisplayInfoSingleton__uget_commonLabels(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jr_aget(DisplayInfoSingleton__uget_lastHalf(this), DisplayInfoSingleton__uget_HEIGHT(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jr_aget(DisplayInfoSingleton__uget_lastHalf(this), DisplayInfoSingleton__uget_HEIGHT(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, (jt(jm_isPortrait_0(this)) ? DisplayInfoSingleton__uget_PORTRAIT(this) : DisplayInfoSingleton__uget_LANDSCAPE(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, (jt(jm_isPortrait_0(this)) ? DisplayInfoSingleton__uget_PORTRAIT(this) : DisplayInfoSingleton__uget_LANDSCAPE(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

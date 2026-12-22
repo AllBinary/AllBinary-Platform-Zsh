@@ -79,23 +79,23 @@ LapWidget__m_update_1__pO__xLapInfo() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, LapWidget__uget_LAP_STR(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, LapWidget__uget_LAP_STR(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(l_lapInfo)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getCurrentLap_0(l_lapInfo)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, LapWidget__uget_OF_STR(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, LapWidget__uget_OF_STR(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(l_lapInfo)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getTotalLaps_0(l_lapInfo)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

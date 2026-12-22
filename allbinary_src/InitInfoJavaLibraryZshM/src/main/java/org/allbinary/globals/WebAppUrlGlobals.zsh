@@ -89,7 +89,7 @@ WebAppUrlGlobals__m_getMainPath_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_mainPath))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_mainPath))) && (jexc == 0)) )); then
         (( l_mainPath )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return

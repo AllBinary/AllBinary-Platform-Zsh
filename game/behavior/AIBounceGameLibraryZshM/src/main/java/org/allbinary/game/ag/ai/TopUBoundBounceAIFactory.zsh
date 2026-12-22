@@ -73,7 +73,7 @@ TopUBoundBounceAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_Gam
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_point = jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_halfWidth, ji((l_halfHeight + 60))) ))
+    (( l_point = jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), l_halfWidth, ji((l_halfHeight + 60))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

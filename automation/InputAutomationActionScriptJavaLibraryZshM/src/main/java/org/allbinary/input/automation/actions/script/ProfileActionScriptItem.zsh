@@ -221,7 +221,7 @@ ProfileActionScriptItem__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5d91f11b4810c55f)), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5d91f11b4810c55f)), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -253,7 +253,7 @@ ProfileActionScriptItem__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5d91f11b4810c55f)), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5d91f11b4810c55f)), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -287,11 +287,11 @@ ProfileActionScriptItem__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(l_jMenuItemEdit, this) ))
+    (( jm_addActionListener_1__hO__xProfileActionScriptItem(l_jMenuItemEdit, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addActionListener_1__hO(l_jMenuItemDelete, this) ))
+    (( jm_addActionListener_1__hO__xProfileActionScriptItem(l_jMenuItemDelete, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

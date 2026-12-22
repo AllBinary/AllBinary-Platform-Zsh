@@ -118,11 +118,11 @@ CssStyleValidation__new_b_1() {
 functions -M CssStyleValidation__new_b_1 1 1
 CssStyleValidation__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_isValid=0 l_size=0 l_i=0 jfirst_N72197=0 l_styleValidationInterface=0 l_e=0
+    local -i l_isValid=0 l_size=0 l_i=0 jfirst_N72274=0 l_styleValidationInterface=0 l_e=0
     while true; do
-        (( l_isValid = 1 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(CssStyleValidation__uget_logUtil(this), jgetf_START(CssStyleValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this))) ))
+        (( l_isValid = Boolean__sget_TRUE() ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(CssStyleValidation__uget_logUtil(this), jgetf_START(CssStyleValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -134,21 +134,21 @@ CssStyleValidation__m_isValid_0() {
             break
         fi
         (( l_i = 0 ))
-        (( jfirst_N72197 = 1 ))
+        (( jfirst_N72274 = 1 ))
         while true; do
-            if (( (!jfirst_N72197) )); then
+            if (( (!jfirst_N72274) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N72197 = 0 ))
+            (( jfirst_N72274 = 0 ))
             if (( (!jt(jb((l_i < l_size)))) )); then
                 break
             fi
-            (( l_styleValidationInterface = jm_get_1__hI(CssStyleValidation__uget_cssStyleElementVector(this), l_i) ))
+            (( l_styleValidationInterface = jm_get_1__hI__xint(CssStyleValidation__uget_cssStyleElementVector(this), l_i) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( (jt(jnot(jm_booleanValue_0(jm_isValid_0(l_styleValidationInterface)))) && (jexc == 0)) )); then
-                (( l_isValid = 0 ))
+                (( l_isValid = Boolean__sget_FALSE() ))
             elif (( (jexc != 0) )); then
                 break
             fi
@@ -156,8 +156,8 @@ CssStyleValidation__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(CssStyleValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1ea65a061fba19a8)), jr_strOf(l_isValid)), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(CssStyleValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1ea65a061fba19a8)), jr_strOf(l_isValid)), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -170,15 +170,15 @@ CssStyleValidation__m_isValid_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(CssStyleValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(CssStyleValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -188,24 +188,24 @@ CssStyleValidation__m_isValid_0() {
 functions -M CssStyleValidation__m_isValid_0 1 1
 CssStyleValidation__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 jret_N72805=0 l_e=0
+    local -i l_stringBuffer=0 jret_N72990=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72805 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N72990 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72805 )); return
+        (( jret_N72990 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(CssStyleValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(CssStyleValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -236,7 +236,7 @@ CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument() {
 functions -M CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument 2 2
 CssStyleValidation__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_styleNode=0 l_size=0 l_i=0 jfirst_N73311=0 l_styleDomNodeInterface=0
+    local -i l_document=0 l_node=0 l_styleNode=0 l_size=0 l_i=0 jfirst_N73564=0 l_styleDomNodeInterface=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, jgetf_NAME(StylesData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
@@ -255,20 +255,20 @@ CssStyleValidation__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N73311 = 1 ))
+    (( jfirst_N73564 = 1 ))
     while true; do
-        if (( (!jfirst_N73311) )); then
+        if (( (!jfirst_N73564) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N73311 = 0 ))
+        (( jfirst_N73564 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( l_styleDomNodeInterface = jm_get_1__hI(CssStyleValidation__uget_cssStyleElementVector(this), l_i) ))
+        (( l_styleDomNodeInterface = jm_get_1__hI__xint(CssStyleValidation__uget_cssStyleElementVector(this), l_i) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface, l_document)) ))
+        (( jm_appendChild_1__hO__xNode(l_styleNode, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi

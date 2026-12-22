@@ -74,7 +74,7 @@ FileFactory__m_getInstance_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX}
     local -i l_filePath=0
     (( l_filePath = p_filePath ))
-    (( AbFile__s_createAbFileFromRawPath_1__hS(l_filePath) )); return
+    (( AbFile__s_createAbFileFromRawPath_1__hS__xString(l_filePath) )); return
     (( 0 )); return
 }
 functions -M FileFactory__m_getInstance_1__pS 2 2
@@ -91,7 +91,7 @@ FileFactory__m_isFile_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX}
     local -i l_path=0 l_file=0
     (( l_path = p_path ))
-    (( l_file = AbFile__s_createAbFile_1__hS(l_path) ))
+    (( l_file = AbFile__s_createAbFile_1__hS__xString(l_path) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

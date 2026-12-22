@@ -18,8 +18,7 @@
 typeset -gi StreetAddressData__sinit=0
 typeset -gi StreetAddressData__sv_MAX=0
 StreetAddressData__sget_MAX() {
-    (( StreetAddressData__clinit() ))
-    (( StreetAddressData__sv_MAX )); return
+    (( 255 )); return
 }
 functions -M StreetAddressData__sget_MAX 0 0
 StreetAddressData__sset_MAX() {
@@ -31,8 +30,7 @@ StreetAddressData__sset_MAX() {
 functions -M StreetAddressData__sset_MAX 1 1
 typeset -gi StreetAddressData__sv_MIN=0
 StreetAddressData__sget_MIN() {
-    (( StreetAddressData__clinit() ))
-    (( StreetAddressData__sv_MIN )); return
+    (( 0 )); return
 }
 functions -M StreetAddressData__sget_MIN 0 0
 StreetAddressData__sset_MIN() {

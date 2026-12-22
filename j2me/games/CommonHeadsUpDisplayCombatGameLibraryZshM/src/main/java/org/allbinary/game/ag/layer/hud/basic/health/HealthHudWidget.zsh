@@ -65,7 +65,7 @@ HealthHudWidget__init_4() {
     (( HealthHudWidget__initFields(this) ))
     (( HealthHudWidget__uset_animationInterface(this, l_animationInterface) ))
     (( HealthHudWidget__uset_healthInterface(this, l_healthInterface) ))
-    (( jm_addListener_1__hO(HealthHudWidget__uget_healthInterface(this), this) ))
+    (( jm_addListener_1__hO__xHealthListenerInterface(HealthHudWidget__uget_healthInterface(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -107,15 +107,15 @@ HealthHudWidget__new_4() {
 functions -M HealthHudWidget__new_4 4 4
 HealthHudWidget__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N70183=0
+    local -i l_index=0 jfirst_N70291=0
     if (( jt(jb((HealthHudWidget__uget_xArray(this) != 0))) )); then
         (( l_index = 0 ))
-        (( jfirst_N70183 = 1 ))
+        (( jfirst_N70291 = 1 ))
         while true; do
-            if (( (!jfirst_N70183) )); then
+            if (( (!jfirst_N70291) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70183 = 0 ))
+            (( jfirst_N70291 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(HealthHudWidget__uget_xArray(this)))))) || (jexc != 0)) )); then
                 break
             fi
@@ -135,7 +135,7 @@ HealthHudWidget__m_setX_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX}
     local -i l_x=0
     (( l_x = p_x ))
-    (( BasicHud__m_setX_1__hI(this, l_x) ))
+    (( BasicHud__m_setX_1__hI__xint(this, l_x) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -174,23 +174,23 @@ HealthHudWidget__m_onHealthChange_0() {
 functions -M HealthHudWidget__m_onHealthChange_0 1 1
 HealthHudWidget__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_index=0 jfirst_N71174=0
+    local -i l_graphics=0 l_index=0 jfirst_N71493=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71174 = 1 ))
+    (( jfirst_N71493 = 1 ))
     while true; do
-        if (( (!jfirst_N71174) )); then
+        if (( (!jfirst_N71493) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71174 = 0 ))
+        (( jfirst_N71493 = 0 ))
         if (( (!jt(jb((l_index < HealthHudWidget__uget_max(this))))) )); then
             break
         fi
-        if (( (jt(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
+        if (( (jt(jm_isTime_1__hL__xlong(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
             (( jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(this), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this), l_index), jm_getY_0(this)) ))
             if (( (jexc != 0) )); then
                 break

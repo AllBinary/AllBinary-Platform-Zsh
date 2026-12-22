@@ -49,15 +49,15 @@ StoreTagWorkFlowHelper__init_2() {
         (( 0 )); return
     fi
     (( StoreTagWorkFlowHelper__initFields(this) ))
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(StoreTagWorkFlowHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_92fc3bd93cfe52f7)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_a95e8a1ad17d697d))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(StoreTagWorkFlowHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_92fc3bd93cfe52f7)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_a95e8a1ad17d697d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( StoreTagWorkFlowHelper__uset_storeWorkFlowInterface(this, jm_getInstance_3__hOOO__x0_HashMap_PageContext(StoreTagWorkFlowFactory__s_getInstance_0(), StoreTagWorkFlowHelper__uget_abeClientInformation(this), l_hashMap, l_pageContext)) ))
+    (( StoreTagWorkFlowHelper__uset_storeWorkFlowInterface(this, jm_getInstance_3__hOOO__xAbeClientInformationInterface_HashMap_PageContext(StoreTagWorkFlowFactory__s_getInstance_0(), StoreTagWorkFlowHelper__uget_abeClientInformation(this), l_hashMap, l_pageContext)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -78,29 +78,29 @@ StoreTagWorkFlowHelper__new_2() {
 functions -M StoreTagWorkFlowHelper__new_2 2 2
 StoreTagWorkFlowHelper__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N69741=0 l_e=0 l_error=0
+    local -i jret_N69818=0 l_e=0 l_error=0
     while true; do
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(StoreTagWorkFlowHelper__uget_logUtil(this), jr_str(jr_lit(jls_32ef4ece815499a4)), this, jgetf_PROCESS(StoreTagWorkFlowHelper__uget_commonStrings(this))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(StoreTagWorkFlowHelper__uget_logUtil(this), jr_str(jr_lit(jls_32ef4ece815499a4)), this, jgetf_PROCESS(StoreTagWorkFlowHelper__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jret_N69741 = jm_process_0(StoreTagWorkFlowHelper__uget_storeWorkFlowInterface(this)) ))
+        (( jret_N69818 = jm_process_0(StoreTagWorkFlowHelper__uget_storeWorkFlowInterface(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N69741 )); return
+        (( jret_N69818 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_fc61cd24d2fc7754)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(StoreTagWorkFlowHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreTagWorkFlowHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(StoreTagWorkFlowHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreTagWorkFlowHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

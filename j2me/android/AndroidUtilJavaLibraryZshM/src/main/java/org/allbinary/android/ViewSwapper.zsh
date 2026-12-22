@@ -88,7 +88,7 @@ ViewSwapper__m_setTopViewArray_1__pA__xViewA() {
 functions -M ViewSwapper__m_setTopViewArray_1__pA__xViewA 2 2
 ViewSwapper__m_setMainView_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
-    local -i l_id=0 l_viewGroup=0 l_index=0 jfirst_N66398=0 jfirst_N66529=0 jfirst_N66715=0 jfirst_N66929=0
+    local -i l_id=0 l_viewGroup=0 l_index=0 jfirst_N66464=0 jfirst_N66625=0 jfirst_N66856=0 jfirst_N67123=0
     (( l_id = p_id ))
     (( l_viewGroup = jm_findViewById_1__hI(ViewSwapper__uget_activity(this), ViewSwapper__uget_rootViewId(this)) ))
     if (( (jexc != 0) )); then
@@ -96,16 +96,16 @@ ViewSwapper__m_setMainView_1__pI() {
     fi
     if (( jt(jb((l_id != ViewSwapper__uget_currentMainViewId(this)))) )); then
         (( l_index = 0 ))
-        (( jfirst_N66398 = 1 ))
+        (( jfirst_N66464 = 1 ))
         while true; do
-            if (( (!jfirst_N66398) )); then
+            if (( (!jfirst_N66464) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N66398 = 0 ))
+            (( jfirst_N66464 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(ViewSwapper__uget_topViewArray(this)))))) || (jexc != 0)) )); then
                 break
             fi
-            (( jm_removeView_1__hO(l_viewGroup, jr_aget(ViewSwapper__uget_topViewArray(this), l_index)) ))
+            (( jm_removeView_1__hO__xView(l_viewGroup, jr_aget(ViewSwapper__uget_topViewArray(this), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -114,17 +114,17 @@ ViewSwapper__m_setMainView_1__pI() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N66529 = 1 ))
+        (( jfirst_N66625 = 1 ))
         while true; do
-            if (( (!jfirst_N66529) )); then
+            if (( (!jfirst_N66625) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N66529 = 0 ))
+            (( jfirst_N66625 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(ViewSwapper__uget_mainViewArray(this)))))) || (jexc != 0)) )); then
                 break
             fi
             if (( (jt(jb((l_id != jm_getId_0(jr_aget(ViewSwapper__uget_mainViewArray(this), l_index))))) && (jexc == 0)) )); then
-                (( jm_removeView_1__hO(l_viewGroup, jr_aget(ViewSwapper__uget_mainViewArray(this), l_index)) ))
+                (( jm_removeView_1__hO__xView(l_viewGroup, jr_aget(ViewSwapper__uget_mainViewArray(this), l_index)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -136,17 +136,17 @@ ViewSwapper__m_setMainView_1__pI() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N66715 = 1 ))
+        (( jfirst_N66856 = 1 ))
         while true; do
-            if (( (!jfirst_N66715) )); then
+            if (( (!jfirst_N66856) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N66715 = 0 ))
+            (( jfirst_N66856 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(ViewSwapper__uget_mainViewArray(this)))))) || (jexc != 0)) )); then
                 break
             fi
             if (( (jt(jb((l_id == jm_getId_0(jr_aget(ViewSwapper__uget_mainViewArray(this), l_index))))) && (jexc == 0)) )); then
-                (( jm_addView_1__hO(l_viewGroup, jr_aget(ViewSwapper__uget_mainViewArray(this), l_index)) ))
+                (( jm_addView_1__hO__xView(l_viewGroup, jr_aget(ViewSwapper__uget_mainViewArray(this), l_index)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -159,16 +159,16 @@ ViewSwapper__m_setMainView_1__pI() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N66929 = 1 ))
+        (( jfirst_N67123 = 1 ))
         while true; do
-            if (( (!jfirst_N66929) )); then
+            if (( (!jfirst_N67123) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N66929 = 0 ))
+            (( jfirst_N67123 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(ViewSwapper__uget_topViewArray(this)))))) || (jexc != 0)) )); then
                 break
             fi
-            (( jm_addView_1__hO(l_viewGroup, jr_aget(ViewSwapper__uget_topViewArray(this), l_index)) ))
+            (( jm_addView_1__hO__xView(l_viewGroup, jr_aget(ViewSwapper__uget_topViewArray(this), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi

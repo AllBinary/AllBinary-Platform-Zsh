@@ -97,7 +97,7 @@ GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInt
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( GeographicMapCellPositionTracking__uset_newGeographicMapCellPosition(this, jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, ji((jm_getXP_0(l_layer) + jm_getHalfWidth_0(l_layer))), ji((jm_getYP_0(l_layer) + jm_getHalfHeight_0(l_layer))))) ))
+        (( GeographicMapCellPositionTracking__uset_newGeographicMapCellPosition(this, jm_getCellPositionAtXY_2__hII__xint_int(l_geographicMapInterface, ji((jm_getXP_0(l_layer) + jm_getHalfWidth_0(l_layer))), ji((jm_getYP_0(l_layer) + jm_getHalfHeight_0(l_layer))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

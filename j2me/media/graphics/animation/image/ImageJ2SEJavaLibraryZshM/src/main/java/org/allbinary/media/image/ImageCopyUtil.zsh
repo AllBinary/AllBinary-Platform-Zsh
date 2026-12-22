@@ -100,7 +100,7 @@ ImageCopyUtil__m_createImage_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0
     (( l_originalImage = p_originalImage ))
-    (( l_image = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
+    (( l_image = jm_createImageWH_2__hII__xint_int(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

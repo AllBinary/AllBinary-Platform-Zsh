@@ -122,7 +122,7 @@ DownloadableInventoryItemView__m_getTypeId_0() {
 functions -M DownloadableInventoryItemView__m_getTypeId_0 1 1
 DownloadableInventoryItemView__m_getFormData_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setRequestHashMap_1__hU(this, jm_toHashMap_0(MultipartRequestParams__new_1(DownloadableInventoryItemView__uget_request(this)))) ))
+    (( jm_setRequestHashMap_1__hO__xHashMap(this, jm_toHashMap_0(MultipartRequestParams__new_1(DownloadableInventoryItemView__uget_request(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,12 +141,12 @@ DownloadableInventoryItemView__m_addDomNodeInterfaces_0() {
         (( 0 )); return
     fi
     if (( jt(jb((DownloadableInventoryItemView__uget_downloadableItem(this) != 0))) )); then
-        (( jm_add_1__hO__xDownloadableItemView(l_vector, DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(this))) ))
+        (( jm_add_1__hO__xAny(l_vector, DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_addDomNodeInterface_1__hO__xBasicItemView(this, BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(this), l_vector)) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(this), l_vector)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -155,24 +155,24 @@ DownloadableInventoryItemView__m_addDomNodeInterfaces_0() {
 functions -M DownloadableInventoryItemView__m_addDomNodeInterfaces_0 1 1
 DownloadableInventoryItemView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N77279=0 l_e=0
+    local -i jret_N77399=0 l_e=0
     while true; do
         (( jm_addDomNodeInterfaces_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N77279 = HttpStoreComponentView__m_view_0(this) ))
+        (( jret_N77399 = HttpStoreComponentView__m_view_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N77279 )); return
+        (( jret_N77399 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(DownloadableInventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(DownloadableInventoryItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(DownloadableInventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(DownloadableInventoryItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -202,7 +202,7 @@ DownloadableInventoryItemView__m_processFile_1__pO__xFileItem() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_itemResourceFile = AbFile__s_createAbFile_1__hS(l_fullPath) ))
+    (( l_itemResourceFile = AbFile__s_createAbFile_1__hS__xString(l_fullPath) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -214,23 +214,23 @@ DownloadableInventoryItemView__m_processFile_1__pO__xFileItem() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_fullPath) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_fullPath) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_fileName) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_fileName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(DownloadableInventoryItemView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_99282aa243116317)), l_fileName), this, jr_str(jr_lit(jls_8a79287398246d07))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(DownloadableInventoryItemView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_99282aa243116317)), l_fileName), this, jr_str(jr_lit(jls_8a79287398246d07))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_file = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer)) ))
+    (( l_file = AbFile__s_createAbFile_1__hS__xString(jm_toString_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(DownloadableInventoryItemView__uget_logUtil(this), jm_getPath_0(l_file), this, jr_str(jr_lit(jls_e1bf5922c9c8e4a9))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(DownloadableInventoryItemView__uget_logUtil(this), jm_getPath_0(l_file), this, jr_str(jr_lit(jls_e1bf5922c9c8e4a9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -242,7 +242,7 @@ DownloadableInventoryItemView__m_processFile_1__pO__xFileItem() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_write_2__hOO__xByteArrayInputStream_AbFile(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file) ))
+    (( jm_write_2__hOO__xInputStream_AbFile(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -265,23 +265,23 @@ DownloadableInventoryItemView__m_unzip_1__pO__xFileItem() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_fullPath) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_fullPath) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_fileName) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_fileName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(DownloadableInventoryItemView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_99282aa243116317)), l_fileName), this, jr_str(jr_lit(jls_bb797ce7125e9ba7))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(DownloadableInventoryItemView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_99282aa243116317)), l_fileName), this, jr_str(jr_lit(jls_bb797ce7125e9ba7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_file = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer)) ))
+    (( l_file = AbFile__s_createAbFile_1__hS__xString(jm_toString_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(DownloadableInventoryItemView__uget_logUtil(this), jm_getPath_0(l_file), this, jr_str(jr_lit(jls_bb797ce7125e9ba7))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(DownloadableInventoryItemView__uget_logUtil(this), jm_getPath_0(l_file), this, jr_str(jr_lit(jls_bb797ce7125e9ba7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -295,7 +295,7 @@ functions -M DownloadableInventoryItemView__m_unzip_1__pO__xFileItem 2 2
 DownloadableInventoryItemView__m_getItemFilePath_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_storeFrontInterface=0 l_filePathData=0 l_stringBuffer=0
-    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
+    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS__xString(jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -307,35 +307,35 @@ DownloadableInventoryItemView__m_getItemFilePath_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getCurrentHostNamePath_0(l_storeFrontInterface)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getCurrentHostNamePath_0(l_storeFrontInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getCategory_0(DownloadableInventoryItemView__uget_itemInterface(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getCategory_0(DownloadableInventoryItemView__uget_itemInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendchar_1__hC(l_stringBuffer, jgetf_SEPARATORCHAR(l_filePathData)) ))
+    (( jm_appendchar_1__hC__xchar(l_stringBuffer, jgetf_SEPARATORCHAR(l_filePathData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getId_0(DownloadableInventoryItemView__uget_itemInterface(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getId_0(DownloadableInventoryItemView__uget_itemInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendchar_1__hC(l_stringBuffer, jgetf_SEPARATORCHAR(l_filePathData)) ))
+    (( jm_appendchar_1__hC__xchar(l_stringBuffer, jgetf_SEPARATORCHAR(l_filePathData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getId_0(DownloadableInventoryItemView__uget_downloadableItem(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getId_0(DownloadableInventoryItemView__uget_downloadableItem(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendchar_1__hC(l_stringBuffer, jgetf_SEPARATORCHAR(l_filePathData)) ))
+    (( jm_appendchar_1__hC__xchar(l_stringBuffer, jgetf_SEPARATORCHAR(l_filePathData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

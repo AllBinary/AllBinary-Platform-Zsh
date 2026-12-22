@@ -70,7 +70,7 @@ OnDemandLoader__m_init_3__pOIS__xImageCache_int_String() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         if (( (jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this))) && (jexc == 0)) )); then
             (( 0 )); return
         elif (( (jexc != 0) )); then
@@ -83,7 +83,7 @@ OnDemandLoader__m_init_3__pOIS__xImageCache_int_String() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     elif (( (jt(jb((l_level != jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))))) && (jexc == 0)) )); then
-        (( l_layerPlacementInterfaceBasicArrayListFactoryInterface = jm_getInstance_1__hI(OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this), l_level) ))
+        (( l_layerPlacementInterfaceBasicArrayListFactoryInterface = jm_getInstance_1__hI__xint(OnDemandLoader__uget_gameLayerPlacementInterfaceBasicArrayListFactoryInterfaceFactory(this), l_level) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -99,25 +99,25 @@ OnDemandLoader__m_init_3__pOIS__xImageCache_int_String() {
 functions -M OnDemandLoader__m_init_3__pOIS__xImageCache_int_String 4 4
 OnDemandLoader__m_initAll_2__pOS__xImageCache_String() {
     local -i this=${1/#$jMIN/$jMINX} p_imageCache=${2/#$jMIN/$jMINX} p_loadingString=${3/#$jMIN/$jMINX}
-    local -i l_imageCache=0 l_loadingString=0 l_index=0 l_portion=0 l_onDemandResources=0 l_onDemandIndex=0 jfirst_N70819=0
+    local -i l_imageCache=0 l_loadingString=0 l_index=0 l_portion=0 l_onDemandResources=0 l_onDemandIndex=0 jfirst_N70915=0
     (( l_imageCache = p_imageCache ))
     (( l_loadingString = p_loadingString ))
     (( l_index = 0 ))
     (( l_portion = 120 ))
     (( l_onDemandResources = 0 ))
     (( l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this)) ))
-    (( jfirst_N70819 = 1 ))
+    (( jfirst_N70915 = 1 ))
     while true; do
-        (( jfirst_N70819 = 0 ))
+        (( jfirst_N70915 = 0 ))
         if (( ((!jt(jb(((l_onDemandIndex = ((((l_onDemandIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex) ))
+        (( l_onDemandResources = jm_remove_1__hI__xint(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()))) )); then
-            (( l_index = jm_initAt_5__hOOISI__xImageCache_0_int_String_int(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index) ))
+            (( l_index = jm_initAt_5__hOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -131,7 +131,7 @@ OnDemandLoader__m_initAll_2__pOS__xImageCache_String() {
 functions -M OnDemandLoader__m_initAll_2__pOS__xImageCache_String 3 3
 OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String() {
     local -i this=${1/#$jMIN/$jMINX} p_layerPlacementInterfaceBasicArrayListFactoryInterface=${2/#$jMIN/$jMINX} p_imageCache=${3/#$jMIN/$jMINX} p_level=${4/#$jMIN/$jMINX} p_loadingString=${5/#$jMIN/$jMINX}
-    local -i l_layerPlacementInterfaceBasicArrayListFactoryInterface=0 l_imageCache=0 l_level=0 l_loadingString=0 l_commonStrings=0 l_portion=0 l_index=0 l_onDemandArray=0 l_onDemandResources=0 l_onDemandIndex=0 jfirst_N71443=0
+    local -i l_layerPlacementInterfaceBasicArrayListFactoryInterface=0 l_imageCache=0 l_level=0 l_loadingString=0 l_commonStrings=0 l_portion=0 l_index=0 l_onDemandArray=0 l_onDemandResources=0 l_onDemandIndex=0 jfirst_N71641=0
     (( l_layerPlacementInterfaceBasicArrayListFactoryInterface = p_layerPlacementInterfaceBasicArrayListFactoryInterface ))
     (( l_imageCache = p_imageCache ))
     (( l_level = p_level ))
@@ -146,24 +146,24 @@ OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFact
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_onDemandArray))), this, jr_str(jr_lit(jls_1116e61cc3e23b36))) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_onDemandArray))), this, jr_str(jr_lit(jls_1116e61cc3e23b36))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_onDemandResources = 0 ))
     (( l_onDemandIndex = jr_alen(l_onDemandArray) ))
-    (( jfirst_N71443 = 1 ))
+    (( jfirst_N71641 = 1 ))
     while true; do
-        (( jfirst_N71443 = 0 ))
+        (( jfirst_N71641 = 0 ))
         if (( ((!jt(jb(((l_onDemandIndex = ((((l_onDemandIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex)) ))
+        (( l_onDemandResources = jm_remove_1__hI__xint(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_onDemandResources != OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()))) )); then
-            (( l_index = jm_initAt_5__hOOISI__xImageCache_0_int_String_int(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index) ))
+            (( l_index = jm_initAt_5__hOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi

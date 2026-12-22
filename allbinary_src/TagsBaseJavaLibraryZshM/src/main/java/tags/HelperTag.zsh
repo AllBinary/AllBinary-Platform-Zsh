@@ -44,8 +44,8 @@ HelperTag__init_1() {
         (( 0 )); return
     fi
     (( HelperTag__initFields(this) ))
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(HelperTag__uget_logUtil(this), jgetf_START(HelperTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(HelperTag__uget_commonStrings(this))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(HelperTag__uget_logUtil(this), jgetf_START(HelperTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(HelperTag__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -71,15 +71,15 @@ functions -M HelperTag__new_1 1 1
 HelperTag__m_setHelper_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( jt(jb((HelperTag__uget_anyType(this) == 0))) )); then
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(HelperTag__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_773530032004e1b8)), jm_toString_0(jm_getPropertiesHashMap_0(this))), this, jr_str(jr_lit(jls_045987f9acbdbe58))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(HelperTag__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_773530032004e1b8)), jm_toString_0(jm_getPropertiesHashMap_0(this))), this, jr_str(jr_lit(jls_045987f9acbdbe58))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( HelperTag__uset_anyType(this, jm_getInstance_2__hUU(HelperTag__uget_tagHelperFactoryInterface(this), jm_getPropertiesHashMap_0(this), HelperTag__uget_pageContext(this))) ))
+        (( HelperTag__uset_anyType(this, jm_getInstance_2__hOO__xHashMap_PageContext(HelperTag__uget_tagHelperFactoryInterface(this), jm_getPropertiesHashMap_0(this), HelperTag__uget_pageContext(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -95,8 +95,8 @@ HelperTag__m_getHelper_0() {
 functions -M HelperTag__m_getHelper_0 1 1
 HelperTag__m_doEndTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(HelperTag__uget_logUtil(this), jr_str(jr_lit(jls_61e541a89152665c)), this, jr_str(jr_lit(jls_e1cd7938c942b134))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(HelperTag__uget_logUtil(this), jr_str(jr_lit(jls_61e541a89152665c)), this, jr_str(jr_lit(jls_e1cd7938c942b134))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

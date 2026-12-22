@@ -49,8 +49,8 @@ BasicAI__clinit() {
     fi
     (( BasicAI__sinit = 1 ))
     (( ArtificialIntelligence__clinit() ))
-    (( BasicAI__sv_AI_VISITOR = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2) ))
-    (( BasicAI__sv_ID = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1) ))
+    (( BasicAI__sv_AI_VISITOR = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 2) ))
+    (( BasicAI__sv_ID = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 1) ))
     (( 0 )); return
 }
 functions -M BasicAI__clinit 0 0
@@ -118,7 +118,7 @@ BasicAI__m_processKeyAI_1__pI() {
     local -i l_key=0
     (( l_key = p_key ))
     if (( jt(jb((l_key != ((-1))))) )); then
-        (( jm_add_1__hU(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI__x0_int(BasicAI__uget_gameKeyEventFactory(this), this, l_key)) ))
+        (( jm_add_1__hO__xGameKeyEvent(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI__xGameKeyEventSourceInterface_int(BasicAI__uget_gameKeyEventFactory(this), this, l_key)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -165,19 +165,19 @@ BasicAI__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_79dbd2bf5bf0cc57))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_79dbd2bf5bf0cc57))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI__xint(jm_getLastKey_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -63,11 +63,11 @@ ColorFillPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_setColor_1__hI(l_graphics, ColorFillPaintable__uget_colorP(this)) ))
+    (( jm_setColor_1__hI__xint(l_graphics, ColorFillPaintable__uget_colorP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(ColorFillPaintable__uget_displayInfoSingleton(this)), jm_getLastHeight_0(ColorFillPaintable__uget_displayInfoSingleton(this))) ))
+    (( jm_fillRect_4__hIIII__xint_int_int_int(l_graphics, 0, 0, jm_getLastWidth_0(ColorFillPaintable__uget_displayInfoSingleton(this)), jm_getLastHeight_0(ColorFillPaintable__uget_displayInfoSingleton(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -55,7 +55,7 @@ AndroidMediaPlayerWrapperListener__init_1() {
     fi
     (( AndroidMediaPlayerWrapperListener__initFields(this) ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(AndroidMediaPlayerWrapperListener__uget_logUtil(this), jgetf_START(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AndroidMediaPlayerWrapperListener__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(AndroidMediaPlayerWrapperListener__uget_logUtil(this), jgetf_START(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AndroidMediaPlayerWrapperListener__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -64,19 +64,19 @@ AndroidMediaPlayerWrapperListener__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setOnCompletionListener_1__hO(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnCompletionListener(this)) ))
+        (( jm_setOnCompletionListener_1__hO__xOnCompletionListener(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnCompletionListener(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setOnBufferingUpdateListener_1__hO(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnBufferingUpdateListener(this)) ))
+        (( jm_setOnBufferingUpdateListener_1__hO__xOnBufferingUpdateListener(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnBufferingUpdateListener(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setOnPreparedListener_1__hO(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnPreparedListener(this)) ))
+        (( jm_setOnPreparedListener_1__hO__xOnPreparedListener(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnPreparedListener(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setOnErrorListener_1__hO(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnErrorListener(this)) ))
+        (( jm_setOnErrorListener_1__hO__xOnErrorListener(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnErrorListener(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -85,7 +85,7 @@ AndroidMediaPlayerWrapperListener__init_1() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AndroidMediaPlayerWrapperListener__uget_logUtil(this), jgetf_EXCEPTION(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AndroidMediaPlayerWrapperListener__uget_logUtil(this), jgetf_EXCEPTION(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -327,7 +327,7 @@ AndroidMediaPlayerOnBufferingUpdateListener__init_2() {
     local -i l_androidMediaPlayerWrapperListener=0
     (( AndroidMediaPlayerOnBufferingUpdateListener__uset_jouter(this, p_jouter) ))
     (( l_androidMediaPlayerWrapperListener = p_androidMediaPlayerWrapperListener ))
-    (( MediaPlayerOnBufferingUpdateListener__init_0(this) ))
+    (( MediaPlayerOnBufferingUpdateListener__init_1(this, p_jouter) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -357,11 +357,11 @@ AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaP
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_b1ae58b947c46afe))), l_i), jr_str(jr_lit(jls_79849975473505fd)))), this, AndroidMediaPlayerOnBufferingUpdateListener__uget_ON_BUFFERING_UPDATE(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jm_toString_0(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_b1ae58b947c46afe))), l_i), jr_str(jr_lit(jls_79849975473505fd)))), this, AndroidMediaPlayerOnBufferingUpdateListener__uget_ON_BUFFERING_UPDATE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnBufferingUpdateListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_DEVICE_UNAVAILABLE()) ))
+    (( jm_update_1__hS__xString(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnBufferingUpdateListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_DEVICE_UNAVAILABLE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -395,7 +395,7 @@ AndroidMediaPlayerOnPreparedListener__init_2() {
     local -i l_androidMediaPlayerWrapperListener=0
     (( AndroidMediaPlayerOnPreparedListener__uset_jouter(this, p_jouter) ))
     (( l_androidMediaPlayerWrapperListener = p_androidMediaPlayerWrapperListener ))
-    (( MediaPlayerOnPreparedListener__init_0(this) ))
+    (( MediaPlayerOnPreparedListener__init_1(this, p_jouter) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -428,11 +428,11 @@ AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jgetf_START(l_commonStrings), this, AndroidMediaPlayerOnPreparedListener__uget_ON_PREPARE(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_START(l_commonStrings), this, AndroidMediaPlayerOnPreparedListener__uget_ON_PREPARE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnPreparedListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_DEVICE_AVAILABLE()) ))
+    (( jm_update_1__hS__xString(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnPreparedListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_DEVICE_AVAILABLE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -466,7 +466,7 @@ AndroidMediaPlayerOnErrorListener__init_2() {
     local -i l_androidMediaPlayerWrapperListener=0
     (( AndroidMediaPlayerOnErrorListener__uset_jouter(this, p_jouter) ))
     (( l_androidMediaPlayerWrapperListener = p_androidMediaPlayerWrapperListener ))
-    (( MediaPlayerOnErrorListener__init_0(this) ))
+    (( MediaPlayerOnErrorListener__init_1(this, p_jouter) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -497,11 +497,11 @@ AndroidMediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jr_lit(jls_d251fe087912af96))), l_what), jr_str(jr_lit(jls_525c17754cc2611a))), l_extra)), this, AndroidMediaPlayerOnErrorListener__uget_ON_ERROR(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jr_lit(jls_d251fe087912af96))), l_what), jr_str(jr_lit(jls_525c17754cc2611a))), l_extra)), this, AndroidMediaPlayerOnErrorListener__uget_ON_ERROR(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnErrorListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_ERROR()) ))
+    (( jm_update_1__hS__xString(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnErrorListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_ERROR()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -536,7 +536,7 @@ AndroidMediaPlayerOnCompletionListener__init_2() {
     local -i l_androidMediaPlayerWrapperListener=0
     (( AndroidMediaPlayerOnCompletionListener__uset_jouter(this, p_jouter) ))
     (( l_androidMediaPlayerWrapperListener = p_androidMediaPlayerWrapperListener ))
-    (( MediaPlayerOnCompletionListener__init_0(this) ))
+    (( MediaPlayerOnCompletionListener__init_1(this, p_jouter) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -569,11 +569,11 @@ AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jgetf_START(l_commonStrings), this, AndroidMediaPlayerOnCompletionListener__uget_ON_COMPLETE(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_START(l_commonStrings), this, AndroidMediaPlayerOnCompletionListener__uget_ON_COMPLETE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnCompletionListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_END_OF_MEDIA()) ))
+    (( jm_update_1__hS__xString(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnCompletionListener__uget_androidMediaPlayerWrapperListener(this)), PlayerListener__sget_END_OF_MEDIA()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

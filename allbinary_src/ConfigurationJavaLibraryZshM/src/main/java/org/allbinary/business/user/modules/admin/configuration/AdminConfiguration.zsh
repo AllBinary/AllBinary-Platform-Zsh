@@ -46,11 +46,11 @@ AdminConfiguration__init_0() {
         (( 0 )); return
     fi
     (( AdminConfiguration__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AdminConfiguration__uset_contextConfigurationInterface(this, jm_getInstance_1__hS(ContextConfigurationInterfaceFactory__s_getInstance_0(), AdminConfigurationData__sget_CONTEXTNAME())) ))
+    (( AdminConfiguration__uset_contextConfigurationInterface(this, jm_getInstance_1__hS__xString(ContextConfigurationInterfaceFactory__s_getInstance_0(), AdminConfigurationData__sget_CONTEXTNAME())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -77,11 +77,11 @@ AdminConfiguration__init_1() {
         (( 0 )); return
     fi
     (( AdminConfiguration__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getFormData_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_request))) ))
+    (( jm_getFormData_1__hO__xHashMap(this, jm_toHashMap_0(RequestParams__new_1(l_request))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,7 +109,7 @@ AdminConfiguration__init_b_1() {
         (( 0 )); return
     fi
     (( AdminConfiguration__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AdminConfiguration__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,7 +136,7 @@ AdminConfiguration__m_getFormData_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_storeHashMap=${2/#$jMIN/$jMINX}
     local -i l_storeHashMap=0
     (( l_storeHashMap = p_storeHashMap ))
-    (( jm_putF_3__hSOS__xString_0_String(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_daefb3d9787ba8bf))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_daefb3d9787ba8bf))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -158,7 +158,7 @@ AdminConfiguration__m_write_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_write_2__hUU(l_cryptFileWriter, ContextConfigurationPathUtil__s_getAbPath_1__hS(AdminConfigurationData__sget_CONTEXTNAME()), jm_toXmlDoc_0(l_contextConfigurationDomDocumentMapping)) ))
+    (( jm_write_2__hOO__xAbPath_Document(l_cryptFileWriter, ContextConfigurationPathUtil__s_getAbPath_1__hS__xString(AdminConfigurationData__sget_CONTEXTNAME()), jm_toXmlDoc_0(l_contextConfigurationDomDocumentMapping)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

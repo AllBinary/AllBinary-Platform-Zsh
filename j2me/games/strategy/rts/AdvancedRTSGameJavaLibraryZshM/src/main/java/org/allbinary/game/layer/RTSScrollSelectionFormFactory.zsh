@@ -76,11 +76,11 @@ RTSScrollSelectionFormFactory__s_getInstance_2__pSA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_menuRectangle = Rectangle__new_3(jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_menuX, 16), l_width, jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0())) ))
+    (( l_menuRectangle = Rectangle__new_3(jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), l_menuX, 16), l_width, jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( MultipleScrollSelectionHorizontalForm__s_createForm_7__hSAOUIUU__xString_ABCustomItemA_Rectangle_0_int_0_0(l_formLabel, l_items, l_menuRectangle, jgetf_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()), 0, jgetf_BLACK(l_basicColorFactory), jgetf_WHITE(l_basicColorFactory)) )); return
+    (( MultipleScrollSelectionHorizontalForm__s_createForm_7__hSAOOIOO__xString_ABCustomItemA_Rectangle_FormType_int_BasicColor_BasicColor(l_formLabel, l_items, l_menuRectangle, jgetf_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()), 0, jgetf_BLACK(l_basicColorFactory), jgetf_WHITE(l_basicColorFactory)) )); return
     (( 0 )); return
 }
 functions -M RTSScrollSelectionFormFactory__s_getInstance_2__pSA 2 2

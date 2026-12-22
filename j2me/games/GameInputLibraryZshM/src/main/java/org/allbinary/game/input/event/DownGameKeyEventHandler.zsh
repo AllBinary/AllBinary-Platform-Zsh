@@ -73,7 +73,7 @@ DownGameKeyEventHandler__m_getInstanceForDevice_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_deviceId=${2/#$jMIN/$jMINX}
     local -i l_deviceId=0 l_playerInputId=0
     (( l_deviceId = p_deviceId ))
-    (( l_playerInputId = jm_getPlayerForDevice_1__hI(DownGameKeyEventHandler__uget_playerInputIdFactory(this), l_deviceId) ))
+    (( l_playerInputId = jm_getPlayerForDevice_1__hI__xint(DownGameKeyEventHandler__uget_playerInputIdFactory(this), l_deviceId) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -112,18 +112,18 @@ DownGameKeyEventHandler__new_0() {
 functions -M DownGameKeyEventHandler__new_0 0 0
 DownGameKeyEventHandler__m_removeAllListeners_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N67439=0
+    local -i l_index=0 jfirst_N67493=0
     (( DownGameKeyEventHandlerBase__m_removeAllListeners_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1)) ))
-    (( jfirst_N67439 = 1 ))
+    (( jfirst_N67493 = 1 ))
     while true; do
-        if (( (!jfirst_N67439) )); then
+        if (( (!jfirst_N67493) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N67439 = 0 ))
+        (( jfirst_N67493 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -140,19 +140,19 @@ DownGameKeyEventHandler__m_removeAllListeners_0() {
 functions -M DownGameKeyEventHandler__m_removeAllListeners_0 1 1
 DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
-    local -i l_eventListenerInterface=0 l_index=0 jfirst_N67640=0
+    local -i l_eventListenerInterface=0 l_index=0 jfirst_N67729=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1)) ))
-    (( jfirst_N67640 = 1 ))
+    (( jfirst_N67729 = 1 ))
     while true; do
-        if (( (!jfirst_N67640) )); then
+        if (( (!jfirst_N67729) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N67640 = 0 ))
+        (( jfirst_N67729 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -169,19 +169,19 @@ DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInt
 functions -M DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface 2 2
 DownGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
-    local -i l_eventListenerInterface=0 l_index=0 jfirst_N67872=0
+    local -i l_eventListenerInterface=0 l_index=0 jfirst_N67999=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
     (( DownGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1)) ))
-    (( jfirst_N67872 = 1 ))
+    (( jfirst_N67999 = 1 ))
     while true; do
-        if (( (!jfirst_N67872) )); then
+        if (( (!jfirst_N67999) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N67872 = 0 ))
+        (( jfirst_N67999 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi

@@ -73,11 +73,11 @@ EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas() {
     local -i l_gameInfo=0 l_myCanvas=0
     (( l_gameInfo = p_gameInfo ))
     (( l_myCanvas = p_myCanvas ))
-    (( jm_setGameOverStr_1__hS(this, EndGameInfo__uget_NORMAL_GAME_OVER(this)) ))
+    (( jm_setGameOverStr_1__hS__xString(this, EndGameInfo__uget_NORMAL_GAME_OVER(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setWinStr_1__hS(this, EndGameInfo__uget_NORMAL_GAME_OVER_WIN(this)) ))
+    (( jm_setWinStr_1__hS__xString(this, EndGameInfo__uget_NORMAL_GAME_OVER_WIN(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -54,7 +54,7 @@ UploadMediaSingleton__initFields() {
 functions -M UploadMediaSingleton__initFields 1 1
 UploadMediaSingleton__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_set=0 l_mediaDataNameArray=0 l_size=0 l_index=0 jfirst_N70017=0 l_mediaDataName=0 l_mediaData=0 l_mediaIOUtil=0 l_RESIZABLE_MEDIA=0 l_readerFileTypes=0 jfirst_N70423=0 l_writerFileTypes=0 jfirst_N70611=0 l_stringBuffer=0
+    local -i l_hashMap=0 l_set=0 l_mediaDataNameArray=0 l_size=0 l_index=0 jfirst_N70063=0 l_mediaDataName=0 l_mediaData=0 l_mediaIOUtil=0 l_RESIZABLE_MEDIA=0 l_readerFileTypes=0 jfirst_N70533=0 l_writerFileTypes=0 jfirst_N70757=0 l_stringBuffer=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -85,12 +85,12 @@ UploadMediaSingleton__init_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70017 = 1 ))
+    (( jfirst_N70063 = 1 ))
     while true; do
-        if (( (!jfirst_N70017) )); then
+        if (( (!jfirst_N70063) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70017 = 0 ))
+        (( jfirst_N70063 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -123,12 +123,12 @@ UploadMediaSingleton__init_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70423 = 1 ))
+    (( jfirst_N70533 = 1 ))
     while true; do
-        if (( (!jfirst_N70423) )); then
+        if (( (!jfirst_N70533) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70423 = 0 ))
+        (( jfirst_N70533 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_readerFileTypes))))) || (jexc != 0)) )); then
             break
         fi
@@ -145,12 +145,12 @@ UploadMediaSingleton__init_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70611 = 1 ))
+    (( jfirst_N70757 = 1 ))
     while true; do
-        if (( (!jfirst_N70611) )); then
+        if (( (!jfirst_N70757) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70611 = 0 ))
+        (( jfirst_N70757 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_writerFileTypes))))) || (jexc != 0)) )); then
             break
         fi
@@ -162,28 +162,28 @@ UploadMediaSingleton__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b492c38c56a84513))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_b492c38c56a84513))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_0(UploadMediaSingleton__uget_readerFileTypesHashMap(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(UploadMediaSingleton__uget_readerFileTypesHashMap(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_226138538870d124))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_226138538870d124))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_0(UploadMediaSingleton__uget_writerFileTypesHashMap(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(UploadMediaSingleton__uget_writerFileTypesHashMap(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(UploadMediaSingleton__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_CONSTRUCTOR(UploadMediaSingleton__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(UploadMediaSingleton__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_CONSTRUCTOR(UploadMediaSingleton__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -236,7 +236,7 @@ UploadMediaSingleton__m_isSupported_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_mediaFileType=${2/#$jMIN/$jMINX}
     local -i l_mediaFileType=0
     (( l_mediaFileType = p_mediaFileType ))
-    (( jb((jt(jm_isReaderSupported_1__hS(this, l_mediaFileType)) && jt(jm_isWriterSupported_1__hS(this, l_mediaFileType)))) )); return
+    (( jb((jt(jm_isReaderSupported_1__hS__xString(this, l_mediaFileType)) && jt(jm_isWriterSupported_1__hS__xString(this, l_mediaFileType)))) )); return
     (( 0 )); return
 }
 functions -M UploadMediaSingleton__m_isSupported_1__pS 2 2
@@ -245,7 +245,7 @@ UploadMediaSingleton__m_isMedia_2__pSS() {
     local -i l_mediaFileType=0 l_aMediaType=0
     (( l_mediaFileType = p_mediaFileType ))
     (( l_aMediaType = p_aMediaType ))
-    (( jb((jt(jm_isReaderMedia_2__hSS(this, l_mediaFileType, l_aMediaType)) && jt(jm_isWriterMedia_2__hSS(this, l_mediaFileType, l_aMediaType)))) )); return
+    (( jb((jt(jm_isReaderMedia_2__hSS__xString_String(this, l_mediaFileType, l_aMediaType)) && jt(jm_isWriterMedia_2__hSS__xString_String(this, l_mediaFileType, l_aMediaType)))) )); return
     (( 0 )); return
 }
 functions -M UploadMediaSingleton__m_isMedia_2__pSS 3 3
@@ -254,7 +254,7 @@ UploadMediaSingleton__m_isReaderMedia_2__pSS() {
     local -i l_mediaFileType=0 l_aMediaType=0
     (( l_mediaFileType = p_mediaFileType ))
     (( l_aMediaType = p_aMediaType ))
-    (( jm_isMedia_3__hSSO__xString_String_0(this, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_readerFileTypesHashMap(this)) )); return
+    (( jm_isMedia_3__hSSO__xString_String_HashMap(this, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_readerFileTypesHashMap(this)) )); return
     (( 0 )); return
 }
 functions -M UploadMediaSingleton__m_isReaderMedia_2__pSS 3 3
@@ -263,7 +263,7 @@ UploadMediaSingleton__m_isWriterMedia_2__pSS() {
     local -i l_mediaFileType=0 l_aMediaType=0
     (( l_mediaFileType = p_mediaFileType ))
     (( l_aMediaType = p_aMediaType ))
-    (( jm_isMedia_3__hSSO__xString_String_0(this, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_writerFileTypesHashMap(this)) )); return
+    (( jm_isMedia_3__hSSO__xString_String_HashMap(this, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_writerFileTypesHashMap(this)) )); return
     (( 0 )); return
 }
 functions -M UploadMediaSingleton__m_isWriterMedia_2__pSS 3 3

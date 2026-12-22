@@ -94,11 +94,11 @@ IIOImageCacheable__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_classNameOf(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_classNameOf(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3fc1db3d9b546086))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3fc1db3d9b546086))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

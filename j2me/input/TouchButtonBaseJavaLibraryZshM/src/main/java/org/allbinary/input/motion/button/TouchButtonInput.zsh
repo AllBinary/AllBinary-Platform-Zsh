@@ -61,7 +61,7 @@ TouchButtonInput__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_2__hIO__xint_0(l_inputFactory, jm_getId_0(this), this) ))
+    (( jm_add_2__hIO__xint_Input(l_inputFactory, jm_getId_0(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,11 +85,11 @@ TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping() {
     local -i l_inputToGameKeyMapping=0 l_gameKey=0 l_e=0 l_commonStrings=0
     (( l_inputToGameKeyMapping = p_inputToGameKeyMapping ))
     while true; do
-        (( l_gameKey = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(this)) ))
+        (( l_gameKey = jm_getInstance_1__hI__xint(l_inputToGameKeyMapping, jm_getId_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( TouchButtonInput__uset_gameKeyEvent(this, jm_getInstanceForInput_2__hOO__x0_GameKey(TouchButtonInput__uget_gameKeyEventFactory(this), this, l_gameKey)) ))
+        (( TouchButtonInput__uset_gameKeyEvent(this, jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_Input(TouchButtonInput__uget_gameKeyEventFactory(this), this, l_gameKey)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -102,7 +102,7 @@ TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(TouchButtonInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(TouchButtonInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

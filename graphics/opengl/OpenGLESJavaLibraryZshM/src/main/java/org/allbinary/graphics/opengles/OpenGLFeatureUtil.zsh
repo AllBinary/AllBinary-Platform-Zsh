@@ -71,7 +71,7 @@ OpenGLFeatureUtil__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( OpenGLFeatureUtil__uset_anyThreed(this, jb((jt(jm_isOpenGL_0(l_openGLConfiguration)) && jt((jb((jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory))) || jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)))))))))) ))
+    (( OpenGLFeatureUtil__uset_anyThreed(this, jb((jt(jm_isOpenGL_0(l_openGLConfiguration)) && jt((jb((jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory))) || jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)))))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

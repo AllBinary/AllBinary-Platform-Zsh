@@ -88,7 +88,7 @@ MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__x
 functions -M MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent 2 2
 MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_aList=${2/#$jMIN/$jMINX}
-    local -i l_aList=0 l_size=0 l_i=0 jfirst_N67100=0
+    local -i l_aList=0 l_size=0 l_i=0 jfirst_N67158=0
     (( l_aList = p_aList ))
     (( l_size = jm_size_0(l_aList) ))
     if (( (jexc != 0) )); then
@@ -100,12 +100,12 @@ MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__p
         (( 0 )); return
     fi
     (( l_i = ji((l_size - 1)) ))
-    (( jfirst_N67100 = 1 ))
+    (( jfirst_N67158 = 1 ))
     while true; do
-        if (( (!jfirst_N67100) )); then
+        if (( (!jfirst_N67158) )); then
             (( l_i = ji((l_i - 1)) ))
         fi
-        (( jfirst_N67100 = 0 ))
+        (( jfirst_N67158 = 0 ))
         if (( (!jt(jb((l_i >= 0)))) )); then
             break
         fi

@@ -91,7 +91,7 @@ WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas() {
     (( l_canvas = p_canvas ))
     while true; do
         if (( (jt(jb((jt(Desktop__s_isDesktopSupported_0()) && jt(jm_isSupported_1__hU(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action())))))) && (jexc == 0)) )); then
-            (( jm_browse_1__hO__xURI(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0))) ))
+            (( jm_browse_1__hO__xURI(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI__xint(WebCommandProcessor__uget_list(this), 0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -107,7 +107,7 @@ WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

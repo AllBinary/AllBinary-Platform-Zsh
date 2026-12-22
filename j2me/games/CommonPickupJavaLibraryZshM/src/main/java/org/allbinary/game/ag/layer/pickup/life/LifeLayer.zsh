@@ -62,7 +62,7 @@ LifeLayer__m_visit_1__pO__xLife() {
     local -i this=${1/#$jMIN/$jMINX} p_lifeInterface=${2/#$jMIN/$jMINX}
     local -i l_lifeInterface=0
     (( l_lifeInterface = p_lifeInterface ))
-    (( jm_add_1__hI(l_lifeInterface, jr_i16(1)) ))
+    (( jm_add_1__hI__xshort(l_lifeInterface, jr_i16(1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

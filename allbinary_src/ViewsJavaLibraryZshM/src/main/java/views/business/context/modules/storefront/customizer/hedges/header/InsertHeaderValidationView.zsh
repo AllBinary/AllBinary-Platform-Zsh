@@ -52,7 +52,7 @@ InsertHeaderValidationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
+    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS__xString(jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -64,7 +64,7 @@ InsertHeaderValidationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( InsertHeaderValidationView__uset_heading(this, HeadingValidation__new_1(l_multipartRequestHashMap)) ))
+    (( InsertHeaderValidationView__uset_heading(this, HeadingValidation__new_b_1(l_multipartRequestHashMap)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -93,8 +93,8 @@ InsertHeaderValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_isValid=0 l_e=0
     while true; do
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(InsertHeaderValidationView__uget_logUtil(this), jr_str(jr_lit(jls_236946c70b499133)), this, jgetf_IS_VALID(InsertHeaderValidationView__uget_commonStrings(this))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(InsertHeaderValidationView__uget_logUtil(this), jr_str(jr_lit(jls_236946c70b499133)), this, jgetf_IS_VALID(InsertHeaderValidationView__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -105,8 +105,8 @@ InsertHeaderValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( jt(jb((l_isValid == 1))) )); then
-            (( jm_insert_2(CustomizerUtil__s_getInstance_0(), jm_getTransformInfoInterface_0(this), jr_strOf(this)) ))
+        if (( jt(jb((l_isValid == Boolean__sget_TRUE()))) )); then
+            (( jm_insert_2__hOO__xTransformInfoInterface_DomNodeInterface(CustomizerUtil__s_getInstance_0(), jm_getTransformInfoInterface_0(this), this) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -117,15 +117,15 @@ InsertHeaderValidationView__m_isValid_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(InsertHeaderValidationView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(InsertHeaderValidationView__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(InsertHeaderValidationView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(InsertHeaderValidationView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -135,28 +135,28 @@ InsertHeaderValidationView__m_isValid_0() {
 functions -M InsertHeaderValidationView__m_isValid_0 1 1
 InsertHeaderValidationView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 jret_N74418=0 l_e=0
+    local -i l_stringBuffer=0 jret_N74586=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_validationInfo_0(InsertHeaderValidationView__uget_heading(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_validationInfo_0(InsertHeaderValidationView__uget_heading(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N74418 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N74586 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N74418 )); return
+        (( jret_N74586 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(InsertHeaderValidationView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(InsertHeaderValidationView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

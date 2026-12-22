@@ -98,7 +98,7 @@ HighScores__m_addHighScore_1__pO__xHighScore() {
     local -i this=${1/#$jMIN/$jMINX} p_newHighScore=${2/#$jMIN/$jMINX}
     local -i l_newHighScore=0
     (( l_newHighScore = p_newHighScore ))
-    (( jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore) ))
+    (( jm_add_1__hO__xAny(HighScores__uget_orderedHighScoresList(this), l_newHighScore) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -138,23 +138,23 @@ HighScores__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_88a0a5d70e0fd4c0))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_88a0a5d70e0fd4c0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, HighScores__uget_heading(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, HighScores__uget_heading(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(HighScores__uget_orderedHighScoresList(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(HighScores__uget_orderedHighScoresList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -60,7 +60,7 @@ BasicFileFilterUtil__s_getInstance_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, l_extension) ))
+    (( jm_add_1__hO__xAny(l_vector, l_extension) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

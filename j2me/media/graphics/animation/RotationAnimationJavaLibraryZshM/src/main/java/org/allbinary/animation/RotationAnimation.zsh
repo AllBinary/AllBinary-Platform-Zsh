@@ -79,7 +79,7 @@ RotationAnimation__m_previousRotationX_0() {
 functions -M RotationAnimation__m_previousRotationX_0 1 1
 RotationAnimation__m_nextRotation_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_adjustAngle_1__hI(RotationAnimation__uget_angleInfo(this), jm_next_0(RotationAnimation__uget_circularIndexUtil(this))) ))
+    (( jm_adjustAngle_1__hI__xint(RotationAnimation__uget_angleInfo(this), jm_next_0(RotationAnimation__uget_circularIndexUtil(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ RotationAnimation__m_nextRotation_0() {
 functions -M RotationAnimation__m_nextRotation_0 1 1
 RotationAnimation__m_previousRotation_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_adjustAngle_1__hI(RotationAnimation__uget_angleInfo(this), jm_previous_0(RotationAnimation__uget_circularIndexUtil(this))) ))
+    (( jm_adjustAngle_1__hI__xint(RotationAnimation__uget_angleInfo(this), jm_previous_0(RotationAnimation__uget_circularIndexUtil(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,7 +109,7 @@ RotationAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0 l_newFrame=0
     (( l_index = p_index ))
-    (( jm_setIndex_1__hI(RotationAnimation__uget_circularIndexUtil(this), l_index) ))
+    (( jm_setIndex_1__hI__xint(RotationAnimation__uget_circularIndexUtil(this), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,7 +117,7 @@ RotationAnimation__m_setFrame_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_adjustAngle_1__hI(RotationAnimation__uget_angleInfo(this), l_newFrame) ))
+    (( jm_adjustAngle_1__hI__xint(RotationAnimation__uget_angleInfo(this), l_newFrame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -154,7 +154,7 @@ RotationAnimation__m_adjustFrameToAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
     (( l_angle = p_angle ))
-    (( jm_adjustFrame_1__hI(this, jm_getValue_0(l_angle)) ))
+    (( jm_adjustFrame_1__hI__xshort(this, jm_getValue_0(l_angle)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -165,7 +165,7 @@ RotationAnimation__m_adjustFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
     (( l_angle = p_angle ))
-    (( jm_setFrame_1__hI(this, jm_getFrameForAngle_2__hII(RotationAnimation__uget_frameUtil(this), l_angle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(RotationAnimation__uget_angleInfo(this))))) ))
+    (( jm_setFrame_1__hI__xint(this, jm_getFrameForAngle_2__hII__xshort_int(RotationAnimation__uget_frameUtil(this), l_angle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(RotationAnimation__uget_angleInfo(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -192,7 +192,7 @@ RotationAnimation__m_getAngleInfoP_0() {
 functions -M RotationAnimation__m_getAngleInfoP_0 1 1
 RotationAnimation__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), IndexedAnimation__m_toString_0(this)), jr_str(jr_lit(jls_79a8a9dee4534c9f))), jm_toString_0(RotationAnimation__uget_circularIndexUtil(this))), jr_str(jr_lit(jls_8defdbe07ef28d48))), jm_toString_0(RotationAnimation__uget_angleInfo(this)))) )); return
+    (( jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), IndexedAnimation__m_toString_0(this)), jr_str(jr_lit(jls_79a8a9dee4534c9f))), jm_toString_0(RotationAnimation__uget_circularIndexUtil(this))), jr_str(jr_lit(jls_8defdbe07ef28d48))), jm_toString_0(RotationAnimation__uget_angleInfo(this)))) )); return
     (( 0 )); return
 }
 functions -M RotationAnimation__m_toString_0 1 1

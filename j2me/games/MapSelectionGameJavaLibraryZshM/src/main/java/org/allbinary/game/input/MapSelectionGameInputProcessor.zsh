@@ -89,23 +89,23 @@ MapSelectionGameInputProcessor__m_process_0() {
 functions -M MapSelectionGameInputProcessor__m_process_0 1 1
 MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N85961=0 l_anyType=0 l_key=0 l_selectedIndex=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N86157=0 l_anyType=0 l_key=0 l_selectedIndex=0
     (( l_list = p_list ))
     (( l_size = jm_size_0(l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N85961 = 1 ))
+    (( jfirst_N86157 = 1 ))
     while true; do
-        if (( (!jfirst_N85961) )); then
+        if (( (!jfirst_N86157) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N85961 = 0 ))
+        (( jfirst_N86157 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_anyType = jm_get_1__hI(l_list, l_index) ))
+        (( l_anyType = jm_get_1__hI__xint(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -115,11 +115,11 @@ MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
         fi
         if (( jt(jb((jt(jb((jt(jb((jt(jb((l_key == Canvas__sget_LEFT()))) || jt(jb((l_key == Canvas__sget_RIGHT())))))) || jt(jb((l_key == Canvas__sget_UP())))))) || jt(jb((l_key == Canvas__sget_DOWN())))))) )); then
             if (( (jt(jm_isTimeTNT_0(MapSelectionGameInputProcessor__uget_inputTimeHelper(this))) && (jexc == 0)) )); then
-                (( jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
+                (( jm_add_1__hO__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_processInputKey_1__hI(jm_getPreGameSelectionForm_0(MapSelectionGameInputProcessor__uget_preGameSelectorPaintable(this)), l_key) ))
+                (( jm_processInputKey_1__hI__xint(jm_getPreGameSelectionForm_0(MapSelectionGameInputProcessor__uget_preGameSelectorPaintable(this)), l_key) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -134,11 +134,11 @@ MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
             fi
             if (( (jt(jb((jt(jb((l_selectedIndex < MapSelectionGameInputProcessor__uget_lockedIndex(this)))) || jt(jnot(jm_isLocked_0(LockedUtil__s_getInstance_0())))))) && (jexc == 0)) )); then
                 if (( (jt(jnot(jm_isRunning_0(MapSelectionGameInputProcessor__uget_abRunnable(this)))) && (jexc == 0)) )); then
-                    (( jm_setRunning_1__hZ(MapSelectionGameInputProcessor__uget_abRunnable(this), 1) ))
+                    (( jm_setRunning_1__hZ__xboolean(MapSelectionGameInputProcessor__uget_abRunnable(this), 1) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(this)) ))
+                    (( jm_processThread_1__hO__xRunnable(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -238,11 +238,11 @@ MapSelectionRunnable__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_track=0 l_wave=0 l_e=0 l_logUtil=0 l_commonStrings=0
     while true; do
-        (( jm_setRunning_1__hZ(this, 1) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
+        (( jm_add_1__hO__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -250,23 +250,23 @@ MapSelectionRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_wave = jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionRunnable__uget_inputProcessor(this)), l_track) ))
+        (( l_wave = jm_getFirstWaveWithTrack_1__hI__xint(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionRunnable__uget_inputProcessor(this)), l_track) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this)))), l_wave) ))
+        (( jm_setCurrentLevel_1__hI__xint(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this)))), l_wave) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this)), 0) ))
+        (( jm_buildGameInit_1__hZ__xboolean(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this)), 0) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionRunnable__uget_inputProcessor(this))) ))
+        (( jm_removeListener_1__hO__xEventListenerInterface(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionRunnable__uget_inputProcessor(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setRunning_1__hZ(this, 0) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -275,7 +275,7 @@ MapSelectionRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_setRunning_1__hZ(this, 0) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -287,7 +287,7 @@ MapSelectionRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

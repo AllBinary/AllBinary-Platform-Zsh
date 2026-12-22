@@ -111,7 +111,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( PreLogUtil__s_putOE_4__hSOSO__xString_0_String_Exception(jr_str(jr_lit(jls_dea9fd9f3fc99b3a)), this, jr_str(jr_lit(jls_930c783b57b5d856)), Exception__new_0()) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jr_str(jr_lit(jls_dea9fd9f3fc99b3a)), this, jr_str(jr_lit(jls_930c783b57b5d856)), Exception__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -124,7 +124,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int() {
     local -i l_originalImage=0 l_rotationInDegrees=0 l_image=0 l_originalAwtImage=0 l_originalJ2SEImage=0 l_j2seImage=0 l_newBufferedImage=0 l_bufferedImage=0
     (( l_originalImage = p_originalImage ))
     (( l_rotationInDegrees = p_rotationInDegrees ))
-    (( l_image = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
+    (( l_image = jm_createImageWH_2__hII__xint_int(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

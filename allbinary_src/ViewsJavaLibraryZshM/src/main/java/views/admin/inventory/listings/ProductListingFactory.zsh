@@ -53,7 +53,7 @@ ProductListingFactory__new_0() {
 functions -M ProductListingFactory__new_0 0 0
 ProductListingFactory__s_getInstance_1__pO() {
     local -i p_searchRequest=${1/#$jMIN/$jMINX}
-    local -i l_searchRequest=0 l_logUtil=0 jret_N70560=0 l_e=0 l_commonStrings=0
+    local -i l_searchRequest=0 l_logUtil=0 jret_N70564=0 l_e=0 l_commonStrings=0
     (( ProductListingFactory__clinit() ))
     (( l_searchRequest = p_searchRequest ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
@@ -61,22 +61,22 @@ ProductListingFactory__s_getInstance_1__pO() {
         (( 0 )); return
     fi
     while true; do
-        (( jret_N70560 = ProductListing__new_1(l_searchRequest) ))
+        (( jret_N70564 = ProductListing__new_1(l_searchRequest) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70560 )); return
+        (( jret_N70564 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_5b689705ec9523ea)), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_5b689705ec9523ea)), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

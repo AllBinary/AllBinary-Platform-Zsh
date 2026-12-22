@@ -46,8 +46,8 @@ WorkflowProperties__init_0() {
         (( 0 )); return
     fi
     (( WorkflowProperties__initFields(this) ))
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(WorkflowProperties__uget_logUtil(this), jr_str(jr_lit(jls_50f73e4a7c64b2c5)), this, jgetf_CONSTRUCTOR(WorkflowProperties__uget_commonStrings(this))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(WorkflowProperties__uget_logUtil(this), jr_str(jr_lit(jls_50f73e4a7c64b2c5)), this, jgetf_CONSTRUCTOR(WorkflowProperties__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -80,8 +80,8 @@ WorkflowProperties__m_getPropertiesHashMap_0() {
 functions -M WorkflowProperties__m_getPropertiesHashMap_0 1 1
 WorkflowProperties__m_doEndTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(WorkflowProperties__uget_logUtil(this), jr_str(jr_lit(jls_61e541a89152665c)), this, jr_str(jr_lit(jls_e1cd7938c942b134))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(WorkflowProperties__uget_logUtil(this), jr_str(jr_lit(jls_61e541a89152665c)), this, jr_str(jr_lit(jls_e1cd7938c942b134))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

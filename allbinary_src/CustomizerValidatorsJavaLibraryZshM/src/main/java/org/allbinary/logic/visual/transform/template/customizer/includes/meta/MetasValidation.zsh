@@ -44,7 +44,7 @@ MetasValidation__init_1() {
         (( 0 )); return
     fi
     (( MetasValidation__initFields(this) ))
-    (( MetasValidation__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(l_storeName)) ))
+    (( MetasValidation__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS__xString(l_storeName)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -68,15 +68,15 @@ MetasValidation__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xMetaValidation(MetasValidation__uget_metaValidationVector(this), l_keywordsMetaValidation) ))
+    (( jm_add_1__hO__xAny(MetasValidation__uget_metaValidationVector(this), l_keywordsMetaValidation) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xMetaValidation(MetasValidation__uget_metaValidationVector(this), l_abstractMetaValidation) ))
+    (( jm_add_1__hO__xAny(MetasValidation__uget_metaValidationVector(this), l_abstractMetaValidation) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xMetaValidation(MetasValidation__uget_metaValidationVector(this), l_descriptionMetaValidation) ))
+    (( jm_add_1__hO__xAny(MetasValidation__uget_metaValidationVector(this), l_descriptionMetaValidation) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,22 +127,22 @@ MetasValidation__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_valid=0 l_e=0
     while true; do
-        (( l_valid = 1 ))
+        (( l_valid = Boolean__sget_TRUE() ))
         (( l_valid )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(MetasValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(MetasValidation__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(MetasValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(MetasValidation__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -152,24 +152,24 @@ MetasValidation__m_isValid_0() {
 functions -M MetasValidation__m_isValid_0 1 1
 MetasValidation__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 jret_N74068=0 l_e=0
+    local -i l_stringBuffer=0 jret_N74227=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N74068 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N74227 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N74068 )); return
+        (( jret_N74227 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(MetasValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(MetasValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -200,13 +200,13 @@ MetasValidation__m_toValidationInfoNode_1__pO__xDocument() {
 functions -M MetasValidation__m_toValidationInfoNode_1__pO__xDocument 2 2
 MetasValidation__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_metaArray=0 l_size=0 l_i=0 jfirst_N74583=0 l_metaValidation=0
+    local -i l_document=0 l_node=0 l_metaArray=0 l_size=0 l_i=0 jfirst_N74811=0 l_metaValidation=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_metaArray = jm_toArrayType_1__hA__xMetaValidationA(MetasValidation__uget_metaValidationVector(this), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this)))) ))
+    (( l_metaArray = jm_toArrayType_1__hA__xObjectA(MetasValidation__uget_metaValidationVector(this), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -215,12 +215,12 @@ MetasValidation__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N74583 = 1 ))
+    (( jfirst_N74811 = 1 ))
     while true; do
-        if (( (!jfirst_N74583) )); then
+        if (( (!jfirst_N74811) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N74583 = 0 ))
+        (( jfirst_N74811 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -228,7 +228,7 @@ MetasValidation__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_metaValidation, l_document)) ))
+        (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_metaValidation, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -72,7 +72,7 @@ PreLogUtil__s_put_3__pSOS() {
     (( l_specialMessage = p_specialMessage ))
     (( l_anyType = p_anyType ))
     (( l_functionName = p_functionName ))
-    (( PreLogUtil__s_putOE_4__hSOSU__xString_Any_String_0(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -113,7 +113,7 @@ PreLogUtil__s_putS_3__pSSS() {
     (( l_specialMessage = p_specialMessage ))
     (( l_className = p_className ))
     (( l_functionName = p_functionName ))
-    (( PreLogUtil__s_putSE_4__hSSSU__xString_String_String_0(l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( PreLogUtil__s_putSE_4__hSSSO__xString_String_String_Any(l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

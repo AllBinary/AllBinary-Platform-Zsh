@@ -64,7 +64,7 @@ HtmlRadioInput__new_4() {
 functions -M HtmlRadioInput__new_4 4 4
 HtmlRadioInput__m_setSelected_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( HtmlValueInput__m_addAttribute_2__hSS(this, HtmlRadioInput__uget_CHECKED(this), jgetf_TRUE_STRING(BooleanFactory__s_getInstance_0())) ))
+    (( HtmlValueInput__m_addAttribute_2__hSS__xString_String(this, HtmlRadioInput__uget_CHECKED(this), jgetf_TRUE_STRING(BooleanFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

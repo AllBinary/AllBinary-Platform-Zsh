@@ -58,7 +58,7 @@ ImageActionScriptOutputProcessor__new_0() {
 functions -M ImageActionScriptOutputProcessor__new_0 0 0
 ImageActionScriptOutputProcessor__s_process_2__pOO() {
     local -i p_imageActionScriptOutputInterface=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
-    local -i l_imageActionScriptOutputInterface=0 l_frame=0 l_logUtil=0 l_commonStrings=0 l_imageTypes=0 l_vector=0 l_size=0 l_index=0 jfirst_N68760=0 l_imageType=0 l_imageIOInterface=0
+    local -i l_imageActionScriptOutputInterface=0 l_frame=0 l_logUtil=0 l_commonStrings=0 l_imageTypes=0 l_vector=0 l_size=0 l_index=0 jfirst_N68807=0 l_imageType=0 l_imageIOInterface=0
     (( ImageActionScriptOutputProcessor__clinit() ))
     (( l_imageActionScriptOutputInterface = p_imageActionScriptOutputInterface ))
     (( l_frame = p_frame ))
@@ -70,7 +70,7 @@ ImageActionScriptOutputProcessor__s_process_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSSS(l_logUtil, jr_concat(jr_str(jr_lit(jls_6c7df1a087f84b2a)), jm_toString_0(l_imageActionScriptOutputInterface)), jr_str(jr_lit(jls_bdf6247965640f4b)), jgetf_PROCESS(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jr_concat(jr_str(jr_lit(jls_6c7df1a087f84b2a)), jm_toString_0(l_imageActionScriptOutputInterface)), jr_str(jr_lit(jls_bdf6247965640f4b)), jgetf_PROCESS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,16 +87,16 @@ ImageActionScriptOutputProcessor__s_process_2__pOO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68760 = 1 ))
+    (( jfirst_N68807 = 1 ))
     while true; do
-        if (( (!jfirst_N68760) )); then
+        if (( (!jfirst_N68807) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68760 = 0 ))
+        (( jfirst_N68807 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_imageType = jm_get_1__hI(l_vector, l_index) ))
+        (( l_imageType = jm_get_1__hI__xint(l_vector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi

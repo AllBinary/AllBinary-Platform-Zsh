@@ -83,7 +83,7 @@ LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBin
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_reusableList = p_reusableList ))
-    (( l_topLeftGeographicMapCellPosition = jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, l_x, l_y) ))
+    (( l_topLeftGeographicMapCellPosition = jm_getCellPositionAtXY_2__hII__xint_int(l_geographicMapInterface, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

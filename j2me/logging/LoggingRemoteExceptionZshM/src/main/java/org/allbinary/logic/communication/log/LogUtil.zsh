@@ -187,19 +187,19 @@ LogUtil__m_put_4__pSOSO__xString_Any_String_Any() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_delete_2__hII(LogUtil__uget_stringBuffer(this), 0, jm_length_0(LogUtil__uget_stringBuffer(this))) ))
+                (( jm_delete_2__hII__xint_int(LogUtil__uget_stringBuffer(this), 0, jm_length_0(LogUtil__uget_stringBuffer(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(LogUtil__uget_stringBuffer(this), l_message) ))
+                (( jm_append_1__hS__xString(LogUtil__uget_stringBuffer(this), l_message) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(LogUtil__uget_stringBuffer(this), jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+                (( jm_append_1__hS__xString(LogUtil__uget_stringBuffer(this), jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(LogUtil__uget_stringBuffer(this), jm_get_0(SpecialMessageUtil__s_getInstance_0())) ))
+                (( jm_append_1__hS__xString(LogUtil__uget_stringBuffer(this), jm_get_0(SpecialMessageUtil__s_getInstance_0())) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -207,7 +207,7 @@ LogUtil__m_put_4__pSOSO__xString_Any_String_Any() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_get_1__hO__xABHashtable(XmlRpcRemoteLogClient__new_1(LogUtil__uget_abeClientInformation(this)), l_hashtable) ))
+                (( jm_get_1__hO__xAny(XmlRpcRemoteLogClient__new_1(LogUtil__uget_abeClientInformation(this)), l_hashtable) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

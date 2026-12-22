@@ -77,7 +77,7 @@ HighScoreTextBox__init_9() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setString_1__hS(jm_getTextFieldItem_0(this), l_username) ))
+        (( jm_setString_1__hS__xString(jm_getTextFieldItem_0(this), l_username) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -107,11 +107,11 @@ HighScoreTextBox__m_initCommands_1__pO__xCommandListener() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommands_1__hO(PostGameCommandFactory__s_getInstance_0(), this) ))
+    (( jm_addCommands_1__hO__xMyCanvas(PostGameCommandFactory__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND()) ))
+    (( jm_addCommand_1__hO__xCommand(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -146,7 +146,7 @@ HighScoreTextBox__m_close_0() {
         (( 0 )); return
     fi
     (( HighScoreTextBox__uset_paintable(this, HighScoreTextBox__uget_pleaseWait(this)) ))
-    (( jm_onChangeRepaint_1__hO(HighScoreTextBox__uget_repaintBehavior(this), this) ))
+    (( jm_onChangeRepaint_1__hO__xCanvas(HighScoreTextBox__uget_repaintBehavior(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -154,7 +154,7 @@ HighScoreTextBox__m_close_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_removeCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND()) ))
+    (( jm_removeCommand_1__hO__xCommand(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -174,7 +174,7 @@ HighScoreTextBox__m_close_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_onChangeRepaint_1__hO(HighScoreTextBox__uget_repaintBehavior(this), this) ))
+    (( jm_onChangeRepaint_1__hO__xCanvas(HighScoreTextBox__uget_repaintBehavior(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -188,7 +188,7 @@ HighScoreTextBox__m_update_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_1__hS(HighScoreTextBox__uget_highScoreUtil(this), l_name) ))
+    (( jm_update_1__hS__xString(HighScoreTextBox__uget_highScoreUtil(this), l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -225,7 +225,7 @@ HighScoreTextBox__m_saveHighScore_0() {
 functions -M HighScoreTextBox__m_saveHighScore_0 1 1
 HighScoreTextBox__m_submit_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_submit_1__hO(HighScoreTextBox__uget_highScoreUtil(this), this) ))
+    (( jm_submit_1__hO__xMyCanvas(HighScoreTextBox__uget_highScoreUtil(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

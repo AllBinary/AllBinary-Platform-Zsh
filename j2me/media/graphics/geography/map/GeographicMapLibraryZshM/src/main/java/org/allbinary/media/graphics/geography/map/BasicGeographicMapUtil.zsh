@@ -77,20 +77,20 @@ BasicGeographicMapUtil__s_getInstance_0() {
 functions -M BasicGeographicMapUtil__s_getInstance_0 0 0
 BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX} p_oldGeographicMapCellPosition=${3/#$jMIN/$jMINX}
-    local -i l_direction=0 l_oldGeographicMapCellPosition=0 l_LOCATION_CHANGE=0 jcont_N69721=0 jswitch_N69721=0
+    local -i l_direction=0 l_oldGeographicMapCellPosition=0 l_LOCATION_CHANGE=0 jcont_N69731=0 jswitch_N69731=0
     (( l_direction = p_direction ))
     (( l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition ))
     (( l_LOCATION_CHANGE = 1 ))
-    (( jcont_N69721 = 0 ))
+    (( jcont_N69731 = 0 ))
     while true; do
-        (( jswitch_N69721 = l_direction ))
-        if (( (jswitch_N69721 == 0) )); then
+        (( jswitch_N69731 = l_direction ))
+        if (( (jswitch_N69731 == 0) )); then
             (( jm_getRow_0(l_oldGeographicMapCellPosition) )); return
-        elif (( (jswitch_N69721 == 1) )); then
+        elif (( (jswitch_N69731 == 1) )); then
             (( jm_getRow_0(l_oldGeographicMapCellPosition) )); return
-        elif (( (jswitch_N69721 == 2) )); then
+        elif (( (jswitch_N69731 == 2) )); then
             (( ji((jm_getRow_0(l_oldGeographicMapCellPosition) + l_LOCATION_CHANGE)) )); return
-        elif (( (jswitch_N69721 == 3) )); then
+        elif (( (jswitch_N69731 == 3) )); then
             (( ji((jm_getRow_0(l_oldGeographicMapCellPosition) - l_LOCATION_CHANGE)) )); return
         else
             (( jthrow(Exception__new_1(jr_str(jr_lit(jls_c08d11e4adc70592)))) ))
@@ -108,20 +108,20 @@ BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition
 functions -M BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition 3 3
 BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_direction=${2/#$jMIN/$jMINX} p_oldGeographicMapCellPosition=${3/#$jMIN/$jMINX}
-    local -i l_direction=0 l_oldGeographicMapCellPosition=0 l_LOCATION_CHANGE=0 jcont_N70056=0 jswitch_N70056=0
+    local -i l_direction=0 l_oldGeographicMapCellPosition=0 l_LOCATION_CHANGE=0 jcont_N70108=0 jswitch_N70108=0
     (( l_direction = p_direction ))
     (( l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition ))
     (( l_LOCATION_CHANGE = 1 ))
-    (( jcont_N70056 = 0 ))
+    (( jcont_N70108 = 0 ))
     while true; do
-        (( jswitch_N70056 = l_direction ))
-        if (( (jswitch_N70056 == 0) )); then
+        (( jswitch_N70108 = l_direction ))
+        if (( (jswitch_N70108 == 0) )); then
             (( ji((jm_getColumn_0(l_oldGeographicMapCellPosition) - l_LOCATION_CHANGE)) )); return
-        elif (( (jswitch_N70056 == 1) )); then
+        elif (( (jswitch_N70108 == 1) )); then
             (( ji((jm_getColumn_0(l_oldGeographicMapCellPosition) + l_LOCATION_CHANGE)) )); return
-        elif (( (jswitch_N70056 == 2) )); then
+        elif (( (jswitch_N70108 == 2) )); then
             (( jm_getColumn_0(l_oldGeographicMapCellPosition) )); return
-        elif (( (jswitch_N70056 == 3) )); then
+        elif (( (jswitch_N70108 == 3) )); then
             (( jm_getColumn_0(l_oldGeographicMapCellPosition) )); return
         else
             (( jthrow(Exception__new_1(jr_str(jr_lit(jls_c08d11e4adc70592)))) ))
@@ -180,7 +180,7 @@ BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographic
 functions -M BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA 2 2
 BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_tiledLayerArray=${3/#$jMIN/$jMINX} p_startIndex=${4/#$jMIN/$jMINX}
-    local -i l_geographicMapInterfaceArray=0 l_tiledLayerArray=0 l_startIndex=0 l_geographicMapInterface=0 l_size=0 l_count=0 l_index=0 jfirst_N70989=0
+    local -i l_geographicMapInterfaceArray=0 l_tiledLayerArray=0 l_startIndex=0 l_geographicMapInterface=0 l_size=0 l_count=0 l_index=0 jfirst_N71152=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
     (( l_tiledLayerArray = p_tiledLayerArray ))
     (( l_startIndex = p_startIndex ))
@@ -191,9 +191,9 @@ BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicM
     fi
     (( l_count = 0 ))
     (( l_index = ji((l_size + l_startIndex)) ))
-    (( jfirst_N70989 = 1 ))
+    (( jfirst_N71152 = 1 ))
     while true; do
-        (( jfirst_N70989 = 0 ))
+        (( jfirst_N71152 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= l_startIndex)))) )); then
             break
         fi
@@ -215,7 +215,7 @@ BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicM
 functions -M BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int 4 4
 BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_dx=${3/#$jMIN/$jMINX} p_dy=${4/#$jMIN/$jMINX}
-    local -i l_geographicMapInterfaceArray=0 l_dx=0 l_dy=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N71357=0
+    local -i l_geographicMapInterfaceArray=0 l_dx=0 l_dy=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N71570=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
@@ -225,9 +225,9 @@ BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int() {
         (( 0 )); return
     fi
     (( l_index = l_size ))
-    (( jfirst_N71357 = 1 ))
+    (( jfirst_N71570 = 1 ))
     while true; do
-        (( jfirst_N71357 = 0 ))
+        (( jfirst_N71570 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
@@ -235,7 +235,7 @@ BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_moveDXY_2__hII(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface), l_dx, l_dy) ))
+        (( jm_moveDXY_2__hII__xint_int(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface), l_dx, l_dy) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -248,7 +248,7 @@ BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int() {
 functions -M BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int 4 4
 BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_geographicMapInterfaceArray=0 l_x=0 l_y=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N71678=0
+    local -i l_geographicMapInterfaceArray=0 l_x=0 l_y=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N71932=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -258,9 +258,9 @@ BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int() {
         (( 0 )); return
     fi
     (( l_index = l_size ))
-    (( jfirst_N71678 = 1 ))
+    (( jfirst_N71932 = 1 ))
     while true; do
-        (( jfirst_N71678 = 0 ))
+        (( jfirst_N71932 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
@@ -268,7 +268,7 @@ BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setPosition_3__hIII(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface), l_x, l_y, jm_getZP_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))) ))
+        (( jm_setPosition_3__hIII__xint_int_int(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface), l_x, l_y, jm_getZP_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))) ))
         if (( (jexc != 0) )); then
             break
         fi

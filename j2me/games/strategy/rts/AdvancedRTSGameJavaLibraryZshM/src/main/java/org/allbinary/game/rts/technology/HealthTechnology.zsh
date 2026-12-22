@@ -129,7 +129,7 @@ HealthTechnology__m_upgrade_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHealth_1__hI(l_unitTechnologySingletonFactory, ji((jm_getHealth_0(l_unitTechnologySingletonFactory) + (ji((jm_getLevel_0(this) * 100)))))) ))
+    (( jm_setHealth_1__hI__xint(l_unitTechnologySingletonFactory, ji((jm_getHealth_0(l_unitTechnologySingletonFactory) + (ji((jm_getLevel_0(this) * 100)))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

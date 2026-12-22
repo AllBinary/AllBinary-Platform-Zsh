@@ -137,8 +137,8 @@ DownloadableItem__init_b_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_value))) && (jexc == 0)) )); then
-        (( DownloadableItem__uset_size(this, Long__s_valueOf_1__hS(l_value)) ))
+    if (( (jt(jnot(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_value))) && (jexc == 0)) )); then
+        (( DownloadableItem__uset_size(this, Long__s_valueOf_1(Long__s_parseLong_1(l_value))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -154,8 +154,8 @@ DownloadableItem__init_b_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_validTime))) && (jexc == 0)) )); then
-        (( DownloadableItem__uset_validTime(this, Long__s_valueOf_1__hS(l_validTime)) ))
+    if (( (jt(jnot(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_validTime))) && (jexc == 0)) )); then
+        (( DownloadableItem__uset_validTime(this, Long__s_valueOf_1(Long__s_parseLong_1(l_validTime))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -186,7 +186,7 @@ DownloadableItem__init_b_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_totalTime = jm_getTotalTime_6__hSSSSSS(TimeUtil__s_getInstance_0(), l_totalYears, l_totalMonths, l_totalDays, l_totalHours, l_totalMinutes, l_totalSeconds) ))
+        (( l_totalTime = jm_getTotalTime_6__hSSSSSS__xString_String_String_String_String_String(TimeUtil__s_getInstance_0(), l_totalYears, l_totalMonths, l_totalDays, l_totalHours, l_totalMinutes, l_totalSeconds) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -229,63 +229,63 @@ DownloadableItem__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, DownloadableItem__u_getId_0(this)) ))
+    (( jm_add_1__hO__xAny(l_values, DownloadableItem__u_getId_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, DownloadableItem__uget_basicItemId(this)) ))
+    (( jm_add_1__hO__xAny(l_values, DownloadableItem__uget_basicItemId(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, DownloadableItem__uget_enabled(this)) ))
+    (( jm_add_1__hO__xAny(l_values, DownloadableItem__uget_enabled(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, jm_getSpecialName_0(this)) ))
+    (( jm_add_1__hO__xAny(l_values, jm_getSpecialName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, jm_getVersion_0(this)) ))
+    (( jm_add_1__hO__xAny(l_values, jm_getVersion_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, jm_getChanges_0(this)) ))
+    (( jm_add_1__hO__xAny(l_values, jm_getChanges_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, jm_getSystem_0(this)) ))
+    (( jm_add_1__hO__xAny(l_values, jm_getSystem_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, jm_getPlatform_0(this)) ))
+    (( jm_add_1__hO__xAny(l_values, jm_getPlatform_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, jm_getLicenseFile_0(this)) ))
+    (( jm_add_1__hO__xAny(l_values, jm_getLicenseFile_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, jm_getFile_0(this)) ))
+    (( jm_add_1__hO__xAny(l_values, jm_getFile_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, jm_toString_0(jm_getSize_0(this))) ))
+    (( jm_add_1__hO__xAny(l_values, jm_toString_0(jm_getSize_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, jm_toString_0(jm_getValidTime_0(this))) ))
+    (( jm_add_1__hO__xAny(l_values, jm_toString_0(jm_getValidTime_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, jm_getRetries_0(this)) ))
+    (( jm_add_1__hO__xAny(l_values, jm_getRetries_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, l_time) ))
+    (( jm_add_1__hO__xAny(l_values, l_time) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_values, l_time) ))
+    (( jm_add_1__hO__xAny(l_values, l_time) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

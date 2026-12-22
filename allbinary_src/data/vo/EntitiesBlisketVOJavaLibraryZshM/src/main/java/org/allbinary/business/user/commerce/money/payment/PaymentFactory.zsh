@@ -53,7 +53,7 @@ PaymentFactory__new_0() {
 functions -M PaymentFactory__new_0 0 0
 PaymentFactory__s_getInstance_1__pO() {
     local -i p_request=${1/#$jMIN/$jMINX}
-    local -i l_request=0 l_logUtil=0 jret_N68986=0 l_e=0 l_commonStrings=0
+    local -i l_request=0 l_logUtil=0 jret_N68990=0 l_e=0 l_commonStrings=0
     (( PaymentFactory__clinit() ))
     (( l_request = p_request ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
@@ -61,11 +61,11 @@ PaymentFactory__s_getInstance_1__pO() {
         (( 0 )); return
     fi
     while true; do
-        (( jret_N68986 = Payment__new_1(l_request) ))
+        (( jret_N68990 = Payment__new_1(l_request) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N68986 )); return
+        (( jret_N68990 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -75,8 +75,8 @@ PaymentFactory__s_getInstance_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_58dc2d20170c70d7)), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_58dc2d20170c70d7)), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

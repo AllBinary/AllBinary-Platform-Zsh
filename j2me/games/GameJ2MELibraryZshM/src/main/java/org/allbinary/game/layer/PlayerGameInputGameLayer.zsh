@@ -48,7 +48,7 @@ PlayerGameInputGameLayer__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(PlayerGameInputGameLayer__uget_logUtil(this), jr_str(jr_lit(jls_f7d2dad15b76dd0b)), this, jgetf_PAINT(l_canvasStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(PlayerGameInputGameLayer__uget_logUtil(this), jr_str(jr_lit(jls_f7d2dad15b76dd0b)), this, jgetf_PAINT(l_canvasStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

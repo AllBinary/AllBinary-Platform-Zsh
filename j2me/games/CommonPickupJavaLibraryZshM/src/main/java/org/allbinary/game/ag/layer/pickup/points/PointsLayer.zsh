@@ -67,7 +67,7 @@ PointsLayer__m_visit_1__pO__xScoreableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_scoreableInterface=${2/#$jMIN/$jMINX}
     local -i l_scoreableInterface=0
     (( l_scoreableInterface = p_scoreableInterface ))
-    (( jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(this)) ))
+    (( jm_addPoints_1__hI__xint(l_scoreableInterface, PointsLayer__uget_points(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

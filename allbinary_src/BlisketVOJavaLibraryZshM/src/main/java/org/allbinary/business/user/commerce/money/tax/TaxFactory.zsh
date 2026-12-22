@@ -86,42 +86,42 @@ TaxFactory__new_0() {
 functions -M TaxFactory__new_0 0 0
 TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_storeFrontInterface=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_storeFrontInterface=0 l_stringBuffer=0 l_abPath=0 l_transformInfoObjectConfigData=0 l_data=0 l_document=0 l_taxNameNodeList=0 l_index=0 jfirst_N74206=0 l_node=0 l_nodeList=0 l_classNameNode=0 l_className=0
+    local -i l_abeClientInformation=0 l_storeFrontInterface=0 l_stringBuffer=0 l_abPath=0 l_transformInfoObjectConfigData=0 l_data=0 l_document=0 l_taxNameNodeList=0 l_index=0 jfirst_N74336=0 l_node=0 l_nodeList=0 l_classNameNode=0 l_className=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getMainPath_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_storeFrontInterface)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(l_storeFrontInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_aa82f62a3b773f2a))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_aa82f62a3b773f2a))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5a33d857d048d57b))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5a33d857d048d57b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -137,7 +137,7 @@ TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInter
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_document = DomDocumentHelper__s_create_1__hS(l_data) ))
+    (( l_document = DomDocumentHelper__s_create_1__hS__xString(l_data) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -146,12 +146,12 @@ TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInter
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74206 = 1 ))
+    (( jfirst_N74336 = 1 ))
     while true; do
-        if (( (!jfirst_N74206) )); then
+        if (( (!jfirst_N74336) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74206 = 0 ))
+        (( jfirst_N74336 = 0 ))
         if (( ((!jt(jb((l_index < jm_getLength_0(l_taxNameNodeList))))) || (jexc != 0)) )); then
             break
         fi
@@ -175,8 +175,8 @@ TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInter
                 fi
                 (( jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className) )); return
             else
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                    (( jm_putF_3__hSOS__xString_0_String(TaxFactory__uget_logUtil(this), jr_str(jr_lit(jls_6cc8399f78cc23ac)), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this))) ))
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                    (( jm_putF_3__hSOS__xString_Any_String(TaxFactory__uget_logUtil(this), jr_str(jr_lit(jls_6cc8399f78cc23ac)), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -185,8 +185,8 @@ TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInter
                 fi
             fi
         else
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(TaxFactory__uget_logUtil(this), jr_str(jr_lit(jls_dfb7dce34da72883)), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this))) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_putF_3__hSOS__xString_Any_String(TaxFactory__uget_logUtil(this), jr_str(jr_lit(jls_dfb7dce34da72883)), this, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

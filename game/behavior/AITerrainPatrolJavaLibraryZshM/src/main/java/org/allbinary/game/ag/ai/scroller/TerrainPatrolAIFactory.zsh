@@ -56,7 +56,7 @@ TerrainPatrolAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameI
     (( l_hashtable = p_hashtable ))
     (( l_ownerLayerInterface = p_ownerLayerInterface ))
     (( l_gameInput = p_gameInput ))
-    (( jm_put_2__hUU(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 220)) ))
+    (( jm_put_2__hOO__xInteger_Integer(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE(), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 220)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -95,7 +95,7 @@ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbF
     local -i l_file=0
     (( l_file = p_file ))
     if (( (jt(jm_isDirectory_0(l_file)) && (jexc == 0)) )); then
-        (( 1 )); return
+        (( Boolean__sget_TRUE() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -104,7 +104,7 @@ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbF
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     (( 0 )); return
 }
@@ -118,11 +118,11 @@ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAb
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS__xAbFile_String(this, l_file, l_fileNameString)) && (jexc == 0)) )); then
+    if (( (jt(jm_booleanValue_0(IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS__xAbFile_String(this, l_file, l_fileNameString))) && (jexc == 0)) )); then
         if (( (jt(jnot((jb((jt(jb((jt(jm_contains_1__hS(l_filePath, jgetf_APPLICATION(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this)))) || jt(jm_contains_1__hS(l_filePath, jgetf_APP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))))))) || jt(jm_contains_1__hS(l_filePath, jgetf_HTML_TEMP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))))))))) && (jexc == 0)) )); then
             if (( (jt(jnot((jb((jt(jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_WINDOWS(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this)))) || jt(jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_UNIX(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))))))))) && (jexc == 0)) )); then
                 if (( (jt(jm_isTracked_1__hO__xAbFile(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this), l_file)) && (jexc == 0)) )); then
-                    (( 1 )); return
+                    (( Boolean__sget_TRUE() )); return
                 elif (( (jexc != 0) )); then
                     (( 0 )); return
                 else
@@ -141,7 +141,7 @@ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAb
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( 0 )); return
+    (( Boolean__sget_FALSE() )); return
     (( 0 )); return
 }
 functions -M DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String 3 3
@@ -158,12 +158,12 @@ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_list, jgetf_JAVA(l_commonFileStrings)) ))
+    (( jm_add_1__hO__xAny(l_list, jgetf_JAVA(l_commonFileStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_filePath = jr_str(jr_lit(jls_c9f0a812021ef562)) ))
-    (( l_result = jm_visit_1__hU(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath)) ))
+    (( l_result = jm_booleanValue_0(jm_visit_1__hO__xAbFile(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS__xString(l_filePath))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

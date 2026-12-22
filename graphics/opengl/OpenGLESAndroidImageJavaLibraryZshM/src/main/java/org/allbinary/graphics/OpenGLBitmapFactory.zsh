@@ -67,7 +67,7 @@ OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig() {
     (( l_width = p_width ))
     (( l_height = p_height ))
     (( l_config = p_config ))
-    (( OpenGLBitmap__new_1(Bitmap__s_createBitmap_3__hIIU__xint_int_0(l_width, l_height, jgetf_bitmapConfig(l_config))) )); return
+    (( OpenGLBitmap__new_1(Bitmap__s_createBitmap_3__hIIO__xint_int_Config(l_width, l_height, jgetf_bitmapConfig(l_config))) )); return
     (( 0 )); return
 }
 functions -M OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig 4 4

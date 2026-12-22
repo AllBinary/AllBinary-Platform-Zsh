@@ -36,7 +36,7 @@ TimedFireAI__clinit() {
     fi
     (( TimedFireAI__sinit = 1 ))
     (( BasicAI__clinit() ))
-    (( TimedFireAI__sv_TIME = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1) ))
+    (( TimedFireAI__sv_TIME = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 1) ))
     (( 0 )); return
 }
 functions -M TimedFireAI__clinit 0 0
@@ -84,8 +84,8 @@ TimedFireAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jt(jm_isTime_1__hL(TimedFireAI__uget_maxFireDelayTimeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && jt(jb((jladd(jm_getLastFireTime_0(l_timeFiredInterface), jgetf_delay(TimedFireAI__uget_maxFireDelayTimeHelper(this))) < jm_getStartTime_0(TimedFireAI__uget_maxFireDelayTimeHelper(this)))))))) && (jexc == 0)) )); then
-        (( BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1()) ))
+    if (( (jt(jb((jt(jm_isTime_1__hL__xlong(TimedFireAI__uget_maxFireDelayTimeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && jt(jb((jladd(jm_getLastFireTime_0(l_timeFiredInterface), jgetf_delay(TimedFireAI__uget_maxFireDelayTimeHelper(this))) < jm_getStartTime_0(TimedFireAI__uget_maxFireDelayTimeHelper(this)))))))) && (jexc == 0)) )); then
+        (( BasicAI__m_processKeyAI_1__hI__xint(this, Canvas__sget_KEY_NUM1()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

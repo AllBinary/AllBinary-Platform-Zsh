@@ -88,8 +88,8 @@ LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManagerEventListener=${2/#$jMIN/$jMINX}
     local -i l_layerManagerEventListener=0
     (( l_layerManagerEventListener = p_layerManagerEventListener ))
-    if (( (jt(jnot(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener) ))
+    if (( (jt(jnot(jm_contains_1__hO__xAny(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -116,7 +116,7 @@ LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface) ))
+    (( jm_remove_1__hO__xAny(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -129,12 +129,12 @@ LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N68384=0 l_layerManagerEventListener=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N68438=0 l_layerManagerEventListener=0 l_e=0
     (( l_eventObject = p_eventObject ))
     (( l_index = jm_size_0(LayerManagerEventHandler__uget_list(this)) ))
-    (( jfirst_N68384 = 1 ))
+    (( jfirst_N68438 = 1 ))
     while true; do
-        (( jfirst_N68384 = 0 ))
+        (( jfirst_N68438 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -152,7 +152,7 @@ LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU__xString_0_String_0(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -173,12 +173,12 @@ LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
 functions -M LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject 2 2
 LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N68876=0 l_layerManagerEventListener=0 l_e=0 l_eventListenerInterfaceList=0 l_eventListenerInterface=0 l_layerManagerEventListenerInterface=0 l_listenerIndex=0
+    local -i l_eventObject=0 l_index=0 jfirst_N69001=0 l_layerManagerEventListener=0 l_e=0 l_eventListenerInterfaceList=0 l_eventListenerInterface=0 l_layerManagerEventListenerInterface=0 l_listenerIndex=0
     (( l_eventObject = p_eventObject ))
     (( l_index = jm_size_0(LayerManagerEventHandler__uget_list(this)) ))
-    (( jfirst_N68876 = 1 ))
+    (( jfirst_N69001 = 1 ))
     while true; do
-        (( jfirst_N68876 = 0 ))
+        (( jfirst_N69001 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -196,7 +196,7 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU__xString_0_String_0(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -228,7 +228,7 @@ LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU__xString_0_String_0(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(LayerManagerEventHandler__uget_logUtil(this), jgetf_EXCEPTION(LayerManagerEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi

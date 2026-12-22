@@ -74,7 +74,7 @@ PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_canvas=${2/#$jMIN/$jMINX}
     local -i l_canvas=0
     (( l_canvas = p_canvas ))
-    (( jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas) ))
+    (( jm_addCommands_1__hO__xCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

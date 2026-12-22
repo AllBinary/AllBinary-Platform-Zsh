@@ -61,7 +61,7 @@ ImmutableBasicArrayList__m_add_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_e=${2/#$jMIN/$jMINX}
     local -i l_e=0
     (( l_e = p_e ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(ImmutableBasicArrayList__uget_name(this), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(ImmutableBasicArrayList__uget_name(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -74,7 +74,7 @@ ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any() {
     local -i l_index=0 l_element=0
     (( l_index = p_index ))
     (( l_element = p_element ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(ImmutableBasicArrayList__uget_name(this), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(ImmutableBasicArrayList__uget_name(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

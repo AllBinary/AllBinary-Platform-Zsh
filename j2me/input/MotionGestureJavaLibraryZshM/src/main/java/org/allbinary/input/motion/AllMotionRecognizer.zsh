@@ -104,7 +104,7 @@ AllMotionRecognizer__m_processStartMotionEvent_4__pIIII() {
     (( l_y = p_y ))
     (( l_deviceId = p_deviceId ))
     (( l_modifiers = p_modifiers ))
-    if (( (jt(jm_pressTouchButtonInput_3__hIII(AllMotionRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) && (jexc == 0)) )); then
+    if (( (jt(jm_pressTouchButtonInput_3__hIII__xint_int_int(AllMotionRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) && (jexc == 0)) )); then
         (( AllMotionRecognizer__uset_touchButtonProcessing(this, 1) ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -114,15 +114,15 @@ AllMotionRecognizer__m_processStartMotionEvent_4__pIIII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setX_1__hI(l_point, l_x) ))
+        (( jm_setX_1__hI__xint(l_point, l_x) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setY_1__hI(l_point, l_y) ))
+        (( jm_setY_1__hI__xint(l_point, l_y) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
+        (( jm_processPressedMotionEvent_3__hOII__xGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -137,7 +137,7 @@ AllMotionRecognizer__m_processEndMotionEvent_4__pIIII() {
     (( l_y = p_y ))
     (( l_deviceId = p_deviceId ))
     (( l_modifiers = p_modifiers ))
-    if (( (jt(jm_releaseTouchButtonInput_3__hIII(AllMotionRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) && (jexc == 0)) )); then
+    if (( (jt(jm_releaseTouchButtonInput_3__hIII__xint_int_int(AllMotionRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) && (jexc == 0)) )); then
         :
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -147,15 +147,15 @@ AllMotionRecognizer__m_processEndMotionEvent_4__pIIII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setX_1__hI(l_point, l_x) ))
+        (( jm_setX_1__hI__xint(l_point, l_x) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setY_1__hI(l_point, l_y) ))
+        (( jm_setY_1__hI__xint(l_point, l_y) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
+        (( jm_processReleasedMotionEvent_3__hOII__xGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -174,7 +174,7 @@ AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII() {
     (( l_deviceId = p_deviceId ))
     (( l_modifiers = p_modifiers ))
     if (( jt(AllMotionRecognizer__uget_touchButtonProcessing(this)) )); then
-        (( jm_pressTouchButtonInput_3__hIII(AllMotionRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId) ))
+        (( jm_pressTouchButtonInput_3__hIII__xint_int_int(AllMotionRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -184,15 +184,15 @@ AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setX_1__hI(l_point, l_x) ))
+        (( jm_setX_1__hI__xint(l_point, l_x) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setY_1__hI(l_point, l_y) ))
+        (( jm_setY_1__hI__xint(l_point, l_y) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
+        (( jm_processDraggedMotionEvent_3__hOII__xGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -214,15 +214,15 @@ AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setX_1__hI(l_point, l_x) ))
+        (( jm_setX_1__hI__xint(l_point, l_x) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setY_1__hI(l_point, l_y) ))
+        (( jm_setY_1__hI__xint(l_point, l_y) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
+        (( jm_processMovedMotionEvent_3__hOII__xGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -241,15 +241,15 @@ AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setX_1__hI(l_point, l_x) ))
+    (( jm_setX_1__hI__xint(l_point, l_x) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setY_1__hI(l_point, l_y) ))
+    (( jm_setY_1__hI__xint(l_point, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
+    (( jm_processScrolledMotionEvent_3__hOII__xGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

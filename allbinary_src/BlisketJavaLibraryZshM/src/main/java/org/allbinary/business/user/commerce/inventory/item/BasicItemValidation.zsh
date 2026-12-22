@@ -73,7 +73,7 @@ BasicItemValidation__m_isValid_0() {
     local -i l_stringValidationUtil=0 l_e=0
     while true; do
         if (( (jt(jb((jt(jb((jt(jb((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
@@ -81,126 +81,126 @@ BasicItemValidation__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jb((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getId_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
-            (( 0 )); return
+        if (( (jt(jb((jt(jb((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS__xString(l_stringValidationUtil, jm_getId_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jb((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
-            (( 0 )); return
+        if (( (jt(jb((jt(jb((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS__xString(l_stringValidationUtil, jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jb((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
-            (( 0 )); return
+        if (( (jt(jb((jt(jb((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS__xString(l_stringValidationUtil, jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) > BasicItemValidation__uget_MAXWEIGHT(this))))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jb((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
-            (( 0 )); return
+        if (( (jt(jb((jt(jb((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS__xString(l_stringValidationUtil, jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getSummary_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getDescription_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXBLOB())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getCategory_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getType_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jnot(jm_isValid_0(jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getGroups_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getOptions_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
-        (( 1 )); return
+        (( Boolean__sget_TRUE() )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(BasicItemValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(BasicItemValidation__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(BasicItemValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(BasicItemValidation__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -210,14 +210,14 @@ BasicItemValidation__m_isValid_0() {
 functions -M BasicItemValidation__m_isValid_0 1 1
 BasicItemValidation__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_stringValidationUtil=0 jret_N78487=0 l_e=0
+    local -i l_stringBuffer=0 l_stringValidationUtil=0 jret_N80432=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_ef819a9c709d465f)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_ef819a9c709d465f)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -228,8 +228,8 @@ BasicItemValidation__m_validationInfo_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jb((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getId_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_45e044043fdd50b1))) ))
+        if (( (jt(jb((jt(jb((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS__xString(l_stringValidationUtil, jm_getId_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_45e044043fdd50b1))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -237,15 +237,15 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_0c4bec54e72227e8)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_0c4bec54e72227e8)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jb((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2480fdd0c4d087d8))) ))
+        if (( (jt(jb((jt(jb((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS__xString(l_stringValidationUtil, jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_2480fdd0c4d087d8))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -253,15 +253,15 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_eda991465d66fc24)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_eda991465d66fc24)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jb((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_30448d291ded46d9))) ))
+        if (( (jt(jb((jt(jb((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS__xString(l_stringValidationUtil, jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_30448d291ded46d9))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -269,15 +269,15 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) > BasicItemValidation__uget_MAXWEIGHT(this))))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_fdaa94a8fa743c84)), jr_strOfLong(BasicItemValidation__uget_MAXWEIGHT(this))), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_fdaa94a8fa743c84)), jr_strOfLong(BasicItemValidation__uget_MAXWEIGHT(this))), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jb((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_d4b99894694b070f))) ))
+        if (( (jt(jb((jt(jb((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) != 0))) && jt(jnot(jm_isNumber_1__hS__xString(l_stringValidationUtil, jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_d4b99894694b070f))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -285,7 +285,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_4cfda5aa06e72608)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_4cfda5aa06e72608)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -293,7 +293,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_42c3d855293b53e9)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_42c3d855293b53e9)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -301,7 +301,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getSummary_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_cc22593175ab16de)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_cc22593175ab16de)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -309,7 +309,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getDescription_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXBLOB())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_5860b8583f6249b0)), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_5860b8583f6249b0)), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -317,7 +317,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_997e5e3f267330e6)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_997e5e3f267330e6)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -325,7 +325,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getCategory_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_bcd6fd565e07f232)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_bcd6fd565e07f232)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -333,7 +333,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getType_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_9fd07afba3509088)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_9fd07afba3509088)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_dfe0ca467efc503d)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -341,7 +341,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jnot(jm_isValid_0(jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)))))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_ace8788e384c263e)), jr_strOfLong(BasicItemValidation__uget_MAXPRICE(this))), jr_str(jr_lit(jls_c11e84ba709329a9)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_ace8788e384c263e)), jr_strOfLong(BasicItemValidation__uget_MAXPRICE(this))), jr_str(jr_lit(jls_c11e84ba709329a9)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -349,7 +349,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_157f7a160e475243)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_157f7a160e475243)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -357,7 +357,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_8b5cb595a08a9adb)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_8b5cb595a08a9adb)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -365,7 +365,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getGroups_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_1a75a4f04e40cef2)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_1a75a4f04e40cef2)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -373,7 +373,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getOptions_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_179b6485fcefc6f3)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_179b6485fcefc6f3)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -381,7 +381,7 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_7f247ac836649737)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_7f247ac836649737)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -389,25 +389,25 @@ BasicItemValidation__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jt(jb((jt(jb((jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this)) == 0))) || jt(jb((jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) < 1)))))) || jt(jb((jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_2854215242282c06)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_2854215242282c06)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_064060fb7fdd7a04)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jret_N78487 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N80432 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N78487 )); return
+        (( jret_N80432 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(BasicItemValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(BasicItemValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

@@ -40,7 +40,7 @@ Time__init_1() {
         (( 0 )); return
     fi
     (( Time__initFields(this) ))
-    (( Time__uset_timeLong(this, Long__new_1(l_time)) ))
+    (( Time__uset_timeLong(this, Long__new_1(Long__s_parseLong_1(l_time))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

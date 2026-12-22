@@ -112,23 +112,23 @@ InputMapping__m_remove_2__pOO__xInput_Input() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_START_LABEL(CommonLabels__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_START_LABEL(CommonLabels__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(l_stringUtil, l_input)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b94c0891000282f6))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_b94c0891000282f6))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(l_stringUtil, l_mappedToInput)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_c2b6d66bd90dd495))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_c2b6d66bd90dd495))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,63 +136,63 @@ InputMapping__m_remove_2__pOO__xInput_Input() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hO__xInput(l_list, l_mappedToInput)) && (jexc == 0)) )); then
-        (( jm_remove_1__hO__xInput(l_list, l_mappedToInput) ))
+    if (( (jt(jm_contains_1__hO__xAny(l_list, l_mappedToInput)) && (jexc == 0)) )); then
+        (( jm_remove_1__hO__xAny(l_list, l_mappedToInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_remove_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput) ))
+        (( jm_remove_1__hO__xAny(InputMapping__uget_mappedList(this), l_mappedToInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+        (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_369d7b4b413e51f6))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_369d7b4b413e51f6))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(l_stringUtil, l_input)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b94c0891000282f6))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_b94c0891000282f6))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(l_stringUtil, l_mappedToInput)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_c2b6d66bd90dd495))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_c2b6d66bd90dd495))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+        (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0b86e18ba190b64d))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0b86e18ba190b64d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(l_stringUtil, l_input)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b94c0891000282f6))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_b94c0891000282f6))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(l_stringUtil, l_mappedToInput)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_c2b6d66bd90dd495))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_c2b6d66bd90dd495))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -220,12 +220,12 @@ InputMapping__m_add_2__pOO__xInput_Input() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_contains_1__hO__xInput(l_list, l_mappedToInput))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xInput(l_list, l_mappedToInput) ))
+    if (( (jt(jnot(jm_contains_1__hO__xAny(l_list, l_mappedToInput))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(l_list, l_mappedToInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput) ))
+        (( jm_add_1__hO__xAny(InputMapping__uget_mappedList(this), l_mappedToInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -239,7 +239,7 @@ InputMapping__m_isMapped_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_input=${2/#$jMIN/$jMINX}
     local -i l_input=0
     (( l_input = p_input ))
-    (( jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input) )); return
+    (( jm_contains_1__hO__xAny(InputMapping__uget_mappedList(this), l_input) )); return
     (( 0 )); return
 }
 functions -M InputMapping__m_isMapped_1__pO__xInput 2 2
@@ -247,7 +247,7 @@ InputMapping__m_getMappedInput_1__pO__xInput() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
     local -i l_id=0 l_mappingInputCanBeNullList=0 l_list=0
     (( l_id = p_id ))
-    (( l_mappingInputCanBeNullList = jm_get_1__hO__xInput(InputMapping__uget_hashtable(this), l_id) ))
+    (( l_mappingInputCanBeNullList = jm_get_1__hO__xAny(InputMapping__uget_hashtable(this), l_id) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

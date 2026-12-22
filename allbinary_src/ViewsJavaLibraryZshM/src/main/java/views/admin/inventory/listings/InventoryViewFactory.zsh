@@ -53,7 +53,7 @@ InventoryViewFactory__new_0() {
 functions -M InventoryViewFactory__new_0 0 0
 InventoryViewFactory__s_getInstance_1__pO() {
     local -i p_searchRequest=${1/#$jMIN/$jMINX}
-    local -i l_searchRequest=0 l_logUtil=0 jret_N69675=0 l_e=0 l_commonStrings=0
+    local -i l_searchRequest=0 l_logUtil=0 jret_N69679=0 l_e=0 l_commonStrings=0
     (( InventoryViewFactory__clinit() ))
     (( l_searchRequest = p_searchRequest ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
@@ -61,22 +61,22 @@ InventoryViewFactory__s_getInstance_1__pO() {
         (( 0 )); return
     fi
     while true; do
-        (( jret_N69675 = InventorySearch__new_1(l_searchRequest) ))
+        (( jret_N69679 = InventorySearch__new_1(l_searchRequest) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N69675 )); return
+        (( jret_N69679 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_b41a74eba9d19659)), jr_str(jr_lit(jls_b587a053bede793a)), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_b41a74eba9d19659)), jr_str(jr_lit(jls_b587a053bede793a)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

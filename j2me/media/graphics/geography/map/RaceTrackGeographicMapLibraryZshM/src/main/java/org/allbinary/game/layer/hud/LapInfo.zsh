@@ -105,27 +105,27 @@ LapInfo__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ce8bef1691b92fba))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ce8bef1691b92fba))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isDone_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isDone_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c1528bdd23c251f2))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c1528bdd23c251f2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getCurrentLap_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_76d3065dc70aa564))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_76d3065dc70aa564))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getTotalLaps_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

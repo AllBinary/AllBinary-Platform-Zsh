@@ -47,7 +47,7 @@ LoadGameForm__init_4() {
         (( 0 )); return
     fi
     (( LoadGameForm__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(LoadGameForm__uget_logUtil(this), jgetf_START(LoadGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LoadGameForm__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(LoadGameForm__uget_logUtil(this), jgetf_START(LoadGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LoadGameForm__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -86,15 +86,15 @@ LoadGameForm__m_initCommands_1__pO__xCommandListener() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, jgetf_LOAD_FILE(l_gameCommandsFactory)) ))
+    (( jm_addCommand_1__hO__xCommand(this, jgetf_LOAD_FILE(l_gameCommandsFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, jgetf_DELETE_FILE(l_gameCommandsFactory)) ))
+    (( jm_addCommand_1__hO__xCommand(this, jgetf_DELETE_FILE(l_gameCommandsFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory)) ))
+    (( jm_addCommand_1__hO__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -125,7 +125,7 @@ LoadGameForm__m_update_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_appendItem_2__hOO__x0_StringItem(LoadGameForm__uget_meUtil(this), this, StringItem__new_3(jr_str(jr_lit(jls_a009317d0f116041)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), LcduiItem__sget_PLAIN())) ))
+        (( jm_appendItem_2__hOO__xForm_LcduiItem(LoadGameForm__uget_meUtil(this), this, StringItem__new_3(jr_str(jr_lit(jls_a009317d0f116041)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), LcduiItem__sget_PLAIN())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -149,14 +149,14 @@ LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int() {
         (( 0 )); return
     fi
     if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
-        (( jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1) ))
+        (( jm_setSelectedIndex_2__hIZ__xint_boolean(l_choiceGroup, 0, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendItem_2__hOO__x0_ChoiceGroup(LoadGameForm__uget_meUtil(this), this, l_choiceGroup) ))
+    (( jm_appendItem_2__hOO__xForm_LcduiItem(LoadGameForm__uget_meUtil(this), this, l_choiceGroup) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -165,7 +165,7 @@ LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int() {
 functions -M LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int 4 4
 LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_ADDING_CHOICE=0 l_choiceGroup=0 l_size=0 l_index=0 jfirst_N80856=0 l_anyType=0
+    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_ADDING_CHOICE=0 l_choiceGroup=0 l_size=0 l_index=0 jfirst_N81080=0 l_anyType=0
     (( l_list = p_list ))
     (( l_name = p_name ))
     (( l_option = p_option ))
@@ -180,12 +180,12 @@ LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80856 = 1 ))
+    (( jfirst_N81080 = 1 ))
     while true; do
-        if (( (!jfirst_N80856) )); then
+        if (( (!jfirst_N81080) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80856 = 0 ))
+        (( jfirst_N81080 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -193,11 +193,11 @@ LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(LoadGameForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_ADDING_CHOICE), jm_toString_0(l_anyType))), this, l_METHOD_NAME) ))
+        (( jm_putF_3__hSOS__xString_Any_String(LoadGameForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), l_ADDING_CHOICE), jm_toString_0(l_anyType))), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_2__hSU__xString_0(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE()) ))
+        (( jm_append_2__hSO__xString_Image(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -213,7 +213,7 @@ LoadGameForm__m_getSelectedId_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_choiceGroup=0
     if (( jt(LoadGameForm__uget_areChoices(this)) )); then
-        (( l_choiceGroup = jm_get_1__hI(this, 0) ))
+        (( l_choiceGroup = jm_get_1__hI__xint(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -228,11 +228,11 @@ LoadGameForm__m_getSelectedText_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_choiceGroup=0 l_value=0
     if (( jt(LoadGameForm__uget_areChoices(this)) )); then
-        (( l_choiceGroup = jm_get_1__hI(this, 0) ))
+        (( l_choiceGroup = jm_get_1__hI__xint(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_value = jm_intValue_0(Integer__s_valueOfString_1(jm_getString_1__hI(l_choiceGroup, jm_getSelectedIndex_0(l_choiceGroup)))) ))
+        (( l_value = jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(jm_getString_1__hI__xint(l_choiceGroup, jm_getSelectedIndex_0(l_choiceGroup))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

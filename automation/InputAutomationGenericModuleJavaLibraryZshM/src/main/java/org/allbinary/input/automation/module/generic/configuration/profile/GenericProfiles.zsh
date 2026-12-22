@@ -116,7 +116,7 @@ GenericProfiles__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_document = DomDocumentHelper__s_create_1__hS(jm_substring_2__hII(l_data, 0, ji((l_endIndex + 1)))) ))
+        (( l_document = DomDocumentHelper__s_create_1__hS__xString(jm_substring_2__hII(l_data, 0, ji((l_endIndex + 1)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -124,12 +124,12 @@ GenericProfiles__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(GenericProfiles__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c9378410b9b7330b)), jr_strOf(jm_getLength_0(l_nodeList))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GenericProfiles__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c9378410b9b7330b)), jr_strOfLong(jm_getLength_0(l_nodeList))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((l_nodeList != 0))) )); then
-            (( jm_initProfiles_1__hU(this, jm_item_1__hI(l_nodeList, 0)) ))
+            (( jm_initProfiles_1__hO__xNode(this, jm_item_1__hI(l_nodeList, 0)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -139,14 +139,14 @@ GenericProfiles__init_1() {
                 (( 0 )); return
             fi
         fi
-        (( jm_putF_3__hSOS__xString_0_String(GenericProfiles__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_ee807fff3fb46ebd)), jr_strOfLong(jm_size_0(GenericProfiles__uget_hashMap(this)))), jr_str(jr_lit(jls_796c54553e7109be))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GenericProfiles__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_ee807fff3fb46ebd)), jr_strOfLong(jm_size_0(GenericProfiles__uget_hashMap(this)))), jr_str(jr_lit(jls_796c54553e7109be))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_putF_3__hSOS__xString_0_String(GenericProfiles__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b68635dd9542051b)), l_fileName), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GenericProfiles__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b68635dd9542051b)), l_fileName), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -172,19 +172,19 @@ GenericProfiles__new_1() {
 functions -M GenericProfiles__new_1 1 1
 GenericProfiles__m_initProfiles_1__pO__xNode() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N73060=0 l_profileNameNode=0 l_genericProfile=0
+    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N73266=0 l_profileNameNode=0 l_genericProfile=0
     (( l_node = p_node ))
     (( l_nodeList = jm_getChildNodes_0(l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73060 = 1 ))
+    (( jfirst_N73266 = 1 ))
     while true; do
-        if (( (!jfirst_N73060) )); then
+        if (( (!jfirst_N73266) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73060 = 0 ))
+        (( jfirst_N73266 = 0 ))
         if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
@@ -201,7 +201,7 @@ GenericProfiles__m_initProfiles_1__pO__xNode() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(jm_getDefaultListModelHelper_0(this), jm_getName_0(l_genericProfile)) ))
+            (( jm_add_1__hS__xString(jm_getDefaultListModelHelper_0(this), jm_getName_0(l_genericProfile)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -234,7 +234,7 @@ GenericProfiles__m_get_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(GenericProfiles__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_3bfbda082861183a)), l_name), jr_str(jr_lit(jls_07e1f18d0bca6eb1))), jr_strOf(GenericProfiles__uget_hashMap(this))), this, jgetf_GET(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GenericProfiles__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_3bfbda082861183a)), l_name), jr_str(jr_lit(jls_07e1f18d0bca6eb1))), jr_strOf(GenericProfiles__uget_hashMap(this))), this, jgetf_GET(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -247,11 +247,11 @@ GenericProfiles__m_add_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
     local -i l_name=0
     (( l_name = p_name ))
-    (( jm_put_2__hSO__xString_GenericProfile(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_1(l_name)) ))
+    (( jm_put_2__hSO__xString_GenericProfile(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_b_1(l_name)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(jm_getDefaultListModelHelper_0(this), l_name) ))
+    (( jm_add_1__hS__xString(jm_getDefaultListModelHelper_0(this), l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -274,7 +274,7 @@ GenericProfiles__m_remove_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_remove_1__hS(jm_getDefaultListModelHelper_0(this), l_name) ))
+    (( jm_remove_1__hS__xString(jm_getDefaultListModelHelper_0(this), l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -291,7 +291,7 @@ GenericProfiles__m_remove_1__pS() {
 functions -M GenericProfiles__m_remove_1__pS 2 2
 GenericProfiles__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_set=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N74364=0 l_genericProfile=0
+    local -i l_document=0 l_node=0 l_set=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N74780=0 l_genericProfile=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, GenericProfilesData__sget_NAME()) ))
     if (( (jexc != 0) )); then
@@ -310,12 +310,12 @@ GenericProfiles__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74364 = 1 ))
+    (( jfirst_N74780 = 1 ))
     while true; do
-        if (( (!jfirst_N74364) )); then
+        if (( (!jfirst_N74780) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74364 = 0 ))
+        (( jfirst_N74780 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -323,7 +323,7 @@ GenericProfiles__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfile, l_document)) ))
+        (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfile, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -365,7 +365,7 @@ GenericProfiles__m_save_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_documentString = XmlDocumentHelper__s_toString_1__hO(jm_toXmlDoc_0(this)) ))
+    (( l_documentString = XmlDocumentHelper__s_toString_1__hO__xDocument(jm_toXmlDoc_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

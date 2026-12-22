@@ -66,21 +66,21 @@ LogHelper__new_2() {
 functions -M LogHelper__new_2 2 2
 LogHelper__m_drop_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N71804=0 l_e=0 l_error=0
+    local -i jret_N71817=0 l_e=0 l_error=0
     while true; do
-        (( jret_N71804 = jm_dropTable_0(jm_getLogTableEntityInstance_0(LogTableEntityFactory__s_getInstance_0())) ))
+        (( jret_N71817 = jm_dropTable_0(jm_getLogTableEntityInstance_0(LogTableEntityFactory__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71804 )); return
+        (( jret_N71817 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_46b8ecd360cf172c)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(LogHelper__uget_logUtil(this), jgetf_EXCEPTION(LogHelper__uget_commonStrings(this)), this, jgetf_DROP(LogHelper__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(LogHelper__uget_logUtil(this), jgetf_EXCEPTION(LogHelper__uget_commonStrings(this)), this, jgetf_DROP(LogHelper__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -97,21 +97,21 @@ LogHelper__m_drop_0() {
 functions -M LogHelper__m_drop_0 1 1
 LogHelper__m_create_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N72092=0 l_e=0 l_error=0
+    local -i jret_N72149=0 l_e=0 l_error=0
     while true; do
-        (( jret_N72092 = jm_createTable_0(jm_getLogTableEntityInstance_0(LogTableEntityFactory__s_getInstance_0())) ))
+        (( jret_N72149 = jm_createTable_0(jm_getLogTableEntityInstance_0(LogTableEntityFactory__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72092 )); return
+        (( jret_N72149 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_a4c3ac852efb01fa)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(LogHelper__uget_logUtil(this), jgetf_EXCEPTION(LogHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6e00c92b5a2a8939)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(LogHelper__uget_logUtil(this), jgetf_EXCEPTION(LogHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6e00c92b5a2a8939)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -135,12 +135,12 @@ LogHelper__m_restore_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_restoreTable_2__hOO__xLogTableEntity_0(AbSqlTableUtil__s_getInstance_0(), l_logTableEntity, LogHelper__uget_portion(this)) ))
+        (( l_result = jm_restoreTable_2__hOO__xAbSqlTable_Portion(AbSqlTableUtil__s_getInstance_0(), l_logTableEntity, LogHelper__uget_portion(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(LogHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_aa32c859dda1de03))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(LogHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_aa32c859dda1de03))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -154,8 +154,8 @@ LogHelper__m_restore_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_03e4ac36192734cd)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(LogHelper__uget_logUtil(this), jgetf_EXCEPTION(LogHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_aa32c859dda1de03)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(LogHelper__uget_logUtil(this), jgetf_EXCEPTION(LogHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_aa32c859dda1de03)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -175,12 +175,12 @@ LogHelper__m_backup_0() {
     local -i l_success=0 l_result=0 l_e=0 l_error=0
     while true; do
         (( l_success = jr_str(jr_lit(jls_343cbc7789356141)) ))
-        (( l_result = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getLogTableEntityInstance_0(LogTableEntityFactory__s_getInstance_0())) ))
+        (( l_result = jm_backupTable_1__hO__xAbSqlTable(AbSqlTableUtil__s_getInstance_0(), jm_getLogTableEntityInstance_0(LogTableEntityFactory__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(LogHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_7c746476ba822f24))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(LogHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_7c746476ba822f24))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -194,8 +194,8 @@ LogHelper__m_backup_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_fa89dadc7017dadf)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(LogHelper__uget_logUtil(this), jgetf_EXCEPTION(LogHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7c746476ba822f24)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(LogHelper__uget_logUtil(this), jgetf_EXCEPTION(LogHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7c746476ba822f24)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

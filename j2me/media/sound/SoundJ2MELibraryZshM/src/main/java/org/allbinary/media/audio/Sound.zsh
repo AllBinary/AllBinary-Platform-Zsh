@@ -108,7 +108,7 @@ Sound__m_run_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -39,7 +39,7 @@ GameAdState__init_1() {
         (( 0 )); return
     fi
     (( GameAdState__initFields(this) ))
-    (( jm_addListenerInterface_1__hO(VirtualKeyboardEventHandler__s_getInstance_0(), this) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(VirtualKeyboardEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

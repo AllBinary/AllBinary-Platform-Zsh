@@ -102,11 +102,11 @@ TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO__xGameKeyEvent(TouchButtonRecognizer__uget_upGameKeyEventHandler(this), l_gameKeyEvent) ))
+    (( jm_fireEvent_1__hO__xAllBinaryEventObject(TouchButtonRecognizer__uget_upGameKeyEventHandler(this), l_gameKeyEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent) ))
+    (( jm_fireEvent_1__hO__xAllBinaryEventObject(jm_getInstanceForDevice_1__hI__xint(TouchButtonRecognizer__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -119,7 +119,7 @@ TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int() {
 functions -M TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int 3 3
 TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX} p_deviceId=${4/#$jMIN/$jMINX}
-    local -i l_x=0 l_y=0 l_deviceId=0 l_touchButtonInput=0 l_list=0 l_rectangle=0 l_point=0 l_touchButton=0 l_index=0 jfirst_N70825=0
+    local -i l_x=0 l_y=0 l_deviceId=0 l_touchButtonInput=0 l_list=0 l_rectangle=0 l_point=0 l_touchButton=0 l_index=0 jfirst_N70941=0
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_deviceId = p_deviceId ))
@@ -145,12 +145,12 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII() {
         (( l_point = 0 ))
         (( l_touchButton = 0 ))
         (( l_index = ji((jm_size_0(l_list) - 1)) ))
-        (( jfirst_N70825 = 1 ))
+        (( jfirst_N70941 = 1 ))
         while true; do
-            if (( (!jfirst_N70825) )); then
+            if (( (!jfirst_N70941) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N70825 = 0 ))
+            (( jfirst_N70941 = 0 ))
             if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
@@ -166,7 +166,7 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jm_isInside_6__hIIIIII(TouchButtonRecognizer__uget_rectangleCollisionUtil(this), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y)) && (jexc == 0)) )); then
+            if (( (jt(jm_isInside_6__hIIIIII__xint_int_int_int_int_int(TouchButtonRecognizer__uget_rectangleCollisionUtil(this), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y)) && (jexc == 0)) )); then
                 (( l_touchButtonInput = jm_getTouchButtonInput_0(l_touchButton) ))
                 if (( (jexc != 0) )); then
                     break
@@ -190,7 +190,7 @@ TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII() {
 functions -M TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII 4 4
 TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX} p_deviceId=${4/#$jMIN/$jMINX}
-    local -i l_x=0 l_y=0 l_deviceId=0 l_list=0 l_rectangle=0 l_point=0 l_touchButton=0 l_touchButtonInput=0 l_gameKeyEvent=0 l_index=0 jfirst_N71623=0
+    local -i l_x=0 l_y=0 l_deviceId=0 l_list=0 l_rectangle=0 l_point=0 l_touchButton=0 l_touchButtonInput=0 l_gameKeyEvent=0 l_index=0 jfirst_N71874=0
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_deviceId = p_deviceId ))
@@ -204,12 +204,12 @@ TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII() {
     (( l_touchButtonInput = 0 ))
     (( l_gameKeyEvent = 0 ))
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
-    (( jfirst_N71623 = 1 ))
+    (( jfirst_N71874 = 1 ))
     while true; do
-        if (( (!jfirst_N71623) )); then
+        if (( (!jfirst_N71874) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N71623 = 0 ))
+        (( jfirst_N71874 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -225,7 +225,7 @@ TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_isInside_6__hIIIIII(TouchButtonRecognizer__uget_rectangleCollisionUtil(this), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y)) && (jexc == 0)) )); then
+        if (( (jt(jm_isInside_6__hIIIIII__xint_int_int_int_int_int(TouchButtonRecognizer__uget_rectangleCollisionUtil(this), jm_getX_0(l_point), jm_getY_0(l_point), jm_getMaxX_0(l_rectangle), jm_getMaxY_0(l_rectangle), l_x, l_y)) && (jexc == 0)) )); then
             (( l_touchButtonInput = jm_getTouchButtonInput_0(l_touchButton) ))
             if (( (jexc != 0) )); then
                 break
@@ -244,11 +244,11 @@ TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_fireEvent_1__hO__xGameKeyEvent(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_gameKeyEvent) ))
+                (( jm_fireEvent_1__hO__xAllBinaryEventObject(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_gameKeyEvent) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent) ))
+                (( jm_fireEvent_1__hO__xAllBinaryEventObject(jm_getInstanceForDevice_1__hI__xint(TouchButtonRecognizer__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

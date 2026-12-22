@@ -62,11 +62,11 @@ BaseBasicArrayListCache__m_log_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5f90652d7918cc61))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5f90652d7918cc61))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(BaseBasicArrayListCache__uget_list(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(BaseBasicArrayListCache__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

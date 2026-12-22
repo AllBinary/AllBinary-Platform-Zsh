@@ -85,7 +85,7 @@ TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_velocityProperties=${2/#$jMIN/$jMINX}
     local -i l_velocityProperties=0
     (( l_velocityProperties = p_velocityProperties ))
-    (( jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0) ))
+    (( jm_setint_1__hI__xint(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -118,7 +118,7 @@ TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationPr
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_acceleration2) ))
+            (( jm_addint_1__hI__xint(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_acceleration2) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

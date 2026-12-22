@@ -90,7 +90,7 @@ VectorExplosionGenerator__new_0() {
 functions -M VectorExplosionGenerator__new_0 0 0
 VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_howMuch=${3/#$jMIN/$jMINX} p_type=${4/#$jMIN/$jMINX}
-    local -i l_list=0 l_howMuch=0 l_type=0 l_point=0 l_size=0 l_points=0 l_index=0 jfirst_N67412=0
+    local -i l_list=0 l_howMuch=0 l_type=0 l_point=0 l_size=0 l_points=0 l_index=0 jfirst_N67439=0
     (( l_list = p_list ))
     (( l_howMuch = p_howMuch ))
     (( l_type = p_type ))
@@ -104,12 +104,12 @@ VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplos
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67412 = 1 ))
+    (( jfirst_N67439 = 1 ))
     while true; do
-        if (( (!jfirst_N67412) )); then
+        if (( (!jfirst_N67439) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67412 = 0 ))
+        (( jfirst_N67439 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -167,7 +167,7 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExp
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA__xintAA(this, l_points)) ))
+        (( jm_add_1__hO__xAny(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA__xintAA(this, l_points)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -183,7 +183,7 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExp
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList) ))
+            (( jm_add_1__hO__xAny(l_pointsBasicArrayList, l_pointBasicArrayList) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -193,7 +193,7 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExp
             break
         fi
         if (( jt(jnot(l_startFrame)) )); then
-            (( jm_removeAt_1__hI(l_pointsBasicArrayList, 0) ))
+            (( jm_removeAt_1__hI__xint(l_pointsBasicArrayList, 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -217,7 +217,7 @@ VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExp
 functions -M VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean 5 5
 VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType() {
     local -i this=${1/#$jMIN/$jMINX} p_tempBasicArrayList=${2/#$jMIN/$jMINX} p_points=${3/#$jMIN/$jMINX} p_howMuch=${4/#$jMIN/$jMINX} p_type=${5/#$jMIN/$jMINX}
-    local -i l_tempBasicArrayList=0 l_points=0 l_howMuch=0 l_type=0 l_index=0 l_pointBasicArrayList=0 l_sectionBasicArrayList=0 l_size=0 l_index2=0 jfirst_N69374=0
+    local -i l_tempBasicArrayList=0 l_points=0 l_howMuch=0 l_type=0 l_index=0 l_pointBasicArrayList=0 l_sectionBasicArrayList=0 l_size=0 l_index2=0 jfirst_N69707=0
     (( l_tempBasicArrayList = p_tempBasicArrayList ))
     (( l_points = p_points ))
     (( l_howMuch = p_howMuch ))
@@ -234,7 +234,7 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA
             break
         fi
         while (( (jt(jb((jr_aget(jr_aget(l_points, l_index), 0) != 1000))) && (jexc == 0)) )); do
-            (( jm_add_1__hU(l_sectionBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index)) ))
+            (( jm_add_1__hO__xAny(l_sectionBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -263,16 +263,16 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA
             break
         fi
         (( l_index2 = 0 ))
-        (( jfirst_N69374 = 1 ))
+        (( jfirst_N69707 = 1 ))
         while true; do
-            if (( (!jfirst_N69374) )); then
+            if (( (!jfirst_N69707) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
-            (( jfirst_N69374 = 0 ))
+            (( jfirst_N69707 = 0 ))
             if (( (!jt(jb((l_index2 < l_size)))) )); then
                 break
             fi
-            (( jm_add_1__hU(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_sectionBasicArrayList), l_index2)) ))
+            (( jm_add_1__hO__xAny(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_sectionBasicArrayList), l_index2)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -285,7 +285,7 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jb((jr_aget(jr_aget(l_points, l_index), 0) == 1000))) && (jexc == 0)) )); then
-            (( jm_add_1__hU(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index)) ))
+            (( jm_add_1__hO__xAny(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -303,7 +303,7 @@ VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA
 functions -M VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType 5 5
 VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX}
-    local -i l_points=0 l_firstPointBasicArrayList=0 l_pointFactory=0 l_index=0 jfirst_N70022=0
+    local -i l_points=0 l_firstPointBasicArrayList=0 l_pointFactory=0 l_index=0 jfirst_N70456=0
     (( l_points = p_points ))
     if (( (jt(jb((jr_alen(l_points) == 0))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_58a03327d6d5f1c8)))) ))
@@ -322,16 +322,16 @@ VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70022 = 1 ))
+    (( jfirst_N70456 = 1 ))
     while true; do
-        if (( (!jfirst_N70022) )); then
+        if (( (!jfirst_N70456) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70022 = 0 ))
+        (( jfirst_N70456 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_points))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_add_1__hU(l_firstPointBasicArrayList, jm_createXY_2__hII(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1))) ))
+        (( jm_add_1__hO__xAny(l_firstPointBasicArrayList, jm_createXY_2__hII__xint_int(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1))) ))
         if (( (jexc != 0) )); then
             break
         fi

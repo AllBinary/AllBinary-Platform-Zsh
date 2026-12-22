@@ -107,15 +107,15 @@ TrackingEvent__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_093ec59db846c7bc))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_093ec59db846c7bc))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5b15767b3f1437dd))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5b15767b3f1437dd))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(TrackingEvent__uget_layerInterface(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(TrackingEvent__uget_layerInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

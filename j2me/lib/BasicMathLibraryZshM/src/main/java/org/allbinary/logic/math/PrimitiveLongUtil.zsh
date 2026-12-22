@@ -57,7 +57,7 @@ PrimitiveLongUtil__s_createPowerOfTen_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str(jr_lit(jls_5562642738f2d11f)))) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str(jr_lit(jls_5562642738f2d11f)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -76,7 +76,7 @@ PrimitiveLongUtil__init_2() {
         (( 0 )); return
     fi
     (( PrimitiveLongUtil__initFields(this) ))
-    (( PrimitiveLongUtil__uset_maxDigits(this, jm_getTotalDigits_1__hI(MathUtil__s_getInstance_0(), l_powerOfTen)) ))
+    (( PrimitiveLongUtil__uset_maxDigits(this, jm_getTotalDigits_1__hI__xint(MathUtil__s_getInstance_0(), l_powerOfTen)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,14 +106,14 @@ PrimitiveLongUtil__m_getCharArray_1__pI() {
     local -i l_value=0 l_index=0 l_div=0 l_lastValue=0 l_digit=0
     (( l_value = p_value ))
     if (( jt(jb((l_value < 10))) )); then
-        (( jm_setCurrentTotalDigits_1__hI(this, 1) ))
+        (( jm_setCurrentTotalDigits_1__hI__xint(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( jr_aget(jgetf_NUMBER_CHAR_ARRAYS(PrimitiveLongUtil__uget_primitiveLongSingleton(this)), l_value) )); return
     fi
     if (( jt(jb((l_value > PrimitiveLongUtil__uget_maxValue(this)))) )); then
-        (( jm_setCurrentTotalDigits_1__hI(this, 3) ))
+        (( jm_setCurrentTotalDigits_1__hI__xint(this, 3) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -143,7 +143,7 @@ PrimitiveLongUtil__m_getCharArray_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCurrentTotalDigits_1__hI(this, l_index) ))
+    (( jm_setCurrentTotalDigits_1__hI__xint(this, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

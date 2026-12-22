@@ -32,7 +32,7 @@ OpenGLESGL11VBOImage__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( OpenGLESGL11VBOImage__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0()))) ))
+    (( OpenGLESGL11VBOImage__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hO__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -40,7 +40,7 @@ OpenGLESGL11VBOImage__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( OpenGLESGL11VBOImage__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 3))), ByteOrder__s_nativeOrder_0()))) ))
+    (( OpenGLESGL11VBOImage__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hO__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 3))), ByteOrder__s_nativeOrder_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -48,7 +48,7 @@ OpenGLESGL11VBOImage__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( OpenGLESGL11VBOImage__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0()))) ))
+    (( OpenGLESGL11VBOImage__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hO__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -70,11 +70,11 @@ OpenGLESGL11VBOImage__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_1__hU(OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionRectangleFloatArray(this))) ))
+    (( jm_put_1__hO__xFloatBuffer(OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA__xfloatA(OpenGLESGL11VBOImage__uget_regionRectangleFloatArray(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_1__hU(OpenGLESGL11VBOImage__uget_regionTextureVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA(OpenGLESGL11VBOImage__uget_regionTextureRectangleFloatArray(this))) ))
+    (( jm_put_1__hO__xFloatBuffer(OpenGLESGL11VBOImage__uget_regionTextureVertexFloatBuffer(this), FloatBuffer__s_wrap_1__hA__xfloatA(OpenGLESGL11VBOImage__uget_regionTextureRectangleFloatArray(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -140,15 +140,15 @@ OpenGLESGL11VBOImage__m_set_1__pO__xGL() {
     (( l_gl = p_gl ))
     (( l_gl10 = l_gl ))
     if (( (jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10)) && (jexc == 0)) )); then
-        (( jm_load_6__hOIIOIZ__xGL10_int_int_0_int_boolean(OpenGLESGL11VBOImage__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1) ))
+        (( jm_load_6__hOIIOIZ__xGL10_int_int_Image_int_boolean(OpenGLESGL11VBOImage__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_glDisable_1__hI(l_gl10, GL10__sget_GL_TEXTURE_2D()) ))
+        (( jm_glDisable_1__hI__xint(l_gl10, GL10__sget_GL_TEXTURE_2D()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_logError_2__hOO__xGL10_0(OpenGLLogUtil__s_getInstance_0(), l_gl10, this) ))
+        (( jm_logError_2__hOO__xGL10_Image(OpenGLLogUtil__s_getInstance_0(), l_gl10, this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -234,51 +234,51 @@ OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_fl
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hOI__x0_int(OpenGLESGL11VBOImage__uget_glUtil(this), OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hOI__xBuffer_int(OpenGLESGL11VBOImage__uget_glUtil(this), OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glVertexPointer_4__hIIIO__xint_int_int_0(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this)) ))
+    (( jm_glVertexPointer_4__hIIIO__xint_int_int_Buffer(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
+    (( jm_glEnableClientState_1__hI__xint(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glEnable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
+    (( jm_glEnable_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glBindTexture_2__hII(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESGL11VBOImage__uget_openGLESImageProperties(this))) ))
+    (( jm_glBindTexture_2__hII__xint_int(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESGL11VBOImage__uget_openGLESImageProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
+    (( jm_glEnableClientState_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hOI__x0_int(OpenGLESGL11VBOImage__uget_glUtil(this), OpenGLESGL11VBOImage__uget_regionTextureVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hOI__xBuffer_int(OpenGLESGL11VBOImage__uget_glUtil(this), OpenGLESGL11VBOImage__uget_regionTextureVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glTexCoordPointer_4__hIIIO__xint_int_int_0(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL11VBOImage__uget_regionTextureVertexFloatBuffer(this)) ))
+    (( jm_glTexCoordPointer_4__hIIIO__xint_int_int_Buffer(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL11VBOImage__uget_regionTextureVertexFloatBuffer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDrawArrays_3__hIII(l_gl, GL10__sget_GL_TRIANGLE_STRIP(), 0, 4) ))
+    (( jm_glDrawArrays_3__hIII__xint_int_int(l_gl, GL10__sget_GL_TRIANGLE_STRIP(), 0, 4) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDisableClientState_1__hI(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
+    (( jm_glDisableClientState_1__hI__xint(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDisableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
+    (( jm_glDisableClientState_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDisable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
+    (( jm_glDisable_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -324,51 +324,51 @@ OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hOI__x0_int(OpenGLESGL11VBOImage__uget_glUtil(this), OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hOI__xBuffer_int(OpenGLESGL11VBOImage__uget_glUtil(this), OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glVertexPointer_4__hIIIO__xint_int_int_0(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this)) ))
+    (( jm_glVertexPointer_4__hIIIO__xint_int_int_Buffer(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL11VBOImage__uget_regionRectangleVertexFloatBuffer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
+    (( jm_glEnableClientState_1__hI__xint(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glEnable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
+    (( jm_glEnable_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glBindTexture_2__hII(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESGL11VBOImage__uget_openGLESImageProperties(this))) ))
+    (( jm_glBindTexture_2__hII__xint_int(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESGL11VBOImage__uget_openGLESImageProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
+    (( jm_glEnableClientState_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hOI__x0_int(OpenGLESGL11VBOImage__uget_glUtil(this), OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hOI__xBuffer_int(OpenGLESGL11VBOImage__uget_glUtil(this), OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glTexCoordPointer_4__hIIIO__xint_int_int_0(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this)) ))
+    (( jm_glTexCoordPointer_4__hIIIO__xint_int_int_Buffer(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL11VBOImage__uget_textureVertexFloatBuffer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDrawArrays_3__hIII(l_gl, GL10__sget_GL_TRIANGLE_STRIP(), 0, 4) ))
+    (( jm_glDrawArrays_3__hIII__xint_int_int(l_gl, GL10__sget_GL_TRIANGLE_STRIP(), 0, 4) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDisableClientState_1__hI(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
+    (( jm_glDisableClientState_1__hI__xint(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDisableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
+    (( jm_glDisableClientState_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDisable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
+    (( jm_glDisable_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

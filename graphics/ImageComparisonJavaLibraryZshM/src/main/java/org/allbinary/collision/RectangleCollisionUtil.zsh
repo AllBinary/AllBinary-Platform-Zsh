@@ -57,7 +57,7 @@ RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint() {
     (( RectangleCollisionUtil__clinit() ))
     (( l_rectangle = p_rectangle ))
     (( l_point = p_point ))
-    if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_getX_0(l_point) > (ji((jgetf_x(l_rectangle) + jm_getWidth_0(l_rectangle))))))) || jt(jb((jm_getY_0(l_point) > (ji((jgetf_y(l_rectangle) + jm_getHeight_0(l_rectangle)))))))))) || jt(jb((jm_getX_0(l_point) < jgetf_x(l_rectangle))))))) || jt(jb((jm_getY_0(l_point) < jgetf_y(l_rectangle))))))) && (jexc == 0)) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jt(jb((jf(jl2d(jm_getX_0(l_point))) > jf((jd((jf(jl2d(jgetf_x(l_rectangle))) + jf(jm_getWidth_0(l_rectangle))))))))) || jt(jb((jf(jl2d(jm_getY_0(l_point))) > jf((jd((jf(jl2d(jgetf_y(l_rectangle))) + jf(jm_getHeight_0(l_rectangle)))))))))))) || jt(jb((jm_getX_0(l_point) < jgetf_x(l_rectangle))))))) || jt(jb((jm_getY_0(l_point) < jgetf_y(l_rectangle))))))) && (jexc == 0)) )); then
         (( 0 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -73,7 +73,7 @@ RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle() {
     (( RectangleCollisionUtil__clinit() ))
     (( l_rectangle1 = p_rectangle1 ))
     (( l_rectangle2 = p_rectangle2 ))
-    (( RectangleCollisionUtil__s_isCollision_8__hIIIIIIII(jgetf_x(l_rectangle1), jgetf_y(l_rectangle1), ji((jgetf_x(l_rectangle1) + jgetf_width(l_rectangle1))), ji((jgetf_y(l_rectangle1) + jgetf_height(l_rectangle1))), jgetf_x(l_rectangle2), jgetf_y(l_rectangle2), ji((jgetf_x(l_rectangle2) + jgetf_width(l_rectangle2))), ji((jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2)))) )); return
+    (( RectangleCollisionUtil__s_isCollision_8__hIIIIIIII__xint_int_int_int_int_int_int_int(jgetf_x(l_rectangle1), jgetf_y(l_rectangle1), ji((jgetf_x(l_rectangle1) + jgetf_width(l_rectangle1))), ji((jgetf_y(l_rectangle1) + jgetf_height(l_rectangle1))), jgetf_x(l_rectangle2), jgetf_y(l_rectangle2), ji((jgetf_x(l_rectangle2) + jgetf_width(l_rectangle2))), ji((jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2)))) )); return
     (( 0 )); return
 }
 functions -M RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle 2 2

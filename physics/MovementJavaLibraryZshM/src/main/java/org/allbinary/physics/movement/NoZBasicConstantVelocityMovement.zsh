@@ -80,7 +80,7 @@ NoZBasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_0_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle)) ))
+    (( jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(NoZBasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI__xint(l_angleFactory, l_angle), jm_getAt_1__hI__xint(l_angleFactory, l_otherAngle)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -98,15 +98,15 @@ NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_xVector = ji((jldiv(jm_calculateX_2__hLI(NoZBasicConstantVelocityMovement__uget_axisMathVectorUtil(this), l_radius, l_angle), l_scaleFactorValue))) ))
+    (( l_xVector = ji((jldiv(jm_calculateX_2__hLI__xlong_int(NoZBasicConstantVelocityMovement__uget_axisMathVectorUtil(this), l_radius, l_angle), l_scaleFactorValue))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_yVector = ji((jldiv(jm_calculateY_2__hLI(NoZBasicConstantVelocityMovement__uget_axisMathVectorUtil(this), l_radius, l_angle), l_scaleFactorValue))) ))
+    (( l_yVector = ji((jldiv(jm_calculateY_2__hLI__xlong_int(NoZBasicConstantVelocityMovement__uget_axisMathVectorUtil(this), l_radius, l_angle), l_scaleFactorValue))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_moveDXYZ_3__hIII(l_layer, l_xVector, l_yVector, 0) ))
+    (( jm_moveDXYZ_3__hIII__xint_int_int(l_layer, l_xVector, l_yVector, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,7 +117,7 @@ NoZBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX}
     local -i l_layer=0
     (( l_layer = p_layer ))
-    (( jm_moveDXYZ_3__hIII(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), 0) ))
+    (( jm_moveDXYZ_3__hIII__xint_int_int(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

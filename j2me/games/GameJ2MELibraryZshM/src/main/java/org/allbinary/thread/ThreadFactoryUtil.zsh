@@ -79,7 +79,7 @@ ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInt
     local -i this=${1/#$jMIN/$jMINX} p_runnable=${2/#$jMIN/$jMINX}
     local -i l_runnable=0
     (( l_runnable = p_runnable ))
-    (( jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(this, l_runnable, jm_getType_0(l_runnable)) )); return
+    (( jm_getInstanceType_2__hOI__xRunnable_int(this, l_runnable, jm_getType_0(l_runnable)) )); return
     (( 0 )); return
 }
 functions -M ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface 2 2
@@ -87,7 +87,7 @@ ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_runnable=${2/#$jMIN/$jMINX}
     local -i l_runnable=0
     (( l_runnable = p_runnable ))
-    (( jm_getInstanceType_2__hOI__xABRunnable_int(this, l_runnable, jm_getType_0(l_runnable)) )); return
+    (( jm_getInstanceType_2__hOI__xRunnable_int(this, l_runnable, jm_getType_0(l_runnable)) )); return
     (( 0 )); return
 }
 functions -M ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable 2 2
@@ -106,7 +106,7 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_f3b8e0761c17e851))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_f3b8e0761c17e851))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -114,12 +114,12 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable) ))
+            (( jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         else
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5d7dbc3ff0239ef0))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_5d7dbc3ff0239ef0))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -139,7 +139,7 @@ ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ThreadFactoryUtil__uget_logUtil(this), jm_toString_0(l_thread), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ThreadFactoryUtil__uget_logUtil(this), jm_toString_0(l_thread), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -65,43 +65,43 @@ Memory__s_getInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c10434da267aa062))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c10434da267aa062))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendlong_1__hL(l_stringBuffer, l_maxUtilizedMemoryAvailable) ))
+    (( jm_appendlong_1__hL__xlong(l_stringBuffer, l_maxUtilizedMemoryAvailable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_885bf69dc0168f36))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_885bf69dc0168f36))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendlong_1__hL(l_stringBuffer, jm_maxMemory_0(Runtime__s_getRuntime_0())) ))
+    (( jm_appendlong_1__hL__xlong(l_stringBuffer, jm_maxMemory_0(Runtime__s_getRuntime_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4c7a610a047488bb))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_4c7a610a047488bb))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendlong_1__hL(l_stringBuffer, l_memoryUsed) ))
+    (( jm_appendlong_1__hL__xlong(l_stringBuffer, l_memoryUsed) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0d7c290a77e6881f))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0d7c290a77e6881f))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendlong_1__hL(l_stringBuffer, jlsub(l_maxUtilizedMemoryAvailable, l_memoryUsed)) ))
+    (( jm_appendlong_1__hL__xlong(l_stringBuffer, jlsub(l_maxUtilizedMemoryAvailable, l_memoryUsed)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_885bf69dc0168f36))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_885bf69dc0168f36))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendlong_1__hL(l_stringBuffer, jlsub(jm_maxMemory_0(Runtime__s_getRuntime_0()), l_memoryUsed)) ))
+    (( jm_appendlong_1__hL__xlong(l_stringBuffer, jlsub(jm_maxMemory_0(Runtime__s_getRuntime_0()), l_memoryUsed)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -409,7 +409,7 @@ UserEmailEventNameData__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(UserEmailEventNameData__sget_userNameEvenNameHashMap(), UserEmailEventNameData__uget_eventHandlerName(this), this) ))
+    (( jm_put_2__hSO__xString_UserEmailEventNameData(UserEmailEventNameData__sget_userNameEvenNameHashMap(), UserEmailEventNameData__uget_eventHandlerName(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

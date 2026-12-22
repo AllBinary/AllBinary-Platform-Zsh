@@ -52,7 +52,7 @@ AllAnalogControllerVisitor__new_0() {
 functions -M AllAnalogControllerVisitor__new_0 0 0
 AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_analogLocationInputProcessor=${3/#$jMIN/$jMINX}
-    local -i l_allbinaryLayerManager=0 l_analogLocationInputProcessor=0 l_analogLocationInputList=0 l_analogLocationInput=0 l_index=0 jfirst_N68345=0
+    local -i l_allbinaryLayerManager=0 l_analogLocationInputProcessor=0 l_analogLocationInputList=0 l_analogLocationInput=0 l_index=0 jfirst_N68353=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_analogLocationInputProcessor = p_analogLocationInputProcessor ))
     (( l_analogLocationInputList = jm_getList_0(AnalogLocationInputFactory__s_getInstance_0()) ))
@@ -61,16 +61,16 @@ AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocat
     fi
     (( l_analogLocationInput = 0 ))
     (( l_index = ji((jm_size_0(l_analogLocationInputList) - 1)) ))
-    (( jfirst_N68345 = 1 ))
+    (( jfirst_N68353 = 1 ))
     while true; do
-        if (( (!jfirst_N68345) )); then
+        if (( (!jfirst_N68353) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N68345 = 0 ))
+        (( jfirst_N68353 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_analogLocationInput = jm_get_1__hI(l_analogLocationInputList, l_index) ))
+        (( l_analogLocationInput = jm_get_1__hI__xint(l_analogLocationInputList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi

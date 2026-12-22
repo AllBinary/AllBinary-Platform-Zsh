@@ -41,11 +41,11 @@ IntegerDimension__init_2() {
         (( 0 )); return
     fi
     (( IntegerDimension__initFields(this) ))
-    (( jm_setWidth_1__hI(this, l_width) ))
+    (( jm_setWidth_1__hI__xint(this, l_width) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHeight_1__hI(this, l_height) ))
+    (( jm_setHeight_1__hI__xint(this, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

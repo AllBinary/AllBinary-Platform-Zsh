@@ -70,10 +70,10 @@ InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xAny() {
 functions -M InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xAny 2 2
 InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_osgiServiceInterface=${2/#$jMIN/$jMINX}
-    local -i l_osgiServiceInterface=0 l_inputAutomationRobotServiceInterface=0 l_inputRobotInterfaceArray=0 l_index=0 jfirst_N68955=0 l_e=0
+    local -i l_osgiServiceInterface=0 l_inputAutomationRobotServiceInterface=0 l_inputRobotInterfaceArray=0 l_index=0 jfirst_N68997=0 l_e=0
     (( l_osgiServiceInterface = p_osgiServiceInterface ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jgetf_START(InputAutomationRobotOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jgetf_START(InputAutomationRobotOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -83,20 +83,20 @@ InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N68955 = 1 ))
+        (( jfirst_N68997 = 1 ))
         while true; do
-            if (( (!jfirst_N68955) )); then
+            if (( (!jfirst_N68997) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N68955 = 0 ))
+            (( jfirst_N68997 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_inputRobotInterfaceArray))))) || (jexc != 0)) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4532221ac64acce7)), jm_getName_0(jr_aget(l_inputRobotInterfaceArray, l_index))), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4532221ac64acce7)), jm_getName_0(jr_aget(l_inputRobotInterfaceArray, l_index))), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO(InputRobotFactory__s_getInstance_0(), jr_aget(l_inputRobotInterfaceArray, l_index)) ))
+            (( jm_add_1__hO__xInputRobotInterface(InputRobotFactory__s_getInstance_0(), jr_aget(l_inputRobotInterfaceArray, l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -104,17 +104,17 @@ InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( 1 )); return
+        (( Boolean__sget_TRUE() )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationRobotOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e246c779473efd5b)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationRobotOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e246c779473efd5b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

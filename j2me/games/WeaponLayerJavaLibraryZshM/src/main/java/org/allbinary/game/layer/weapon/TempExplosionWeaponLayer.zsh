@@ -62,8 +62,8 @@ TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
-    if (( (jt(jm_isTime_1__hL(TempExplosionWeaponLayer__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_collide_2__hOO(jm_getCollidableInferface_0(this), this, this) ))
+    if (( (jt(jm_isTime_1__hL__xlong(TempExplosionWeaponLayer__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(jm_getCollidableInferface_0(this), this, this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

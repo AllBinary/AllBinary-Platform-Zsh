@@ -87,7 +87,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int() {
     (( l_image = p_image ))
     (( l_totalAngle = p_totalAngle ))
     (( l_originalImage2 = l_originalImage ))
-    if (( (jt(jm_isFeature_1__hU(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         if (( (jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) && (jexc == 0)) )); then
             (( l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image) ))
             if (( (jexc != 0) )); then
@@ -101,7 +101,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int() {
         elif (( (jexc != 0) )); then
             (( 0 )); return
         else
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_4832bb2fe9bcde73)), jr_strOf(l_image)), jr_str(jr_lit(jls_ca6451ae0fd4fbb2))), jr_strOfLong(jm_getType_0(l_image))), this, jr_str(jr_lit(jls_6f8419cba30b520d))) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_4832bb2fe9bcde73)), jr_strOf(l_image)), jr_str(jr_lit(jls_ca6451ae0fd4fbb2))), jr_strOfLong(jm_getType_0(l_image))), this, jr_str(jr_lit(jls_6f8419cba30b520d))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -125,14 +125,14 @@ ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_rotateImage_4__hOOOI__xImage_Image_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle) ))
+        (( jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_d7e2dea8601c1bb7)), jm_toString_0(l_image)), this, jr_str(jr_lit(jls_6f8419cba30b520d))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_concat(jr_str(jr_lit(jls_d7e2dea8601c1bb7)), jm_toString_0(l_image)), this, jr_str(jr_lit(jls_6f8419cba30b520d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

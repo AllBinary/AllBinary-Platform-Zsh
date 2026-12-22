@@ -55,7 +55,7 @@ NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_clientInformationInterface=${2/#$jMIN/$jMINX}
     local -i l_clientInformationInterface=0
     (( l_clientInformationInterface = p_clientInformationInterface ))
-    (( jm_setAuthorized_1__hZ(this, 1) ))
+    (( jm_setAuthorized_1__hZ__xboolean(this, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

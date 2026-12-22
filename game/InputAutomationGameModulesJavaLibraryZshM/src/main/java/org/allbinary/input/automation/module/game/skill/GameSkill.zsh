@@ -72,11 +72,11 @@ GameSkill__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setExtra_1__hS(this, l_extra) ))
+    (( jm_setExtra_1__hS__xString(this, l_extra) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTime_1__hI(this, l_time) ))
+    (( jm_setTime_1__hI__xint(this, l_time) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,7 +84,7 @@ GameSkill__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(GameSkill__sget_hashMap(), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(jm_getGameSkillType_0(this))), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_extra)), this) ))
+    (( jm_put_2__hSO__xString_GameSkill(GameSkill__sget_hashMap(), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jm_getName_0(jm_getGameSkillType_0(this))), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_extra)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -149,7 +149,7 @@ GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_gameSkillPropertyInterface=${2/#$jMIN/$jMINX}
     local -i l_gameSkillPropertyInterface=0
     (( l_gameSkillPropertyInterface = p_gameSkillPropertyInterface ))
-    (( jm_add_1__hO__xGameSkillPropertyInterface(GameSkill__uget_vector(this), l_gameSkillPropertyInterface) ))
+    (( jm_add_1__hO__xAny(GameSkill__uget_vector(this), l_gameSkillPropertyInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -168,7 +168,7 @@ GameSkill__s_getInstance_2__pOS() {
     (( GameSkill__clinit() ))
     (( l_gameSkillType = p_gameSkillType ))
     (( l_extra = p_extra ))
-    (( jm_get_1__hS(GameSkill__sget_hashMap(), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_gameSkillType)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_extra))) )); return
+    (( jm_get_1__hS(GameSkill__sget_hashMap(), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jm_getName_0(l_gameSkillType)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_extra))) )); return
     (( 0 )); return
 }
 functions -M GameSkill__s_getInstance_2__pOS 2 2
@@ -183,35 +183,35 @@ GameSkill__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, GameSkill__uget_GAME_SKILL_LABEL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, GameSkill__uget_GAME_SKILL_LABEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getGameSkillType_0(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jm_getGameSkillType_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, GameSkill__uget_EXTRA_LABEL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, GameSkill__uget_EXTRA_LABEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getExtra_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getExtra_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, GameSkill__uget_TIME_LABEL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, GameSkill__uget_TIME_LABEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendlong_1__hI(l_stringBuffer, jm_getTime_0(this)) ))
+    (( jm_appendlong_1__hL__xlong(l_stringBuffer, jm_getTime_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

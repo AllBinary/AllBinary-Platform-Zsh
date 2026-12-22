@@ -80,7 +80,7 @@ ImageArrayRotationAnimationInfo__m_getImageArray_0() {
 functions -M ImageArrayRotationAnimationInfo__m_getImageArray_0 1 1
 ImageArrayRotationAnimationInfo__m_getAngleInfoP_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( AngleInfo__s_getInstance_1__hI(jr_i16(ImageArrayRotationAnimationInfo__uget_angleIncrement(this))) )); return
+    (( AngleInfo__s_getInstance_1__hI__xshort(jr_i16(ImageArrayRotationAnimationInfo__uget_angleIncrement(this))) )); return
     (( 0 )); return
 }
 functions -M ImageArrayRotationAnimationInfo__m_getAngleInfoP_0 1 1

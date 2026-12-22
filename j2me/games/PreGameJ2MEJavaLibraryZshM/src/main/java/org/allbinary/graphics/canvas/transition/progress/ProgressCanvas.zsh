@@ -138,7 +138,7 @@ ProgressCanvas__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHeight_1__hI(ProgressCanvas__uget_gauge(this), ji((jm_getHeight_0(l_font) + 2))) ))
+    (( jm_setHeight_1__hI__xint(ProgressCanvas__uget_gauge(this), ji((jm_getHeight_0(l_font) + 2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -179,27 +179,27 @@ ProgressCanvas__m_getMaxValue_0() {
 functions -M ProgressCanvas__m_getMaxValue_0 1 1
 ProgressCanvas__m_start_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(ProgressCanvas__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(ProgressCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBackground_1__hZ(this, 1) ))
+    (( jm_setBackground_1__hZ__xboolean(this, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHeight_1__hI(ProgressCanvas__uget_gauge(this), 30) ))
+    (( jm_setHeight_1__hI__xint(ProgressCanvas__uget_gauge(this), 30) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLabel_1__hS(ProgressCanvas__uget_gauge(this), jgetf_PLEASE_WAIT(ProgressCanvas__uget_commonStrings(this))) ))
+    (( jm_setLabel_1__hS__xString(ProgressCanvas__uget_gauge(this), jgetf_PLEASE_WAIT(ProgressCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setText_1__hS(this, ProgressCanvas__uget_TEXT(this)) ))
+    (( jm_setText_1__hS__xString(this, ProgressCanvas__uget_TEXT(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setValue_1__hI(this, 0) ))
+    (( jm_setValue_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -216,24 +216,24 @@ ProgressCanvas__m_startBackground_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_background=${2/#$jMIN/$jMINX}
     local -i l_background=0
     (( l_background = p_background ))
-    (( jm_putF_3__hSOS__xString_0_String(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, ProgressCanvas__uget_START_BACKGROUND(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, ProgressCanvas__uget_START_BACKGROUND(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBackground_1__hZ(this, l_background) ))
+    (( jm_setBackground_1__hZ__xboolean(this, l_background) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( ProgressCanvas__uset_myFontProcessor(this, ProgressCanvas__uget_updateMyFontProcessor(this)) ))
-    (( jm_setLabel_1__hS(ProgressCanvas__uget_gauge(this), ProgressCanvas__uget_backgroundLabel(this)) ))
+    (( jm_setLabel_1__hS__xString(ProgressCanvas__uget_gauge(this), ProgressCanvas__uget_backgroundLabel(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setText_1__hS(this, ProgressCanvas__uget_TEXT(this)) ))
+    (( jm_setText_1__hS__xString(this, ProgressCanvas__uget_TEXT(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setValue_1__hI(this, 0) ))
+    (( jm_setValue_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -247,7 +247,7 @@ ProgressCanvas__m_startBackground_1__pZ() {
 functions -M ProgressCanvas__m_startBackground_1__pZ 2 2
 ProgressCanvas__m_endActual_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_commandAction_2__hUU(ProgressCanvas__uget_allbinaryMidlet(this), jgetf_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()), NullCanvas__sget_NULL_CANVAS()) ))
+    (( jm_commandAction_2__hOO__xCommand_Displayable(ProgressCanvas__uget_allbinaryMidlet(this), jgetf_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()), NullCanvas__sget_NULL_CANVAS()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -271,11 +271,11 @@ ProgressCanvas__m_inGame_0() {
 functions -M ProgressCanvas__m_inGame_0 1 1
 ProgressCanvas__m_end_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(ProgressCanvas__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ProgressCanvas__uget_logUtil(this), jgetf_START(ProgressCanvas__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(ProgressCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setValue_1__hD(ProgressCanvas__uget_gauge(this), jm_getMaxValue_0(this)) ))
+    (( jm_setValue_1__hD__xfloat(ProgressCanvas__uget_gauge(this), jm_getMaxValue_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -296,7 +296,7 @@ ProgressCanvas__m_endFromInitialLazyLoadingComplete_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setValue_1__hD(ProgressCanvas__uget_gauge(this), jm_getMaxValue_0(this)) ))
+    (( jm_setValue_1__hD__xfloat(ProgressCanvas__uget_gauge(this), jm_getMaxValue_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -324,11 +324,11 @@ ProgressCanvas__m_addEarlyPortion_3__pISI() {
     (( l_value = p_value ))
     (( l_text = p_text ))
     (( l_index = p_index ))
-    (( jm_setText_1__hS(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_text), jm_toString_0(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_index))))) ))
+    (( jm_setText_1__hS__xString(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), l_text), jm_toString_0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), l_index))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setValue_1__hD(ProgressCanvas__uget_gauge(this), jd2f(jd((jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value))))))))))) ))
+    (( jm_setValue_1__hD__xfloat(ProgressCanvas__uget_gauge(this), jd2f(jd((jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value))))))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -341,15 +341,15 @@ ProgressCanvas__m_addPortion_3__pISI() {
     (( l_value = p_value ))
     (( l_text = p_text ))
     (( l_index = p_index ))
-    (( jm_setText_1__hS(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_text), jm_toString_0(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_index))))) ))
+    (( jm_setText_1__hS__xString(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), l_text), jm_toString_0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), l_index))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS__xString_0_String(ProgressCanvas__uget_text(this), this, ProgressCanvas__uget_ADD_PORTION(this)) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(ProgressCanvas__uget_text(this), this, ProgressCanvas__uget_ADD_PORTION(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setValue_1__hD(ProgressCanvas__uget_gauge(this), jd2f(jd((jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value))))))))))) ))
+    (( jm_setValue_1__hD__xfloat(ProgressCanvas__uget_gauge(this), jd2f(jd((jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value))))))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -362,16 +362,16 @@ ProgressCanvas__m_addNormalPortion_2__pIS() {
     (( l_value = p_value ))
     (( l_text = p_text ))
     if (( jt(jb((ProgressCanvas__uget_text(this) != l_text))) )); then
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(l_text, this, ProgressCanvas__uget_ADD_PORTION(this)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(l_text, this, ProgressCanvas__uget_ADD_PORTION(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_setText_1__hS(this, l_text) ))
+    (( jm_setText_1__hS__xString(this, l_text) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setValue_1__hD(ProgressCanvas__uget_gauge(this), jd2f(jd((jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value))))))))))) ))
+    (( jm_setValue_1__hD__xfloat(ProgressCanvas__uget_gauge(this), jd2f(jd((jf(jm_getValue_0(ProgressCanvas__uget_gauge(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(this)) / jf(jd2f(jl2d(l_value))))))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -383,7 +383,7 @@ ProgressCanvas__m_setValue_1__pI() {
     local -i l_value=0
     (( l_value = p_value ))
     (( ProgressCanvas__uset_value(this, jd2f(jl2d(l_value))) ))
-    (( jm_setValue_1__hD(ProgressCanvas__uget_gauge(this), jd2f(jl2d(l_value))) ))
+    (( jm_setValue_1__hD__xfloat(ProgressCanvas__uget_gauge(this), jd2f(jl2d(l_value))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -409,11 +409,11 @@ ProgressCanvas__m_paint2_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColor_1__hI(l_graphics, jm_intValue_0(ProgressCanvas__uget_backgroundBasicColor(this))) ))
+    (( jm_setColor_1__hI__xint(l_graphics, jm_intValue_0(ProgressCanvas__uget_backgroundBasicColor(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(ProgressCanvas__uget_displayInfo(this)), jm_getLastHeight_0(ProgressCanvas__uget_displayInfo(this))) ))
+    (( jm_fillRect_4__hIIII__xint_int_int_int(l_graphics, 0, 0, jm_getLastWidth_0(ProgressCanvas__uget_displayInfo(this)), jm_getLastHeight_0(ProgressCanvas__uget_displayInfo(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

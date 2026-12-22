@@ -37,11 +37,11 @@ CustomItemsTag__init_0() {
         (( 0 )); return
     fi
     (( CustomItemsTag__initFields(this) ))
-    (( jm_setTagHelperFactory_1__hO__xCustomItemsHelperFactory(this, CustomItemsHelperFactory__new_0()) ))
+    (( jm_setTagHelperFactory_1__hO__xTagHelperFactoryInterface(this, CustomItemsHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTagRequestHelperFactory_1__hO__xCustomItemsRequestHelperFactory(this, CustomItemsRequestHelperFactory__new_0()) ))
+    (( jm_setTagRequestHelperFactory_1__hO__xTagHelperFactoryInterface(this, CustomItemsRequestHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

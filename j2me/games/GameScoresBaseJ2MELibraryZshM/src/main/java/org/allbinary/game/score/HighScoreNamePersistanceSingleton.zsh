@@ -110,7 +110,7 @@ HighScoreNamePersistanceSingleton__m_clear_0() {
 functions -M HighScoreNamePersistanceSingleton__m_clear_0 1 1
 HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_gameInfo=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_gameInfo=0 l_size=0 l_index=0 jfirst_N72793=0 l_integer=0
+    local -i l_abeClientInformation=0 l_gameInfo=0 l_size=0 l_index=0 jfirst_N72832=0 l_integer=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_gameInfo = p_gameInfo ))
     (( l_size = jm_size_0(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this)) ))
@@ -118,12 +118,12 @@ HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInte
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72793 = 1 ))
+    (( jfirst_N72832 = 1 ))
     while true; do
-        if (( (!jfirst_N72793) )); then
+        if (( (!jfirst_N72832) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72793 = 0 ))
+        (( jfirst_N72832 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -156,21 +156,21 @@ HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInt
 functions -M HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface 2 2
 HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_gameInfo=${3/#$jMIN/$jMINX} p_deleteId=${4/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_gameInfo=0 l_deleteId=0 l_recordStore=0 l_e=0 jsave_N73241=0
+    local -i l_abeClientInformation=0 l_gameInfo=0 l_deleteId=0 l_recordStore=0 l_e=0 jsave_N73342=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_gameInfo = p_gameInfo ))
     (( l_deleteId = p_deleteId ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6385df43bc4b0c73))), l_deleteId)), this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_6385df43bc4b0c73))), l_deleteId)), this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
+        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ__xString_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_deleteRecord_1__hI(l_recordStore, l_deleteId) ))
+        (( jm_deleteRecord_1__hI__xint(l_recordStore, l_deleteId) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -187,10 +187,10 @@ HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterf
         fi
         break
     done
-    (( jsave_N73241 = jexc ))
+    (( jsave_N73342 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_recordStore != 0))) )); then
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_a32d9b266c7d3474)), this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_str(jr_lit(jls_a32d9b266c7d3474)), this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -200,7 +200,7 @@ HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterf
         fi
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N73241 ))
+        (( jexc = jsave_N73342 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -216,18 +216,18 @@ HighScoreNamePersistanceSingleton__m_getIds_0() {
 functions -M HighScoreNamePersistanceSingleton__m_getIds_0 1 1
 HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_gameInfo=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_gameInfo=0 l_recordStore=0 l_LOADING_ID=0 l_recordEnum=0 l_smallIntegerSingletonFactory=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 l_id=0 l_e=0 jsave_N73788=0
+    local -i l_abeClientInformation=0 l_gameInfo=0 l_recordStore=0 l_LOADING_ID=0 l_recordEnum=0 l_smallIntegerSingletonFactory=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 l_id=0 l_e=0 jsave_N73975=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_gameInfo = p_gameInfo ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
     while true; do
         if (( (jt(jb((HighScoreNamePersistanceSingleton__uget_name(this) == jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))) && (jexc == 0)) )); then
             (( l_LOADING_ID = jr_str(jr_lit(jls_4d41178d8c7b5adc)) ))
-            (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
+            (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ__xString_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_recordEnum = jm_enumerateRecords_3__hUUZ__x0_0_boolean(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1) ))
+            (( l_recordEnum = jm_enumerateRecords_3__hOOZ__xRecordFilter_RecordComparator_boolean(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -243,11 +243,11 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_LOADING_ID), l_id)), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), l_LOADING_ID), l_id)), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_recordAsBytes = jr_keep(jm_getRecord_2__hOI__xRecordStore_int(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes) ))
+                (( l_recordAsBytes = jr_keep(jm_getRecord_2__hOI__xAny_int(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -268,7 +268,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_add_1__hU(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id)) ))
+                (( jm_add_1__hO__xAny(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, l_id)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -289,18 +289,18 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(HighScoreNamePersistanceSingleton__uget_commonStrings(this))), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e))), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(HighScoreNamePersistanceSingleton__uget_commonStrings(this))), jm_getStackTrace_1__hO__xThrowable(ExceptionUtil__s_getInstance_0(), l_e))), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         break
     done
-    (( jsave_N73788 = jexc ))
+    (( jsave_N73975 = jexc ))
     (( jexc = 0 ))
     while true; do
         if (( jt(jb((l_recordStore != 0))) )); then
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_a32d9b266c7d3474)), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_str(jr_lit(jls_a32d9b266c7d3474)), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -314,7 +314,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface
     if (( ((jexc != 0) && (jr_catch(jcid_RecordStoreException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -323,7 +323,7 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N73788 ))
+        (( jexc = jsave_N73975 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -334,17 +334,17 @@ HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface
 functions -M HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo 3 3
 HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_gameInfo=${3/#$jMIN/$jMINX} p_name=${4/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_gameInfo=0 l_name=0 l_recordStore=0 l_byteArrayOutputStream=0 l_outputStream=0 l_savedGameBytes=0 l_e=0 jsave_N75197=0
+    local -i l_abeClientInformation=0 l_gameInfo=0 l_name=0 l_recordStore=0 l_byteArrayOutputStream=0 l_outputStream=0 l_savedGameBytes=0 l_e=0 jsave_N75646=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_gameInfo = p_gameInfo ))
     (( l_name = p_name ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_efc14d861a9870f1))), l_name)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_efc14d861a9870f1))), l_name)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
+        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ__xString_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -375,18 +375,18 @@ HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterfac
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU__xString_0_String_0(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         break
     done
-    (( jsave_N75197 = jexc ))
+    (( jsave_N75646 = jexc ))
     (( jexc = 0 ))
     while true; do
         if (( jt(jb((l_recordStore != 0))) )); then
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_a32d9b266c7d3474)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_str(jr_lit(jls_a32d9b266c7d3474)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -400,7 +400,7 @@ HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterfac
     if (( ((jexc != 0) && (jr_catch(jcid_RecordStoreException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -409,7 +409,7 @@ HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterfac
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N75197 ))
+        (( jexc = jsave_N75646 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

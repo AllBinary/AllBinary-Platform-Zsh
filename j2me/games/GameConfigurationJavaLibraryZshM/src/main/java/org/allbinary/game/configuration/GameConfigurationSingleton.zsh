@@ -84,7 +84,7 @@ GameConfigurationSingleton__m_getInstanceByName_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
     local -i l_name=0
     (( l_name = p_name ))
-    (( jm_get_1__hS(GameConfigurationSingleton__uget_hashtable(this), l_name) )); return
+    (( jm_get_1__hO__xAny(GameConfigurationSingleton__uget_hashtable(this), l_name) )); return
     (( 0 )); return
 }
 functions -M GameConfigurationSingleton__m_getInstanceByName_1__pS 2 2
@@ -98,7 +98,7 @@ GameConfigurationSingleton__m_add_1__pO__xGameConfiguration() {
     local -i this=${1/#$jMIN/$jMINX} p_gameConfiguration=${2/#$jMIN/$jMINX}
     local -i l_gameConfiguration=0
     (( l_gameConfiguration = p_gameConfiguration ))
-    (( jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this), l_gameConfiguration) ))
+    (( jm_add_1__hO__xAny(GameConfigurationSingleton__uget_list(this), l_gameConfiguration) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -50,11 +50,11 @@ ObjectPermutationVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( jm_delete_2__hII(ObjectPermutationVisitor__uget_stringBuilder(this), 0, jm_length_0(ObjectPermutationVisitor__uget_stringBuilder(this))) ))
+    (( jm_delete_2__hII__xint_int(ObjectPermutationVisitor__uget_stringBuilder(this), 0, jm_length_0(ObjectPermutationVisitor__uget_stringBuilder(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_print_2__hAO__x0_StringMaker(this, ObjectPermutationVisitor__uget_data(this), ObjectPermutationVisitor__uget_stringBuilder(this)) ))
+    (( jm_print_2__hAO__xObjectA_StringMaker(this, ObjectPermutationVisitor__uget_data(this), ObjectPermutationVisitor__uget_stringBuilder(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -70,7 +70,7 @@ ObjectPermutationVisitor__m_print_1__pA__xAnyA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_print_2__hAO__xAnyA_StringMaker(this, l_data, l_stringBuilder) ))
+    (( jm_print_2__hAO__xObjectA_StringMaker(this, l_data, l_stringBuilder) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,7 +79,7 @@ ObjectPermutationVisitor__m_print_1__pA__xAnyA() {
 functions -M ObjectPermutationVisitor__m_print_1__pA__xAnyA 2 2
 ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_data=${2/#$jMIN/$jMINX} p_stringBuilder=${3/#$jMIN/$jMINX}
-    local -i l_data=0 l_stringBuilder=0 l_tsUtil=0 l_size=0 l_i=0 jfirst_N67577=0
+    local -i l_data=0 l_stringBuilder=0 l_tsUtil=0 l_size=0 l_i=0 jfirst_N67640=0
     (( l_data = p_data ))
     (( l_stringBuilder = p_stringBuilder ))
     (( l_tsUtil = TsUtil__s_getInstance_0() ))
@@ -91,20 +91,20 @@ ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N67577 = 1 ))
+    (( jfirst_N67640 = 1 ))
     while true; do
-        if (( (!jfirst_N67577) )); then
+        if (( (!jfirst_N67640) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N67577 = 0 ))
+        (( jfirst_N67640 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( jm_appendint_1__hI(l_stringBuilder, jm_hashCode_1__hO(l_tsUtil, jr_aget(l_data, l_i))) ))
+        (( jm_appendint_1__hI__xint(l_stringBuilder, jm_hashCode_1__hO__xAny(l_tsUtil, jr_aget(l_data, l_i))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuilder, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuilder, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi

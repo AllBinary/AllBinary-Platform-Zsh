@@ -76,15 +76,15 @@ BufferedImageInfoFactory__s_getInstance_3__pIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringbuffer, l_width) ))
+    (( jm_appendint_1__hI__xint(l_stringbuffer, l_width) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringbuffer, l_height) ))
+    (( jm_appendint_1__hI__xint(l_stringbuffer, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringbuffer, l_type) ))
+    (( jm_appendint_1__hI__xint(l_stringbuffer, l_type) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

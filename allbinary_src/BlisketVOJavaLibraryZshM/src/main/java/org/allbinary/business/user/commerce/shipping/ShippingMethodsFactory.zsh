@@ -58,23 +58,23 @@ ShippingMethodsFactory__clinit() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_sep) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_sep) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_aa82f62a3b773f2a))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_aa82f62a3b773f2a))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_sep) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_sep) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0cbf7a89315c51b7))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0cbf7a89315c51b7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_sep) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_sep) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -93,7 +93,7 @@ ShippingMethodsFactory__initFields() {
 functions -M ShippingMethodsFactory__initFields 1 1
 ShippingMethodsFactory__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_storeFrontInterface=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_storeFrontInterface=0 l_stringBuffer=0 l_sep=0 l_abPath=0 l_data=0 l_nodeList=0 l_index=0 jfirst_N73852=0 l_node=0 l_shippingMethodNodeChildren=0 l_shippingMethodNameNode=0 l_classNameNode=0 l_shippingMethodClassName=0 l_shippingMethodInterface=0 l_defaultShippingMethodNameNode=0 l_defaultShippingMethodNameNodeValue=0
+    local -i l_abeClientInformation=0 l_storeFrontInterface=0 l_stringBuffer=0 l_sep=0 l_abPath=0 l_data=0 l_nodeList=0 l_index=0 jfirst_N74021=0 l_node=0 l_shippingMethodNodeChildren=0 l_shippingMethodNameNode=0 l_classNameNode=0 l_shippingMethodClassName=0 l_shippingMethodInterface=0 l_defaultShippingMethodNameNode=0 l_defaultShippingMethodNameNodeValue=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( Object__init_0(this) ))
@@ -109,23 +109,23 @@ ShippingMethodsFactory__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getMainPath_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_storeFrontInterface)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(l_storeFrontInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_sep) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_sep) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingMethodsFactory__sget_SHIPPINGMETHODSFILEPATHSTRING()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingMethodsFactory__sget_SHIPPINGMETHODSFILEPATHSTRING()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -137,7 +137,7 @@ ShippingMethodsFactory__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ShippingMethodsFactory__uset_document(this, DomDocumentHelper__s_create_1__hS(l_data)) ))
+    (( ShippingMethodsFactory__uset_document(this, DomDocumentHelper__s_create_1__hS__xString(l_data)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -150,12 +150,12 @@ ShippingMethodsFactory__init_2() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73852 = 1 ))
+    (( jfirst_N74021 = 1 ))
     while true; do
-        if (( (!jfirst_N73852) )); then
+        if (( (!jfirst_N74021) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73852 = 0 ))
+        (( jfirst_N74021 = 0 ))
         if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
@@ -171,7 +171,7 @@ ShippingMethodsFactory__init_2() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_classNameNode = DomSearchHelper__s_getNode_2__hSU__xString_0(DynamicObjectData__sget_NAME(), jm_getChildNodes_0(l_shippingMethodNameNode)) ))
+        (( l_classNameNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(DynamicObjectData__sget_NAME(), jm_getChildNodes_0(l_shippingMethodNameNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -183,11 +183,11 @@ ShippingMethodsFactory__init_2() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xShippingInterface(ShippingMethodsFactory__uget_shippingVector(this), l_shippingMethodInterface) ))
+        (( jm_add_1__hO__xAny(ShippingMethodsFactory__uget_shippingVector(this), l_shippingMethodInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_defaultShippingMethodNameNode = DomSearchHelper__s_getNode_2__hSU__xString_0(ShippingMethodData__sget_DEFAULT(), jm_getChildNodes_0(l_shippingMethodNameNode)) ))
+        (( l_defaultShippingMethodNameNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(ShippingMethodData__sget_DEFAULT(), jm_getChildNodes_0(l_shippingMethodNameNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -209,11 +209,11 @@ ShippingMethodsFactory__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO(ShippingMethodsFactory__uget_shippingVector(this), ShippingMethodsFactory__uget_defaultShippingMethodInterface(this)) ))
+        (( jm_add_1__hO__xAny(ShippingMethodsFactory__uget_shippingVector(this), ShippingMethodsFactory__uget_defaultShippingMethodInterface(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xNoShippingModuleView(ShippingMethodsFactory__uget_shippingVector(this), NoShippingModuleView__new_0()) ))
+        (( jm_add_1__hO__xAny(ShippingMethodsFactory__uget_shippingVector(this), NoShippingModuleView__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

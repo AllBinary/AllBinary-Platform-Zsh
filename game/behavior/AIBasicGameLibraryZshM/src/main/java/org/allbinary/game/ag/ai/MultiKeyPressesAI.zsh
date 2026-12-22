@@ -78,7 +78,7 @@ MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager() {
 functions -M MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 MultiKeyPressesAI__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_gameInput=0 l_keys=0 l_size=0 l_index=0 jfirst_N71849=0 l_key=0 jfirst_N71628=0
+    local -i l_gameInput=0 l_keys=0 l_size=0 l_index=0 jfirst_N71937=0 l_key=0 jfirst_N71668=0
     (( l_gameInput = jm_getGameInput_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -90,12 +90,12 @@ MultiKeyPressesAI__m_update_0() {
     fi
     if (( (jt(jm_isOn_0(this)) && (jexc == 0)) )); then
         (( l_index = 0 ))
-        (( jfirst_N71849 = 1 ))
+        (( jfirst_N71937 = 1 ))
         while true; do
-            if (( (!jfirst_N71849) )); then
+            if (( (!jfirst_N71937) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71849 = 0 ))
+            (( jfirst_N71937 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -104,7 +104,7 @@ MultiKeyPressesAI__m_update_0() {
                 break
             fi
             if (( jt(jb((l_key != ((-1))))) )); then
-                (( jm_add_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI__x0_int(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key)) ))
+                (( jm_add_1__hO__xGameKeyEvent(l_gameInput, jm_getInstanceForKey_2__hOI__xGameKeyEventSourceInterface_int(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -117,12 +117,12 @@ MultiKeyPressesAI__m_update_0() {
         (( 0 )); return
     else
         (( l_index = 0 ))
-        (( jfirst_N71628 = 1 ))
+        (( jfirst_N71668 = 1 ))
         while true; do
-            if (( (!jfirst_N71628) )); then
+            if (( (!jfirst_N71668) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71628 = 0 ))
+            (( jfirst_N71668 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -131,7 +131,7 @@ MultiKeyPressesAI__m_update_0() {
                 break
             fi
             if (( jt(jb((l_key != ((-1))))) )); then
-                (( jm_addForRemoval_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI__x0_int(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key)) ))
+                (( jm_addForRemoval_1__hO__xGameKeyEvent(l_gameInput, jm_getInstanceForKey_2__hOI__xGameKeyEventSourceInterface_int(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -146,7 +146,7 @@ MultiKeyPressesAI__m_update_0() {
 functions -M MultiKeyPressesAI__m_update_0 1 1
 MultiKeyPressesAI__m_toggle_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
+    if (( (jt(jm_isTime_1__hL__xlong(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
         (( KeyPressesAI__m_toggle_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -163,7 +163,7 @@ MultiKeyPressesAI__m_toggle_0() {
 functions -M MultiKeyPressesAI__m_toggle_0 1 1
 MultiKeyPressesAI__m_disable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
+    if (( (jt(jm_isTime_1__hL__xlong(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
         (( KeyPressesAI__m_disable_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -180,7 +180,7 @@ MultiKeyPressesAI__m_disable_0() {
 functions -M MultiKeyPressesAI__m_disable_0 1 1
 MultiKeyPressesAI__m_enable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_isTime_1__hL(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
+    if (( (jt(jm_isTime_1__hL__xlong(MultiKeyPressesAI__uget_toggleTimeHelper(this), jgetf_startTime(MultiKeyPressesAI__uget_gameTickTimeDelayHelper(this)))) && (jexc == 0)) )); then
         (( KeyPressesAI__m_enable_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

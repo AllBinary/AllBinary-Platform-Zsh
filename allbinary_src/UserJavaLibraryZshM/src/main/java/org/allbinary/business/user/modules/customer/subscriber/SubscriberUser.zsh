@@ -60,7 +60,7 @@ SubscriberUser__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_userHashMap=${2/#$jMIN/$jMINX}
     local -i l_userHashMap=0
     (( l_userHashMap = p_userHashMap ))
-    (( User__init_1(this, l_userHashMap) ))
+    (( User__init_b_1(this, l_userHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -103,7 +103,7 @@ SubscriberUser__m_updateSession_1__pO__xWeblisketSessionInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_weblisketSession=${2/#$jMIN/$jMINX}
     local -i l_weblisketSession=0
     (( l_weblisketSession = p_weblisketSession ))
-    (( jm_setStoreName_1__hS(l_weblisketSession, jm_getPermissions_0(this)) ))
+    (( jm_setStoreName_1__hS__xString(l_weblisketSession, jm_getPermissions_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

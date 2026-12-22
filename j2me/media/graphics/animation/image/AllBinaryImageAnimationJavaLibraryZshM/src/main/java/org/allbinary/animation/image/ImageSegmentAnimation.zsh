@@ -52,7 +52,7 @@ ImageSegmentAnimation__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ImageSegmentAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(ImageSegmentAnimation__uget_drawHeight(this))) ))
+    (( ImageSegmentAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(ImageSegmentAnimation__uget_drawHeight(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -94,7 +94,7 @@ ImageSegmentAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_setIndex_1__hI(ImageSegmentAnimation__uget_circularIndexUtil(this), l_index) ))
+    (( jm_setIndex_1__hI__xint(ImageSegmentAnimation__uget_circularIndexUtil(this), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

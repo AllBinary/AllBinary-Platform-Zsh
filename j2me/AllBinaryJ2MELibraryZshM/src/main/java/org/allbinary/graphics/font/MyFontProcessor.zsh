@@ -69,7 +69,7 @@ MyFontProcessor__s_defaultCharWidth_1__pO() {
     local -i l_font=0
     (( MyFontProcessor__clinit() ))
     (( l_font = p_font ))
-    (( jm_charWidth_1__hC(l_font, 67) )); return
+    (( jm_charWidth_1__hC__xchar(l_font, 67) )); return
     (( 0 )); return
 }
 functions -M MyFontProcessor__s_defaultCharWidth_1__pO 1 1

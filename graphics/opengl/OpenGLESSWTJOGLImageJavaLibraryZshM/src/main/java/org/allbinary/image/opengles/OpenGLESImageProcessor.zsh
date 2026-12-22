@@ -76,7 +76,7 @@ OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float() {
     (( l_gl = p_gl ))
     (( l_translateX = p_translateX ))
     (( l_translateY = p_translateY ))
-    (( jm_glTranslatef_3__hDDI(l_gl, l_translateX, l_translateY, 0) ))
+    (( jm_glTranslatef_3__hDDD__xfloat_float_float(l_gl, l_translateX, l_translateY, jd(0.0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float() {
     local -i l_gl=0 l_angle=0
     (( l_gl = p_gl ))
     (( l_angle = p_angle ))
-    (( jm_glRotatef_4__hDIII(l_gl, jd((0.0 - jf(l_angle))), 0, 0, 1) ))
+    (( jm_glRotatef_4__hDDDD__xfloat_float_float_float(l_gl, jd((-jf(l_angle))), jd(0.0), jd(0.0), jd(1.0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,7 +101,7 @@ OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float() {
     (( l_gl = p_gl ))
     (( l_scaleX = p_scaleX ))
     (( l_scaleY = p_scaleY ))
-    (( jm_glScalef_3__hDDI(l_gl, l_scaleX, l_scaleY, 1) ))
+    (( jm_glScalef_3__hDDD__xfloat_float_float(l_gl, l_scaleX, l_scaleY, jd(1.0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

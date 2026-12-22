@@ -56,7 +56,7 @@ CompositeSound__new_1() {
 functions -M CompositeSound__new_1 1 1
 CompositeSound__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setPlayerP_1__hO__xPlayerComposite(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hS(jm_getResource_0(this)), 570)) ))
+    (( jm_setPlayerP_1__hO__xPlayer(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hS__xString(jm_getResource_0(this)), 570)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

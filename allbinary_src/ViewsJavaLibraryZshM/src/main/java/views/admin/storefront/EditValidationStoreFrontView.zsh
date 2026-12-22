@@ -63,18 +63,18 @@ EditValidationStoreFrontView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_valid=0 l_e=0
     while true; do
-        (( l_valid = 1 ))
-        if (( (jt(jb((jm_isNameValid_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0))) && (jexc == 0)) )); then
-            (( l_valid = 0 ))
+        (( l_valid = Boolean__sget_TRUE() ))
+        if (( (jt(jb((jm_isNameValid_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)) == Boolean__sget_FALSE()))) && (jexc == 0)) )); then
+            (( l_valid = Boolean__sget_FALSE() ))
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0))) && (jexc == 0)) )); then
-            (( l_valid = 0 ))
+        if (( (jt(jb((StoreFrontFactory__s_getInstance_1__hS__xString(jm_getName_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0))) && (jexc == 0)) )); then
+            (( l_valid = Boolean__sget_FALSE() ))
         elif (( (jexc != 0) )); then
             break
         fi
-        (( EditValidationStoreFrontView__uset_newStoreFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)))) ))
+        (( EditValidationStoreFrontView__uset_newStoreFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS__xString(jm_getName_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -84,15 +84,15 @@ EditValidationStoreFrontView__m_isValid_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(EditValidationStoreFrontView__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(EditValidationStoreFrontView__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(EditValidationStoreFrontView__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(EditValidationStoreFrontView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -108,16 +108,16 @@ EditValidationStoreFrontView__m_validationInfo_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jm_isNameValid_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jm_nameValidationInfo_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this))) ))
+        if (( (jt(jb((jm_isNameValid_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)) == Boolean__sget_FALSE()))) && (jexc == 0)) )); then
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_nameValidationInfo_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_strOf(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)), jr_str(jr_lit(jls_dc899ba82260f6d2)))) ))
+        if (( (jt(jb((StoreFrontFactory__s_getInstance_1__hS__xString(jm_getName_0(EditValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0))) && (jexc == 0)) )); then
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_strOf(EditValidationStoreFrontView__uget_newStoreFrontInterface(this)), jr_str(jr_lit(jls_dc899ba82260f6d2)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -130,8 +130,8 @@ EditValidationStoreFrontView__m_validationInfo_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(EditValidationStoreFrontView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(EditValidationStoreFrontView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

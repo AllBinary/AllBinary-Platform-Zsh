@@ -65,7 +65,7 @@ MobileClientInformation__init_4() {
     (( l_version = p_version ))
     (( l_specialName = p_specialName ))
     (( l_shortName = p_shortName ))
-    (( AbeClientInformation__init_4(this, l_name, l_version, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_specialName), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_0(PartnerIdentifierFileUtil__s_getInstance_0()))), l_shortName) ))
+    (( AbeClientInformation__init_4(this, l_name, l_version, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), l_specialName), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_0(PartnerIdentifierFileUtil__s_getInstance_0()))), l_shortName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,7 +79,7 @@ MobileClientInformation__init_4() {
         (( 0 )); return
     fi
     if (( (jt(jb((Integer__s_getInteger_1__hS(l_number) == 0))) && (jexc == 0)) )); then
-        (( jm_setHardSale_1__hZ(this, 0) ))
+        (( jm_setHardSale_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -91,14 +91,14 @@ MobileClientInformation__init_4() {
         (( 0 )); return
     fi
     if (( (jt(jm_isHardSale_0(this)) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(MobileClientInformation__uget_logUtil(this), jr_str(jr_lit(jls_3d46200709f7e269)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(MobileClientInformation__uget_logUtil(this), jr_str(jr_lit(jls_3d46200709f7e269)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_putF_3__hSOS__xString_0_String(MobileClientInformation__uget_logUtil(this), jr_str(jr_lit(jls_0c676786aa6e0b77)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(MobileClientInformation__uget_logUtil(this), jr_str(jr_lit(jls_0c676786aa6e0b77)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

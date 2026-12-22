@@ -45,7 +45,7 @@ GenericProfileAction__init_2() {
         (( 0 )); return
     fi
     (( GenericProfileAction__initFields(this) ))
-    (( l_actionNameNode = DomSearchHelper__s_getNode_2__hSU__xString_0(GenericProfileActionData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
+    (( l_actionNameNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(GenericProfileActionData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -133,7 +133,7 @@ GenericProfileAction__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(GenericProfileAction__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GenericProfileAction__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -145,11 +145,11 @@ GenericProfileAction__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0
     (( l_document = p_document ))
-    (( l_node = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_0(l_document, GenericProfileActionData__sget_NAME(), jm_toHashMap_0(this)) ))
+    (( l_node = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, GenericProfileActionData__sget_NAME(), jm_toHashMap_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(GenericProfileAction__u_getGenericProfileActionScript_0(this), l_document)) ))
+    (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(GenericProfileAction__u_getGenericProfileActionScript_0(this), l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

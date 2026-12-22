@@ -59,11 +59,11 @@ ThemeValidation__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ThemeValidation__uset_categoryAbPath(this, jm_removeNameFromPath_1__hS(l_pathUtil, l_categoryThemePath)) ))
+    (( ThemeValidation__uset_categoryAbPath(this, jm_removeNameFromPath_1__hS__xString(l_pathUtil, l_categoryThemePath)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ThemeValidation__uset_themeName(this, jm_getNameFromPath_1__hS(l_pathData, l_categoryThemePath)) ))
+    (( ThemeValidation__uset_themeName(this, jm_getNameFromPath_1__hS__xString(l_pathData, l_categoryThemePath)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -110,44 +110,44 @@ ThemeValidation__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ThemeValidation__uset_categoryAbPath(this, jm_removeNameFromPath_1__hS(l_pathUtil, jm_toString_0(l_categoryThemeAbPath))) ))
+    (( ThemeValidation__uset_categoryAbPath(this, jm_removeNameFromPath_1__hS__xString(l_pathUtil, jm_toString_0(l_categoryThemeAbPath))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ThemeValidation__uset_themeName(this, jm_getNameFromPath_1__hS(l_pathData, jm_toString_0(l_categoryThemeAbPath))) ))
+    (( ThemeValidation__uset_themeName(this, jm_getNameFromPath_1__hS__xString(l_pathData, jm_toString_0(l_categoryThemeAbPath))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b01d89c8e9adb2e0))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_b01d89c8e9adb2e0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_categoryThemeAbPath)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_categoryThemeAbPath)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_22beb8c8e889230f))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_22beb8c8e889230f))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_0(ThemeValidation__uget_categoryAbPath(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(ThemeValidation__uget_categoryAbPath(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ceb347077401d897))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ceb347077401d897))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, ThemeValidation__uget_themeName(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, ThemeValidation__uget_themeName(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(ThemeValidation__uget_logUtil(this), jr_str(jr_lit(jls_fc60325e4e7868d4)), this, jm_toString_0(l_stringBuffer)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ThemeValidation__uget_logUtil(this), jr_str(jr_lit(jls_fc60325e4e7868d4)), this, jm_toString_0(l_stringBuffer)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -191,11 +191,11 @@ ThemeValidation__init_b_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_themeNameNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(ThemeData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
+    (( l_themeNameNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_NAME(ThemeData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_valueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(DomData__sget_VALUE(), jm_getChildNodes_0(l_themeNameNode)) ))
+    (( l_valueNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(DomData__sget_VALUE(), jm_getChildNodes_0(l_themeNameNode)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -203,11 +203,11 @@ ThemeValidation__init_b_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_previewImageNameNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_PREVIEW_IMAGE_NAME(ThemeData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
+    (( l_previewImageNameNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_PREVIEW_IMAGE_NAME(ThemeData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_previewImageNameValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(DomData__sget_VALUE(), jm_getChildNodes_0(l_previewImageNameNode)) ))
+    (( l_previewImageNameValueNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(DomData__sget_VALUE(), jm_getChildNodes_0(l_previewImageNameNode)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -317,7 +317,7 @@ ThemeValidation__m_getCssStyleValidation_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_document = DomDocumentHelper__s_create_1__hS(jm_get_1__hO__xAbPath(l_cryptFileReader, l_cssStyleFileAbPath)) ))
+        (( l_document = DomDocumentHelper__s_create_1__hS__xString(jm_get_1__hO__xAbPath(l_cryptFileReader, l_cssStyleFileAbPath)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -334,32 +334,32 @@ ThemeValidation__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_isValid=0 l_e=0
     while true; do
-        (( l_isValid = 1 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(ThemeValidation__uget_logUtil(this), jgetf_START(ThemeValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this))) ))
+        (( l_isValid = Boolean__sget_TRUE() ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(ThemeValidation__uget_logUtil(this), jgetf_START(ThemeValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), jm_toString_0(ThemeValidation__uget_categoryAbPath(this)), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING()))) && (jexc == 0)) )); then
-            (( l_isValid = 0 ))
+        if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(StringValidationUtil__s_getInstance_0(), jm_toString_0(ThemeValidation__uget_categoryAbPath(this)), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING()))) && (jexc == 0)) )); then
+            (( l_isValid = Boolean__sget_FALSE() ))
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), ThemeValidation__uget_themeName(this), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING()))) && (jexc == 0)) )); then
-            (( l_isValid = 0 ))
+        if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(StringValidationUtil__s_getInstance_0(), ThemeValidation__uget_themeName(this), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING()))) && (jexc == 0)) )); then
+            (( l_isValid = Boolean__sget_FALSE() ))
         elif (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jnot(jm_booleanValue_0(jm_isValid_0(jm_getCssStyleValidation_0(this))))) && (jexc == 0)) )); then
-            (( l_isValid = 0 ))
+            (( l_isValid = Boolean__sget_FALSE() ))
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(ThemeValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1ea65a061fba19a8)), jr_strOf(l_isValid)), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(ThemeValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1ea65a061fba19a8)), jr_strOf(l_isValid)), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -372,15 +372,15 @@ ThemeValidation__m_isValid_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(ThemeValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(ThemeValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -390,28 +390,28 @@ ThemeValidation__m_isValid_0() {
 functions -M ThemeValidation__m_isValid_0 1 1
 ThemeValidation__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 jret_N78662=0 l_e=0
+    local -i l_stringBuffer=0 jret_N79320=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2d94564ea92cce73))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_2d94564ea92cce73))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N78662 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N79320 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N78662 )); return
+        (( jret_N79320 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(ThemeValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(ThemeValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -453,19 +453,19 @@ ThemeValidation__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getName_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getPath_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getPath_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getPreviewImageName_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getPreviewImageName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getPreviewImagePath_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getPreviewImagePath_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -508,7 +508,7 @@ ThemeValidation__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
     local -i l_document=0 l_node=0 l_domNodeInterface=0
     (( l_document = p_document ))
-    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_0(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(this)) ))
+    (( l_node = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -516,7 +516,7 @@ ThemeValidation__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document)) ))
+    (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

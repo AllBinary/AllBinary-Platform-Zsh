@@ -36,7 +36,7 @@ AbFile__clinit() {
     fi
     (( AbFile__sinit = 1 ))
     (( Object__clinit() ))
-    (( AbFile__sv_NULL_FILE = AbFile__s_createAbFileFromRawPath_1__hS(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
+    (( AbFile__sv_NULL_FILE = AbFile__s_createAbFileFromRawPath_1__hS__xString(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
     (( 0 )); return
 }
 functions -M AbFile__clinit 0 0
@@ -304,7 +304,7 @@ AbFile__m_renameTo_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_dest=${2/#$jMIN/$jMINX}
     local -i l_dest=0
     (( l_dest = p_dest ))
-    (( jm_renameTo_1__hO(AbFile__uget_file(this), jm_getFile_0(l_dest)) )); return
+    (( jm_renameTo_1__hO__xFile(AbFile__uget_file(this), jm_getFile_0(l_dest)) )); return
     (( 0 )); return
 }
 functions -M AbFile__m_renameTo_1__pO__xAbFile 2 2
@@ -409,7 +409,7 @@ AbFile__m_equals_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_obj=${2/#$jMIN/$jMINX}
     local -i l_obj=0
     (( l_obj = p_obj ))
-    (( jm_equalsNotstring_2__hOO__x0_Any(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj) )); return
+    (( jm_equalsNotstring_2__hOO__xAny_Any(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj) )); return
     (( 0 )); return
 }
 functions -M AbFile__m_equals_1__pO__xAny 2 2

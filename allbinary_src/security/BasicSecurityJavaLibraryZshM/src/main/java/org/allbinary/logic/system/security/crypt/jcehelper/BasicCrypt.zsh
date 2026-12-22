@@ -49,7 +49,7 @@ BasicCrypt__init_1() {
         (( 0 )); return
     fi
     while true; do
-        (( l_key = jr_keep(jm_getByteArray_1__hS(TsUtil__s_getInstance_0(), l_keyAsString), l_key) ))
+        (( l_key = jr_keep(jm_getByteArray_1__hS__xString(TsUtil__s_getInstance_0(), l_keyAsString), l_key) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -62,7 +62,7 @@ BasicCrypt__init_1() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9af46513ee5478bc)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9af46513ee5478bc)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -88,20 +88,20 @@ BasicCrypt__new_1() {
 functions -M BasicCrypt__new_1 1 1
 BasicCrypt__m_encrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
-    local -i l_array=0 jret_N67313=0 l_e=0
+    local -i l_array=0 jret_N67357=0 l_e=0
     (( l_array = p_array ))
     while true; do
-        (( jret_N67313 = jm_mutilate_1__hA__xbyteA(this, l_array) ))
+        (( jret_N67357 = jm_mutilate_1__hA__xbyteA(this, l_array) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N67313 )); return
+        (( jret_N67357 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit(jls_dd73901c2fa68014)), this, jr_str(jr_lit(jls_a20a03fd57c26623)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jr_str(jr_lit(jls_dd73901c2fa68014)), this, jr_str(jr_lit(jls_a20a03fd57c26623)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -115,20 +115,20 @@ BasicCrypt__m_encrypt_1__pA__xbyteA() {
 functions -M BasicCrypt__m_encrypt_1__pA__xbyteA 2 2
 BasicCrypt__m_decrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
-    local -i l_array=0 jret_N67529=0 l_e=0
+    local -i l_array=0 jret_N67595=0 l_e=0
     (( l_array = p_array ))
     while true; do
-        (( jret_N67529 = jm_mutilate_1__hA__xbyteA(this, l_array) ))
+        (( jret_N67595 = jm_mutilate_1__hA__xbyteA(this, l_array) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N67529 )); return
+        (( jret_N67595 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit(jls_22f660162dab4e66)), this, jr_str(jr_lit(jls_e7f5efc7fcc17f95)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jr_str(jr_lit(jls_22f660162dab4e66)), this, jr_str(jr_lit(jls_e7f5efc7fcc17f95)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -142,16 +142,16 @@ BasicCrypt__m_decrypt_1__pA__xbyteA() {
 functions -M BasicCrypt__m_decrypt_1__pA__xbyteA 2 2
 BasicCrypt__m_mutilate_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
-    local -i l_array=0 l_value=0 l_index=0 jfirst_N67760=0
+    local -i l_array=0 l_value=0 l_index=0 jfirst_N67850=0
     (( l_array = p_array ))
     (( l_value = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N67760 = 1 ))
+    (( jfirst_N67850 = 1 ))
     while true; do
-        if (( (!jfirst_N67760) )); then
+        if (( (!jfirst_N67850) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67760 = 0 ))
+        (( jfirst_N67850 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(BasicCrypt__uget_key(this)))))) || (jexc != 0)) )); then
             break
         fi

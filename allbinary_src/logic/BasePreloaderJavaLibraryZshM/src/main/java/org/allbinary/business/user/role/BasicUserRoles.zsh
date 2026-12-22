@@ -77,7 +77,7 @@ BasicUserRoles__s_getInstance_0() {
 functions -M BasicUserRoles__s_getInstance_0 0 0
 BasicUserRoles__m_getRole_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_role=${2/#$jMIN/$jMINX}
-    local -i l_role=0 l_roleVector=0 l_size=0 l_index=0 jfirst_N66691=0 l_userRole=0
+    local -i l_role=0 l_roleVector=0 l_size=0 l_index=0 jfirst_N66710=0 l_userRole=0
     (( l_role = p_role ))
     (( l_roleVector = jm_getAll_0(this) ))
     if (( (jexc != 0) )); then
@@ -88,16 +88,16 @@ BasicUserRoles__m_getRole_1__pS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N66691 = 1 ))
+    (( jfirst_N66710 = 1 ))
     while true; do
-        if (( (!jfirst_N66691) )); then
+        if (( (!jfirst_N66710) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66691 = 0 ))
+        (( jfirst_N66710 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_userRole = jm_get_1__hI(l_roleVector, l_index) ))
+        (( l_userRole = jm_get_1__hI__xint(l_roleVector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi

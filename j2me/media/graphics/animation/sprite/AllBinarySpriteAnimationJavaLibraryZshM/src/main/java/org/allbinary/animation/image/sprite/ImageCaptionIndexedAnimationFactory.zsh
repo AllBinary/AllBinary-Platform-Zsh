@@ -63,7 +63,7 @@ ImageCaptionIndexedAnimationFactory__init_11() {
     fi
     (( ImageCaptionIndexedAnimationFactory__initFields(this) ))
     if (( (jt(jb((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
+        (( ForcedLogUtil__s_log_2__hSO__xString_Any(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -100,7 +100,7 @@ ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
     local -i l_instanceId=0 l_scaledImage=0 l_animationInterface=0 l_sprite=0 l_movieIndexedAnimationInterface=0 l_player=0
     (( l_instanceId = p_instanceId ))
-    (( l_scaledImage = jm_createImage_5__hOIIII__x0_int_int_int_int(ImageCaptionIndexedAnimationFactory__uget_animationFactoryImageScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_captionImage(this), jm_getWidth_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jm_getHeight_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this))) ))
+    (( l_scaledImage = jm_createImage_5__hOIIII__xImage_int_int_int_int(ImageCaptionIndexedAnimationFactory__uget_animationFactoryImageScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_captionImage(this), jm_getWidth_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jm_getHeight_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +108,7 @@ ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_sprite = jm_createImage_5__hOIIII__x0_int_int_int_int(ImageCaptionIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage(this), ImageCaptionIndexedAnimationFactory__uget_frameWidth(this), ImageCaptionIndexedAnimationFactory__uget_frameHeight(this), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this))) ))
+    (( l_sprite = jm_createImage_5__hOIIII__xImage_int_int_int_int(ImageCaptionIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage(this), ImageCaptionIndexedAnimationFactory__uget_frameWidth(this), ImageCaptionIndexedAnimationFactory__uget_frameHeight(this), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

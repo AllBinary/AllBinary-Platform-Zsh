@@ -103,7 +103,7 @@ AndroidTitleProgressBar__m_start_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(AndroidTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidTitleProgressBar__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(AndroidTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidTitleProgressBar__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -111,7 +111,7 @@ AndroidTitleProgressBar__m_start_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_runOnUiThread_1__hO(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_showTitleProgressBarRunnable(this)) ))
+        (( jm_runOnUiThread_1__hO__xRunnable(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_showTitleProgressBarRunnable(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -120,7 +120,7 @@ AndroidTitleProgressBar__m_start_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidTitleProgressBar__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidTitleProgressBar__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -135,11 +135,11 @@ AndroidTitleProgressBar__m_end_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(AndroidTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidTitleProgressBar__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(AndroidTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidTitleProgressBar__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_runOnUiThread_1__hO(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_dismissTitleProgressBarRunnable(this)) ))
+        (( jm_runOnUiThread_1__hO__xRunnable(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_dismissTitleProgressBarRunnable(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -152,7 +152,7 @@ AndroidTitleProgressBar__m_end_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidTitleProgressBar__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidTitleProgressBar__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -170,12 +170,12 @@ AndroidTitleProgressBar__m_addPortion_3__pISI() {
     (( l_text = p_text ))
     (( l_index = p_index ))
     while true; do
-        (( ProgressCanvas__m_addPortion_3__hISI(this, l_value, l_text, l_index) ))
+        (( ProgressCanvas__m_addPortion_3__hISI__xint_String_int(this, l_value, l_text, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( AndroidTitleProgressBar__uset_portion(this, l_value) ))
-        (( jm_runOnUiThread_1__hO(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_progressDialogPortionSetProgressRunnable(this)) ))
+        (( jm_runOnUiThread_1__hO__xRunnable(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_progressDialogPortionSetProgressRunnable(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -184,7 +184,7 @@ AndroidTitleProgressBar__m_addPortion_3__pISI() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, AndroidTitleProgressBar__uget_ADD_PORTION(this), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, AndroidTitleProgressBar__uget_ADD_PORTION(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -201,12 +201,12 @@ AndroidTitleProgressBar__m_addNormalPortion_2__pIS() {
     (( l_value = p_value ))
     (( l_text = p_text ))
     while true; do
-        (( ProgressCanvas__m_addNormalPortion_2__hIS(this, l_value, l_text) ))
+        (( ProgressCanvas__m_addNormalPortion_2__hIS__xint_String(this, l_value, l_text) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( AndroidTitleProgressBar__uset_portion(this, l_value) ))
-        (( jm_runOnUiThread_1__hO(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_progressDialogPortionSetProgressRunnable(this)) ))
+        (( jm_runOnUiThread_1__hO__xRunnable(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_progressDialogPortionSetProgressRunnable(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -215,7 +215,7 @@ AndroidTitleProgressBar__m_addNormalPortion_2__pIS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, AndroidTitleProgressBar__uget_ADD_PORTION(this), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, AndroidTitleProgressBar__uget_ADD_PORTION(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -231,11 +231,11 @@ AndroidTitleProgressBar__m_setValue_1__pI() {
     local -i l_value=0 l_e=0
     (( l_value = p_value ))
     while true; do
-        (( ProgressCanvas__m_setValue_1__hI(this, l_value) ))
+        (( ProgressCanvas__m_setValue_1__hI__xint(this, l_value) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_runOnUiThread_1__hO(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_progressDialogSetProgressRunnable(this)) ))
+        (( jm_runOnUiThread_1__hO__xRunnable(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_progressDialogSetProgressRunnable(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -244,7 +244,7 @@ AndroidTitleProgressBar__m_setValue_1__pI() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6b73774edaf01fc2)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6b73774edaf01fc2)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -327,7 +327,7 @@ TitleProgressBarSetProgressRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar(this)), l_value) ))
+        (( jm_onTitleProgressBarSetProgress_1__hI__xint(jgetf_progressActivity(TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar(this)), l_value) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -336,7 +336,7 @@ TitleProgressBarSetProgressRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -407,7 +407,7 @@ TitleProgressBarPortionSetProgressRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this)), l_value) ))
+        (( jm_onTitleProgressBarSetProgress_1__hI__xint(jgetf_progressActivity(TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this)), l_value) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -416,7 +416,7 @@ TitleProgressBarPortionSetProgressRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -487,7 +487,7 @@ ShowTitleProgressBarRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_onShowTitleProgressBar_2__hIZ(jgetf_progressActivity(ShowTitleProgressBarRunnable__uget_androidTitleProgressBar(this)), l_maxValue, 0) ))
+        (( jm_onShowTitleProgressBar_2__hIZ__xint_boolean(jgetf_progressActivity(ShowTitleProgressBarRunnable__uget_androidTitleProgressBar(this)), l_maxValue, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -496,7 +496,7 @@ ShowTitleProgressBarRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -572,7 +572,7 @@ DismissTitleProgressBarRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

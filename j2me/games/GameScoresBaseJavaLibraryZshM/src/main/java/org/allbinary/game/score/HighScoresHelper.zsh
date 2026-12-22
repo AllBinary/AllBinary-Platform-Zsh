@@ -28,7 +28,7 @@ HighScoresHelper__clinit() {
 functions -M HighScoresHelper__clinit 0 0
 HighScoresHelper__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( HighScoresHelper__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2__hII(0, 0)) ))
+    (( HighScoresHelper__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2__hII__xint_int(0, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -67,7 +67,7 @@ HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSize_1__hI(HighScoresHelper__uget_circularIndexUtil(this), jr_alen(HighScoresHelper__uget_highScoresArrayP(this))) ))
+    (( jm_setSize_1__hI__xint(HighScoresHelper__uget_circularIndexUtil(this), jr_alen(HighScoresHelper__uget_highScoresArrayP(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,7 +106,7 @@ HighScoresHelper__m_getNextHighScores_0() {
 functions -M HighScoresHelper__m_getNextHighScores_0 1 1
 HighScoresHelper__m_isAnyHighScores_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyScores=0 l_highScores=0 l_index=0 jfirst_N67266=0
+    local -i l_anyScores=0 l_highScores=0 l_index=0 jfirst_N67409=0
     if (( (jt(jb((jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) < 1))) && (jexc == 0)) )); then
         (( 0 )); return
     elif (( (jexc != 0) )); then
@@ -115,12 +115,12 @@ HighScoresHelper__m_isAnyHighScores_0() {
     (( l_anyScores = 0 ))
     (( l_highScores = 0 ))
     (( l_index = ji((jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) - 1)) ))
-    (( jfirst_N67266 = 1 ))
+    (( jfirst_N67409 = 1 ))
     while true; do
-        if (( (!jfirst_N67266) )); then
+        if (( (!jfirst_N67409) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N67266 = 0 ))
+        (( jfirst_N67409 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi

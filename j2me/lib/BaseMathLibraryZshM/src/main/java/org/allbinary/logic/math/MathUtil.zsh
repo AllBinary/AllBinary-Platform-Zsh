@@ -76,7 +76,7 @@ MathUtil__m_getTotalDigits_1__pI() {
 functions -M MathUtil__m_getTotalDigits_1__pI 2 2
 MathUtil__m_sqrt_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
-    local -i l_value=0 l_accumulated=0 l_result=0 jfirst_N66096=0
+    local -i l_value=0 l_accumulated=0 l_result=0 jfirst_N66162=0
     (( l_value = p_value ))
     if (( jt(jb((l_value <= 1))) )); then
         (( l_value )); return
@@ -86,12 +86,12 @@ MathUtil__m_sqrt_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jfirst_N66096 = 1 ))
+    (( jfirst_N66162 = 1 ))
     while true; do
-        if (( ((!jfirst_N66096) && (!jt(jb((l_accumulated > l_result))))) )); then
+        if (( ((!jfirst_N66162) && (!jt(jb((l_accumulated > l_result))))) )); then
             break
         fi
-        (( jfirst_N66096 = 0 ))
+        (( jfirst_N66162 = 0 ))
         (( l_accumulated = l_result ))
         (( l_result = jishr((ji((l_accumulated + (jidiv(l_value, l_accumulated))))), 1) ))
         if (( (jexc != 0) )); then
@@ -107,22 +107,22 @@ MathUtil__m_sqrt_1__pI() {
 functions -M MathUtil__m_sqrt_1__pI 2 2
 MathUtil__m_sqrtd_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX}
-    local -i l_x=0 l_result=0 l_index=0 jfirst_N66452=0
+    local -i l_x=0 l_result=0 l_index=0 jfirst_N66584=0
     (( l_x = p_x ))
     if (( jt(jb((l_x == 0))) )); then
         (( jd(0.0) )); return
     fi
     if (( jt(jb((l_x < 0))) )); then
-        (( jd((0.0 - jf(jd(1.0)))) )); return
+        (( jd((-jf(jd(1.0)))) )); return
     fi
     (( l_result = jl2d(l_x) ))
     (( l_index = 0 ))
-    (( jfirst_N66452 = 1 ))
+    (( jfirst_N66584 = 1 ))
     while true; do
-        if (( (!jfirst_N66452) )); then
+        if (( (!jfirst_N66584) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66452 = 0 ))
+        (( jfirst_N66584 = 0 ))
         if (( (!jt(jb((l_index < MathUtil__uget_ACCURACY(this))))) )); then
             break
         fi

@@ -126,7 +126,7 @@ XmlRpcAbeClient__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( XmlRpcAbeClient__uset_start(this, ji((jm_getAbsoluteNextInt_1__hI(XmlRpcAbeClient__uget_myRandomFactory(this), XmlRpcAbeClient__uget_maxServers(this)) + 1))) ))
+        (( XmlRpcAbeClient__uset_start(this, ji((jm_getAbsoluteNextInt_1__hI__xint(XmlRpcAbeClient__uget_myRandomFactory(this), XmlRpcAbeClient__uget_maxServers(this)) + 1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -144,23 +144,23 @@ XmlRpcAbeClient__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, XmlRpcAbeClient__uget_START_SERVER(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, XmlRpcAbeClient__uget_START_SERVER(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getServer_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getServer_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, XmlRpcAbeClient__uget_SEP(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, XmlRpcAbeClient__uget_SEP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getLicenseServer_1__hI(l_clientInfo, jm_getServer_0(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getLicenseServer_1__hI__xint(l_clientInfo, jm_getServer_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(XmlRpcAbeClient__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_CONSTRUCTOR(XmlRpcAbeClient__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(XmlRpcAbeClient__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_CONSTRUCTOR(XmlRpcAbeClient__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -183,7 +183,7 @@ XmlRpcAbeClient__m_get_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(XmlRpcAbeClient__uget_commonStrings(this)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_NOT_IMPLEMENTED(XmlRpcAbeClient__uget_commonStrings(this)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -196,14 +196,14 @@ XmlRpcAbeClient__m_tryAnother_1__pO__xAny() {
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
     if (( (jt(jb((XmlRpcAbeClient__u_getServer_0(this) < XmlRpcAbeClient__u_getMaxServers_0(this)))) && (jexc == 0)) )); then
-        (( jm_setServer_1__hI(this, ji((XmlRpcAbeClient__u_getServer_0(this) + 1))) ))
+        (( jm_setServer_1__hI__xint(this, ji((XmlRpcAbeClient__u_getServer_0(this) + 1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setServer_1__hI(this, 0) ))
+        (( jm_setServer_1__hI__xint(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -213,7 +213,7 @@ XmlRpcAbeClient__m_tryAnother_1__pO__xAny() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setIsDone_1__hZ(this, 1) ))
+        (( jm_setIsDone_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

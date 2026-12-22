@@ -84,11 +84,11 @@ MultipartRequestParamForwardHelper__m_forward_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, MultipartRequestParamForwardHelper__uget_page(this)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, MultipartRequestParamForwardHelper__uget_page(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_params) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_params) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -108,8 +108,8 @@ MultipartRequestParamForwardHelper__m_forward_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(MultipartRequestParamForwardHelper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_bc907e4206a2df22)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(MultipartRequestParamForwardHelper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_bc907e4206a2df22)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -125,7 +125,7 @@ MultipartRequestParamForwardHelper__m_forward_0() {
 functions -M MultipartRequestParamForwardHelper__m_forward_0 1 1
 MultipartRequestParamForwardHelper__m_getParams_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_commonSeps=0 l_AMP=0 l_QUESTION=0 l_EQUALS=0 l_hashMap=0 l_stringBuffer=0 l_size=0 l_index=0 jfirst_N71143=0 l_key=0 l_value=0
+    local -i l_commonSeps=0 l_AMP=0 l_QUESTION=0 l_EQUALS=0 l_hashMap=0 l_stringBuffer=0 l_size=0 l_index=0 jfirst_N71304=0 l_key=0 l_value=0
     (( l_commonSeps = CommonSeps__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -155,16 +155,16 @@ MultipartRequestParamForwardHelper__m_getParams_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71143 = 1 ))
+    (( jfirst_N71304 = 1 ))
     while true; do
-        if (( (!jfirst_N71143) )); then
+        if (( (!jfirst_N71304) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71143 = 0 ))
+        (( jfirst_N71304 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_key = jm_get_1__hI(MultipartRequestParamForwardHelper__uget_paramVector(this), l_index) ))
+        (( l_key = jm_get_1__hI__xint(MultipartRequestParamForwardHelper__uget_paramVector(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -173,25 +173,25 @@ MultipartRequestParamForwardHelper__m_getParams_0() {
             break
         fi
         if (( jt(jb((l_index != 0))) )); then
-            (( jm_append_1__hS(l_stringBuffer, l_AMP) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_AMP) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jm_append_1__hS(l_stringBuffer, l_QUESTION) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_QUESTION) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_key) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_key) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_EQUALS) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_EQUALS) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_value) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_value) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -214,7 +214,7 @@ MultipartRequestParamForwardHelper__m_shouldForward_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), MultipartRequestParamForwardHelper__uget_command(this))) || jt((jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestCommand))) && jt(jb((jm_compareTo_1__hS(MultipartRequestParamForwardHelper__uget_command(this), l_requestCommand) == 0)))))))))) && (jexc == 0)) )); then
+    if (( (jt(jb((jt(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), MultipartRequestParamForwardHelper__uget_command(this))) || jt((jb((jt(jnot(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_requestCommand))) && jt(jb((jm_compareTo_1__hS(MultipartRequestParamForwardHelper__uget_command(this), l_requestCommand) == 0)))))))))) && (jexc == 0)) )); then
         (( 1 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return

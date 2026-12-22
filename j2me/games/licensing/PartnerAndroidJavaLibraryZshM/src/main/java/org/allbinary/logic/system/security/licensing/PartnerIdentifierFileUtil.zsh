@@ -87,7 +87,7 @@ PartnerIdentifierFileUtil__m_get_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_inputStream = jm_getResourceAsStream_1__hS(l_resourceUtil, PartnerIdentifierFileUtil__uget_FILE_NAME(this)) ))
+        (( l_inputStream = jm_getResourceAsStream_1__hS__xString(l_resourceUtil, PartnerIdentifierFileUtil__uget_FILE_NAME(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -127,7 +127,7 @@ PartnerIdentifierFileUtil__m_get_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(PartnerIdentifierFileUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(PartnerIdentifierFileUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

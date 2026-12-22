@@ -76,7 +76,7 @@ AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation() 
     (( l_width = p_width ))
     (( l_height = p_height ))
     (( l_animationInterface = p_animationInterface ))
-    (( l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr((ji((l_width * 3))), 1)), (jishr((ji((l_height * 3))), 1))) ))
+    (( l_image = jm_get_3__hSII__xString_int_int(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr((ji((l_width * 3))), 1)), (jishr((ji((l_height * 3))), 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -86,7 +86,7 @@ AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation() 
     fi
     (( l_tranlateX = (jishr(l_width, 2)) ))
     (( l_tranlateY = (jishr(l_height, 2)) ))
-    (( jm_translate_2__hII(l_graphics, l_tranlateX, l_tranlateY) ))
+    (( jm_translate_2__hII__xint_int(l_graphics, l_tranlateX, l_tranlateY) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -94,7 +94,7 @@ AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation() 
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_translate_2__hII(l_graphics, ji((0 - l_tranlateX)), ji((0 - l_tranlateY))) ))
+    (( jm_translate_2__hII__xint_int(l_graphics, ji((0 - l_tranlateX)), ji((0 - l_tranlateY))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +108,7 @@ AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation() {
     (( l_width = p_width ))
     (( l_height = p_height ))
     (( l_animationInterface = p_animationInterface ))
-    (( l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height) ))
+    (( l_image = jm_get_3__hSII__xString_int_int(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

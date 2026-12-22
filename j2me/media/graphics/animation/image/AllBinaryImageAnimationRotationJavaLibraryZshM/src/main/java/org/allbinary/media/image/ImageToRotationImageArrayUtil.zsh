@@ -73,7 +73,7 @@ ImageToRotationImageArrayUtil__new_0() {
 functions -M ImageToRotationImageArrayUtil__new_0 0 0
 ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX} p_angleIncrement=${3/#$jMIN/$jMINX} p_totalAngle=${4/#$jMIN/$jMINX}
-    local -i l_image=0 l_angleIncrement=0 l_totalAngle=0 l_imageRotationUtil=0 l_totalFrames=0 l_imageArray=0 l_index=0 jfirst_N70883=0
+    local -i l_image=0 l_angleIncrement=0 l_totalAngle=0 l_imageRotationUtil=0 l_totalFrames=0 l_imageArray=0 l_index=0 jfirst_N70916=0
     (( l_image = p_image ))
     (( l_angleIncrement = p_angleIncrement ))
     (( l_totalAngle = p_totalAngle ))
@@ -94,12 +94,12 @@ ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int() {
         (( 0 )); return
     fi
     (( l_index = 1 ))
-    (( jfirst_N70883 = 1 ))
+    (( jfirst_N70916 = 1 ))
     while true; do
-        if (( (!jfirst_N70883) )); then
+        if (( (!jfirst_N70916) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70883 = 0 ))
+        (( jfirst_N70916 = 0 ))
         if (( (!jt(jb((l_index < l_totalFrames)))) )); then
             break
         fi

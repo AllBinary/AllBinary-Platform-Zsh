@@ -120,9 +120,9 @@ ImageCopyUtil__m_createImageForRotation_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0
     (( l_originalImage = p_originalImage ))
-    if (( (jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
         (( l_image = l_originalImage ))
-        (( l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO__x0_Image(ImageCopyUtil__uget_openGLUtil(this), l_image) ))
+        (( l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO__xOpenGLUtil_Image(ImageCopyUtil__uget_openGLUtil(this), l_image) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -139,8 +139,8 @@ ImageCopyUtil__m_createImage_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_originalImage2=0 l_openGLESImage=0 l_image=0 l_originalMutableImage=0 l_originalImmutableImage=0
     (( l_originalImage = p_originalImage ))
-    if (( (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this))) ))
+    if (( (jt(jnot(jm_isFeature_1__hO__xFeature(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -149,7 +149,7 @@ ImageCopyUtil__m_createImage_1__pO__xImage() {
         (( 0 )); return
     fi
     (( l_originalImage2 = l_originalImage ))
-    if (( (jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
         if (( (jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()))) && (jexc == 0)) )); then
             (( l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage) ))
             if (( (jexc != 0) )); then
@@ -168,7 +168,7 @@ ImageCopyUtil__m_createImage_1__pO__xImage() {
     (( l_image = 0 ))
     if (( (jt(jm_isMutable_0(l_originalImage2)) && (jexc == 0)) )); then
         (( l_originalMutableImage = l_originalImage2 ))
-        (( l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalMutableImage)))) ))
+        (( l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(jm_getImageData_0(jgetf_image(l_originalMutableImage)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -176,12 +176,12 @@ ImageCopyUtil__m_createImage_1__pO__xImage() {
         (( 0 )); return
     else
         (( l_originalImmutableImage = l_originalImage2 ))
-        (( l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalImmutableImage)))) ))
+        (( l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(jm_getImageData_0(jgetf_image(l_originalImmutableImage)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO__x0_Image(ImageCopyUtil__uget_openGLUtil(this), l_image) ))
+    (( l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO__xOpenGLUtil_Image(ImageCopyUtil__uget_openGLUtil(this), l_image) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -197,8 +197,8 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean() {
     (( l_height = p_height ))
     (( l_mutable = p_mutable ))
     (( l_originalImage2 = l_originalImage ))
-    if (( (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this))) ))
+    if (( (jt(jnot(jm_isFeature_1__hO__xFeature(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -206,8 +206,8 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
-        if (( (jt(SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO__x0_Image(ImageCopyUtil__uget_openGLESImageExclusionUtil(this), l_originalImage)) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
+        if (( (jt(SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO__xOpenGLESImageExclusionUtil_Image(ImageCopyUtil__uget_openGLESImageExclusionUtil(this), l_originalImage)) && (jexc == 0)) )); then
             (( jm_createImage2_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_width, l_height, l_mutable) )); return
         elif (( (jexc != 0) )); then
             (( 0 )); return
@@ -235,11 +235,11 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( l_imageData = jm_scaledTo_2__hII(l_imageData2, l_width, l_height) ))
+            (( l_imageData = jm_scaledTo_2__hII__xint_int(l_imageData2, l_width, l_height) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData)) ))
+            (( l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -261,16 +261,16 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean() {
                 (( 0 )); return
             fi
             if (( jt(jb((jt(jb((l_width > 0))) && jt(jb((l_height > 0)))))) )); then
-                (( l_imageData = jm_scaledTo_2__hII(l_imageData2, l_width, l_height) ))
+                (( l_imageData = jm_scaledTo_2__hII__xint_int(l_imageData2, l_width, l_height) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData)) ))
+                (( l_image = SwtImmutableImage__new_b_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             else
-                (( jm_putF_3__hSOS__xString_0_String(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_UNABLE(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_UNABLE(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -288,7 +288,7 @@ ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean() {
             fi
         fi
     fi
-    (( l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO__x0_Image(ImageCopyUtil__uget_openGLUtil(this), l_image) ))
+    (( l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO__xOpenGLUtil_Image(ImageCopyUtil__uget_openGLUtil(this), l_image) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -304,8 +304,8 @@ ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean() {
     (( l_height = p_height ))
     (( l_mutable = p_mutable ))
     (( l_originalImage2 = l_originalImage ))
-    if (( (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this))) ))
+    if (( (jt(jnot(jm_isFeature_1__hO__xFeature(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -314,7 +314,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean() {
         (( 0 )); return
     fi
     (( l_image = 0 ))
-    if (( (jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) && (jexc == 0)) )); then
         (( l_displayInfoSingleton = DisplayInfoSingleton__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -372,7 +372,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean() {
             (( 0 )); return
         else
             (( l_image = l_originalImage ))
-            (( l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU(SwtOpenGLESImageBridge__s_addImage_2__hOO__x0_Image(ImageCopyUtil__uget_openGLUtil(this), l_image)) ))
+            (( l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(SwtOpenGLESImageBridge__s_addImage_2__hOO__xOpenGLUtil_Image(ImageCopyUtil__uget_openGLUtil(this), l_image)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -397,7 +397,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jsetf_translateX(l_openGLESDeviceImageTranslate, jd2f(jd((jf(jd2f(jd((jf(jd2f(jl2d(jm_getLastWidth_0(l_displayInfoSingleton)))) / jf(jd(1.4)))))) / jf(jgetf_scaleX(l_openGLESImageProperties)))))) ))
+                (( jsetf_translateX(l_openGLESDeviceImageTranslate, jd2f(jd((jf(jd2f(jd((jf(jd2f(jl2d(jm_getLastWidth_0(l_displayInfoSingleton)))) / jf(jd(1.399999976158142)))))) / jf(jgetf_scaleX(l_openGLESImageProperties)))))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -470,11 +470,11 @@ ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( l_imageData = jm_scaledTo_2__hII(l_imageData2, l_width, l_height) ))
+                (( l_imageData = jm_scaledTo_2__hII__xint_int(l_imageData2, l_width, l_height) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData)) ))
+                (( l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -495,11 +495,11 @@ ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( l_imageData = jm_scaledTo_2__hII(l_imageData2, l_width, l_height) ))
+                (( l_imageData = jm_scaledTo_2__hII__xint_int(l_imageData2, l_width, l_height) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData)) ))
+                (( l_image = SwtImmutableImage__new_b_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -512,7 +512,7 @@ ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean() {
                 fi
             fi
         fi
-        (( l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO__x0_Image(ImageCopyUtil__uget_openGLUtil(this), l_image) ))
+        (( l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO__xOpenGLUtil_Image(ImageCopyUtil__uget_openGLUtil(this), l_image) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -523,12 +523,12 @@ ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean() {
 functions -M ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean 5 5
 ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_canvasScale=${3/#$jMIN/$jMINX} p_resize=${4/#$jMIN/$jMINX}
-    local -i l_originalImage=0 l_canvasScale=0 l_resize=0 l_newWidth=0 l_newHeight=0 l_image=0 l_originalImageData=0 l_mutableImage2=0 l_halfWidthDelta=0 l_halfHeightDelta=0 l_originalPixelArray=0 l_newPixelArray=0 l_width=0 l_height=0 l_i=0 jfirst_N92278=0 l_index=0 jfirst_N92428=0 l_index2=0 jfirst_N92436=0 l_originalImmutableImage=0 jfirst_N91124=0 jfirst_N91274=0 jfirst_N91282=0
+    local -i l_originalImage=0 l_canvasScale=0 l_resize=0 l_newWidth=0 l_newHeight=0 l_image=0 l_originalImageData=0 l_mutableImage2=0 l_halfWidthDelta=0 l_halfHeightDelta=0 l_originalPixelArray=0 l_newPixelArray=0 l_width=0 l_height=0 l_i=0 jfirst_N93867=0 l_index=0 jfirst_N94052=0 l_index2=0 jfirst_N94060=0 l_originalImmutableImage=0 jfirst_N92487=0 jfirst_N92672=0 jfirst_N92680=0
     (( l_originalImage = p_originalImage ))
     (( l_canvasScale = p_canvasScale ))
     (( l_resize = p_resize ))
-    if (( (jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this))) ))
+    if (( (jt(jnot(jm_isFeature_1__hO__xFeature(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -587,12 +587,12 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
             (( 0 )); return
         fi
         (( l_i = 0 ))
-        (( jfirst_N92278 = 1 ))
+        (( jfirst_N93867 = 1 ))
         while true; do
-            if (( (!jfirst_N92278) )); then
+            if (( (!jfirst_N93867) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N92278 = 0 ))
+            (( jfirst_N93867 = 0 ))
             if (( (!jt(jb((l_i < l_height)))) )); then
                 break
             fi
@@ -605,22 +605,22 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
             (( 0 )); return
         fi
         (( l_index = l_halfWidthDelta ))
-        (( jfirst_N92428 = 1 ))
+        (( jfirst_N94052 = 1 ))
         while true; do
-            if (( (!jfirst_N92428) )); then
+            if (( (!jfirst_N94052) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N92428 = 0 ))
+            (( jfirst_N94052 = 0 ))
             if (( (!jt(jb((l_index < l_width)))) )); then
                 break
             fi
             (( l_index2 = l_halfHeightDelta ))
-            (( jfirst_N92436 = 1 ))
+            (( jfirst_N94060 = 1 ))
             while true; do
-                if (( (!jfirst_N92436) )); then
+                if (( (!jfirst_N94060) )); then
                     (( l_index2 = ji((l_index2 + 1)) ))
                 fi
-                (( jfirst_N92436 = 0 ))
+                (( jfirst_N94060 = 0 ))
                 if (( (!jt(jb((l_index2 < l_height)))) )); then
                     break
                 fi
@@ -674,12 +674,12 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
             (( 0 )); return
         fi
         (( l_i = 0 ))
-        (( jfirst_N91124 = 1 ))
+        (( jfirst_N92487 = 1 ))
         while true; do
-            if (( (!jfirst_N91124) )); then
+            if (( (!jfirst_N92487) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N91124 = 0 ))
+            (( jfirst_N92487 = 0 ))
             if (( (!jt(jb((l_i < l_height)))) )); then
                 break
             fi
@@ -692,22 +692,22 @@ ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean() {
             (( 0 )); return
         fi
         (( l_index = l_halfWidthDelta ))
-        (( jfirst_N91274 = 1 ))
+        (( jfirst_N92672 = 1 ))
         while true; do
-            if (( (!jfirst_N91274) )); then
+            if (( (!jfirst_N92672) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N91274 = 0 ))
+            (( jfirst_N92672 = 0 ))
             if (( (!jt(jb((l_index < l_width)))) )); then
                 break
             fi
             (( l_index2 = l_halfHeightDelta ))
-            (( jfirst_N91282 = 1 ))
+            (( jfirst_N92680 = 1 ))
             while true; do
-                if (( (!jfirst_N91282) )); then
+                if (( (!jfirst_N92680) )); then
                     (( l_index2 = ji((l_index2 + 1)) ))
                 fi
-                (( jfirst_N91282 = 0 ))
+                (( jfirst_N92680 = 0 ))
                 if (( (!jt(jb((l_index2 < l_height)))) )); then
                     break
                 fi

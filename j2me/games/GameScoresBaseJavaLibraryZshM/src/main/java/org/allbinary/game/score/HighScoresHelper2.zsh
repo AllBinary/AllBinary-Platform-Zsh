@@ -28,7 +28,7 @@ HighScoresHelper2__clinit() {
 functions -M HighScoresHelper2__clinit 0 0
 HighScoresHelper2__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( HighScoresHelper2__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2__hII(0, 0)) ))
+    (( HighScoresHelper2__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2__hII__xint_int(0, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -81,7 +81,7 @@ HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSize_1__hI(HighScoresHelper2__uget_circularIndexUtil(this), jr_alen(HighScoresHelper2__uget_highScoresArrayP(this))) ))
+    (( jm_setSize_1__hI__xint(HighScoresHelper2__uget_circularIndexUtil(this), jr_alen(HighScoresHelper2__uget_highScoresArrayP(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -96,7 +96,7 @@ HighScoresHelper2__m_selectHighScores_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_highScores=0 l_index=0
     if (( (jt(jb((jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)) == 0))) && (jexc == 0)) )); then
-        (( jm_setSelectedHighScores_1__hU(this, NullHighScoresSingletonFactory__s_getInstance_0()) ))
+        (( jm_setSelectedHighScores_1__hO__xHighScores(this, NullHighScoresSingletonFactory__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

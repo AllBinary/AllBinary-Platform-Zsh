@@ -40,14 +40,14 @@ TransformInfoHttpSearch__init_1() {
     fi
     (( TransformInfoHttpSearch__initFields(this) ))
     if (( (jt(jb((jm_getName_0(jm_getStoreFront_0(l_searchRequest)) != 0))) && (jexc == 0)) )); then
-        (( jm_setStoreName_1__hS(this, jm_getName_0(jm_getStoreFront_0(l_searchRequest))) ))
+        (( jm_setStoreName_1__hS__xString(this, jm_getName_0(jm_getStoreFront_0(l_searchRequest))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setStoreName_1__hS(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
+        (( jm_setStoreName_1__hS__xString(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -56,7 +56,7 @@ TransformInfoHttpSearch__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTemplateFile_1__hS(this, l_dataFileName) ))
+    (( jm_setTemplateFile_1__hS__xString(this, l_dataFileName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -82,19 +82,19 @@ TransformInfoHttpSearch__m_getPath_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getMainPath_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getStoreName_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getStoreName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

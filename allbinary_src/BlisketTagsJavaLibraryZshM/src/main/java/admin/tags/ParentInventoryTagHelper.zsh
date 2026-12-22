@@ -85,23 +85,23 @@ ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ad36c0f71ee843c9))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ad36c0f71ee843c9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_9fcfc20e013f89dd))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_9fcfc20e013f89dd))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3315e6020ca16d11))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3315e6020ca16d11))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_91e908c317463fcd))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_91e908c317463fcd))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_parentTag)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_classNameOf(l_parentTag)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -19,8 +19,7 @@
 typeset -gi ThreadPool__sinit=0
 typeset -gi ThreadPool__sv_NORMAL_PRIORITY=0
 ThreadPool__sget_NORMAL_PRIORITY() {
-    (( ThreadPool__clinit() ))
-    (( ThreadPool__sv_NORMAL_PRIORITY )); return
+    (( 5 )); return
 }
 functions -M ThreadPool__sget_NORMAL_PRIORITY 0 0
 ThreadPool__sset_NORMAL_PRIORITY() {
@@ -164,7 +163,7 @@ ThreadPool__m_init_0() {
 functions -M ThreadPool__m_init_0 1 1
 ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable() {
     local -i this=${1/#$jMIN/$jMINX} p_task=${2/#$jMIN/$jMINX}
-    local -i l_task=0 l_size=0 l_runnable=0 l_lowerPriorityRunnable=0 l_index=0 jfirst_N69281=0
+    local -i l_task=0 l_size=0 l_runnable=0 l_lowerPriorityRunnable=0 l_index=0 jfirst_N69441=0
     (( l_task = p_task ))
     if (( jt(jnot(ThreadPool__uget_isAlive(this))) )); then
         (( jm_init_0(this) ))
@@ -183,16 +182,16 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N69281 = 1 ))
+        (( jfirst_N69441 = 1 ))
         while true; do
-            if (( (!jfirst_N69281) )); then
+            if (( (!jfirst_N69441) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N69281 = 0 ))
+            (( jfirst_N69441 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_runnable = jm_get_1__hI(ThreadPool__uget_taskQueue(this), l_index) ))
+            (( l_runnable = jm_get_1__hI__xint(ThreadPool__uget_taskQueue(this), l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -207,18 +206,18 @@ ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable() {
             (( 0 )); return
         fi
         if (( (jt(jb((l_lowerPriorityRunnable == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))))) && (jexc == 0)) )); then
-            (( jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_task) ))
+            (( jm_add_1__hO__xAny(ThreadPool__uget_taskQueue(this), l_task) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         else
-            (( l_index = jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable) ))
+            (( l_index = jm_indexOf_1__hO__xAny(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(this), l_index, l_task) ))
+            (( jm_addAt_2__hIO__xint_Any(ThreadPool__uget_taskQueue(this), l_index, l_task) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -238,7 +237,7 @@ ThreadPool__m_runTask_1__pO__xRunnable() {
         fi
     fi
     if (( jt(jb((l_task != 0))) )); then
-        (( jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(this), l_task) ))
+        (( jm_add_1__hO__xAny(ThreadPool__uget_taskQueue(this), l_task) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -253,7 +252,7 @@ ThreadPool__m_getTask_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_removeAt_1__hI(ThreadPool__uget_taskQueue(this), 0) )); return
+    (( jm_removeAt_1__hI__xint(ThreadPool__uget_taskQueue(this), 0) )); return
     (( 0 )); return
 }
 functions -M ThreadPool__m_getTask_0 1 1

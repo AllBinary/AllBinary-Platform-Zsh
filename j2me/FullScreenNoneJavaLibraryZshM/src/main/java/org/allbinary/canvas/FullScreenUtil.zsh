@@ -103,7 +103,7 @@ FullScreenUtil__m_isScreenChange_1__pZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen))) && (jexc == 0)) )); then
+    if (( (jt(jb((jm_isFeature_1__hO__xFeature(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen))) && (jexc == 0)) )); then
         (( 1 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -116,7 +116,7 @@ FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_fullScreenInterface=${2/#$jMIN/$jMINX}
     local -i l_fullScreenInterface=0
     (( l_fullScreenInterface = p_fullScreenInterface ))
-    (( jm_isScreenChange_1__hZ(this, 0) )); return
+    (( jm_isScreenChange_1__hZ__xboolean(this, 0) )); return
     (( 0 )); return
 }
 functions -M FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas 2 2

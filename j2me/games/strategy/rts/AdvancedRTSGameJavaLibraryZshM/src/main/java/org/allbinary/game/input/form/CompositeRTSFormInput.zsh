@@ -73,7 +73,7 @@ CompositeRTSFormInput__new_3() {
 functions -M CompositeRTSFormInput__new_3 3 3
 CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryGameLayerManager=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N81682=0
+    local -i l_allBinaryGameLayerManager=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_size=0 l_index=0 jfirst_N81778=0
     (( l_allBinaryGameLayerManager = p_allBinaryGameLayerManager ))
     (( RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager) ))
     if (( (jexc != 0) )); then
@@ -89,12 +89,12 @@ CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayer
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N81682 = 1 ))
+    (( jfirst_N81778 = 1 ))
     while true; do
-        if (( (!jfirst_N81682) )); then
+        if (( (!jfirst_N81778) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N81682 = 0 ))
+        (( jfirst_N81778 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -158,7 +158,7 @@ CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDa
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(CompositeRTSFormInput__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0()), jr_strOfLong(l_index)), jr_str(jr_lit(jls_81f0ba434535525d))), jr_strOfLong(jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0))), this, jgetf_PROCESS(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(CompositeRTSFormInput__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0()), jr_strOfLong(l_index)), jr_str(jr_lit(jls_81f0ba434535525d))), jr_strOfLong(jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0))), this, jgetf_PROCESS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -226,7 +226,7 @@ CompositeRTSFormInput__m_setStickyItemSelected_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_stickyItemSelected=${2/#$jMIN/$jMINX}
     local -i l_stickyItemSelected=0
     (( l_stickyItemSelected = p_stickyItemSelected ))
-    (( jm_setStickyItemSelected_1__hZ(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0), l_stickyItemSelected) ))
+    (( jm_setStickyItemSelected_1__hZ__xboolean(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0), l_stickyItemSelected) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -177,7 +177,7 @@ WindowsHardware__m_getMultimedia_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(WindowsHardware__uget_multimediaInterfaceVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(WindowsHardware__uget_multimediaInterfaceVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M WindowsHardware__m_getMultimedia_1__pI 2 2
@@ -185,7 +185,7 @@ WindowsHardware__m_getBridge_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(WindowsHardware__uget_bridgeInterfaceVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(WindowsHardware__uget_bridgeInterfaceVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M WindowsHardware__m_getBridge_1__pI 2 2
@@ -193,7 +193,7 @@ WindowsHardware__m_getCpu_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(WindowsHardware__uget_cpuInterfaceVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(WindowsHardware__uget_cpuInterfaceVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M WindowsHardware__m_getCpu_1__pI 2 2
@@ -201,7 +201,7 @@ WindowsHardware__m_getEthernet_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(WindowsHardware__uget_ethernetInterfaceVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(WindowsHardware__uget_ethernetInterfaceVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M WindowsHardware__m_getEthernet_1__pI 2 2
@@ -209,7 +209,7 @@ WindowsHardware__m_getFireWire_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(WindowsHardware__uget_fireWireInterfaceVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(WindowsHardware__uget_fireWireInterfaceVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M WindowsHardware__m_getFireWire_1__pI 2 2
@@ -217,7 +217,7 @@ WindowsHardware__m_getHardDriveController_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(WindowsHardware__uget_hardDriveControllerInterfaceVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(WindowsHardware__uget_hardDriveControllerInterfaceVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M WindowsHardware__m_getHardDriveController_1__pI 2 2
@@ -225,7 +225,7 @@ WindowsHardware__m_getHardDrive_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(WindowsHardware__uget_hardDriveInterfaceVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(WindowsHardware__uget_hardDriveInterfaceVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M WindowsHardware__m_getHardDrive_1__pI 2 2
@@ -233,7 +233,7 @@ WindowsHardware__m_getMachineAccessControlAddress_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(WindowsHardware__uget_macInterfaceVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(WindowsHardware__uget_macInterfaceVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M WindowsHardware__m_getMachineAccessControlAddress_1__pI 2 2
@@ -241,7 +241,7 @@ WindowsHardware__m_getMonitor_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(WindowsHardware__uget_monitorInterfaceVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(WindowsHardware__uget_monitorInterfaceVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M WindowsHardware__m_getMonitor_1__pI 2 2
@@ -249,7 +249,7 @@ WindowsHardware__m_getUsb_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(WindowsHardware__uget_usbInterfaceVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(WindowsHardware__uget_usbInterfaceVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M WindowsHardware__m_getUsb_1__pI 2 2
@@ -257,7 +257,7 @@ WindowsHardware__m_getVideo_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(WindowsHardware__uget_videoInterfaceVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(WindowsHardware__uget_videoInterfaceVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M WindowsHardware__m_getVideo_1__pI 2 2
@@ -265,13 +265,13 @@ WindowsHardware__m_getComponent_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(WindowsHardware__uget_componentInterfaceVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(WindowsHardware__uget_componentInterfaceVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M WindowsHardware__m_getComponent_1__pI 2 2
 WindowsHardware__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hardwareBuffer=0 l_size=0 l_index=0 jfirst_N72104=0 l_componentInterface=0
+    local -i l_hardwareBuffer=0 l_size=0 l_index=0 jfirst_N72551=0 l_componentInterface=0
     (( l_hardwareBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -281,24 +281,24 @@ WindowsHardware__m_toString_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72104 = 1 ))
+    (( jfirst_N72551 = 1 ))
     while true; do
-        if (( (!jfirst_N72104) )); then
+        if (( (!jfirst_N72551) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72104 = 0 ))
+        (( jfirst_N72551 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_componentInterface = jm_get_1__hI(WindowsHardware__uget_componentInterfaceVector(this), l_index) ))
+        (( l_componentInterface = jm_get_1__hI__xint(WindowsHardware__uget_componentInterfaceVector(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_hardwareBuffer, jm_toString_0(l_componentInterface)) ))
+        (( jm_append_1__hS__xString(l_hardwareBuffer, jm_toString_0(l_componentInterface)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_hardwareBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_hardwareBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi

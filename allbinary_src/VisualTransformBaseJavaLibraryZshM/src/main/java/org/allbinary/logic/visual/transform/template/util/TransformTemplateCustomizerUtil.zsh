@@ -166,12 +166,12 @@ TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS() {
         (( 0 )); return
     fi
     (( l_replace = 0 ))
-    (( l_rootViewName = jm_all_1__hS(l_replace, l_viewName) ))
+    (( l_rootViewName = jm_all_1__hS__xString(l_replace, l_viewName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(TransformTemplateCustomizerUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b542285e0b4f535e)), l_rootViewName), this, jr_str(jr_lit(jls_db92ec94de042f49))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(TransformTemplateCustomizerUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b542285e0b4f535e)), l_rootViewName), this, jr_str(jr_lit(jls_db92ec94de042f49))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

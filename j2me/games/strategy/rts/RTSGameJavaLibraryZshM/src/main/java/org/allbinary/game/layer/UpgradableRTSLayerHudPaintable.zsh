@@ -161,11 +161,11 @@ UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAnimationInterface_1__hU(this, jm_getVerticleBuildAnimationInterface_0(l_rtsLayer)) ))
+    (( jm_setAnimationInterface_1__hO__xAnimation(this, jm_getVerticleBuildAnimationInterface_0(l_rtsLayer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setName_1__hS(this, jm_getName_0(l_rtsLayer)) ))
+    (( jm_setName_1__hS__xString(this, jm_getName_0(l_rtsLayer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -190,7 +190,7 @@ UpgradableRTSLayerHudPaintable__m_updateInfo_0() {
     else
         (( UpgradableRTSLayerHudPaintable__uset_percentCompleteX(this, 16) ))
     fi
-    (( UpgradableRTSLayerHudPaintable__uset_percentCompleteArray(this, jm_getCharArray_1__hI(jm_getPrimitiveLongUtil_0(this), UpgradableRTSLayerHudPaintable__uget_percentComplete(this))) ))
+    (( UpgradableRTSLayerHudPaintable__uset_percentCompleteArray(this, jm_getCharArray_1__hI__xint(jm_getPrimitiveLongUtil_0(this), UpgradableRTSLayerHudPaintable__uget_percentComplete(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -213,11 +213,11 @@ UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawChars_6__hAIIIII__x0_int_int_int_int_int(l_graphics, UpgradableRTSLayerHudPaintable__uget_percentCompleteArray(this), 0, UpgradableRTSLayerHudPaintable__uget_currentTotalDigits(this), ji((UpgradableRTSLayerHudPaintable__uget_imageX(this) + UpgradableRTSLayerHudPaintable__uget_percentCompleteX(this))), UpgradableRTSLayerHudPaintable__uget_costY(this), 0) ))
+    (( jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, UpgradableRTSLayerHudPaintable__uget_percentCompleteArray(this), 0, UpgradableRTSLayerHudPaintable__uget_currentTotalDigits(this), ji((UpgradableRTSLayerHudPaintable__uget_imageX(this) + UpgradableRTSLayerHudPaintable__uget_percentCompleteX(this))), UpgradableRTSLayerHudPaintable__uget_costY(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hSIII(l_graphics, UpgradableRTSLayerHudPaintable__uget_PERCENT(this), UpgradableRTSLayerHudPaintable__uget_percentCompleteX2(this), UpgradableRTSLayerHudPaintable__uget_costY(this), 0) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, UpgradableRTSLayerHudPaintable__uget_PERCENT(this), UpgradableRTSLayerHudPaintable__uget_percentCompleteX2(this), UpgradableRTSLayerHudPaintable__uget_costY(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

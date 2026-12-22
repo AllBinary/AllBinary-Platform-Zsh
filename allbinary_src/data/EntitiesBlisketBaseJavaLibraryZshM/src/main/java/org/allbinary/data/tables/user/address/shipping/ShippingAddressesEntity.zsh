@@ -44,7 +44,7 @@ ShippingAddressesEntity__init_1() {
         (( 0 )); return
     fi
     (( ShippingAddressesEntity__initFields(this) ))
-    (( ShippingAddressesEntity__u_setTableName_1__hS(this, ShippingAddressesEntity__uget_TABLENAME(this)) ))
+    (( ShippingAddressesEntity__u_setTableName_1__hS__xString(this, ShippingAddressesEntity__uget_TABLENAME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

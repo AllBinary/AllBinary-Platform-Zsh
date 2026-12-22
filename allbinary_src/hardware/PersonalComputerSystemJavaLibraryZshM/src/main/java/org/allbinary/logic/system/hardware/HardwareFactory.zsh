@@ -73,7 +73,7 @@ HardwareFactory__new_0() {
 functions -M HardwareFactory__new_0 0 0
 HardwareFactory__s_getInstance_1__pO() {
     local -i p_os=${1/#$jMIN/$jMINX}
-    local -i l_os=0 l_operatingSystems=0 jret_N68407=0 jret_N68371=0 l_e=0
+    local -i l_os=0 l_operatingSystems=0 jret_N68449=0 jret_N68408=0 l_e=0
     (( HardwareFactory__clinit() ))
     (( l_os = p_os ))
     while true; do
@@ -82,19 +82,19 @@ HardwareFactory__s_getInstance_1__pO() {
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_os), jgetf_LINUX(l_operatingSystems)) == 0))) && (jexc == 0)) )); then
-            (( jret_N68407 = LinuxHardware__new_0() ))
+            (( jret_N68449 = LinuxHardware__new_0() ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N68407 )); return
+            (( jret_N68449 )); return
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jb((jm_indexOf_1__hS(jm_getName_0(l_os), jgetf_WINDOWS(l_operatingSystems)) >= 0))) && (jexc == 0)) )); then
-            (( jret_N68371 = WindowsHardware__new_0() ))
+            (( jret_N68408 = WindowsHardware__new_0() ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N68371 )); return
+            (( jret_N68408 )); return
         elif (( (jexc != 0) )); then
             break
         fi

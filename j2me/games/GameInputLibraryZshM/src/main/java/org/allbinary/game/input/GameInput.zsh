@@ -51,7 +51,7 @@ GameInput__init_2() {
     (( GameInput__initFields(this) ))
     (( GameInput__uset_gameKeyEventList(this, l_gameKeyEventList) ))
     (( GameInput__uset_removalGameKeyEventList(this, l_removalGameKeyEventList) ))
-    (( GameInput__uset_isRemoveDuplicateKeyPresses(this, jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_REMOVE_DUPLICATE_KEY_PRESSES(InputFeatureFactory__s_getInstance_0()))) ))
+    (( GameInput__uset_isRemoveDuplicateKeyPresses(this, jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_REMOVE_DUPLICATE_KEY_PRESSES(InputFeatureFactory__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -74,18 +74,18 @@ GameInput__m_add_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
-    if (( (jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))))) && (jexc == 0)) )); then
+    if (( (jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) && jt(jm_contains_1__hO__xAny(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))))) && (jexc == 0)) )); then
         (( 0 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_gameKeyEvent != 0))) )); then
-        (( jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent) ))
+        (( jm_add_1__hO__xAny(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( jm_putF_3__hSOS__xString_0_String(GameInput__uget_logUtil(this), jr_str(jr_lit(jls_ee8277e1d312862f)), this, jgetf_ADD(GameInput__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GameInput__uget_logUtil(this), jr_str(jr_lit(jls_ee8277e1d312862f)), this, jgetf_ADD(GameInput__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -97,7 +97,7 @@ GameInput__m_addForRemoval_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
-    (( jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent) ))
+    (( jm_add_1__hO__xAny(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +108,7 @@ GameInput__m_isForRemoval_1__pO__xGameKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKeyEvent=${2/#$jMIN/$jMINX}
     local -i l_gameKeyEvent=0
     (( l_gameKeyEvent = p_gameKeyEvent ))
-    (( jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent) )); return
+    (( jm_contains_1__hO__xAny(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent) )); return
     (( 0 )); return
 }
 functions -M GameInput__m_isForRemoval_1__pO__xGameKeyEvent 2 2
@@ -123,13 +123,13 @@ GameInput__m_clear_0() {
 functions -M GameInput__m_clear_0 1 1
 GameInput__m_removeNonAIInputGameKeyEvents_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_list=0 l_gameKeyEvent=0 l_index=0 jfirst_N69046=0
+    local -i l_list=0 l_gameKeyEvent=0 l_index=0 jfirst_N69160=0
     (( l_list = GameInput__uget_gameKeyEventList(this) ))
     (( l_gameKeyEvent = 0 ))
     (( l_index = jm_size_0(l_list) ))
-    (( jfirst_N69046 = 1 ))
+    (( jfirst_N69160 = 1 ))
     while true; do
-        (( jfirst_N69046 = 0 ))
+        (( jfirst_N69160 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -138,7 +138,7 @@ GameInput__m_removeNonAIInputGameKeyEvents_0() {
             break
         fi
         if (( (jt(jb((jm_getSourceId_0(l_gameKeyEvent) != 1))) && (jexc == 0)) )); then
-            (( jm_removeAt_1__hI(l_list, l_index) ))
+            (( jm_removeAt_1__hI__xint(l_list, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -154,7 +154,7 @@ GameInput__m_removeNonAIInputGameKeyEvents_0() {
 functions -M GameInput__m_removeNonAIInputGameKeyEvents_0 1 1
 GameInput__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_removeList=0 l_list=0 l_size=0 l_index=0 jfirst_N69389=0 l_anyType=0 l_index2=0 jfirst_N69452=0
+    local -i l_removeList=0 l_list=0 l_size=0 l_index=0 jfirst_N69564=0 l_anyType=0 l_index2=0 jfirst_N69637=0
     (( l_removeList = GameInput__uget_removalGameKeyEventList(this) ))
     (( l_list = GameInput__uget_gameKeyEventList(this) ))
     (( l_size = jm_size_0(l_removeList) ))
@@ -162,12 +162,12 @@ GameInput__m_update_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69389 = 1 ))
+    (( jfirst_N69564 = 1 ))
     while true; do
-        if (( (!jfirst_N69389) )); then
+        if (( (!jfirst_N69564) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69389 = 0 ))
+        (( jfirst_N69564 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -176,14 +176,14 @@ GameInput__m_update_0() {
             break
         fi
         (( l_index2 = jm_size_0(l_list) ))
-        (( jfirst_N69452 = 1 ))
+        (( jfirst_N69637 = 1 ))
         while true; do
-            (( jfirst_N69452 = 0 ))
+            (( jfirst_N69637 = 0 ))
             if (( ((!jt(jb(((l_index2 = ((((l_index2 - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
             fi
             if (( (jt(jb((jr_aget(jgetf_objectArray(l_list), l_index2) == l_anyType))) && (jexc == 0)) )); then
-                (( jm_removeAt_1__hI(l_list, l_index2) ))
+                (( jm_removeAt_1__hI__xint(l_list, l_index2) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

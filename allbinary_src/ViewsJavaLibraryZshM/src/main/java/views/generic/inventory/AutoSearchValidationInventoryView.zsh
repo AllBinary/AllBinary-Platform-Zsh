@@ -56,7 +56,7 @@ AutoSearchValidationInventoryView__new_1() {
 functions -M AutoSearchValidationInventoryView__new_1 1 1
 AutoSearchValidationInventoryView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M AutoSearchValidationInventoryView__m_isValid_0 1 1

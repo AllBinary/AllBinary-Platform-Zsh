@@ -67,7 +67,7 @@ AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int()
     (( l_g = p_g ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setPosition_2__hII(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(this), ji((l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(this))), ji((l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(this)))) ))
+    (( jm_setPosition_2__hII__xint_int(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(this), ji((l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(this))), ji((l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

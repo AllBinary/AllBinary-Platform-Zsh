@@ -55,15 +55,15 @@ SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties() {
     local -i this=${1/#$jMIN/$jMINX} p_simpleWeaponProperties=${2/#$jMIN/$jMINX}
     local -i l_simpleWeaponProperties=0
     (( l_simpleWeaponProperties = p_simpleWeaponProperties ))
-    (( jm_setDamage_1__hI(this, jm_getDamage_0(l_simpleWeaponProperties)) ))
+    (( jm_setDamage_1__hI__xint(this, jm_getDamage_0(l_simpleWeaponProperties)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDissipation_1__hI(this, jm_getDissipation_0(l_simpleWeaponProperties)) ))
+    (( jm_setDissipation_1__hI__xshort(this, jm_getDissipation_0(l_simpleWeaponProperties)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRange_1__hI(this, jm_getRange_0(l_simpleWeaponProperties)) ))
+    (( jm_setRange_1__hI__xint(this, jm_getRange_0(l_simpleWeaponProperties)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

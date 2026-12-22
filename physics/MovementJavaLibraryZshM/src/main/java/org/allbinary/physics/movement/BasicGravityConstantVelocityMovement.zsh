@@ -67,7 +67,7 @@ BasicGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_process_2__hUI__x0_int(BasicGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(BasicGravityConstantVelocityMovement__uget_gravityUtil(this))) ))
+    (( jm_process_2__hOI__xBasicVelocityProperties_int(BasicGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(BasicGravityConstantVelocityMovement__uget_gravityUtil(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

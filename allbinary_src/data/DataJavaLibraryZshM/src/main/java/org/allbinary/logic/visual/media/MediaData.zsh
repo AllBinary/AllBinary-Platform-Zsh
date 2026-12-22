@@ -60,7 +60,7 @@ MediaData__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(MediaData__sget_hashMap(), l_a_Name, this) ))
+    (( jm_put_2__hSO__xString_MediaData(MediaData__sget_hashMap(), l_a_Name, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

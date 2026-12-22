@@ -109,7 +109,7 @@ Log__m_toString_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_get_4__hSSSO__xString_String_String_0(Log__uget_logFormatUtil(this), l_className, Log__uget_functionName(this), Log__uget_specialMessage(this), Log__uget_exception(this)) )); return
+    (( jm_get_4__hSSSO__xString_String_String_Any(Log__uget_logFormatUtil(this), l_className, Log__uget_functionName(this), Log__uget_specialMessage(this), Log__uget_exception(this)) )); return
     (( 0 )); return
 }
 functions -M Log__m_toString_0 1 1

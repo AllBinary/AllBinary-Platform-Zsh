@@ -116,15 +116,15 @@ CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xStr
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_touchButtonInput)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_touchButtonInput)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_append) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_append) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,7 +132,7 @@ CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xStr
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)))) ))
+    (( CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -143,11 +143,11 @@ CurrentlyPressedTouchButtonSingletonDebug__m_append_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_append=${2/#$jMIN/$jMINX}
     local -i l_append=0
     (( l_append = p_append ))
-    (( CurrentlyPressedTouchButtonSingletonDebug__uset_appendText(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)), l_append))) ))
+    (( CurrentlyPressedTouchButtonSingletonDebug__uset_appendText(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)), l_append))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)))) ))
+    (( CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -159,11 +159,11 @@ CurrentlyPressedTouchButtonSingletonDebug__m_clearLog_2__pII() {
     local -i l_x=0 l_y=0
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( CurrentlyPressedTouchButtonSingletonDebug__uset_appendText(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GPoint__s_toStringStatic_3__hIII(l_x, l_y, 0)), jgetf_SPACE(CommonSeps__s_getInstance_0())))) ))
+    (( CurrentlyPressedTouchButtonSingletonDebug__uset_appendText(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), GPoint__s_toStringStatic_3__hIII__xint_int_int(l_x, l_y, 0)), jgetf_SPACE(CommonSeps__s_getInstance_0())))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)))) ))
+    (( CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -172,7 +172,7 @@ CurrentlyPressedTouchButtonSingletonDebug__m_clearLog_2__pII() {
 functions -M CurrentlyPressedTouchButtonSingletonDebug__m_clearLog_2__pII 3 3
 CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_append_1__hS(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_NOT_FIRED(this)) ))
+    (( jm_append_1__hS__xString(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_NOT_FIRED(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -238,7 +238,7 @@ CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0 l_touchButtonInput=0
     (( l_index = p_index ))
-    (( l_touchButtonInput = CurrentlyPressedTouchButtonSingleton__m_removeAt_1__hI(this, l_index) ))
+    (( l_touchButtonInput = CurrentlyPressedTouchButtonSingleton__m_removeAt_1__hI__xint(this, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -246,7 +246,7 @@ CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)))) ))
+    (( CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -266,7 +266,7 @@ CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)))) ))
+    (( CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -286,7 +286,7 @@ CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)))) ))
+    (( CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

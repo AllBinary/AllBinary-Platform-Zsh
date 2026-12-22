@@ -41,7 +41,7 @@ UserEmailEventsConfigurationView__initFields() {
 functions -M UserEmailEventsConfigurationView__initFields 1 1
 UserEmailEventsConfigurationView__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_childNodeList=0 l_emailEventConfigurationNodeVector=0 l_size=0 l_index=0 jfirst_N71015=0 l_userEmailConfigurationNode=0 l_userEmailEventConfigurationView=0
+    local -i l_node=0 l_childNodeList=0 l_emailEventConfigurationNodeVector=0 l_size=0 l_index=0 jfirst_N71051=0 l_userEmailConfigurationNode=0 l_userEmailEventConfigurationView=0
     (( l_node = p_node ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -65,16 +65,16 @@ UserEmailEventsConfigurationView__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71015 = 1 ))
+    (( jfirst_N71051 = 1 ))
     while true; do
-        if (( (!jfirst_N71015) )); then
+        if (( (!jfirst_N71051) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71015 = 0 ))
+        (( jfirst_N71051 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_userEmailConfigurationNode = jm_get_1__hI(l_emailEventConfigurationNodeVector, l_index) ))
+        (( l_userEmailConfigurationNode = jm_get_1__hI__xint(l_emailEventConfigurationNodeVector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -82,7 +82,7 @@ UserEmailEventsConfigurationView__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addUserEmailEventConfiguration_1__hU(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this), jm_getUserEmailEventConfigurationInterface_0(l_userEmailEventConfigurationView)) ))
+        (( jm_addUserEmailEventConfiguration_1__hO__xUserEmailEventConfigurationInterface(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this), jm_getUserEmailEventConfigurationInterface_0(l_userEmailEventConfigurationView)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -138,7 +138,7 @@ UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInterface_0()
 functions -M UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInterface_0 1 1
 UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_userEmailConfigurationMapping=0 l_node=0 l_emailEventHashMap=0 l_set=0 l_eventNameArray=0 l_size=0 l_index=0 jfirst_N71859=0 l_eventName=0 l_userEmailEventsConfigurationInterface=0 l_userEmailEventConfigurationView=0
+    local -i l_document=0 l_userEmailConfigurationMapping=0 l_node=0 l_emailEventHashMap=0 l_set=0 l_eventNameArray=0 l_size=0 l_index=0 jfirst_N72025=0 l_eventName=0 l_userEmailEventsConfigurationInterface=0 l_userEmailEventConfigurationView=0
     (( l_document = p_document ))
     (( l_userEmailConfigurationMapping = UserEmailEventsConfigurationMapping__new_1(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this)) ))
     if (( (jexc != 0) )); then
@@ -156,8 +156,8 @@ UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(UserEmailEventsConfigurationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_00e456c9fb1ba54d)), jr_strOfLong(jm_size_0(l_set))), this, jgetf_CONSTRUCTOR(UserEmailEventsConfigurationView__uget_commonStrings(this))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(UserEmailEventsConfigurationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_00e456c9fb1ba54d)), jr_strOfLong(jm_size_0(l_set))), this, jgetf_CONSTRUCTOR(UserEmailEventsConfigurationView__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -173,12 +173,12 @@ UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71859 = 1 ))
+    (( jfirst_N72025 = 1 ))
     while true; do
-        if (( (!jfirst_N71859) )); then
+        if (( (!jfirst_N72025) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71859 = 0 ))
+        (( jfirst_N72025 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -190,11 +190,11 @@ UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_userEmailEventConfigurationView = UserEmailEventConfigurationView__new_1(l_userEmailEventsConfigurationInterface) ))
+        (( l_userEmailEventConfigurationView = UserEmailEventConfigurationView__new_b_1(l_userEmailEventsConfigurationInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailEventConfigurationView, l_document)) ))
+        (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailEventConfigurationView, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi

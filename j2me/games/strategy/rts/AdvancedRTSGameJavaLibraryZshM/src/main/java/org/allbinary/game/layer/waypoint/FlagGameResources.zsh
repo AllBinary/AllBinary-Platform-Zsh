@@ -133,7 +133,7 @@ FlagGameResources__m_append_2__pSS() {
     local -i l_ROOT=0 l_sizeString=0 l_string=0
     (( l_ROOT = p_ROOT ))
     (( l_sizeString = p_sizeString ))
-    (( BasicGameResources__m_append_2__hSS(this, l_ROOT, l_sizeString) ))
+    (( BasicGameResources__m_append_2__hSS__xString_String(this, l_ROOT, l_sizeString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,23 +141,23 @@ FlagGameResources__m_append_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer())) ))
+    (( jm_delete_2__hII__xint_int(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), l_ROOT) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), FlagGameResources__sget_DESTROY()) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), FlagGameResources__sget_DESTROY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), l_string) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_sizeString) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), l_sizeString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -165,15 +165,15 @@ FlagGameResources__m_append_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer())) ))
+    (( jm_delete_2__hII__xint_int(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), FlagGameResources__sget_ICON()) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), FlagGameResources__sget_ICON()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), l_ROOT) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -181,23 +181,23 @@ FlagGameResources__m_append_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer())) ))
+    (( jm_delete_2__hII__xint_int(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), l_ROOT) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), FlagGameResources__sget_ICON()) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), FlagGameResources__sget_ICON()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), l_string) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), FlagGameResources__uget_ICON_SIZE(this)) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), FlagGameResources__uget_ICON_SIZE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -205,23 +205,23 @@ FlagGameResources__m_append_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer())) ))
+    (( jm_delete_2__hII__xint_int(BasicGameResources__sget_stringBuffer(), 0, jm_length_0(BasicGameResources__sget_stringBuffer())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_ROOT) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), l_ROOT) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), FlagGameResources__sget_ICON_BUILD()) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), FlagGameResources__sget_ICON_BUILD()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), l_string) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), l_string) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(BasicGameResources__sget_stringBuffer(), FlagGameResources__uget_ICON_SIZE(this)) ))
+    (( jm_append_1__hS__xString(BasicGameResources__sget_stringBuffer(), FlagGameResources__uget_ICON_SIZE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

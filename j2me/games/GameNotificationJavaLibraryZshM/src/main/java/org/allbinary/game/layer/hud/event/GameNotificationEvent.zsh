@@ -52,7 +52,7 @@ GameNotificationEvent__init_5() {
         (( 0 )); return
     fi
     (( GameNotificationEvent__initFields(this) ))
-    (( jm_setString_1__hS(this, l_string) ))
+    (( jm_setString_1__hS__xString(this, l_string) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

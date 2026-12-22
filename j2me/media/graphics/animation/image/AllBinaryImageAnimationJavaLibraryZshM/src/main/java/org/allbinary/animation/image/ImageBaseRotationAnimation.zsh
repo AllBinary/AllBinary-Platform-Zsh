@@ -42,7 +42,7 @@ ImageBaseRotationAnimation__init_4() {
     (( l_angleInfo = p_angleInfo ))
     (( l_totalAngle = p_totalAngle ))
     (( l_animationBehavior = p_animationBehavior ))
-    (( RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI(jidiv(l_totalAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior) ))
+    (( RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI__xint(jidiv(l_totalAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ ImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_drawImage_4__hOIII__x0_int_int_int(l_graphics, ImageBaseRotationAnimation__uget_image(this), l_x, l_y, ImageBaseRotationAnimation__uget_anchor(this)) ))
+    (( jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, ImageBaseRotationAnimation__uget_image(this), l_x, l_y, ImageBaseRotationAnimation__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,7 +115,7 @@ ImageBaseRotationAnimation__m_getHeight_0() {
 functions -M ImageBaseRotationAnimation__m_getHeight_0 1 1
 ImageBaseRotationAnimation__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), ImageBaseRotationAnimation__uget_image(this)) ))
+    (( jm_disposeImage_1__hO__xImage(DisposalUtil__s_getInstance_0(), ImageBaseRotationAnimation__uget_image(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -124,7 +124,7 @@ ImageBaseRotationAnimation__m_close_0() {
 functions -M ImageBaseRotationAnimation__m_close_0 1 1
 ImageBaseRotationAnimation__m_finalize_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_disposeImage_1__hO(DisposalUtil__s_getInstance_0(), ImageBaseRotationAnimation__uget_image(this)) ))
+    (( jm_disposeImage_1__hO__xImage(DisposalUtil__s_getInstance_0(), ImageBaseRotationAnimation__uget_image(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

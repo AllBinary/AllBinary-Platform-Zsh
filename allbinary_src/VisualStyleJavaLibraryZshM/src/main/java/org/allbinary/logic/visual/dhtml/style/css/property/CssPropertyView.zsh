@@ -72,7 +72,7 @@ CssPropertyView__init_b_1() {
         (( 0 )); return
     fi
     (( CssPropertyView__initFields(this) ))
-    (( CssPropertyView__uset_cssProperty(this, CssProperty__new_1(l_node)) ))
+    (( CssPropertyView__uset_cssProperty(this, CssProperty__new_b_1(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

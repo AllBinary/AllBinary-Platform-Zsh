@@ -74,7 +74,7 @@ MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet() {
     local -i this=${1/#$jMIN/$jMINX} p_midlet=${2/#$jMIN/$jMINX}
     local -i l_midlet=0
     (( l_midlet = p_midlet ))
-    if (( (jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet)) || jt(J2MEUtil__s_isJ2ME_0())))) && (jexc == 0)) )); then
+    if (( (jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO__xAny(l_midlet)) || jt(J2MEUtil__s_isJ2ME_0())))) && (jexc == 0)) )); then
         (( Processor__s_getInstance_0() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return

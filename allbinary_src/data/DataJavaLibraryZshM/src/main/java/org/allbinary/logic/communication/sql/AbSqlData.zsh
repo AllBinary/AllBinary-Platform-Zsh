@@ -44,8 +44,7 @@ AbSqlData__sset_ANYMULTICHARACTERMATCH() {
 functions -M AbSqlData__sset_ANYMULTICHARACTERMATCH 1 1
 typeset -gi AbSqlData__sv_MAXNUM=0
 AbSqlData__sget_MAXNUM() {
-    (( AbSqlData__clinit() ))
-    (( AbSqlData__sv_MAXNUM )); return
+    (( 19 )); return
 }
 functions -M AbSqlData__sget_MAXNUM 0 0
 AbSqlData__sset_MAXNUM() {
@@ -57,8 +56,7 @@ AbSqlData__sset_MAXNUM() {
 functions -M AbSqlData__sset_MAXNUM 1 1
 typeset -gi AbSqlData__sv_MINSTRING=0
 AbSqlData__sget_MINSTRING() {
-    (( AbSqlData__clinit() ))
-    (( AbSqlData__sv_MINSTRING )); return
+    (( 1 )); return
 }
 functions -M AbSqlData__sget_MINSTRING 0 0
 AbSqlData__sset_MINSTRING() {
@@ -70,8 +68,7 @@ AbSqlData__sset_MINSTRING() {
 functions -M AbSqlData__sset_MINSTRING 1 1
 typeset -gi AbSqlData__sv_MAXSTRING=0
 AbSqlData__sget_MAXSTRING() {
-    (( AbSqlData__clinit() ))
-    (( AbSqlData__sv_MAXSTRING )); return
+    (( 255 )); return
 }
 functions -M AbSqlData__sget_MAXSTRING 0 0
 AbSqlData__sset_MAXSTRING() {
@@ -83,8 +80,7 @@ AbSqlData__sset_MAXSTRING() {
 functions -M AbSqlData__sset_MAXSTRING 1 1
 typeset -gi AbSqlData__sv_MAXBLOB=0
 AbSqlData__sget_MAXBLOB() {
-    (( AbSqlData__clinit() ))
-    (( AbSqlData__sv_MAXBLOB )); return
+    (( 32000 )); return
 }
 functions -M AbSqlData__sget_MAXBLOB 0 0
 AbSqlData__sset_MAXBLOB() {

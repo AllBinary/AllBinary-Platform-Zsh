@@ -62,11 +62,11 @@ TouchScreenFactory__init_0() {
     fi
     (( TouchScreenFactory__initFields(this) ))
     while true; do
-        (( jm_setTouch_1__hZ(this, 1) ))
+        (( jm_setTouch_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setMultiTouch_1__hZ(this, 0) ))
+        (( jm_setMultiTouch_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -79,7 +79,7 @@ TouchScreenFactory__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(TouchScreenFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), TouchScreenFactory__sget_SINGLETON(), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(TouchScreenFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), TouchScreenFactory__sget_SINGLETON(), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -170,35 +170,35 @@ TouchScreenFactory__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3a1313968b8e34e2))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3a1313968b8e34e2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isTouch_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isTouch_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b49d1faf02e9a31e))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_b49d1faf02e9a31e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isMultiTouch_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isMultiTouch_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_60ac442e4c4db524))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_60ac442e4c4db524))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isMultiTouchDistinct_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isMultiTouchDistinct_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f330ae9dcb0761c6))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_f330ae9dcb0761c6))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getTouchScreenType_0(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), jm_getTouchScreenType_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -34,7 +34,7 @@ MiddleRelativeLayerRelationship__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_layer=${2/#$jMIN/$jMINX}
     local -i l_layer=0
     (( l_layer = p_layer ))
-    (( RelativeLayerRelationship__init_3(this, l_layer, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getHalfWidth_0(l_layer), jm_getHalfHeight_0(l_layer)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())) ))
+    (( RelativeLayerRelationship__init_3(this, l_layer, jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jm_getHalfWidth_0(l_layer), jm_getHalfHeight_0(l_layer)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

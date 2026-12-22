@@ -47,7 +47,7 @@ BasicGameDemoPaintable__init_3() {
     fi
     (( BasicGameDemoPaintable__initFields(this) ))
     (( BasicGameDemoPaintable__uset_mainDemoStatePaintable(this, l_mainDemoStatePaintable) ))
-    (( jm_setCurrentStatePaintable_1__hU(this, NullPaintable__s_getInstance_0()) ))
+    (( jm_setCurrentStatePaintable_1__hO__xPaintable(this, NullPaintable__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,17 +73,17 @@ BasicGameDemoPaintable__m_setState_1__pI() {
     local -i l_state=0
     (( l_state = p_state ))
     if (( jt(jb((l_state == 0))) )); then
-        (( jm_setCurrentStatePaintable_1__hO(this, jm_getMainDemoStatePaintable_0(this)) ))
+        (( jm_setCurrentStatePaintable_1__hO__xPaintable(this, jm_getMainDemoStatePaintable_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((l_state == 1))) )); then
-        (( jm_setCurrentStatePaintable_1__hO(this, BasicGameDemoPaintable__uget_helpPaintableInterface(this)) ))
+        (( jm_setCurrentStatePaintable_1__hO__xPaintable(this, BasicGameDemoPaintable__uget_helpPaintableInterface(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( jm_setCurrentStatePaintable_1__hO(this, BasicGameDemoPaintable__uget_ownershipPaintable(this)) ))
+        (( jm_setCurrentStatePaintable_1__hO__xPaintable(this, BasicGameDemoPaintable__uget_ownershipPaintable(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

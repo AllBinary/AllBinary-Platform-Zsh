@@ -53,7 +53,7 @@ LazyImageRotationAnimationFactory__init_3() {
         (( 0 )); return
     fi
     if (( (jt(jb((jgetf_animationBehaviorFactory(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this)) == AnimationBehaviorFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
+        (( ForcedLogUtil__s_log_2__hSO__xString_Any(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -80,11 +80,11 @@ LazyImageRotationAnimationFactory__m_getInstance_1__pI() {
     local -i l_instanceId=0
     (( l_instanceId = p_instanceId ))
     if (( (jt(jm_isReady_0(jm_getImage_0(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this)))) && (jexc == 0)) )); then
-        (( jm_setInitialScale_1__hO(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimationFactory__uget_scaleProperties(this)) ))
+        (( jm_setInitialScale_1__hO__xScaleProperties(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimationFactory__uget_scaleProperties(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_getInstance_1__hI(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this), l_instanceId) )); return
+        (( jm_getInstance_1__hI__xint(LazyImageRotationAnimationFactory__uget_animationInterfaceFactoryInterface(this), l_instanceId) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else

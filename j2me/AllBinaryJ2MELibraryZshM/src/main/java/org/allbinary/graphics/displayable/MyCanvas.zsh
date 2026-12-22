@@ -69,11 +69,11 @@ MyCanvas__init_2() {
         (( 0 )); return
     fi
     (( MyCanvas__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(MyCanvas__uget_logUtil(this), jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(MyCanvas__uget_logUtil(this), jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(MyCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_2__hOS__x0_String(MyCanvas__uget_displayInfo(this), this, jgetf_CONSTRUCTOR(MyCanvas__uget_canvasStrings(this))) ))
+    (( jm_update_2__hOS__xDisplayable_String(MyCanvas__uget_displayInfo(this), this, jgetf_CONSTRUCTOR(MyCanvas__uget_canvasStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -114,11 +114,11 @@ MyCanvas__m_setFullScreenMode_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_mode=${2/#$jMIN/$jMINX}
     local -i l_mode=0
     (( l_mode = p_mode ))
-    (( Canvas__m_setFullScreenMode_1__hZ(this, l_mode) ))
+    (( Canvas__m_setFullScreenMode_1__hZ__xboolean(this, l_mode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_2__hOS__x0_String(MyCanvas__uget_displayInfo(this), this, jgetf_SET_FULL_SCREEN_MODE(MyCanvas__uget_canvasStrings(this))) ))
+    (( jm_update_2__hOS__xDisplayable_String(MyCanvas__uget_displayInfo(this), this, jgetf_SET_FULL_SCREEN_MODE(MyCanvas__uget_canvasStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -130,7 +130,7 @@ MyCanvas__m_sizeChanged_2__pII() {
     local -i l_w=0 l_h=0
     (( l_w = p_w ))
     (( l_h = p_h ))
-    (( jm_update_2__hOS__x0_String(MyCanvas__uget_displayInfo(this), this, jgetf_SIZE_CHANGED(MyCanvas__uget_canvasStrings(this))) ))
+    (( jm_update_2__hOS__xDisplayable_String(MyCanvas__uget_displayInfo(this), this, jgetf_SIZE_CHANGED(MyCanvas__uget_canvasStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -174,7 +174,7 @@ MyCanvas__m_removeCommand_1__pO__xCommand() {
     local -i this=${1/#$jMIN/$jMINX} p_command=${2/#$jMIN/$jMINX}
     local -i l_command=0
     (( l_command = p_command ))
-    (( jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command) ))
+    (( jm_removeElement_1__hO__xAny(MyCanvas__uget_commandStack(this), l_command) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -187,18 +187,18 @@ MyCanvas__m_removeCommand_1__pO__xCommand() {
 functions -M MyCanvas__m_removeCommand_1__pO__xCommand 2 2
 MyCanvas__m_removeAllCommands_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N80708=0
+    local -i l_size=0 l_index=0 jfirst_N80889=0
     (( l_size = jm_size_0(MyCanvas__uget_commandStack(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80708 = 1 ))
+    (( jfirst_N80889 = 1 ))
     while true; do
-        if (( (!jfirst_N80708) )); then
+        if (( (!jfirst_N80889) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80708 = 0 ))
+        (( jfirst_N80889 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -239,7 +239,7 @@ MyCanvas__m_isPaused_0() {
 functions -M MyCanvas__m_isPaused_0 1 1
 MyCanvas__m_removePauseCommand_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_removeCommand_1__hU(this, jgetf_PAUSE_COMMAND(MyCommandsFactory__s_getInstance_0())) ))
+    (( jm_removeCommand_1__hO__xCommand(this, jgetf_PAUSE_COMMAND(MyCommandsFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -248,7 +248,7 @@ MyCanvas__m_removePauseCommand_0() {
 functions -M MyCanvas__m_removePauseCommand_0 1 1
 MyCanvas__m_pause_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_PAUSE(MyCanvas__uget_canvasStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_PAUSE(MyCanvas__uget_canvasStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -256,11 +256,11 @@ MyCanvas__m_pause_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0())) ))
+    (( jm_addCommand_1__hO__xCommand(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPaused_1__hZ(this, 1) ))
+    (( jm_setPaused_1__hZ__xboolean(this, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -269,19 +269,19 @@ MyCanvas__m_pause_0() {
 functions -M MyCanvas__m_pause_0 1 1
 MyCanvas__m_unPause_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_UN_PAUSE(MyCanvas__uget_canvasStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_UN_PAUSE(MyCanvas__uget_canvasStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_removeCommand_1__hU(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0())) ))
+    (( jm_removeCommand_1__hO__xCommand(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, jgetf_PAUSE_COMMAND(MyCommandsFactory__s_getInstance_0())) ))
+    (( jm_addCommand_1__hO__xCommand(this, jgetf_PAUSE_COMMAND(MyCommandsFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPaused_1__hZ(this, 0) ))
+    (( jm_setPaused_1__hZ__xboolean(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -315,13 +315,13 @@ MyCanvas__m_hasChild_1__pO__xMyCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_displayable=${2/#$jMIN/$jMINX}
     local -i l_displayable=0
     (( l_displayable = p_displayable ))
-    (( jm_contains_1__hS(MyCanvas__uget_childNameList(this), jgetf_name(l_displayable)) )); return
+    (( jm_contains_1__hO__xAny(MyCanvas__uget_childNameList(this), jgetf_name(l_displayable)) )); return
     (( 0 )); return
 }
 functions -M MyCanvas__m_hasChild_1__pO__xMyCanvas 2 2
 MyCanvas__m_destroy_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(MyCanvas__uget_logUtil(this), jr_str(jr_lit(jls_fb1249e4d232fbf1)), this, jr_str(jr_lit(jls_8aa1bb0a85ca7bab))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(MyCanvas__uget_logUtil(this), jr_str(jr_lit(jls_fb1249e4d232fbf1)), this, jr_str(jr_lit(jls_8aa1bb0a85ca7bab))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -365,7 +365,7 @@ MyCanvas__m_pointerDragged_2__pII() {
     local -i l_x=0 l_y=0
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_pointerDragged_2__hII(MyCanvas__uget_touchME(this), l_x, l_y) ))
+    (( jm_pointerDragged_2__hII__xint_int(MyCanvas__uget_touchME(this), l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -377,7 +377,7 @@ MyCanvas__m_pointerPressed_2__pII() {
     local -i l_x=0 l_y=0
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_pointerPressed_2__hII(MyCanvas__uget_touchME(this), l_x, l_y) ))
+    (( jm_pointerPressed_2__hII__xint_int(MyCanvas__uget_touchME(this), l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -389,7 +389,7 @@ MyCanvas__m_pointerReleased_2__pII() {
     local -i l_x=0 l_y=0
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_pointerReleased_2__hII(MyCanvas__uget_touchME(this), l_x, l_y) ))
+    (( jm_pointerReleased_2__hII__xint_int(MyCanvas__uget_touchME(this), l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

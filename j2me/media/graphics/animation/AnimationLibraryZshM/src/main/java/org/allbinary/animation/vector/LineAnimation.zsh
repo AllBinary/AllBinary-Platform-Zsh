@@ -133,11 +133,11 @@ LineAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_currentLine = LineAnimation__uget_line(this) ))
-    (( jm_setBasicColorP3_3__hOOI__xGraphics_0_int(LineAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
+    (( jm_setBasicColorP3_3__hOOI__xGraphics_BasicColor_int(LineAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawLine_4__hIIII(l_graphics, jr_aget(jr_aget(l_currentLine, 0), 0), jr_aget(jr_aget(l_currentLine, 0), 1), jr_aget(jr_aget(l_currentLine, 1), 0), jr_aget(jr_aget(l_currentLine, 1), 1)) ))
+    (( jm_drawLine_4__hIIII__xint_int_int_int(l_graphics, jr_aget(jr_aget(l_currentLine, 0), 0), jr_aget(jr_aget(l_currentLine, 0), 1), jr_aget(jr_aget(l_currentLine, 1), 0), jr_aget(jr_aget(l_currentLine, 1), 1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

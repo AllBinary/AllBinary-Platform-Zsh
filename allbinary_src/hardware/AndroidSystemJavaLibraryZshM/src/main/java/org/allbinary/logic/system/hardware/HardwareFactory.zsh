@@ -82,27 +82,27 @@ HardwareFactory__new_0() {
 functions -M HardwareFactory__new_0 0 0
 HardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem() {
     local -i this=${1/#$jMIN/$jMINX} p_os=${2/#$jMIN/$jMINX}
-    local -i l_os=0 l_operatingSystems=0 jret_N68917=0 jret_N68893=0 l_e=0 l_commonStrings=0
+    local -i l_os=0 l_operatingSystems=0 jret_N68971=0 jret_N68944=0 l_e=0 l_commonStrings=0
     (( l_os = p_os ))
     while true; do
         (( l_operatingSystems = OperatingSystems__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jm_compareTo_2__hSS(HardwareFactory__uget_tsUtil(this), jm_getName_0(l_os), jgetf_ANDROID(l_operatingSystems)) == 0))) && (jexc == 0)) )); then
-            (( jret_N68917 = AndroidHardware__new_0() ))
+        if (( (jt(jb((jm_compareTo_2__hSS__xString_String(HardwareFactory__uget_tsUtil(this), jm_getName_0(l_os), jgetf_ANDROID(l_operatingSystems)) == 0))) && (jexc == 0)) )); then
+            (( jret_N68971 = AndroidHardware__new_0() ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N68917 )); return
+            (( jret_N68971 )); return
         elif (( (jexc != 0) )); then
             break
-        elif (( (jt(jb((jm_compareTo_2__hSS(HardwareFactory__uget_tsUtil(this), jm_getName_0(l_os), jgetf_HARMONY(l_operatingSystems)) == 0))) && (jexc == 0)) )); then
-            (( jret_N68893 = AndroidHardware__new_0() ))
+        elif (( (jt(jb((jm_compareTo_2__hSS__xString_String(HardwareFactory__uget_tsUtil(this), jm_getName_0(l_os), jgetf_HARMONY(l_operatingSystems)) == 0))) && (jexc == 0)) )); then
+            (( jret_N68944 = AndroidHardware__new_0() ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N68893 )); return
+            (( jret_N68944 )); return
         elif (( (jexc != 0) )); then
             break
         fi
@@ -119,7 +119,7 @@ HardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(HardwareFactory__uget_logUtil(this), jr_str(jr_lit(jls_794d3c4209ea3ba1)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(HardwareFactory__uget_logUtil(this), jr_str(jr_lit(jls_794d3c4209ea3ba1)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -83,7 +83,7 @@ MotionEventFactory__m_getInstance_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_input = jm_getInstanceById_1__hI(l_inputFactory, ji((MotionEventFactory__sset_index(ji((MotionEventFactory__sget_index() + 1))) - 1))) ))
+    (( l_input = jm_getInstanceById_1__hI__xint(l_inputFactory, ji((MotionEventFactory__sset_index(ji((MotionEventFactory__sget_index() + 1))) - 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

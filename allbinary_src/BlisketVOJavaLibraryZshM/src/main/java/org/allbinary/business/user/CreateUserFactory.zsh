@@ -61,8 +61,8 @@ CreateUserFactory__s_getInstance_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_roleString))) && (jexc == 0)) )); then
-            (( l_role = UserRoleB__s_getRole_1__hS(l_roleString) ))
+        if (( (jt(jnot(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_roleString))) && (jexc == 0)) )); then
+            (( l_role = UserRoleB__s_getRole_1__hS__xString(l_roleString) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

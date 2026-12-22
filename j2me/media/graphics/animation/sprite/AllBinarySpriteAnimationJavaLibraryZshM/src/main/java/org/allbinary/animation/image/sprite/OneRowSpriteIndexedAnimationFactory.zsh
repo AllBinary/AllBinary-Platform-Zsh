@@ -46,7 +46,7 @@ OneRowSpriteIndexedAnimationFactory__s_createFactoryDX_3__pOIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initW_1__hI(l_oneRowSpriteIndexedAnimationFactory, l_dx) ))
+    (( jm_initW_1__hI__xint(l_oneRowSpriteIndexedAnimationFactory, l_dx) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -66,7 +66,7 @@ OneRowSpriteIndexedAnimationFactory__s_createFactoryDXY_4__pOIIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_2__hII(l_oneRowSpriteIndexedAnimationFactory, l_dx, l_dy) ))
+    (( jm_init_2__hII__xint_int(l_oneRowSpriteIndexedAnimationFactory, l_dx, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -146,7 +146,7 @@ OneRowSpriteIndexedAnimationFactory__m_initW_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_dx=${2/#$jMIN/$jMINX}
     local -i l_dx=0
     (( l_dx = p_dx ))
-    (( jm_init_2__hII(this, l_dx, 0) ))
+    (( jm_init_2__hII__xint_int(this, l_dx, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -161,7 +161,7 @@ OneRowSpriteIndexedAnimationFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
     local -i l_instanceId=0 l_sprite=0
     (( l_instanceId = p_instanceId ))
-    (( l_sprite = jm_createImage_5__hUIIII__x0_int_int_int_int(OneRowSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(OneRowSpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(OneRowSpriteIndexedAnimationFactory__uget_scaleProperties(this))) ))
+    (( l_sprite = jm_createImage_5__hOIIII__xImage_int_int_int_int(OneRowSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(OneRowSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(OneRowSpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(OneRowSpriteIndexedAnimationFactory__uget_scaleProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

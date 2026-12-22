@@ -68,7 +68,7 @@ FilePathUtil__s_adjust_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_path)) && (jexc == 0)) )); then
+    if (( (jt(jm_isEmpty_1__hS__xString(l_stringValidationUtil, l_path)) && (jexc == 0)) )); then
         (( jgetf_PATH_START(l_filePathData) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return

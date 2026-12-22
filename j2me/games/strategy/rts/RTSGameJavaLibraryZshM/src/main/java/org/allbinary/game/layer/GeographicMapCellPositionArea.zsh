@@ -44,7 +44,7 @@ GeographicMapCellPositionArea__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GeographicMapCellPositionArea__uset_surroundingCircularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(0)) ))
+    (( GeographicMapCellPositionArea__uset_surroundingCircularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,15 +92,15 @@ GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX}
     local -i l_geographicMapInterface=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
-    (( GeographicMapCellPositionArea__uset_occupyingGeographicMapCellPositionList(this, jm_getAllXY_5__hOOIIO__xBasicGeographicMap_0_int_int_0(GeographicMapCellPositionArea__uget_layerCoveringCellPositionsUtil(this), l_geographicMapInterface, GeographicMapCellPositionArea__uget_layerInterface(this), jm_getXP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), jm_getYP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), GeographicMapCellPositionArea__uget_reusableOccupyingGeographicMapCellPositionList(this))) ))
+    (( GeographicMapCellPositionArea__uset_occupyingGeographicMapCellPositionList(this, jm_getAllXY_5__hOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList(GeographicMapCellPositionArea__uget_layerCoveringCellPositionsUtil(this), l_geographicMapInterface, GeographicMapCellPositionArea__uget_layerInterface(this), jm_getXP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), jm_getYP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), GeographicMapCellPositionArea__uget_reusableOccupyingGeographicMapCellPositionList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GeographicMapCellPositionArea__uset_surroundingGeographicMapCellPositionList(this, jm_getAllSurrounding_3__hOOO__xBasicGeographicMap_0_0(GeographicMapCellPositionArea__uget_cellPositionsUtil(this), l_geographicMapInterface, GeographicMapCellPositionArea__uget_occupyingGeographicMapCellPositionList(this), GeographicMapCellPositionArea__uget_reusableSurroundingGeographicMapCellPositionList(this))) ))
+    (( GeographicMapCellPositionArea__uset_surroundingGeographicMapCellPositionList(this, jm_getAllSurrounding_3__hOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList(GeographicMapCellPositionArea__uget_cellPositionsUtil(this), l_geographicMapInterface, GeographicMapCellPositionArea__uget_occupyingGeographicMapCellPositionList(this), GeographicMapCellPositionArea__uget_reusableSurroundingGeographicMapCellPositionList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSize_1__hI(GeographicMapCellPositionArea__uget_surroundingCircularIndexUtil(this), jm_size_0(GeographicMapCellPositionArea__uget_surroundingGeographicMapCellPositionList(this))) ))
+    (( jm_setSize_1__hI__xint(GeographicMapCellPositionArea__uget_surroundingCircularIndexUtil(this), jm_size_0(GeographicMapCellPositionArea__uget_surroundingGeographicMapCellPositionList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -122,7 +122,7 @@ functions -M GeographicMapCellPositionArea__m_getSurroundingGeographicMapCellPos
 GeographicMapCellPositionArea__m_getNextSurroundingGeographicMapCellPosition_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0
-    (( l_geographicMapCellPosition = jm_get_1__hI(GeographicMapCellPositionArea__uget_surroundingGeographicMapCellPositionList(this), jm_getIndex_0(GeographicMapCellPositionArea__uget_surroundingCircularIndexUtil(this))) ))
+    (( l_geographicMapCellPosition = jm_get_1__hI__xint(GeographicMapCellPositionArea__uget_surroundingGeographicMapCellPositionList(this), jm_getIndex_0(GeographicMapCellPositionArea__uget_surroundingCircularIndexUtil(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

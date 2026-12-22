@@ -62,7 +62,7 @@ HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_healthBarAnimationInterfaceFactory = jm_get_1__hS(l_featuredAnimationInterfaceFactoryInterfaceFactory, Health__sget_NAME()) ))
+        (( l_healthBarAnimationInterfaceFactory = jm_get_1__hS__xString(l_featuredAnimationInterfaceFactoryInterfaceFactory, Health__sget_NAME()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

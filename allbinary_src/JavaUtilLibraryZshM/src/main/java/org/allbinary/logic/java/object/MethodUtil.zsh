@@ -53,7 +53,7 @@ MethodUtil__new_0() {
 functions -M MethodUtil__new_0 0 0
 MethodUtil__s_viewAll_2__pOS() {
     local -i p_myClass=${1/#$jMIN/$jMINX} p_lineBreak=${2/#$jMIN/$jMINX}
-    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_method=0 l_index=0 jfirst_N67170=0
+    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_method=0 l_index=0 jfirst_N67195=0
     (( MethodUtil__clinit() ))
     (( l_myClass = p_myClass ))
     (( l_lineBreak = p_lineBreak ))
@@ -65,49 +65,49 @@ MethodUtil__s_viewAll_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_828e9b1b3521f232))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_828e9b1b3521f232))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67170 = 1 ))
+    (( jfirst_N67195 = 1 ))
     while true; do
-        if (( (!jfirst_N67170) )); then
+        if (( (!jfirst_N67195) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67170 = 0 ))
+        (( jfirst_N67195 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_method))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getReturnType_0(jr_aget(l_method, l_index)))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jm_getReturnType_0(jr_aget(l_method, l_index)))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_9286618fe0b2c104))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_9286618fe0b2c104))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_method, l_index))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jr_aget(l_method, l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7844db5a54f906c1))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_7844db5a54f906c1))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( ParamsUtil__s_viewParams_1__hU(jm_getParameterTypes_0(jr_aget(l_method, l_index))) ))
+        (( ParamsUtil__s_viewParams_1__hA__xClassA(jm_getParameterTypes_0(jr_aget(l_method, l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_bd89b0f8193f8c54))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_bd89b0f8193f8c54))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
         if (( (jexc != 0) )); then
             break
         fi

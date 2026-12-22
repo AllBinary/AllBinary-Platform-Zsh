@@ -104,7 +104,7 @@ CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCo
     local -i l_ownerLayer=0 l_allbinaryCollidableLayer=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_allbinaryCollidableLayer = p_allbinaryCollidableLayer ))
-    (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this))))) ))
+    (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,7 +116,7 @@ CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_Collidab
     local -i l_ownerLayer=0 l_collisionLayer=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collisionLayer = p_collisionLayer ))
-    (( jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer) )); return
+    (( jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer) )); return
     (( 0 )); return
 }
 functions -M CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer 3 3
@@ -125,7 +125,7 @@ CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
-    (( jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface) )); return
+    (( jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface) )); return
     (( 0 )); return
 }
 functions -M CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3 3

@@ -79,7 +79,7 @@ ThreedObjResources__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resourceName=${2/#$jMIN/$jMINX}
     local -i l_resourceName=0 l_resourceName2=0
     (( l_resourceName = p_resourceName ))
-    (( l_resourceName2 = jm_get_1__hS(ThreedObjResources__uget_hashtable(this), l_resourceName) ))
+    (( l_resourceName2 = jm_get_1__hO__xAny(ThreedObjResources__uget_hashtable(this), l_resourceName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

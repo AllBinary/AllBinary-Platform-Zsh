@@ -109,7 +109,7 @@ BaseImageAnimationFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
     local -i l_instanceId=0
     (( l_instanceId = p_instanceId ))
-    (( jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), l_instanceId) )); return
+    (( jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), l_instanceId) )); return
     (( 0 )); return
 }
 functions -M BaseImageAnimationFactory__m_getInstance_1__pI 2 2
@@ -174,23 +174,23 @@ BaseImageAnimationFactory__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, Object__m_toString_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, Object__m_toString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(BaseImageAnimationFactory__uget_image(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getHeight_0(BaseImageAnimationFactory__uget_image(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(BaseImageAnimationFactory__uget_animationFactoryInitializationVisitor(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

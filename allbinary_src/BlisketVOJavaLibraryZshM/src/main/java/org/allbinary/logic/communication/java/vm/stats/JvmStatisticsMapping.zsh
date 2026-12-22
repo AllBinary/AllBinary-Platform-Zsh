@@ -115,43 +115,43 @@ JvmStatisticsMapping__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getFreeMemoryBytesString_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getFreeMemoryBytesString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getFreeMemoryKilobytesString_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getFreeMemoryKilobytesString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getFreeMemoryMegabytesString_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getFreeMemoryMegabytesString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getMaxMemoryBytesString_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getMaxMemoryBytesString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getMaxMemoryKilobytesString_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getMaxMemoryKilobytesString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getMaxMemoryMegabytesString_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getMaxMemoryMegabytesString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getNumberOfThreadsString_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getNumberOfThreadsString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getTotalMemoryBytesString_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getTotalMemoryBytesString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getTotalMemoryKilobytesString_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getTotalMemoryKilobytesString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getTotalMemoryMegabytesString_0(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getTotalMemoryMegabytesString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

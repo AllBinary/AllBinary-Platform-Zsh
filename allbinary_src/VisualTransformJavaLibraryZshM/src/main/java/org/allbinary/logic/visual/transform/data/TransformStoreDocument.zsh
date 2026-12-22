@@ -50,19 +50,19 @@ TransformStoreDocument__init_2() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(TransformStoreDocument__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_47300e39588187e8)), l_storeName), this, jgetf_CONSTRUCTOR(TransformStoreDocument__uget_commonStrings(this))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(TransformStoreDocument__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_47300e39588187e8)), l_storeName), this, jgetf_CONSTRUCTOR(TransformStoreDocument__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(jm_getBaseNode_0(this), jm_toXmlNode_1__hU(StoreFrontViewFactory__s_getInstance_1__hS(l_storeName), jm_getDoc_0(this))) ))
+        (( jm_appendChild_1__hO__xNode(jm_getBaseNode_0(this), jm_toXmlNode_1__hO__xDocument(StoreFrontViewFactory__s_getInstance_1__hS__xString(l_storeName), jm_getDoc_0(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(jm_getBaseNode_0(this), jm_toXmlNode_1__hU(RequestParams__new_1(jm_getRequest_0(l_pageContext)), jm_getDoc_0(this))) ))
+        (( jm_appendChild_1__hO__xNode(jm_getBaseNode_0(this), jm_toXmlNode_1__hO__xDocument(RequestParams__new_1(jm_getRequest_0(l_pageContext)), jm_getDoc_0(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -71,8 +71,8 @@ TransformStoreDocument__init_2() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(TransformStoreDocument__uget_logUtil(this), jgetf_EXCEPTION(TransformStoreDocument__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformStoreDocument__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(TransformStoreDocument__uget_logUtil(this), jgetf_EXCEPTION(TransformStoreDocument__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformStoreDocument__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -112,11 +112,11 @@ TransformStoreDocument__init_1() {
     fi
     (( TransformStoreDocument__initFields(this) ))
     while true; do
-        (( jm_appendChild_1__hU(jm_getBaseNode_0(this), jm_toXmlNode_1__hU(StoreFrontViewFactory__s_getInstance_1__hS(jm_getName_0(jm_getStoreFront_0(l_searchRequest))), jm_getDoc_0(this))) ))
+        (( jm_appendChild_1__hO__xNode(jm_getBaseNode_0(this), jm_toXmlNode_1__hO__xDocument(StoreFrontViewFactory__s_getInstance_1__hS__xString(jm_getName_0(jm_getStoreFront_0(l_searchRequest))), jm_getDoc_0(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(jm_getBaseNode_0(this), jm_getParamsNode_1__hU(jm_getParams_0(l_searchRequest), jm_getDoc_0(this))) ))
+        (( jm_appendChild_1__hO__xNode(jm_getBaseNode_0(this), jm_getParamsNode_1__hO__xDocument(jm_getParams_0(l_searchRequest), jm_getDoc_0(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -125,8 +125,8 @@ TransformStoreDocument__init_1() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(TransformStoreDocument__uget_logUtil(this), jgetf_EXCEPTION(TransformStoreDocument__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformStoreDocument__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(TransformStoreDocument__uget_logUtil(this), jgetf_EXCEPTION(TransformStoreDocument__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformStoreDocument__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

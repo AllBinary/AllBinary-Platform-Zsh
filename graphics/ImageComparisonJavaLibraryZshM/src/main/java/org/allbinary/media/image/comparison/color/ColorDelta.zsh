@@ -41,15 +41,15 @@ ColorDelta__init_2() {
         (( 0 )); return
     fi
     (( ColorDelta__initFields(this) ))
-    (( jm_setRgb1_1__hI(this, l_rgb1) ))
+    (( jm_setRgb1_1__hI__xint(this, l_rgb1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRgb2_1__hI(this, l_rgb2) ))
+    (( jm_setRgb2_1__hI__xint(this, l_rgb2) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ColorDelta__uset_key(this, ColorDelta__s_getKey_2__hII(l_rgb1, l_rgb2)) ))
+    (( ColorDelta__uset_key(this, ColorDelta__s_getKey_2__hII__xint_int(l_rgb1, l_rgb2)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,7 +80,7 @@ ColorDelta__s_getKey_2__pII() {
     (( ColorDelta__clinit() ))
     (( l_rgb1 = p_rgb1 ))
     (( l_rgb2 = p_rgb2 ))
-    (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_strOfLong(l_rgb1)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jr_strOfLong(l_rgb2))) )); return
+    (( jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_strOfLong(l_rgb1)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jr_strOfLong(l_rgb2))) )); return
     (( 0 )); return
 }
 functions -M ColorDelta__s_getKey_2__pII 2 2
@@ -114,7 +114,7 @@ ColorDelta__m_setRgb2_1__pI() {
 functions -M ColorDelta__m_setRgb2_1__pI 2 2
 ColorDelta__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_7f9d8d5181b0fb3b))), jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getKey_0(this))), jr_str(jr_lit(jls_a6c7d9fef862c7a4))), jm_getRgb1_0(this)), jr_str(jr_lit(jls_711d4598c4a085f7))), jm_getRgb2_0(this))) )); return
+    (( jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_7f9d8d5181b0fb3b))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), jm_getKey_0(this))), jr_str(jr_lit(jls_a6c7d9fef862c7a4))), jm_getRgb1_0(this)), jr_str(jr_lit(jls_711d4598c4a085f7))), jm_getRgb2_0(this))) )); return
     (( 0 )); return
 }
 functions -M ColorDelta__m_toString_0 1 1

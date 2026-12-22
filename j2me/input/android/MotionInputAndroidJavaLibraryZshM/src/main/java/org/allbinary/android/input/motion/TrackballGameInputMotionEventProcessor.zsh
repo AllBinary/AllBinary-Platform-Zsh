@@ -98,23 +98,23 @@ TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent() {
             break
         fi
         if (( jt(jb((jf(l_x) < jf(jd(0.0))))) )); then
-            (( jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), LeftTrackballInputToGameKeyEventAction__s_getInstance_0()) ))
+            (( jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), LeftTrackballInputToGameKeyEventAction__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb((jf(l_x) > jf(jd(0.0))))) )); then
-            (( jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), RightTrackballInputToGameKeyEventAction__s_getInstance_0()) ))
+            (( jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), RightTrackballInputToGameKeyEventAction__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( jt(jb((jf(l_y) < jf(jd(0.0))))) )); then
-            (( jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), UpTrackballInputToGameKeyEventAction__s_getInstance_0()) ))
+            (( jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), UpTrackballInputToGameKeyEventAction__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb((jf(l_y) > jf(jd(0.0))))) )); then
-            (( jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), DownTrackballInputToGameKeyEventAction__s_getInstance_0()) ))
+            (( jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), DownTrackballInputToGameKeyEventAction__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -124,7 +124,7 @@ TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(TrackballGameInputMotionEventProcessor__uget_logUtil(this), jgetf_EXCEPTION(TrackballGameInputMotionEventProcessor__uget_commonStrings(this)), this, jgetf_PROCESS(TrackballGameInputMotionEventProcessor__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(TrackballGameInputMotionEventProcessor__uget_logUtil(this), jgetf_EXCEPTION(TrackballGameInputMotionEventProcessor__uget_commonStrings(this)), this, jgetf_PROCESS(TrackballGameInputMotionEventProcessor__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

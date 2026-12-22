@@ -83,7 +83,7 @@ ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this), 0) ))
+    (( jm_adjustAngle_1__hI__xint(ImageArrayRotationAnimation__uget_angleInfo(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,7 +106,7 @@ ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this), 0) ))
+    (( jm_adjustAngle_1__hI__xint(ImageArrayRotationAnimation__uget_angleInfo(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

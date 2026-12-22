@@ -90,7 +90,7 @@ SaveHighScoreRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_d972d20c69bbc75d)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_d972d20c69bbc75d)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

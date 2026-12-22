@@ -82,7 +82,7 @@ DestroyedLayerProcessor__s_getInstance_0() {
 functions -M DestroyedLayerProcessor__s_getInstance_0 0 0
 DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_list=0 l_size=0 l_destroyedEventHandler=0 l_destroyEventCircularStaticPool=0 l_destroyedEvent=0 l_layerInterface=0 l_index=0 jfirst_N74067=0 l_layerInterfaceCanBeNull=0 l_commonStrings=0
+    local -i l_allBinaryLayerManager=0 l_list=0 l_size=0 l_destroyedEventHandler=0 l_destroyEventCircularStaticPool=0 l_destroyedEvent=0 l_layerInterface=0 l_index=0 jfirst_N74102=0 l_layerInterfaceCanBeNull=0 l_commonStrings=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_list = jm_getList_0(this) ))
     if (( (jexc != 0) )); then
@@ -103,12 +103,12 @@ DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager() {
     (( l_destroyedEvent = 0 ))
     (( l_layerInterface = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N74067 = 1 ))
+    (( jfirst_N74102 = 1 ))
     while true; do
-        if (( (!jfirst_N74067) )); then
+        if (( (!jfirst_N74102) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74067 = 0 ))
+        (( jfirst_N74102 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -126,7 +126,7 @@ DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent) ))
+            (( jm_fireEvent_1__hO__xAllBinaryEventObject(l_destroyedEventHandler, l_destroyedEvent) ))
             if (( (jexc != 0) )); then
                 break
             fi

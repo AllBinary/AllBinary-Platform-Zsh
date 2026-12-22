@@ -44,8 +44,8 @@ PageValidationView__init_1() {
         (( 0 )); return
     fi
     (( PageValidationView__initFields(this) ))
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(PageValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_955a61c8a0b96b33))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(PageValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_955a61c8a0b96b33))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -69,11 +69,11 @@ PageValidationView__new_1() {
 functions -M PageValidationView__new_1 1 1
 PageValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_isValid=0 l_transformInfoEntityInterface=0 l_pageObjectConfigInterface=0 l_allViewsToBeModifiedVector=0 l_size=0 l_index=0 jfirst_N77062=0 l_transformInfoInterface=0 l_viewNameOfViewToBeModified=0 l_stringBuffer=0 l_httpTransformInfoInterface=0 l_specifiedTransformInfoInterface=0 l_hashMap=0 l_title=0 l_pageValidation=0 l_document=0 l_documentString=0 l_e=0
+    local -i l_isValid=0 l_transformInfoEntityInterface=0 l_pageObjectConfigInterface=0 l_allViewsToBeModifiedVector=0 l_size=0 l_index=0 jfirst_N77181=0 l_transformInfoInterface=0 l_viewNameOfViewToBeModified=0 l_stringBuffer=0 l_httpTransformInfoInterface=0 l_specifiedTransformInfoInterface=0 l_hashMap=0 l_title=0 l_pageValidation=0 l_document=0 l_documentString=0 l_e=0
     while true; do
-        (( l_isValid = 1 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(PageValidationView__uget_logUtil(this), jgetf_START(PageValidationView__uget_commonStrings(this)), this, jgetf_IS_VALID(PageValidationView__uget_commonStrings(this))) ))
+        (( l_isValid = Boolean__sget_TRUE() ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(PageValidationView__uget_logUtil(this), jgetf_START(PageValidationView__uget_commonStrings(this)), this, jgetf_IS_VALID(PageValidationView__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -92,8 +92,8 @@ PageValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(PageValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3f484ddc34e0e22c)), jr_strOfLong(jm_size_0(l_allViewsToBeModifiedVector))), this, jr_str(jr_lit(jls_430cc90411766328))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(PageValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3f484ddc34e0e22c)), jr_strOfLong(jm_size_0(l_allViewsToBeModifiedVector))), this, jr_str(jr_lit(jls_430cc90411766328))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -105,16 +105,16 @@ PageValidationView__m_isValid_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N77062 = 1 ))
+        (( jfirst_N77181 = 1 ))
         while true; do
-            if (( (!jfirst_N77062) )); then
+            if (( (!jfirst_N77181) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N77062 = 0 ))
+            (( jfirst_N77181 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_transformInfoInterface = jm_get_1__hI(l_allViewsToBeModifiedVector, l_index) ))
+            (( l_transformInfoInterface = jm_get_1__hI__xint(l_allViewsToBeModifiedVector, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -122,24 +122,24 @@ PageValidationView__m_isValid_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( l_stringBuffer = StringMaker__new_0() ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getTransformInfoInterface_0(this))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jm_getTransformInfoInterface_0(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_eabdcdbc04dbbee8))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_eabdcdbc04dbbee8))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, l_viewNameOfViewToBeModified) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, l_viewNameOfViewToBeModified) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(PageValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(PageValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -150,28 +150,28 @@ PageValidationView__m_isValid_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_specifiedTransformInfoInterface = jm_get_3__hSUU__xString_0_0(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface)) ))
+            (( l_specifiedTransformInfoInterface = jm_get_3__hSOO__xString_HashMap_PageContext(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( l_stringBuffer = StringMaker__new_0() ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getTransformInfoInterface_0(this))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jm_getTransformInfoInterface_0(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_04fccca6429d087c))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_04fccca6429d087c))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, l_viewNameOfViewToBeModified) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, l_viewNameOfViewToBeModified) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(PageValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(PageValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -199,21 +199,21 @@ PageValidationView__m_isValid_0() {
                     break
                 fi
             fi
-            (( l_pageValidation = PageValidation__new_1(l_hashMap) ))
+            (( l_pageValidation = PageValidation__new_b_1(l_hashMap) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jb((jm_isValid_0(l_pageValidation) == 0))) && (jexc == 0)) )); then
-                (( l_isValid = 0 ))
+            if (( (jt(jb((jm_isValid_0(l_pageValidation) == Boolean__sget_FALSE()))) && (jexc == 0)) )); then
+                (( l_isValid = Boolean__sget_FALSE() ))
             elif (( (jexc != 0) )); then
                 break
             fi
-            if (( jt(jb((l_isValid == 1))) )); then
+            if (( jt(jb((l_isValid == Boolean__sget_TRUE()))) )); then
                 (( l_document = DomDocumentHelper__s_create_0() ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(l_pageValidation, l_document)) ))
+                (( jm_appendChild_1__hO__xNode(l_document, jm_toXmlNode_1__hO__xDocument(l_pageValidation, l_document)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -221,32 +221,32 @@ PageValidationView__m_isValid_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                     (( l_stringBuffer = StringMaker__new_0() ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, l_viewNameOfViewToBeModified) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, l_viewNameOfViewToBeModified) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_adba2532284fbab4))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_adba2532284fbab4))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getDataFilePath_0(l_specifiedTransformInfoInterface))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jm_getDataFilePath_0(l_specifiedTransformInfoInterface))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_352a197b45809db5))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_352a197b45809db5))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, l_documentString) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, l_documentString) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_putF_3__hSOS__xString_0_String(PageValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(PageValidationView__uget_commonStrings(this))) ))
+                    (( jm_putF_3__hSOS__xString_Any_String(PageValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(PageValidationView__uget_commonStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -268,15 +268,15 @@ PageValidationView__m_isValid_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(PageValidationView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(PageValidationView__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(PageValidationView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(PageValidationView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -286,7 +286,7 @@ PageValidationView__m_isValid_0() {
 functions -M PageValidationView__m_isValid_0 1 1
 PageValidationView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_transformInfoEntityInterface=0 l_objectConfig=0 l_httpTransformInfoInterface=0 l_allViewsToBeModifiedVector=0 l_size=0 l_index=0 jfirst_N79420=0 l_transformInfoInterface=0 l_viewNameOfViewToBeModified=0 l_specifiedTransformInfoInterface=0 l_hashMap=0 l_title=0 l_pageValidation=0 jret_N80268=0 l_e=0
+    local -i l_stringBuffer=0 l_transformInfoEntityInterface=0 l_objectConfig=0 l_httpTransformInfoInterface=0 l_allViewsToBeModifiedVector=0 l_size=0 l_index=0 jfirst_N79974=0 l_transformInfoInterface=0 l_viewNameOfViewToBeModified=0 l_specifiedTransformInfoInterface=0 l_hashMap=0 l_title=0 l_pageValidation=0 jret_N80994=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
@@ -313,16 +313,16 @@ PageValidationView__m_validationInfo_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N79420 = 1 ))
+        (( jfirst_N79974 = 1 ))
         while true; do
-            if (( (!jfirst_N79420) )); then
+            if (( (!jfirst_N79974) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N79420 = 0 ))
+            (( jfirst_N79974 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_transformInfoInterface = jm_get_1__hI(l_allViewsToBeModifiedVector, l_index) ))
+            (( l_transformInfoInterface = jm_get_1__hI__xint(l_allViewsToBeModifiedVector, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -330,7 +330,7 @@ PageValidationView__m_validationInfo_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_specifiedTransformInfoInterface = jm_get_3__hSUU__xString_0_0(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface)) ))
+            (( l_specifiedTransformInfoInterface = jm_get_3__hSOO__xString_HashMap_PageContext(l_transformInfoEntityInterface, l_viewNameOfViewToBeModified, jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_getPageContext_0(l_httpTransformInfoInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -355,20 +355,20 @@ PageValidationView__m_validationInfo_0() {
                     break
                 fi
             fi
-            (( l_pageValidation = PageValidation__new_1(l_hashMap) ))
+            (( l_pageValidation = PageValidation__new_b_1(l_hashMap) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jb((jm_isValid_0(l_pageValidation) == 0))) && (jexc == 0)) )); then
-                (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_25be2e3120c2520d)), jm_getName_0(l_specifiedTransformInfoInterface))) ))
+            if (( (jt(jb((jm_isValid_0(l_pageValidation) == Boolean__sget_FALSE()))) && (jexc == 0)) )); then
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_25be2e3120c2520d)), jm_getName_0(l_specifiedTransformInfoInterface))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_9a858fff79507c14)), jr_strOf(l_hashMap))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_9a858fff79507c14)), jr_strOf(l_hashMap))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_00c7e57dd90f03f7)), jm_validationInfo_0(l_pageValidation))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_str(jr_lit(jls_00c7e57dd90f03f7)), jm_validationInfo_0(l_pageValidation))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -379,18 +379,18 @@ PageValidationView__m_validationInfo_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N80268 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N80994 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N80268 )); return
+        (( jret_N80994 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(PageValidationView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(PageValidationView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

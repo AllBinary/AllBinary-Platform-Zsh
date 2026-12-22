@@ -68,7 +68,7 @@ ShowTitleProgressBarRunnable__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0 l_commonStrings=0
     while true; do
-        (( jm_onShowProgress_2__hZA__xboolean_0(ShowTitleProgressBarRunnable__uget_midletActivity(this), 0, ShowTitleProgressBarRunnable__uget_FADE_IN_HALF(this)) ))
+        (( jm_onShowProgress_2__hZA__xboolean_intA(ShowTitleProgressBarRunnable__uget_midletActivity(this), 0, ShowTitleProgressBarRunnable__uget_FADE_IN_HALF(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -81,7 +81,7 @@ ShowTitleProgressBarRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(ShowTitleProgressBarRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ShowTitleProgressBarRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

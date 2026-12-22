@@ -321,7 +321,7 @@ LOGGING__init_1() {
     fi
     (( LOGGING__initFields(this) ))
     (( LOGGING__uset_name(this, l_value) ))
-    (( jm_add_1__hS(LOGGING__sget_logging(), l_value) ))
+    (( jm_add_1__hO__xAny(LOGGING__sget_logging(), l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -345,7 +345,7 @@ LOGGING__s_contains_1__pO() {
     local -i l_logType=0
     (( LOGGING__clinit() ))
     (( l_logType = p_logType ))
-    (( jm_contains_1__hS(LOGGING__sget_logging(), jm_toString_0(l_logType)) )); return
+    (( jm_contains_1__hO__xAny(LOGGING__sget_logging(), jm_toString_0(l_logType)) )); return
     (( 0 )); return
 }
 functions -M LOGGING__s_contains_1__pO 1 1

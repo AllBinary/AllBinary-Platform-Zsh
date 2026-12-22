@@ -78,7 +78,7 @@ TransformTemplateFactory__new_0() {
 functions -M TransformTemplateFactory__new_0 0 0
 TransformTemplateFactory__m_getInstance_4__pOSOO__xAbeClientInformationInterface_String_HashMap_PageContext() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_templateName=${3/#$jMIN/$jMINX} p_propertiesHashMap=${4/#$jMIN/$jMINX} p_pageContext=${5/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_templateName=0 l_propertiesHashMap=0 l_pageContext=0 l_transformInfoEntity=0 l_transformInfoInterface=0 jret_N72929=0 l_e=0 l_error=0
+    local -i l_abeClientInformation=0 l_templateName=0 l_propertiesHashMap=0 l_pageContext=0 l_transformInfoEntity=0 l_transformInfoInterface=0 jret_N72953=0 l_e=0 l_error=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_templateName = p_templateName ))
     (( l_propertiesHashMap = p_propertiesHashMap ))
@@ -92,19 +92,19 @@ TransformTemplateFactory__m_getInstance_4__pOSOO__xAbeClientInformationInterface
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72929 = jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface) ))
+        (( jret_N72953 = jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72929 )); return
+        (( jret_N72953 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_bd12bf20f9f21ceb)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(TransformTemplateFactory__uget_logUtil(this), jr_concat(jr_concat(l_error, l_templateName), jr_str(jr_lit(jls_cf9e900e1816773d))), this, jr_str(jr_lit(jls_e0f2c16c6a453e32)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(TransformTemplateFactory__uget_logUtil(this), jr_concat(jr_concat(l_error, l_templateName), jr_str(jr_lit(jls_cf9e900e1816773d))), this, jr_str(jr_lit(jls_e0f2c16c6a453e32)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

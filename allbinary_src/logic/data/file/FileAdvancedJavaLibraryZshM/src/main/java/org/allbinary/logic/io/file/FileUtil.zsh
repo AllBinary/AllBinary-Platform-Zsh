@@ -122,11 +122,11 @@ FileUtil__m_write_2__pOO__xInputStream_AbFile() {
 functions -M FileUtil__m_write_2__pOO__xInputStream_AbFile 3 3
 FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_dataOutputStream=${3/#$jMIN/$jMINX}
-    local -i l_inputStream=0 l_dataOutputStream=0 jsave_N73412=0
+    local -i l_inputStream=0 l_dataOutputStream=0 jsave_N73445=0
     (( l_inputStream = p_inputStream ))
     (( l_dataOutputStream = p_dataOutputStream ))
     while true; do
-        (( l_dataOutputStream = jr_keep(jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384)), l_dataOutputStream) ))
+        (( l_dataOutputStream = jr_keep(jm_get_3__hOOA__xInputStream_OutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384)), l_dataOutputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -136,14 +136,14 @@ FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream() {
         fi
         break
     done
-    (( jsave_N73412 = jexc ))
+    (( jsave_N73445 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+    (( jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N73412 ))
+        (( jexc = jsave_N73445 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -153,12 +153,12 @@ FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream() {
 functions -M FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream 3 3
 FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_dataOutputStream=${3/#$jMIN/$jMINX} p_buffer=${4/#$jMIN/$jMINX}
-    local -i l_inputStream=0 l_dataOutputStream=0 l_buffer=0 jsave_N73653=0
+    local -i l_inputStream=0 l_dataOutputStream=0 l_buffer=0 jsave_N73716=0
     (( l_inputStream = p_inputStream ))
     (( l_dataOutputStream = p_dataOutputStream ))
     (( l_buffer = p_buffer ))
     while true; do
-        (( l_dataOutputStream = jr_keep(jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer), l_dataOutputStream) ))
+        (( l_dataOutputStream = jr_keep(jm_get_3__hOOA__xInputStream_OutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer), l_dataOutputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -168,14 +168,14 @@ FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA() {
         fi
         break
     done
-    (( jsave_N73653 = jexc ))
+    (( jsave_N73716 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+    (( jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N73653 ))
+        (( jexc = jsave_N73716 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -185,11 +185,11 @@ FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA() {
 functions -M FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA 4 4
 FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream() {
     local -i this=${1/#$jMIN/$jMINX} p_dataInputStream=${2/#$jMIN/$jMINX} p_dataOutputStream=${3/#$jMIN/$jMINX}
-    local -i l_dataInputStream=0 l_dataOutputStream=0 jsave_N73901=0
+    local -i l_dataInputStream=0 l_dataOutputStream=0 jsave_N73992=0
     (( l_dataInputStream = p_dataInputStream ))
     (( l_dataOutputStream = p_dataOutputStream ))
     while true; do
-        (( l_dataOutputStream = jr_keep(jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384)), l_dataOutputStream) ))
+        (( l_dataOutputStream = jr_keep(jm_get_3__hOOA__xInputStream_OutputStream_byteA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384)), l_dataOutputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -199,18 +199,18 @@ FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream() {
         fi
         break
     done
-    (( jsave_N73901 = jexc ))
+    (( jsave_N73992 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+    (( jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_close_1__hO__xAbFileInputStream(StreamUtil__s_getInstance_0(), l_dataInputStream) ))
+    (( jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_dataInputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N73901 ))
+        (( jexc = jsave_N73992 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -249,8 +249,8 @@ FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), l_string, this, jr_str(jr_lit(jls_c8a563161bf26a53))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), l_string, this, jr_str(jr_lit(jls_c8a563161bf26a53))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -302,32 +302,32 @@ FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean
         elif (( (jexc != 0) )); then
             break
         else
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
                 (( l_stringBuffer = StringMaker__new_0() ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_df0cd18f41a96153))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_df0cd18f41a96153))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_outFile)) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_outFile)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0d796e95301cc6be))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0d796e95301cc6be))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file)) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_file)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c64b1e669f1bbdcf))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c64b1e669f1bbdcf))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -352,24 +352,24 @@ FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_9e674cfa1627b06a))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_9e674cfa1627b06a))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_file)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_file)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c64b1e669f1bbdcf))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c64b1e669f1bbdcf))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU__xString_0_String_0(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d)), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -416,32 +416,32 @@ FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean() {
         elif (( (jexc != 0) )); then
             break
         else
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
-                (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+                (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_df0cd18f41a96153))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_df0cd18f41a96153))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_outFile)) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_outFile)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0d796e95301cc6be))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0d796e95301cc6be))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file)) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_file)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c64b1e669f1bbdcf))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c64b1e669f1bbdcf))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -466,24 +466,24 @@ FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_9e674cfa1627b06a))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_9e674cfa1627b06a))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_file)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_file)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c64b1e669f1bbdcf))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c64b1e669f1bbdcf))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU__xString_0_String_0(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d)), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_b4c5ce942460d27d)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -514,20 +514,20 @@ FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean() {
             (( 0 )); return
         fi
         if (( jt(l_overwriteAll) )); then
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
-                (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+                (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_8b958ab86fcb3ed0))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_8b958ab86fcb3ed0))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toFile)) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_toFile)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -543,32 +543,32 @@ FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean() {
                 (( 0 )); return
             fi
         elif (( (jt(jb((jt(jb((jm_lastModified_0(l_toFile) < jm_lastModified_0(l_fromFile)))) && jt(l_overwriteNewer)))) && (jexc == 0)) )); then
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
-                (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+                (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1d81538764d4c4f0))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1d81538764d4c4f0))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_appendlong_1__hL(l_stringBuffer, jlsub(jm_lastModified_0(l_fromFile), jm_lastModified_0(l_toFile))) ))
+                (( jm_appendlong_1__hL__xlong(l_stringBuffer, jlsub(jm_lastModified_0(l_fromFile), jm_lastModified_0(l_toFile))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3ca88895cb8ef962))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3ca88895cb8ef962))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c009b7d059a0de90))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c009b7d059a0de90))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toFile)) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_toFile)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -586,35 +586,35 @@ FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean() {
         elif (( (jexc != 0) )); then
             (( 0 )); return
         else
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
-                (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+                (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c0052e2a31652965))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c0052e2a31652965))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
                 if (( jt(l_overwriteNewer) )); then
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0230e617b2cc86f1))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0230e617b2cc86f1))) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
                 else
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c7bbe0bb328261d4))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c7bbe0bb328261d4))) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0())) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0())) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toFile)) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_toFile)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -655,36 +655,36 @@ FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean() {
     (( l_overwriteNewer = p_overwriteNewer ))
     (( l_overwriteAll = p_overwriteAll ))
     while true; do
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1766c96dc503daf4))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1766c96dc503daf4))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_fromFile)) ))
+            (( jm_appendlong_1__hL__xlong(l_stringBuffer, jm_length_0(l_fromFile)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b846e5a905b9565c))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_b846e5a905b9565c))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromFile)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_fromFile)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toFile)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_toFile)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -713,28 +713,28 @@ FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_da87e646f5f7366b))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_da87e646f5f7366b))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fromFile)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_fromFile)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_toFile)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_toFile)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU__xString_0_String_0(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627)), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_c332f9167eff1627)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -765,7 +765,7 @@ FileUtil__s_getNewDirectory_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str(jr_lit(jls_25545529c6a4d72e)))) && (jexc == 0)) )); then
+    if (( (jt(jm_isType_1__hS__xString(AbIOSystem__s_getInstance_0(), jr_str(jr_lit(jls_25545529c6a4d72e)))) && (jexc == 0)) )); then
         (( l_separatorChar = jgetf_SEPARATOR(AbPathData__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -795,7 +795,7 @@ FileUtil__s_getNewDirectory_1__pO() {
 functions -M FileUtil__s_getNewDirectory_1__pO 1 1
 FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_fromDirectoryAbPath=${2/#$jMIN/$jMINX} p_toDirectoryAbPath=${3/#$jMIN/$jMINX} p_overwriteNewer=${4/#$jMIN/$jMINX} p_overwriteAll=${5/#$jMIN/$jMINX} p_current=${6/#$jMIN/$jMINX} p_total=${7/#$jMIN/$jMINX}
-    local -i l_fromDirectoryAbPath=0 l_toDirectoryAbPath=0 l_overwriteNewer=0 l_overwriteAll=0 l_current=0 l_total=0 l_file=0 l_fileList=0 l_size=0 l_stringBuffer=0 l_portion=0 l_start=0 l_end=0 l_nextFile=0 l_index=0 jfirst_N81026=0 l_path=0 l_beginIndex=0 l_newPath=0 l_toFile=0
+    local -i l_fromDirectoryAbPath=0 l_toDirectoryAbPath=0 l_overwriteNewer=0 l_overwriteAll=0 l_current=0 l_total=0 l_file=0 l_fileList=0 l_size=0 l_stringBuffer=0 l_portion=0 l_start=0 l_end=0 l_nextFile=0 l_index=0 jfirst_N82377=0 l_path=0 l_beginIndex=0 l_newPath=0 l_toFile=0
     (( l_fromDirectoryAbPath = p_fromDirectoryAbPath ))
     (( l_toDirectoryAbPath = p_toDirectoryAbPath ))
     (( l_overwriteNewer = p_overwriteNewer ))
@@ -826,19 +826,19 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a9f61a96f67a382e))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_a9f61a96f67a382e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_file)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3db6dcc6f7c9a322))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3db6dcc6f7c9a322))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_size) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_size) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -851,24 +851,24 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_
     if (( jt(jb((l_end > l_size))) )); then
         (( l_end = l_size ))
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f3c515471c7ce97c))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_f3c515471c7ce97c))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_start) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_start) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5027a2d515f1faae))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5027a2d515f1faae))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_end) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_end) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_76b78b5acbbe08d2))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_76b78b5acbbe08d2))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -877,16 +877,16 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_
     fi
     (( l_nextFile = 0 ))
     (( l_index = l_start ))
-    (( jfirst_N81026 = 1 ))
+    (( jfirst_N82377 = 1 ))
     while true; do
-        if (( (!jfirst_N81026) )); then
+        if (( (!jfirst_N82377) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N81026 = 0 ))
+        (( jfirst_N82377 = 0 ))
         if (( (!jt(jb((l_index < l_end)))) )); then
             break
         fi
-        (( l_nextFile = jm_get_1__hI(l_fileList, l_index) ))
+        (( l_nextFile = jm_get_1__hI__xint(l_fileList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -933,32 +933,32 @@ FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_
 functions -M FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int 7 7
 FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_fromFile=${2/#$jMIN/$jMINX} p_to=${3/#$jMIN/$jMINX}
-    local -i l_fromFile=0 l_to=0 l_stringBuffer=0 l_newDirectory=0 l_newDirectoryAbPath=0 l_fileArray=0 l_size=0 l_file=0 l_index=0 jfirst_N82944=0 l_e=0
+    local -i l_fromFile=0 l_to=0 l_stringBuffer=0 l_newDirectory=0 l_newDirectoryAbPath=0 l_fileArray=0 l_size=0 l_file=0 l_index=0 jfirst_N84623=0 l_e=0
     (( l_fromFile = p_fromFile ))
     (( l_to = p_to ))
     while true; do
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_712eff677dad753e))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_712eff677dad753e))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromFile)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_fromFile)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_to)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_to)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_7204a4a0a245d2a4))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_7204a4a0a245d2a4))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -981,7 +981,7 @@ FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( l_fileArray = FileWrapperUtil__s_wrapFiles_1__hU(jm_listFiles_0(l_fromFile)) ))
+        (( l_fileArray = FileWrapperUtil__s_wrapFiles_1__hA__xObjectA(jm_listFiles_0(l_fromFile)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -989,36 +989,36 @@ FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1766c96dc503daf4))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1766c96dc503daf4))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendint_1__hI(l_stringBuffer, l_size) ))
+            (( jm_appendint_1__hI__xint(l_stringBuffer, l_size) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f270905d5b35a9e6))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_f270905d5b35a9e6))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromFile)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_fromFile)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_to)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_to)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_7204a4a0a245d2a4))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_7204a4a0a245d2a4))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1027,12 +1027,12 @@ FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
         fi
         (( l_file = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N82944 = 1 ))
+        (( jfirst_N84623 = 1 ))
         while true; do
-            if (( (!jfirst_N82944) )); then
+            if (( (!jfirst_N84623) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N82944 = 0 ))
+            (( jfirst_N84623 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -1041,14 +1041,14 @@ FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
                 break
             fi
             if (( (jt(jm_isFile_0(l_file)) && (jexc == 0)) )); then
-                (( jm_copyFile_2__hOU__xAbFile_0(this, l_file, AbFile__s_createAbFilePathAndName_2__hSS(jm_toString_0(l_newDirectoryAbPath), jm_getName_0(l_file))) ))
+                (( jm_copyFile_2__hOO__xAbFile_AbFile(this, l_file, AbFile__s_createAbFilePathAndName_2__hSS__xString_String(jm_toString_0(l_newDirectoryAbPath), jm_getName_0(l_file))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             elif (( (jt(jm_isDirectory_0(l_file)) && (jexc == 0)) )); then
-                (( jm_copyDirectory_2__hOU__xAbFile_0(this, l_file, AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_newDirectoryAbPath)) ))
+                (( jm_copyDirectory_2__hOO__xAbFile_AbFile(this, l_file, AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_newDirectoryAbPath)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -1069,28 +1069,28 @@ FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b8c7308b390ea402))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_b8c7308b390ea402))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fromFile)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_fromFile)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_to)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_to)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU__xString_0_String_0(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_7204a4a0a245d2a4)), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit(jls_7204a4a0a245d2a4)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1110,33 +1110,33 @@ FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile() {
 functions -M FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile 3 3
 FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_fromAbPath=${2/#$jMIN/$jMINX} p_to=${3/#$jMIN/$jMINX}
-    local -i l_fromAbPath=0 l_to=0 l_COPY=0 l_stringBuffer=0 l_fromLocationFile=0 l_toLocationFile=0 l_file=0 l_fileArray=0 l_index=0 jfirst_N84834=0 l_aFile=0 l_e=0
+    local -i l_fromAbPath=0 l_to=0 l_COPY=0 l_stringBuffer=0 l_fromLocationFile=0 l_toLocationFile=0 l_file=0 l_fileArray=0 l_index=0 jfirst_N86871=0 l_aFile=0 l_e=0
     (( l_fromAbPath = p_fromAbPath ))
     (( l_to = p_to ))
     (( l_COPY = jr_str(jr_lit(jls_7f8615ad1d00bf74)) ))
     while true; do
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a17c1cc7f1ab554d))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_a17c1cc7f1ab554d))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fromAbPath)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_fromAbPath)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_to)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_to)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY) ))
+            (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -1173,36 +1173,36 @@ FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
                     (( l_stringBuffer = StringMaker__new_0() ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_94ca99bf997ff1a1))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_94ca99bf997ff1a1))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_fromLocationFile)) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(l_fromLocationFile)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_28143d9655da1b13))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_28143d9655da1b13))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromLocationFile)) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_fromLocationFile)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toLocationFile)) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_toLocationFile)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY) ))
+                    (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -1216,32 +1216,32 @@ FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
                     (( l_stringBuffer = StringMaker__new_0() ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4cfb177eb73b5e7e))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_4cfb177eb73b5e7e))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_28143d9655da1b13))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_28143d9655da1b13))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromLocationFile)) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_fromLocationFile)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toLocationFile)) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_toLocationFile)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY) ))
+                    (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -1253,25 +1253,25 @@ FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
             break
         elif (( (jt(jb((jt(jm_isDirectory_0(l_fromLocationFile)) && jt(jm_isDirectory_0(l_toLocationFile))))) && (jexc == 0)) )); then
             if (( (jt(jb((jm_charAt_1__hI(jm_toFileSystemString_0(l_fromAbPath), ji((jm_length_0(jm_toFileSystemString_0(l_fromAbPath)) - 1))) == File__sget_separatorChar()))) && (jexc == 0)) )); then
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
-                    (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_ec0e88a9db4f6a95)), FileUtil__s_getInstance_0(), l_COPY) ))
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+                    (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_ec0e88a9db4f6a95)), FileUtil__s_getInstance_0(), l_COPY) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 elif (( (jexc != 0) )); then
                     break
                 fi
-                (( l_fileArray = FileWrapperUtil__s_wrapFiles_1__hU(jm_listFiles_0(l_fromLocationFile)) ))
+                (( l_fileArray = FileWrapperUtil__s_wrapFiles_1__hA__xObjectA(jm_listFiles_0(l_fromLocationFile)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 (( l_index = 0 ))
-                (( jfirst_N84834 = 1 ))
+                (( jfirst_N86871 = 1 ))
                 while true; do
-                    if (( (!jfirst_N84834) )); then
+                    if (( (!jfirst_N86871) )); then
                         (( l_index = ji((l_index + 1)) ))
                     fi
-                    (( jfirst_N84834 = 0 ))
+                    (( jfirst_N86871 = 0 ))
                     if (( ((!jt(jb((l_index < jr_alen(l_fileArray))))) || (jexc != 0)) )); then
                         break
                     fi
@@ -1307,8 +1307,8 @@ FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
-                    (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_2d0707e6a6845327)), FileUtil__s_getInstance_0(), l_COPY) ))
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+                    (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_2d0707e6a6845327)), FileUtil__s_getInstance_0(), l_COPY) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -1318,8 +1318,8 @@ FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
             elif (( (jexc != 0) )); then
                 break
             else
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
-                    (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_e77e0c348e88053c)), FileUtil__s_getInstance_0(), l_COPY) ))
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+                    (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_e77e0c348e88053c)), FileUtil__s_getInstance_0(), l_COPY) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -1330,8 +1330,8 @@ FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
-                    (( jm_putF_3__hSOS__xString_0_String(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_3e7a8ab991995c6d)), FileUtil__s_getInstance_0(), l_COPY) ))
+                if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+                    (( jm_putF_3__hSOS__xString_Any_String(FileUtil__uget_logUtil(this), jr_str(jr_lit(jls_3e7a8ab991995c6d)), FileUtil__s_getInstance_0(), l_COPY) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -1348,28 +1348,28 @@ FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) && (jexc == 0)) )); then
             (( l_stringBuffer = StringMaker__new_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4d2c8fb25e7bc701))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_4d2c8fb25e7bc701))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fromAbPath)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_fromAbPath)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_to)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_to)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU__xString_0_String_0(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY, l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY, l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -1389,7 +1389,7 @@ FileUtil__m_copy_2__pOO__xAbPath_AbPath() {
 functions -M FileUtil__m_copy_2__pOO__xAbPath_AbPath 3 3
 FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX} p_skipFiles=${3/#$jMIN/$jMINX}
-    local -i l_file=0 l_skipFiles=0 l_size=0 l_skipFile=0 l_index=0 jfirst_N86683=0
+    local -i l_file=0 l_skipFiles=0 l_size=0 l_skipFile=0 l_index=0 jfirst_N89068=0
     (( l_file = p_file ))
     (( l_skipFiles = p_skipFiles ))
     (( l_size = jr_alen(l_skipFiles) ))
@@ -1398,12 +1398,12 @@ FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA() {
     fi
     (( l_skipFile = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N86683 = 1 ))
+    (( jfirst_N89068 = 1 ))
     while true; do
-        if (( (!jfirst_N86683) )); then
+        if (( (!jfirst_N89068) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N86683 = 0 ))
+        (( jfirst_N89068 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -1426,12 +1426,12 @@ FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA() {
 functions -M FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA 3 3
 FileUtil__m_write_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX} p_string=${3/#$jMIN/$jMINX}
-    local -i l_filePath=0 l_string=0 l_dataOutputStream=0 l_fileInputStreamFactory=0 l_fileOutputStream=0 jsave_N87095=0
+    local -i l_filePath=0 l_string=0 l_dataOutputStream=0 l_fileInputStreamFactory=0 l_fileOutputStream=0 jsave_N89530=0
     (( l_filePath = p_filePath ))
     (( l_string = p_string ))
     (( l_dataOutputStream = 0 ))
     while true; do
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), FileUtil__uget_WRITE_LABEL(this)), l_filePath), FileUtil__uget_DATA_LABEL(this)), l_string)), this, FileUtil__uget_WRITE_METHOD(this)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), FileUtil__uget_WRITE_LABEL(this)), l_filePath), FileUtil__uget_DATA_LABEL(this)), l_string)), this, FileUtil__uget_WRITE_METHOD(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1439,7 +1439,7 @@ FileUtil__m_write_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_filePath) ))
+        (( l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS__xString_String(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_filePath) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1447,7 +1447,7 @@ FileUtil__m_write_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_write_3__hUII__x0_int_int(l_dataOutputStream, jm_getBytes_0(l_string), 0, jm_length_0(l_string)) ))
+        (( jm_write_3__hAII__xbyteA_int_int(l_dataOutputStream, jm_getBytes_0(l_string), 0, jm_length_0(l_string)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -1457,14 +1457,14 @@ FileUtil__m_write_2__pSS() {
         fi
         break
     done
-    (( jsave_N87095 = jexc ))
+    (( jsave_N89530 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+    (( jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N87095 ))
+        (( jexc = jsave_N89530 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

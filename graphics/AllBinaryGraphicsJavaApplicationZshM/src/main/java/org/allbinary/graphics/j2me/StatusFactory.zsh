@@ -98,11 +98,11 @@ StatusFactory__m_setStatus_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_status=${2/#$jMIN/$jMINX}
     local -i l_status=0
     (( l_status = p_status ))
-    (( jm_setStatusNoLog_1__hS(this, l_status) ))
+    (( jm_setStatusNoLog_1__hS__xString(this, l_status) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(StatusFactory__uget_logUtil(this), jr_concat(StatusFactory__uget_STATUS_LABEL(this), l_status), this, StatusFactory__uget_SETSTATUS(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(StatusFactory__uget_logUtil(this), jr_concat(StatusFactory__uget_STATUS_LABEL(this), l_status), this, StatusFactory__uget_SETSTATUS(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

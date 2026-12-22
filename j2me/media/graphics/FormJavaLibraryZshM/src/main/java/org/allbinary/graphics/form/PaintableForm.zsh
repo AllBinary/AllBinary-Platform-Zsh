@@ -69,7 +69,7 @@ PaintableForm__init_4() {
         (( 0 )); return
     fi
     (( PaintableForm__initFields(this) ))
-    (( jm_setSelectedIndex_1__hI(this, 0) ))
+    (( jm_setSelectedIndex_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

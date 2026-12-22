@@ -89,7 +89,7 @@ MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_Com
     local -i l_list=0 l_commandAction=0
     (( l_list = p_list ))
     (( l_commandAction = p_commandAction ))
-    (( jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction)) ))
+    (( jm_add_1__hO__xAny(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

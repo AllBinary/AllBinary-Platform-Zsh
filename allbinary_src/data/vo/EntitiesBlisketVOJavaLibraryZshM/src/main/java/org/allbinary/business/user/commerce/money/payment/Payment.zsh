@@ -60,7 +60,7 @@ Payment__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Payment__uset_number(this, jm_decrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Payment__uget_encryption(this)))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER()))) ))
+    (( Payment__uset_number(this, jm_decrypt_1__hS__xString(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Integer__s_parseInt_1(Payment__uget_encryption(this))))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -242,7 +242,7 @@ Payment__m_isValid_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_aFalse = 0 ))
+    (( l_aFalse = Boolean__sget_FALSE() ))
     if (( (jt(jb((jt(jb((Payment__uget_name(this) == 0))) || jt(jb((jm_compareTo_1__hS(Payment__uget_name(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))))) && (jexc == 0)) )); then
         (( l_aFalse )); return
     elif (( (jexc != 0) )); then
@@ -268,7 +268,7 @@ Payment__m_isValid_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M Payment__m_isValid_0 1 1

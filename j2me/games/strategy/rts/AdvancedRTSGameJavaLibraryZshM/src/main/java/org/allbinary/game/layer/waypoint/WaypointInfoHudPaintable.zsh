@@ -83,15 +83,15 @@ WaypointInfoHudPaintable__m_updateSelectionInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = WaypointInfoHudPaintable__uget_rtsLayerP(this) ))
-    (( jm_setName_1__hS(this, jm_getName_0(l_rtsLayer)) ))
+    (( jm_setName_1__hS__xString(this, jm_getName_0(l_rtsLayer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAnimationInterface_1__hU(this, jm_getVerticleBuildAnimationInterface_0(l_rtsLayer)) ))
+    (( jm_setAnimationInterface_1__hO__xAnimation(this, jm_getVerticleBuildAnimationInterface_0(l_rtsLayer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_1__hS(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), jm_getName_0(jm_getParentLayer_0(l_rtsLayer))) ))
+    (( jm_update_1__hS__xString(WaypointInfoHudPaintable__uget_keyvalueDrawString(this), jm_getName_0(jm_getParentLayer_0(l_rtsLayer))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

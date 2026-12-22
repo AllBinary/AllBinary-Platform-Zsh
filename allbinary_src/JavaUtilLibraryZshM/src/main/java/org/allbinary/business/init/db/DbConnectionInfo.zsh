@@ -75,27 +75,27 @@ DbConnectionInfo__m_updateUrl_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getHost_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getHost_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getUserNameKey_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getUserNameKey_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getUserName_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getUserName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getPasswordKey_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getPasswordKey_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getPassword_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getPassword_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -143,31 +143,31 @@ DbConnectionInfo__m_updateHost_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getSchema_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getSchema_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, DbConnectionInfo__uget_SCHEMA_SEP(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, DbConnectionInfo__uget_SCHEMA_SEP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getServer_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getServer_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jb((jt(jb((jm_getPort_0(this) != 0))) && jt(jb((jm_length_0(jm_getPort_0(this)) > 1)))))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jgetf_COLON(CommonSeps__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COLON(CommonSeps__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getPort_0(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getPort_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

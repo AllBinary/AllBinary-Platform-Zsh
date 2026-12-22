@@ -84,12 +84,12 @@ TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoIn
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_commonStrings = CommonStrings__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(TransformInfoObjectConfigGeneratorFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b33944386108f71c)), l_type), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(TransformInfoObjectConfigGeneratorFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b33944386108f71c)), l_type), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

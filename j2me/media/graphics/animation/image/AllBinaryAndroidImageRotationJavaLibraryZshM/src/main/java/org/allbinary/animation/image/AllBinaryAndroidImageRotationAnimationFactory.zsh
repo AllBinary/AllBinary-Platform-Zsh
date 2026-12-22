@@ -66,7 +66,7 @@ AllBinaryAndroidImageRotationAnimationFactory__s_createFactoryU_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_2__hII(l_androidImageRotationAnimationFactory, ji((0 - (jishr(jm_getWidth_0(l_image), 2)))), ji((0 - (jishr(jm_getHeight_0(l_image), 2))))) ))
+    (( jm_init_2__hII__xint_int(l_androidImageRotationAnimationFactory, ji((0 - (jishr(jm_getWidth_0(l_image), 2)))), ji((0 - (jishr(jm_getHeight_0(l_image), 2))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -86,7 +86,7 @@ AllBinaryAndroidImageRotationAnimationFactory__s_createFactoryDXYU_4__pOIIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_2__hII(l_androidImageRotationAnimationFactory, l_dx, l_dy) ))
+    (( jm_init_2__hII__xint_int(l_androidImageRotationAnimationFactory, l_dx, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -110,7 +110,7 @@ AllBinaryAndroidImageRotationAnimationFactory__s_createFactoryADXY_8__pOIIIIIOZ(
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_2__hII(l_androidImageRotationAnimationFactory, l_dx, l_dy) ))
+    (( jm_init_2__hII__xint_int(l_androidImageRotationAnimationFactory, l_dx, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -180,8 +180,8 @@ AllBinaryAndroidImageRotationAnimationFactory__m_getCanvasImage_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jt(AllBinaryAndroidImageRotationAnimationFactory__uget_resizeCanvasForRotation(this)) && jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))))))) && (jexc == 0)) )); then
-        (( jm_createImageScale_3__hUDZ__x0_float_boolean(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this), jd(1.44), 0) )); return
+    if (( (jt(jb((jt(AllBinaryAndroidImageRotationAnimationFactory__uget_resizeCanvasForRotation(this)) && jt(jnot(jm_isDefault_1__hO__xFeature(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))))))) && (jexc == 0)) )); then
+        (( jm_createImageScale_3__hODZ__xImage_float_boolean(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this), jd(1.440000057220459), 0) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
@@ -207,15 +207,15 @@ AllBinaryAndroidImageRotationAnimationFactory__m_getInstance_1__pI() {
         (( 0 )); return
     fi
     if (( (jt(jb((jt(jb((jgetf_dx(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0))) || jt(jb((jgetf_dy(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) != 0)))))) && (jexc == 0)) )); then
-        (( jm_processAdjust_1__hO(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), this) ))
+        (( jm_processAdjust_1__hO__xBaseImageAnimationFactory(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( AllBinaryAdjustedAndroidImageRotationAnimation__new_7(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(AllBinaryAndroidImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(AllBinaryAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this))) )); return
+        (( AllBinaryAdjustedAndroidImageRotationAnimation__new_7(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI__xshort(AllBinaryAndroidImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(AllBinaryAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this))) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( AllBinaryFlickerAndroidImageRotationAnimation__new_5(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(AllBinaryAndroidImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(AllBinaryAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this))) )); return
+        (( AllBinaryFlickerAndroidImageRotationAnimation__new_5(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI__xshort(AllBinaryAndroidImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(AllBinaryAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this))) )); return
     fi
     (( 0 )); return
 }

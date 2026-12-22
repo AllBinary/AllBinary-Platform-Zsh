@@ -32,7 +32,7 @@ FontFamilyView__initFields() {
 functions -M FontFamilyView__initFields 1 1
 FontFamilyView__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( CssPropertyView__init_1(this, CssProperty__new_1(jgetf_VALUE(FontFamilyData__s_getInstance_0()))) ))
+    (( CssPropertyView__init_c_1(this, CssProperty__new_1(jgetf_VALUE(FontFamilyData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -55,7 +55,7 @@ FontFamilyView__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
     local -i l_node=0
     (( l_node = p_node ))
-    (( CssPropertyView__init_1(this, CssProperty__new_1(l_node)) ))
+    (( CssPropertyView__init_c_1(this, CssProperty__new_b_1(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

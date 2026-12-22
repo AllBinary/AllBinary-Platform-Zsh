@@ -80,7 +80,7 @@ CheatGameInputProcessor__new_1() {
 functions -M CheatGameInputProcessor__new_1 1 1
 CheatGameInputProcessor__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_gameLayerManager=0 l_list=0 l_size=0 l_index=0 jfirst_N83214=0 l_anyType=0 l_key=0 l_e=0
+    local -i l_gameLayerManager=0 l_list=0 l_size=0 l_index=0 jfirst_N83259=0 l_anyType=0 l_key=0 l_e=0
     while true; do
         (( l_gameLayerManager = jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(this)) ))
         if (( (jexc != 0) )); then
@@ -95,12 +95,12 @@ CheatGameInputProcessor__m_update_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N83214 = 1 ))
+        (( jfirst_N83259 = 1 ))
         while true; do
-            if (( (!jfirst_N83214) )); then
+            if (( (!jfirst_N83259) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N83214 = 0 ))
+            (( jfirst_N83259 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -162,7 +162,7 @@ CheatGameInputProcessor__m_update_0() {
             elif (( (jexc != 0) )); then
                 break
             elif (( (jt(jb((l_key == jm_getId_0(jgetf_KEY_NUM1(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) && (jexc == 0)) )); then
-                (( jm_special1_2__hOU__xAllBinaryGameLayerManager_0(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE()) ))
+                (( jm_special1_2__hOO__xAllBinaryLayerManager_GameKeyEvent(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -170,7 +170,7 @@ CheatGameInputProcessor__m_update_0() {
             elif (( (jexc != 0) )); then
                 break
             elif (( (jt(jb((l_key == jm_getId_0(jgetf_KEY_NUM3(CheatGameInputProcessor__uget_gameKeyFactory(this)))))) && (jexc == 0)) )); then
-                (( jm_special2_2__hOU__xAllBinaryGameLayerManager_0(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE()) ))
+                (( jm_special2_2__hOO__xAllBinaryLayerManager_GameKeyEvent(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -191,7 +191,7 @@ CheatGameInputProcessor__m_update_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(CheatGameInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(CheatGameInputProcessor__uget_commonStrings(this)), this, jgetf_UPDATE(CheatGameInputProcessor__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(CheatGameInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(CheatGameInputProcessor__uget_commonStrings(this)), this, jgetf_UPDATE(CheatGameInputProcessor__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

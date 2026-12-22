@@ -80,18 +80,18 @@ GameStatisticsFactory__m_add_1__pS() {
     local -i l_string=0
     (( l_string = p_string ))
     if (( (jt(jb((jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)) > 12000))) && (jexc == 0)) )); then
-        (( jm_delete_2__hII(GameStatisticsFactory__uget_stringBuffer(this), 0, jm_length_0(GameStatisticsFactory__uget_stringBuffer(this))) ))
+        (( jm_delete_2__hII__xint_int(GameStatisticsFactory__uget_stringBuffer(this), 0, jm_length_0(GameStatisticsFactory__uget_stringBuffer(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), jr_str(jr_lit(jls_6a41468944e46e4a))) ))
+        (( jm_append_1__hS__xString(GameStatisticsFactory__uget_stringBuffer(this), jr_str(jr_lit(jls_6a41468944e46e4a))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), l_string) ))
+    (( jm_append_1__hS__xString(GameStatisticsFactory__uget_stringBuffer(this), l_string) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -100,7 +100,7 @@ GameStatisticsFactory__m_add_1__pS() {
 functions -M GameStatisticsFactory__m_add_1__pS 2 2
 GameStatisticsFactory__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseGameStatistics__m_toString_0(this)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this)))) )); return
+    (( jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), BaseGameStatistics__m_toString_0(this)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this)))) )); return
     (( 0 )); return
 }
 functions -M GameStatisticsFactory__m_toString_0 1 1

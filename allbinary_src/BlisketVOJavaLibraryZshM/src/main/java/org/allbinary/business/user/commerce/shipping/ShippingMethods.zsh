@@ -80,7 +80,7 @@ ShippingMethods__m_get_0() {
 functions -M ShippingMethods__m_get_0 1 1
 ShippingMethods__m_getShippingInterface_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
-    local -i l_name=0 l_shipping=0 l_size=0 l_index=0 jfirst_N70486=0 l_error=0
+    local -i l_name=0 l_shipping=0 l_size=0 l_index=0 jfirst_N70534=0 l_error=0
     (( l_name = p_name ))
     (( l_shipping = 0 ))
     (( l_size = jm_size_0(ShippingMethods__uget_shippingVector(this)) ))
@@ -88,16 +88,16 @@ ShippingMethods__m_getShippingInterface_1__pS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70486 = 1 ))
+    (( jfirst_N70534 = 1 ))
     while true; do
-        if (( (!jfirst_N70486) )); then
+        if (( (!jfirst_N70534) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70486 = 0 ))
+        (( jfirst_N70534 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_shipping = jm_get_1__hI(ShippingMethods__uget_shippingVector(this), l_index) ))
+        (( l_shipping = jm_get_1__hI__xint(ShippingMethods__uget_shippingVector(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -111,8 +111,8 @@ ShippingMethods__m_getShippingInterface_1__pS() {
         (( 0 )); return
     fi
     (( l_error = jr_concat(jr_str(jr_lit(jls_da558afb5a53924d)), l_name) ))
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SHIPPINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(ShippingMethods__uget_logUtil(this), jgetf_EXCEPTION(ShippingMethods__uget_commonStrings(this)), this, jr_str(jr_lit(jls_704f0042342c9707))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SHIPPINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(ShippingMethods__uget_logUtil(this), jgetf_EXCEPTION(ShippingMethods__uget_commonStrings(this)), this, jr_str(jr_lit(jls_704f0042342c9707))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

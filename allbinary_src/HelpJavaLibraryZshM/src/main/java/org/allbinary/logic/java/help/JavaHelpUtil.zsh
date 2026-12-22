@@ -94,7 +94,7 @@ JavaHelpUtil__new_0() {
 functions -M JavaHelpUtil__new_0 0 0
 JavaHelpUtil__m_getHelpSet_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX}
-    local -i l_filePath=0 l_helpSetURI=0 l_helpSetURL=0 jret_N69130=0 l_e=0
+    local -i l_filePath=0 l_helpSetURI=0 l_helpSetURL=0 jret_N69173=0 l_e=0
     (( l_filePath = p_filePath ))
     while true; do
         (( l_helpSetURI = jm_toURI_0(File__new_1(l_filePath)) ))
@@ -105,17 +105,17 @@ JavaHelpUtil__m_getHelpSet_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N69130 = jm_getHelpSet_1__hO__xURL(this, l_helpSetURL) ))
+        (( jret_N69173 = jm_getHelpSet_1__hO__xURL(this, l_helpSetURL) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N69130 )); return
+        (( jret_N69173 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_88086a3f729e44aa)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_88086a3f729e44aa)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -129,20 +129,20 @@ JavaHelpUtil__m_getHelpSet_1__pS() {
 functions -M JavaHelpUtil__m_getHelpSet_1__pS 2 2
 JavaHelpUtil__m_getHelpSet_1__pO__xURL() {
     local -i this=${1/#$jMIN/$jMINX} p_url=${2/#$jMIN/$jMINX}
-    local -i l_url=0 jret_N69320=0 l_e=0
+    local -i l_url=0 jret_N69391=0 l_e=0
     (( l_url = p_url ))
     while true; do
-        (( jret_N69320 = HelpSet__new_2(0, l_url) ))
+        (( jret_N69391 = HelpSet__new_2(0, l_url) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N69320 )); return
+        (( jret_N69391 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_88086a3f729e44aa)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_88086a3f729e44aa)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -163,19 +163,19 @@ JavaHelpUtil__m_show_1__pO__xHelpSet() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setLocation_1__hO(l_helpBroker, JavaHelpUtil__uget_point(this)) ))
+        (( jm_setLocation_1__hO__xPoint(l_helpBroker, JavaHelpUtil__uget_point(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setSize_1__hO(l_helpBroker, JavaHelpUtil__uget_dimension(this)) ))
+        (( jm_setSize_1__hO__xDimension(l_helpBroker, JavaHelpUtil__uget_dimension(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_actionPerformed_1__hO(DisplayHelpFromSource__new_1(l_helpBroker), JavaHelpUtil__uget_contextSensitiveHelpActionEvent(this)) ))
+        (( jm_actionPerformed_1__hO__xActionEvent(DisplayHelpFromSource__new_1(l_helpBroker), JavaHelpUtil__uget_contextSensitiveHelpActionEvent(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(JavaHelpUtil__uget_logUtil(this), jr_str(jr_lit(jls_abbd07f2c2ce4954)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_86750bba1587e1b3))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(JavaHelpUtil__uget_logUtil(this), jr_str(jr_lit(jls_abbd07f2c2ce4954)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_86750bba1587e1b3))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -184,7 +184,7 @@ JavaHelpUtil__m_show_1__pO__xHelpSet() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_86750bba1587e1b3)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_str(jr_lit(jls_86750bba1587e1b3)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -205,7 +205,7 @@ JavaHelpUtil__s_main_1__pA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_show_1__hO(l_javaHelpUtil, jm_getHelpSet_1__hS(l_javaHelpUtil, jr_str(jr_lit(jls_89b10a3d9c212f69)))) ))
+        (( jm_show_1__hO__xHelpSet(l_javaHelpUtil, jm_getHelpSet_1__hS__xString(l_javaHelpUtil, jr_str(jr_lit(jls_89b10a3d9c212f69)))) ))
         if (( (jexc != 0) )); then
             break
         fi

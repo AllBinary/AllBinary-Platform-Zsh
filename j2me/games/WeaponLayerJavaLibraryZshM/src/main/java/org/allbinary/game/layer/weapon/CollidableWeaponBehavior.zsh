@@ -68,11 +68,11 @@ CollidableWeaponBehavior__init_1() {
         (( 0 )); return
     fi
     (( CollidableWeaponBehavior__initFields(this) ))
-    (( jm_setCollided_1__hZ(this, 0) ))
+    (( jm_setCollided_1__hZ__xboolean(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCollidable_1__hZ(this, 1) ))
+    (( jm_setCollidable_1__hZ__xboolean(this, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -99,7 +99,7 @@ CollidableWeaponBehavior__m_init_1__pO__xAllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_sourceLayerInterface=${2/#$jMIN/$jMINX}
     local -i l_sourceLayerInterface=0
     (( l_sourceLayerInterface = p_sourceLayerInterface ))
-    (( jm_setCollided_1__hZ(this, 0) ))
+    (( jm_setCollided_1__hZ__xboolean(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -149,7 +149,7 @@ CollidableWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLay
     if (( (jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)) && (jexc == 0)) )); then
         (( l_layerInterface = l_collidableInterfaceCompositeInterface ))
         if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) != jr_aget(jm_getGroupInterface_0(l_layerInterface), 0)))) && (jexc == 0)) )); then
-            if (( (jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)) && (jexc == 0)) )); then
+            if (( (jt(jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(CollidableWeaponBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_layerInterface)) && (jexc == 0)) )); then
                 (( 1 )); return
             elif (( (jexc != 0) )); then
                 (( 0 )); return

@@ -92,7 +92,7 @@ RegistrationConfiguration__m_write_0() {
 functions -M RegistrationConfiguration__m_write_0 1 1
 RegistrationConfiguration__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_3b63dd50e795ef73))), jm_getRegistrationCode_0(this))) )); return
+    (( jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_3b63dd50e795ef73))), jm_getRegistrationCode_0(this))) )); return
     (( 0 )); return
 }
 functions -M RegistrationConfiguration__m_toString_0 1 1

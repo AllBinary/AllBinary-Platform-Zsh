@@ -41,7 +41,7 @@ BasicColorArrayIndexer__init_1() {
     fi
     (( BasicColorArrayIndexer__initFields(this) ))
     (( BasicColorArrayIndexer__uset_basicColorArray(this, l_basicColorArray) ))
-    (( BasicColorArrayIndexer__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(BasicColorArrayIndexer__uget_basicColorArray(this)))) ))
+    (( BasicColorArrayIndexer__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(jr_alen(BasicColorArrayIndexer__uget_basicColorArray(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

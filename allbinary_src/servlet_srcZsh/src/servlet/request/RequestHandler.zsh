@@ -85,12 +85,12 @@ RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_workflowInterface = RequestWorkFlowFactory__s_getInstance_4__hOOUU__xServletRequest_ServletResponse_0_0(l_request, l_response, jm_getServletConfig_0(this), jm_getServletContext_0(this)) ))
+        (( l_workflowInterface = RequestWorkFlowFactory__s_getInstance_4__hOOOO__xServletRequest_ServletResponse_ServletConfig_ServletContext(l_request, l_response, jm_getServletConfig_0(this), jm_getServletContext_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_workflowInterface != 0))) )); then
-            (( jm_print_1__hU(l_out, jm_process_0(l_workflowInterface)) ))
+            (( jm_print_1(l_out, jr_strOf(jm_process_0(l_workflowInterface))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -108,8 +108,8 @@ RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(RequestHandler__uget_logUtil(this), jr_str(jr_lit(jls_531fa6280e9ae682)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(RequestHandler__uget_logUtil(this), jr_str(jr_lit(jls_531fa6280e9ae682)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -123,8 +123,8 @@ RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(RequestHandler__uget_logUtil(this), jr_str(jr_lit(jls_2ad86cf2e0c72883)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(RequestHandler__uget_logUtil(this), jr_str(jr_lit(jls_2ad86cf2e0c72883)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

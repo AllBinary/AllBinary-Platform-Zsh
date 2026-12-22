@@ -98,7 +98,7 @@ HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable() {
         if (( jt(jb((l_valueCanBeNull == 0))) )); then
             :
         else
-            (( jm_put_2__hOO__xAny_Any(l_hashtable, l_keyCanBeNull, l_valueCanBeNull) ))
+            (( jm_put_2__hOO__xObject_Object(l_hashtable, l_keyCanBeNull, l_valueCanBeNull) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -149,7 +149,7 @@ HashtableUtil__m_getKeysAsList_1__pO__xABHashtable() {
         (( 0 )); return
     fi
     while (( (jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) && (jexc == 0)) )); do
-        (( jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) ))
+        (( jm_add_1__hO__xAny(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) ))
         if (( (jexc != 0) )); then
             break
         fi

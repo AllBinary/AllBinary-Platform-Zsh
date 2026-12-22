@@ -44,7 +44,7 @@ BasicPaintablesCanvas__init_4() {
     fi
     (( BasicPaintablesCanvas__initFields(this) ))
     (( BasicPaintablesCanvas__uset_paintableArray(this, l_paintableArray) ))
-    (( BasicPaintablesCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__x0_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0)) ))
+    (( BasicPaintablesCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hOZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -65,23 +65,23 @@ BasicPaintablesCanvas__new_4() {
 functions -M BasicPaintablesCanvas__new_4 4 4
 BasicPaintablesCanvas__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_index=0 jfirst_N79104=0
+    local -i l_graphics=0 l_index=0 jfirst_N79160=0
     (( l_graphics = p_graphics ))
     (( jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColor_1__hI(l_graphics, BasicPaintablesCanvas__uget_foregroundColor(this)) ))
+    (( jm_setColor_1__hI__xint(l_graphics, BasicPaintablesCanvas__uget_foregroundColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1)) ))
-    (( jfirst_N79104 = 1 ))
+    (( jfirst_N79160 = 1 ))
     while true; do
-        if (( (!jfirst_N79104) )); then
+        if (( (!jfirst_N79160) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N79104 = 0 ))
+        (( jfirst_N79160 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi

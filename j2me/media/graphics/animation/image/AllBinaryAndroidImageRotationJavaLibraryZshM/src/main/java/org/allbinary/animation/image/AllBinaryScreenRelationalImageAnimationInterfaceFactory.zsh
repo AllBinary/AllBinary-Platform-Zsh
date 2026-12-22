@@ -56,7 +56,7 @@ AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage(this, jm_createImage_5__hUUDDZ__x0_0_float_float_boolean(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), jm_getImage_0(this), l_scale, l_scale, 0)) ))
+    (( AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage(this, jm_createImage_5__hOODDZ__xImageCache_Image_float_float_boolean(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), jm_getImage_0(this), l_scale, l_scale, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

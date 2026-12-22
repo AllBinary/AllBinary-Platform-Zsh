@@ -107,11 +107,11 @@ MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_setColor_1__hI(l_graphics, MultipleScrollSelectionHorizontalForm__uget_backgroundColor(this)) ))
+    (( jm_setColor_1__hI__xint(l_graphics, MultipleScrollSelectionHorizontalForm__uget_backgroundColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fillRect_4__hIIII(l_graphics, MultipleScrollSelectionHorizontalForm__uget_x(this), MultipleScrollSelectionHorizontalForm__uget_y(this), jm_getWidth_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)), jm_getHeight_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this))) ))
+    (( jm_fillRect_4__hIIII__xint_int_int_int(l_graphics, MultipleScrollSelectionHorizontalForm__uget_x(this), MultipleScrollSelectionHorizontalForm__uget_y(this), jm_getWidth_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)), jm_getHeight_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -226,7 +226,7 @@ MultipleScrollSelectionHorizontalForm__m_getStartIndex_0() {
 functions -M MultipleScrollSelectionHorizontalForm__m_getStartIndex_0 1 1
 MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_start=0 l_size=0 l_dx=0 l_dy=0 l_item=0 l_index=0 jfirst_N77557=0 l_e=0
+    local -i l_graphics=0 l_start=0 l_size=0 l_dx=0 l_dy=0 l_item=0 l_index=0 jfirst_N77910=0 l_e=0
     (( l_graphics = p_graphics ))
     while true; do
         (( jm_process_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics) ))
@@ -247,22 +247,22 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_drawString_4__hSIII(l_graphics, jm_getTitle_0(this), MultipleScrollSelectionHorizontalForm__uget_x(this), ji((MultipleScrollSelectionHorizontalForm__uget_y(this) - MultipleScrollSelectionHorizontalForm__uget_fontHeight(this))), 0) ))
+        (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jm_getTitle_0(this), MultipleScrollSelectionHorizontalForm__uget_x(this), ji((MultipleScrollSelectionHorizontalForm__uget_y(this) - MultipleScrollSelectionHorizontalForm__uget_fontHeight(this))), 0) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_item = 0 ))
         (( l_index = l_start ))
-        (( jfirst_N77557 = 1 ))
+        (( jfirst_N77910 = 1 ))
         while true; do
-            if (( (!jfirst_N77557) )); then
+            if (( (!jfirst_N77910) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N77557 = 0 ))
+            (( jfirst_N77910 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_item = jr_keep(jm_get_1__hI(this, l_index), l_item) ))
+            (( l_item = jr_keep(jm_get_1__hI__xint(this, l_index), l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -271,7 +271,7 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics() {
                     :
                 else
                     (( MultipleScrollSelectionHorizontalForm__uset_logged(this, 1) ))
-                    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_8366f2ef960a2972))), jm_getMaxX_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)))), this, jgetf_PAINT(MultipleScrollSelectionHorizontalForm__uget_canvasStrings(this))) ))
+                    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_8366f2ef960a2972))), jm_getMaxX_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)))), this, jgetf_PAINT(MultipleScrollSelectionHorizontalForm__uget_canvasStrings(this))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -292,7 +292,7 @@ MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jgetf_EXCEPTION(MultipleScrollSelectionHorizontalForm__uget_commonStrings(this)), this, jgetf_PAINT(MultipleScrollSelectionHorizontalForm__uget_canvasStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jgetf_EXCEPTION(MultipleScrollSelectionHorizontalForm__uget_commonStrings(this)), this, jgetf_PAINT(MultipleScrollSelectionHorizontalForm__uget_canvasStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -75,21 +75,21 @@ AccelerometerSensorFactory__s_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFeature_1__hU(l_features, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_f6371d89620501b8)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jm_isFeature_1__hU(l_features, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))) && (jexc == 0)) )); then
+    elif (( (jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_837c287a8dcf8da7)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jm_isFeature_1__hU(l_features, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))) && (jexc == 0)) )); then
+    elif (( (jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))) && (jexc == 0)) )); then
         (( AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor(NoAccelerometerSensor__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

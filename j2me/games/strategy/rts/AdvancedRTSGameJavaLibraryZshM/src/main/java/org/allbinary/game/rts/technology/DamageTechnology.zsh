@@ -129,7 +129,7 @@ DamageTechnology__m_upgrade_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDamage_1__hI(l_unitTechnologySingletonFactory, ji((jm_getDamage_0(l_unitTechnologySingletonFactory) + (ji((jm_getLevel_0(this) * 100)))))) ))
+    (( jm_setDamage_1__hI__xint(l_unitTechnologySingletonFactory, ji((jm_getDamage_0(l_unitTechnologySingletonFactory) + (ji((jm_getLevel_0(this) * 100)))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

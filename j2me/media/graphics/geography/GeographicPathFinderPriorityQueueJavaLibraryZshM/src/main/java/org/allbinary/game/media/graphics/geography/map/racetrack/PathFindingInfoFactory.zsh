@@ -124,7 +124,7 @@ PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPathFinder_1__hO(l_pathFindingInfo, PathFindingInfoFactory__uget_pathFinder(this)) ))
+    (( jm_setPathFinder_1__hO__xGeographicPathFinderBase(l_pathFindingInfo, PathFindingInfoFactory__uget_pathFinder(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -161,7 +161,7 @@ PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicG
 functions -M PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition 5 5
 PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterface=${2/#$jMIN/$jMINX} p_pathFindingInfo=${3/#$jMIN/$jMINX} p_mapArray=${4/#$jMIN/$jMINX}
-    local -i l_geographicMapInterface=0 l_pathFindingInfo=0 l_mapArray=0 l_geographicMapCellPositionFactory=0 l_allBinaryTiledLayer=0 l_totalColumns=0 l_totalRows=0 l_column=0 jfirst_N71926=0 l_row=0 jfirst_N71934=0
+    local -i l_geographicMapInterface=0 l_pathFindingInfo=0 l_mapArray=0 l_geographicMapCellPositionFactory=0 l_allBinaryTiledLayer=0 l_totalColumns=0 l_totalRows=0 l_column=0 jfirst_N72073=0 l_row=0 jfirst_N72081=0
     (( l_geographicMapInterface = p_geographicMapInterface ))
     (( l_pathFindingInfo = p_pathFindingInfo ))
     (( l_mapArray = p_mapArray ))
@@ -182,26 +182,26 @@ PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_Pat
         (( 0 )); return
     fi
     (( l_column = 0 ))
-    (( jfirst_N71926 = 1 ))
+    (( jfirst_N72073 = 1 ))
     while true; do
-        if (( (!jfirst_N71926) )); then
+        if (( (!jfirst_N72073) )); then
             (( l_column = ji((l_column + 1)) ))
         fi
-        (( jfirst_N71926 = 0 ))
+        (( jfirst_N72073 = 0 ))
         if (( (!jt(jb((l_column < l_totalColumns)))) )); then
             break
         fi
         (( l_row = 0 ))
-        (( jfirst_N71934 = 1 ))
+        (( jfirst_N72081 = 1 ))
         while true; do
-            if (( (!jfirst_N71934) )); then
+            if (( (!jfirst_N72081) )); then
                 (( l_row = ji((l_row + 1)) ))
             fi
-            (( jfirst_N71934 = 0 ))
+            (( jfirst_N72081 = 0 ))
             if (( (!jt(jb((l_row < l_totalRows)))) )); then
                 break
             fi
-            (( jm_buildPathFindingNodesForCellPosition_4__hOOAU__xBasicGeographicMap_PathFindingInfo_intAA_0(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray, jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row)) ))
+            (( jm_buildPathFindingNodesForCellPosition_4__hOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray, jm_getAt_2__hII__xint_int(l_geographicMapCellPositionFactory, l_column, l_row)) ))
             if (( (jexc != 0) )); then
                 break
             fi

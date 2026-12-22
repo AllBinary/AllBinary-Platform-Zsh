@@ -81,7 +81,7 @@ ResourceUtil__m_setLoadingPaths_2__pSS() {
     local -i l_path=0 l_ext=0
     (( l_path = p_path ))
     (( l_ext = p_ext ))
-    (( jm_putF_3__hSOS__xString_0_String(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str(jr_lit(jls_482edfa5d397afc1))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str(jr_lit(jls_482edfa5d397afc1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,12 +97,12 @@ ResourceUtil__m_getResourceAsStream_1__pS() {
         (( 0 )); return
     fi
     if (( jt(jb((l_inputStream == 0))) )); then
-        (( l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 2) ))
+        (( l_inputStream = jm_getResourceAsStreamAtStart_2__hSI__xString_int(this, l_resource, 2) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((l_inputStream == 0))) )); then
-            (( l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 1) ))
+            (( l_inputStream = jm_getResourceAsStreamAtStart_2__hSI__xString_int(this, l_resource, 1) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -134,7 +134,7 @@ ResourceUtil__m_getResourceAsStream_1__pS() {
                     fi
                     if (( jt(jb((l_inputStream == 0))) )); then
                         (( l_RES = jr_str(jr_lit(jls_f78beafff34e52fb)) ))
-                        (( l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), jm_substring_1__hI(l_resource, l_index))) ))
+                        (( l_resourcePath = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, l_RES), jm_substring_1__hI(l_resource, l_index))) ))
                         if (( (jexc != 0) )); then
                             (( 0 )); return
                         fi
@@ -143,11 +143,11 @@ ResourceUtil__m_getResourceAsStream_1__pS() {
                             (( 0 )); return
                         fi
                         if (( jt(jb((l_inputStream == 0))) )); then
-                            (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                            (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                             if (( (jexc != 0) )); then
                                 (( 0 )); return
                             fi
-                            (( l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_885bf69dc0168f36))), l_RES), jm_substring_1__hI(l_resource, l_index))) ))
+                            (( l_resourcePath = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, jr_str(jr_lit(jls_885bf69dc0168f36))), l_RES), jm_substring_1__hI(l_resource, l_index))) ))
                             if (( (jexc != 0) )); then
                                 (( 0 )); return
                             fi
@@ -160,11 +160,11 @@ ResourceUtil__m_getResourceAsStream_1__pS() {
                                 (( 0 )); return
                             fi
                             if (( jt(jb((l_inputStream == 0))) )); then
-                                (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                                (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                                 if (( (jexc != 0) )); then
                                     (( 0 )); return
                                 fi
-                                (( l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, l_index))) ))
+                                (( l_resourcePath = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, l_index))) ))
                                 if (( (jexc != 0) )); then
                                     (( 0 )); return
                                 fi
@@ -173,11 +173,11 @@ ResourceUtil__m_getResourceAsStream_1__pS() {
                                     (( 0 )); return
                                 fi
                                 if (( jt(jb((l_inputStream == 0))) )); then
-                                    (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                                    (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                                     if (( (jexc != 0) )); then
                                         (( 0 )); return
                                     fi
-                                    (( l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, ji((l_index + 1))))) ))
+                                    (( l_resourcePath = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, ji((l_index + 1))))) ))
                                     if (( (jexc != 0) )); then
                                         (( 0 )); return
                                     fi
@@ -187,11 +187,11 @@ ResourceUtil__m_getResourceAsStream_1__pS() {
                                     fi
                                     if (( jt(jb((l_inputStream == 0))) )); then
                                         (( l_RESOURCE_STRING = jr_str(jr_lit(jls_87a0ffe02a8d89f9)) ))
-                                        (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                                        (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                                         if (( (jexc != 0) )); then
                                             (( 0 )); return
                                         fi
-                                        (( l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, l_index))) ))
+                                        (( l_resourcePath = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, l_index))) ))
                                         if (( (jexc != 0) )); then
                                             (( 0 )); return
                                         fi
@@ -200,11 +200,11 @@ ResourceUtil__m_getResourceAsStream_1__pS() {
                                             (( 0 )); return
                                         fi
                                         if (( jt(jb((l_inputStream == 0))) )); then
-                                            (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                                            (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                                             if (( (jexc != 0) )); then
                                                 (( 0 )); return
                                             fi
-                                            (( l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, ji((l_index + 1))))) ))
+                                            (( l_resourcePath = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, ji((l_index + 1))))) ))
                                             if (( (jexc != 0) )); then
                                                 (( 0 )); return
                                             fi
@@ -213,11 +213,11 @@ ResourceUtil__m_getResourceAsStream_1__pS() {
                                                 (( 0 )); return
                                             fi
                                             if (( jt(jb((l_inputStream == 0))) )); then
-                                                (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                                                (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                                                 if (( (jexc != 0) )); then
                                                     (( 0 )); return
                                                 fi
-                                                (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_b667dc9f8bec306d))), l_resource)))) ))
+                                                (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, jr_str(jr_lit(jls_b667dc9f8bec306d))), l_resource)))) ))
                                                 if (( (jexc != 0) )); then
                                                     (( 0 )); return
                                                 fi

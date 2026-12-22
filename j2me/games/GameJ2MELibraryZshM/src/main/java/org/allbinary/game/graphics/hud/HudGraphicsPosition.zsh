@@ -59,7 +59,7 @@ HudGraphicsPosition__init_2() {
         (( 0 )); return
     fi
     (( HudGraphicsPosition__initFields(this) ))
-    (( jm_setAnchor_1__hI(this, l_anchor) ))
+    (( jm_setAnchor_1__hI__xint(this, l_anchor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

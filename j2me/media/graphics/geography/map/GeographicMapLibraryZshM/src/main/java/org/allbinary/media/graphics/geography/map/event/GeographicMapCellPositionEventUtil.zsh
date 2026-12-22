@@ -67,11 +67,11 @@ GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTr
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPositionTracking=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPositionTracking=0
     (( l_geographicMapCellPositionTracking = p_geographicMapCellPositionTracking ))
-    (( jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking)) ))
+    (( jm_setGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireEvent_1__hO(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEventHandler(this), GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this)) ))
+    (( jm_fireEvent_1__hO__xAllBinaryEventObject(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEventHandler(this), GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -82,11 +82,11 @@ GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTr
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPositionTracking=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPositionTracking=0
     (( l_geographicMapCellPositionTracking = p_geographicMapCellPositionTracking ))
-    (( jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking)) ))
+    (( jm_setGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fireRemoveEvent_1__hO(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEventHandler(this), GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this)) ))
+    (( jm_fireRemoveEvent_1__hO__xAllBinaryEventObject(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEventHandler(this), GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

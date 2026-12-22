@@ -88,7 +88,7 @@ LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy)))))) )); return
+    (( jm_sqrt_1__hI__xint(LayerDistanceUtil__uget_mathUtil(this), ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy)))))) )); return
     (( 0 )); return
 }
 functions -M LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer 3 3
@@ -109,7 +109,7 @@ LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ji((ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy))))) + (ji((l_dz * l_dz)))))) )); return
+    (( jm_sqrt_1__hI__xint(LayerDistanceUtil__uget_mathUtil(this), ji((ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy))))) + (ji((l_dz * l_dz)))))) )); return
     (( 0 )); return
 }
 functions -M LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer 3 3
@@ -126,7 +126,7 @@ LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy)))))) )); return
+    (( jm_sqrt_1__hI__xint(LayerDistanceUtil__uget_mathUtil(this), ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy)))))) )); return
     (( 0 )); return
 }
 functions -M LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint 3 3

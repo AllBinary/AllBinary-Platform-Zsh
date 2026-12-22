@@ -82,7 +82,7 @@ BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_allBinaryGameCanvas=0
     (( l_allBinaryGameCanvas = p_allBinaryGameCanvas ))
-    (( jm_setNonBotPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0()) ))
+    (( jm_setNonBotPaintableP_1__hO__xPaintable(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

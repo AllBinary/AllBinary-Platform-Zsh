@@ -68,7 +68,7 @@ CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_Collidabl
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer) ))
+    (( l_collisionType = jm_getCollisionTypeWith_1__hO__xAllBinaryLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,7 +101,7 @@ CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_9c9a6e6e356407b9)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jr_str(jr_lit(jls_9c9a6e6e356407b9)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,11 +132,11 @@ CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_Ve
     fi
     if (( jt(jb((l_impactVelocityX != 0))) )); then
         (( CollidableVehicleBehavior__uset_halfImpactVelocityX(this, (jlshr(l_impactVelocityX, 1))) ))
-        (( jm_addlong_1__hL(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(l_ownerVehicleProperties)), CollidableVehicleBehavior__uget_halfImpactVelocityX(this)) ))
+        (( jm_addlong_1__hL__xlong(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(l_ownerVehicleProperties)), CollidableVehicleBehavior__uget_halfImpactVelocityX(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_addlong_1__hL(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(l_vehicleProperties)), CollidableVehicleBehavior__uget_halfImpactVelocityX(this)) ))
+        (( jm_addlong_1__hL__xlong(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(l_vehicleProperties)), CollidableVehicleBehavior__uget_halfImpactVelocityX(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -145,11 +145,11 @@ CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_Ve
     fi
     if (( jt(jb((l_impactVelocityY != 0))) )); then
         (( CollidableVehicleBehavior__uset_halfImpactVelocityY(this, (jlshr(l_impactVelocityY, 1))) ))
-        (( jm_addlong_1__hL(jm_getVelocityYBasicDecimalP_0(jm_getVelocityProperties_0(l_ownerVehicleProperties)), CollidableVehicleBehavior__uget_halfImpactVelocityY(this)) ))
+        (( jm_addlong_1__hL__xlong(jm_getVelocityYBasicDecimalP_0(jm_getVelocityProperties_0(l_ownerVehicleProperties)), CollidableVehicleBehavior__uget_halfImpactVelocityY(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_addlong_1__hL(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(l_vehicleProperties)), CollidableVehicleBehavior__uget_halfImpactVelocityY(this)) ))
+        (( jm_addlong_1__hL__xlong(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(l_vehicleProperties)), CollidableVehicleBehavior__uget_halfImpactVelocityY(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -176,7 +176,7 @@ CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeI
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_friction_2__hUI__x0_int(jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(l_vehiclePropertiesCompositeInterface)), jm_getVelocityProperties_0(jm_getVehicleProperties_0(l_vehiclePropertiesCompositeInterface)), jm_getCrashFrictionNominator_0(l_vehicleFrictionProperties)) ))
+    (( jm_friction_2__hOI__xVelocityProperties_int(jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(l_vehiclePropertiesCompositeInterface)), jm_getVelocityProperties_0(jm_getVehicleProperties_0(l_vehiclePropertiesCompositeInterface)), jm_getCrashFrictionNominator_0(l_vehicleFrictionProperties)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

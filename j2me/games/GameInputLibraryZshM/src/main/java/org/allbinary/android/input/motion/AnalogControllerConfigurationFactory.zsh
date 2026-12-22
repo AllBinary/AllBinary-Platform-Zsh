@@ -95,7 +95,7 @@ AnalogControllerConfigurationFactory__m_setAvailable_1__pZ() {
     local -i l_available=0
     (( l_available = p_available ))
     (( AnalogControllerConfigurationFactory__uset_available(this, l_available) ))
-    (( jm_fireEvent_1__hO(AnalogControllerConfigurationEventHandler__s_getInstance_0(), AnalogControllerConfigurationFactory__uget_analogControllerConfigurationEvent(this)) ))
+    (( jm_fireEvent_1__hO__xAllBinaryEventObject(AnalogControllerConfigurationEventHandler__s_getInstance_0(), AnalogControllerConfigurationFactory__uget_analogControllerConfigurationEvent(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

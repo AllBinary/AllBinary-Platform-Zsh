@@ -91,15 +91,15 @@ GameConfigurationTextInput__init_2() {
         (( 0 )); return
     fi
     (( GameConfigurationTextInput__initFields(this) ))
-    (( jm_setText_1__hS(this, l_text) ))
+    (( jm_setText_1__hS__xString(this, l_text) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLabel_1__hS(this, l_label) ))
+    (( jm_setLabel_1__hS__xString(this, l_label) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this), this) ))
+    (( jm_put_2__hSO__xString_GameConfigurationTextInput(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -131,7 +131,7 @@ GameConfigurationTextInput__s_update_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setText_1__hS(l_gameConfigurationTextInput, jm_getString_0(l_textField)) ))
+    (( jm_setText_1__hS__xString(l_gameConfigurationTextInput, jm_getString_0(l_textField)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

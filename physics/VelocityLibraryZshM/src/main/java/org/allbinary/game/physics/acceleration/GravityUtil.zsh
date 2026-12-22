@@ -84,7 +84,7 @@ GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int() {
     local -i l_velocityProperties=0 l_customGravity=0
     (( l_velocityProperties = p_velocityProperties ))
     (( l_customGravity = p_customGravity ))
-    (( jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity) ))
+    (( jm_addint_1__hI__xint(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

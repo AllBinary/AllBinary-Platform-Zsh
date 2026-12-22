@@ -75,7 +75,7 @@ MyCanvasEventSource__init_3() {
     (( MyCanvasEventSource__initFields(this) ))
     (( MyCanvasEventSource__uset_command(this, l_command) ))
     (( MyCanvasEventSource__uset_treeNode(this, l_treeNode) ))
-    (( jm_setAngle_1__hD(this, l_angle) ))
+    (( jm_setAngle_1__hD__xdouble(this, l_angle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

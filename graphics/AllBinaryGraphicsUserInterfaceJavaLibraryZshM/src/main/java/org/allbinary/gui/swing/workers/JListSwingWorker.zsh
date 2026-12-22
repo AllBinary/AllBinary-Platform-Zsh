@@ -72,7 +72,7 @@ JListSwingWorker__m_doInBackground_0() {
 functions -M JListSwingWorker__m_doInBackground_0 1 1
 JListSwingWorker__m_done_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setModel_1__hO(jm_getJList_0(this), jm_getListModel_0(this)) ))
+    (( jm_setModel_1__hO__xListModel(jm_getJList_0(this), jm_getListModel_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

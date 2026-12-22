@@ -42,7 +42,7 @@ VectorBaseRotationAnimation__init_4() {
     (( l_currentPoints = p_currentPoints ))
     (( l_basicColor = p_basicColor ))
     (( l_animationBehavior = p_animationBehavior ))
-    (( RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI(jidiv(360, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior) ))
+    (( RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI__xint(jidiv(360, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -86,7 +86,7 @@ VectorBaseRotationAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_setIndex_1__hI(VectorBaseRotationAnimation__uget_circularIndexUtil(this), l_index) ))
+    (( jm_setIndex_1__hI__xint(VectorBaseRotationAnimation__uget_circularIndexUtil(this), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,7 +136,7 @@ VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setBasicColorP_2__hOU__xGraphics_0(VectorBaseRotationAnimation__uget_basicSetColorUtil(this), l_graphics, VectorBaseRotationAnimation__uget_basicColor(this)) ))
+    (( jm_setBasicColorP_2__hOO__xGraphics_BasicColor(VectorBaseRotationAnimation__uget_basicSetColorUtil(this), l_graphics, VectorBaseRotationAnimation__uget_basicColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -172,7 +172,7 @@ VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
                 break
             fi
             if (( jt(jb((l_nextPointX != 1000))) )); then
-                (( jm_drawLine_4__hIIII(l_graphics, ji((jr_aget(l_point, 0) + l_x)), ji((jr_aget(l_point, 1) + l_y)), ji((l_nextPointX + l_x)), ji((l_nextPointY + l_y))) ))
+                (( jm_drawLine_4__hIIII__xint_int_int_int(l_graphics, ji((jr_aget(l_point, 0) + l_x)), ji((jr_aget(l_point, 1) + l_y)), ji((l_nextPointX + l_x)), ji((l_nextPointY + l_y))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -188,7 +188,7 @@ VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(VectorBaseRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorBaseRotationAnimation__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1364e55f4f22e7a5)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(VectorBaseRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorBaseRotationAnimation__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1364e55f4f22e7a5)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -212,7 +212,7 @@ VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA() {
     local -i l_currentPoints=0
     (( l_currentPoints = p_currentPoints ))
     (( VectorBaseRotationAnimation__uset_currentPoints(this, l_currentPoints) ))
-    (( VectorBaseRotationAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(VectorBaseRotationAnimation__uget_currentPoints(this)))) ))
+    (( VectorBaseRotationAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(jr_alen(VectorBaseRotationAnimation__uget_currentPoints(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

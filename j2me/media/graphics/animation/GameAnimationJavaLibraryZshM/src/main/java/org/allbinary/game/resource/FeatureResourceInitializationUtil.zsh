@@ -83,7 +83,7 @@ FeatureResourceInitializationUtil__m_init_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(FeatureResourceInitializationUtil__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(FeatureResourceInitializationUtil__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,11 +91,11 @@ FeatureResourceInitializationUtil__m_init_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_1__hI(l_featuredResourceFactory, l_level) ))
+    (( jm_init_1__hI__xint(l_featuredResourceFactory, l_level) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_1__hI(FeaturedResourceRelativeRelationshipFactory__s_getInstance_0(), l_level) ))
+    (( jm_init_1__hI__xint(FeaturedResourceRelativeRelationshipFactory__s_getInstance_0(), l_level) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

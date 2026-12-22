@@ -79,7 +79,7 @@ AllBinaryLayer__init_3() {
     fi
     (( AllBinaryLayer__initFields(this) ))
     (( l_localName = 0 ))
-    (( l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)))) ))
+    (( l_localName = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,20 +88,20 @@ AllBinaryLayer__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPosition_3__hIII(this, jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point)) ))
+    (( jm_setPosition_3__hIII__xint_int_int(this, jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHalfWidth_1__hI(this, (jishr(jm_getWidth_0(this), 1))) ))
+    (( jm_setHalfWidth_1__hI__xint(this, (jishr(jm_getWidth_0(this), 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHalfHeight_1__hI(this, (jishr(jm_getHeight_0(this), 1))) ))
+    (( jm_setHalfHeight_1__hI__xint(this, (jishr(jm_getHeight_0(this), 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( AllBinaryLayer__uset_viewPosition(this, l_viewPosition) ))
-    (( jm_setAllbinaryLayer_1__hO(AllBinaryLayer__uget_viewPosition(this), this) ))
+    (( jm_setAllbinaryLayer_1__hO__xAny(AllBinaryLayer__uget_viewPosition(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -126,7 +126,7 @@ AllBinaryLayer__m_setPosition_3__pIII() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_z = p_z ))
-    (( Layer__m_setPosition_3__hIII(this, l_x, l_y, l_z) ))
+    (( Layer__m_setPosition_3__hIII__xint_int_int(this, l_x, l_y, l_z) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -139,7 +139,7 @@ AllBinaryLayer__m_moveDXYZ_3__pIII() {
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
     (( l_dz = p_dz ))
-    (( Layer__m_moveDXYZ_3__hIII(this, l_dx, l_dy, l_dz) ))
+    (( Layer__m_moveDXYZ_3__hIII__xint_int_int(this, l_dx, l_dy, l_dz) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -180,7 +180,7 @@ AllBinaryLayer__m_setVisible_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_visible=${2/#$jMIN/$jMINX}
     local -i l_visible=0
     (( l_visible = p_visible ))
-    (( Layer__m_setVisible_1__hZ(this, l_visible) ))
+    (( Layer__m_setVisible_1__hZ__xboolean(this, l_visible) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -359,79 +359,79 @@ AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COLON(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COLON(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, AllBinaryLayer__sget_TYPE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, AllBinaryLayer__sget_TYPE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getType_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getType_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_X_LABEL(l_positionStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getXP_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getXP_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getYP_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getYP_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getZP_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getZP_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getWidth_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getWidth_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getHeight_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -88,7 +88,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
         (( 0 )); return
     fi
     while true; do
-        (( l_osString = jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_3ac060ec3054042c))), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this)))) ))
+        (( l_osString = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_3ac060ec3054042c))), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -96,7 +96,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(OperatingSystemFactory__uget_logUtil(this), l_osString, this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(OperatingSystemFactory__uget_logUtil(this), l_osString, this, jgetf_GET_INSTANCE(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -105,7 +105,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(OperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(OperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -172,35 +172,35 @@ SpecialItemsRequestHelper__m_insert_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_id(this)) ))
+        (( jm_add_1__hO__xAny(l_values, SpecialItemsRequestHelper__uget_id(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_number(this)) ))
+        (( jm_add_1__hO__xAny(l_values, SpecialItemsRequestHelper__uget_number(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_enabled(this)) ))
+        (( jm_add_1__hO__xAny(l_values, SpecialItemsRequestHelper__uget_enabled(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_startTime(this)) ))
+        (( jm_add_1__hO__xAny(l_values, SpecialItemsRequestHelper__uget_startTime(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_endTime(this)) ))
+        (( jm_add_1__hO__xAny(l_values, SpecialItemsRequestHelper__uget_endTime(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_price(this)) ))
+        (( jm_add_1__hO__xAny(l_values, SpecialItemsRequestHelper__uget_price(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_values, l_time) ))
+        (( jm_add_1__hO__xAny(l_values, l_time) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_values, l_time) ))
+        (( jm_add_1__hO__xAny(l_values, l_time) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -209,8 +209,8 @@ SpecialItemsRequestHelper__m_insert_0() {
             break
         fi
         (( l_success = jr_concat(jr_concat(jr_str(jr_lit(jls_f235eccd5bc59fa5)), SpecialItemsRequestHelper__uget_id(this)), jr_str(jr_lit(jls_3438f22973eb60b3))) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(SpecialItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(SpecialItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_90f51d2511b08461))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -224,8 +224,8 @@ SpecialItemsRequestHelper__m_insert_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_concat(jr_concat(jr_str(jr_lit(jls_30f8764552b70b11)), SpecialItemsRequestHelper__uget_id(this)), jr_str(jr_lit(jls_3438f22973eb60b3))) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(SpecialItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(SpecialItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_db224780db715752)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(SpecialItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(SpecialItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_db224780db715752)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -244,13 +244,13 @@ SpecialItemsRequestHelper__m_delete_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_success=0 l_e=0 l_error=0
     while true; do
-        (( jm_delete_1__hS(jm_getSpecialItemsEntityInstance_0(SpecialItemsEntityFactory__s_getInstance_0()), SpecialItemsRequestHelper__uget_id(this)) ))
+        (( jm_delete_1__hS__xString(jm_getSpecialItemsEntityInstance_0(SpecialItemsEntityFactory__s_getInstance_0()), SpecialItemsRequestHelper__uget_id(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_success = jr_str(jr_lit(jls_9450281c91ac8895)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(SpecialItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(SpecialItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -264,8 +264,8 @@ SpecialItemsRequestHelper__m_delete_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_c8401f85620e5321)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(SpecialItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(SpecialItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(SpecialItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(SpecialItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca18c6b7ff7e0bf2)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -293,8 +293,8 @@ SpecialItemsRequestHelper__m_update_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(SpecialItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), SpecialItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(SpecialItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), SpecialItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -308,8 +308,8 @@ SpecialItemsRequestHelper__m_update_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_concat(jr_str(jr_lit(jls_88ec6e7b5b9c2b1f)), SpecialItemsRequestHelper__uget_id(this)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(SpecialItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(SpecialItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(SpecialItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(SpecialItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_8d46c0eba03b9e90)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

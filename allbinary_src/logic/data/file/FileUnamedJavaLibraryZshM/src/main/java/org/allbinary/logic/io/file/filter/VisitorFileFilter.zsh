@@ -64,7 +64,7 @@ VisitorFileFilter__m_accept_1__pO__xFile() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_isFileAcceptable = jm_booleanValue_0((jm_visit_1__hO__xAbFile(VisitorFileFilter__uget_booleanVisitorInterface(this), l_abFile))) ))
+    (( l_isFileAcceptable = jm_booleanValue_0((jm_visit_1__hO__xAny(VisitorFileFilter__uget_booleanVisitorInterface(this), l_abFile))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,7 +76,7 @@ VisitorFileFilter__m_accept_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
     local -i l_file=0 l_isFileAcceptable=0
     (( l_file = p_file ))
-    (( l_isFileAcceptable = jm_booleanValue_0((jm_visit_1__hO__xAbFile(VisitorFileFilter__uget_booleanVisitorInterface(this), l_file))) ))
+    (( l_isFileAcceptable = jm_booleanValue_0((jm_visit_1__hO__xAny(VisitorFileFilter__uget_booleanVisitorInterface(this), l_file))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

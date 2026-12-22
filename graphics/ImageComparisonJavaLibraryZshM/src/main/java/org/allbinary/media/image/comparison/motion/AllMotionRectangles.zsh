@@ -74,7 +74,7 @@ AllMotionRectangles__new_1() {
 functions -M AllMotionRectangles__new_1 1 1
 AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult() {
     local -i this=${1/#$jMIN/$jMINX} p_imageComparisonInfo=${2/#$jMIN/$jMINX}
-    local -i l_imageComparisonInfo=0 l_vector=0 l_size=0 l_index=0 jfirst_N67955=0 l_pixelDelta=0
+    local -i l_imageComparisonInfo=0 l_vector=0 l_size=0 l_index=0 jfirst_N67981=0 l_pixelDelta=0
     (( l_imageComparisonInfo = p_imageComparisonInfo ))
     (( l_vector = jm_getNonMatchingPixelVector_0(l_imageComparisonInfo) ))
     if (( (jexc != 0) )); then
@@ -85,16 +85,16 @@ AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67955 = 1 ))
+    (( jfirst_N67981 = 1 ))
     while true; do
-        if (( (!jfirst_N67955) )); then
+        if (( (!jfirst_N67981) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67955 = 0 ))
+        (( jfirst_N67981 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_pixelDelta = jm_get_1__hI(l_vector, l_index) ))
+        (( l_pixelDelta = jm_get_1__hI__xint(l_vector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -111,7 +111,7 @@ AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult() {
 functions -M AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult 2 2
 AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta() {
     local -i this=${1/#$jMIN/$jMINX} p_pixelDelta=${2/#$jMIN/$jMINX}
-    local -i l_pixelDelta=0 l_vector=0 l_size=0 l_index=0 jfirst_N68272=0 l_motionRectangle=0 l_newWidth=0 l_newHeight=0
+    local -i l_pixelDelta=0 l_vector=0 l_size=0 l_index=0 jfirst_N68342=0 l_motionRectangle=0 l_newWidth=0 l_newHeight=0
     (( l_pixelDelta = p_pixelDelta ))
     (( l_vector = jm_getVector_0(this) ))
     if (( (jexc != 0) )); then
@@ -122,16 +122,16 @@ AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68272 = 1 ))
+    (( jfirst_N68342 = 1 ))
     while true; do
-        if (( (!jfirst_N68272) )); then
+        if (( (!jfirst_N68342) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68272 = 0 ))
+        (( jfirst_N68342 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_motionRectangle = jm_get_1__hI(l_vector, l_index) ))
+        (( l_motionRectangle = jm_get_1__hI__xint(l_vector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -189,11 +189,11 @@ AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xPixelDelta(jm_getPixelDeltaVector_0(l_motionRectangle), l_pixelDelta) ))
+        (( jm_add_1__hO__xAny(jm_getPixelDeltaVector_0(l_motionRectangle), l_pixelDelta) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xMotionRectangle(jm_getVector_0(this), l_motionRectangle) ))
+        (( jm_add_1__hO__xAny(jm_getVector_0(this), l_motionRectangle) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

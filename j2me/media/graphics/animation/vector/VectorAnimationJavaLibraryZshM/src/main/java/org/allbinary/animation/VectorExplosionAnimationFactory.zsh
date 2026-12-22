@@ -78,11 +78,11 @@ VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_framePoints = jm_getPoints_1__hI(l_vectorRotationAnimationInterface, l_frame) ))
+    (( l_framePoints = jm_getPoints_1__hI__xint(l_vectorRotationAnimationInterface, l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_points = jm_getInstance_3__hAIU__xintAA_int_0(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this), l_framePoints, 6, jgetf_ROTATION(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this))) ))
+    (( l_points = jm_getInstance_3__hAIO__xintAA_int_VectorExplosionType(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this), l_framePoints, 6, jgetf_ROTATION(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

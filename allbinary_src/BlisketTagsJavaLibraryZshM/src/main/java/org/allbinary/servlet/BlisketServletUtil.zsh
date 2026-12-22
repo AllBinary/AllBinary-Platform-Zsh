@@ -78,15 +78,15 @@ BlisketServletUtil__m_init_1__pO__xHttpServletRequest() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setWebappPath_1__hU(l_urlGlobals, jm_getRealPath_1__hS(jm_getServletContext_0(l_request), jgetf_SEPARATOR(AbPathData__s_getInstance_0()))) ))
+    (( jm_setWebappPath_1__hS__xString(l_urlGlobals, jm_getRealPath_1__hS(jm_getServletContext_0(l_request), jgetf_SEPARATOR(AbPathData__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals) ))
+    (( URLGLOBALS__s_init_1__hO__xUrlGlobalsInterface(l_urlGlobals) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( WebappClassLoaderInfo__s_setLoader_1__hU(jm_getClassLoader_0(BlisketServletUtil__u_getClass_0(this))) ))
+    (( WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(jm_getClassLoader_0(BlisketServletUtil__u_getClass_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -103,7 +103,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
         if (( jt(jnot(OperatingSystemFactory__uget_hasDetected(this))) )); then
             (( OperatingSystemFactory__uset_hasDetected(this, 1) ))
             if (( (jt(jb((jm_indexOf_1__hS(l_osName, jgetf_ANDROID(OperatingSystems__s_getInstance_0())) >= 0))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(OperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_508d280857e107a1)), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+                (( jm_putF_3__hSOS__xString_Any_String(OperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_508d280857e107a1)), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -111,14 +111,14 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(OperatingSystemFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_3476a34c2d27050d))), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this)))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+                (( jm_putF_3__hSOS__xString_Any_String(OperatingSystemFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_3476a34c2d27050d))), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this)))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             elif (( (jt(jb((jm_indexOf_1__hS(l_osName, jgetf_HARMONY(OperatingSystems__s_getInstance_0())) >= 0))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(OperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_7cd90e64af578a7c)), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+                (( jm_putF_3__hSOS__xString_Any_String(OperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_7cd90e64af578a7c)), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -126,14 +126,14 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(OperatingSystemFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_3476a34c2d27050d))), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this)))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+                (( jm_putF_3__hSOS__xString_Any_String(OperatingSystemFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_3476a34c2d27050d))), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this)))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             else
-                (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_68d401b3ca1a4c0b))), l_osName)))) ))
+                (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_68d401b3ca1a4c0b))), l_osName)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -145,7 +145,7 @@ OperatingSystemFactory__m_getOperatingSystemInstance_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( OperatingSystemFactory__uset_genericOperatingSystem(this, NoOperatingSystem__sget_NO_OPERATING_SYSTEM()) ))
-        (( jm_put_4__hSOSU__xString_0_String_0(OperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(OperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

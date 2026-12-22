@@ -62,7 +62,7 @@ TouchScreenTypeFactory__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTouch_1__hZ(l_touchScreenFactory, 0) ))
+    (( jm_setTouch_1__hZ__xboolean(l_touchScreenFactory, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

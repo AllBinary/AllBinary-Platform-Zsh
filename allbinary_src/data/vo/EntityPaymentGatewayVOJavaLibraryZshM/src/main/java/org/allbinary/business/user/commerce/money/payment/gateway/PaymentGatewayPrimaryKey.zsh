@@ -41,11 +41,11 @@ PaymentGatewayPrimaryKey__init_2() {
         (( 0 )); return
     fi
     (( PaymentGatewayPrimaryKey__initFields(this) ))
-    (( jm_setStoreName_1__hS(this, l_storeName) ))
+    (( jm_setStoreName_1__hS__xString(this, l_storeName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setName_1__hS(this, l_gatewayName) ))
+    (( jm_setName_1__hS__xString(this, l_gatewayName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -99,35 +99,35 @@ PaymentGatewayPrimaryKey__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_str(jr_lit(jls_ea3199e01c62d017)))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jr_str(jr_lit(jls_ea3199e01c62d017)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_str(jr_lit(jls_53eb896cf810e0cc)))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jr_str(jr_lit(jls_53eb896cf810e0cc)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_859f40989b1f8824))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_859f40989b1f8824))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getStoreName_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getStoreName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_str(jr_lit(jls_ead0958924de8465)))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jr_str(jr_lit(jls_ead0958924de8465)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f83ba479f0a70ee1))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_f83ba479f0a70ee1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

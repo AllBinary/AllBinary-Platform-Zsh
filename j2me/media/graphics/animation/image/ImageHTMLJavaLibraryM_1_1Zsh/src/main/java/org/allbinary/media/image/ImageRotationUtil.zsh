@@ -192,7 +192,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int() {
     local -i l_originalImage=0 l_rotationInDegrees=0 l_image=0 l_rotatedImage=0
     (( l_originalImage = p_originalImage ))
     (( l_rotationInDegrees = p_rotationInDegrees ))
-    (( l_image = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
+    (( l_image = jm_createImageWH_2__hII__xint_int(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

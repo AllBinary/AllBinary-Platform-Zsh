@@ -60,7 +60,7 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__new_2() {
 functions -M SimultaneousCompoundIndexAnimationInterfaceFactory__new_2 2 2
 SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
-    local -i l_instanceId=0 l_size=0 l_animationInterfaceArray=0 l_index=0 jfirst_N67747=0
+    local -i l_instanceId=0 l_size=0 l_animationInterfaceArray=0 l_index=0 jfirst_N67777=0
     (( l_instanceId = p_instanceId ))
     (( l_size = jr_alen(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this)) ))
     if (( (jexc != 0) )); then
@@ -71,16 +71,16 @@ SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67747 = 1 ))
+    (( jfirst_N67777 = 1 ))
     while true; do
-        if (( (!jfirst_N67747) )); then
+        if (( (!jfirst_N67777) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67747 = 0 ))
+        (( jfirst_N67777 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jr_aset(l_animationInterfaceArray, l_index, jm_getInstance_1__hI(jr_aget(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this), l_index), l_instanceId)) ))
+        (( jr_aset(l_animationInterfaceArray, l_index, jm_getInstance_1__hI__xint(jr_aget(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this), l_index), l_instanceId)) ))
         if (( (jexc != 0) )); then
             break
         fi

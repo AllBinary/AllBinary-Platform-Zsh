@@ -45,15 +45,15 @@ AllBinaryTiledLayer__init_5() {
     fi
     (( AllBinaryTiledLayer__initFields(this) ))
     (( AllBinaryTiledLayer__uset_dataId(this, l_dataId) ))
-    (( jm_setLayerWidth_1__hI(this, l_width) ))
+    (( jm_setLayerWidth_1__hI__xint(this, l_width) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayerHeight_1__hI(this, l_height) ))
+    (( jm_setLayerHeight_1__hI__xint(this, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Layer__m_setPosition_3__hIII(this, 0, 0, 0) ))
+    (( Layer__m_setPosition_3__hIII__xint_int_int(this, 0, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -86,45 +86,45 @@ AllBinaryTiledLayer__new_5() {
 functions -M AllBinaryTiledLayer__new_5 5 5
 AllBinaryTiledLayer__m_setCells_1__pA__xintAA() {
     local -i this=${1/#$jMIN/$jMINX} p_mapTwoDArray=${2/#$jMIN/$jMINX}
-    local -i l_mapTwoDArray=0 l_stringBuffer=0 l_rows=0 l_columns=0 l_col=0 jfirst_N70274=0 l_row=0 jfirst_N70282=0
+    local -i l_mapTwoDArray=0 l_stringBuffer=0 l_rows=0 l_columns=0 l_col=0 jfirst_N70488=0 l_row=0 jfirst_N70496=0
     (( l_mapTwoDArray = p_mapTwoDArray ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5b955c981c91050b))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5b955c981c91050b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jr_alen(l_mapTwoDArray)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jr_alen(l_mapTwoDArray)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_444b9d6d211e852e))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_444b9d6d211e852e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jr_alen(jr_aget(l_mapTwoDArray, 0))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jr_alen(jr_aget(l_mapTwoDArray, 0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_d4442b5167763a74))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_d4442b5167763a74))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getRows_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getRows_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_76880d2783baef5c))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_76880d2783baef5c))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getColumns_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getColumns_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(AllBinaryTiledLayer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_ac3a2ae8f915a2c0))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(AllBinaryTiledLayer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_ac3a2ae8f915a2c0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -137,26 +137,26 @@ AllBinaryTiledLayer__m_setCells_1__pA__xintAA() {
         (( 0 )); return
     fi
     (( l_col = 0 ))
-    (( jfirst_N70274 = 1 ))
+    (( jfirst_N70488 = 1 ))
     while true; do
-        if (( (!jfirst_N70274) )); then
+        if (( (!jfirst_N70488) )); then
             (( l_col = ji((l_col + 1)) ))
         fi
-        (( jfirst_N70274 = 0 ))
+        (( jfirst_N70488 = 0 ))
         if (( (!jt(jb((l_col < l_columns)))) )); then
             break
         fi
         (( l_row = 0 ))
-        (( jfirst_N70282 = 1 ))
+        (( jfirst_N70496 = 1 ))
         while true; do
-            if (( (!jfirst_N70282) )); then
+            if (( (!jfirst_N70496) )); then
                 (( l_row = ji((l_row + 1)) ))
             fi
-            (( jfirst_N70282 = 0 ))
+            (( jfirst_N70496 = 0 ))
             if (( (!jt(jb((l_row < l_rows)))) )); then
                 break
             fi
-            (( jm_setCell_3__hIII(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)) ))
+            (( jm_setCell_3__hIII__xint_int_int(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -173,7 +173,7 @@ AllBinaryTiledLayer__m_setCells_1__pA__xintAA() {
 functions -M AllBinaryTiledLayer__m_setCells_1__pA__xintAA 2 2
 AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_mapTwoDArray=${2/#$jMIN/$jMINX} p_fromTileId=${3/#$jMIN/$jMINX} p_toTileId=${4/#$jMIN/$jMINX}
-    local -i l_mapTwoDArray=0 l_fromTileId=0 l_toTileId=0 l_rows=0 l_columns=0 l_col=0 jfirst_N70632=0 l_row=0 jfirst_N70640=0
+    local -i l_mapTwoDArray=0 l_fromTileId=0 l_toTileId=0 l_rows=0 l_columns=0 l_col=0 jfirst_N70905=0 l_row=0 jfirst_N70913=0
     (( l_mapTwoDArray = p_mapTwoDArray ))
     (( l_fromTileId = p_fromTileId ))
     (( l_toTileId = p_toTileId ))
@@ -186,22 +186,22 @@ AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int() {
         (( 0 )); return
     fi
     (( l_col = 0 ))
-    (( jfirst_N70632 = 1 ))
+    (( jfirst_N70905 = 1 ))
     while true; do
-        if (( (!jfirst_N70632) )); then
+        if (( (!jfirst_N70905) )); then
             (( l_col = ji((l_col + 1)) ))
         fi
-        (( jfirst_N70632 = 0 ))
+        (( jfirst_N70905 = 0 ))
         if (( (!jt(jb((l_col < l_columns)))) )); then
             break
         fi
         (( l_row = 0 ))
-        (( jfirst_N70640 = 1 ))
+        (( jfirst_N70913 = 1 ))
         while true; do
-            if (( (!jfirst_N70640) )); then
+            if (( (!jfirst_N70913) )); then
                 (( l_row = ji((l_row + 1)) ))
             fi
-            (( jfirst_N70640 = 0 ))
+            (( jfirst_N70913 = 0 ))
             if (( (!jt(jb((l_row < l_rows)))) )); then
                 break
             fi
@@ -210,7 +210,7 @@ AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setCell_3__hIII(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)) ))
+                (( jm_setCell_3__hIII__xint_int_int(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

@@ -60,7 +60,7 @@ HtmlTags__m_get_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(HtmlTags__uget_htmlTagVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(HtmlTags__uget_htmlTagVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M HtmlTags__m_get_1__pI 2 2
@@ -68,7 +68,7 @@ HtmlTags__m_add_1__pO__xHtmlTag() {
     local -i this=${1/#$jMIN/$jMINX} p_htmlTag=${2/#$jMIN/$jMINX}
     local -i l_htmlTag=0
     (( l_htmlTag = p_htmlTag ))
-    (( jm_add_1__hO__xHtmlTag(HtmlTags__uget_htmlTagVector(this), l_htmlTag) ))
+    (( jm_add_1__hO__xAny(HtmlTags__uget_htmlTagVector(this), l_htmlTag) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -71,7 +71,7 @@ LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0() {
 functions -M LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0 1 1
 LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_index=0 jfirst_N76073=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_index=0 jfirst_N76117=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -80,9 +80,9 @@ LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int() {
         (( 0 )); return
     fi
     (( l_index = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this)) ))
-    (( jfirst_N76073 = 1 ))
+    (( jfirst_N76117 = 1 ))
     while true; do
-        (( jfirst_N76073 = 0 ))
+        (( jfirst_N76117 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi

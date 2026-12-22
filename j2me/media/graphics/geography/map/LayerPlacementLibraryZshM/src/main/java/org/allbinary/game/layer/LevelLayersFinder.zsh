@@ -103,12 +103,12 @@ LevelLayersFinder__m_get_1__pO__xABHashtable() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_cachedIntegerCanBeNull = jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull)) ))
+        (( l_cachedIntegerCanBeNull = jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jnot(jm_contains_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull))) && (jexc == 0)) )); then
-            (( jm_add_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull) ))
+        if (( (jt(jnot(jm_contains_1__hO__xAny(l_list, l_cachedIntegerCanBeNull))) && (jexc == 0)) )); then
+            (( jm_add_1__hO__xAny(l_list, l_cachedIntegerCanBeNull) ))
             if (( (jexc != 0) )); then
                 break
             fi

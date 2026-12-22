@@ -103,7 +103,7 @@ RTSLayerTextAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hSIII(l_graphics, RTSLayerTextAnimation__uget_text(this), l_x, ji((l_y + l_adjustedCostY)), 0) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, RTSLayerTextAnimation__uget_text(this), l_x, ji((l_y + l_adjustedCostY)), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

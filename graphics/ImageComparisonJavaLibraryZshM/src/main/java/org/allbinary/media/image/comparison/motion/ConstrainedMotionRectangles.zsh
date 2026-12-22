@@ -80,9 +80,9 @@ ConstrainedMotionRectangles__new_2() {
 functions -M ConstrainedMotionRectangles__new_2 2 2
 ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles() {
     local -i this=${1/#$jMIN/$jMINX} p_motionRectangles=${2/#$jMIN/$jMINX}
-    local -i l_motionRectangles=0 l_bufferedImageArray=0 l_bufferedImage=0 l_vector=0 l_vector2=0 l_size=0 l_index=0 jfirst_N69605=0 l_motionRectangle=0 l_rectangle=0 l_isTooSmall=0 l_isAreaTooSmall=0 l_isTooBig=0 l_isValid=0
+    local -i l_motionRectangles=0 l_bufferedImageArray=0 l_bufferedImage=0 l_vector=0 l_vector2=0 l_size=0 l_index=0 jfirst_N69677=0 l_motionRectangle=0 l_rectangle=0 l_isTooSmall=0 l_isAreaTooSmall=0 l_isTooBig=0 l_isValid=0
     (( l_motionRectangles = p_motionRectangles ))
-    (( jm_putF_3__hSOS__xString_0_String(ConstrainedMotionRectangles__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6c82d879c9d1cd60)), jr_strOfLong(jm_size_0(jm_getVector_0(l_motionRectangles)))), this, jr_str(jr_lit(jls_3a546bcfe0f5d360))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ConstrainedMotionRectangles__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6c82d879c9d1cd60)), jr_strOfLong(jm_size_0(jm_getVector_0(l_motionRectangles)))), this, jr_str(jr_lit(jls_3a546bcfe0f5d360))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -107,16 +107,16 @@ ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRec
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69605 = 1 ))
+    (( jfirst_N69677 = 1 ))
     while true; do
-        if (( (!jfirst_N69605) )); then
+        if (( (!jfirst_N69677) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69605 = 0 ))
+        (( jfirst_N69677 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_motionRectangle = jm_get_1__hI(l_vector2, l_index) ))
+        (( l_motionRectangle = jm_get_1__hI__xint(l_vector2, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -145,7 +145,7 @@ ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRec
         if (( jt(l_isTooBig) )); then
             continue
         fi
-        (( l_isValid = jm_isValid_3__hUOU__x0_BufferedImage_0(jm_getMotionRectangleConstraintsInterface_0(this), jm_getFrameTwo_0(jm_getImageComparisonResult_0(this)), l_bufferedImage, jm_getRectangle_0(l_motionRectangle)) ))
+        (( l_isValid = jm_isValid_3__hOOO__xLong_BufferedImage_Rectangle(jm_getMotionRectangleConstraintsInterface_0(this), jm_getFrameTwo_0(jm_getImageComparisonResult_0(this)), l_bufferedImage, jm_getRectangle_0(l_motionRectangle)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -153,7 +153,7 @@ ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRec
             continue
         fi
         if (( jt(jb((jt(jb((jt(jb((jt(jnot(l_isTooSmall)) && jt(jnot(l_isAreaTooSmall))))) && jt(jnot(l_isTooBig))))) && jt(l_isValid)))) )); then
-            (( jm_add_1__hO__xMotionRectangle(l_vector, l_motionRectangle) ))
+            (( jm_add_1__hO__xAny(l_vector, l_motionRectangle) ))
             if (( (jexc != 0) )); then
                 break
             fi

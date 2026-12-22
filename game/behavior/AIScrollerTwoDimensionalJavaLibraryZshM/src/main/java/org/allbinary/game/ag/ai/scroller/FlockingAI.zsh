@@ -42,7 +42,7 @@ FlockingAI__init_3() {
         (( 0 )); return
     fi
     (( FlockingAI__initFields(this) ))
-    (( l_allowedDistance = jm_get_1__hU(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE()) ))
+    (( l_allowedDistance = jm_get_1__hO__xAny(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -67,7 +67,7 @@ FlockingAI__new_3() {
 functions -M FlockingAI__new_3 3 3
 FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_maxDistance=0 l_farAllbinaryLayer=0 l_groupLayerManagerListener=0 l_list=0 l_size=0 l_allBinaryLayer=0 l_ownerLayerInterface=0 l_index=0 jfirst_N80913=0 l_distance=0
+    local -i l_allBinaryLayerManager=0 l_maxDistance=0 l_farAllbinaryLayer=0 l_groupLayerManagerListener=0 l_list=0 l_size=0 l_allBinaryLayer=0 l_ownerLayerInterface=0 l_index=0 jfirst_N80972=0 l_distance=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_maxDistance = 0 ))
     (( l_farAllbinaryLayer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER() ))
@@ -75,7 +75,7 @@ FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_list = jm_getList_1__hU(l_groupLayerManagerListener, jgetf_ENEMY(BasicGroupFactory__s_getInstance_0())) ))
+    (( l_list = jm_getList_1__hO__xGroup(l_groupLayerManagerListener, jgetf_ENEMY(BasicGroupFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -86,16 +86,16 @@ FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     (( l_allBinaryLayer = 0 ))
     (( l_ownerLayerInterface = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N80913 = 1 ))
+    (( jfirst_N80972 = 1 ))
     while true; do
-        if (( (!jfirst_N80913) )); then
+        if (( (!jfirst_N80972) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80913 = 0 ))
+        (( jfirst_N80972 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_allBinaryLayer = jm_get_1__hI(l_list, l_index) ))
+        (( l_allBinaryLayer = jm_get_1__hI__xint(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -125,28 +125,28 @@ FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager() {
                 (( 0 )); return
             fi
             if (( (jt(jb((jm_getXP_0(l_farAllbinaryLayer) < jm_getXP_0(l_ownerLayerInterface)))) && (jexc == 0)) )); then
-                (( jm_processKeyAI_1__hI(this, Canvas__sget_LEFT()) ))
+                (( jm_processKeyAI_1__hI__xint(this, Canvas__sget_LEFT()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             elif (( (jexc != 0) )); then
                 (( 0 )); return
             elif (( (jt(jb((jm_getXP_0(l_farAllbinaryLayer) > jm_getXP_0(l_ownerLayerInterface)))) && (jexc == 0)) )); then
-                (( jm_processKeyAI_1__hI(this, Canvas__sget_RIGHT()) ))
+                (( jm_processKeyAI_1__hI__xint(this, Canvas__sget_RIGHT()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             elif (( (jexc != 0) )); then
                 (( 0 )); return
             elif (( (jt(jb((jm_getYP_0(l_farAllbinaryLayer) > jm_getYP_0(l_ownerLayerInterface)))) && (jexc == 0)) )); then
-                (( jm_processKeyAI_1__hI(this, Canvas__sget_UP()) ))
+                (( jm_processKeyAI_1__hI__xint(this, Canvas__sget_UP()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             elif (( (jexc != 0) )); then
                 (( 0 )); return
             elif (( (jt(jb((jm_getYP_0(l_farAllbinaryLayer) < jm_getYP_0(l_ownerLayerInterface)))) && (jexc == 0)) )); then
-                (( jm_processKeyAI_1__hI(this, Canvas__sget_DOWN()) ))
+                (( jm_processKeyAI_1__hI__xint(this, Canvas__sget_DOWN()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -178,7 +178,7 @@ FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_totalDistance = ji((jm_abs_1__hI(l_mathUtil, l_xTotalDistance) + jm_abs_1__hI(l_mathUtil, l_yTotalDistance))) ))
+    (( l_totalDistance = ji((jm_abs_1__hI__xint(l_mathUtil, l_xTotalDistance) + jm_abs_1__hI__xint(l_mathUtil, l_yTotalDistance))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

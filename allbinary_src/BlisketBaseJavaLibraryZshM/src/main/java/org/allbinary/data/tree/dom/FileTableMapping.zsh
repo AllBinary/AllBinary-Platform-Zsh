@@ -69,23 +69,23 @@ FileTableMapping__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_filePropertyVector, jm_getAbsolutePath_0(FileTableMapping__uget_file(this))) ))
+    (( jm_add_1__hO__xAny(l_filePropertyVector, jm_getAbsolutePath_0(FileTableMapping__uget_file(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_filePropertyVector, jm_getCanonicalPath_0(FileTableMapping__uget_file(this))) ))
+    (( jm_add_1__hO__xAny(l_filePropertyVector, jm_getCanonicalPath_0(FileTableMapping__uget_file(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_filePropertyVector, jm_getName_0(FileTableMapping__uget_file(this))) ))
+    (( jm_add_1__hO__xAny(l_filePropertyVector, jm_getName_0(FileTableMapping__uget_file(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_filePropertyVector, jm_getParent_0(FileTableMapping__uget_file(this))) ))
+    (( jm_add_1__hO__xAny(l_filePropertyVector, jm_getParent_0(FileTableMapping__uget_file(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_filePropertyVector, jm_getPath_0(FileTableMapping__uget_file(this))) ))
+    (( jm_add_1__hO__xAny(l_filePropertyVector, jm_getPath_0(FileTableMapping__uget_file(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +108,7 @@ FileTableMapping__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_rootFileName = jm_getNameFromPath_1__hS(l_pathData, jm_getWithoutExtension_1__hS(l_pathUtil, jm_getPath_0(FileTableMapping__uget_file(this)))) ))
+    (( l_rootFileName = jm_getNameFromPath_1__hS__xString(l_pathData, jm_getWithoutExtension_1__hS__xString(l_pathUtil, jm_getPath_0(FileTableMapping__uget_file(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

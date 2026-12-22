@@ -53,7 +53,7 @@ Subscription__new_0() {
 functions -M Subscription__new_0 0 0
 Subscription__m_isSubscribed_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M Subscription__m_isSubscribed_0 1 1

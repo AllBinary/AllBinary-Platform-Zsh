@@ -83,16 +83,16 @@ GameNotification__m_add_3__pSOO__xString_Integer_BasicColor() {
     (( l_string = p_string ))
     (( l_seconds = p_seconds ))
     (( l_basicColor = p_basicColor ))
-    if (( (jt(jnot(jm_contains_1__hS(GameNotification__uget_stringList(this), l_string))) && (jexc == 0)) )); then
-        (( jm_add_1__hS(GameNotification__uget_stringList(this), l_string) ))
+    if (( (jt(jnot(jm_contains_1__hO__xAny(GameNotification__uget_stringList(this), l_string))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(GameNotification__uget_stringList(this), l_string) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xInteger(GameNotification__uget_timeList(this), l_seconds) ))
+        (( jm_add_1__hO__xAny(GameNotification__uget_timeList(this), l_seconds) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this), l_basicColor) ))
+        (( jm_add_1__hO__xAny(GameNotification__uget_colorList(this), l_basicColor) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

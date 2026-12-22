@@ -78,15 +78,15 @@ BasicVelocityProperties__new_0() {
 functions -M BasicVelocityProperties__new_0 0 0
 BasicVelocityProperties__m_zero_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setint_1__hI(BasicVelocityProperties__uget_velocityXBasicDecimal(this), 0) ))
+    (( jm_setint_1__hI__xint(BasicVelocityProperties__uget_velocityXBasicDecimal(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setint_1__hI(BasicVelocityProperties__uget_velocityYBasicDecimal(this), 0) ))
+    (( jm_setint_1__hI__xint(BasicVelocityProperties__uget_velocityYBasicDecimal(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setint_1__hI(BasicVelocityProperties__uget_velocityZBasicDecimal(this), 0) ))
+    (( jm_setint_1__hI__xint(BasicVelocityProperties__uget_velocityZBasicDecimal(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -235,7 +235,7 @@ BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle() {
     (( l_magnitude = p_magnitude ))
     (( l_angle = p_angle ))
     (( l_otherAngle = p_otherAngle ))
-    (( jm_setVelocityi_3__hLII(this, l_magnitude, jm_getValue_0(l_angle), jm_getValue_0(l_otherAngle)) ))
+    (( jm_setVelocityi_3__hLII__xlong_int_int(this, l_magnitude, jm_getValue_0(l_angle), jm_getValue_0(l_otherAngle)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -248,7 +248,7 @@ BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle() {
     (( l_magnitude = p_magnitude ))
     (( l_angle = p_angle ))
     (( l_otherAngle = p_otherAngle ))
-    (( jm_addVelocityi_3__hLII(this, l_magnitude, jm_getValue_0(l_angle), jm_getValue_0(l_otherAngle)) ))
+    (( jm_addVelocityi_3__hLII__xlong_int_int(this, l_magnitude, jm_getValue_0(l_angle), jm_getValue_0(l_otherAngle)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -261,27 +261,27 @@ BasicVelocityProperties__m_setVelocityi_3__pLII() {
     (( l_magnitude = p_magnitude ))
     (( l_angle = p_angle ))
     (( l_otherAngle = p_otherAngle ))
-    (( l_xVector = (jldiv(jm_calculateX_2__hLI(BasicVelocityProperties__uget_axisMathVectorUtil(this), l_magnitude, l_angle), jm_getScaledFactorValue_0(BasicVelocityProperties__uget_velocityXBasicDecimal(this)))) ))
+    (( l_xVector = (jldiv(jm_calculateX_2__hLI__xlong_int(BasicVelocityProperties__uget_axisMathVectorUtil(this), l_magnitude, l_angle), jm_getScaledFactorValue_0(BasicVelocityProperties__uget_velocityXBasicDecimal(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_yVector = (jldiv(jm_calculateY_2__hLI(BasicVelocityProperties__uget_axisMathVectorUtil(this), l_magnitude, l_angle), jm_getScaledFactorValue_0(BasicVelocityProperties__uget_velocityYBasicDecimal(this)))) ))
+    (( l_yVector = (jldiv(jm_calculateY_2__hLI__xlong_int(BasicVelocityProperties__uget_axisMathVectorUtil(this), l_magnitude, l_angle), jm_getScaledFactorValue_0(BasicVelocityProperties__uget_velocityYBasicDecimal(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_zVector = (jldiv(jm_calculateZ_2__hLI(BasicVelocityProperties__uget_axisMathVectorUtil(this), l_magnitude, l_otherAngle), jm_getScaledFactorValue_0(BasicVelocityProperties__uget_velocityZBasicDecimal(this)))) ))
+    (( l_zVector = (jldiv(jm_calculateZ_2__hLI__xlong_int(BasicVelocityProperties__uget_axisMathVectorUtil(this), l_magnitude, l_otherAngle), jm_getScaledFactorValue_0(BasicVelocityProperties__uget_velocityZBasicDecimal(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setlong_1__hL(BasicVelocityProperties__uget_velocityXBasicDecimal(this), l_xVector) ))
+    (( jm_setlong_1__hL__xlong(BasicVelocityProperties__uget_velocityXBasicDecimal(this), l_xVector) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setlong_1__hL(BasicVelocityProperties__uget_velocityYBasicDecimal(this), l_yVector) ))
+    (( jm_setlong_1__hL__xlong(BasicVelocityProperties__uget_velocityYBasicDecimal(this), l_yVector) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setlong_1__hL(BasicVelocityProperties__uget_velocityZBasicDecimal(this), l_zVector) ))
+    (( jm_setlong_1__hL__xlong(BasicVelocityProperties__uget_velocityZBasicDecimal(this), l_zVector) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -294,27 +294,27 @@ BasicVelocityProperties__m_addVelocityi_3__pLII() {
     (( l_magnitude = p_magnitude ))
     (( l_angle = p_angle ))
     (( l_otherAngle = p_otherAngle ))
-    (( l_xVector = (jldiv(jm_calculateX_2__hLI(BasicVelocityProperties__uget_axisMathVectorUtil(this), l_magnitude, l_angle), jm_getScaledFactorValue_0(BasicVelocityProperties__uget_velocityXBasicDecimal(this)))) ))
+    (( l_xVector = (jldiv(jm_calculateX_2__hLI__xlong_int(BasicVelocityProperties__uget_axisMathVectorUtil(this), l_magnitude, l_angle), jm_getScaledFactorValue_0(BasicVelocityProperties__uget_velocityXBasicDecimal(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_yVector = (jldiv(jm_calculateY_2__hLI(BasicVelocityProperties__uget_axisMathVectorUtil(this), l_magnitude, l_angle), jm_getScaledFactorValue_0(BasicVelocityProperties__uget_velocityYBasicDecimal(this)))) ))
+    (( l_yVector = (jldiv(jm_calculateY_2__hLI__xlong_int(BasicVelocityProperties__uget_axisMathVectorUtil(this), l_magnitude, l_angle), jm_getScaledFactorValue_0(BasicVelocityProperties__uget_velocityYBasicDecimal(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_zVector = (jldiv(jm_calculateZ_2__hLI(BasicVelocityProperties__uget_axisMathVectorUtil(this), l_magnitude, l_otherAngle), jm_getScaledFactorValue_0(BasicVelocityProperties__uget_velocityZBasicDecimal(this)))) ))
+    (( l_zVector = (jldiv(jm_calculateZ_2__hLI__xlong_int(BasicVelocityProperties__uget_axisMathVectorUtil(this), l_magnitude, l_otherAngle), jm_getScaledFactorValue_0(BasicVelocityProperties__uget_velocityZBasicDecimal(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addlong_1__hL(BasicVelocityProperties__uget_velocityXBasicDecimal(this), l_xVector) ))
+    (( jm_addlong_1__hL__xlong(BasicVelocityProperties__uget_velocityXBasicDecimal(this), l_xVector) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addlong_1__hL(BasicVelocityProperties__uget_velocityYBasicDecimal(this), l_yVector) ))
+    (( jm_addlong_1__hL__xlong(BasicVelocityProperties__uget_velocityYBasicDecimal(this), l_yVector) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addlong_1__hL(BasicVelocityProperties__uget_velocityZBasicDecimal(this), l_zVector) ))
+    (( jm_addlong_1__hL__xlong(BasicVelocityProperties__uget_velocityZBasicDecimal(this), l_zVector) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -340,39 +340,39 @@ BasicVelocityProperties__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_53f9599af91b15a9))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_53f9599af91b15a9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_X_LABEL(l_positionStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, BasicVelocityProperties__uget_velocityXBasicDecimal(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(l_stringUtil, BasicVelocityProperties__uget_velocityXBasicDecimal(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, BasicVelocityProperties__uget_velocityYBasicDecimal(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(l_stringUtil, BasicVelocityProperties__uget_velocityYBasicDecimal(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, BasicVelocityProperties__uget_velocityZBasicDecimal(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(l_stringUtil, BasicVelocityProperties__uget_velocityZBasicDecimal(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

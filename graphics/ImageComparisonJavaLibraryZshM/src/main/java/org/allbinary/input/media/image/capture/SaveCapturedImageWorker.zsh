@@ -82,7 +82,7 @@ SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEven
     local -i this=${1/#$jMIN/$jMINX} p_capturedImageEvent=${2/#$jMIN/$jMINX}
     local -i l_capturedImageEvent=0
     (( l_capturedImageEvent = p_capturedImageEvent ))
-    (( jm_add_1__hO__xCapturedImageWorkerResultsEvent(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageEvent) ))
+    (( jm_add_1__hO__xAny(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,11 +108,11 @@ SaveCapturedImageWorker__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_timeHelper=0 l_capturedImageWorkerResultsEvent=0 l_screenBufferedImage=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(SaveCapturedImageWorker__uget_logUtil(this), jgetf_START(SaveCapturedImageWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(SaveCapturedImageWorker__uget_logUtil(this), jgetf_START(SaveCapturedImageWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setRunning_1__hZ(this, 1) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -124,7 +124,7 @@ SaveCapturedImageWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_capturedImageWorkerResultsEvent = (jm_get_1__hI(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), 0)) ))
+        (( l_capturedImageWorkerResultsEvent = (jm_get_1__hI__xint(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), 0)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -132,23 +132,23 @@ SaveCapturedImageWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_save_2__hOU__xBufferedImage_0(CapturedImageInputOutput__new_0(), l_screenBufferedImage, jm_getFrame_0(l_capturedImageWorkerResultsEvent)) ))
+        (( jm_save_2__hOO__xBufferedImage_Long(CapturedImageInputOutput__new_0(), l_screenBufferedImage, jm_getFrame_0(l_capturedImageWorkerResultsEvent)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_remove_1__hO__xCapturedImageWorkerResultsEvent(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageWorkerResultsEvent) ))
+        (( jm_remove_1__hO__xAny(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageWorkerResultsEvent) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(SaveCapturedImageWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(SaveCapturedImageWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setRunning_1__hZ(this, 0) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(SaveCapturedImageWorker__uget_logUtil(this), jgetf_END(SaveCapturedImageWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(SaveCapturedImageWorker__uget_logUtil(this), jgetf_END(SaveCapturedImageWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -157,7 +157,7 @@ SaveCapturedImageWorker__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(SaveCapturedImageWorker__uget_logUtil(this), jgetf_EXCEPTION(SaveCapturedImageWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(SaveCapturedImageWorker__uget_logUtil(this), jgetf_EXCEPTION(SaveCapturedImageWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -96,15 +96,15 @@ GestureOnlyMotionRecognizer__m_processStartMotionEvent_4__pIIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setX_1__hI(l_point, l_x) ))
+    (( jm_setX_1__hI__xint(l_point, l_x) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setY_1__hI(l_point, l_y) ))
+    (( jm_setY_1__hI__xint(l_point, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
+    (( jm_processPressedMotionEvent_3__hOII__xGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -122,15 +122,15 @@ GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setX_1__hI(l_point, l_x) ))
+    (( jm_setX_1__hI__xint(l_point, l_x) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setY_1__hI(l_point, l_y) ))
+    (( jm_setY_1__hI__xint(l_point, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
+    (( jm_processReleasedMotionEvent_3__hOII__xGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -148,15 +148,15 @@ GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setX_1__hI(l_point, l_x) ))
+    (( jm_setX_1__hI__xint(l_point, l_x) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setY_1__hI(l_point, l_y) ))
+    (( jm_setY_1__hI__xint(l_point, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
+    (( jm_processDraggedMotionEvent_3__hOII__xGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this), l_point, l_deviceId, l_modifiers) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

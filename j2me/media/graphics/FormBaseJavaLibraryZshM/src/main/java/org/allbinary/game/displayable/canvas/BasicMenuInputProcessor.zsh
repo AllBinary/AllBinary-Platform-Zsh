@@ -70,7 +70,7 @@ BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_motionGestureEvent=${2/#$jMIN/$jMINX}
     local -i l_motionGestureEvent=0
     (( l_motionGestureEvent = p_motionGestureEvent ))
-    (( jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent) ))
+    (( jm_add_1__hO__xAny(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

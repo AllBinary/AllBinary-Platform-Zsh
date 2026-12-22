@@ -56,11 +56,11 @@ SavedCaptureGenericProfileDataWorkerType__init_3() {
         (( 0 )); return
     fi
     (( SavedCaptureGenericProfileDataWorkerType__initFields(this) ))
-    (( jm_setPath_1__hS(this, l_path) ))
+    (( jm_setPath_1__hS__xString(this, l_path) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLastFrame_1__hI(this, l_lastFrame) ))
+    (( jm_setLastFrame_1__hI__xint(this, l_lastFrame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

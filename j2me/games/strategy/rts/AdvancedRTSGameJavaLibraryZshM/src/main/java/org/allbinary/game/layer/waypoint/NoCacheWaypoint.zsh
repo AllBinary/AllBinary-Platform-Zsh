@@ -91,7 +91,7 @@ NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition() {
 functions -M NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition 2 2
 NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_startGeographicMapCellPosition=${2/#$jMIN/$jMINX}
-    local -i l_startGeographicMapCellPosition=0 l_endList=0 l_endGeographicMapCellPosition=0 l_index=0 jfirst_N79739=0
+    local -i l_startGeographicMapCellPosition=0 l_endList=0 l_endGeographicMapCellPosition=0 l_index=0 jfirst_N79793=0
     (( l_startGeographicMapCellPosition = p_startGeographicMapCellPosition ))
     (( l_endList = jm_getEndGeographicMapCellPositionList_0(NoCacheWaypoint__uget_ownerLayer(this)) ))
     if (( (jexc != 0) )); then
@@ -103,16 +103,16 @@ NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosi
     fi
     if (( jt(jb((l_startGeographicMapCellPosition == l_endGeographicMapCellPosition))) )); then
         (( l_index = ji((jm_size_0(l_endList) - 1)) ))
-        (( jfirst_N79739 = 1 ))
+        (( jfirst_N79793 = 1 ))
         while true; do
-            if (( (!jfirst_N79739) )); then
+            if (( (!jfirst_N79793) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N79739 = 0 ))
+            (( jfirst_N79793 = 0 ))
             if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_endGeographicMapCellPosition = jm_get_1__hI(l_endList, l_index) ))
+            (( l_endGeographicMapCellPosition = jm_get_1__hI__xint(l_endList, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -181,7 +181,7 @@ NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_pathFindingInfo = jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray) ))
+    (( l_pathFindingInfo = jm_getInstancePathFindingInfo_2__hOA__xBasicGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -205,7 +205,7 @@ NoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -247,19 +247,19 @@ NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface() {
             (( 0 )); return
         fi
         while (( (jt(jb((jm_size_0(jm_getConnectedWaypointList_0(this)) > 0))) && (jexc == 0)) )); do
-            (( l_rtsLayer = jm_get_1__hI(jm_getConnectedWaypointList_0(this), 0) ))
+            (( l_rtsLayer = jm_get_1__hI__xint(jm_getConnectedWaypointList_0(this), 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( (jt(jm_isDestroyed_0(l_rtsLayer)) && (jexc == 0)) )); then
-                (( jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer) ))
+                (( jm_remove_1__hO__xAny(jm_getConnectedWaypointList_0(this), l_rtsLayer) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             else
-                (( jm_handleCost_1__hO(l_unitLayer, NoCacheWaypoint__uget_ownerLayer(this)) ))
+                (( jm_handleCost_1__hO__xPathFindingLayerInterface(l_unitLayer, NoCacheWaypoint__uget_ownerLayer(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

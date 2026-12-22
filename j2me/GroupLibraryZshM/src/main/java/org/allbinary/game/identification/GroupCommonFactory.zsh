@@ -42,7 +42,7 @@ GroupCommonFactory__clinit() {
 functions -M GroupCommonFactory__clinit 0 0
 GroupCommonFactory__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( GroupCommonFactory__uset_ID(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 10)) ))
+    (( GroupCommonFactory__uset_ID(this, jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 10)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -61,11 +61,11 @@ functions -M SimpleTransform__new_2 2 2
 SimpleTransform__m_transform_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_inputStream=0 l_document=0 l_result=0
-    (( l_inputStream = AbFileLocalInputStream__new_1(AbFile__s_createAbFileFromAbPath_1__hO(SimpleTransform__uget_xsltFilePath(this))) ))
+    (( l_inputStream = AbFileLocalInputStream__new_1(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(SimpleTransform__uget_xsltFilePath(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_document = DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(AbFile__s_createAbFileFromAbPath_1__hO(SimpleTransform__uget_dataFilePath(this)))) ))
+    (( l_document = DomDocumentHelper__s_create_1__hO__xInputStream(AbFileLocalInputStream__new_1(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(SimpleTransform__uget_dataFilePath(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

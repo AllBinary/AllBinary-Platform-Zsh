@@ -59,7 +59,7 @@ GameKeyCompleteMotionGestureInputEvent__init_3() {
     fi
     (( GameKeyCompleteMotionGestureInputEvent__initFields(this) ))
     (( GameKeyCompleteMotionGestureInputEvent__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping) ))
-    (( jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0(), this) ))
+    (( jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,11 +92,11 @@ GameKeyCompleteMotionGestureInputEvent__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0 l_commonStrings=0
     while true; do
-        (( jm_setGameKey_1__hU(this, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this), jm_getId_0(jm_getMotionGestureInput_0(this)))) ))
+        (( jm_setGameKey_1__hO__xGameKey(this, jm_getInstance_1__hI__xint(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this), jm_getId_0(jm_getMotionGestureInput_0(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setGameKeyEvent_1__hU(this, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this), this, jm_getGameKey_0(this))) ))
+        (( jm_setGameKeyEvent_1__hO__xGameKeyEvent(this, jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_Input(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this), this, jm_getGameKey_0(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -109,7 +109,7 @@ GameKeyCompleteMotionGestureInputEvent__m_update_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(GameKeyCompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(GameKeyCompleteMotionGestureInputEvent__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

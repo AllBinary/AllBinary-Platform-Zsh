@@ -107,7 +107,7 @@ MyRandomFactory__m_getAbsoluteNextInt_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_range=${2/#$jMIN/$jMINX}
     local -i l_range=0
     (( l_range = p_range ))
-    (( jm_abs_1__hI(MyRandomFactory__uget_mathUtil(this), jm_getNextInt_1__hI(this, l_range)) )); return
+    (( jm_abs_1__hI__xint(MyRandomFactory__uget_mathUtil(this), jm_getNextInt_1__hI__xint(this, l_range)) )); return
     (( 0 )); return
 }
 functions -M MyRandomFactory__m_getAbsoluteNextInt_1__pI 2 2
@@ -118,7 +118,7 @@ MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI() {
     if (( jt(jb((l_range == 0))) )); then
         (( 0 )); return
     else
-        (( jm_abs_1__hI(MyRandomFactory__uget_mathUtil(this), jm_getNextInt_1__hI(this, l_range)) )); return
+        (( jm_abs_1__hI__xint(MyRandomFactory__uget_mathUtil(this), jm_getNextInt_1__hI__xint(this, l_range)) )); return
     fi
     (( 0 )); return
 }
@@ -136,7 +136,7 @@ MyRandomFactory__m_shuffle_1__pA__xintA() {
 functions -M MyRandomFactory__m_shuffle_1__pA__xintA 2 2
 MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_intArray=${2/#$jMIN/$jMINX} p_shuffleTotal=${3/#$jMIN/$jMINX}
-    local -i l_intArray=0 l_shuffleTotal=0 l_size=0 l_randomIndex=0 l_randomIndex2=0 l_value=0 l_index=0 jfirst_N68038=0
+    local -i l_intArray=0 l_shuffleTotal=0 l_size=0 l_randomIndex=0 l_randomIndex2=0 l_value=0 l_index=0 jfirst_N68156=0
     (( l_intArray = p_intArray ))
     (( l_shuffleTotal = p_shuffleTotal ))
     (( l_size = jr_alen(l_intArray) ))
@@ -147,20 +147,20 @@ MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int() {
     (( l_randomIndex2 = 0 ))
     (( l_value = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N68038 = 1 ))
+    (( jfirst_N68156 = 1 ))
     while true; do
-        if (( (!jfirst_N68038) )); then
+        if (( (!jfirst_N68156) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68038 = 0 ))
+        (( jfirst_N68156 = 0 ))
         if (( (!jt(jb((l_index < l_shuffleTotal)))) )); then
             break
         fi
-        (( l_randomIndex = jm_getAbsoluteNextIntAllowZero_1__hI(this, l_size) ))
+        (( l_randomIndex = jm_getAbsoluteNextIntAllowZero_1__hI__xint(this, l_size) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_randomIndex2 = jm_getAbsoluteNextIntAllowZero_1__hI(this, l_size) ))
+        (( l_randomIndex2 = jm_getAbsoluteNextIntAllowZero_1__hI__xint(this, l_size) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -197,7 +197,7 @@ MyRandomFactory__m_shuffle2_2__pAA__xintA_intA() {
 functions -M MyRandomFactory__m_shuffle2_2__pAA__xintA_intA 3 3
 MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_intArray=${2/#$jMIN/$jMINX} p_intArray2=${3/#$jMIN/$jMINX} p_shuffleTotal=${4/#$jMIN/$jMINX}
-    local -i l_intArray=0 l_intArray2=0 l_shuffleTotal=0 l_size=0 l_randomIndex=0 l_randomIndex2=0 l_value=0 l_value2=0 l_index=0 jfirst_N68683=0
+    local -i l_intArray=0 l_intArray2=0 l_shuffleTotal=0 l_size=0 l_randomIndex=0 l_randomIndex2=0 l_value=0 l_value2=0 l_index=0 jfirst_N68902=0
     (( l_intArray = p_intArray ))
     (( l_intArray2 = p_intArray2 ))
     (( l_shuffleTotal = p_shuffleTotal ))
@@ -210,20 +210,20 @@ MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int() {
     (( l_value = 0 ))
     (( l_value2 = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N68683 = 1 ))
+    (( jfirst_N68902 = 1 ))
     while true; do
-        if (( (!jfirst_N68683) )); then
+        if (( (!jfirst_N68902) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68683 = 0 ))
+        (( jfirst_N68902 = 0 ))
         if (( (!jt(jb((l_index < l_shuffleTotal)))) )); then
             break
         fi
-        (( l_randomIndex = jm_getAbsoluteNextIntAllowZero_1__hI(this, l_size) ))
+        (( l_randomIndex = jm_getAbsoluteNextIntAllowZero_1__hI__xint(this, l_size) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_randomIndex2 = jm_getAbsoluteNextIntAllowZero_1__hI(this, l_size) ))
+        (( l_randomIndex2 = jm_getAbsoluteNextIntAllowZero_1__hI__xint(this, l_size) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -260,7 +260,7 @@ MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int() {
 functions -M MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int 4 4
 MyRandomFactory__s_main_1__pA() {
     local -i p_args=${1/#$jMIN/$jMINX}
-    local -i l_args=0 l_randomFactory=0 l_stringBuilder=0 l_commonSeps=0 l_size2=0 l_index=0 jfirst_N69370=0 l_intArray=0 l_intArray2=0 l_size=0 jfirst_N69761=0 jfirst_N69948=0 jfirst_N70182=0 l_found=0 jfirst_N70400=0 l_index2=0 jfirst_N70429=0
+    local -i l_args=0 l_randomFactory=0 l_stringBuilder=0 l_commonSeps=0 l_size2=0 l_index=0 jfirst_N69710=0 l_intArray=0 l_intArray2=0 l_size=0 jfirst_N70171=0 jfirst_N70401=0 jfirst_N70686=0 l_found=0 jfirst_N70946=0 l_index2=0 jfirst_N70981=0
     (( MyRandomFactory__clinit() ))
     (( l_args = p_args ))
     (( l_randomFactory = MyRandomFactory__s_getInstance_0() ))
@@ -277,16 +277,16 @@ MyRandomFactory__s_main_1__pA() {
     fi
     (( l_size2 = 100 ))
     (( l_index = 0 ))
-    (( jfirst_N69370 = 1 ))
+    (( jfirst_N69710 = 1 ))
     while true; do
-        if (( (!jfirst_N69370) )); then
+        if (( (!jfirst_N69710) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69370 = 0 ))
+        (( jfirst_N69710 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
-        (( jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jm_getAbsoluteNextInt_1__hI(l_randomFactory, 3)), jgetf_COMMA(l_commonSeps)) ))
+        (( jm_append_1__hS__xString(jm_appendint_1__hI__xint(l_stringBuilder, jm_getAbsoluteNextInt_1__hI__xint(l_randomFactory, 3)), jgetf_COMMA(l_commonSeps)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -298,7 +298,7 @@ MyRandomFactory__s_main_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuilder, 0, jm_length_0(l_stringBuilder)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -315,12 +315,12 @@ MyRandomFactory__s_main_1__pA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69761 = 1 ))
+    (( jfirst_N70171 = 1 ))
     while true; do
-        if (( (!jfirst_N69761) )); then
+        if (( (!jfirst_N70171) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69761 = 0 ))
+        (( jfirst_N70171 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -341,16 +341,16 @@ MyRandomFactory__s_main_1__pA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69948 = 1 ))
+    (( jfirst_N70401 = 1 ))
     while true; do
-        if (( (!jfirst_N69948) )); then
+        if (( (!jfirst_N70401) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69948 = 0 ))
+        (( jfirst_N70401 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray, l_index)), jgetf_COMMA(l_commonSeps)) ))
+        (( jm_append_1__hS__xString(jm_appendint_1__hI__xint(l_stringBuilder, jr_aget(l_intArray, l_index)), jgetf_COMMA(l_commonSeps)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -362,21 +362,21 @@ MyRandomFactory__s_main_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuilder, 0, jm_length_0(l_stringBuilder)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70182 = 1 ))
+    (( jfirst_N70686 = 1 ))
     while true; do
-        if (( (!jfirst_N70182) )); then
+        if (( (!jfirst_N70686) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70182 = 0 ))
+        (( jfirst_N70686 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray2, l_index)), jgetf_COMMA(l_commonSeps)) ))
+        (( jm_append_1__hS__xString(jm_appendint_1__hI__xint(l_stringBuilder, jr_aget(l_intArray2, l_index)), jgetf_COMMA(l_commonSeps)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -390,23 +390,23 @@ MyRandomFactory__s_main_1__pA() {
     fi
     (( l_found = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N70400 = 1 ))
+    (( jfirst_N70946 = 1 ))
     while true; do
-        if (( (!jfirst_N70400) )); then
+        if (( (!jfirst_N70946) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70400 = 0 ))
+        (( jfirst_N70946 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
         (( l_found = 0 ))
         (( l_index2 = 0 ))
-        (( jfirst_N70429 = 1 ))
+        (( jfirst_N70981 = 1 ))
         while true; do
-            if (( (!jfirst_N70429) )); then
+            if (( (!jfirst_N70981) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
-            (( jfirst_N70429 = 0 ))
+            (( jfirst_N70981 = 0 ))
             if (( (!jt(jb((l_index2 < l_size)))) )); then
                 break
             fi

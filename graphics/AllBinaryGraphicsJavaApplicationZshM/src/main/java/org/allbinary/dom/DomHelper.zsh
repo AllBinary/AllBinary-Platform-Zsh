@@ -142,7 +142,7 @@ DomHelper__m_createDocument_1__pO__xFile() {
 functions -M DomHelper__m_createDocument_1__pO__xFile 2 2
 DomHelper__m_toString_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_domSource=0 l_byteArrayOutputStream=0 l_streamResult=0 l_copyTransformerFactory=0 l_copyTransformer=0 jret_N70976=0 l_e=0
+    local -i l_document=0 l_domSource=0 l_byteArrayOutputStream=0 l_streamResult=0 l_copyTransformerFactory=0 l_copyTransformer=0 jret_N71059=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_domSource = DOMSource__new_1(l_document) ))
@@ -169,11 +169,11 @@ DomHelper__m_toString_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70976 = jm_toString_0(l_byteArrayOutputStream) ))
+        (( jret_N71059 = jm_toString_0(l_byteArrayOutputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70976 )); return
+        (( jret_N71059 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -238,7 +238,7 @@ DomHelper__m_save_2__pOO__xFile_Document() {
 functions -M DomHelper__m_save_2__pOO__xFile_Document 3 3
 DomHelper__m_getChildNodeList_2__pSO__xString_NodeList() {
     local -i this=${1/#$jMIN/$jMINX} p_nodeName=${2/#$jMIN/$jMINX} p_nodeList=${3/#$jMIN/$jMINX}
-    local -i l_nodeName=0 l_nodeList=0 l_numberOfNodes=0 l_index=0 jfirst_N71514=0 l_node=0
+    local -i l_nodeName=0 l_nodeList=0 l_numberOfNodes=0 l_index=0 jfirst_N71645=0 l_node=0
     (( l_nodeName = p_nodeName ))
     (( l_nodeList = p_nodeList ))
     (( l_numberOfNodes = jm_getLength_0(l_nodeList) ))
@@ -246,12 +246,12 @@ DomHelper__m_getChildNodeList_2__pSO__xString_NodeList() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71514 = 1 ))
+    (( jfirst_N71645 = 1 ))
     while true; do
-        if (( (!jfirst_N71514) )); then
+        if (( (!jfirst_N71645) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71514 = 0 ))
+        (( jfirst_N71645 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfNodes)))) )); then
             break
         fi
@@ -277,7 +277,7 @@ DomHelper__m_getChildNodeList_2__pSO__xString_NodeList() {
 functions -M DomHelper__m_getChildNodeList_2__pSO__xString_NodeList 3 3
 DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList() {
     local -i this=${1/#$jMIN/$jMINX} p_nodeName=${2/#$jMIN/$jMINX} p_nodeList=${3/#$jMIN/$jMINX}
-    local -i l_nodeName=0 l_nodeList=0 l_list=0 l_childNodeList=0 l_numberOfChildren=0 l_index=0 jfirst_N71966=0 l_node=0
+    local -i l_nodeName=0 l_nodeList=0 l_list=0 l_childNodeList=0 l_numberOfChildren=0 l_index=0 jfirst_N72165=0 l_node=0
     (( l_nodeName = p_nodeName ))
     (( l_nodeList = p_nodeList ))
     (( l_list = BasicArrayListD__new_0() ))
@@ -293,12 +293,12 @@ DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71966 = 1 ))
+    (( jfirst_N72165 = 1 ))
     while true; do
-        if (( (!jfirst_N71966) )); then
+        if (( (!jfirst_N72165) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71966 = 0 ))
+        (( jfirst_N72165 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfChildren)))) )); then
             break
         fi
@@ -307,7 +307,7 @@ DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList() {
             break
         fi
         if (( (jt(jb((jm_getNodeType_0(l_node) != Node__sget_TEXT_NODE()))) && (jexc == 0)) )); then
-            (( jm_add_1__hO__xNode(l_list, l_node) ))
+            (( jm_add_1__hO__xAny(l_list, l_node) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -324,7 +324,7 @@ DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList() {
 functions -M DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList 3 3
 DomHelper__m_getWithoutTextNodes_1__pO__xNodeList() {
     local -i this=${1/#$jMIN/$jMINX} p_nodeList=${2/#$jMIN/$jMINX}
-    local -i l_nodeList=0 l_list=0 l_numberOfChildren=0 l_index=0 jfirst_N72341=0 l_node=0
+    local -i l_nodeList=0 l_list=0 l_numberOfChildren=0 l_index=0 jfirst_N72590=0 l_node=0
     (( l_nodeList = p_nodeList ))
     (( l_list = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -335,12 +335,12 @@ DomHelper__m_getWithoutTextNodes_1__pO__xNodeList() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72341 = 1 ))
+    (( jfirst_N72590 = 1 ))
     while true; do
-        if (( (!jfirst_N72341) )); then
+        if (( (!jfirst_N72590) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72341 = 0 ))
+        (( jfirst_N72590 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfChildren)))) )); then
             break
         fi
@@ -349,7 +349,7 @@ DomHelper__m_getWithoutTextNodes_1__pO__xNodeList() {
             break
         fi
         if (( (jt(jb((jm_getNodeType_0(l_node) != Node__sget_TEXT_NODE()))) && (jexc == 0)) )); then
-            (( jm_add_1__hO__xNode(l_list, l_node) ))
+            (( jm_add_1__hO__xAny(l_list, l_node) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -366,7 +366,7 @@ DomHelper__m_getWithoutTextNodes_1__pO__xNodeList() {
 functions -M DomHelper__m_getWithoutTextNodes_1__pO__xNodeList 2 2
 DomHelper__m_searchNodeList_2__pSO__xString_NodeList() {
     local -i this=${1/#$jMIN/$jMINX} p_nodeName=${2/#$jMIN/$jMINX} p_nodeList=${3/#$jMIN/$jMINX}
-    local -i l_nodeName=0 l_nodeList=0 l_numberOfNodes=0 l_index=0 jfirst_N72660=0 l_node=0
+    local -i l_nodeName=0 l_nodeList=0 l_numberOfNodes=0 l_index=0 jfirst_N72954=0 l_node=0
     (( l_nodeName = p_nodeName ))
     (( l_nodeList = p_nodeList ))
     (( l_numberOfNodes = jm_getLength_0(l_nodeList) ))
@@ -374,12 +374,12 @@ DomHelper__m_searchNodeList_2__pSO__xString_NodeList() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72660 = 1 ))
+    (( jfirst_N72954 = 1 ))
     while true; do
-        if (( (!jfirst_N72660) )); then
+        if (( (!jfirst_N72954) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72660 = 0 ))
+        (( jfirst_N72954 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfNodes)))) )); then
             break
         fi
@@ -387,7 +387,7 @@ DomHelper__m_searchNodeList_2__pSO__xString_NodeList() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(DomHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_865e5d930a660824)), jr_strOf(jm_getNodeName_0(l_node))), this, jr_str(jr_lit(jls_3f67d2f5de45c7a3))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(DomHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_865e5d930a660824)), jm_getNodeName_0(l_node)), this, jr_str(jr_lit(jls_3f67d2f5de45c7a3))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -409,7 +409,7 @@ DomHelper__m_searchNodeList_2__pSO__xString_NodeList() {
 functions -M DomHelper__m_searchNodeList_2__pSO__xString_NodeList 3 3
 DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_nodeName=${2/#$jMIN/$jMINX} p_nodeList=${3/#$jMIN/$jMINX}
-    local -i l_nodeName=0 l_nodeList=0 l_numberOfNodes=0 l_index=0 jfirst_N73066=0 l_node=0
+    local -i l_nodeName=0 l_nodeList=0 l_numberOfNodes=0 l_index=0 jfirst_N73429=0 l_node=0
     (( l_nodeName = p_nodeName ))
     (( l_nodeList = p_nodeList ))
     (( l_numberOfNodes = jm_size_0(l_nodeList) ))
@@ -417,20 +417,20 @@ DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73066 = 1 ))
+    (( jfirst_N73429 = 1 ))
     while true; do
-        if (( (!jfirst_N73066) )); then
+        if (( (!jfirst_N73429) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73066 = 0 ))
+        (( jfirst_N73429 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfNodes)))) )); then
             break
         fi
-        (( l_node = jm_get_1__hI(l_nodeList, l_index) ))
+        (( l_node = jm_get_1__hI__xint(l_nodeList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(DomHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_865e5d930a660824)), jr_strOf(jm_getNodeName_0(l_node))), this, jr_str(jr_lit(jls_3f67d2f5de45c7a3))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(DomHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_865e5d930a660824)), jm_getNodeName_0(l_node)), this, jr_str(jr_lit(jls_3f67d2f5de45c7a3))) ))
         if (( (jexc != 0) )); then
             break
         fi

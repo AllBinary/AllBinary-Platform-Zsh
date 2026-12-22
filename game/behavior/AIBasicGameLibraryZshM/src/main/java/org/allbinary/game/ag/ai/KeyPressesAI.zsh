@@ -37,7 +37,7 @@ KeyPressesAI__initFields() {
 functions -M KeyPressesAI__initFields 1 1
 KeyPressesAI__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_ownerLayerInterface=${3/#$jMIN/$jMINX} p_gameInput=${4/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_ownerLayerInterface=0 l_gameInput=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N71198=0
+    local -i l_hashtable=0 l_ownerLayerInterface=0 l_gameInput=0 l_objectArray=0 l_size=0 l_index=0 jfirst_N71232=0
     (( l_hashtable = p_hashtable ))
     (( l_ownerLayerInterface = p_ownerLayerInterface ))
     (( l_gameInput = p_gameInput ))
@@ -59,12 +59,12 @@ KeyPressesAI__init_3() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71198 = 1 ))
+    (( jfirst_N71232 = 1 ))
     while true; do
-        if (( (!jfirst_N71198) )); then
+        if (( (!jfirst_N71232) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71198 = 0 ))
+        (( jfirst_N71232 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -93,20 +93,20 @@ KeyPressesAI__new_3() {
 functions -M KeyPressesAI__new_3 3 3
 KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_index=0 jfirst_N71481=0
+    local -i l_allBinaryLayerManager=0 l_index=0 jfirst_N71558=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     if (( jt(KeyPressesAI__uget_on(this)) )); then
         (( l_index = 0 ))
-        (( jfirst_N71481 = 1 ))
+        (( jfirst_N71558 = 1 ))
         while true; do
-            if (( (!jfirst_N71481) )); then
+            if (( (!jfirst_N71558) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71481 = 0 ))
+            (( jfirst_N71558 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(KeyPressesAI__uget_keys(this)))))) || (jexc != 0)) )); then
                 break
             fi
-            (( BasicAI__m_processKeyAI_1__hI(this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this), l_index))) ))
+            (( BasicAI__m_processKeyAI_1__hI__xint(this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this), l_index))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -121,14 +121,14 @@ functions -M KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 KeyPressesAI__m_toggle_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( (jt(jm_isOn_0(this)) && (jexc == 0)) )); then
-        (( jm_setOn_1__hZ(this, 0) ))
+        (( jm_setOn_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setOn_1__hZ(this, 1) ))
+        (( jm_setOn_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -138,7 +138,7 @@ KeyPressesAI__m_toggle_0() {
 functions -M KeyPressesAI__m_toggle_0 1 1
 KeyPressesAI__m_disable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setOn_1__hZ(this, 0) ))
+    (( jm_setOn_1__hZ__xboolean(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -147,7 +147,7 @@ KeyPressesAI__m_disable_0() {
 functions -M KeyPressesAI__m_disable_0 1 1
 KeyPressesAI__m_enable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setOn_1__hZ(this, 1) ))
+    (( jm_setOn_1__hZ__xboolean(this, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

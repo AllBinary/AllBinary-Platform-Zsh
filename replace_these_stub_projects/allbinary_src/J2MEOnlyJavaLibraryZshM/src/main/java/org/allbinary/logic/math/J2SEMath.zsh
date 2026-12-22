@@ -82,7 +82,7 @@ J2SEMath__m_abs_1__pD() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( (jt((jb((jf(l_value) < jf(jd(0.0)))))) ? jd((0.0 - jf(l_value))) : l_value) )); return
+    (( (jt((jb((jf(l_value) < jf(jd(0.0)))))) ? jd((-jf(l_value))) : l_value) )); return
     (( 0 )); return
 }
 functions -M J2SEMath__m_abs_1__pD 2 2
@@ -90,7 +90,7 @@ J2SEMath__m_absdouble_1__pD() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( (jt((jb((jf(l_value) < jf(jd(0.0)))))) ? jd((0.0 - jf(l_value))) : l_value) )); return
+    (( (jt((jb((jf(l_value) < jf(jd(0.0)))))) ? jd((-jf(l_value))) : l_value) )); return
     (( 0 )); return
 }
 functions -M J2SEMath__m_absdouble_1__pD 2 2

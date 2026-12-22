@@ -57,11 +57,11 @@ KeyFactoryInitializer__new_0() {
 functions -M KeyFactoryInitializer__new_0 0 0
 KeyFactoryInitializer__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(KeyFactoryInitializer__uget_logUtil(this), jgetf_START(KeyFactoryInitializer__uget_commonStrings(this)), this, jgetf_INIT(KeyFactoryInitializer__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(KeyFactoryInitializer__uget_logUtil(this), jgetf_START(KeyFactoryInitializer__uget_commonStrings(this)), this, jgetf_INIT(KeyFactoryInitializer__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initWithRange_2__hII(SmallIntegerSingletonFactory__s_getInstance_0(), 720, 6) ))
+    (( jm_initWithRange_2__hII__xint_int(SmallIntegerSingletonFactory__s_getInstance_0(), 720, 6) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

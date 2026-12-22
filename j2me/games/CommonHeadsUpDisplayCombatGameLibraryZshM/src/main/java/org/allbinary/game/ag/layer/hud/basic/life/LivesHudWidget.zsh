@@ -75,7 +75,7 @@ LivesHudWidget__new_4() {
 functions -M LivesHudWidget__new_4 4 4
 LivesHudWidget__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_maxLives=0 l_index=0 jfirst_N69809=0
+    local -i l_graphics=0 l_maxLives=0 l_index=0 jfirst_N69897=0
     (( l_graphics = p_graphics ))
     (( BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics) ))
     if (( (jexc != 0) )); then
@@ -86,12 +86,12 @@ LivesHudWidget__m_updateMeasurement_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69809 = 1 ))
+    (( jfirst_N69897 = 1 ))
     while true; do
-        if (( (!jfirst_N69809) )); then
+        if (( (!jfirst_N69897) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69809 = 0 ))
+        (( jfirst_N69897 = 0 ))
         if (( (!jt(jb((l_index < l_maxLives)))) )); then
             break
         fi
@@ -122,7 +122,7 @@ LivesHudWidget__m_setX_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX}
     local -i l_x=0
     (( l_x = p_x ))
-    (( BasicHud__m_setX_1__hI(this, l_x) ))
+    (( BasicHud__m_setX_1__hI__xint(this, l_x) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,16 +132,16 @@ LivesHudWidget__m_setX_1__pI() {
 functions -M LivesHudWidget__m_setX_1__pI 2 2
 LivesHudWidget__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_index=0 jfirst_N70275=0
+    local -i l_graphics=0 l_index=0 jfirst_N70444=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jm_get_0(jm_getLifeInterface_0(this)) ))
-    (( jfirst_N70275 = 1 ))
+    (( jfirst_N70444 = 1 ))
     while true; do
-        (( jfirst_N70275 = 0 ))
+        (( jfirst_N70444 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi

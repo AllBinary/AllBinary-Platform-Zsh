@@ -133,7 +133,7 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PropertiesJPanel__u_add_1__hO(this, PropertiesJPanel__uget_workAreaPropertiesJPanel(this)) ))
+    (( PropertiesJPanel__u_add_1__hO__xJPanel(this, PropertiesJPanel__uget_workAreaPropertiesJPanel(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -149,7 +149,7 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_copyVerticalJButton(this)) ))
+    (( jm_add_1__hO__xJButton(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_copyVerticalJButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -161,7 +161,7 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_copyHorizontalJButton(this)) ))
+    (( jm_add_1__hO__xJButton(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_copyHorizontalJButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -177,7 +177,7 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(PropertiesJPanel__uget_rotateJPanel(this), PropertiesJPanel__uget_rotateJButton(this)) ))
+    (( jm_add_1__hO__xJButton(PropertiesJPanel__uget_rotateJPanel(this), PropertiesJPanel__uget_rotateJButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -185,11 +185,11 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(PropertiesJPanel__uget_rotateJPanel(this), PropertiesJPanel__uget_angleJTextField(this)) ))
+    (( jm_add_1__hO__xJTextField(PropertiesJPanel__uget_rotateJPanel(this), PropertiesJPanel__uget_angleJTextField(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_rotateJPanel(this)) ))
+    (( jm_add_1__hO__xJPanel(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_rotateJPanel(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -205,7 +205,7 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(PropertiesJPanel__uget_jPanel7(this), PropertiesJPanel__uget_upJButton(this)) ))
+    (( jm_add_1__hO__xJButton(PropertiesJPanel__uget_jPanel7(this), PropertiesJPanel__uget_upJButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -217,11 +217,11 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(PropertiesJPanel__uget_jPanel7(this), PropertiesJPanel__uget_downJButton(this)) ))
+    (( jm_add_1__hO__xJButton(PropertiesJPanel__uget_jPanel7(this), PropertiesJPanel__uget_downJButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_jPanel7(this)) ))
+    (( jm_add_1__hO__xJPanel(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_jPanel7(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -237,7 +237,7 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(PropertiesJPanel__uget_jPanel8(this), PropertiesJPanel__uget_leftJButton(this)) ))
+    (( jm_add_1__hO__xJButton(PropertiesJPanel__uget_jPanel8(this), PropertiesJPanel__uget_leftJButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -249,15 +249,15 @@ PropertiesJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(PropertiesJPanel__uget_jPanel8(this), PropertiesJPanel__uget_rightJButton(this)) ))
+    (( jm_add_1__hO__xJButton(PropertiesJPanel__uget_jPanel8(this), PropertiesJPanel__uget_rightJButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_jPanel8(this)) ))
+    (( jm_add_1__hO__xJPanel(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_jPanel8(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PropertiesJPanel__u_add_1__hO(this, PropertiesJPanel__uget_modifierJPanel(this)) ))
+    (( PropertiesJPanel__u_add_1__hO__xJPanel(this, PropertiesJPanel__uget_modifierJPanel(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

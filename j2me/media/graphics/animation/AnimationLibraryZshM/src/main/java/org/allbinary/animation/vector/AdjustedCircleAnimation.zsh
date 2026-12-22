@@ -44,7 +44,7 @@ AdjustedCircleAnimation__s_createAnimation_5__pIIIIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initXY_2__hII(l_adjustedCircleAnimation, l_xAdjustment, l_yAdjustment) ))
+    (( jm_initXY_2__hII__xint_int(l_adjustedCircleAnimation, l_xAdjustment, l_yAdjustment) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -64,7 +64,7 @@ AdjustedCircleAnimation__s_createW_4__pIIIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_1__hI(l_adjustedCircleAnimation, l_innerWidth) ))
+    (( jm_init_1__hI__xint(l_adjustedCircleAnimation, l_innerWidth) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -131,11 +131,11 @@ AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setBasicColorP3_3__hOUI__xGraphics_0_int(AdjustedCircleAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
+    (( jm_setBasicColorP3_3__hOOI__xGraphics_BasicColor_int(AdjustedCircleAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawArc_6__hIIIIII(l_graphics, ji((l_x + AdjustedCircleAnimation__uget_xAdjustment(this))), ji((l_y + AdjustedCircleAnimation__uget_yAdjustment(this))), AdjustedCircleAnimation__uget_width(this), AdjustedCircleAnimation__uget_height(this), 0, AdjustedCircleAnimation__uget_TOTAL_ANGLE(this)) ))
+    (( jm_drawArc_6__hIIIIII__xint_int_int_int_int_int(l_graphics, ji((l_x + AdjustedCircleAnimation__uget_xAdjustment(this))), ji((l_y + AdjustedCircleAnimation__uget_yAdjustment(this))), AdjustedCircleAnimation__uget_width(this), AdjustedCircleAnimation__uget_height(this), 0, AdjustedCircleAnimation__uget_TOTAL_ANGLE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

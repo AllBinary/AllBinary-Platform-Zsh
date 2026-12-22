@@ -94,7 +94,7 @@ InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_itemInterface = jm_getItem_1__hS(l_inventoryEntityInterface, l_product) ))
+        (( l_itemInterface = jm_getItem_1__hS__xString(l_inventoryEntityInterface, l_product) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -103,15 +103,15 @@ InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendChild_1__hU(jm_getBaseNode_0(l_viewDocumentInterface), jm_toXmlNode_1__hU(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), jm_getDoc_0(l_viewDocumentInterface))) ))
+            (( jm_appendChild_1__hO__xNode(jm_getBaseNode_0(l_viewDocumentInterface), jm_toXmlNode_1__hO__xDocument(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), jm_getDoc_0(l_viewDocumentInterface))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_success = XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(l_viewDocumentInterface)) ))
+            (( l_success = XmlDocumentHelper__s_toString_1__hO__xDocument(jm_getDoc_0(l_viewDocumentInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_outputStr = jm_translate_1__hS(StoreTransformer__new_2(l_abeClientInformation, TransformInfoHttpSearch__new_1(l_searchRequest)), l_success) ))
+            (( l_outputStr = jm_translate_1__hS__xString(StoreTransformer__new_2(l_abeClientInformation, TransformInfoHttpSearch__new_1(l_searchRequest)), l_success) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -124,8 +124,8 @@ InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(InventorySearchProductUtil__uget_logUtil(this), jgetf_FAILURE(InventorySearchProductUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9e6ed33f3a67eb81)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(InventorySearchProductUtil__uget_logUtil(this), jgetf_FAILURE(InventorySearchProductUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9e6ed33f3a67eb81)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

@@ -88,8 +88,8 @@ CloudStreamUtil__m_getFile_1__pO__xAbFile() {
         (( 0 )); return
     fi
     if (( jt(jb((l_available > 0))) )); then
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_49d46e07f69e2972)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_49d46e07f69e2972)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -114,8 +114,8 @@ CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile() {
         (( 0 )); return
     fi
     if (( jt(jb((l_available > 0))) )); then
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_31f5bf04f3110efc)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_31f5bf04f3110efc)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -132,8 +132,8 @@ CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile() {
             (( 0 )); return
         fi
         if (( jt(jb((l_available > 0))) )); then
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_49d46e07f69e2972)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_putF_3__hSOS__xString_Any_String(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_49d46e07f69e2972)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -159,8 +159,8 @@ CloudStreamUtil__m_getFileLocal_1__pO__xAbFile() {
         (( 0 )); return
     fi
     if (( jt(jb((l_available > 0))) )); then
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_31f5bf04f3110efc)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(CloudStreamUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_31f5bf04f3110efc)), jr_strOfLong(l_available)), this, jr_str(jr_lit(jls_d391f95661861f72))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

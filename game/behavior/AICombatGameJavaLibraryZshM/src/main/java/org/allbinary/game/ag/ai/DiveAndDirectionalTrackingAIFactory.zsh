@@ -70,7 +70,7 @@ DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBina
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hUU(l_hashtable2, BasicAI__sget_AI_VISITOR(), LastKeyAIVisitorFactory__s_getInstance_0()) ))
+    (( jm_put_2__hOO__xInteger_LastKeyAIVisitor(l_hashtable2, BasicAI__sget_AI_VISITOR(), LastKeyAIVisitorFactory__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

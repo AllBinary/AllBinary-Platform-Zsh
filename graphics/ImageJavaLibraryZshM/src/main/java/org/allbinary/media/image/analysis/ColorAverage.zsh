@@ -38,15 +38,15 @@ ColorAverage__init_0() {
         (( 0 )); return
     fi
     (( ColorAverage__initFields(this) ))
-    (( jm_setAvgRed_1__hI(this, 0) ))
+    (( jm_setAvgRed_1__hD__xfloat(this, jd(0.0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAvgGreen_1__hI(this, 0) ))
+    (( jm_setAvgGreen_1__hD__xfloat(this, jd(0.0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAvgBlue_1__hI(this, 0) ))
+    (( jm_setAvgBlue_1__hD__xfloat(this, jd(0.0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -71,39 +71,39 @@ ColorAverage__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7d350c7f884bb978))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_7d350c7f884bb978))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendfloat_1__hD(l_stringBuffer, jm_getAvgRed_0(this)) ))
+    (( jm_appendfloat_1__hD__xfloat(l_stringBuffer, jm_getAvgRed_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7d350c7f884bb978))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_7d350c7f884bb978))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendfloat_1__hD(l_stringBuffer, jm_getAvgRed_0(this)) ))
+    (( jm_appendfloat_1__hD__xfloat(l_stringBuffer, jm_getAvgRed_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_eead7be6204ecb95))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_eead7be6204ecb95))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendfloat_1__hD(l_stringBuffer, jm_getAvgGreen_0(this)) ))
+    (( jm_appendfloat_1__hD__xfloat(l_stringBuffer, jm_getAvgGreen_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

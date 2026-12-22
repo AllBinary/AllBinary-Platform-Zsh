@@ -87,7 +87,7 @@ Intermission__m_setEnabled_1__pZ() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_notifyIntermission_1__hZ(Intermission__uget_intermissionEnableListener(this), l_enabled) ))
+    (( jm_notifyIntermission_1__hZ__xboolean(Intermission__uget_intermissionEnableListener(this), l_enabled) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

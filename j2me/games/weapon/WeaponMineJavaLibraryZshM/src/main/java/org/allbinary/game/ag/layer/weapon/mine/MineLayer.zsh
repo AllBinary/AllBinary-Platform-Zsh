@@ -53,7 +53,7 @@ MineLayer__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_viewPosition=${2/#$jMIN/$jMINX}
     local -i l_viewPosition=0
     (( l_viewPosition = p_viewPosition ))
-    (( SimpleWeaponLayer__init_8(this, MineLayer__sget_NAME(), RemoteInfo__sget_REMOTE_INFO(), ((-1)), jm_getMovmentInstance_0(NoMovementFactory__s_getInstance_0()), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(MineWeaponResources__s_getInstance_0())), 0), SimpleWeaponLayer__s_createDestroyed_0(), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 10, 10), l_viewPosition) ))
+    (( SimpleWeaponLayer__init_8(this, MineLayer__sget_NAME(), RemoteInfo__sget_REMOTE_INFO(), ((-1)), jm_getMovmentInstance_0(NoMovementFactory__s_getInstance_0()), jm_getInstance_1__hI__xint(jm_get_1__hS__xString(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(MineWeaponResources__s_getInstance_0())), 0), SimpleWeaponLayer__s_createDestroyed_0(), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 10, 10), l_viewPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,7 +79,7 @@ MineLayer__m_initXYZ_3__pIII() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_z = p_z ))
-    (( jm_setPosition_3__hIII(this, ji((l_x + 5)), ji((l_y + 5)), l_z) ))
+    (( jm_setPosition_3__hIII__xint_int_int(this, ji((l_x + 5)), ji((l_y + 5)), l_z) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,7 +87,7 @@ MineLayer__m_initXYZ_3__pIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0()) ))
+    (( jm_add_1__hO__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -110,7 +110,7 @@ MineLayer__m_getDamage_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_damageType=${2/#$jMIN/$jMINX}
     local -i l_damageType=0
     (( l_damageType = p_damageType ))
-    (( SimpleWeaponLayer__m_getDamage_1__hI(this, l_damageType) ))
+    (( SimpleWeaponLayer__m_getDamage_1__hI__xint(this, l_damageType) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -122,12 +122,12 @@ MineLayer__m_setDestroyed_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_destroyed=${2/#$jMIN/$jMINX}
     local -i l_destroyed=0
     (( l_destroyed = p_destroyed ))
-    (( SimpleWeaponLayer__m_setDestroyed_1__hZ(this, l_destroyed) ))
+    (( SimpleWeaponLayer__m_setDestroyed_1__hZ__xboolean(this, l_destroyed) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
-        (( jm_removeListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this) ))
+        (( jm_removeListener_1__hO__xEventListenerInterface(MineLayer__uget_viewPositionEventHandler(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

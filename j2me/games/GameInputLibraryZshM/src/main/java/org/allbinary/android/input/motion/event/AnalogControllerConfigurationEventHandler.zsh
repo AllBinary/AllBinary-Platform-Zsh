@@ -80,8 +80,8 @@ AnalogControllerConfigurationEventHandler__m_addListener_1__pO__xAnalogControlle
     local -i this=${1/#$jMIN/$jMINX} p_analogControllerConfigurationEventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_analogControllerConfigurationEventListenerInterface=0
     (( l_analogControllerConfigurationEventListenerInterface = p_analogControllerConfigurationEventListenerInterface ))
-    if (( (jt(jnot(jm_contains_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xAnalogControllerConfigurationEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface) ))
+    if (( (jt(jnot(jm_contains_1__hO__xAny(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(AnalogControllerConfigurationEventHandler__uget_list(this), l_analogControllerConfigurationEventListenerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -108,7 +108,7 @@ AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListene
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO__xEventListenerInterface(AnalogControllerConfigurationEventHandler__uget_list(this), l_eventListenerInterface) ))
+    (( jm_remove_1__hO__xAny(AnalogControllerConfigurationEventHandler__uget_list(this), l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -121,12 +121,12 @@ AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListene
 functions -M AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N67668=0 l_playerGameInput=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N67722=0 l_playerGameInput=0 l_e=0
     (( l_eventObject = p_eventObject ))
     (( l_index = jm_size_0(AnalogControllerConfigurationEventHandler__uget_list(this)) ))
-    (( jfirst_N67668 = 1 ))
+    (( jfirst_N67722 = 1 ))
     while true; do
-        (( jfirst_N67668 = 0 ))
+        (( jfirst_N67722 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -144,7 +144,7 @@ AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObj
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU__xString_0_String_0(AnalogControllerConfigurationEventHandler__uget_logUtil(this), jgetf_EXCEPTION(AnalogControllerConfigurationEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(AnalogControllerConfigurationEventHandler__uget_logUtil(this), jgetf_EXCEPTION(AnalogControllerConfigurationEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi

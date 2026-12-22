@@ -82,7 +82,7 @@ functions -M BasicQueue__m_remove_1__pO__xAny 2 2
 BasicQueue__m_removeLast_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_anyType=0
-    (( l_anyType = jm_get_1__hI(BasicQueue__uget_queueVector(this), ji((jm_size_0(BasicQueue__uget_queueVector(this)) - 1))) ))
+    (( l_anyType = jm_get_1__hI__xint(BasicQueue__uget_queueVector(this), ji((jm_size_0(BasicQueue__uget_queueVector(this)) - 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

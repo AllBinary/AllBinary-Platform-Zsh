@@ -53,7 +53,7 @@ BasicAIProcessor__init_6() {
     (( BasicAIProcessor__uset_geographicMapCellHistory(this, l_geographicMapCellHistory) ))
     (( BasicAIProcessor__uset_geographicMapCellPositionBasicArrayList(this, l_chosenPathList) ))
     (( BasicAIProcessor__uset_geographicMapCellPathHistoryInfo(this, l_geographicMapCellPathHistoryInfo) ))
-    (( jm_setName_1__hS(this, l_name) ))
+    (( jm_setName_1__hS__xString(this, l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -103,11 +103,11 @@ BasicAIProcessor__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPreviousOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_get_1__hI(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this), ji((jm_size_0(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this)) - 1)))) ))
+    (( jm_setPreviousOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_get_1__hI__xint(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this), ji((jm_size_0(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this)) - 1)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setNextOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_get_1__hI(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this), ji((jm_size_0(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this)) - 1)))) ))
+    (( jm_setNextOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_get_1__hI__xint(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this), ji((jm_size_0(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this)) - 1)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -149,11 +149,11 @@ BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO__xGeographicMapCellPo
 functions -M BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO__xGeographicMapCellPosition 2 2
 BasicAIProcessor__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setNextUnvisitedOnPathGeographicMapCellPosition_1__hU(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_getFirstUnvisited_0(jm_getGeographicMapCellHistory_0(this))) ))
+    (( jm_setNextUnvisitedOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_getFirstUnvisited_0(jm_getGeographicMapCellHistory_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setNextChosenOnPathGeographicMapCellPosition_1__hU(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_getNextUnvisitedOnPathGeographicMapCellPosition_0(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this))) ))
+    (( jm_setNextChosenOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_getNextUnvisitedOnPathGeographicMapCellPosition_0(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -166,7 +166,7 @@ BasicAIProcessor__m_processAI_2__pOO__xAllBinaryLayerManager_GeographicMapCellPo
     (( l_myManager = p_myManager ))
     (( l_currentGeographicMapCellPosition = p_currentGeographicMapCellPosition ))
     (( l_keyDirection = ((-1)) ))
-    if (( (jt(jm_contains_1__hO__xGeographicMapCellPosition(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this), l_currentGeographicMapCellPosition)) && (jexc == 0)) )); then
+    if (( (jt(jm_contains_1__hO__xAny(BasicAIProcessor__uget_geographicMapCellPositionBasicArrayList(this), l_currentGeographicMapCellPosition)) && (jexc == 0)) )); then
         (( jm_update_0(this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

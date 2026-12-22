@@ -96,19 +96,19 @@ FtpConfigurationMapping__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getServer_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this))) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getServer_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getUserName_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this))) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getUserName_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getPassword_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this))) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getPassword_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getPath_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this))) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getPath_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

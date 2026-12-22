@@ -75,7 +75,7 @@ CellPosition__m_getRow_0() {
 functions -M CellPosition__m_getRow_0 1 1
 CellPosition__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( CellPosition__s_toStringColRow_2__hII(jm_getColumn_0(this), jm_getRow_0(this)) )); return
+    (( CellPosition__s_toStringColRow_2__hII__xint_int(jm_getColumn_0(this), jm_getRow_0(this)) )); return
     (( 0 )); return
 }
 functions -M CellPosition__m_toString_0 1 1
@@ -84,7 +84,7 @@ CellPosition__s_toStringCellPosition_1__pO() {
     local -i l_basicGeographicMapCellPosition=0
     (( CellPosition__clinit() ))
     (( l_basicGeographicMapCellPosition = p_basicGeographicMapCellPosition ))
-    (( CellPosition__s_toStringColRow_2__hII(jm_getColumn_0(l_basicGeographicMapCellPosition), jm_getRow_0(l_basicGeographicMapCellPosition)) )); return
+    (( CellPosition__s_toStringColRow_2__hII__xint_int(jm_getColumn_0(l_basicGeographicMapCellPosition), jm_getRow_0(l_basicGeographicMapCellPosition)) )); return
     (( 0 )); return
 }
 functions -M CellPosition__s_toStringCellPosition_1__pO 1 1
@@ -102,23 +102,23 @@ CellPosition__s_toStringColRow_2__pII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_PARENTHESIS_OPEN(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_PARENTHESIS_OPEN(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_i_column) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_i_column) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_i_row) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_i_row) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_PARENTHESIS_CLOSE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_PARENTHESIS_CLOSE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

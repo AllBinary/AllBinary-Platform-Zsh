@@ -99,7 +99,7 @@ MyFormUtil__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_isOpenGL = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) ))
+    (( l_isOpenGL = jm_isDefault_1__hO__xFeature(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,14 +116,14 @@ MyFormUtil__m_updateMeasurement_1__pO__xGraphics() {
         (( 0 )); return
     fi
     if (( (jt(jb((jm_getLastHeight_0(l_displayInfo) < 320))) && (jexc == 0)) )); then
-        (( MyFormUtil__uset_popupMenuRectangle(this, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 0, 25), l_width, ji(((ji((jm_getHeight_0(l_font) * 4))) + 2)))) ))
+        (( MyFormUtil__uset_popupMenuRectangle(this, Rectangle__new_3(jm_createXY_2__hII__xint_int(l_pointFactory, 0, 25), l_width, ji(((ji((jm_getHeight_0(l_font) * 4))) + 2)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( MyFormUtil__uset_popupMenuRectangle(this, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 0, ji((jm_getLastHalfHeight_0(l_displayInfo) - 70))), l_width, (ji((jm_getHeight_0(l_font) * 5))))) ))
+        (( MyFormUtil__uset_popupMenuRectangle(this, Rectangle__new_3(jm_createXY_2__hII__xint_int(l_pointFactory, 0, ji((jm_getLastHalfHeight_0(l_displayInfo) - 70))), l_width, (ji((jm_getHeight_0(l_font) * 5))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

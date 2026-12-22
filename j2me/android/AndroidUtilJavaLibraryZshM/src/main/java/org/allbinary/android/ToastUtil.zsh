@@ -130,7 +130,7 @@ MakeToast__m_run_0() {
         (( 0 )); return
     fi
     while true; do
-        (( jm_show_0(Toast__s_makeText_3__hOSI__x0_String_int(MakeToast__uget_context(this), MakeToast__uget_string(this), MakeToast__uget_time(this))) ))
+        (( jm_show_0(Toast__s_makeText_3__hOSI__xContext_String_int(MakeToast__uget_context(this), MakeToast__uget_string(this), MakeToast__uget_time(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -143,7 +143,7 @@ MakeToast__m_run_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

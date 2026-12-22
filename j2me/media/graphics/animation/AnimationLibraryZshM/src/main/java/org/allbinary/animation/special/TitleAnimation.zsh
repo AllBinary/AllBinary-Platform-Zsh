@@ -181,19 +181,19 @@ TitleAnimation__m_getFrame_0() {
 functions -M TitleAnimation__m_getFrame_0 1 1
 TitleAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
-    local -i l_frame=0 l_index=0 jfirst_N71363=0
+    local -i l_frame=0 l_index=0 jfirst_N71600=0
     (( l_frame = p_frame ))
     (( l_index = 0 ))
-    (( jfirst_N71363 = 1 ))
+    (( jfirst_N71600 = 1 ))
     while true; do
-        if (( (!jfirst_N71363) )); then
+        if (( (!jfirst_N71600) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71363 = 0 ))
+        (( jfirst_N71600 = 0 ))
         if (( (!jt(jb((l_index < TitleAnimation__uget_sizeP(this))))) )); then
             break
         fi
-        (( jm_setFrame_1__hI(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_frame) ))
+        (( jm_setFrame_1__hI__xint(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_frame) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -206,7 +206,7 @@ TitleAnimation__m_setFrame_1__pI() {
 functions -M TitleAnimation__m_setFrame_1__pI 2 2
 TitleAnimation__m_setLastFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setFrame_1__hI(this, ji((jm_getSize_0(this) - 1))) ))
+    (( jm_setFrame_1__hI__xint(this, ji((jm_getSize_0(this) - 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -233,14 +233,14 @@ TitleAnimation__m_reset_0() {
 functions -M TitleAnimation__m_reset_0 1 1
 TitleAnimation__m_previousFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N71755=0
+    local -i l_index=0 jfirst_N72052=0
     (( l_index = 0 ))
-    (( jfirst_N71755 = 1 ))
+    (( jfirst_N72052 = 1 ))
     while true; do
-        if (( (!jfirst_N71755) )); then
+        if (( (!jfirst_N72052) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71755 = 0 ))
+        (( jfirst_N72052 = 0 ))
         if (( (!jt(jb((l_index < TitleAnimation__uget_sizeP(this))))) )); then
             break
         fi
@@ -262,7 +262,7 @@ TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int() {
     (( l_frame = p_frame ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setFrame_1__hI(this, l_frame) ))
+    (( jm_setFrame_1__hI__xint(this, l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -275,7 +275,7 @@ TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int() {
 functions -M TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int 5 5
 TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_ax=${3/#$jMIN/$jMINX} p_ay=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_ax=0 l_ay=0 l_x=0 l_deltaX=0 l_deltaY=0 l_index=0 jfirst_N72338=0
+    local -i l_graphics=0 l_ax=0 l_ay=0 l_x=0 l_deltaX=0 l_deltaY=0 l_index=0 jfirst_N72723=0
     (( l_graphics = p_graphics ))
     (( l_ax = p_ax ))
     (( l_ay = p_ay ))
@@ -289,12 +289,12 @@ TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_deltaX = 0 ))
     (( l_deltaY = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N72338 = 1 ))
+    (( jfirst_N72723 = 1 ))
     while true; do
-        if (( (!jfirst_N72338) )); then
+        if (( (!jfirst_N72723) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72338 = 0 ))
+        (( jfirst_N72723 = 0 ))
         if (( (!jt(jb((l_index < TitleAnimation__uget_sizeP(this))))) )); then
             break
         fi
@@ -307,7 +307,7 @@ TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
             break
         fi
         if (( (jt(jb((jr_aget(TitleAnimation__uget_basicColorArray(this), l_index) != TitleAnimation__uget_CLEAR_COLOR(this)))) && (jexc == 0)) )); then
-            (( jm_setBasicColorP_2__hOO__xGraphics_0(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index)) ))
+            (( jm_setBasicColorP_2__hOO__xGraphics_BasicColor(TitleAnimation__uget_basicSetColorUtil(this), l_graphics, jr_aget(TitleAnimation__uget_basicColorArray(this), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi

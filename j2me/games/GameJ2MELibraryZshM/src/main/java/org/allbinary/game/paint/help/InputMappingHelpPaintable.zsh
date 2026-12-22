@@ -129,7 +129,7 @@ InputMappingHelpPaintable__init_3() {
     fi
     (( InputMappingHelpPaintable__initFields(this) ))
     (( InputMappingHelpPaintable__uset_gameInputMappingArray(this, l_gameInputMappingArray) ))
-    (( jm_update_2__hOO(this, InputMappingHelpPaintable__uget_NONE(this), InputMappingHelpPaintable__uget_NONE(this)) ))
+    (( jm_update_2__hOO__xGameKey_Input(this, InputMappingHelpPaintable__uget_NONE(this), InputMappingHelpPaintable__uget_NONE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -163,7 +163,7 @@ InputMappingHelpPaintable__new_3() {
 functions -M InputMappingHelpPaintable__new_3 3 3
 InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_font=0 l_updateMyFontProperties=0 l_stringMaker=0 l_inputInfo=0 l_size=0 l_list=0 l_keyMappings=0 l_actionString=0 l_input=0 l_size2=0 l_index=0 jfirst_N73813=0 l_index2=0 jfirst_N74608=0
+    local -i l_graphics=0 l_font=0 l_updateMyFontProperties=0 l_stringMaker=0 l_inputInfo=0 l_size=0 l_list=0 l_keyMappings=0 l_actionString=0 l_input=0 l_size2=0 l_index=0 jfirst_N74042=0 l_index2=0 jfirst_N75040=0
     (( l_graphics = p_graphics ))
     (( l_font = jm_getFont_0(l_graphics) ))
     if (( (jexc != 0) )); then
@@ -216,12 +216,12 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
     (( l_input = 0 ))
     (( l_size2 = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N73813 = 1 ))
+    (( jfirst_N74042 = 1 ))
     while true; do
-        if (( (!jfirst_N73813) )); then
+        if (( (!jfirst_N74042) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73813 = 0 ))
+        (( jfirst_N74042 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -233,11 +233,11 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+        (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_actionString = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_aget(l_inputInfo, l_index)), jgetf_COLON(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this)))) ))
+        (( l_actionString = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, jr_aget(l_inputInfo, l_index)), jgetf_COLON(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this))), jgetf_SPACE(InputMappingHelpPaintable__uget_commonSeps(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -245,15 +245,15 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+        (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_aset(jgetf_keymappingBeginWidthArray(l_updateMyFontProperties), l_index, (jishr(jm_stringWidth_1__hS(l_font, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_aget(jgetf_actionStringArray(l_updateMyFontProperties), l_index)), l_keyMappings))), 1))) ))
+        (( jr_aset(jgetf_keymappingBeginWidthArray(l_updateMyFontProperties), l_index, (jishr(jm_stringWidth_1__hS__xString(l_font, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, jr_aget(jgetf_actionStringArray(l_updateMyFontProperties), l_index)), l_keyMappings))), 1))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_aset(jgetf_actionStringDeltaXArray(l_updateMyFontProperties), l_index, jm_stringWidth_1__hS(l_font, l_actionString)) ))
+        (( jr_aset(jgetf_actionStringDeltaXArray(l_updateMyFontProperties), l_index, jm_stringWidth_1__hS__xString(l_font, l_actionString)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -274,12 +274,12 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
             break
         fi
         (( l_index2 = 0 ))
-        (( jfirst_N74608 = 1 ))
+        (( jfirst_N75040 = 1 ))
         while true; do
-            if (( (!jfirst_N74608) )); then
+            if (( (!jfirst_N75040) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
-            (( jfirst_N74608 = 0 ))
+            (( jfirst_N75040 = 0 ))
             if (( (!jt(jb((l_index2 < l_size2)))) )); then
                 break
             fi
@@ -287,7 +287,7 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jr_aset(jr_aget(jgetf_inputDeltaXArray(l_updateMyFontProperties), l_index), l_index2, jm_stringWidth_1__hS(l_font, jm_getName_0(l_input))) ))
+            (( jr_aset(jr_aget(jgetf_inputDeltaXArray(l_updateMyFontProperties), l_index), l_index2, jm_stringWidth_1__hS__xString(l_font, jm_getName_0(l_input))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -322,7 +322,7 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
                 break
             fi
             if (( (jt(jb((jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2) != InputMappingHelpPaintable__uget_EMPTY_STRING(this)))) && (jexc == 0)) )); then
-                (( jr_aset(jr_aget(jgetf_sepWidthArray(l_updateMyFontProperties), l_index), l_index2, jm_stringWidth_1__hS(l_font, jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2))) ))
+                (( jr_aset(jr_aget(jgetf_sepWidthArray(l_updateMyFontProperties), l_index), l_index2, jm_stringWidth_1__hS__xString(l_font, jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -347,14 +347,14 @@ InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics() {
 functions -M InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
     local -i this=${1/#$jMIN/$jMINX} p_selectedGameKey=${2/#$jMIN/$jMINX} p_selectedInput=${3/#$jMIN/$jMINX}
-    local -i l_selectedGameKey=0 l_selectedInput=0 l_stringMaker=0 l_gameKeyMapping=0 l_size=0 l_keyInfo=0 l_keyMappingArray=0 l_actionBasicColor=0 l_inputBasicColorArray=0 l_gameInputMapping=0 l_gameKey=0 l_list=0 l_index=0 jfirst_N76295=0 l_size2=0 l_index2=0 jfirst_N76523=0 l_indexOfSelectedInput=0
+    local -i l_selectedGameKey=0 l_selectedInput=0 l_stringMaker=0 l_gameKeyMapping=0 l_size=0 l_keyInfo=0 l_keyMappingArray=0 l_actionBasicColor=0 l_inputBasicColorArray=0 l_gameInputMapping=0 l_gameKey=0 l_list=0 l_index=0 jfirst_N77059=0 l_size2=0 l_index2=0 jfirst_N77338=0 l_indexOfSelectedInput=0
     (( l_selectedGameKey = p_selectedGameKey ))
     (( l_selectedInput = p_selectedInput ))
     (( l_stringMaker = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jr_lit(jls_57a7651715cc2aa9))), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(jr_lit(jls_585714383829d4ee))), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jr_lit(jls_57a7651715cc2aa9))), jm_toString_1__hO__xAny(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_str(jr_lit(jls_585714383829d4ee))), jm_toString_1__hO__xAny(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -386,12 +386,12 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
     (( l_gameKey = 0 ))
     (( l_list = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N76295 = 1 ))
+    (( jfirst_N77059 = 1 ))
     while true; do
-        if (( (!jfirst_N76295) )); then
+        if (( (!jfirst_N77059) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N76295 = 0 ))
+        (( jfirst_N77059 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -403,7 +403,7 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey) ))
+        (( l_list = jm_getMappedInput_1__hO__xInput(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -416,12 +416,12 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
             break
         fi
         (( l_index2 = 0 ))
-        (( jfirst_N76523 = 1 ))
+        (( jfirst_N77338 = 1 ))
         while true; do
-            if (( (!jfirst_N76523) )); then
+            if (( (!jfirst_N77338) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
-            (( jfirst_N76523 = 0 ))
+            (( jfirst_N77338 = 0 ))
             if (( (!jt(jb((l_index2 < l_size2)))) )); then
                 break
             fi
@@ -434,11 +434,11 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
             break
         fi
         if (( jt(jb((l_gameKey == l_selectedGameKey))) )); then
-            (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+            (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_d6ed514c794b536e))), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, jr_str(jr_lit(jls_d6ed514c794b536e))), jm_toString_1__hO__xAny(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -446,16 +446,16 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_indexOfSelectedInput = jm_indexOf_1__hO__xInput(l_list, l_selectedInput) ))
+            (( l_indexOfSelectedInput = jm_indexOf_1__hO__xAny(l_list, l_selectedInput) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_indexOfSelectedInput >= 0))) )); then
-                (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_915838030b0ada29))), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, jr_str(jr_lit(jls_915838030b0ada29))), jm_toString_1__hO__xAny(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -495,7 +495,7 @@ InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input() {
 functions -M InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input 3 3
 InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_keyList=${2/#$jMIN/$jMINX}
-    local -i l_keyList=0 l_stringBuffer=0 l_key=0 l_size=0 l_index=0 jfirst_N77712=0
+    local -i l_keyList=0 l_stringBuffer=0 l_key=0 l_size=0 l_index=0 jfirst_N78802=0
     (( l_keyList = p_keyList ))
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -507,12 +507,12 @@ InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N77712 = 1 ))
+    (( jfirst_N78802 = 1 ))
     while true; do
-        if (( (!jfirst_N77712) )); then
+        if (( (!jfirst_N78802) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77712 = 0 ))
+        (( jfirst_N78802 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -520,13 +520,13 @@ InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_key)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(l_key)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((ji((l_index + 1)) < jm_size_0(l_keyList)))) && (jexc == 0)) )); then
             if (( (jt(jb((jm_size_0(l_keyList) == 2))) && (jexc == 0)) )); then
-                (( jm_append_1__hS(l_stringBuffer, InputMappingHelpPaintable__sget_AND()) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, InputMappingHelpPaintable__sget_AND()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -534,14 +534,14 @@ InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
                 break
             else
                 if (( (jt(jb((ji((l_index + 2)) == jm_size_0(l_keyList)))) && (jexc == 0)) )); then
-                    (( jm_append_1__hS(l_stringBuffer, InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND()) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, InputMappingHelpPaintable__sget_MORE_THAN_TWO_IN_LIST_AND()) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 elif (( (jexc != 0) )); then
                     break
                 else
-                    (( jm_append_1__hS(l_stringBuffer, InputMappingHelpPaintable__sget_SEP()) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, InputMappingHelpPaintable__sget_SEP()) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -560,7 +560,7 @@ InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList() {
 functions -M InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList 2 2
 InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_halfWidth=0 l_inputInfo=0 l_size=0 l_y=0 l_deltaX=0 l_size2=0 l_actionString=0 l_input=0 l_list=0 l_sep=0 l_beginWidth=0 l_index=0 jfirst_N78746=0 l_index2=0 jfirst_N79208=0
+    local -i l_graphics=0 l_halfWidth=0 l_inputInfo=0 l_size=0 l_y=0 l_deltaX=0 l_size2=0 l_actionString=0 l_input=0 l_list=0 l_sep=0 l_beginWidth=0 l_index=0 jfirst_N80019=0 l_index2=0 jfirst_N80607=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
@@ -570,11 +570,11 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColor_1__hI(l_graphics, jm_intValue_0(InputMappingHelpPaintable__uget_basicColor(this))) ))
+    (( jm_setColor_1__hI__xint(l_graphics, jm_intValue_0(InputMappingHelpPaintable__uget_basicColor(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hSIII(l_graphics, InputMappingHelpPaintable__uget_title(this), ji((l_halfWidth - InputMappingHelpPaintable__uget_titleBeginWidth(this))), jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), InputMappingHelpPaintable__uget_anchor(this)) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, InputMappingHelpPaintable__uget_title(this), ji((l_halfWidth - InputMappingHelpPaintable__uget_titleBeginWidth(this))), jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), InputMappingHelpPaintable__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -592,12 +592,12 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
     (( l_sep = 0 ))
     (( l_beginWidth = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N78746 = 1 ))
+    (( jfirst_N80019 = 1 ))
     while true; do
-        if (( (!jfirst_N78746) )); then
+        if (( (!jfirst_N80019) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78746 = 0 ))
+        (( jfirst_N80019 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -618,7 +618,7 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setColor_1__hI(l_graphics, jm_intValue_0(jr_aget(InputMappingHelpPaintable__uget_actionBasicColor(this), l_index))) ))
+        (( jm_setColor_1__hI__xint(l_graphics, jm_intValue_0(jr_aget(InputMappingHelpPaintable__uget_actionBasicColor(this), l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -626,7 +626,7 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_drawString_4__hSIII(l_graphics, l_actionString, ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this)) ))
+        (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, l_actionString, ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -635,12 +635,12 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
             break
         fi
         (( l_index2 = 0 ))
-        (( jfirst_N79208 = 1 ))
+        (( jfirst_N80607 = 1 ))
         while true; do
-            if (( (!jfirst_N79208) )); then
+            if (( (!jfirst_N80607) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
-            (( jfirst_N79208 = 0 ))
+            (( jfirst_N80607 = 0 ))
             if (( (!jt(jb((l_index2 < l_size2)))) )); then
                 break
             fi
@@ -648,11 +648,11 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setColor_1__hI(l_graphics, jm_intValue_0(jr_aget(jr_aget(InputMappingHelpPaintable__uget_inputBasicColorArray(this), l_index), l_index2))) ))
+            (( jm_setColor_1__hI__xint(l_graphics, jm_intValue_0(jr_aget(jr_aget(InputMappingHelpPaintable__uget_inputBasicColorArray(this), l_index), l_index2))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_drawString_4__hSIII(l_graphics, jm_getName_0(l_input), ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this)) ))
+            (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jm_getName_0(l_input), ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -664,11 +664,11 @@ InputMappingHelpPaintable__m_paint_1__pO__xGraphics() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setColor_1__hI(l_graphics, jm_intValue_0(InputMappingHelpPaintable__uget_basicColor(this))) ))
+            (( jm_setColor_1__hI__xint(l_graphics, jm_intValue_0(InputMappingHelpPaintable__uget_basicColor(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_drawString_4__hSIII(l_graphics, l_sep, ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this)) ))
+            (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, l_sep, ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi

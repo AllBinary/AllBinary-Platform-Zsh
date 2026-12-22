@@ -49,43 +49,43 @@ NumberInSameGroupSequence__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_ZERO(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 100)) ))
+    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_ZERO(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 100)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_ONE(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 101)) ))
+    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_ONE(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 101)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_TWO(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 102)) ))
+    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_TWO(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 102)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_THREE(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 103)) ))
+    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_THREE(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 103)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_FOUR(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 104)) ))
+    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_FOUR(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 104)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_FIVE(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 105)) ))
+    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_FIVE(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 105)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_SIX(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 106)) ))
+    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_SIX(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 106)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_SEVEN(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 107)) ))
+    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_SEVEN(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 107)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_EIGHT(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 108)) ))
+    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_EIGHT(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 108)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_NINE(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 109)) ))
+    (( NumberInSameGroupSequence__uset_NUMBER_ON_SAME_TEAM_SEQUENCE_NINE(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 109)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

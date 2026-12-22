@@ -82,7 +82,7 @@ ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_colorCacheable = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger) ))
+        (( l_colorCacheable = jm_get_1__hO__xAny(l_automaticCacheInterface, l_colorInteger) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -94,7 +94,7 @@ ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_colorCacheable2 = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger) ))
+        (( l_colorCacheable2 = jm_get_1__hO__xAny(l_automaticCacheInterface, l_colorInteger) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -111,7 +111,7 @@ ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint() {
             elif (( (jexc != 0) )); then
                 (( 0 )); return
             else
-                (( jm_add_1__hU(l_imageComparisonInfo, PixelDeltaFactory__s_getInstance_4__hIIII(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2)) ))
+                (( jm_add_1__hO__xPixelDelta(l_imageComparisonInfo, PixelDeltaFactory__s_getInstance_4__hIIII__xint_int_int_int(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -142,7 +142,7 @@ ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int
 functions -M ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int 6 6
 ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage1=${2/#$jMIN/$jMINX} p_bufferedImage2=${3/#$jMIN/$jMINX} p_frameOne=${4/#$jMIN/$jMINX} p_frameTwo=${5/#$jMIN/$jMINX} p_tolerance=${6/#$jMIN/$jMINX} p_name=${7/#$jMIN/$jMINX}
-    local -i l_bufferedImage1=0 l_bufferedImage2=0 l_frameOne=0 l_frameTwo=0 l_tolerance=0 l_name=0 l_imageComparisonInfo=0 l_indexY=0 jfirst_N70214=0 l_indexX=0 jfirst_N70222=0
+    local -i l_bufferedImage1=0 l_bufferedImage2=0 l_frameOne=0 l_frameTwo=0 l_tolerance=0 l_name=0 l_imageComparisonInfo=0 l_indexY=0 jfirst_N70455=0 l_indexX=0 jfirst_N70463=0
     (( l_bufferedImage1 = p_bufferedImage1 ))
     (( l_bufferedImage2 = p_bufferedImage2 ))
     (( l_frameOne = p_frameOne ))
@@ -160,26 +160,26 @@ ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_in
         (( 0 )); return
     fi
     (( l_indexY = 0 ))
-    (( jfirst_N70214 = 1 ))
+    (( jfirst_N70455 = 1 ))
     while true; do
-        if (( (!jfirst_N70214) )); then
+        if (( (!jfirst_N70455) )); then
             (( l_indexY = ji((l_indexY + 1)) ))
         fi
-        (( jfirst_N70214 = 0 ))
+        (( jfirst_N70455 = 0 ))
         if (( ((!jt(jb((l_indexY < jgetf_imageHeight(l_imageComparisonInfo))))) || (jexc != 0)) )); then
             break
         fi
         (( l_indexX = 0 ))
-        (( jfirst_N70222 = 1 ))
+        (( jfirst_N70463 = 1 ))
         while true; do
-            if (( (!jfirst_N70222) )); then
+            if (( (!jfirst_N70463) )); then
                 (( l_indexX = ji((l_indexX + 1)) ))
             fi
-            (( jfirst_N70222 = 0 ))
+            (( jfirst_N70463 = 0 ))
             if (( ((!jt(jb((l_indexX < jgetf_imageWidth(l_imageComparisonInfo))))) || (jexc != 0)) )); then
                 break
             fi
-            (( jm_process_2__hOU__xImageComparisonResult_0(this, l_imageComparisonInfo, jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_indexX, l_indexY)) ))
+            (( jm_process_2__hOO__xImageComparisonResult_GPoint(this, l_imageComparisonInfo, jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), l_indexX, l_indexY)) ))
             if (( (jexc != 0) )); then
                 break
             fi

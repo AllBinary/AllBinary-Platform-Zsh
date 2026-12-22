@@ -69,7 +69,7 @@ CustomGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_process_2__hUI__x0_int(CustomGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), CustomGravityConstantVelocityMovement__uget_customGravity(this)) ))
+    (( jm_process_2__hOI__xBasicVelocityProperties_int(CustomGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), CustomGravityConstantVelocityMovement__uget_customGravity(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

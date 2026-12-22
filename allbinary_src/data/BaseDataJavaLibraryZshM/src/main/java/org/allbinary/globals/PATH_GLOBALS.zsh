@@ -67,11 +67,11 @@ PATH_GLOBALS__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_da6a6365dce98b90))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_da6a6365dce98b90))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(l_abPathData)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(l_abPathData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,19 +79,19 @@ PATH_GLOBALS__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PATH_GLOBALS__uget_DATA_PATH(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PATH_GLOBALS__uget_DATA_PATH(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_INIT(CommonStrings__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_INIT(CommonStrings__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(l_abPathData)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(l_abPathData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -99,19 +99,19 @@ PATH_GLOBALS__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PATH_GLOBALS__uget_DATA_PATH(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PATH_GLOBALS__uget_DATA_PATH(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(l_abPathData)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(l_abPathData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -119,19 +119,19 @@ PATH_GLOBALS__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PATH_GLOBALS__uget_DATA_PATH(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PATH_GLOBALS__uget_DATA_PATH(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_8d733c73efca770d))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_8d733c73efca770d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(l_abPathData)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(l_abPathData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -139,19 +139,19 @@ PATH_GLOBALS__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PATH_GLOBALS__uget_INIT_PATH(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PATH_GLOBALS__uget_INIT_PATH(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_81e88dc64ea0c332))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_81e88dc64ea0c332))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(l_abPathData)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(l_abPathData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

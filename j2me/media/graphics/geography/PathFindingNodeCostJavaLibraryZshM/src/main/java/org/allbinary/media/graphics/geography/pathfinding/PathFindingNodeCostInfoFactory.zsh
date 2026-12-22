@@ -99,11 +99,11 @@ PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPositi
             (( 0 )); return
         fi
     else
-        (( jm_setCostFromStart_1__hL(l_pathFindingNodeCostInfo, l_costFromStart) ))
+        (( jm_setCostFromStart_1__hL__xlong(l_pathFindingNodeCostInfo, l_costFromStart) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setCostToEnd_1__hL(l_pathFindingNodeCostInfo, l_costToEnd) ))
+        (( jm_setCostToEnd_1__hL__xlong(l_pathFindingNodeCostInfo, l_costToEnd) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

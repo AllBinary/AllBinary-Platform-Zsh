@@ -130,7 +130,7 @@ ShaderComposite__m_init_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0
     (( l_gl = p_gl ))
-    (( ShaderComposite__uset_programHandle(this, jm_init_3__hOAU__xGL10_0_0(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jgetf_attributeArray(ShaderComposite__uget_compositeShaderUpdater(this)))) ))
+    (( ShaderComposite__uset_programHandle(this, jm_init_3__hOAA__xGL10_ShaderA_StringA(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jgetf_attributeArray(ShaderComposite__uget_compositeShaderUpdater(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

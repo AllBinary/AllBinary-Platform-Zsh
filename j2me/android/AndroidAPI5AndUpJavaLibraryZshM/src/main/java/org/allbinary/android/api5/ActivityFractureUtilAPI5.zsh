@@ -95,15 +95,15 @@ ActivityFractureUtilAPI5__m_process_1__pO__xActivity() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTouch_1__hZ(l_touchScreenFactory, jm_isTouch_1__hO__xActivity(this, l_activity)) ))
+    (( jm_setTouch_1__hZ__xboolean(l_touchScreenFactory, jm_isTouch_1__hO__xActivity(this, l_activity)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMultiTouch_1__hZ(l_touchScreenFactory, jm_isMultiTouch_1__hO__xActivity(this, l_activity)) ))
+    (( jm_setMultiTouch_1__hZ__xboolean(l_touchScreenFactory, jm_isMultiTouch_1__hO__xActivity(this, l_activity)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMultiTouchDistinct_1__hZ(l_touchScreenFactory, jm_isMultiTouchDistinct_1__hO__xActivity(this, l_activity)) ))
+    (( jm_setMultiTouchDistinct_1__hZ__xboolean(l_touchScreenFactory, jm_isMultiTouchDistinct_1__hO__xActivity(this, l_activity)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,7 +115,7 @@ ActivityFractureUtilAPI5__m_process_1__pO__xActivity() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_touchScreenFactory), this, jgetf_PROCESS(l_commonStrings)) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(l_touchScreenFactory), this, jgetf_PROCESS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

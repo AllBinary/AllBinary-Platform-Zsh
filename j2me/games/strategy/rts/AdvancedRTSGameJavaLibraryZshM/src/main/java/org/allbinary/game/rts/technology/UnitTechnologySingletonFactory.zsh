@@ -74,23 +74,23 @@ UnitTechnologySingletonFactory__new_0() {
 functions -M UnitTechnologySingletonFactory__new_0 0 0
 UnitTechnologySingletonFactory__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setDamage_1__hI(this, 0) ))
+    (( jm_setDamage_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHealth_1__hI(this, 0) ))
+    (( jm_setHealth_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setReload_1__hI(this, 0) ))
+    (( jm_setReload_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRepair_1__hI(this, 0) ))
+    (( jm_setRepair_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSpeed_1__hI(this, 0) ))
+    (( jm_setSpeed_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

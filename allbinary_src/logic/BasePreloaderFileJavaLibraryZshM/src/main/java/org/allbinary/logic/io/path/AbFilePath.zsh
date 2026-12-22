@@ -47,15 +47,15 @@ AbFilePath__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AbFilePath__uset_schema(this, jm_getSchema_1__hS(this, l_aPath)) ))
+    (( AbFilePath__uset_schema(this, jm_getSchema_1__hS__xString(this, l_aPath)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setName_1__hS(this, jm_getNameFromPath_1__hS(l_pathData, l_aPath)) ))
+    (( jm_setName_1__hS__xString(this, jm_getNameFromPath_1__hS__xString(l_pathData, l_aPath)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPath_1__hS(this, jm_adjust_1__hS(l_abPathUtil, jm_getPathFromPath_1__hS(this, jm_toString_0(jm_removeNameFromPath_1__hS(l_abPathUtil, l_aPath))))) ))
+    (( jm_setPath_1__hS__xString(this, jm_adjust_1__hS__xString(l_abPathUtil, jm_getPathFromPath_1__hS__xString(this, jm_toString_0(jm_removeNameFromPath_1__hS__xString(l_abPathUtil, l_aPath))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

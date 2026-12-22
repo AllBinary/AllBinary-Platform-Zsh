@@ -50,7 +50,7 @@ OrderItemsEntity__init_0() {
         (( 0 )); return
     fi
     (( OrderItemsEntity__initFields(this) ))
-    (( jm_setTableName_1__hS(this, OrderItemsEntity__uget_tableName(this)) ))
+    (( jm_setTableName_1__hS__xString(this, OrderItemsEntity__uget_tableName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -70,7 +70,7 @@ OrderItemsEntity__new_0() {
 functions -M OrderItemsEntity__new_0 0 0
 OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_userName=${2/#$jMIN/$jMINX} p_order=${3/#$jMIN/$jMINX}
-    local -i l_userName=0 l_order=0 l_vector=0 l_basket=0 l_items=0 l_ZERO_STRING=0 l_EMPTY_STRING=0 l_inventoryEntity=0 l_itemsArray=0 l_itemsSize=0 l_i=0 jfirst_N79556=0 l_item=0 l_itemInterface=0 l_e=0
+    local -i l_userName=0 l_order=0 l_vector=0 l_basket=0 l_items=0 l_ZERO_STRING=0 l_EMPTY_STRING=0 l_inventoryEntity=0 l_itemsArray=0 l_itemsSize=0 l_i=0 jfirst_N79622=0 l_item=0 l_itemInterface=0 l_e=0
     (( l_userName = p_userName ))
     (( l_order = p_order ))
     (( l_vector = BasicArrayListD__new_0() ))
@@ -107,12 +107,12 @@ OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface() {
             break
         fi
         (( l_i = 0 ))
-        (( jfirst_N79556 = 1 ))
+        (( jfirst_N79622 = 1 ))
         while true; do
-            if (( (!jfirst_N79556) )); then
+            if (( (!jfirst_N79622) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N79556 = 0 ))
+            (( jfirst_N79622 = 0 ))
             if (( (!jt(jb((l_i < l_itemsSize)))) )); then
                 break
             fi
@@ -120,7 +120,7 @@ OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_itemInterface = jm_getItem_1__hS(l_inventoryEntity, l_item) ))
+            (( l_itemInterface = jm_getItem_1__hS__xString(l_inventoryEntity, l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -128,175 +128,175 @@ OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getNext_0(OrderItemIdGenerator__new_0())) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getNext_0(OrderItemIdGenerator__new_0())) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getId_0(l_order)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getId_0(l_order)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jgetf_INTEGER_MAX_VALUE_STRING(TableDataFactory__s_getInstance_0())) ))
+            (( jm_add_1__hO__xAny(l_vector, jgetf_INTEGER_MAX_VALUE_STRING(TableDataFactory__s_getInstance_0())) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_userName) ))
+            (( jm_add_1__hO__xAny(l_vector, l_userName) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getStoreName_0(l_order)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getStoreName_0(l_order)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getId_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getId_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_toString_0(jm_getNumberOf_1__hS(l_basket, l_item))) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_toString_0(jm_getNumberOf_1__hS__xString(l_basket, l_item))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getNewOrUsed_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getNewOrUsed_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getSummary_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getSummary_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getDistributor_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getDistributor_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getIdUsedByDistributor_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getIdUsedByDistributor_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getProducedBy_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getProducedBy_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getProductionDate_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getProductionDate_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getStartProductionDate_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getStartProductionDate_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getDescription_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getDescription_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getKeywords_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getKeywords_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getCategory_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getCategory_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getType_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getType_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getSmallImage_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getSmallImage_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getMediumImage_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getMediumImage_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getLargeImage_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getLargeImage_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getWeight_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getWeight_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_toString_0(jm_getPrice_0(l_itemInterface))) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_toString_0(jm_getPrice_0(l_itemInterface))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getComment_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getComment_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getCustoms_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getCustoms_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getDownloads_0(l_itemInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getDownloads_0(l_itemInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_EMPTY_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_EMPTY_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_ZERO_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_ZERO_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_ZERO_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_ZERO_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_ZERO_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_ZERO_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_ZERO_STRING) ))
+            (( jm_add_1__hO__xAny(l_vector, l_ZERO_STRING) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -308,8 +308,8 @@ OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(OrderItemsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c60624e2f2627e77)), jr_strOfLong(jm_size_0(l_items))), this, OrderItemsEntity__uget_INSERT(this)) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(OrderItemsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c60624e2f2627e77)), jr_strOfLong(jm_size_0(l_items))), this, OrderItemsEntity__uget_INSERT(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -321,8 +321,8 @@ OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderItemsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3c5a15524b0c048b)), jm_toString_0(l_vector)), this, OrderItemsEntity__uget_INSERT(this), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderItemsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3c5a15524b0c048b)), jm_toString_0(l_vector)), this, OrderItemsEntity__uget_INSERT(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -372,8 +372,8 @@ OrderItemsEntity__m_setStatus_3__pSSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderItemsEntity__uget_logUtil(this), jgetf_FAILURE(OrderItemsEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b8dea85dbbee0f66)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderItemsEntity__uget_logUtil(this), jgetf_FAILURE(OrderItemsEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b8dea85dbbee0f66)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -389,10 +389,10 @@ OrderItemsEntity__m_setStatus_3__pSSS() {
 functions -M OrderItemsEntity__m_setStatus_3__pSSS 4 4
 OrderItemsEntity__m_isEverythingShipped_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_orderId=${2/#$jMIN/$jMINX}
-    local -i l_orderId=0 l_itemStatusVector=0 l_size=0 l_index=0 jfirst_N82396=0 l_status=0 l_e=0
+    local -i l_orderId=0 l_itemStatusVector=0 l_size=0 l_index=0 jfirst_N83018=0 l_status=0 l_e=0
     (( l_orderId = p_orderId ))
     while true; do
-        (( l_itemStatusVector = AbSqlBean__m_getColumnWhere_3__hSSS(this, OrderHistoryData__sget_STATUS(), OrderData__sget_ID(), l_orderId) ))
+        (( l_itemStatusVector = AbSqlBean__m_getColumnWhere_3__hSSS__xString_String_String(this, OrderHistoryData__sget_STATUS(), OrderData__sget_ID(), l_orderId) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -401,16 +401,16 @@ OrderItemsEntity__m_isEverythingShipped_1__pS() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N82396 = 1 ))
+        (( jfirst_N83018 = 1 ))
         while true; do
-            if (( (!jfirst_N82396) )); then
+            if (( (!jfirst_N83018) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N82396 = 0 ))
+            (( jfirst_N83018 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_status = jm_get_1__hI(l_itemStatusVector, l_index) ))
+            (( l_status = jm_get_1__hI__xint(l_itemStatusVector, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -429,8 +429,8 @@ OrderItemsEntity__m_isEverythingShipped_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderItemsEntity__uget_logUtil(this), jgetf_FAILURE(OrderItemsEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_051936dc2793d0aa)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderItemsEntity__uget_logUtil(this), jgetf_FAILURE(OrderItemsEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_051936dc2793d0aa)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -447,7 +447,7 @@ OrderItemsEntity__m_isEverythingShipped_1__pS() {
 functions -M OrderItemsEntity__m_isEverythingShipped_1__pS 2 2
 OrderItemsEntity__m_getBasketReview_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_orderId=${2/#$jMIN/$jMINX}
-    local -i l_orderId=0 l_basketReview=0 l_keyValues=0 l_items=0 l_entryData=0 l_EMPTY_STRING=0 l_itemsArray=0 l_itemsSize=0 l_i=0 jfirst_N83267=0 l_itemHashMap=0 l_item=0 l_e=0
+    local -i l_orderId=0 l_basketReview=0 l_keyValues=0 l_items=0 l_entryData=0 l_EMPTY_STRING=0 l_itemsArray=0 l_itemsSize=0 l_i=0 jfirst_N84026=0 l_itemHashMap=0 l_item=0 l_e=0
     (( l_orderId = p_orderId ))
     while true; do
         (( l_basketReview = BasketReview__new_0() ))
@@ -484,12 +484,12 @@ OrderItemsEntity__m_getBasketReview_1__pS() {
                 break
             fi
             (( l_i = 0 ))
-            (( jfirst_N83267 = 1 ))
+            (( jfirst_N84026 = 1 ))
             while true; do
-                if (( (!jfirst_N83267) )); then
+                if (( (!jfirst_N84026) )); then
                     (( l_i = ji((l_i + 1)) ))
                 fi
-                (( jfirst_N83267 = 0 ))
+                (( jfirst_N84026 = 0 ))
                 if (( (!jt(jb((l_i < l_itemsSize)))) )); then
                     break
                 fi
@@ -552,8 +552,8 @@ OrderItemsEntity__m_getBasketReview_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderItemsEntity__uget_logUtil(this), jgetf_FAILURE(OrderItemsEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_2fa2b4cdc501204e)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderItemsEntity__uget_logUtil(this), jgetf_FAILURE(OrderItemsEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_2fa2b4cdc501204e)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -579,371 +579,371 @@ OrderItemsEntity__m_createTableStatement_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_cd23a6f54e3e4d93))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_cd23a6f54e3e4d93))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderItemsEntity__uget_tableName(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderItemsEntity__uget_tableName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7ab623058270858a))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_7ab623058270858a))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_ID(l_entryData)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ID(l_entryData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderData__sget_ID()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderData__sget_ID()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingMethodData__sget_GROUP()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingMethodData__sget_GROUP()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, UserData__sget_USERNAME()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, UserData__sget_USERNAME()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_ID(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ID(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NUMBER(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NUMBER(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEWORUSED(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEWORUSED(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SUMMARY(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SUMMARY(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_DISTRIBUTOR(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_DISTRIBUTOR(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_IDUSEDBYDISTRIBUTOR(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_IDUSEDBYDISTRIBUTOR(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_PRODUCEDBY(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_PRODUCEDBY(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_PRODUCTIONDATE(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_PRODUCTIONDATE(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_STARTPRODUCTIONDATE(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_STARTPRODUCTIONDATE(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_DESCRIPTION(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_DESCRIPTION(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_BLOB_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_BLOB_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_KEYWORDS(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_KEYWORDS(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_CATEGORY(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_CATEGORY(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_TYPE(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_TYPE(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SMALLIMAGE(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SMALLIMAGE(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MEDIUMIMAGE(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MEDIUMIMAGE(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_LARGEIMAGE(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_LARGEIMAGE(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_WEIGHT(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_WEIGHT(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_PRICE(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_PRICE(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5ad11a4efb038cc6))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5ad11a4efb038cc6))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMENT(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMENT(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_BLOB_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_BLOB_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_CUSTOMS(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_CUSTOMS(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_DOWNLOADS(OrderItemsEntity__uget_basicItemData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_DOWNLOADS(OrderItemsEntity__uget_basicItemData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingMethodData__sget_COST()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingMethodData__sget_COST()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_TAX()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_TAX()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingAddressData__sget_NAME()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingAddressData__sget_NAME()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingAddressData__sget_STREET()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingAddressData__sget_STREET()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingAddressData__sget_CITY()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingAddressData__sget_CITY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingAddressData__sget_STATE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingAddressData__sget_STATE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingAddressData__sget_CODE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingAddressData__sget_CODE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingAddressData__sget_COUNTRY()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingAddressData__sget_COUNTRY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingMethodData__sget_NAME()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingMethodData__sget_NAME()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPECIAL(l_entryData)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPECIAL(l_entryData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_61fe2127112fb9d9))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_61fe2127112fb9d9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_STATUS()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_STATUS()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_CANCELINFO()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_CANCELINFO()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_CANCELTYPE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_CANCELTYPE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_SHIPPEDDATE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_SHIPPEDDATE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_ORDERDATE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_ORDERDATE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderItemsEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_TRANSDATE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_TRANSDATE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_CANCELDATE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_CANCELDATE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e36da700bf628230))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_e36da700bf628230))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_ID(l_entryData)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ID(l_entryData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_da258b742b2b8181))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_da258b742b2b8181))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -953,7 +953,7 @@ OrderItemsEntity__m_createTableStatement_0() {
 functions -M OrderItemsEntity__m_createTableStatement_0 1 1
 OrderItemsEntity__m_createTable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this)) )); return
+    (( AbSqlBean__m_createTable_1__hS__xString(this, jm_createTableStatement_0(this)) )); return
     (( 0 )); return
 }
 functions -M OrderItemsEntity__m_createTable_0 1 1

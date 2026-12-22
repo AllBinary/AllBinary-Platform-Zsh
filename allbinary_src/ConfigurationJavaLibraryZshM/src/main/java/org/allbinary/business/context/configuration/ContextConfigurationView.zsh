@@ -114,11 +114,11 @@ ContextConfigurationView__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_emailServerConfigurationView = EmailServerConfigurationView__new_1(jm_getEmailServerConfigurationInterface_0(jm_getContextConfigurationInterface_0(this))) ))
+    (( l_emailServerConfigurationView = EmailServerConfigurationView__new_b_1(jm_getEmailServerConfigurationInterface_0(jm_getContextConfigurationInterface_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_emailServerConfigurationView, l_document)) ))
+    (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_emailServerConfigurationView, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

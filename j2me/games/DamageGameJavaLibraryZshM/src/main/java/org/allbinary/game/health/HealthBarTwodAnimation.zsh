@@ -65,11 +65,11 @@ HealthBarTwodAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP3_3__hOUI__xGraphics_0_int(HealthBarTwodAnimation__uget_basicSetColorUtil(this), l_graphics, HealthBarTwodAnimation__uget_basicColor(this), HealthBarTwodAnimation__uget_colorP(this)) ))
+    (( jm_setBasicColorP3_3__hOOI__xGraphics_BasicColor_int(HealthBarTwodAnimation__uget_basicSetColorUtil(this), l_graphics, HealthBarTwodAnimation__uget_basicColor(this), HealthBarTwodAnimation__uget_colorP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_fillRect_4__hIIII(l_graphics, l_ax, ji((jm_getY_0(this) - 1)), HealthBarTwodAnimation__uget_x2(this), HealthBarTwodAnimation__uget_thickness(this)) ))
+    (( jm_fillRect_4__hIIII__xint_int_int_int(l_graphics, l_ax, ji((jm_getY_0(this) - 1)), HealthBarTwodAnimation__uget_x2(this), HealthBarTwodAnimation__uget_thickness(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -75,7 +75,7 @@ MyGraphicItemEventSource__init_3() {
     (( MyGraphicItemEventSource__initFields(this) ))
     (( MyGraphicItemEventSource__uset_command(this, l_command) ))
     (( MyGraphicItemEventSource__uset_treeNode(this, l_treeNode) ))
-    (( jm_setAngle_1__hD(this, l_angle) ))
+    (( jm_setAngle_1__hD__xdouble(this, l_angle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

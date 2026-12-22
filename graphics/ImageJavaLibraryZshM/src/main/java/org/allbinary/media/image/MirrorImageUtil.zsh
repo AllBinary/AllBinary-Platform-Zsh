@@ -86,11 +86,11 @@ MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean() {
     (( l_bufferedImage = p_bufferedImage ))
     (( l_verticle = p_verticle ))
     (( l_horizontal = p_horizontal ))
-    (( jm_putF_3__hSOS__xString_0_String(MirrorImageUtil__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_93edcb91e5cd29a7))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(MirrorImageUtil__uget_logUtil(this), jr_str(jr_lit(jls_1a53ceb7b7995044)), this, jr_str(jr_lit(jls_93edcb91e5cd29a7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_newBufferedImage = jm_create_2__hUU(MirrorImageUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0)) ))
+    (( l_newBufferedImage = jm_create_2__hII__xint_int(MirrorImageUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -99,11 +99,11 @@ MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean() {
         (( 0 )); return
     fi
     if (( jt(l_verticle) )); then
-        (( l_tx = AffineTransform__s_getScaleInstance_2__hII(1, ((-1))) ))
+        (( l_tx = AffineTransform__s_getScaleInstance_2__hDD(jd(1.0), jl2d(((-1)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_translate_2__hIU__xint_0(l_tx, 0, ji((0 - jm_getHeight_1__hN(l_bufferedImage, 0)))) ))
+        (( jm_translate_2__hDD(l_tx, jd(0.0), jl2d(ji((0 - jm_getHeight_1__hN(l_bufferedImage, 0))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -117,11 +117,11 @@ MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean() {
         fi
     fi
     if (( jt(l_horizontal) )); then
-        (( l_tx = AffineTransform__s_getScaleInstance_2__hII(((-1)), 1) ))
+        (( l_tx = AffineTransform__s_getScaleInstance_2__hDD(jl2d(((-1))), jd(1.0)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_translate_2__hUI__x0_int(l_tx, ji((0 - jm_getWidth_1__hN(l_bufferedImage, 0))), 0) ))
+        (( jm_translate_2__hDD(l_tx, jl2d(ji((0 - jm_getWidth_1__hN(l_bufferedImage, 0)))), jd(0.0)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -134,7 +134,7 @@ MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean() {
             (( 0 )); return
         fi
     fi
-    (( jm_drawImage_6__hOIIUUN__xBufferedImage_int_int_0_0_0(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0) ))
+    (( jm_drawImage_6__hOIIIIN__xBufferedImage_int_int_int_int_0(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -148,7 +148,7 @@ MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean() {
 functions -M MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean 4 4
 MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX} p_verticle=${3/#$jMIN/$jMINX} p_horizontal=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_verticle=0 l_horizontal=0 l_width=0 l_height=0 l_cellHeight=0 l_cellWidth=0 l_numberOfFramesPerOrientation=0 l_numberOfFrames=0 l_bufferedImageArray=0 l_y=0 l_index=0 jfirst_N70448=0 l_x=0 jfirst_N70646=0
+    local -i l_bufferedImage=0 l_verticle=0 l_horizontal=0 l_width=0 l_height=0 l_cellHeight=0 l_cellWidth=0 l_numberOfFramesPerOrientation=0 l_numberOfFrames=0 l_bufferedImageArray=0 l_y=0 l_index=0 jfirst_N70726=0 l_x=0 jfirst_N70966=0
     (( l_bufferedImage = p_bufferedImage ))
     (( l_verticle = p_verticle ))
     (( l_horizontal = p_horizontal ))
@@ -173,7 +173,7 @@ MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean() {
     if (( jt(l_horizontal) )); then
         (( l_numberOfFrames = ji((l_numberOfFrames * 2)) ))
     fi
-    (( jm_putF_3__hSOS__xString_0_String(MirrorImageUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_57a6754d3dfa569c)), jr_strOfLong(l_numberOfFramesPerOrientation)), jr_str(jr_lit(jls_cc30f55cf654a1c9))), jr_strOfLong(l_numberOfFrames)), this, jr_str(jr_lit(jls_a4bc01ca1c08fff8))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(MirrorImageUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_57a6754d3dfa569c)), jr_strOfLong(l_numberOfFramesPerOrientation)), jr_str(jr_lit(jls_cc30f55cf654a1c9))), jr_strOfLong(l_numberOfFrames)), this, jr_str(jr_lit(jls_a4bc01ca1c08fff8))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -183,12 +183,12 @@ MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean() {
     fi
     (( l_y = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N70448 = 1 ))
+    (( jfirst_N70726 = 1 ))
     while true; do
-        if (( (!jfirst_N70448) )); then
+        if (( (!jfirst_N70726) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70448 = 0 ))
+        (( jfirst_N70726 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfFramesPerOrientation)))) )); then
             break
         fi
@@ -202,16 +202,16 @@ MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70646 = 1 ))
+    (( jfirst_N70966 = 1 ))
     while true; do
-        if (( (!jfirst_N70646) )); then
+        if (( (!jfirst_N70966) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70646 = 0 ))
+        (( jfirst_N70966 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfFramesPerOrientation)))) )); then
             break
         fi
-        (( jr_aset(l_bufferedImageArray, ji((l_index + l_numberOfFramesPerOrientation)), jm_getImage_3__hOZZ__x0_boolean_boolean(this, jr_aget(l_bufferedImageArray, l_index), l_verticle, l_horizontal)) ))
+        (( jr_aset(l_bufferedImageArray, ji((l_index + l_numberOfFramesPerOrientation)), jm_getImage_3__hOZZ__xBufferedImage_boolean_boolean(this, jr_aget(l_bufferedImageArray, l_index), l_verticle, l_horizontal)) ))
         if (( (jexc != 0) )); then
             break
         fi

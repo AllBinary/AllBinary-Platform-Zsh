@@ -83,7 +83,7 @@ ApplicationConfiguration__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(ApplicationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ApplicationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -107,19 +107,19 @@ ApplicationConfiguration__new_0() {
 functions -M ApplicationConfiguration__new_0 0 0
 ApplicationConfiguration__m_read_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setFullscreen_1__hZ(this, 1) ))
+    (( jm_setFullscreen_1__hZ__xboolean(this, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setProgressBarView_1__hZ(this, 0) ))
+    (( jm_setProgressBarView_1__hZ__xboolean(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setShowTitleBar_1__hZ(this, 0) ))
+    (( jm_setShowTitleBar_1__hZ__xboolean(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a2327e2f172ca7df)), jm_toString_0(this)), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a2327e2f172ca7df)), jm_toString_0(this)), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -142,7 +142,7 @@ ApplicationConfiguration__m_update_1__pO__xFeature() {
         fi
         if (( (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) && (jexc == 0)) )); then
             if (( (jt(jnot(jm_isFullscreen_0(this))) && (jexc == 0)) )); then
-                (( jm_setFullscreen_1__hZ(this, 1) ))
+                (( jm_setFullscreen_1__hZ__xboolean(this, 1) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -157,7 +157,7 @@ ApplicationConfiguration__m_update_1__pO__xFeature() {
             (( 0 )); return
         else
             if (( (jt(jm_isFullscreen_0(this)) && (jexc == 0)) )); then
-                (( jm_setFullscreen_1__hZ(this, 0) ))
+                (( jm_setFullscreen_1__hZ__xboolean(this, 0) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -224,27 +224,27 @@ ApplicationConfiguration__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_926145a9edf7c1d9))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_926145a9edf7c1d9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isFullscreen_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isFullscreen_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_df70c123775a392e))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_df70c123775a392e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isProgressBarView_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isProgressBarView_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_14cd6337662a39f7))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_14cd6337662a39f7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isShowTitleBar_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isShowTitleBar_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

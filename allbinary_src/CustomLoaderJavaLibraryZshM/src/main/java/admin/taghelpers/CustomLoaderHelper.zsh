@@ -87,13 +87,13 @@ CustomLoaderHelper__new_0() {
 functions -M CustomLoaderHelper__new_0 0 0
 CustomLoaderHelper__m_getWebappPath_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N68497=0 l_e=0
+    local -i jret_N68501=0 l_e=0
     while true; do
-        (( jret_N68497 = URLGLOBALS__s_getWebappPath_0() ))
+        (( jret_N68501 = URLGLOBALS__s_getWebappPath_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N68497 )); return
+        (( jret_N68501 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -116,11 +116,11 @@ CustomLoaderHelper__m_setWebappPath_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setWebappPath_1__hS(l_urlGlobals, l_path) ))
+        (( jm_setWebappPath_1__hS__xString(l_urlGlobals, l_path) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals) ))
+        (( URLGLOBALS__s_init_1__hO__xUrlGlobalsInterface(l_urlGlobals) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -129,8 +129,8 @@ CustomLoaderHelper__m_setWebappPath_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(CustomLoaderHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dafe6a938b229573)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(CustomLoaderHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dafe6a938b229573)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

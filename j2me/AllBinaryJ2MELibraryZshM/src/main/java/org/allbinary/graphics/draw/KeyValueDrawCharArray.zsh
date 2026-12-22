@@ -70,7 +70,7 @@ KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0 l_labelWidth=0
     (( l_graphics = p_graphics ))
-    (( l_labelWidth = ji((jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawCharArray__uget_LABEL(this)) - jm_length_0(KeyValueDrawCharArray__uget_LABEL(this)))) ))
+    (( l_labelWidth = ji((jm_stringWidth_1__hS__xString(jm_getFont_0(l_graphics), KeyValueDrawCharArray__uget_LABEL(this)) - jm_length_0(KeyValueDrawCharArray__uget_LABEL(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,11 +91,11 @@ KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hSIII(l_graphics, KeyValueDrawCharArray__uget_LABEL(this), KeyValueDrawCharArray__uget_labelX(this), l_y, 0) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, KeyValueDrawCharArray__uget_LABEL(this), KeyValueDrawCharArray__uget_labelX(this), l_y, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawChars_6__hAIIIII__x0_int_int_int_int_int(l_graphics, KeyValueDrawCharArray__uget_value(this), 0, KeyValueDrawCharArray__uget_len(this), KeyValueDrawCharArray__uget_valueX(this), l_y, 0) ))
+    (( jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, KeyValueDrawCharArray__uget_value(this), 0, KeyValueDrawCharArray__uget_len(this), KeyValueDrawCharArray__uget_valueX(this), l_y, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

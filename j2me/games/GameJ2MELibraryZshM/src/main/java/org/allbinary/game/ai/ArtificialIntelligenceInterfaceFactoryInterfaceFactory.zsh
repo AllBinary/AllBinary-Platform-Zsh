@@ -108,7 +108,7 @@ ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificial
     local -i this=${1/#$jMIN/$jMINX} p_artificialIntelligenceInterfaceFactoryInterface=${2/#$jMIN/$jMINX}
     local -i l_artificialIntelligenceInterfaceFactoryInterface=0
     (( l_artificialIntelligenceInterfaceFactoryInterface = p_artificialIntelligenceInterfaceFactoryInterface ))
-    (( jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface) ))
+    (( jm_add_1__hO__xAny(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -111,7 +111,7 @@ AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint() {
         (( 0 )); return
     fi
     (( l_originalAndroidImage = l_originalImage ))
-    (( jm_drawBitmap_4__hUDDO__x0_float_float_Paint(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint) ))
+    (( jm_drawBitmap_4__hODDO__xBitmap_float_float_Paint(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -139,7 +139,7 @@ AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint() {
         (( 0 )); return
     fi
     (( l_originalAndroidImage = l_originalImage ))
-    (( jm_drawBitmap_4__hUDDO__x0_float_float_Paint(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint) ))
+    (( jm_drawBitmap_4__hODDO__xBitmap_float_float_Paint(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0), jd(0.0), l_paint) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

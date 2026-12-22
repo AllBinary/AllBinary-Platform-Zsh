@@ -43,11 +43,11 @@ CachePolicy__init_3() {
     fi
     (( CachePolicy__initFields(this) ))
     (( CachePolicy__uset_name(this, l_name) ))
-    (( jm_setMaxTime_1__hL(this, l_maxTime) ))
+    (( jm_setMaxTime_1__hL__xlong(this, l_maxTime) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMaxSize_1__hL(this, l_maxSize) ))
+    (( jm_setMaxSize_1__hL__xlong(this, l_maxSize) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

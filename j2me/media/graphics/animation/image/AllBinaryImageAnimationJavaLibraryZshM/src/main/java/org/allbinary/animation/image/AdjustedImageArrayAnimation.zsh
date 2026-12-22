@@ -43,7 +43,7 @@ AdjustedImageArrayAnimation__init_4() {
         (( 0 )); return
     fi
     (( AdjustedImageArrayAnimation__initFields(this) ))
-    (( jm_init_2__hII(this, l_dx, l_dy) ))
+    (( jm_init_2__hII__xint_int(this, l_dx, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -67,11 +67,11 @@ AdjustedImageArrayAnimation__m_init_2__pII() {
     local -i l_dx=0 l_dy=0
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
-    (( jm_setDx_1__hI(this, l_dx) ))
+    (( jm_setDx_1__hI__xint(this, l_dx) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDy_1__hI(this, l_dy) ))
+    (( jm_setDy_1__hI__xint(this, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

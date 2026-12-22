@@ -86,7 +86,7 @@ CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_removeAt_1__hI(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_index) )); return
+    (( jm_removeAt_1__hI__xint(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_index) )); return
     (( 0 )); return
 }
 functions -M CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI 2 2
@@ -94,7 +94,7 @@ CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0
     (( l_touchButtonInput = p_touchButtonInput ))
-    (( jm_remove_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput) )); return
+    (( jm_remove_1__hO__xAny(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput) )); return
     (( 0 )); return
 }
 functions -M CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput 2 2
@@ -110,7 +110,7 @@ CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0
     (( l_touchButtonInput = p_touchButtonInput ))
-    (( jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput) )); return
+    (( jm_contains_1__hO__xAny(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput) )); return
     (( 0 )); return
 }
 functions -M CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput 2 2
@@ -118,7 +118,7 @@ CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput() {
     local -i this=${1/#$jMIN/$jMINX} p_touchButtonInput=${2/#$jMIN/$jMINX}
     local -i l_touchButtonInput=0
     (( l_touchButtonInput = p_touchButtonInput ))
-    (( jm_add_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput) ))
+    (( jm_add_1__hO__xAny(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

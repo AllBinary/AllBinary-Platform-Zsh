@@ -110,11 +110,11 @@ GenericProfileDataWorkerType__init_1() {
         (( 0 )); return
     fi
     (( GenericProfileDataWorkerType__initFields(this) ))
-    (( jm_setName_1__hS(this, l_name) ))
+    (( jm_setName_1__hS__xString(this, l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(GenericProfileDataWorkerType__sget_hashMap(), jm_getName_0(this), this) ))
+    (( jm_put_2__hSO__xString_GenericProfileDataWorkerType(GenericProfileDataWorkerType__sget_hashMap(), jm_getName_0(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

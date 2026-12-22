@@ -80,7 +80,7 @@ InputAutomationModuleFactoryFactory__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_834f769d3ca690c6)), jr_strOfLong(jm_size_0(InputAutomationModuleFactoryFactory__uget_hashMap(this)))), jr_str(jr_lit(jls_885bf69dc0168f36))), jr_strOf(jm_getSize_0(jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))))), jr_str(jr_lit(jls_ad1cb41808bff8e7))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_834f769d3ca690c6)), jr_strOfLong(jm_size_0(InputAutomationModuleFactoryFactory__uget_hashMap(this)))), jr_str(jr_lit(jls_885bf69dc0168f36))), jr_strOfLong(jm_getSize_0(jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))))), jr_str(jr_lit(jls_ad1cb41808bff8e7))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -111,7 +111,7 @@ InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfigur
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this), jm_getName_0(l_inputAutomationModuleConfiguration)) ))
+    (( jm_add_1__hS__xString(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this), jm_getName_0(l_inputAutomationModuleConfiguration)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -148,7 +148,7 @@ InputAutomationModuleFactoryFactory__m_getInstance_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c5f0e7bb8d5e486b)), l_moduleName), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c5f0e7bb8d5e486b)), l_moduleName), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -157,7 +157,7 @@ InputAutomationModuleFactoryFactory__m_getInstance_1__pS() {
         (( 0 )); return
     fi
     if (( jt(jb((l_inputAutomationModuleFactoryInterface == 0))) )); then
-        (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_51c80f70e8cfb028)), l_moduleName), jr_str(jr_lit(jls_e29ae0d81c13d386))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_51c80f70e8cfb028)), l_moduleName), jr_str(jr_lit(jls_e29ae0d81c13d386))), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

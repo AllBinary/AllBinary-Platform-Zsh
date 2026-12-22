@@ -84,7 +84,7 @@ ImageFactory__m_createImage_3__pSII() {
     (( l_caller = p_caller ))
     (( l_width = p_width ))
     (( l_height = p_height ))
-    (( Image__s_createImageWH_2__hII(l_width, l_height) )); return
+    (( Image__s_createImageWH_2__hII__xint_int(l_width, l_height) )); return
     (( 0 )); return
 }
 functions -M ImageFactory__m_createImage_3__pSII 4 4

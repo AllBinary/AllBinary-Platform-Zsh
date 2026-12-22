@@ -4448,7 +4448,7 @@ NoDecimalTrigTable__m_tan_1__pI() {
 functions -M NoDecimalTrigTable__m_tan_1__pI 2 2
 NoDecimalTrigTable__m_antiTan_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_dx=${2/#$jMIN/$jMINX} p_dy=${3/#$jMIN/$jMINX}
-    local -i l_dx=0 l_dy=0 l_MAX_VALUE=0 l_MIN_VALUE=0 l_ratio=0 l_dxl=0 l_index=0 jfirst_N106635=0 jfirst_N106432=0 jfirst_N106089=0 jfirst_N105886=0 l_stringBuffer=0
+    local -i l_dx=0 l_dy=0 l_MAX_VALUE=0 l_MIN_VALUE=0 l_ratio=0 l_dxl=0 l_index=0 jfirst_N121101=0 jfirst_N120848=0 jfirst_N120417=0 jfirst_N120164=0 l_stringBuffer=0
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
     (( l_MAX_VALUE = (Integer__sget_MAX_VALUE()) ))
@@ -4461,7 +4461,7 @@ NoDecimalTrigTable__m_antiTan_2__pII() {
             (( 0 )); return
         fi
         if (( jt(jb((jt(jb((l_dx <= 0))) && jt(jb((l_dy < 0)))))) )); then
-            (( l_ratio = jm_abslong_1__hL(NoDecimalTrigTable__uget_mathUtil(this), l_ratio) ))
+            (( l_ratio = jm_abslong_1__hL__xlong(NoDecimalTrigTable__uget_mathUtil(this), l_ratio) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -4469,12 +4469,12 @@ NoDecimalTrigTable__m_antiTan_2__pII() {
     fi
     if (( jt((jb((jt(jb((l_dx >= 0))) && jt(jb((l_dy < 0))))))) )); then
         (( l_index = 180 ))
-        (( jfirst_N106635 = 1 ))
+        (( jfirst_N121101 = 1 ))
         while true; do
-            if (( (!jfirst_N106635) )); then
+            if (( (!jfirst_N121101) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N106635 = 0 ))
+            (( jfirst_N121101 = 0 ))
             if (( (!jt(jb((l_index > 90)))) )); then
                 break
             fi
@@ -4497,12 +4497,12 @@ NoDecimalTrigTable__m_antiTan_2__pII() {
         fi
     elif (( jt((jb((jt(jb((l_dx < 0))) && jt(jb((l_dy <= 0))))))) )); then
         (( l_index = 270 ))
-        (( jfirst_N106432 = 1 ))
+        (( jfirst_N120848 = 1 ))
         while true; do
-            if (( (!jfirst_N106432) )); then
+            if (( (!jfirst_N120848) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N106432 = 0 ))
+            (( jfirst_N120848 = 0 ))
             if (( (!jt(jb((l_index > 180)))) )); then
                 break
             fi
@@ -4517,12 +4517,12 @@ NoDecimalTrigTable__m_antiTan_2__pII() {
         fi
     elif (( jt((jb((jt(jb((l_dx < 0))) && jt(jb((l_dy > 0))))))) )); then
         (( l_index = (ji((jr_alen(NoDecimalTrigTable__uget_noDecimalTan(this)) - 1))) ))
-        (( jfirst_N106089 = 1 ))
+        (( jfirst_N120417 = 1 ))
         while true; do
-            if (( (!jfirst_N106089) )); then
+            if (( (!jfirst_N120417) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N106089 = 0 ))
+            (( jfirst_N120417 = 0 ))
             if (( ((!jt(jb((l_index > 270)))) || (jexc != 0)) )); then
                 break
             fi
@@ -4545,12 +4545,12 @@ NoDecimalTrigTable__m_antiTan_2__pII() {
         fi
     elif (( jt((jb((jt(jb((l_dx >= 0))) && jt(jb((l_dy >= 0))))))) )); then
         (( l_index = 90 ))
-        (( jfirst_N105886 = 1 ))
+        (( jfirst_N120164 = 1 ))
         while true; do
-            if (( (!jfirst_N105886) )); then
+            if (( (!jfirst_N120164) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N105886 = 0 ))
+            (( jfirst_N120164 = 0 ))
             if (( (!jt(jb((l_index > 0)))) )); then
                 break
             fi
@@ -4568,35 +4568,35 @@ NoDecimalTrigTable__m_antiTan_2__pII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e38371ac738f291d))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_e38371ac738f291d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendlong_1__hL(l_stringBuffer, l_ratio) ))
+    (( jm_appendlong_1__hL__xlong(l_stringBuffer, l_ratio) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_dx) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_dx) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_dy) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -4609,7 +4609,7 @@ NoDecimalTrigTable__m_antiTan_2__pII() {
 functions -M NoDecimalTrigTable__m_antiTan_2__pII 3 3
 NoDecimalTrigTable__m_antiTanDebug_4__pIIII() {
     local -i this=${1/#$jMIN/$jMINX} p_screenX=${2/#$jMIN/$jMINX} p_screenY=${3/#$jMIN/$jMINX} p_targetX=${4/#$jMIN/$jMINX} p_targetY=${5/#$jMIN/$jMINX}
-    local -i l_screenX=0 l_screenY=0 l_targetX=0 l_targetY=0 l_METHOD_NAME=0 l_TARGET_ANGLE=0 l_stringMaker=0 l_targetX2=0 l_targetY2=0 l_screenX2=0 l_screenY2=0 l_dx=0 l_dy=0 l_angleOfTarget=0 l_angleFactory=0 l_angle=0 l_index=0 jfirst_N108493=0 l_index2=0 jfirst_N108501=0
+    local -i l_screenX=0 l_screenY=0 l_targetX=0 l_targetY=0 l_METHOD_NAME=0 l_TARGET_ANGLE=0 l_stringMaker=0 l_targetX2=0 l_targetY2=0 l_screenX2=0 l_screenY2=0 l_dx=0 l_dy=0 l_angleOfTarget=0 l_angleFactory=0 l_angle=0 l_index=0 jfirst_N123356=0 l_index2=0 jfirst_N123364=0
     (( l_screenX = p_screenX ))
     (( l_screenY = p_screenY ))
     (( l_targetX = p_targetX ))
@@ -4620,7 +4620,7 @@ NoDecimalTrigTable__m_antiTanDebug_4__pIIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_548c8e575f2b1760))), l_screenX), jr_str(jr_lit(jls_16f372857731e10d))), l_screenY), jr_str(jr_lit(jls_e6b5ffc6e9faf826))), l_targetX), jr_str(jr_lit(jls_b403ffccb654808d))), l_targetY)), this, l_METHOD_NAME) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(l_stringMaker, jr_str(jr_lit(jls_548c8e575f2b1760))), l_screenX), jr_str(jr_lit(jls_16f372857731e10d))), l_screenY), jr_str(jr_lit(jls_e6b5ffc6e9faf826))), l_targetX), jr_str(jr_lit(jls_b403ffccb654808d))), l_targetY)), this, l_METHOD_NAME) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -4675,38 +4675,38 @@ NoDecimalTrigTable__m_antiTanDebug_4__pIIII() {
     fi
     (( l_angle = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N108493 = 1 ))
+    (( jfirst_N123356 = 1 ))
     while true; do
-        if (( (!jfirst_N108493) )); then
+        if (( (!jfirst_N123356) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N108493 = 0 ))
+        (( jfirst_N123356 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_dx))))) || (jexc != 0)) )); then
             break
         fi
         (( l_index2 = 0 ))
-        (( jfirst_N108501 = 1 ))
+        (( jfirst_N123364 = 1 ))
         while true; do
-            if (( (!jfirst_N108501) )); then
+            if (( (!jfirst_N123364) )); then
                 (( l_index2 = ji((l_index2 + 1)) ))
             fi
-            (( jfirst_N108501 = 0 ))
+            (( jfirst_N123364 = 0 ))
             if (( ((!jt(jb((l_index2 < jr_alen(l_dy))))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_angleOfTarget = jm_antiTan_2__hII(this, jr_aget(l_dx, l_index), jr_aget(l_dy, l_index2)) ))
+            (( l_angleOfTarget = jm_antiTan_2__hII__xint_int(this, jr_aget(l_dx, l_index), jr_aget(l_dy, l_index2)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_angle = jm_getAt_1__hI(l_angleFactory, l_angleOfTarget) ))
+            (( l_angle = jm_getAt_1__hI__xint(l_angleFactory, l_angleOfTarget) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+            (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendshort_1__hI(jm_append_1__hS(jm_appendshort_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0())), l_index), jr_str(jr_lit(jls_1bc5d4ddbc524ccb))), l_index2), jgetf_DX_LABEL(PositionStrings__s_getInstance_0())), jr_aget(l_dx, l_index)), jgetf_DY_LABEL(PositionStrings__s_getInstance_0())), jr_aget(l_dy, l_index2)), l_TARGET_ANGLE), l_angleOfTarget), jgetf_EQUALS(CommonSeps__s_getInstance_0())), jm_getValue_0(l_angle))), this, l_METHOD_NAME) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_appendshort_1__hI__xshort(jm_append_1__hS__xString(jm_appendshort_1__hI__xshort(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(l_stringMaker, jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0())), l_index), jr_str(jr_lit(jls_1bc5d4ddbc524ccb))), l_index2), jgetf_DX_LABEL(PositionStrings__s_getInstance_0())), jr_aget(l_dx, l_index)), jgetf_DY_LABEL(PositionStrings__s_getInstance_0())), jr_aget(l_dy, l_index2)), l_TARGET_ANGLE), l_angleOfTarget), jgetf_EQUALS(CommonSeps__s_getInstance_0())), jm_getValue_0(l_angle))), this, l_METHOD_NAME) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -4718,7 +4718,7 @@ NoDecimalTrigTable__m_antiTanDebug_4__pIIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_angleOfTarget = jm_antiTan_2__hII(this, jr_aget(l_dx, 0), jr_aget(l_dy, 0)) ))
+    (( l_angleOfTarget = jm_antiTan_2__hII__xint_int(this, jr_aget(l_dx, 0), jr_aget(l_dy, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

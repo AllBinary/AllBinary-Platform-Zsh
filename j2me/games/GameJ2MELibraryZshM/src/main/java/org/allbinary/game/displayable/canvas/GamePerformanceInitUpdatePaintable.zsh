@@ -106,13 +106,13 @@ GamePerformanceInitUpdatePaintable__m_update_0() {
 functions -M GamePerformanceInitUpdatePaintable__m_update_0 1 1
 GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_charArray=0 l_charArray2=0 l_size2=0 l_size3=0 l_size=0 l_index=0 jfirst_N71240=0
+    local -i l_graphics=0 l_charArray=0 l_charArray2=0 l_size2=0 l_size3=0 l_size=0 l_index=0 jfirst_N71426=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColor_1__hI(l_graphics, GamePerformanceInitUpdatePaintable__uget_RED(this)) ))
+    (( jm_setColor_1__hI__xint(l_graphics, GamePerformanceInitUpdatePaintable__uget_RED(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -125,12 +125,12 @@ GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = l_size ))
-    (( jfirst_N71240 = 1 ))
+    (( jfirst_N71426 = 1 ))
     while true; do
-        if (( (!jfirst_N71240) )); then
+        if (( (!jfirst_N71426) )); then
             (( l_index = ji((l_index - 2)) ))
         fi
-        (( jfirst_N71240 = 0 ))
+        (( jfirst_N71426 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi

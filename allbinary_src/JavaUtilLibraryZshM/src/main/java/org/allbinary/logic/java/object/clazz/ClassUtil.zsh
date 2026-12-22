@@ -58,7 +58,7 @@ ClassUtil__s_viewAll_2__pOS__xAny_String() {
     (( l_anyType = p_anyType ))
     (( l_lineBreak = p_lineBreak ))
     if (( jt(jb((l_anyType != 0))) )); then
-        (( ClassUtil__s_viewAll_2__hUS__x0_String(jr_classNameOf(l_anyType), l_lineBreak) )); return
+        (( ClassUtil__s_viewAll_2__hOS__xClass_String(jr_classNameOf(l_anyType), l_lineBreak) )); return
     else
         (( jr_str(jr_lit(jls_887a8b0f4666eff7)) )); return
     fi
@@ -67,7 +67,7 @@ ClassUtil__s_viewAll_2__pOS__xAny_String() {
 functions -M ClassUtil__s_viewAll_2__pOS__xAny_String 2 2
 ClassUtil__s_viewAll_2__pOS__xClass_String() {
     local -i p_myClass=${1/#$jMIN/$jMINX} p_lineBreak=${2/#$jMIN/$jMINX}
-    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_classes=0 l_index=0 jfirst_N67262=0
+    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_classes=0 l_index=0 jfirst_N67372=0
     (( ClassUtil__clinit() ))
     (( l_myClass = p_myClass ))
     (( l_lineBreak = p_lineBreak ))
@@ -80,65 +80,65 @@ ClassUtil__s_viewAll_2__pOS__xClass_String() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c16b4c41fda2520e))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c16b4c41fda2520e))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_myClass)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(l_myClass)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1660137b3a06a27f))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1660137b3a06a27f))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, jr_alen(l_classes)) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, jr_alen(l_classes)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7e1438962a963b26))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_7e1438962a963b26))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0410dd57bf12678c))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0410dd57bf12678c))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N67262 = 1 ))
+        (( jfirst_N67372 = 1 ))
         while true; do
-            if (( (!jfirst_N67262) )); then
+            if (( (!jfirst_N67372) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N67262 = 0 ))
+            (( jfirst_N67372 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_classes))))) || (jexc != 0)) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c16b4c41fda2520e))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c16b4c41fda2520e))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_classes, l_index))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jr_aget(l_classes, l_index))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -146,23 +146,23 @@ ClassUtil__s_viewAll_2__pOS__xClass_String() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, InterfaceUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, InterfaceUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, ConstructorUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, MethodUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, MethodUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

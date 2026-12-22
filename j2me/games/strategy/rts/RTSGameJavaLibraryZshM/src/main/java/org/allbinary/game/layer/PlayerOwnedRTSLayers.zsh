@@ -62,11 +62,11 @@ PlayerOwnedRTSLayers__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_040f65f9939cb7fb))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_040f65f9939cb7fb))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(PlayerOwnedRTSLayers__uget_rtsLayerList(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(PlayerOwnedRTSLayers__uget_rtsLayerList(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

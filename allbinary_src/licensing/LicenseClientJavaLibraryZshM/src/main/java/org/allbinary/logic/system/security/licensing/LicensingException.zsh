@@ -18,8 +18,7 @@
 typeset -gi LicensingException__sinit=0
 typeset -gi LicensingException__sv_serialVersionUID=0
 LicensingException__sget_serialVersionUID() {
-    (( LicensingException__clinit() ))
-    (( LicensingException__sv_serialVersionUID )); return
+    (( 1 )); return
 }
 functions -M LicensingException__sget_serialVersionUID 0 0
 LicensingException__sset_serialVersionUID() {

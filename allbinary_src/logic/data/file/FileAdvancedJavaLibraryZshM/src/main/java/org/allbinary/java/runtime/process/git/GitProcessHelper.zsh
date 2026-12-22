@@ -72,7 +72,7 @@ GitProcessHelper__init_0() {
         (( 0 )); return
     fi
     (( l_THIS_IS_SLOW = jr_str(jr_lit(jls_a495eec8050d1b3d)) ))
-    (( jm_putF_3__hSOS__xString_0_String(l_logUtil, l_THIS_IS_SLOW, this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, l_THIS_IS_SLOW, this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -95,17 +95,17 @@ GitProcessHelper__m_trackedFiles_2__pSS() {
     local -i l_rootAsString=0 l_pathspec=0
     (( l_rootAsString = p_rootAsString ))
     (( l_pathspec = p_pathspec ))
-    (( jm_trackedFiles_3__hSSS(this, l_rootAsString, l_pathspec, jr_str(jr_lit(jls_9276f6e90c8cb264))) )); return
+    (( jm_trackedFiles_3__hSSS__xString_String_String(this, l_rootAsString, l_pathspec, jr_str(jr_lit(jls_9276f6e90c8cb264))) )); return
     (( 0 )); return
 }
 functions -M GitProcessHelper__m_trackedFiles_2__pSS 3 3
 GitProcessHelper__m_trackedFiles_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_rootAsString=${2/#$jMIN/$jMINX} p_pathspec=${3/#$jMIN/$jMINX} p_suffix=${4/#$jMIN/$jMINX}
-    local -i l_rootAsString=0 l_pathspec=0 l_suffix=0 l_process=0 l_output=0 l_exitCode=0 l_files=0 l_start=0 l_relativePath=0 l_index=0 jfirst_N78436=0
+    local -i l_rootAsString=0 l_pathspec=0 l_suffix=0 l_process=0 l_output=0 l_exitCode=0 l_files=0 l_start=0 l_relativePath=0 l_index=0 jfirst_N78590=0
     (( l_rootAsString = p_rootAsString ))
     (( l_pathspec = p_pathspec ))
     (( l_suffix = p_suffix ))
-    (( l_process = jm_start_0(jm_redirectError_1__hU(ProcessBuilder__new_7(jgetf_GIT_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_CHANGE_DIRECTORY_OPTION(GitProcessHelper__uget_trackedStrings(this)), l_rootAsString, jgetf_LIST_FILES_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_SEP_BY_NULL_CHAR_INSTEAD_OF_NEW_LINE(GitProcessHelper__uget_trackedStrings(this)), jgetf_PATHSPEC_SEPARATOR(GitProcessHelper__uget_trackedStrings(this)), l_pathspec), jgetf_INHERIT(ProcessBuilder__sget_Redirect()))) ))
+    (( l_process = jm_start_0(jm_redirectError_1__hU(ProcessBuilder__new_1(jr_arrayOfN(7, jgetf_GIT_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_CHANGE_DIRECTORY_OPTION(GitProcessHelper__uget_trackedStrings(this)), l_rootAsString, jgetf_LIST_FILES_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_SEP_BY_NULL_CHAR_INSTEAD_OF_NEW_LINE(GitProcessHelper__uget_trackedStrings(this)), jgetf_PATHSPEC_SEPARATOR(GitProcessHelper__uget_trackedStrings(this)), l_pathspec)), jgetf_INHERIT(ProcessBuilder__sget_Redirect()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -118,7 +118,7 @@ GitProcessHelper__m_trackedFiles_3__pSSS() {
         (( 0 )); return
     fi
     if (( jt(jb((l_exitCode != 0))) )); then
-        (( jthrow(IllegalStateException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_4ef117cc2b00da8c))), l_rootAsString), jr_str(jr_lit(jls_29074b2cd965057c))), l_exitCode)))) ))
+        (( jthrow(IllegalStateException__new_1(jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_4ef117cc2b00da8c))), l_rootAsString), jr_str(jr_lit(jls_29074b2cd965057c))), l_exitCode)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -130,12 +130,12 @@ GitProcessHelper__m_trackedFiles_3__pSSS() {
     (( l_start = 0 ))
     (( l_relativePath = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N78436 = 1 ))
+    (( jfirst_N78590 = 1 ))
     while true; do
-        if (( (!jfirst_N78436) )); then
+        if (( (!jfirst_N78590) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78436 = 0 ))
+        (( jfirst_N78590 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_output))))) || (jexc != 0)) )); then
             break
         fi
@@ -166,7 +166,7 @@ GitProcessHelper__m_trackedFiles_3__pSSS() {
 functions -M GitProcessHelper__m_trackedFiles_3__pSSS 4 4
 GitProcessHelper__m_isTracked_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
-    local -i l_file=0 l_nativeFile=0 l_parentFile=0 l_process=0 jret_N79239=0 l_e=0
+    local -i l_file=0 l_nativeFile=0 l_parentFile=0 l_process=0 jret_N79538=0 l_e=0
     (( l_file = p_file ))
     while true; do
         (( l_nativeFile = AbFileNativeUtil__s_get_1__hO__xAbFile(l_file) ))
@@ -177,7 +177,7 @@ GitProcessHelper__m_isTracked_1__pO__xAbFile() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_process = jm_start_0(jm_redirectErrorStream_1__hZ(ProcessBuilder__new_7(jgetf_GIT_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_CHANGE_DIRECTORY_OPTION(GitProcessHelper__uget_trackedStrings(this)), jm_getPath_0(l_parentFile), jgetf_LIST_FILES_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_ERROR_UNMATCH_OPTION(GitProcessHelper__uget_trackedStrings(this)), jgetf_PATHSPEC_SEPARATOR(GitProcessHelper__uget_trackedStrings(this)), jm_getName_0(l_nativeFile)), 1)) ))
+        (( l_process = jm_start_0(jm_redirectErrorStream_1__hZ(ProcessBuilder__new_1(jr_arrayOfN(7, jgetf_GIT_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_CHANGE_DIRECTORY_OPTION(GitProcessHelper__uget_trackedStrings(this)), jm_getPath_0(l_parentFile), jgetf_LIST_FILES_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_ERROR_UNMATCH_OPTION(GitProcessHelper__uget_trackedStrings(this)), jgetf_PATHSPEC_SEPARATOR(GitProcessHelper__uget_trackedStrings(this)), jm_getName_0(l_nativeFile))), 1)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -185,11 +185,11 @@ GitProcessHelper__m_isTracked_1__pO__xAbFile() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N79239 = jb((jm_waitFor_0(l_process) == 0)) ))
+        (( jret_N79538 = jb((jm_waitFor_0(l_process) == 0)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N79239 )); return
+        (( jret_N79538 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

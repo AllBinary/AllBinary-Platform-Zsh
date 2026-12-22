@@ -79,11 +79,11 @@ GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventLis
     local -i this=${1/#$jMIN/$jMINX} p_displayChangeEventListener=${2/#$jMIN/$jMINX}
     local -i l_displayChangeEventListener=0
     (( l_displayChangeEventListener = p_displayChangeEventListener ))
-    (( jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener) ))
+    (( jm_add_1__hO__xAny(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,16 +92,16 @@ GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventLis
 functions -M GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener 2 2
 GameLevelDisplayChangeEventListenersFactory__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_displayChangeEventHandler=0 l_displayChangeEventListener=0 l_index=0 jfirst_N67390=0
+    local -i l_displayChangeEventHandler=0 l_displayChangeEventListener=0 l_index=0 jfirst_N67419=0
     (( l_displayChangeEventHandler = DisplayChangeEventHandler__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_displayChangeEventListener = 0 ))
     (( l_index = jm_size_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this)) ))
-    (( jfirst_N67390 = 1 ))
+    (( jfirst_N67419 = 1 ))
     while true; do
-        (( jfirst_N67390 = 0 ))
+        (( jfirst_N67419 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -109,7 +109,7 @@ GameLevelDisplayChangeEventListenersFactory__m_clear_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener) ))
+        (( jm_removeListener_1__hO__xEventListenerInterface(l_displayChangeEventHandler, l_displayChangeEventListener) ))
         if (( (jexc != 0) )); then
             break
         fi

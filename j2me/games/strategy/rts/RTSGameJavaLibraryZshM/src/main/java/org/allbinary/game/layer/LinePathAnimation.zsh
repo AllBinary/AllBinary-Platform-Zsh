@@ -77,7 +77,7 @@ LinePathAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer() {
     (( l_point = p_point ))
     (( l_nextPoint = p_nextPoint ))
     (( l_tiledLayer = p_tiledLayer ))
-    (( jm_drawLine_4__hIIII(l_graphics, jm_getX_0(l_nextPoint), jm_getY_0(l_nextPoint), jm_getX_0(l_point), jm_getY_0(l_point)) ))
+    (( jm_drawLine_4__hIIII__xint_int_int_int(l_graphics, jm_getX_0(l_nextPoint), jm_getY_0(l_nextPoint), jm_getX_0(l_point), jm_getY_0(l_point)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

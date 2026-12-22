@@ -108,47 +108,47 @@ BasicColor__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2441986de2a7f24a))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_2441986de2a7f24a))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_10813e7bfcdc4a1a))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_10813e7bfcdc4a1a))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_alpha(this)) ))
+    (( jm_appendshort_1__hI__xshort(l_stringBuffer, BasicColor__uget_alpha(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4dc4b86a2524570d))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_4dc4b86a2524570d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_red(this)) ))
+    (( jm_appendshort_1__hI__xshort(l_stringBuffer, BasicColor__uget_red(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1227361bde46455d))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1227361bde46455d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_green(this)) ))
+    (( jm_appendshort_1__hI__xshort(l_stringBuffer, BasicColor__uget_green(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ade6b8c4c26da0bd))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ade6b8c4c26da0bd))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendshort_1__hI(l_stringBuffer, BasicColor__uget_blue(this)) ))
+    (( jm_appendshort_1__hI__xshort(l_stringBuffer, BasicColor__uget_blue(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_06241f176de8f913))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_06241f176de8f913))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, BasicColor__uget_value(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, BasicColor__uget_value(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

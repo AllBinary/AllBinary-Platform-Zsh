@@ -96,7 +96,7 @@ HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics(
 functions -M HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics 2 2
 HighScoresCanvasLevelChangeInputProcessor__m_open_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_addListener_1__hO(GameKeyEventHandler__s_getInstance_0(), this) ))
+    (( jm_addListener_1__hO__xEventListenerInterface(GameKeyEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -105,7 +105,7 @@ HighScoresCanvasLevelChangeInputProcessor__m_open_0() {
 functions -M HighScoresCanvasLevelChangeInputProcessor__m_open_0 1 1
 HighScoresCanvasLevelChangeInputProcessor__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_removeListener_1__hO(GameKeyEventHandler__s_getInstance_0(), this) ))
+    (( jm_removeListener_1__hO__xEventListenerInterface(GameKeyEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -114,7 +114,7 @@ HighScoresCanvasLevelChangeInputProcessor__m_close_0() {
 functions -M HighScoresCanvasLevelChangeInputProcessor__m_close_0 1 1
 HighScoresCanvasLevelChangeInputProcessor__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N80030=0 l_anyType=0 l_key=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N80096=0 l_anyType=0 l_key=0
     (( l_list = jm_getGameKeyEventList_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -124,12 +124,12 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80030 = 1 ))
+    (( jfirst_N80096 = 1 ))
     while true; do
-        if (( (!jfirst_N80030) )); then
+        if (( (!jfirst_N80096) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80030 = 0 ))
+        (( jfirst_N80096 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -179,11 +179,11 @@ HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_topScoresWidth = (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), HighScoresCanvasLevelChangeInputProcessor__uget_INSTRUCTIONS(this)), 1)) ))
+    (( l_topScoresWidth = (jishr(jm_stringWidth_1__hS__xString(jm_getFont_0(l_graphics), HighScoresCanvasLevelChangeInputProcessor__uget_INSTRUCTIONS(this)), 1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hSIII(l_graphics, HighScoresCanvasLevelChangeInputProcessor__uget_INSTRUCTIONS(this), ji(((jishr(l_width, 1)) - l_topScoresWidth)), ji((HighScoresCanvasLevelChangeInputProcessor__uget_fontHeight(this) * 2)), HighScoresCanvasLevelChangeInputProcessor__uget_anchor(this)) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, HighScoresCanvasLevelChangeInputProcessor__uget_INSTRUCTIONS(this), ji(((jishr(l_width, 1)) - l_topScoresWidth)), ji((HighScoresCanvasLevelChangeInputProcessor__uget_fontHeight(this) * 2)), HighScoresCanvasLevelChangeInputProcessor__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

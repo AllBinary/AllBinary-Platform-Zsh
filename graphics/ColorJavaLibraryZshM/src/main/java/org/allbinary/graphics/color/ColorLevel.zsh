@@ -18,8 +18,7 @@
 typeset -gi ColorLevel__sinit=0
 typeset -gi ColorLevel__sv_COLOR_MASK=0
 ColorLevel__sget_COLOR_MASK() {
-    (( ColorLevel__clinit() ))
-    (( ColorLevel__sv_COLOR_MASK )); return
+    (( 16777215 )); return
 }
 functions -M ColorLevel__sget_COLOR_MASK 0 0
 ColorLevel__sset_COLOR_MASK() {
@@ -31,8 +30,7 @@ ColorLevel__sset_COLOR_MASK() {
 functions -M ColorLevel__sset_COLOR_MASK 1 1
 typeset -gi ColorLevel__sv_MIN=0
 ColorLevel__sget_MIN() {
-    (( ColorLevel__clinit() ))
-    (( ColorLevel__sv_MIN )); return
+    (( 68 )); return
 }
 functions -M ColorLevel__sget_MIN 0 0
 ColorLevel__sset_MIN() {
@@ -44,8 +42,7 @@ ColorLevel__sset_MIN() {
 functions -M ColorLevel__sset_MIN 1 1
 typeset -gi ColorLevel__sv_AVG=0
 ColorLevel__sget_AVG() {
-    (( ColorLevel__clinit() ))
-    (( ColorLevel__sv_AVG )); return
+    (( 119 )); return
 }
 functions -M ColorLevel__sget_AVG 0 0
 ColorLevel__sset_AVG() {
@@ -57,8 +54,7 @@ ColorLevel__sset_AVG() {
 functions -M ColorLevel__sset_AVG 1 1
 typeset -gi ColorLevel__sv_LIGHT=0
 ColorLevel__sget_LIGHT() {
-    (( ColorLevel__clinit() ))
-    (( ColorLevel__sv_LIGHT )); return
+    (( 170 )); return
 }
 functions -M ColorLevel__sget_LIGHT 0 0
 ColorLevel__sset_LIGHT() {
@@ -70,8 +66,7 @@ ColorLevel__sset_LIGHT() {
 functions -M ColorLevel__sset_LIGHT 1 1
 typeset -gi ColorLevel__sv_HIGH=0
 ColorLevel__sget_HIGH() {
-    (( ColorLevel__clinit() ))
-    (( ColorLevel__sv_HIGH )); return
+    (( 238 )); return
 }
 functions -M ColorLevel__sget_HIGH 0 0
 ColorLevel__sset_HIGH() {

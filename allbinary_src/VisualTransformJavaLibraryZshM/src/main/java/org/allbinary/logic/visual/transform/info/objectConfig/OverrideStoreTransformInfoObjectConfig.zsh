@@ -66,7 +66,7 @@ OverrideStoreTransformInfoObjectConfig__init_3() {
         (( 0 )); return
     fi
     (( OverrideStoreTransformInfoObjectConfig__initFields(this) ))
-    (( jm_setDocument_1__hO(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this))) ))
+    (( jm_setDocument_1__hO__xDocument(this, jm_generate_1__hO__xDocument(this, jm_toXmlDoc_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,7 +97,7 @@ OverrideStoreTransformInfoObjectConfig__init_4() {
         (( 0 )); return
     fi
     (( OverrideStoreTransformInfoObjectConfig__initFields(this) ))
-    (( jm_setDocument_1__hO(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this))) ))
+    (( jm_setDocument_1__hO__xDocument(this, jm_generate_1__hO__xDocument(this, jm_toXmlDoc_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

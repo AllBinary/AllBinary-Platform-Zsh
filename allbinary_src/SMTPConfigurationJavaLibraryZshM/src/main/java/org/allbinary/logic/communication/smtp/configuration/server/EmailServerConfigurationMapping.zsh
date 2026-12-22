@@ -92,7 +92,7 @@ EmailServerConfigurationMapping__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, jm_getSmtpServer_0(EmailServerConfigurationMapping__uget_emailServerConfigurationInterface(this))) ))
+    (( jm_add_1__hO__xAny(l_vector, jm_getSmtpServer_0(EmailServerConfigurationMapping__uget_emailServerConfigurationInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

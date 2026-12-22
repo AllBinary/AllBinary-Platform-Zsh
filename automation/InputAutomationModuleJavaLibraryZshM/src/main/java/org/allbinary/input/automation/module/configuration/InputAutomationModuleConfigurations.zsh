@@ -37,7 +37,7 @@ InputAutomationModuleConfigurations__initFields() {
 functions -M InputAutomationModuleConfigurations__initFields 1 1
 InputAutomationModuleConfigurations__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_file=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_file=0 l_bytes=0 l_idFile=0 l_length=0 l_data=0 l_endIndex=0 l_document=0 l_nodeList=0 l_nameNodeList=0 l_index=0 jfirst_N78409=0 l_node=0
+    local -i l_abeClientInformation=0 l_file=0 l_bytes=0 l_idFile=0 l_length=0 l_data=0 l_endIndex=0 l_document=0 l_nodeList=0 l_nameNodeList=0 l_index=0 jfirst_N78512=0 l_node=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_file = p_file ))
     (( Object__init_0(this) ))
@@ -69,7 +69,7 @@ InputAutomationModuleConfigurations__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_document = DomDocumentHelper__s_create_1__hS(jm_substring_2__hII(l_data, 0, ji((l_endIndex + 1)))) ))
+    (( l_document = DomDocumentHelper__s_create_1__hS__xString(jm_substring_2__hII(l_data, 0, ji((l_endIndex + 1)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -82,17 +82,17 @@ InputAutomationModuleConfigurations__init_2() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_864b58f81fb9eb53)), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_864b58f81fb9eb53)), jr_strOfLong(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N78409 = 1 ))
+        (( jfirst_N78512 = 1 ))
         while true; do
-            if (( (!jfirst_N78409) )); then
+            if (( (!jfirst_N78512) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N78409 = 0 ))
+            (( jfirst_N78512 = 0 ))
             if (( ((!jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) || (jexc != 0)) )); then
                 break
             fi
@@ -128,7 +128,7 @@ InputAutomationModuleConfigurations__new_2() {
 functions -M InputAutomationModuleConfigurations__new_2 2 2
 InputAutomationModuleConfigurations__init_b_2() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_document=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_document=0 l_nameNodeList=0 l_index=0 jfirst_N78845=0 l_node=0
+    local -i l_abeClientInformation=0 l_document=0 l_nameNodeList=0 l_index=0 jfirst_N79018=0 l_node=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_document = p_document ))
     (( Object__init_0(this) ))
@@ -144,17 +144,17 @@ InputAutomationModuleConfigurations__init_b_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_864b58f81fb9eb53)), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_864b58f81fb9eb53)), jr_strOfLong(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N78845 = 1 ))
+    (( jfirst_N79018 = 1 ))
     while true; do
-        if (( (!jfirst_N78845) )); then
+        if (( (!jfirst_N79018) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78845 = 0 ))
+        (( jfirst_N79018 = 0 ))
         if (( ((!jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) || (jexc != 0)) )); then
             break
         fi
@@ -187,7 +187,7 @@ InputAutomationModuleConfigurations__new_b_2() {
 functions -M InputAutomationModuleConfigurations__new_b_2 2 2
 InputAutomationModuleConfigurations__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationModuleConfigurationList=${2/#$jMIN/$jMINX}
-    local -i l_inputAutomationModuleConfigurationList=0 l_size=0 l_inputAutomationModuleConfiguration=0 l_index=0 jfirst_N79217=0
+    local -i l_inputAutomationModuleConfigurationList=0 l_size=0 l_inputAutomationModuleConfiguration=0 l_index=0 jfirst_N79441=0
     (( l_inputAutomationModuleConfigurationList = p_inputAutomationModuleConfigurationList ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -204,12 +204,12 @@ InputAutomationModuleConfigurations__init_1() {
     fi
     (( l_inputAutomationModuleConfiguration = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N79217 = 1 ))
+    (( jfirst_N79441 = 1 ))
     while true; do
-        if (( (!jfirst_N79217) )); then
+        if (( (!jfirst_N79441) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79217 = 0 ))
+        (( jfirst_N79441 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

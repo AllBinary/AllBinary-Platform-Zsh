@@ -78,11 +78,11 @@ AbKeys__new_0() {
 functions -M AbKeys__new_0 0 0
 AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_keyName=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_keyName=0 jret_N68558=0 l_e=0
+    local -i l_abeClientInformation=0 l_keyName=0 jret_N68630=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_keyName = p_keyName ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(AbKeys__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c8510090e47d761a)), l_keyName), this, jr_str(jr_lit(jls_22c95e1dbe3c4274))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(AbKeys__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c8510090e47d761a)), l_keyName), this, jr_str(jr_lit(jls_22c95e1dbe3c4274))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -91,11 +91,11 @@ AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jret_N68558 = jm_getKey_1__hS(jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName) ))
+        (( jret_N68630 = jm_getKey_1__hS__xString(jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N68558 )); return
+        (( jret_N68630 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -108,7 +108,7 @@ AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String() {
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AbKeys__uget_logUtil(this), jr_str(jr_lit(jls_ee605c086e144a60)), this, jr_str(jr_lit(jls_b97f07d0f90c6f0b)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AbKeys__uget_logUtil(this), jr_str(jr_lit(jls_ee605c086e144a60)), this, jr_str(jr_lit(jls_b97f07d0f90c6f0b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

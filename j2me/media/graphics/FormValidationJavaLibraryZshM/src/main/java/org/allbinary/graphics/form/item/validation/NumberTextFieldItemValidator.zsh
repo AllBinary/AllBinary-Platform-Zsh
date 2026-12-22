@@ -162,27 +162,27 @@ NumberTextFieldItemValidator__m_toList_0() {
     fi
     if (( jt(jb((jt(jb((l_textLength > 0))) && jt(jb((l_textLength < NumberTextFieldItemValidator__uget_maxChars(this))))))) )); then
         while true; do
-            (( l_number = jm_createInstance_1__hI(l_smallIntegerSingletonFactory, Integer__s_parseInt_1__hS(jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this)))) ))
+            (( l_number = jm_createInstance_1__hI__xint(l_smallIntegerSingletonFactory, Integer__s_parseInt_1__hS(jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( (jt(jb((jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_min(this)))) && (jexc == 0)) )); then
-                (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit(jls_e3ef3641264f1e98))))) ))
+                (( jm_add_1__hO__xAny(l_list, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, l_name), jr_str(jr_lit(jls_e3ef3641264f1e98))))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             elif (( (jt(jb((jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_max(this)))) && (jexc == 0)) )); then
-                (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit(jls_ccc2d326d778ac32))))) ))
+                (( jm_add_1__hO__xAny(l_list, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, l_name), jr_str(jr_lit(jls_ccc2d326d778ac32))))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -194,11 +194,11 @@ NumberTextFieldItemValidator__m_toList_0() {
         if (( ((jexc != 0) && (jr_catch(jcid_NumberFormatException))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+            (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit(jls_f47854d31b128d06))))) ))
+            (( jm_add_1__hO__xAny(l_list, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, l_name), jr_str(jr_lit(jls_f47854d31b128d06))))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -208,20 +208,20 @@ NumberTextFieldItemValidator__m_toList_0() {
         fi
     else
         if (( jt(jb((l_textLength < 1))) )); then
-            (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+            (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit(jls_62085dc0c57cfd5c))))) ))
+            (( jm_add_1__hO__xAny(l_list, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, l_name), jr_str(jr_lit(jls_62085dc0c57cfd5c))))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( jt(jb((l_textLength > NumberTextFieldItemValidator__uget_maxChars(this)))) )); then
-            (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+            (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(jr_lit(jls_caa7f0213eb4903f))))) ))
+            (( jm_add_1__hO__xAny(l_list, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, l_name), jr_str(jr_lit(jls_caa7f0213eb4903f))))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

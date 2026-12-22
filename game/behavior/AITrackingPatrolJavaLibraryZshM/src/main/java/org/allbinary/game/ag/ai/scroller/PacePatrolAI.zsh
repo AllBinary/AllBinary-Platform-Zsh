@@ -46,7 +46,7 @@ PacePatrolAI__init_3() {
         (( 0 )); return
     fi
     (( PacePatrolAI__initFields(this) ))
-    (( jm_addListenerInterface_1__hO(TrackingEventHandler__s_getInstance_0(), this) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(TrackingEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,7 +87,7 @@ PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     fi
     if (( (jt(jb((l_direction == jgetf_LEFT(l_directionFactory)))) && (jexc == 0)) )); then
         if (( jt(jb((jt(jb((PacePatrolAI__uget_lastKeyDirection(this) != PacePatrolAI__uget_keyDirection(this)))) || jt(jnot(PacePatrolAI__uget_isFollowLimitedByTerrain(this)))))) )); then
-            (( BasePatrolAI__m_processKeyAI_1__hI(this, Canvas__sget_LEFT()) ))
+            (( BasePatrolAI__m_processKeyAI_1__hI__xint(this, Canvas__sget_LEFT()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -95,7 +95,7 @@ PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         (( PacePatrolAI__uset_keyDirection(this, Canvas__sget_LEFT()) ))
         (( PacePatrolAI__uset_lastKeyDirection(this, PacePatrolAI__uget_keyDirection(this)) ))
         (( PacePatrolAI__uset_xTotalDistance(this, 0) ))
-        (( BasePatrolAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1()) ))
+        (( BasePatrolAI__m_processKeyAI_1__hI__xint(this, Canvas__sget_KEY_NUM1()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -103,7 +103,7 @@ PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         (( 0 )); return
     elif (( (jt(jb((l_direction == jgetf_RIGHT(l_directionFactory)))) && (jexc == 0)) )); then
         if (( jt(jb((jt(jb((PacePatrolAI__uget_lastKeyDirection(this) != PacePatrolAI__uget_keyDirection(this)))) || jt(jnot(PacePatrolAI__uget_isFollowLimitedByTerrain(this)))))) )); then
-            (( BasePatrolAI__m_processKeyAI_1__hI(this, Canvas__sget_RIGHT()) ))
+            (( BasePatrolAI__m_processKeyAI_1__hI__xint(this, Canvas__sget_RIGHT()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -111,14 +111,14 @@ PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
         (( PacePatrolAI__uset_keyDirection(this, Canvas__sget_RIGHT()) ))
         (( PacePatrolAI__uset_lastKeyDirection(this, PacePatrolAI__uget_keyDirection(this)) ))
         (( PacePatrolAI__uset_xTotalDistance(this, 0) ))
-        (( BasePatrolAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1()) ))
+        (( BasePatrolAI__m_processKeyAI_1__hI__xint(this, Canvas__sget_KEY_NUM1()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( BasePatrolAI__m_processKeyAI_1__hI(this, PacePatrolAI__uget_keyDirection(this)) ))
+        (( BasePatrolAI__m_processKeyAI_1__hI__xint(this, PacePatrolAI__uget_keyDirection(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -128,7 +128,7 @@ PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
 functions -M PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager 2 2
 PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_directionFactory=0 l_ownerLayerInterface=0 l_direction=0 l_lastTrackingEvent=0 l_lastTrackingLayerInterface=0 l_directionCompositeInterface=0 l_size=0 l_index=0 jfirst_N79418=0 l_x=0 l_y=0 l_yDistance=0 l_xDistance=0 l_absXDistance=0 l_absYDistance=0
+    local -i l_directionFactory=0 l_ownerLayerInterface=0 l_direction=0 l_lastTrackingEvent=0 l_lastTrackingLayerInterface=0 l_directionCompositeInterface=0 l_size=0 l_index=0 jfirst_N79612=0 l_x=0 l_y=0 l_yDistance=0 l_xDistance=0 l_absXDistance=0 l_absYDistance=0
     (( l_directionFactory = DirectionFactory__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -149,16 +149,16 @@ PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N79418 = 1 ))
+    (( jfirst_N79612 = 1 ))
     while true; do
-        if (( (!jfirst_N79418) )); then
+        if (( (!jfirst_N79612) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79418 = 0 ))
+        (( jfirst_N79612 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_lastTrackingEvent = jm_get_1__hI(PacePatrolAI__uget_trackingList(this), 0) ))
+        (( l_lastTrackingEvent = jm_get_1__hI__xint(PacePatrolAI__uget_trackingList(this), 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -232,7 +232,7 @@ PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -247,7 +247,7 @@ PacePatrolAI__m_onMovement_1__pO__xTrackingEvent() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(this), l_trackingEvent) ))
+    (( jm_add_1__hO__xAny(PacePatrolAI__uget_trackingList(this), l_trackingEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

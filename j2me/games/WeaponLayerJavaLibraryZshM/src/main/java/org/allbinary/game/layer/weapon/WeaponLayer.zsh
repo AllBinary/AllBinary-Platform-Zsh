@@ -28,7 +28,7 @@ WeaponLayer__clinit() {
 functions -M WeaponLayer__clinit 0 0
 WeaponLayer__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( WeaponLayer__uset_animationInterface(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( WeaponLayer__uset_animationInterface(this, jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -133,11 +133,11 @@ WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_Scoreabl
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setReadyForExplosion_1__hZ(this, 0) ))
+    (( jm_setReadyForExplosion_1__hZ__xboolean(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAnimationInterface_1__hO(this, jm_getInitAnimationInterfaceP_0(this)) ))
+    (( jm_setAnimationInterface_1__hO__xAnimation(this, jm_getInitAnimationInterfaceP_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -161,11 +161,11 @@ WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_Scoreabl
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDestroyed_1__hZ(this, 0) ))
+    (( jm_setDestroyed_1__hZ__xboolean(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_3__hUII__x0_int_int(WeaponLayer__uget_movement(this), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle) ))
+    (( jm_init_3__hOII__xBasicDecimal_int_int(WeaponLayer__uget_movement(this), jm_getSpeed_0(l_weaponProperties), l_angle, l_otherAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -180,14 +180,14 @@ WeaponLayer__m_setGroupInterfaces_0() {
         (( 0 )); return
     fi
     if (( (jt(jb((jr_aget(jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this)), 0) == jgetf_ENEMY(l_basicGroupFactory)))) && (jexc == 0)) )); then
-        (( jm_setGroupInterface_1__hU(this, jgetf_ENEMY_ARRAY(l_basicGroupFactory)) ))
+        (( jm_setGroupInterface_1__hA__xGroupA(this, jgetf_ENEMY_ARRAY(l_basicGroupFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setGroupInterface_1__hU(this, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this))) ))
+        (( jm_setGroupInterface_1__hA__xGroupA(this, jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -217,7 +217,7 @@ WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
             elif (( (jexc != 0) )); then
                 (( 0 )); return
             else
-                (( jm_setDestroyed_1__hZ(this, 1) ))
+                (( jm_setDestroyed_1__hZ__xboolean(this, 1) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -230,7 +230,7 @@ WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
                 (( 0 )); return
             fi
             if (( (jt(jm_isCollided_0(l_collidableWeaponBehavior)) && (jexc == 0)) )); then
-                (( jm_setAnimationInterface_1__hO(this, WeaponLayer__uget_destroyedAnimationInterface(this)) ))
+                (( jm_setAnimationInterface_1__hO__xAnimation(this, WeaponLayer__uget_destroyedAnimationInterface(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -238,14 +238,14 @@ WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_setReadyForExplosion_1__hZ(this, 1) ))
+                (( jm_setReadyForExplosion_1__hZ__xboolean(this, 1) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             elif (( (jexc != 0) )); then
                 (( 0 )); return
             else
-                (( jm_setDestroyed_1__hZ(this, 1) ))
+                (( jm_setDestroyed_1__hZ__xboolean(this, 1) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -254,7 +254,7 @@ WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_process_1__hO(WeaponLayer__uget_movement(this), this) ))
+    (( jm_process_1__hO__xAllBinaryGameLayer(WeaponLayer__uget_movement(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -284,7 +284,7 @@ WeaponLayer__m_givePoints_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_total=${2/#$jMIN/$jMINX}
     local -i l_total=0
     (( l_total = p_total ))
-    (( jm_addPoints_1__hI(WeaponLayer__uget_scoreableInterface(this), ji((jm_getCompetitionValue_0(GameConfigurationUtil__s_getInstance_0()) * l_total))) ))
+    (( jm_addPoints_1__hI__xint(WeaponLayer__uget_scoreableInterface(this), ji((jm_getCompetitionValue_0(GameConfigurationUtil__s_getInstance_0()) * l_total))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -312,7 +312,7 @@ WeaponLayer__m_getDamage_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_givePoints_1__hI(this, l_total) ))
+        (( jm_givePoints_1__hI__xint(this, l_total) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -334,7 +334,7 @@ WeaponLayer__m_setDestroyed_1__pZ() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), this) ))
+        (( jm_add_1__hO__xAllBinaryLayer(DestroyedLayerProcessor__s_getInstance_0(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

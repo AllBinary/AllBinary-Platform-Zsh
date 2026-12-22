@@ -55,7 +55,7 @@ TouchJ2ME__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListenerInterface_1__hO__xGameMotionGestureListener(l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0())) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(l_motionGesturesHandler, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,7 +79,7 @@ TouchJ2ME__m_pointerDragged_2__pII() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     while true; do
-        (( jm_processDraggedMotionEvent_4__hIIII(TouchJ2ME__uget_motionRecognizer(this), l_x, l_y, TouchJ2ME__uget_DEVICE_ID(this), 0) ))
+        (( jm_processDraggedMotionEvent_4__hIIII__xint_int_int_int(TouchJ2ME__uget_motionRecognizer(this), l_x, l_y, TouchJ2ME__uget_DEVICE_ID(this), 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -92,7 +92,7 @@ TouchJ2ME__m_pointerDragged_2__pII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(TouchJ2ME__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_c87a6066f513920f)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(TouchJ2ME__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_c87a6066f513920f)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -109,7 +109,7 @@ TouchJ2ME__m_pointerPressed_2__pII() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     while true; do
-        (( jm_processStartMotionEvent_4__hIIII(TouchJ2ME__uget_motionRecognizer(this), l_x, l_y, TouchJ2ME__uget_DEVICE_ID(this), 0) ))
+        (( jm_processStartMotionEvent_4__hIIII__xint_int_int_int(TouchJ2ME__uget_motionRecognizer(this), l_x, l_y, TouchJ2ME__uget_DEVICE_ID(this), 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -122,7 +122,7 @@ TouchJ2ME__m_pointerPressed_2__pII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(TouchJ2ME__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_31feb94df0d929ed)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(TouchJ2ME__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_31feb94df0d929ed)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -139,7 +139,7 @@ TouchJ2ME__m_pointerReleased_2__pII() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     while true; do
-        (( jm_processEndMotionEvent_4__hIIII(TouchJ2ME__uget_motionRecognizer(this), l_x, l_y, TouchJ2ME__uget_DEVICE_ID(this), 0) ))
+        (( jm_processEndMotionEvent_4__hIIII__xint_int_int_int(TouchJ2ME__uget_motionRecognizer(this), l_x, l_y, TouchJ2ME__uget_DEVICE_ID(this), 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -152,7 +152,7 @@ TouchJ2ME__m_pointerReleased_2__pII() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(TouchJ2ME__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_1314ea8e07326562)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(TouchJ2ME__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_1314ea8e07326562)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

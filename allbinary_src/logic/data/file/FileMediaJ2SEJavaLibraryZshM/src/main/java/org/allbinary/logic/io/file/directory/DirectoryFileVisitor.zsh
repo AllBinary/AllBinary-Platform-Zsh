@@ -76,11 +76,11 @@ DirectoryFileVisitor__m_visit_1__pO__xAny() {
         (( 0 )); return
     fi
     if (( (jt(jb((jt(jm_isDirectory_0(l_file)) && jt(jb((l_index < 5)))))) && (jexc == 0)) )); then
-        (( 1 )); return
+        (( Boolean__sget_TRUE() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( 0 )); return
+    (( Boolean__sget_FALSE() )); return
     (( 0 )); return
 }
 functions -M DirectoryFileVisitor__m_visit_1__pO__xAny 2 2

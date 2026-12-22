@@ -40,7 +40,7 @@ BasicPlatormGeographicMapCellType__s_createType_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hU(l_types, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_type)) ))
+    (( jm_add_1__hO__xAny(l_types, jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), l_type)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -54,7 +54,7 @@ BasicPlatormGeographicMapCellType__s_createType_1__pI() {
 functions -M BasicPlatormGeographicMapCellType__s_createType_1__pI 1 1
 BasicPlatormGeographicMapCellType__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_types=${2/#$jMIN/$jMINX}
-    local -i l_types=0 l_size=0 l_typeArray=0 l_typeAsInteger=0 l_type=0 l_index=0 jfirst_N67208=0
+    local -i l_types=0 l_size=0 l_typeArray=0 l_typeAsInteger=0 l_type=0 l_index=0 jfirst_N67252=0
     (( l_types = p_types ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -72,16 +72,16 @@ BasicPlatormGeographicMapCellType__init_1() {
     (( l_typeAsInteger = 0 ))
     (( l_type = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N67208 = 1 ))
+    (( jfirst_N67252 = 1 ))
     while true; do
-        if (( (!jfirst_N67208) )); then
+        if (( (!jfirst_N67252) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67208 = 0 ))
+        (( jfirst_N67252 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_typeAsInteger = (jm_get_1__hI(l_types, l_index)) ))
+        (( l_typeAsInteger = (jm_get_1__hI__xint(l_types, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -121,25 +121,25 @@ BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType() {
     local -i this=${1/#$jMIN/$jMINX} p_type=${2/#$jMIN/$jMINX}
     local -i l_type=0
     (( l_type = p_type ))
-    (( jm_hasType_1__hI(this, jm_getType_0(l_type)) )); return
+    (( jm_hasType_1__hI__xint(this, jm_getType_0(l_type)) )); return
     (( 0 )); return
 }
 functions -M BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType 2 2
 BasicPlatormGeographicMapCellType__m_hasType_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_type=${2/#$jMIN/$jMINX}
-    local -i l_type=0 l_size=0 l_index=0 jfirst_N67657=0
+    local -i l_type=0 l_size=0 l_index=0 jfirst_N67778=0
     (( l_type = p_type ))
     (( l_size = jr_alen(BasicPlatormGeographicMapCellType__uget_types(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67657 = 1 ))
+    (( jfirst_N67778 = 1 ))
     while true; do
-        if (( (!jfirst_N67657) )); then
+        if (( (!jfirst_N67778) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67657 = 0 ))
+        (( jfirst_N67778 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

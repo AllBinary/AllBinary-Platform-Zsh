@@ -98,11 +98,11 @@ WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_intent = Intent__new_2(l_context, jm_loadClass_1__hS(jm_getClassClassLoader_1__hO(TsUtil__s_getInstance_0(), this), WebCommandProcessor__uget_WEB_VIEW_ACTIVITY(this))) ))
+        (( l_intent = Intent__new_2(l_context, jm_loadClass_1__hS(jm_getClassClassLoader_1__hO__xAny(TsUtil__s_getInstance_0(), this), WebCommandProcessor__uget_WEB_VIEW_ACTIVITY(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putExtra_2__hSS(l_intent, jgetf_URL(WebCommandProcessor__uget_aboutCommandProcessor(this)), jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)) ))
+        (( jm_putExtra_2__hSS(l_intent, jgetf_URL(WebCommandProcessor__uget_aboutCommandProcessor(this)), jm_removeAt_1__hI__xint(WebCommandProcessor__uget_list(this), 0)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -123,7 +123,7 @@ WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2f87bba8eb4a1e52)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_2f87bba8eb4a1e52)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -72,15 +72,15 @@ DemoRunnable__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(DemoRunnable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jr_lit(jls_bbf8dd7014fa60f2)))), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(DemoRunnable__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(jr_lit(jls_bbf8dd7014fa60f2)))), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_commandAction_2__hUU(DemoRunnable__uget_demoGameMidlet(this), jgetf_SET_DISPLAYABLE(MyCommandsFactory__s_getInstance_0()), ProgressCanvasFactory__s_getInstance_0()) ))
+        (( jm_commandAction_2__hOO__xCommand_Displayable(DemoRunnable__uget_demoGameMidlet(this), jgetf_SET_DISPLAYABLE(MyCommandsFactory__s_getInstance_0()), ProgressCanvasFactory__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setGameCanvasRunnableInterface_1__hU(DemoRunnable__uget_demoGameMidlet(this), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(this))) ))
+        (( jm_setGameCanvasRunnableInterface_1__hO__xGameCanvasRunnableInterface(DemoRunnable__uget_demoGameMidlet(this), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -88,7 +88,7 @@ DemoRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_fireEvent_1__hO(DemoGameMidletEventHandler__s_getInstance_0(), DemoRunnable__uget_startDemoGameMidletEvent(this)) ))
+        (( jm_fireEvent_1__hO__xAllBinaryEventObject(DemoGameMidletEventHandler__s_getInstance_0(), DemoRunnable__uget_startDemoGameMidletEvent(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -100,7 +100,7 @@ DemoRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(DemoRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(DemoRunnable__uget_commonStrings(this)), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(DemoRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(DemoRunnable__uget_commonStrings(this)), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -109,7 +109,7 @@ DemoRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(DemoRunnable__uget_logUtil(this), jgetf_EXCEPTION(DemoRunnable__uget_commonStrings(this)), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(DemoRunnable__uget_logUtil(this), jgetf_EXCEPTION(DemoRunnable__uget_commonStrings(this)), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

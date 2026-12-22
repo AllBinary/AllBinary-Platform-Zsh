@@ -46,7 +46,7 @@ CustomTextBox2__init_8() {
         (( 0 )); return
     fi
     (( CustomTextBox2__initFields(this) ))
-    (( jm_setFocus_1__hZ(jm_getTextFieldItem_0(this), 1) ))
+    (( jm_setFocus_1__hZ__xboolean(jm_getTextFieldItem_0(this), 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

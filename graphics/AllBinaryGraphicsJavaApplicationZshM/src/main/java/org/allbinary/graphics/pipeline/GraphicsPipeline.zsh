@@ -56,7 +56,7 @@ GraphicsPipeline__new_1() {
 functions -M GraphicsPipeline__new_1 1 1
 GraphicsPipeline__m_rotateTheta_1__pD() {
     local -i this=${1/#$jMIN/$jMINX} p_aTheta=${2/#$jMIN/$jMINX}
-    local -i l_aTheta=0 l_newVector=0 l_size=0 l_index=0 jfirst_N67010=0 l_secondPoint=0 l_secondX=0 l_secondY=0 l_point=0
+    local -i l_aTheta=0 l_newVector=0 l_size=0 l_index=0 jfirst_N67026=0 l_secondPoint=0 l_secondX=0 l_secondY=0 l_point=0
     (( l_aTheta = p_aTheta ))
     (( l_newVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -67,16 +67,16 @@ GraphicsPipeline__m_rotateTheta_1__pD() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67010 = 1 ))
+    (( jfirst_N67026 = 1 ))
     while true; do
-        if (( (!jfirst_N67010) )); then
+        if (( (!jfirst_N67026) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67010 = 0 ))
+        (( jfirst_N67026 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_secondPoint = jm_get_1__hI(GraphicsPipeline__uget_pointBasicArrayList(this), l_index) ))
+        (( l_secondPoint = jm_get_1__hI__xint(GraphicsPipeline__uget_pointBasicArrayList(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -88,11 +88,11 @@ GraphicsPipeline__m_rotateTheta_1__pD() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_point = jm_createXY_2__hII(PointFactory__s_getInstance_0(), (jr_d2i(l_secondX)), (jr_d2i(l_secondY))) ))
+        (( l_point = jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), (jr_d2i(l_secondX)), (jr_d2i(l_secondY))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xGPoint(l_newVector, l_point) ))
+        (( jm_add_1__hO__xAny(l_newVector, l_point) ))
         if (( (jexc != 0) )); then
             break
         fi

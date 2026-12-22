@@ -106,16 +106,16 @@ SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor() {
 functions -M SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor 2 2
 SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_colorAsInt=${2/#$jMIN/$jMINX}
-    local -i l_colorAsInt=0 l_basicColor=0 l_index=0 jfirst_N66862=0 l_ALPHA_MASK=0
+    local -i l_colorAsInt=0 l_basicColor=0 l_index=0 jfirst_N66921=0 l_ALPHA_MASK=0
     (( l_colorAsInt = p_colorAsInt ))
     (( l_basicColor = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N66862 = 1 ))
+    (( jfirst_N66921 = 1 ))
     while true; do
-        if (( (!jfirst_N66862) )); then
+        if (( (!jfirst_N66921) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66862 = 0 ))
+        (( jfirst_N66921 = 0 ))
         if (( (!jt(jb((l_index < SmallBasicColorCacheFactory__uget_SIZE(this))))) )); then
             break
         fi
@@ -129,7 +129,7 @@ SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI() {
         (( 0 )); return
     fi
     (( l_ALPHA_MASK = ji(4278190080) ))
-    (( l_basicColor = jm_createInstanceAN_3__hIIS(BasicColorFactory__s_getInstance_0(), ((l_colorAsInt & l_ALPHA_MASK)), ((l_colorAsInt & 16777215)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
+    (( l_basicColor = jm_createInstanceAN_3__hIIS__xint_int_String(BasicColorFactory__s_getInstance_0(), ((l_colorAsInt & l_ALPHA_MASK)), ((l_colorAsInt & 16777215)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

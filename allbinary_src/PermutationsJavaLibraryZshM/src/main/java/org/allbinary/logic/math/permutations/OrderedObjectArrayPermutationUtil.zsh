@@ -93,27 +93,27 @@ OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    while (( (jt(jb((jm_hashCode_1__hO(l_tsUtil, jr_aget(l_data, ji((l_i - 1)))) >= jm_hashCode_1__hO(l_tsUtil, jr_aget(l_data, l_i))))) && (jexc == 0)) )); do
+    while (( (jt(jb((jm_hashCode_1__hO__xAny(l_tsUtil, jr_aget(l_data, ji((l_i - 1)))) >= jm_hashCode_1__hO__xAny(l_tsUtil, jr_aget(l_data, l_i))))) && (jexc == 0)) )); do
         (( l_i = ji((l_i - 1)) ))
     done
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_j = l_length ))
-    while (( (jt(jb((jm_hashCode_1__hO(l_tsUtil, jr_aget(l_data, ji((l_j - 1)))) <= jm_hashCode_1__hO(l_tsUtil, jr_aget(l_data, ji((l_i - 1))))))) && (jexc == 0)) )); do
+    while (( (jt(jb((jm_hashCode_1__hO__xAny(l_tsUtil, jr_aget(l_data, ji((l_j - 1)))) <= jm_hashCode_1__hO__xAny(l_tsUtil, jr_aget(l_data, ji((l_i - 1))))))) && (jexc == 0)) )); do
         (( l_j = ji((l_j - 1)) ))
     done
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_swap_3__hAII__xAnyA_int_int(this, l_data, ji((l_i - 1)), ji((l_j - 1))) ))
+    (( jm_swap_3__hAII__xObjectA_int_int(this, l_data, ji((l_i - 1)), ji((l_j - 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_i = ji((l_i + 1)) ))
     (( l_j = l_length ))
     while (( jt(jb((l_i < l_j))) )); do
-        (( jm_swap_3__hAII__xAnyA_int_int(this, l_data, ji((l_i - 1)), ji((l_j - 1))) ))
+        (( jm_swap_3__hAII__xObjectA_int_int(this, l_data, ji((l_i - 1)), ji((l_j - 1))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -149,17 +149,17 @@ OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int() {
 functions -M OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int 4 4
 OrderedObjectArrayPermutationUtil__m_factorial_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_dataLength=${2/#$jMIN/$jMINX}
-    local -i l_dataLength=0 l_temp=0 l_i=0 jfirst_N68028=0
+    local -i l_dataLength=0 l_temp=0 l_i=0 jfirst_N68243=0
     (( l_dataLength = p_dataLength ))
     (( l_temp = 1 ))
     if (( jt(jb((l_dataLength > 1))) )); then
         (( l_i = 1 ))
-        (( jfirst_N68028 = 1 ))
+        (( jfirst_N68243 = 1 ))
         while true; do
-            if (( (!jfirst_N68028) )); then
+            if (( (!jfirst_N68243) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N68028 = 0 ))
+            (( jfirst_N68243 = 0 ))
             if (( (!jt(jb((l_i <= l_dataLength)))) )); then
                 break
             fi
@@ -172,10 +172,10 @@ OrderedObjectArrayPermutationUtil__m_factorial_1__pI() {
 functions -M OrderedObjectArrayPermutationUtil__m_factorial_1__pI 2 2
 OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor() {
     local -i this=${1/#$jMIN/$jMINX} p_data=${2/#$jMIN/$jMINX} p_visitor=${3/#$jMIN/$jMINX}
-    local -i l_data=0 l_visitor=0 l_iterations=0 l_count=0 jfirst_N68318=0
+    local -i l_data=0 l_visitor=0 l_iterations=0 l_count=0 jfirst_N68580=0
     (( l_data = p_data ))
     (( l_visitor = p_visitor ))
-    (( l_iterations = jm_factorial_1__hI(this, jr_alen(l_data)) ))
+    (( l_iterations = jm_factorial_1__hI__xint(this, jr_alen(l_data)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -188,20 +188,20 @@ OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor() {
         (( 0 )); return
     fi
     (( l_count = 0 ))
-    (( jfirst_N68318 = 1 ))
+    (( jfirst_N68580 = 1 ))
     while true; do
-        if (( (!jfirst_N68318) )); then
+        if (( (!jfirst_N68580) )); then
             (( l_count = jladd(l_count, 1) ))
         fi
-        (( jfirst_N68318 = 0 ))
+        (( jfirst_N68580 = 0 ))
         if (( (!jt(jb((l_count < jlsub(l_iterations, 1))))) )); then
             break
         fi
-        (( jm_getNext_1__hA__xAnyA(this, l_data) ))
+        (( jm_getNext_1__hA__xObjectA(this, l_data) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_visit_1__hO(l_visitor, this) ))
+        (( jm_visit_1__hO__xAny(l_visitor, this) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -218,7 +218,7 @@ OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor() {
 functions -M OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor 3 3
 OrderedObjectArrayPermutationUtil__s_main_1__pA() {
     local -i p_args=${1/#$jMIN/$jMINX}
-    local -i l_args=0 l_TOTAL=0 l_data=0 l_i=0 jfirst_N68670=0 l_permutationVisitor=0 l_ORIGINAL_DATA_LABEL=0
+    local -i l_args=0 l_TOTAL=0 l_data=0 l_i=0 jfirst_N68982=0 l_permutationVisitor=0 l_ORIGINAL_DATA_LABEL=0
     (( OrderedObjectArrayPermutationUtil__clinit() ))
     (( l_args = p_args ))
     (( l_TOTAL = 7 ))
@@ -227,12 +227,12 @@ OrderedObjectArrayPermutationUtil__s_main_1__pA() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N68670 = 1 ))
+    (( jfirst_N68982 = 1 ))
     while true; do
-        if (( (!jfirst_N68670) )); then
+        if (( (!jfirst_N68982) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N68670 = 0 ))
+        (( jfirst_N68982 = 0 ))
         if (( (!jt(jb((l_i < l_TOTAL)))) )); then
             break
         fi
@@ -257,11 +257,11 @@ OrderedObjectArrayPermutationUtil__s_main_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_visit_1__hA__xAnyA(l_permutationVisitor, l_data) ))
+    (( jm_visit_1__hO__xAny(l_permutationVisitor, l_data) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_generate_2__hAO__xAnyA_ObjectPermutationVisitor(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor) ))
+    (( jm_generate_2__hAO__xObjectA_Visitor(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

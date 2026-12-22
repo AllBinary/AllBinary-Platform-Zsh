@@ -36,7 +36,7 @@ Layer__clinit() {
     fi
     (( Layer__sinit = 1 ))
     (( Object__clinit() ))
-    (( Layer__sv_ID = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0) ))
+    (( Layer__sv_ID = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0) ))
     (( 0 )); return
 }
 functions -M Layer__clinit 0 0
@@ -67,11 +67,11 @@ Layer__init_2() {
         (( 0 )); return
     fi
     (( Layer__initFields(this) ))
-    (( jm_setLayerWidth_1__hI(this, l_width) ))
+    (( jm_setLayerWidth_1__hI__xint(this, l_width) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setLayerHeight_1__hI(this, l_height) ))
+    (( jm_setLayerHeight_1__hI__xint(this, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -186,7 +186,7 @@ Layer__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(Layer__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_PAINT(l_canvasStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(Layer__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_PAINT(l_canvasStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

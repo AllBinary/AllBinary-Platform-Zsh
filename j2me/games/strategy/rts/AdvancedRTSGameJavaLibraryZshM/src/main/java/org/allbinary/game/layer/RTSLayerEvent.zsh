@@ -65,15 +65,15 @@ RTSLayerEvent__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_bcb48c8e50ec33a9))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_bcb48c8e50ec33a9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_404205b13a55735d))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_404205b13a55735d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getRtsLayer_0(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jm_getRtsLayer_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

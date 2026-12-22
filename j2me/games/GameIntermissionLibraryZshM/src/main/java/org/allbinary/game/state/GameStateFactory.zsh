@@ -46,19 +46,19 @@ GameStateFactory__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameStateFactory__uset_NO_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str(jr_lit(jls_d38c5aa58a5392d9)))) ))
+    (( GameStateFactory__uset_NO_GAME_STATE(this, jm_createGameState_1__hS__xString(this, jr_str(jr_lit(jls_d38c5aa58a5392d9)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameStateFactory__uset_PLAYING_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str(jr_lit(jls_c905917f117bbe08)))) ))
+    (( GameStateFactory__uset_PLAYING_GAME_STATE(this, jm_createGameState_1__hS__xString(this, jr_str(jr_lit(jls_c905917f117bbe08)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameStateFactory__uset_SHOW_END_RESULT_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str(jr_lit(jls_cfcc69bc5f319d46)))) ))
+    (( GameStateFactory__uset_SHOW_END_RESULT_GAME_STATE(this, jm_createGameState_1__hS__xString(this, jr_str(jr_lit(jls_cfcc69bc5f319d46)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameStateFactory__uset_SHOW_HIGH_SCORE_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str(jr_lit(jls_8f99f35dbbf886b9)))) ))
+    (( GameStateFactory__uset_SHOW_HIGH_SCORE_GAME_STATE(this, jm_createGameState_1__hS__xString(this, jr_str(jr_lit(jls_8f99f35dbbf886b9)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

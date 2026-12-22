@@ -95,16 +95,16 @@ TouchScreenTypeFactory__m_update_1__pO__xActivity() {
         (( 0 )); return
     fi
     if (( jt(jb((l_touchScreen == Configuration__sget_TOUCHSCREEN_FINGER()))) )); then
-        (( jm_setTouchScreenType_1__hU(l_touchScreenFactory, jgetf_FINGER(l_touchScreenTypesFactory)) ))
+        (( jm_setTouchScreenType_1__hO__xTouchScreenType(l_touchScreenFactory, jgetf_FINGER(l_touchScreenTypesFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( (jt(jnot(jm_isTouch_0(l_touchScreenFactory))) && (jexc == 0)) )); then
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_d32391d80e2718f5)), this, jgetf_PROCESS(l_commonStrings)) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_str(jr_lit(jls_d32391d80e2718f5)), this, jgetf_PROCESS(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_setTouch_1__hZ(l_touchScreenFactory, 1) ))
+            (( jm_setTouch_1__hZ__xboolean(l_touchScreenFactory, 1) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -112,16 +112,16 @@ TouchScreenTypeFactory__m_update_1__pO__xActivity() {
             (( 0 )); return
         fi
     elif (( jt(jb((l_touchScreen == Configuration__sget_TOUCHSCREEN_STYLUS()))) )); then
-        (( jm_setTouchScreenType_1__hU(l_touchScreenFactory, jgetf_STYLUS(l_touchScreenTypesFactory)) ))
+        (( jm_setTouchScreenType_1__hO__xTouchScreenType(l_touchScreenFactory, jgetf_STYLUS(l_touchScreenTypesFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( (jt(jnot(jm_isTouch_0(l_touchScreenFactory))) && (jexc == 0)) )); then
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_d32391d80e2718f5)), this, jgetf_PROCESS(l_commonStrings)) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_str(jr_lit(jls_d32391d80e2718f5)), this, jgetf_PROCESS(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_setTouch_1__hZ(l_touchScreenFactory, 1) ))
+            (( jm_setTouch_1__hZ__xboolean(l_touchScreenFactory, 1) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -129,12 +129,12 @@ TouchScreenTypeFactory__m_update_1__pO__xActivity() {
             (( 0 )); return
         fi
     elif (( jt(jb((l_touchScreen == Configuration__sget_TOUCHSCREEN_NOTOUCH()))) )); then
-        (( jm_setTouchScreenType_1__hU(l_touchScreenFactory, jgetf_NOTOUCH(l_touchScreenTypesFactory)) ))
+        (( jm_setTouchScreenType_1__hO__xTouchScreenType(l_touchScreenFactory, jgetf_NOTOUCH(l_touchScreenTypesFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((l_touchScreen == Configuration__sget_TOUCHSCREEN_UNDEFINED()))) )); then
-        (( jm_setTouchScreenType_1__hU(l_touchScreenFactory, jgetf_UNDEFINED(l_touchScreenTypesFactory)) ))
+        (( jm_setTouchScreenType_1__hO__xTouchScreenType(l_touchScreenFactory, jgetf_UNDEFINED(l_touchScreenTypesFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -53,13 +53,13 @@ MiniBasketTag__new_0() {
 functions -M MiniBasketTag__new_0 0 0
 MiniBasketTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N67615=0 l_e=0
+    local -i jret_N67659=0 l_e=0
     while true; do
-        (( jm_setName_1__hS(this, jr_str(jr_lit(jls_047a41485b1a5117))) ))
+        (( jm_setName_1__hS__xString(this, jr_str(jr_lit(jls_047a41485b1a5117))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setObjectFile_1__hS(this, jr_str(jr_lit(jls_ba1f1d4488db3cdc))) ))
+        (( jm_setObjectFile_1__hS__xString(this, jr_str(jr_lit(jls_ba1f1d4488db3cdc))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -74,11 +74,11 @@ MiniBasketTag__m_doStartTag_0() {
                     break
                 fi
             fi
-            (( jret_N67615 = StoreValidationTransformTag__m_doStartTag_0(this) ))
+            (( jret_N67659 = StoreValidationTransformTag__m_doStartTag_0(this) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N67615 )); return
+            (( jret_N67659 )); return
         elif (( (jexc != 0) )); then
             break
         fi
@@ -91,7 +91,7 @@ MiniBasketTag__m_doStartTag_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(MiniBasketTag__uget_pageContext(this), l_e) ))
+        (( AbResponseHandler__s_sendJspTagLicensingRedirect_2__hOO__xPageContext_Exception(MiniBasketTag__uget_pageContext(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -99,7 +99,7 @@ MiniBasketTag__m_doStartTag_0() {
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( AbResponseHandler__s_sendJspTagRedirect_2__hUU(MiniBasketTag__uget_pageContext(this), l_e) ))
+        (( AbResponseHandler__s_sendJspTagRedirect_2__hOO__xPageContext_Exception(MiniBasketTag__uget_pageContext(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -66,14 +66,14 @@ ValidationView__m_isValid_0() {
         (( 0 )); return
     fi
     if (( jt(jb((ValidationView__uget_streetAddresses(this) == 0))) )); then
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jt(jb((jm_size_0(ValidationView__uget_streetAddresses(this)) < 1))) && (jexc == 0)) )); then
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M ValidationView__m_isValid_0 1 1

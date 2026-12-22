@@ -86,7 +86,7 @@ BasicGeographicMapCellPositionFactory__new_1() {
 functions -M BasicGeographicMapCellPositionFactory__new_1 1 1
 BasicGeographicMapCellPositionFactory__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_tiledLayer=0 l_columns=0 l_rows=0 l_width=0 l_height=0 l_column=0 jfirst_N70566=0 l_row=0 jfirst_N70574=0
+    local -i l_tiledLayer=0 l_columns=0 l_rows=0 l_width=0 l_height=0 l_column=0 jfirst_N70674=0 l_row=0 jfirst_N70682=0
     (( l_tiledLayer = BasicGeographicMapCellPositionFactory__uget_tiledLayer(this) ))
     (( l_columns = jm_getColumns_0(this) ))
     if (( (jexc != 0) )); then
@@ -105,26 +105,26 @@ BasicGeographicMapCellPositionFactory__m_init_0() {
         (( 0 )); return
     fi
     (( l_column = 0 ))
-    (( jfirst_N70566 = 1 ))
+    (( jfirst_N70674 = 1 ))
     while true; do
-        if (( (!jfirst_N70566) )); then
+        if (( (!jfirst_N70674) )); then
             (( l_column = ji((l_column + 1)) ))
         fi
-        (( jfirst_N70566 = 0 ))
+        (( jfirst_N70674 = 0 ))
         if (( (!jt(jb((l_column < l_columns)))) )); then
             break
         fi
         (( l_row = 0 ))
-        (( jfirst_N70574 = 1 ))
+        (( jfirst_N70682 = 1 ))
         while true; do
-            if (( (!jfirst_N70574) )); then
+            if (( (!jfirst_N70682) )); then
                 (( l_row = ji((l_row + 1)) ))
             fi
-            (( jfirst_N70574 = 0 ))
+            (( jfirst_N70682 = 0 ))
             if (( (!jt(jb((l_row < l_rows)))) )); then
                 break
             fi
-            (( jm_createInstance_4__hIIII(this, l_column, l_row, l_width, l_height) ))
+            (( jm_createInstance_4__hIIII__xint_int_int_int(this, l_column, l_row, l_width, l_height) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -141,7 +141,7 @@ BasicGeographicMapCellPositionFactory__m_init_0() {
 functions -M BasicGeographicMapCellPositionFactory__m_init_0 1 1
 BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCelPositionFactoryInitVisitorInterface=${2/#$jMIN/$jMINX}
-    local -i l_geographicMapCelPositionFactoryInitVisitorInterface=0 l_tiledLayer=0 l_columns=0 l_rows=0 l_cellPosition=0 l_column=0 jfirst_N70970=0 l_row=0 jfirst_N70978=0 l_e=0 l_commonSeps=0
+    local -i l_geographicMapCelPositionFactoryInitVisitorInterface=0 l_tiledLayer=0 l_columns=0 l_rows=0 l_cellPosition=0 l_column=0 jfirst_N71139=0 l_row=0 jfirst_N71147=0 l_e=0 l_commonSeps=0
     (( l_geographicMapCelPositionFactoryInitVisitorInterface = p_geographicMapCelPositionFactoryInitVisitorInterface ))
     (( l_tiledLayer = BasicGeographicMapCellPositionFactory__uget_tiledLayer(this) ))
     (( l_columns = jm_getColumns_0(this) ))
@@ -155,26 +155,26 @@ BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPosition
     while true; do
         (( l_cellPosition = 0 ))
         (( l_column = 0 ))
-        (( jfirst_N70970 = 1 ))
+        (( jfirst_N71139 = 1 ))
         while true; do
-            if (( (!jfirst_N70970) )); then
+            if (( (!jfirst_N71139) )); then
                 (( l_column = ji((l_column + 1)) ))
             fi
-            (( jfirst_N70970 = 0 ))
+            (( jfirst_N71139 = 0 ))
             if (( (!jt(jb((l_column < l_columns)))) )); then
                 break
             fi
             (( l_row = 0 ))
-            (( jfirst_N70978 = 1 ))
+            (( jfirst_N71147 = 1 ))
             while true; do
-                if (( (!jfirst_N70978) )); then
+                if (( (!jfirst_N71147) )); then
                     (( l_row = ji((l_row + 1)) ))
                 fi
-                (( jfirst_N70978 = 0 ))
+                (( jfirst_N71147 = 0 ))
                 if (( (!jt(jb((l_row < l_rows)))) )); then
                     break
                 fi
-                (( l_cellPosition = jr_keep(jm_getAt_2__hII(this, l_column, l_row), l_cellPosition) ))
+                (( l_cellPosition = jr_keep(jm_getAt_2__hII__xint_int(this, l_column, l_row), l_cellPosition) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -199,7 +199,7 @@ BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPosition
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(BasicGeographicMapCellPositionFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_BRACKET_OPEN(l_commonSeps)), l_rows), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), l_columns), jgetf_BRACKET_CLOSE(l_commonSeps))), this, jr_str(jr_lit(jls_e246c779473efd5b)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(BasicGeographicMapCellPositionFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_BRACKET_OPEN(l_commonSeps)), l_rows), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), l_columns), jgetf_BRACKET_CLOSE(l_commonSeps))), this, jr_str(jr_lit(jls_e246c779473efd5b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -227,7 +227,7 @@ BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPo
     local -i this=${1/#$jMIN/$jMINX} p_anotherMapGeographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_anotherMapGeographicMapCellPosition=0
     (( l_anotherMapGeographicMapCellPosition = p_anotherMapGeographicMapCellPosition ))
-    (( jm_getAt_2__hII(this, jm_getColumn_0(l_anotherMapGeographicMapCellPosition), jm_getRow_0(l_anotherMapGeographicMapCellPosition)) )); return
+    (( jm_getAt_2__hII__xint_int(this, jm_getColumn_0(l_anotherMapGeographicMapCellPosition), jm_getRow_0(l_anotherMapGeographicMapCellPosition)) )); return
     (( 0 )); return
 }
 functions -M BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition 2 2
@@ -243,7 +243,7 @@ BasicGeographicMapCellPositionFactory__m_createInstance_4__pIIII() {
         (( 0 )); return
     fi
     if (( jt(jb((l_cellPositionCanBeNull == 0))) )); then
-        (( l_cellPositionCanBeNull = jm_getInstance_7__hOIIIIII__x0_int_int_int_int_int_int(BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionFactoryInterface(this), BasicGeographicMapCellPositionFactory__uget_geographicMapInterface(this), l_i_column, l_i_row, BasicGeographicMapCellPositionFactory__uget_columns(this), BasicGeographicMapCellPositionFactory__uget_rows(this), l_width, l_height) ))
+        (( l_cellPositionCanBeNull = jm_getInstance_7__hOIIIIII__xBasicGeographicMap_int_int_int_int_int_int(BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionFactoryInterface(this), BasicGeographicMapCellPositionFactory__uget_geographicMapInterface(this), l_i_column, l_i_row, BasicGeographicMapCellPositionFactory__uget_columns(this), BasicGeographicMapCellPositionFactory__uget_rows(this), l_width, l_height) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

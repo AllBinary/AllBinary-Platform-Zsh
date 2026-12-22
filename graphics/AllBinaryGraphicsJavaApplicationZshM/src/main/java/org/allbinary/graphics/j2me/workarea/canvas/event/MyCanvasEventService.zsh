@@ -189,7 +189,7 @@ MyCanvasEventService__s_removeListener_1__pO() {
 functions -M MyCanvasEventService__s_removeListener_1__pO 1 1
 MyCanvasEventService__s_fire_1__pO() {
     local -i p_evt=${1/#$jMIN/$jMINX}
-    local -i l_evt=0 l_listeners=0 l_i=0 jfirst_N67262=0
+    local -i l_evt=0 l_listeners=0 l_i=0 jfirst_N67316=0
     (( MyCanvasEventService__clinit() ))
     (( l_evt = p_evt ))
     (( l_listeners = jm_getListenerList_0(MyCanvasEventService__uget_listenerList(0)) ))
@@ -197,12 +197,12 @@ MyCanvasEventService__s_fire_1__pO() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N67262 = 1 ))
+    (( jfirst_N67316 = 1 ))
     while true; do
-        if (( (!jfirst_N67262) )); then
+        if (( (!jfirst_N67316) )); then
             (( l_i = ji((l_i + 2)) ))
         fi
-        (( jfirst_N67262 = 0 ))
+        (( jfirst_N67316 = 0 ))
         if (( ((!jt(jb((l_i < jr_alen(l_listeners))))) || (jexc != 0)) )); then
             break
         fi

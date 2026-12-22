@@ -140,11 +140,11 @@ DocumentToNode__s_convertDocumentToNodeString_1__pS() {
     local -i l_documentString=0 l_replaceXmlRoot=0
     (( DocumentToNode__clinit() ))
     (( l_documentString = p_documentString ))
-    (( l_documentString = DocumentToNode__s_remove_3__hSSS(l_documentString, DocumentToNode__sget_XMLJSPROOTSTART(), DocumentToNode__sget_XMLEND()) ))
+    (( l_documentString = DocumentToNode__s_remove_3__hSSS__xString_String_String(l_documentString, DocumentToNode__sget_XMLJSPROOTSTART(), DocumentToNode__sget_XMLEND()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_documentString = DocumentToNode__s_remove_3__hSSS(l_documentString, DocumentToNode__sget_XMLJSPROOTENDSTART(), DocumentToNode__sget_XMLEND()) ))
+    (( l_documentString = DocumentToNode__s_remove_3__hSSS__xString_String_String(l_documentString, DocumentToNode__sget_XMLJSPROOTENDSTART(), DocumentToNode__sget_XMLEND()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -152,7 +152,7 @@ DocumentToNode__s_convertDocumentToNodeString_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_all_1__hS(l_replaceXmlRoot, l_documentString) )); return
+    (( jm_all_1__hS__xString(l_replaceXmlRoot, l_documentString) )); return
     (( 0 )); return
 }
 functions -M DocumentToNode__s_convertDocumentToNodeString_1__pS 1 1
@@ -161,7 +161,7 @@ DocumentToNode__s_removeXmlDefinitionFromDocumentString_1__pS() {
     local -i l_documentString=0
     (( DocumentToNode__clinit() ))
     (( l_documentString = p_documentString ))
-    (( DocumentToNode__s_remove_3__hSSS(l_documentString, DocumentToNode__uget_XMLROOTSTART(0), DocumentToNode__uget_XMLROOTEND(0)) )); return
+    (( DocumentToNode__s_remove_3__hSSS__xString_String_String(l_documentString, DocumentToNode__uget_XMLROOTSTART(0), DocumentToNode__uget_XMLROOTEND(0)) )); return
     (( 0 )); return
 }
 functions -M DocumentToNode__s_removeXmlDefinitionFromDocumentString_1__pS 1 1

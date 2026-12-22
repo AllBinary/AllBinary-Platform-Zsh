@@ -87,11 +87,11 @@ AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,11 +102,11 @@ AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,15 +117,15 @@ AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_baseList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_baseList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,15 +136,15 @@ AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -155,15 +155,15 @@ AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_houseList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_houseList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -174,15 +174,15 @@ AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_labList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_labList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -193,15 +193,15 @@ AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_rtsLayer=${2/#$jMIN/$jMINX}
     local -i l_rtsLayer=0
     (( l_rtsLayer = p_rtsLayer ))
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_rtsLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -212,11 +212,11 @@ AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_gameLayer=${2/#$jMIN/$jMINX}
     local -i l_gameLayer=0
     (( l_gameLayer = p_gameLayer ))
-    (( jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this), l_gameLayer) ))
+    (( jm_remove_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this), l_gameLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_gameLayer) ))
+    (( jm_remove_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_gameLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -227,11 +227,11 @@ AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_gameLayer=${2/#$jMIN/$jMINX}
     local -i l_gameLayer=0
     (( l_gameLayer = p_gameLayer ))
-    (( jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this), l_gameLayer) ))
+    (( jm_remove_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this), l_gameLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_gameLayer) ))
+    (( jm_remove_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_gameLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -290,40 +290,40 @@ AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX}
     local -i l_layerInterface=0
     (( l_layerInterface = p_layerInterface ))
-    (( jm_add_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_layerInterface) ))
+    (( jm_add_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_layerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getBaseList_0(this), l_layerInterface)) && (jexc == 0)) )); then
-        (( jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface) ))
+    if (( (jt(jm_remove_1__hO__xAny(jm_getBaseList_0(this), l_layerInterface)) && (jexc == 0)) )); then
+        (( jm_remove_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getFactoryList_0(this), l_layerInterface)) && (jexc == 0)) )); then
-        (( jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface) ))
+    elif (( (jt(jm_remove_1__hO__xAny(jm_getFactoryList_0(this), l_layerInterface)) && (jexc == 0)) )); then
+        (( jm_remove_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getGarrisonList_0(this), l_layerInterface)) && (jexc == 0)) )); then
-        (( jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface) ))
+    elif (( (jt(jm_remove_1__hO__xAny(jm_getGarrisonList_0(this), l_layerInterface)) && (jexc == 0)) )); then
+        (( jm_remove_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getLabList_0(this), l_layerInterface)) && (jexc == 0)) )); then
-        (( jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface) ))
+    elif (( (jt(jm_remove_1__hO__xAny(jm_getLabList_0(this), l_layerInterface)) && (jexc == 0)) )); then
+        (( jm_remove_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getHouseList_0(this), l_layerInterface)) && (jexc == 0)) )); then
-        (( jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface) ))
+    elif (( (jt(jm_remove_1__hO__xAny(jm_getHouseList_0(this), l_layerInterface)) && (jexc == 0)) )); then
+        (( jm_remove_1__hO__xAny(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this), l_layerInterface) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -340,63 +340,63 @@ AdvancedPlayerOwnedRTSLayers__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PlayerOwnedRTSLayers__m_toString_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PlayerOwnedRTSLayers__m_toString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a998b635f5c40987))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_a998b635f5c40987))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(jm_getBaseList_0(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(jm_getBaseList_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ead478cca883a265))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ead478cca883a265))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(jm_getFactoryList_0(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(jm_getFactoryList_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_35ffc2cb9d055b1b))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_35ffc2cb9d055b1b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(jm_getGarrisonList_0(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(jm_getGarrisonList_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_bd819714ad810ac8))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_bd819714ad810ac8))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(jm_getLabList_0(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(jm_getLabList_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3c3e65c8c44bd262))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3c3e65c8c44bd262))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(jm_getHouseList_0(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(jm_getHouseList_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c224e63ad3726758))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c224e63ad3726758))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(jm_getWaypointsList_0(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(jm_getWaypointsList_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b5c7f66d0a69eba8))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_b5c7f66d0a69eba8))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(jm_getUnitsList_0(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(jm_getUnitsList_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

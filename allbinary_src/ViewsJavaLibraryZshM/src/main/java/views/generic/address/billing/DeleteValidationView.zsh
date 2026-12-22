@@ -67,7 +67,7 @@ DeleteValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_billingAddressesEntity=0
     if (( (jt(jb((jm_getUserName_0(jm_getWeblisketSession_0(this)) != 0))) && (jexc == 0)) )); then
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -75,12 +75,12 @@ DeleteValidationView__m_isValid_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( DeleteValidationView__uset_streetAddress(this, jm_get_1__hO__xInteger(l_billingAddressesEntity, Integer__new_1(DeleteValidationView__uget_value(this)))) ))
+    (( DeleteValidationView__uset_streetAddress(this, jm_get_1__hO__xInteger(l_billingAddressesEntity, Integer__new_1(Integer__s_parseInt_1(DeleteValidationView__uget_value(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((DeleteValidationView__uget_streetAddress(this) == 0))) )); then
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     (( jm_isValid_0(DeleteValidationView__uget_streetAddress(this)) )); return
     (( 0 )); return

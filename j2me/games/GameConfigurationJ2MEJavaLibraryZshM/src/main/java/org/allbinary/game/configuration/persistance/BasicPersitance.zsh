@@ -84,7 +84,7 @@ BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0
     (( l_abeClientInformation = p_abeClientInformation ))
-    (( RecordStore__s_deleteRecordStore_1__hS(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)) ))
+    (( RecordStore__s_deleteRecordStore_1__hS__xString(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -93,19 +93,19 @@ BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface() {
 functions -M BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface 2 2
 BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_size=0 l_index=0 jfirst_N69509=0 l_integer=0
+    local -i l_abeClientInformation=0 l_size=0 l_index=0 jfirst_N69549=0 l_integer=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_size = jm_size_0(BasicPersitance__uget_idList(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69509 = 1 ))
+    (( jfirst_N69549 = 1 ))
     while true; do
-        if (( (!jfirst_N69509) )); then
+        if (( (!jfirst_N69549) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69509 = 0 ))
+        (( jfirst_N69549 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -130,20 +130,20 @@ BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface() {
 functions -M BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface 2 2
 BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_deleteId=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_deleteId=0 l_recordStore=0 l_e=0 jsave_N69820=0
+    local -i l_abeClientInformation=0 l_deleteId=0 l_recordStore=0 l_e=0 jsave_N69907=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_deleteId = p_deleteId ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(BasicPersitance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_DELETING_WITH_ID(BasicPersitance__uget_persistanceStrings(this))), l_deleteId)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BasicPersitance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_DELETING_WITH_ID(BasicPersitance__uget_persistanceStrings(this))), l_deleteId)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
+        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ__xString_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_deleteRecord_1__hI(l_recordStore, l_deleteId) ))
+        (( jm_deleteRecord_1__hI__xint(l_recordStore, l_deleteId) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -160,10 +160,10 @@ BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int() {
         fi
         break
     done
-    (( jsave_N69820 = jexc ))
+    (( jsave_N69907 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_recordStore != 0))) )); then
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jgetf_CLOSING_RECORDSTORE(BasicPersitance__uget_persistanceStrings(this)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jgetf_CLOSING_RECORDSTORE(BasicPersitance__uget_persistanceStrings(this)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -173,7 +173,7 @@ BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int() {
         fi
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N69820 ))
+        (( jexc = jsave_N69907 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

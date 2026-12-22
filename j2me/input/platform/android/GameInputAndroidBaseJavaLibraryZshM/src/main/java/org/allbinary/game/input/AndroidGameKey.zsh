@@ -60,7 +60,7 @@ AndroidGameKey__s_getString_1__pI() {
     local -i l_keyCode=0 l_input=0
     (( AndroidGameKey__clinit() ))
     (( l_keyCode = p_keyCode ))
-    (( l_input = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode) ))
+    (( l_input = jm_getInstanceById_1__hI__xint(InputFactory__s_getInstance_0(), l_keyCode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

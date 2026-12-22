@@ -72,11 +72,11 @@ ReleaseTouchInputToGameKeyEventAction__init_0() {
     fi
     (( ReleaseTouchInputToGameKeyEventAction__initFields(this) ))
     while true; do
-        (( jm_setGameKey_1__hO(this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this)) ))
+        (( jm_setGameKey_1__hO__xGameKey(this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setGameKeyEvent_1__hU(this, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this))) ))
+        (( jm_setGameKeyEvent_1__hO__xGameKeyEvent(this, jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_Input(GameKeyEventFactory__s_getInstance_0(), this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -89,7 +89,7 @@ ReleaseTouchInputToGameKeyEventAction__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(ReleaseTouchInputToGameKeyEventAction__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ReleaseTouchInputToGameKeyEventAction__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

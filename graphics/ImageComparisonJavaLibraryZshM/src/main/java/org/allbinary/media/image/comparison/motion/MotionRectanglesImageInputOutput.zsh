@@ -68,7 +68,7 @@ MotionRectanglesImageInputOutput__m_save_1__pO__xLong() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_motionRectanglesResultsFrameCacheable = jm_get_1__hO__xLong((AllMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame) ))
+    (( l_motionRectanglesResultsFrameCacheable = jm_get_1__hO__xAny((AllMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -81,7 +81,7 @@ MotionRectanglesImageInputOutput__m_save_1__pO__xLong() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_motionRectanglesResultsFrameCacheable = jm_get_1__hO__xLong((ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame) ))
+        (( l_motionRectanglesResultsFrameCacheable = jm_get_1__hO__xAny((ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -93,7 +93,7 @@ MotionRectanglesImageInputOutput__m_save_1__pO__xLong() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_motionRectanglesResultsFrameCacheable = jm_get_1__hO__xLong((ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame) ))
+        (( l_motionRectanglesResultsFrameCacheable = jm_get_1__hO__xAny((ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -106,7 +106,7 @@ MotionRectanglesImageInputOutput__m_save_1__pO__xLong() {
             (( 0 )); return
         fi
     else
-        (( jm_putF_3__hSOS__xString_0_String(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e5f925a0fa3a7bc5)), jr_strOf(l_frame)), this, jgetf_SAVE(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e5f925a0fa3a7bc5)), jr_strOf(l_frame)), this, jgetf_SAVE(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -116,7 +116,7 @@ MotionRectanglesImageInputOutput__m_save_1__pO__xLong() {
 functions -M MotionRectanglesImageInputOutput__m_save_1__pO__xLong 2 2
 MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
     local -i this=${1/#$jMIN/$jMINX} p_motionRectangles=${2/#$jMIN/$jMINX} p_frame=${3/#$jMIN/$jMINX}
-    local -i l_motionRectangles=0 l_frame=0 l_commonStrings=0 l_filePathStringBuffer=0 l_filePathStringBuffer1=0 l_filePathStringBuffer2=0 l_filePathStringBuffer3=0 l_bufferedImageCacheables=0 l_imageComparisonInfo=0 l_originalBufferedImage=0 l_bufferedImageInfo=0 l_poolInterface=0 l_index=0 jfirst_N72842=0 l_bufferedImageGraphicsArray=0 jfirst_N73243=0 l_rectangelList=0 l_size=0 l_index2=0 jfirst_N73481=0 l_motionRectangle=0 l_rectangle=0 jfirst_N73598=0 l_imagePersistanceUtil=0
+    local -i l_motionRectangles=0 l_frame=0 l_commonStrings=0 l_filePathStringBuffer=0 l_filePathStringBuffer1=0 l_filePathStringBuffer2=0 l_filePathStringBuffer3=0 l_bufferedImageCacheables=0 l_imageComparisonInfo=0 l_originalBufferedImage=0 l_bufferedImageInfo=0 l_poolInterface=0 l_index=0 jfirst_N73214=0 l_bufferedImageGraphicsArray=0 jfirst_N73708=0 l_rectangelList=0 l_size=0 l_index2=0 jfirst_N73992=0 l_motionRectangle=0 l_rectangle=0 jfirst_N74126=0 l_imagePersistanceUtil=0
     (( l_motionRectangles = p_motionRectangles ))
     (( l_frame = p_frame ))
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
@@ -127,19 +127,19 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH()) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(l_frame))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS__xString(jm_toString_0(l_frame))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, jr_str(jr_lit(jls_adbeef139f086582))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, jr_str(jr_lit(jls_adbeef139f086582))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, jm_getName_0(l_motionRectangles)) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, jm_getName_0(l_motionRectangles)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -147,15 +147,15 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer1, jm_toString_0(l_filePathStringBuffer)) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer1, jm_toString_0(l_filePathStringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer1, jr_str(jr_lit(jls_44302601f945a03b))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer1, jr_str(jr_lit(jls_44302601f945a03b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer1, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0()))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer1, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -163,15 +163,15 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer2, jm_toString_0(l_filePathStringBuffer)) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer2, jm_toString_0(l_filePathStringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer2, jr_str(jr_lit(jls_8af89a865228bf84))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer2, jr_str(jr_lit(jls_8af89a865228bf84))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer2, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0()))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer2, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -179,23 +179,23 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer3, jm_toString_0(l_filePathStringBuffer)) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer3, jm_toString_0(l_filePathStringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer3, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0()))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer3, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6e00bebded5fb6bc)), jm_toString_0(l_filePathStringBuffer1)), this, jgetf_SAVE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6e00bebded5fb6bc)), jm_toString_0(l_filePathStringBuffer1)), this, jgetf_SAVE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9a5a16b7c5cc844c)), jm_toString_0(l_filePathStringBuffer2)), this, jgetf_SAVE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9a5a16b7c5cc844c)), jm_toString_0(l_filePathStringBuffer2)), this, jgetf_SAVE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9a5a16b7c5cc844c)), jm_toString_0(l_filePathStringBuffer3)), this, jgetf_SAVE(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(MotionRectanglesImageInputOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_9a5a16b7c5cc844c)), jm_toString_0(l_filePathStringBuffer3)), this, jgetf_SAVE(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -211,7 +211,7 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_bufferedImageInfo = BufferedImageInfoFactory__s_getInstance_3__hIIU__xint_int_0(jgetf_imageWidth(l_imageComparisonInfo), jgetf_imageHeight(l_imageComparisonInfo), jm_getType_0(l_originalBufferedImage)) ))
+    (( l_bufferedImageInfo = BufferedImageInfoFactory__s_getInstance_3__hIII__xint_int_int(jgetf_imageWidth(l_imageComparisonInfo), jgetf_imageHeight(l_imageComparisonInfo), jm_getType_0(l_originalBufferedImage)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -220,16 +220,16 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72842 = 1 ))
+    (( jfirst_N73214 = 1 ))
     while true; do
-        if (( (!jfirst_N72842) )); then
+        if (( (!jfirst_N73214) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72842 = 0 ))
+        (( jfirst_N73214 = 0 ))
         if (( (!jt(jb((l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))))) )); then
             break
         fi
-        (( jr_aset(l_bufferedImageCacheables, l_index, jm_remove_1__hO__xBufferedImageInfo(l_poolInterface, l_bufferedImageInfo)) ))
+        (( jr_aset(l_bufferedImageCacheables, l_index, jm_remove_1__hO__xAny(l_poolInterface, l_bufferedImageInfo)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -237,12 +237,12 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setData_1__hU(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)), jm_getData_0(jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 1))) ))
+    (( jm_setData_1__hO__xRaster(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)), jm_getData_0(jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this) > 1))) )); then
-        (( jm_setData_1__hU(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)), jm_getData_0(jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 1))) ))
+        (( jm_setData_1__hO__xRaster(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)), jm_getData_0(jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -253,12 +253,12 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73243 = 1 ))
+    (( jfirst_N73708 = 1 ))
     while true; do
-        if (( (!jfirst_N73243) )); then
+        if (( (!jfirst_N73708) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73243 = 0 ))
+        (( jfirst_N73708 = 0 ))
         if (( (!jt(jb((l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))))) )); then
             break
         fi
@@ -279,16 +279,16 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
         (( 0 )); return
     fi
     (( l_index2 = 0 ))
-    (( jfirst_N73481 = 1 ))
+    (( jfirst_N73992 = 1 ))
     while true; do
-        if (( (!jfirst_N73481) )); then
+        if (( (!jfirst_N73992) )); then
             (( l_index2 = ji((l_index2 + 1)) ))
         fi
-        (( jfirst_N73481 = 0 ))
+        (( jfirst_N73992 = 0 ))
         if (( (!jt(jb((l_index2 < l_size)))) )); then
             break
         fi
-        (( l_motionRectangle = jm_get_1__hI(l_rectangelList, l_index2) ))
+        (( l_motionRectangle = jm_get_1__hI__xint(l_rectangelList, l_index2) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -297,16 +297,16 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N73598 = 1 ))
+        (( jfirst_N74126 = 1 ))
         while true; do
-            if (( (!jfirst_N73598) )); then
+            if (( (!jfirst_N74126) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73598 = 0 ))
+            (( jfirst_N74126 = 0 ))
             if (( (!jt(jb((l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))))) )); then
                 break
             fi
-            (( jm_setColor_1__hU(jr_aget(l_bufferedImageGraphicsArray, l_index), Color__sget_ORANGE()) ))
+            (( jm_setColor_1__hO__xColor(jr_aget(l_bufferedImageGraphicsArray, l_index), Color__sget_ORANGE()) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -327,17 +327,17 @@ MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long() {
         (( 0 )); return
     fi
     if (( jt(jb((MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this) > 1))) )); then
-        (( jm_saveWithImageIO_2__hSU__xString_0(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer1), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1))) ))
+        (( jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer1), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_saveWithImageIO_2__hSU__xString_0(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer2), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0))) ))
+    (( jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer2), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this) > 2))) )); then
-        (( jm_saveWithImageIO_2__hSU__xString_0(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer3), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 2))) ))
+        (( jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer3), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 2))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

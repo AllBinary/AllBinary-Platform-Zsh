@@ -52,7 +52,7 @@ PrimitiveArrayToString__new_0() {
 functions -M PrimitiveArrayToString__new_0 0 0
 PrimitiveArrayToString__s_toString_1__pA() {
     local -i p_floats=${1/#$jMIN/$jMINX}
-    local -i l_floats=0 l_stringBuffer=0 l_index=0 jfirst_N66068=0
+    local -i l_floats=0 l_stringBuffer=0 l_index=0 jfirst_N66073=0
     (( PrimitiveArrayToString__clinit() ))
     (( l_floats = p_floats ))
     (( l_stringBuffer = StringMaker__new_0() ))
@@ -60,16 +60,16 @@ PrimitiveArrayToString__s_toString_1__pA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N66068 = 1 ))
+    (( jfirst_N66073 = 1 ))
     while true; do
-        if (( (!jfirst_N66068) )); then
+        if (( (!jfirst_N66073) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66068 = 0 ))
+        (( jfirst_N66073 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_floats))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_appendfloat_1__hD(l_stringBuffer, jr_aget(l_floats, l_index)) ))
+        (( jm_appendfloat_1__hD__xfloat(l_stringBuffer, jr_aget(l_floats, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi

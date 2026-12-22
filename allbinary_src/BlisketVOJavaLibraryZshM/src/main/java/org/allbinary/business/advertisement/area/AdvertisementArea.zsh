@@ -56,7 +56,7 @@ AdvertisementArea__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_document = DomDocumentHelper__s_create_1__hS(l_constraintsDomString) ))
+    (( l_document = DomDocumentHelper__s_create_1__hS__xString(l_constraintsDomString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

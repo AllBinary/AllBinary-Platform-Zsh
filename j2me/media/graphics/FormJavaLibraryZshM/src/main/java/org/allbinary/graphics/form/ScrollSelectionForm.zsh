@@ -119,7 +119,7 @@ ScrollSelectionForm__initFields() {
 functions -M ScrollSelectionForm__initFields 1 1
 ScrollSelectionForm__s_createForm_6__pSAOIOO() {
     local -i p_title=${1/#$jMIN/$jMINX} p_items=${2/#$jMIN/$jMINX} p_formPaintableFactory=${3/#$jMIN/$jMINX} p_border=${4/#$jMIN/$jMINX} p_backgroundBasicColor=${5/#$jMIN/$jMINX} p_foregroundBasicColor=${6/#$jMIN/$jMINX}
-    local -i l_title=0 l_items=0 l_formPaintableFactory=0 l_border=0 l_backgroundBasicColor=0 l_foregroundBasicColor=0 jret_N80545=0 l_commonStrings=0 l_logUtil=0 jret_N80514=0 l_e=0
+    local -i l_title=0 l_items=0 l_formPaintableFactory=0 l_border=0 l_backgroundBasicColor=0 l_foregroundBasicColor=0 jret_N80576=0 l_commonStrings=0 l_logUtil=0 jret_N80543=0 l_e=0
     (( ScrollSelectionForm__clinit() ))
     (( l_title = p_title ))
     (( l_items = p_items ))
@@ -129,11 +129,11 @@ ScrollSelectionForm__s_createForm_6__pSAOIOO() {
     (( l_foregroundBasicColor = p_foregroundBasicColor ))
     while true; do
         if (( (jt(jb((l_formPaintableFactory == ItemPaintableFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jret_N80545 = ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, ((-3)), l_backgroundBasicColor, l_foregroundBasicColor) ))
+            (( jret_N80576 = ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, ((-3)), l_backgroundBasicColor, l_foregroundBasicColor) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N80545 )); return
+            (( jret_N80576 )); return
         elif (( (jexc != 0) )); then
             break
         else
@@ -145,15 +145,15 @@ ScrollSelectionForm__s_createForm_6__pSAOIOO() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_LogUtil_String(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings)) ))
+            (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N80514 = PaintableForm__s_getNullPaintableForm_0() ))
+            (( jret_N80543 = PaintableForm__s_getNullPaintableForm_0() ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N80514 )); return
+            (( jret_N80543 )); return
         fi
         break
     done
@@ -168,7 +168,7 @@ ScrollSelectionForm__s_createForm_6__pSAOIOO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_LogUtil_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -183,7 +183,7 @@ functions -M ScrollSelectionForm__s_createForm_6__pSAOIOO 6 6
 ScrollSelectionForm__s_getNullScrollSelectionForm_0() {
     (( ScrollSelectionForm__clinit() ))
     if (( (jt(jb((ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_FORM() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
-        (( ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_FORM(ScrollSelectionForm__s_createForm_6__hSAUIUU__xString_ABCustomItemA_0_int_0_0(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), ItemPaintableFactory__s_getInstance_0(), 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()))) ))
+        (( ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_FORM(ScrollSelectionForm__s_createForm_6__hSAOIOO__xString_ABCustomItemA_ItemPaintableFactory_int_BasicColor_BasicColor(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), ItemPaintableFactory__s_getInstance_0(), 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -197,7 +197,7 @@ functions -M ScrollSelectionForm__s_getNullScrollSelectionForm_0 0 0
 ScrollSelectionForm__s_getNullScrollSelectionFormHorizontal_0() {
     (( ScrollSelectionForm__clinit() ))
     if (( (jt(jb((ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_HORIZONTAL_FORM() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) && (jexc == 0)) )); then
-        (( ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_HORIZONTAL_FORM(ScrollSelectionForm__s_createForm_6__hSAUIUU__xString_ABCustomItemA_0_int_0_0(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), ItemPaintableFactory__s_getInstance_0(), 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()))) ))
+        (( ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_HORIZONTAL_FORM(ScrollSelectionForm__s_createForm_6__hSAOIOO__xString_ABCustomItemA_ItemPaintableFactory_int_BasicColor_BasicColor(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), ItemPaintableFactory__s_getInstance_0(), 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -227,7 +227,7 @@ ScrollSelectionForm__init_7() {
     (( ScrollSelectionForm__uset_buttonBasicColor(this, l_foregroundBasicColor) ))
     (( ScrollSelectionForm__uset_border(this, l_border) ))
     (( ScrollSelectionForm__uset_halfBorder(this, (jishr(l_border, 1))) ))
-    (( ScrollSelectionForm__uset_paintable(this, jm_getInstanceItemPaintable_1__hO(l_formPaintableFactory, this)) ))
+    (( ScrollSelectionForm__uset_paintable(this, jm_getInstanceItemPaintable_1__hO__xPaintableForm(l_formPaintableFactory, this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -399,7 +399,7 @@ ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint() {
         (( 0 )); return
     fi
     if (( jt(jb((l_index != ((-1))))) )); then
-        (( jm_get_1__hI(this, l_index) )); return
+        (( jm_get_1__hI__xint(this, l_index) )); return
     else
         (( ABCustomItem__s_getNullInstance_0() )); return
     fi
@@ -408,7 +408,7 @@ ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint() {
 functions -M ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint 2 2
 ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem() {
     local -i this=${1/#$jMIN/$jMINX} p_item=${2/#$jMIN/$jMINX}
-    local -i l_item=0 l_nextItem=0 l_size=0 l_index=0 jfirst_N84507=0
+    local -i l_item=0 l_nextItem=0 l_size=0 l_index=0 jfirst_N84968=0
     (( l_item = p_item ))
     (( l_nextItem = 0 ))
     (( l_size = jm_size_0(this) ))
@@ -416,16 +416,16 @@ ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N84507 = 1 ))
+    (( jfirst_N84968 = 1 ))
     while true; do
-        if (( (!jfirst_N84507) )); then
+        if (( (!jfirst_N84968) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N84507 = 0 ))
+        (( jfirst_N84968 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_nextItem = jm_get_1__hI(this, l_index) ))
+        (( l_nextItem = jm_get_1__hI__xint(this, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -448,7 +448,7 @@ ScrollSelectionForm__m_getStartIndex_0() {
 functions -M ScrollSelectionForm__m_getStartIndex_0 1 1
 ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
-    local -i l_point=0 l_start=0 l_size=0 l_dx=0 l_dy=0 l_formTypeFactory=0 l_commonLabels=0 l_stringBuffer=0 l_item=0 l_width=0 l_height=0 l_diffX=0 l_index=0 jfirst_N85469=0
+    local -i l_point=0 l_start=0 l_size=0 l_dx=0 l_dy=0 l_formTypeFactory=0 l_commonLabels=0 l_stringBuffer=0 l_item=0 l_width=0 l_height=0 l_diffX=0 l_index=0 jfirst_N86074=0
     (( l_point = p_point ))
     (( l_start = jm_getStartIndex_0(this) ))
     if (( (jexc != 0) )); then
@@ -478,27 +478,27 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_START_LABEL(l_commonLabels)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_START_LABEL(l_commonLabels)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_start) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_start) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_TOTAL_LABEL(l_commonLabels)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_TOTAL_LABEL(l_commonLabels)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_size) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_size) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, ScrollSelectionForm__sget_GET_SELECTED_INDEX()) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, ScrollSelectionForm__sget_GET_SELECTED_INDEX()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -507,16 +507,16 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint() {
     (( l_height = 0 ))
     (( l_diffX = 0 ))
     (( l_index = l_start ))
-    (( jfirst_N85469 = 1 ))
+    (( jfirst_N86074 = 1 ))
     while true; do
-        if (( (!jfirst_N85469) )); then
+        if (( (!jfirst_N86074) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N85469 = 0 ))
+        (( jfirst_N86074 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_item = jm_get_1__hI(this, l_index) ))
+        (( l_item = jm_get_1__hI__xint(this, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -532,32 +532,32 @@ ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_isInside_6__hIIIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), l_diffX, ji((l_dy - ScrollSelectionForm__uget_halfBorder(this))), ji((ji((l_diffX + l_width)) + ScrollSelectionForm__uget_border(this))), ji((ji((ji((l_dy + l_height)) + ScrollSelectionForm__uget_halfBorder(this))) + 1)), jm_getX_0(l_point), jm_getY_0(l_point))) && (jexc == 0)) )); then
-            (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+        if (( (jt(jm_isInside_6__hIIIIII__xint_int_int_int_int_int(ScrollSelectionForm__uget_rectangleCollisionUtil(this), l_diffX, ji((l_dy - ScrollSelectionForm__uget_halfBorder(this))), ji((ji((l_diffX + l_width)) + ScrollSelectionForm__uget_border(this))), ji((ji((ji((l_dy + l_height)) + ScrollSelectionForm__uget_halfBorder(this))) + 1)), jm_getX_0(l_point), jm_getY_0(l_point))) && (jexc == 0)) )); then
+            (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_ITEM_LABEL(l_commonLabels)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ITEM_LABEL(l_commonLabels)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getLabel_0(l_item)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getLabel_0(l_item)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_INDEX_LABEL(l_commonLabels)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_INDEX_LABEL(l_commonLabels)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendint_1__hI(l_stringBuffer, l_index) ))
+            (( jm_appendint_1__hI__xint(l_stringBuffer, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, ScrollSelectionForm__sget_GET_SELECTED_INDEX()) ))
+            (( jm_putF_3__hSOS__xString_Any_String(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, ScrollSelectionForm__sget_GET_SELECTED_INDEX()) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -649,17 +649,17 @@ ScrollSelectionForm__m_processInputKey_1__pI() {
         (( 0 )); return
     fi
     if (( jt(jb((l_index < 0))) )); then
-        (( jm_setSelectedIndex_1__hI(this, 0) ))
+        (( jm_setSelectedIndex_1__hI__xint(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((l_index > l_max))) )); then
-        (( jm_setSelectedIndex_1__hI(this, l_max) ))
+        (( jm_setSelectedIndex_1__hI__xint(this, l_max) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( jm_setSelectedIndex_1__hI(this, l_index) ))
+        (( jm_setSelectedIndex_1__hI__xint(this, l_index) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -672,8 +672,8 @@ ScrollSelectionForm__m_isInForm_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_point=0
     (( l_point = p_point ))
-    if (( (jt(jm_isInside_6__hIIIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), ji((ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this))), ji((jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this))), ji((jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this))), jm_getX_0(l_point), jm_getY_0(l_point))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM()) ))
+    if (( (jt(jm_isInside_6__hIIIIII__xint_int_int_int_int_int(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), ji((ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this))), ji((jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this))), ji((jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this))), jm_getX_0(l_point), jm_getY_0(l_point))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -705,12 +705,12 @@ ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int()
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getButtonBasicColor_0(this))) ))
+    (( jm_setColor_1__hI__xint(l_graphics, jm_intValue_0(jm_getButtonBasicColor_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_adjustedBorder = 3 ))
-    (( jm_drawRect_4__hIIII(l_graphics, ji((ji((l_x - ScrollSelectionForm__uget_halfBorder(this))) - l_adjustedBorder)), ji((ji((l_y - ScrollSelectionForm__uget_halfBorder(this))) - l_adjustedBorder)), ji((ji((l_width + ScrollSelectionForm__uget_border(this))) + ScrollSelectionForm__uget_adjustedExtraBorder(this))), ji((ji((l_height + ScrollSelectionForm__uget_border(this))) + ScrollSelectionForm__uget_adjustedExtraBorder(this)))) ))
+    (( jm_drawRect_4__hIIII__xint_int_int_int(l_graphics, ji((ji((l_x - ScrollSelectionForm__uget_halfBorder(this))) - l_adjustedBorder)), ji((ji((l_y - ScrollSelectionForm__uget_halfBorder(this))) - l_adjustedBorder)), ji((ji((l_width + ScrollSelectionForm__uget_border(this))) + ScrollSelectionForm__uget_adjustedExtraBorder(this))), ji((ji((l_height + ScrollSelectionForm__uget_border(this))) + ScrollSelectionForm__uget_adjustedExtraBorder(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -726,7 +726,7 @@ ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem
     (( l_item = p_item ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getButtonBasicColor_0(this))) ))
+    (( jm_setColor_1__hI__xint(l_graphics, jm_intValue_0(jm_getButtonBasicColor_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

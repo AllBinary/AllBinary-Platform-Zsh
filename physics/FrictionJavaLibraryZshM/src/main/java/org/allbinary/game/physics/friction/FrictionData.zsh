@@ -18,8 +18,7 @@
 typeset -gi FrictionData__sinit=0
 typeset -gi FrictionData__sv_FRICTION_DENOMINATOR=0
 FrictionData__sget_FRICTION_DENOMINATOR() {
-    (( FrictionData__clinit() ))
-    (( FrictionData__sv_FRICTION_DENOMINATOR )); return
+    (( 100 )); return
 }
 functions -M FrictionData__sget_FRICTION_DENOMINATOR 0 0
 FrictionData__sset_FRICTION_DENOMINATOR() {

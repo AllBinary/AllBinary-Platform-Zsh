@@ -58,33 +58,33 @@ PaymentGatewayInterfaceFactory__new_0() {
 functions -M PaymentGatewayInterfaceFactory__new_0 0 0
 PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHttpServletRequest() {
     local -i this=${1/#$jMIN/$jMINX} p_httpServletRequest=${2/#$jMIN/$jMINX}
-    local -i l_httpServletRequest=0 l_commonStrings=0 jret_N70796=0 l_e=0
+    local -i l_httpServletRequest=0 l_commonStrings=0 jret_N70826=0 l_e=0
     (( l_httpServletRequest = p_httpServletRequest ))
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     while true; do
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(PaymentGatewayInterfaceFactory__uget_logUtil(this), jr_str(jr_lit(jls_09a1d4c8186d6159)), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(PaymentGatewayInterfaceFactory__uget_logUtil(this), jr_str(jr_lit(jls_09a1d4c8186d6159)), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70796 = jm_getInstance_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest))) ))
+        (( jret_N70826 = jm_getInstance_1__hO__xHashMap(this, jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70796 )); return
+        (( jret_N70826 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(PaymentGatewayInterfaceFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9e36785eb229108d)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(PaymentGatewayInterfaceFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9e36785eb229108d)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -120,7 +120,7 @@ PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xBasicPaymentType() {
 functions -M PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xBasicPaymentType 2 2
 PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_commonStrings=0 l_gatewayName=0 l_paymentType=0 l_paymentGatewayInterfaceFactoryInterface=0 jret_N71671=0 l_e=0
+    local -i l_hashMap=0 l_commonStrings=0 l_gatewayName=0 l_paymentType=0 l_paymentGatewayInterfaceFactoryInterface=0 jret_N71834=0 l_e=0
     (( l_hashMap = p_hashMap ))
     (( l_commonStrings = CommonStrings__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -131,12 +131,12 @@ PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_paymentType = jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), l_gatewayName) ))
+        (( l_paymentType = jm_get_1__hS__xString(BasicPaymentTypeUtil__s_getInstance_0(), l_gatewayName) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(PaymentGatewayInterfaceFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_011967638909d09d)), jm_getName_0(l_paymentType)), jr_str(jr_lit(jls_8d186d2c85914c1e))), jr_strOf(l_hashMap)), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(PaymentGatewayInterfaceFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_011967638909d09d)), jm_getName_0(l_paymentType)), jr_str(jr_lit(jls_8d186d2c85914c1e))), jr_strOf(l_hashMap)), this, jgetf_GET_INSTANCE(l_commonStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -147,18 +147,18 @@ PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71671 = jm_getInstance_1__hO__xHashMap(l_paymentGatewayInterfaceFactoryInterface, l_hashMap) ))
+        (( jret_N71834 = jm_getInstance_1__hO__xHashMap(l_paymentGatewayInterfaceFactoryInterface, l_hashMap) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71671 )); return
+        (( jret_N71834 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(PaymentGatewayInterfaceFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(PaymentGatewayInterfaceFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

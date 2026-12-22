@@ -84,7 +84,7 @@ OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory() {
     local -i l_imageFactory=0
     (( l_imageFactory = p_imageFactory ))
     (( OpenGLImageSpecificFactory__uset_imageFactory(this, l_imageFactory) ))
-    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_3cf6b729d2f169c0))), jm_toString_1__hO(StringUtil__s_getInstance_0(), OpenGLImageSpecificFactory__uget_imageFactory(this)))), this, jr_str(jr_lit(jls_c37b5579ce46b0fb))) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_3cf6b729d2f169c0))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), OpenGLImageSpecificFactory__uget_imageFactory(this)))), this, jr_str(jr_lit(jls_c37b5579ce46b0fb))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -105,7 +105,7 @@ CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
     fi
     if (( jt(jb((CountedLayersHudPaintable__sget_XXStringWidth() == 0))) )); then
         (( l_XXString = jr_str(jr_lit(jls_42166a825ec84355)) ))
-        (( CountedLayersHudPaintable__sset_XXStringWidth(jm_stringWidth_1__hS(l_font, l_XXString)) ))
+        (( CountedLayersHudPaintable__sset_XXStringWidth(jm_stringWidth_1__hS__xString(l_font, l_XXString)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -119,7 +119,7 @@ CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
 functions -M CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 CountedLayersHudPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_lastWidth=0 l_widthEdge=0 l_size=0 l_count=0 l_y=0 l_countedLayerInterfaceFactory=0 l_pickedUpLayerInterfaceFactoryInterface=0 l_layerInterface=0 l_charArray=0 l_index=0 jfirst_N73091=0
+    local -i l_graphics=0 l_lastWidth=0 l_widthEdge=0 l_size=0 l_count=0 l_y=0 l_countedLayerInterfaceFactory=0 l_pickedUpLayerInterfaceFactoryInterface=0 l_layerInterface=0 l_charArray=0 l_index=0 jfirst_N73254=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
@@ -141,12 +141,12 @@ CountedLayersHudPaintable__m_paint_1__pO__xGraphics() {
     (( l_layerInterface = 0 ))
     (( l_charArray = 0 ))
     (( l_index = CountedLayersHudPaintable__uget_startIndex(this) ))
-    (( jfirst_N73091 = 1 ))
+    (( jfirst_N73254 = 1 ))
     while true; do
-        if (( (!jfirst_N73091) )); then
+        if (( (!jfirst_N73254) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73091 = 0 ))
+        (( jfirst_N73254 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -164,7 +164,7 @@ CountedLayersHudPaintable__m_paint_1__pO__xGraphics() {
                 break
             fi
             (( l_y = ji((40 + (ji((l_count * CountedLayersHudPaintable__uget_height(this)))))) ))
-            (( jm_setPosition_3__hIII(l_layerInterface, l_widthEdge, l_y, jm_getZP_0(l_layerInterface)) ))
+            (( jm_setPosition_3__hIII__xint_int_int(l_layerInterface, l_widthEdge, l_y, jm_getZP_0(l_layerInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -172,7 +172,7 @@ CountedLayersHudPaintable__m_paint_1__pO__xGraphics() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setColor_1__hI(l_graphics, CountedLayersHudPaintable__uget_countedTotalStringColor(this)) ))
+            (( jm_setColor_1__hI__xint(l_graphics, CountedLayersHudPaintable__uget_countedTotalStringColor(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -197,11 +197,11 @@ CountedLayersHudPaintable__m_paint_1__pO__xGraphics() {
         (( 0 )); return
     fi
     if (( jt(jb((l_count > 0))) )); then
-        (( jm_setColor_1__hI(l_graphics, CountedLayersHudPaintable__uget_countedPartsBorder(this)) ))
+        (( jm_setColor_1__hI__xint(l_graphics, CountedLayersHudPaintable__uget_countedPartsBorder(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_drawRect_4__hIIII(l_graphics, ji((l_lastWidth - (ji((CountedLayersHudPaintable__sget_XXStringWidth() + CountedLayersHudPaintable__uget_dropSize(this)))))), 40, ji((CountedLayersHudPaintable__sget_XXStringWidth() + CountedLayersHudPaintable__uget_dropSize(this))), ji(((ji((l_count * CountedLayersHudPaintable__uget_height(this)))) + 3))) ))
+        (( jm_drawRect_4__hIIII__xint_int_int_int(l_graphics, ji((l_lastWidth - (ji((CountedLayersHudPaintable__sget_XXStringWidth() + CountedLayersHudPaintable__uget_dropSize(this)))))), 40, ji((CountedLayersHudPaintable__sget_XXStringWidth() + CountedLayersHudPaintable__uget_dropSize(this))), ji(((ji((l_count * CountedLayersHudPaintable__uget_height(this)))) + 3))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

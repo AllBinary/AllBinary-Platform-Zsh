@@ -81,11 +81,11 @@ InventoryColumnUtil__s_getInstance_0() {
 functions -M InventoryColumnUtil__s_getInstance_0 0 0
 InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String() {
     local -i this=${1/#$jMIN/$jMINX} p_inventoryEntity=${2/#$jMIN/$jMINX} p_category=${3/#$jMIN/$jMINX} p_column=${4/#$jMIN/$jMINX}
-    local -i l_inventoryEntity=0 l_category=0 l_column=0 l_keywords=0 l_vectorOfHashMaps=0 l_size=0 l_index=0 jfirst_N71716=0 l_hashMap=0 l_categoryName=0
+    local -i l_inventoryEntity=0 l_category=0 l_column=0 l_keywords=0 l_vectorOfHashMaps=0 l_size=0 l_index=0 jfirst_N71758=0 l_hashMap=0 l_categoryName=0
     (( l_inventoryEntity = p_inventoryEntity ))
     (( l_category = p_category ))
     (( l_column = p_column ))
-    (( jm_putF_3__hSOS__xString_0_String(InventoryColumnUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ea1d2fa6552b171e)), l_category), this, jr_str(jr_lit(jls_b1d13cd5d90ef3da))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InventoryColumnUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ea1d2fa6552b171e)), l_category), this, jr_str(jr_lit(jls_b1d13cd5d90ef3da))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,16 +102,16 @@ InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_Strin
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71716 = 1 ))
+    (( jfirst_N71758 = 1 ))
     while true; do
-        if (( (!jfirst_N71716) )); then
+        if (( (!jfirst_N71758) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71716 = 0 ))
+        (( jfirst_N71758 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_hashMap = jm_get_1__hI(l_vectorOfHashMaps, l_index) ))
+        (( l_hashMap = jm_get_1__hI__xint(l_vectorOfHashMaps, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -119,8 +119,8 @@ InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_Strin
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_categoryName))) && jt(jm_startsWith_1__hS(l_categoryName, l_category))))) && (jexc == 0)) )); then
-            (( jm_add_1__hU(l_keywords, jm_get_1__hS(l_hashMap, l_column)) ))
+        if (( (jt(jb((jt(jnot(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_categoryName))) && jt(jm_startsWith_1__hS(l_categoryName, l_category))))) && (jexc == 0)) )); then
+            (( jm_add_1__hO__xAny(l_keywords, jm_get_1__hS(l_hashMap, l_column)) ))
             if (( (jexc != 0) )); then
                 break
             fi

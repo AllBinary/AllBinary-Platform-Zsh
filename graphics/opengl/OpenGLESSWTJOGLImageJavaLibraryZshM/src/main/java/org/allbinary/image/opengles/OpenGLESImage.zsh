@@ -45,8 +45,7 @@ OpenGLESImage__sset_texture2dList() {
 functions -M OpenGLESImage__sset_texture2dList 1 1
 typeset -gi OpenGLESImage__sv_TYPE=0
 OpenGLESImage__sget_TYPE() {
-    (( OpenGLESImage__clinit() ))
-    (( OpenGLESImage__sv_TYPE )); return
+    (( 4 )); return
 }
 functions -M OpenGLESImage__sget_TYPE 0 0
 OpenGLESImage__sset_TYPE() {
@@ -109,7 +108,7 @@ OpenGLESImage__init_3() {
         (( 0 )); return
     fi
     (( OpenGLESImage__uset_textureFactory(this, l_textureFactory) ))
-    (( jm_init_1__hO(OpenGLImageCacheFactory__s_getInstance_0(), this) ))
+    (( jm_init_1__hO__xImage(OpenGLImageCacheFactory__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -159,8 +158,8 @@ OpenGLESImage__m_initTexture_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
     local -i l_gl=0 l_textures=0
     (( l_gl = p_gl ))
-    if (( (jt(jnot(jm_contains_1__hO(OpenGLESImage__sget_texture2dList(), this))) && (jexc == 0)) )); then
-        (( jm_add_1__hO(OpenGLESImage__sget_texture2dList(), this) ))
+    if (( (jt(jnot(jm_contains_1__hO__xAny(OpenGLESImage__sget_texture2dList(), this))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(OpenGLESImage__sget_texture2dList(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -168,7 +167,7 @@ OpenGLESImage__m_initTexture_1__pO__xGL10() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_glEnable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
+        (( jm_glEnable_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -192,19 +191,19 @@ OpenGLESImage__m_initTexture_1__pO__xGL10() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_glBindTexture_2__hII(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this))) ))
+        (( jm_glBindTexture_2__hII__xint_int(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_glTexParameterf_3__hIII(l_gl, GL10__sget_GL_TEXTURE_2D(), GL10__sget_GL_TEXTURE_MIN_FILTER(), GL10__sget_GL_NEAREST()) ))
+        (( jm_glTexParameterf_3__hIID__xint_int_float(l_gl, GL10__sget_GL_TEXTURE_2D(), GL10__sget_GL_TEXTURE_MIN_FILTER(), jd2f(jl2d(GL10__sget_GL_NEAREST()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_glTexParameterf_3__hIII(l_gl, GL10__sget_GL_TEXTURE_2D(), GL10__sget_GL_TEXTURE_WRAP_S(), GL10__sget_GL_CLAMP_TO_EDGE()) ))
+        (( jm_glTexParameterf_3__hIID__xint_int_float(l_gl, GL10__sget_GL_TEXTURE_2D(), GL10__sget_GL_TEXTURE_WRAP_S(), jd2f(jl2d(GL10__sget_GL_CLAMP_TO_EDGE()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_glTexParameterf_3__hIII(l_gl, GL10__sget_GL_TEXTURE_2D(), GL10__sget_GL_TEXTURE_WRAP_T(), GL10__sget_GL_CLAMP_TO_EDGE()) ))
+        (( jm_glTexParameterf_3__hIID__xint_int_float(l_gl, GL10__sget_GL_TEXTURE_2D(), GL10__sget_GL_TEXTURE_WRAP_T(), jd2f(jl2d(GL10__sget_GL_CLAMP_TO_EDGE()))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -254,7 +253,7 @@ OpenGLESImage__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(this)), Image__m_toString_0(this)), jgetf_OPACITY(l_graphicsStrings)), jgetf_alphaf(OpenGLESImage__uget_openGLESImageProperties(this)))) )); return
+    (( jm_toString_0(jm_appendfloat_1__hD__xfloat(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jm_getName_0(this)), Image__m_toString_0(this)), jgetf_OPACITY(l_graphicsStrings)), jgetf_alphaf(OpenGLESImage__uget_openGLESImageProperties(this)))) )); return
     (( 0 )); return
 }
 functions -M OpenGLESImage__m_toString_0 1 1

@@ -75,7 +75,7 @@ InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag() {
     local -i l_inventoryTag=0 l_validationViewHelper=0 l_viewObject=0 l_stringBuffer=0
     (( l_inventoryTag = p_inventoryTag ))
     if (( jt(jb((l_inventoryTag != 0))) )); then
-        (( jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag)) ))
+        (( jm_checkForValidationViewHelper_1__hO__xAny(this, jm_getHelper_0(l_inventoryTag)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -92,15 +92,15 @@ InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ca9b019202ba12fb))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ca9b019202ba12fb))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ee5d87c39e697684))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ee5d87c39e697684))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -126,7 +126,7 @@ InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHel
     local -i l_inventoryTag=0 l_validationViewHelper=0 l_viewObject=0 l_stringBuffer=0
     (( l_inventoryTag = p_inventoryTag ))
     if (( jt(jb((l_inventoryTag != 0))) )); then
-        (( jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag)) ))
+        (( jm_checkForValidationViewHelper_1__hO__xAny(this, jm_getHelper_0(l_inventoryTag)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -143,15 +143,15 @@ InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHel
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ca9b019202ba12fb))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ca9b019202ba12fb))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e04742ac5d205f34))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_e04742ac5d205f34))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -177,7 +177,7 @@ InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag() {
     local -i l_inventoryTag=0 l_validationViewHelper=0 l_viewObject=0 l_stringBuffer=0
     (( l_inventoryTag = p_inventoryTag ))
     if (( jt(jb((l_inventoryTag != 0))) )); then
-        (( jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag)) ))
+        (( jm_checkForValidationViewHelper_1__hO__xAny(this, jm_getHelper_0(l_inventoryTag)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -194,15 +194,15 @@ InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ca9b019202ba12fb))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ca9b019202ba12fb))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_34ed82b93bf47896))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_34ed82b93bf47896))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -232,19 +232,19 @@ InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ca9b019202ba12fb))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ca9b019202ba12fb))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_177612fc5024addf))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_177612fc5024addf))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_91e908c317463fcd))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_91e908c317463fcd))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_helperObject)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_classNameOf(l_helperObject)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

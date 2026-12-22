@@ -58,7 +58,7 @@ CaptureWorkerUtil__new_0() {
 functions -M CaptureWorkerUtil__new_0 0 0
 CaptureWorkerUtil__s_processProfileActionConditions_2__pOO() {
     local -i p_vector=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
-    local -i l_vector=0 l_frame=0 l_logUtil=0 l_commonStrings=0 l_size=0 l_index=0 jfirst_N68389=0 l_profileActionConditionInterface=0
+    local -i l_vector=0 l_frame=0 l_logUtil=0 l_commonStrings=0 l_size=0 l_index=0 jfirst_N68418=0 l_profileActionConditionInterface=0
     (( CaptureWorkerUtil__clinit() ))
     (( l_vector = p_vector ))
     (( l_frame = p_frame ))
@@ -70,7 +70,7 @@ CaptureWorkerUtil__s_processProfileActionConditions_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), jr_str(jr_lit(jls_af1816ecce30c806)), jr_str(jr_lit(jls_809de0e7a257b65b))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_START(l_commonStrings), jr_str(jr_lit(jls_af1816ecce30c806)), jr_str(jr_lit(jls_809de0e7a257b65b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,16 +79,16 @@ CaptureWorkerUtil__s_processProfileActionConditions_2__pOO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68389 = 1 ))
+    (( jfirst_N68418 = 1 ))
     while true; do
-        if (( (!jfirst_N68389) )); then
+        if (( (!jfirst_N68418) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68389 = 0 ))
+        (( jfirst_N68418 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_profileActionConditionInterface = jm_get_1__hI(l_vector, l_index) ))
+        (( l_profileActionConditionInterface = jm_get_1__hI__xint(l_vector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -97,7 +97,7 @@ FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_fullScreenInterface=${2/#$jMIN/$jMINX}
     local -i l_fullScreenInterface=0
     (( l_fullScreenInterface = p_fullScreenInterface ))
-    (( jm_isScreenChange_1__hZ(this, jm_isFullScreenMode_0(l_fullScreenInterface)) )); return
+    (( jm_isScreenChange_1__hZ__xboolean(this, jm_isFullScreenMode_0(l_fullScreenInterface)) )); return
     (( 0 )); return
 }
 functions -M FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas 2 2

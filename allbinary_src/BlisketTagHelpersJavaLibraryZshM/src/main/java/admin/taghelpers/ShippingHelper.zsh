@@ -55,7 +55,7 @@ ShippingHelper__init_2() {
         (( 0 )); return
     fi
     if (( jt(jb((l_storeName != 0))) )); then
-        (( ShippingHelper__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(l_storeName)) ))
+        (( ShippingHelper__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS__xString(l_storeName)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -101,12 +101,12 @@ ShippingHelper__m_setShippingType_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setShippingMethod_1__hS(l_order, ShippingHelper__uget_shippingType(this)) ))
+        (( jm_setShippingMethod_1__hS__xString(l_order, ShippingHelper__uget_shippingType(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(ShippingHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_14d301441ac6b962))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(ShippingHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_14d301441ac6b962))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -120,8 +120,8 @@ ShippingHelper__m_setShippingType_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_4fbc4b7fe5d16790)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(ShippingHelper__uget_logUtil(this), jgetf_EXCEPTION(ShippingHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_14d301441ac6b962)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(ShippingHelper__uget_logUtil(this), jgetf_EXCEPTION(ShippingHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_14d301441ac6b962)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

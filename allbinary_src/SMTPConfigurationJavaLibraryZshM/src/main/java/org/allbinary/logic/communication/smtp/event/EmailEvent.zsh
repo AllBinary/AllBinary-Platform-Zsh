@@ -87,27 +87,27 @@ EmailEvent__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_dda2241035201de9))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_dda2241035201de9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_9b60ddc52e1e70c7))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_9b60ddc52e1e70c7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(EmailEvent__uget_userEmailEventNameData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(EmailEvent__uget_userEmailEventNameData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getEmailInfo_0(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jm_getEmailInfo_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_daa9c7837feb6a1a))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_daa9c7837feb6a1a))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getAttempts_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getAttempts_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

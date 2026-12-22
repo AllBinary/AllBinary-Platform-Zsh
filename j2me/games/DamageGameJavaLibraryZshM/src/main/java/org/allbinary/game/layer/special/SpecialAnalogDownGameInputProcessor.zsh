@@ -60,7 +60,7 @@ SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerMan
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_gameKeyEvent = p_gameKeyEvent ))
     (( l_yAnalogValue = p_yAnalogValue ))
-    (( jm_downAnalog_1__hI(SpecialAnalogDownGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_yAnalogValue) ))
+    (( jm_downAnalog_1__hI__xint(SpecialAnalogDownGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_yAnalogValue) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -62,7 +62,7 @@ functions -M PaymentProcessorComponent__new_1 1 1
 PaymentProcessorComponent__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_paymentProcessorInterface=0 l_httpTransformInfoInterface=0
-    (( l_paymentProcessorInterface = jm_getInstance_1__hU(PaymentProcessorInterfaceFactory__s_getInstance_0(), jm_getTransformInfoInterface_0(this)) ))
+    (( l_paymentProcessorInterface = jm_getInstance_1__hO__xTransformInfoInterface(PaymentProcessorInterfaceFactory__s_getInstance_0(), jm_getTransformInfoInterface_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,24 +87,24 @@ PaymentProcessorComponent__m_addDomNodeInterfaces_0() {
 functions -M PaymentProcessorComponent__m_addDomNodeInterfaces_0 1 1
 PaymentProcessorComponent__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N70099=0 l_e=0
+    local -i jret_N70146=0 l_e=0
     while true; do
         (( jm_addDomNodeInterfaces_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70099 = HttpStoreComponentView__m_view_0(this) ))
+        (( jret_N70146 = HttpStoreComponentView__m_view_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70099 )); return
+        (( jret_N70146 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(PaymentProcessorComponent__uget_logUtil(this), jgetf_EXCEPTION(PaymentProcessorComponent__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(PaymentProcessorComponent__uget_logUtil(this), jgetf_EXCEPTION(PaymentProcessorComponent__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

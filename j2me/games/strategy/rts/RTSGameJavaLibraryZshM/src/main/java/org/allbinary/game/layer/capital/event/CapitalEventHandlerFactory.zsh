@@ -30,7 +30,7 @@ CapitalEventHandlerFactory__sset_capitalEventHandlerArray() {
 }
 functions -M CapitalEventHandlerFactory__sset_capitalEventHandlerArray 1 1
 CapitalEventHandlerFactory__clinit() {
-    local -i l_index=0 jfirst_N68855=0
+    local -i l_index=0 jfirst_N68859=0
     if (( (CapitalEventHandlerFactory__sinit != 0) )); then
         (( 0 )); return
     fi
@@ -38,12 +38,12 @@ CapitalEventHandlerFactory__clinit() {
     (( Object__clinit() ))
     (( CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10) ))
     (( l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1)) ))
-    (( jfirst_N68855 = 1 ))
+    (( jfirst_N68859 = 1 ))
     while true; do
-        if (( (!jfirst_N68855) )); then
+        if (( (!jfirst_N68859) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N68855 = 0 ))
+        (( jfirst_N68859 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -97,15 +97,15 @@ CapitalEventHandlerFactory__s_getInstance_1__pO() {
 }
 functions -M CapitalEventHandlerFactory__s_getInstance_1__pO 1 1
 CapitalEventHandlerFactory__s_removeAll_0() {
-    local -i l_index=0 jfirst_N69154=0
+    local -i l_index=0 jfirst_N69203=0
     (( CapitalEventHandlerFactory__clinit() ))
     (( l_index = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1)) ))
-    (( jfirst_N69154 = 1 ))
+    (( jfirst_N69203 = 1 ))
     while true; do
-        if (( (!jfirst_N69154) )); then
+        if (( (!jfirst_N69203) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N69154 = 0 ))
+        (( jfirst_N69203 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi

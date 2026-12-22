@@ -98,11 +98,11 @@ AllBinaryMediaManager__s_init_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jgetf_INIT(l_commonString)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jgetf_INIT(l_commonString)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit(jls_3621519a98122eba))) ))
+    (( jm_addNormalPortion_2__hIS__xint_String(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit(jls_3621519a98122eba))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -138,13 +138,13 @@ AllBinaryMediaManager__s_createPlayer_1__pS() {
     local -i l_resource=0
     (( AllBinaryMediaManager__clinit() ))
     (( l_resource = p_resource ))
-    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        if (( (jt(jb((jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) == 0))) && (jexc == 0)) )); then
-            (( Manager__s_createPlayer_1__hS(l_resource) )); return
+    if (( (jt(jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jb((jm_compareTo_2__hSS__xString_String(TsUtil__s_getInstance_0(), l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) == 0))) && (jexc == 0)) )); then
+            (( Manager__s_createPlayer_1__hS__xString(l_resource) )); return
         elif (( (jexc != 0) )); then
             (( 0 )); return
         else
-            (( Manager__s_createPlayer_1__hS(jm_substring_2__hII(l_resource, 0, ji((jm_length_0(l_resource) - 4)))) )); return
+            (( Manager__s_createPlayer_1__hS__xString(jm_substring_2__hII(l_resource, 0, ji((jm_length_0(l_resource) - 4)))) )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -161,8 +161,8 @@ AllBinaryMediaManager__s_playTone_3__pIII() {
     (( l_frequency = p_frequency ))
     (( l_time = p_time ))
     (( l_volume = p_volume ))
-    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( Manager__s_playTone_3__hIII(l_frequency, l_time, l_volume) ))
+    if (( (jt(jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( Manager__s_playTone_3__hIII__xint_int_int(l_frequency, l_time, l_volume) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

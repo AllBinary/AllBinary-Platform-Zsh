@@ -65,7 +65,7 @@ NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     if (( (jt(jb((jm_getIndex_0(this) == 0))) && (jexc == 0)) )); then
         if (( (jt(jb((jm_getSize_0(l_allBinaryLayerManager) < NumberLayersSequenceAI__uget_numberOfLayersLeft(this)))) && (jexc == 0)) )); then
-            (( jm_setIndex_1__hI(this, 1) ))
+            (( jm_setIndex_1__hI__xint(this, 1) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

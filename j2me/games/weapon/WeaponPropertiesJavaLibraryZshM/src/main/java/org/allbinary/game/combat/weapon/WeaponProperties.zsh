@@ -132,25 +132,25 @@ WeaponProperties__init_5() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), l_MESSAGE), l_speed)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(StringMaker__new_0(), l_MESSAGE), l_speed)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( WeaponProperties__sset_messageSent(1) ))
     fi
-    (( jm_setReloadTime_1__hL(this, l_reloadTime) ))
+    (( jm_setReloadTime_1__hL__xlong(this, l_reloadTime) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTargetingTime_1__hL(this, l_targetingTime) ))
+    (( jm_setTargetingTime_1__hL__xlong(this, l_targetingTime) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDamage_1__hI(this, l_damage) ))
+    (( jm_setDamage_1__hI__xint(this, l_damage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDissipation_1__hI(this, l_dissipation) ))
+    (( jm_setDissipation_1__hI__xshort(this, l_dissipation) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -171,7 +171,7 @@ WeaponProperties__init_5() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setRange_1__hI(this, jidiv(ji((jlmul(l_value, 9))), 10)) ))
+        (( jm_setRange_1__hI__xint(this, jidiv(ji((jlmul(l_value, 9))), 10)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -253,23 +253,23 @@ WeaponProperties__m_toStringArray_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(l_stringArray, ((l_index = ((((l_index + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_index - 1), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this)))) ))
+    (( jr_aset(l_stringArray, ((l_index = ((((l_index + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_index - 1), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(l_stringArray, ((l_index = ((((l_index + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_index - 1), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this)))) ))
+    (( jr_aset(l_stringArray, ((l_index = ((((l_index + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_index - 1), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(l_stringArray, ((l_index = ((((l_index + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_index - 1), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this)))) ))
+    (( jr_aset(l_stringArray, ((l_index = ((((l_index + 1) & 4294967295) ^ 2147483648) - 2147483648)) == -2147483648 ? 2147483647 : l_index - 1), jm_toString_0(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -284,23 +284,23 @@ WeaponProperties__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this)) ))
+    (( jm_appendint_1__hI__xint(jm_append_1__hS__xString(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this)) ))
+    (( jm_appendint_1__hI__xint(jm_append_1__hS__xString(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendlong_1__hL(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this)) ))
+    (( jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

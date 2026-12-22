@@ -77,7 +77,7 @@ AlphaProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int() {
     (( l_originalImage = p_originalImage ))
     (( l_imageToShow = p_imageToShow ))
     (( l_alpha = p_alpha ))
-    (( jm_setAlpha3_2__hOI__xImage_int(l_imageModifierUtil, l_imageToShow, l_alpha) ))
+    (( jm_setAlpha3_2__hOD__xImage_float(l_imageModifierUtil, l_imageToShow, jd2f(jl2d(l_alpha))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

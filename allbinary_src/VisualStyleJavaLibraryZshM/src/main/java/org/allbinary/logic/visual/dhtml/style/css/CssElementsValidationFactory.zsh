@@ -53,7 +53,7 @@ CssElementsValidationFactory__new_0() {
 functions -M CssElementsValidationFactory__new_0 0 0
 CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList() {
     local -i p_cssElementStyleNodeList=${1/#$jMIN/$jMINX}
-    local -i l_cssElementStyleNodeList=0 l_styles=0 l_size=0 l_cssElementStyleNode=0 l_cssValidationInterface=0 l_index=0 jfirst_N69471=0
+    local -i l_cssElementStyleNodeList=0 l_styles=0 l_size=0 l_cssElementStyleNode=0 l_cssValidationInterface=0 l_index=0 jfirst_N69486=0
     (( CssElementsValidationFactory__clinit() ))
     (( l_cssElementStyleNodeList = p_cssElementStyleNodeList ))
     (( l_styles = BasicArrayListD__new_0() ))
@@ -67,16 +67,16 @@ CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList() {
     (( l_cssElementStyleNode = 0 ))
     (( l_cssValidationInterface = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N69471 = 1 ))
+    (( jfirst_N69486 = 1 ))
     while true; do
-        if (( (!jfirst_N69471) )); then
+        if (( (!jfirst_N69486) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69471 = 0 ))
+        (( jfirst_N69486 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_cssElementStyleNode = jm_get_1__hI(l_cssElementStyleNodeList, l_index) ))
+        (( l_cssElementStyleNode = jm_get_1__hI__xint(l_cssElementStyleNodeList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -84,7 +84,7 @@ CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xValidationInterface(l_styles, l_cssValidationInterface) ))
+        (( jm_add_1__hO__xAny(l_styles, l_cssValidationInterface) ))
         if (( (jexc != 0) )); then
             break
         fi

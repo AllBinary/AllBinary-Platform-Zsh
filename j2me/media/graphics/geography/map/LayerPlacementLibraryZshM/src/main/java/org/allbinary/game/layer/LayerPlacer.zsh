@@ -64,7 +64,7 @@ LayerPlacer__new_2() {
 functions -M LayerPlacer__new_2 2 2
 LayerPlacer__m_processList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_layerPlacementInterface=0 l_index=0 jfirst_N70072=0
+    local -i l_list=0 l_size=0 l_layerPlacementInterface=0 l_index=0 jfirst_N70098=0
     (( l_list = p_list ))
     (( l_size = jm_size_0(l_list) ))
     if (( (jexc != 0) )); then
@@ -72,12 +72,12 @@ LayerPlacer__m_processList_1__pO__xBasicArrayList() {
     fi
     (( l_layerPlacementInterface = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N70072 = 1 ))
+    (( jfirst_N70098 = 1 ))
     while true; do
-        if (( (!jfirst_N70072) )); then
+        if (( (!jfirst_N70098) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70072 = 0 ))
+        (( jfirst_N70098 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -127,7 +127,7 @@ LayerPlacer__m_process_1__pO__xLayerPlacementInterface() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_layerHashtable = jm_get_1__hO__xGPoint(l_hashtable, l_point) ))
+        (( l_layerHashtable = jm_get_1__hO__xAny(l_hashtable, l_point) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -187,7 +187,7 @@ LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_createXY_2__hII(l_pointFactory, l_x, l_y) )); return
+        (( jm_createXY_2__hII__xint_int(l_pointFactory, l_x, l_y) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     elif (( (jt(jb((l_layerPlacementType == jgetf_UP(LayerPlacementTypeFactory__s_getInstance_0())))) && (jexc == 0)) )); then
@@ -204,7 +204,7 @@ LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface() {
             (( 0 )); return
         fi
         (( l_y = ji((0 - l_height)) ))
-        (( jm_createXY_2__hII(l_pointFactory, l_x, l_y) )); return
+        (( jm_createXY_2__hII__xint_int(l_pointFactory, l_x, l_y) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else

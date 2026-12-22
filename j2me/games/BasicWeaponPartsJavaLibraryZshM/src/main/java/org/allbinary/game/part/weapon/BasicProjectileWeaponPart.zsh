@@ -79,11 +79,11 @@ BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_shor
     (( l_otherAngle = p_otherAngle ))
     (( l_weaponProperties = p_weaponProperties ))
     (( l_scoreableInterface = p_scoreableInterface ))
-    (( l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO__x0_int_int_int_int_int_WeaponProperties_ScoreableInterface(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface) ))
+    (( l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer)) ))
+    (( jm_append_1__hO__xAllBinaryLayer(l_allbinaryLayerManager, l_weaponLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

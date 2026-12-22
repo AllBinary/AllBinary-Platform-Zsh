@@ -70,7 +70,7 @@ CommandRunnable__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_canvas=0 l_commandListener=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(CommandRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(CommandRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -82,11 +82,11 @@ CommandRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_commandAction_2__hOO__x0_MyCanvas(l_commandListener, CommandRunnable__uget_command(this), l_canvas) ))
+        (( jm_commandAction_2__hOO__xCommand_Displayable(l_commandListener, CommandRunnable__uget_command(this), l_canvas) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(CommandRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(CommandRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -95,7 +95,7 @@ CommandRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(CommandRunnable__uget_logUtil(this), jgetf_EXCEPTION(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(CommandRunnable__uget_logUtil(this), jgetf_EXCEPTION(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -74,13 +74,13 @@ OscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer() {
     fi
     if (( jt(OscillateVelocityMovement__uget_oscillatePositive(this)) )); then
         (( OscillateVelocityMovement__uset_oscillate(this, ji((OscillateVelocityMovement__uget_oscillate(this) + 1))) ))
-        (( jm_addint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 2000) ))
+        (( jm_addint_1__hI__xint(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 2000) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
         (( OscillateVelocityMovement__uset_oscillate(this, ji((OscillateVelocityMovement__uget_oscillate(this) - 1))) ))
-        (( jm_subtractint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 2000) ))
+        (( jm_subtractint_1__hI__xint(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this)), 2000) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

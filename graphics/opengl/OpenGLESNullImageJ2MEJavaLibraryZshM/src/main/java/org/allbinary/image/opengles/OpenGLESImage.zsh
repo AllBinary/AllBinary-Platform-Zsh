@@ -45,8 +45,7 @@ OpenGLESImage__sset_texture2dList() {
 functions -M OpenGLESImage__sset_texture2dList 1 1
 typeset -gi OpenGLESImage__sv_TYPE=0
 OpenGLESImage__sget_TYPE() {
-    (( OpenGLESImage__clinit() ))
-    (( OpenGLESImage__sv_TYPE )); return
+    (( 4 )); return
 }
 functions -M OpenGLESImage__sget_TYPE 0 0
 OpenGLESImage__sset_TYPE() {

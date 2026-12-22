@@ -119,7 +119,7 @@ HighScoresPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getBasicColorP_0(this))) ))
+    (( jm_setColor_1__hI__xint(l_graphics, jm_intValue_0(jm_getBasicColorP_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,16 +127,16 @@ HighScoresPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_topScoresWidth = (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), l_heading), 1)) ))
+    (( l_topScoresWidth = (jishr(jm_stringWidth_1__hS__xString(jm_getFont_0(l_graphics), l_heading), 1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_charHeight = HighScoresPaintable__uget_charHeight(this) ))
-    (( jm_drawString_4__hSIII(l_graphics, l_heading, ji(((jishr(l_width, 1)) - l_topScoresWidth)), l_charHeight, HighScoresPaintable__uget_anchor(this)) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, l_heading, ji(((jishr(l_width, 1)) - l_topScoresWidth)), l_charHeight, HighScoresPaintable__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hSIII(l_graphics, jm_getColumnOneHeading_0(HighScoresPaintable__uget_highScores(this)), 10, ji((l_charHeight * 3)), HighScoresPaintable__uget_anchor(this)) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jm_getColumnOneHeading_0(HighScoresPaintable__uget_highScores(this)), 10, ji((l_charHeight * 3)), HighScoresPaintable__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -144,11 +144,11 @@ HighScoresPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_columnTwoHeadingWidth = jm_stringWidth_1__hS(jm_getFont_0(l_graphics), l_columnTwoHeading) ))
+    (( l_columnTwoHeadingWidth = jm_stringWidth_1__hS__xString(jm_getFont_0(l_graphics), l_columnTwoHeading) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hSIII(l_graphics, l_columnTwoHeading, ji((ji((l_width - 10)) - l_columnTwoHeadingWidth)), ji((l_charHeight * 3)), HighScoresPaintable__uget_anchor(this)) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, l_columnTwoHeading, ji((ji((l_width - 10)) - l_columnTwoHeadingWidth)), ji((l_charHeight * 3)), HighScoresPaintable__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -169,7 +169,7 @@ HighScoresPaintable__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_nextScoreWidth = jm_stringWidth_1__hS(jm_getFont_0(l_graphics), jm_getScoreString_0(l_highScore)) ))
+        (( l_nextScoreWidth = jm_stringWidth_1__hS__xString(jm_getFont_0(l_graphics), jm_getScoreString_0(l_highScore)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -187,11 +187,11 @@ HighScoresPaintable__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_drawString_4__hSIII(l_graphics, jm_getName_0(l_highScore), 10, ji((l_charHeight * l_index)), HighScoresPaintable__uget_anchor(this)) ))
+        (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jm_getName_0(l_highScore), 10, ji((l_charHeight * l_index)), HighScoresPaintable__uget_anchor(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_drawString_4__hSIII(l_graphics, jm_getScoreString_0(l_highScore), ji((ji((l_width - 10)) - l_largestSecondColumnWidth)), ji((l_charHeight * l_index)), HighScoresPaintable__uget_anchor(this)) ))
+        (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jm_getScoreString_0(l_highScore), ji((ji((l_width - 10)) - l_largestSecondColumnWidth)), ji((l_charHeight * l_index)), HighScoresPaintable__uget_anchor(this)) ))
         if (( (jexc != 0) )); then
             break
         fi

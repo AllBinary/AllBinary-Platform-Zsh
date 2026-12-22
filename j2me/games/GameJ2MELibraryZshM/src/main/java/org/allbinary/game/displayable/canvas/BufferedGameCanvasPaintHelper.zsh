@@ -19,8 +19,7 @@
 typeset -gi BufferedGameCanvasPaintHelper__sinit=0
 typeset -gi BufferedGameCanvasPaintHelper__sv_MAX_IMAGES=0
 BufferedGameCanvasPaintHelper__sget_MAX_IMAGES() {
-    (( BufferedGameCanvasPaintHelper__clinit() ))
-    (( BufferedGameCanvasPaintHelper__sv_MAX_IMAGES )); return
+    (( 4 )); return
 }
 functions -M BufferedGameCanvasPaintHelper__sget_MAX_IMAGES 0 0
 BufferedGameCanvasPaintHelper__sset_MAX_IMAGES() {
@@ -54,11 +53,11 @@ BufferedGameCanvasPaintHelper__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BufferedGameCanvasPaintHelper__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(BufferedGameCanvasPaintHelper__sget_MAX_IMAGES())) ))
+    (( BufferedGameCanvasPaintHelper__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(BufferedGameCanvasPaintHelper__sget_MAX_IMAGES())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BufferedGameCanvasPaintHelper__uset_drawCircularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2__hII(ji((BufferedGameCanvasPaintHelper__sget_MAX_IMAGES() - 1)), BufferedGameCanvasPaintHelper__sget_MAX_IMAGES())) ))
+    (( BufferedGameCanvasPaintHelper__uset_drawCircularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2__hII__xint_int(ji((BufferedGameCanvasPaintHelper__sget_MAX_IMAGES() - 1)), BufferedGameCanvasPaintHelper__sget_MAX_IMAGES())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,7 +100,7 @@ BufferedGameCanvasPaintHelper__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_myCanvas=0
     (( l_myCanvas = (BufferedGameCanvasPaintHelper__uget_gameCanvas(this)) ))
-    (( jm_draw_1__hU(l_myCanvas, jm_getGraphics_0(jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this))))) ))
+    (( jm_draw_1__hO__xGraphics(l_myCanvas, jm_getGraphics_0(jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -124,7 +123,7 @@ BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawImage_4__hOIII__x0_int_int_int(l_graphics, BufferedGameCanvasPaintHelper__uget_previousImage(this), 0, 0, BufferedGameCanvasPaintHelper__uget_anchor(this)) ))
+    (( jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, BufferedGameCanvasPaintHelper__uget_previousImage(this), 0, 0, BufferedGameCanvasPaintHelper__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

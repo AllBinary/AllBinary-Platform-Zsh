@@ -36,7 +36,7 @@ CountedPickedUpLayerInterfaceFactory__clinit() {
     fi
     (( CountedPickedUpLayerInterfaceFactory__sinit = 1 ))
     (( PickedUpLayerInterfaceFactory__clinit() ))
-    (( CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = CountedPickedUpLayerInterfaceFactory__new_3(jgetf_NONE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayer__sget_NULL_ICON_LAYER(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( CountedPickedUpLayerInterfaceFactory__sv_NULL_COUNTED_PICKUP_LAYER_FACTORY = CountedPickedUpLayerInterfaceFactory__new_3(jgetf_NONE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayer__sget_NULL_ICON_LAYER(), jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
     (( 0 )); return
 }
 functions -M CountedPickedUpLayerInterfaceFactory__clinit 0 0
@@ -64,7 +64,7 @@ CountedPickedUpLayerInterfaceFactory__init_3() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(l_list, this) ))
+    (( jm_add_1__hO__xAny(l_list, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -28,7 +28,7 @@ TechnologyRTSInterfaceImageItem__clinit() {
 functions -M TechnologyRTSInterfaceImageItem__clinit 0 0
 TechnologyRTSInterfaceImageItem__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( TechnologyRTSInterfaceImageItem__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(10000)) ))
+    (( TechnologyRTSInterfaceImageItem__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI__xint(10000)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -142,11 +142,11 @@ TechnologyRTSInterfaceImageItem__m_getRtsInterface_0() {
 functions -M TechnologyRTSInterfaceImageItem__m_getRtsInterface_0 1 1
 TechnologyRTSInterfaceImageItem__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( TechnologyRTSInterfaceImageItem__uset_costString(this, jm_getCharArray_1__hI(TechnologyRTSInterfaceImageItem__uget_primitiveLongUtil(this), jm_getUpgradeCost_0(jm_getRtsInterface_0(this)))) ))
+    (( TechnologyRTSInterfaceImageItem__uset_costString(this, jm_getCharArray_1__hI__xint(TechnologyRTSInterfaceImageItem__uget_primitiveLongUtil(this), jm_getUpgradeCost_0(jm_getRtsInterface_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( TechnologyRTSInterfaceImageItem__uset_levelString(this, jm_getCharArray_1__hI(TechnologyRTSInterfaceImageItem__uget_primitiveLongUtil(this), jm_getLevel_0(jm_getRtsInterface_0(this)))) ))
+    (( TechnologyRTSInterfaceImageItem__uset_levelString(this, jm_getCharArray_1__hI__xint(TechnologyRTSInterfaceImageItem__uget_primitiveLongUtil(this), jm_getLevel_0(jm_getRtsInterface_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -168,23 +168,23 @@ TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII__xGraphics_int_int() {
         (( 0 )); return
     fi
     (( l_xa = ji((l_x + 2)) ))
-    (( jm_drawString_4__hSIII(l_graphics, TechnologyRTSInterfaceImageItem__uget_COST(this), l_xa, ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostLabelY(this))), 0) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, TechnologyRTSInterfaceImageItem__uget_COST(this), l_xa, ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostLabelY(this))), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hSIII(l_graphics, TechnologyRTSInterfaceImageItem__uget_DOLLAR(this), l_xa, ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostY(this))), 0) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, TechnologyRTSInterfaceImageItem__uget_DOLLAR(this), l_xa, ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostY(this))), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawChars_6__hAIIIII__x0_int_int_int_int_int(l_graphics, TechnologyRTSInterfaceImageItem__uget_costString(this), 0, TechnologyRTSInterfaceImageItem__uget_costLength(this), ji((l_x + TechnologyRTSInterfaceImageItem__uget_adjustedCostX(this))), ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostY(this))), 0) ))
+    (( jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, TechnologyRTSInterfaceImageItem__uget_costString(this), 0, TechnologyRTSInterfaceImageItem__uget_costLength(this), ji((l_x + TechnologyRTSInterfaceImageItem__uget_adjustedCostX(this))), ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostY(this))), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hSIII(l_graphics, TechnologyRTSInterfaceImageItem__uget_LEVEL(this), l_xa, ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedLevelY(this))), 0) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, TechnologyRTSInterfaceImageItem__uget_LEVEL(this), l_xa, ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedLevelY(this))), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawChars_6__hAIIIII__x0_int_int_int_int_int(l_graphics, TechnologyRTSInterfaceImageItem__uget_levelString(this), 0, TechnologyRTSInterfaceImageItem__uget_levelLength(this), ji((l_x + TechnologyRTSInterfaceImageItem__uget_adjustedLevelX(this))), ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedLevelY(this))), 0) ))
+    (( jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, TechnologyRTSInterfaceImageItem__uget_levelString(this), 0, TechnologyRTSInterfaceImageItem__uget_levelLength(this), ji((l_x + TechnologyRTSInterfaceImageItem__uget_adjustedLevelX(this))), ji((l_y + TechnologyRTSInterfaceImageItem__uget_adjustedLevelY(this))), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

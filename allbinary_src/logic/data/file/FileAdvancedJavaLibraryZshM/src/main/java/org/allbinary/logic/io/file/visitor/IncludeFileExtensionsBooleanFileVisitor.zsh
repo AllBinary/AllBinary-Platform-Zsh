@@ -59,7 +59,7 @@ IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile() {
     local -i l_file=0
     (( l_file = p_file ))
     if (( (jt(jb((jm_size_0(jm_getFilterStringBasicArrayList_0(this)) == 0))) && (jexc == 0)) )); then
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -86,14 +86,14 @@ IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String() {
             (( 0 )); return
         fi
         if (( (jt(jb((jm_compareTo_1__hS(l_fileName, l_fileNameString) == 0))) && (jexc == 0)) )); then
-            (( 1 )); return
+            (( Boolean__sget_TRUE() )); return
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( 0 )); return
+    (( Boolean__sget_FALSE() )); return
     (( 0 )); return
 }
 functions -M IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String 3 3

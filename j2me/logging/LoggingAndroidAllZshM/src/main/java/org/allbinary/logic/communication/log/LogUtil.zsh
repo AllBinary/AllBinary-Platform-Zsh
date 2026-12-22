@@ -117,7 +117,7 @@ LogUtil__m_putF_3__pSOS__xString_Any_String() {
     (( l_specialMessage = p_specialMessage ))
     (( l_anyType = p_anyType ))
     (( l_functionName = p_functionName ))
-    (( jm_put_4__hSOSU__xString_Any_String_0(this, l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -130,7 +130,7 @@ LogUtil__m_putFS_3__pSSS() {
     (( l_specialMessage = p_specialMessage ))
     (( l_string = p_string ))
     (( l_functionName = p_functionName ))
-    (( jm_putS_4__hSSSU__xString_String_String_0(this, l_specialMessage, l_string, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( jm_putS_4__hSSSO__xString_String_String_Any(this, l_specialMessage, l_string, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -145,7 +145,7 @@ LogUtil__m_put_4__pSOSO__xString_Any_String_Any() {
     (( l_functionName = p_functionName ))
     (( l_exception = p_exception ))
     (( l_className = LogUtil__uget_LABEL(this) ))
-    (( l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(LogUtil__uget_commonSeps(this))), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType))))) ))
+    (( l_className = jr_newString1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(LogUtil__uget_commonSeps(this))), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -168,7 +168,7 @@ LogUtil__m_putS_4__pSSSO__xString_String_String_Any() {
     (( l_functionName = p_functionName ))
     (( l_exception = p_exception ))
     (( l_className = LogUtil__uget_LABEL(this) ))
-    (( l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_string), jgetf_COLON(LogUtil__uget_commonSeps(this))), Integer__s_toHexString_1__hI(jm_hashCode_1__hS(TsUtil__s_getInstance_0(), l_string))))) ))
+    (( l_className = jr_newString1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), l_string), jgetf_COLON(LogUtil__uget_commonSeps(this))), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_string))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

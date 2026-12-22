@@ -58,7 +58,7 @@ BaseRaceTrackGeographicMap__init_7() {
         (( 0 )); return
     fi
     if (( (jt(jb((jm_getColumns_0(l_miniTiledLayer) != jm_getColumns_0(jm_getGeographicMapCellPositionFactory_0(this))))) && (jexc == 0)) )); then
-        (( l_error = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a8e29e44da0fd7f6))), jm_getColumns_0(l_miniTiledLayer)), jr_str(jr_lit(jls_c41912f75657b271))), jm_getColumns_0(jm_getGeographicMapCellPositionFactory_0(this)))) ))
+        (( l_error = jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_a8e29e44da0fd7f6))), jm_getColumns_0(l_miniTiledLayer)), jr_str(jr_lit(jls_c41912f75657b271))), jm_getColumns_0(jm_getGeographicMapCellPositionFactory_0(this)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -66,7 +66,7 @@ BaseRaceTrackGeographicMap__init_7() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -83,7 +83,7 @@ BaseRaceTrackGeographicMap__init_7() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BaseRaceTrackGeographicMap__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -182,7 +182,7 @@ BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_cellTypeId=${2/#$jMIN/$jMINX}
     local -i l_cellTypeId=0
     (( l_cellTypeId = p_cellTypeId ))
-    (( BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this, l_cellTypeId) )); return
+    (( BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI__xint(this, l_cellTypeId) )); return
     (( 0 )); return
 }
 functions -M BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI 2 2

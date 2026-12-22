@@ -46,7 +46,7 @@ GameConfiguration__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameConfiguration__uset_defaultValue(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
+    (( GameConfiguration__uset_defaultValue(this, jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -81,7 +81,7 @@ GameConfiguration__init_4() {
         (( 0 )); return
     fi
     (( GameConfiguration__initFields(this) ))
-    (( jm_setName_1__hS(this, l_name) ))
+    (( jm_setName_1__hS__xString(this, l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,7 +101,7 @@ GameConfiguration__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSO__xString_0(jm_getHashtable_0(GameConfigurationSingleton__s_getInstance_0()), jm_getName_0(this), this) ))
+    (( jm_put_2__hSO__xString_GameConfiguration(jm_getHashtable_0(GameConfigurationSingleton__s_getInstance_0()), jm_getName_0(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,7 +127,7 @@ GameConfiguration__m_setValue_1__pO__xInteger() {
     if (( jt(jb((GameConfiguration__uget_value(this) != l_value))) )); then
         (( l_oldValue = GameConfiguration__uget_value(this) ))
         (( GameConfiguration__uset_value(this, l_value) ))
-        (( jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(jr_lit(jls_c76950d2e53b2665))), jm_intValue_0(l_oldValue)), jr_str(jr_lit(jls_f26fca850d38662b))), jm_intValue_0(GameConfiguration__uget_value(this)))))) ))
+        (( jm_fireEvent_1__hO__xAllBinaryEventObject(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(jr_lit(jls_c76950d2e53b2665))), jm_intValue_0(l_oldValue)), jr_str(jr_lit(jls_f26fca850d38662b))), jm_intValue_0(GameConfiguration__uget_value(this)))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -199,7 +199,7 @@ GameConfiguration__m_getDefaultValue_0() {
 functions -M GameConfiguration__m_getDefaultValue_0 1 1
 GameConfiguration__m_setDefault_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setValue_1__hO(this, jm_getDefaultValue_0(this)) ))
+    (( jm_setValue_1__hO__xInteger(this, jm_getDefaultValue_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -213,51 +213,51 @@ GameConfiguration__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5e76f9640107b2bb))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5e76f9640107b2bb))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, GameConfiguration__uget_name(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, GameConfiguration__uget_name(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3aad1cf9435d985e))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3aad1cf9435d985e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getMinValue_0(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getMinValue_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_32ac30e3e7ff7a88))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_32ac30e3e7ff7a88))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getMaxValue_0(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getMaxValue_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_06241f176de8f913))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_06241f176de8f913))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getValue_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_938c185e561b346c))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_938c185e561b346c))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getDefaultValue_0(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_intValue_0(jm_getDefaultValue_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2147ef9198ea57af))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_2147ef9198ea57af))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_booleanValue_0(jm_isModifiable_0(this))) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_booleanValue_0(jm_isModifiable_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

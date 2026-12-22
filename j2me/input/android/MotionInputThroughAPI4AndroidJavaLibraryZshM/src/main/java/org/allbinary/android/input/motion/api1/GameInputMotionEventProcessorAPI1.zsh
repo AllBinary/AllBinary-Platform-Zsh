@@ -106,17 +106,17 @@ GameInputMotionEventProcessorAPI1__m_process_1__pO__xMotionEvent() {
             break
         fi
         if (( jt(jb((l_action == MotionEvent__sget_ACTION_DOWN()))) )); then
-            (( jm_processStartMotionEvent_4__hIIUI__xint_int_0_int(GameInputMotionEventProcessorAPI1__uget_motionRecognizer(this), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0) ))
+            (( jm_processStartMotionEvent_4__hIIII__xint_int_int_int(GameInputMotionEventProcessorAPI1__uget_motionRecognizer(this), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb((jt(jb((l_action == MotionEvent__sget_ACTION_UP()))) || jt(jb((l_action == MotionEvent__sget_ACTION_CANCEL())))))) )); then
-            (( jm_processEndMotionEvent_4__hIIUI__xint_int_0_int(GameInputMotionEventProcessorAPI1__uget_motionRecognizer(this), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0) ))
+            (( jm_processEndMotionEvent_4__hIIII__xint_int_int_int(GameInputMotionEventProcessorAPI1__uget_motionRecognizer(this), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb((l_action == MotionEvent__sget_ACTION_MOVE()))) )); then
-            (( jm_processDraggedMotionEvent_4__hIIUI__xint_int_0_int(GameInputMotionEventProcessorAPI1__uget_motionRecognizer(this), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0) ))
+            (( jm_processDraggedMotionEvent_4__hIIII__xint_int_int_int(GameInputMotionEventProcessorAPI1__uget_motionRecognizer(this), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -126,7 +126,7 @@ GameInputMotionEventProcessorAPI1__m_process_1__pO__xMotionEvent() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(GameInputMotionEventProcessorAPI1__uget_logUtil(this), jgetf_EXCEPTION(GameInputMotionEventProcessorAPI1__uget_commonStrings(this)), this, jgetf_PROCESS(GameInputMotionEventProcessorAPI1__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(GameInputMotionEventProcessorAPI1__uget_logUtil(this), jgetf_EXCEPTION(GameInputMotionEventProcessorAPI1__uget_commonStrings(this)), this, jgetf_PROCESS(GameInputMotionEventProcessorAPI1__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

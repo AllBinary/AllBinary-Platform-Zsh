@@ -47,7 +47,7 @@ NullCompleteMotionGestureReceiver__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(NullCompleteMotionGestureReceiver__uget_logUtil(this), jr_str(jr_lit(jls_ff0a0ac99013775c)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(NullCompleteMotionGestureReceiver__uget_logUtil(this), jr_str(jr_lit(jls_ff0a0ac99013775c)), this, jgetf_CONSTRUCTOR(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

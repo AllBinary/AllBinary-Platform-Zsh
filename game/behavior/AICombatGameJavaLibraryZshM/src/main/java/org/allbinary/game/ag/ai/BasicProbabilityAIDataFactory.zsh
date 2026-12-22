@@ -61,59 +61,59 @@ BasicProbabilityAIDataFactory__m_getInstance_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_UP()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_UP()), 0, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_UP()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_UP()), 1, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 10)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_DOWN()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_DOWN()), 0, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 10)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_DOWN()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 14)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_DOWN()), 1, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 14)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_LEFT()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 14)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_LEFT()), 0, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 14)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_LEFT()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 18)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_LEFT()), 1, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 18)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_RIGHT()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 18)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_RIGHT()), 0, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 18)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_RIGHT()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 22)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_RIGHT()), 1, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 22)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM7()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 22)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM7()), 0, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 22)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM7()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 26)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM7()), 1, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 26)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM9()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 26)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM9()), 0, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 26)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM9()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 30)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM9()), 1, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 30)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM1()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 30)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM1()), 0, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 30)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM1()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 40)) ))
+    (( jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM1()), 1, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 40)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -121,31 +121,31 @@ BasicProbabilityAIDataFactory__m_getInstance_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_UP(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0)) ))
+    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_UP(), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_DOWN(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0)) ))
+    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_DOWN(), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_LEFT(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0)) ))
+    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_LEFT(), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_RIGHT(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0)) ))
+    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_RIGHT(), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_KEY_NUM7(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0)) ))
+    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_KEY_NUM7(), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_KEY_NUM9(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0)) ))
+    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_KEY_NUM9(), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_KEY_NUM1(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10)) ))
+    (( jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_KEY_NUM1(), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, 10)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

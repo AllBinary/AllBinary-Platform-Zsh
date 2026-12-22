@@ -126,7 +126,7 @@ LogUtil__m_putF_3__pSOS__xString_Any_String() {
             (( 0 )); return
         fi
     fi
-    (( l_message = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage) ))
+    (( l_message = jm_getS_3__hSSS__xString_String_String(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -143,7 +143,7 @@ LogUtil__m_putFS_3__pSSS() {
     (( l_specialMessage = p_specialMessage ))
     (( l_className = p_className ))
     (( l_functionName = p_functionName ))
-    (( l_message = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage) ))
+    (( l_message = jm_getS_3__hSSS__xString_String_String(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

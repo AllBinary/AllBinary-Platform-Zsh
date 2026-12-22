@@ -70,7 +70,7 @@ HealLayer__m_visit_1__pO__xHealthInterface() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_putF_3__hSOS__xString_0_String(HealLayer__uget_logUtil(this), jr_str(jr_lit(jls_3aadde9aa20f07e2)), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(HealLayer__uget_logUtil(this), jr_str(jr_lit(jls_3aadde9aa20f07e2)), this, jr_str(jr_lit(jls_e246c779473efd5b))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

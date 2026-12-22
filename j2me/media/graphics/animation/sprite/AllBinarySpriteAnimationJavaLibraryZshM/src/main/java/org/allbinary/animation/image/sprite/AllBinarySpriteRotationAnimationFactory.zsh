@@ -47,7 +47,7 @@ AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__pOIIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initWH_2__hII(l_spriteRotationAnimationFactory, l_dx, l_dy) ))
+    (( jm_initWH_2__hII__xint_int(l_spriteRotationAnimationFactory, l_dx, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -77,7 +77,7 @@ AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_2__hII(l_spriteRotationAnimationFactory, l_dx, l_dy) ))
+    (( jm_init_2__hII__xint_int(l_spriteRotationAnimationFactory, l_dx, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,7 +97,7 @@ AllBinarySpriteRotationAnimationFactory__s_createDXYQ_4__pOIIO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_2__hII(l_spriteRotationAnimationFactory, l_dx, l_dy) ))
+    (( jm_init_2__hII__xint_int(l_spriteRotationAnimationFactory, l_dx, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,7 +141,7 @@ AllBinarySpriteRotationAnimationFactory__init_7() {
     fi
     (( AllBinarySpriteRotationAnimationFactory__initFields(this) ))
     if (( (jt(jb((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
+        (( ForcedLogUtil__s_log_2__hSO__xString_Any(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -184,7 +184,7 @@ AllBinarySpriteRotationAnimationFactory__m_initWH_2__pII() {
     local -i l_dx=0 l_dy=0
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
-    (( jm_init_2__hII(this, l_dx, l_dy) ))
+    (( jm_init_2__hII__xint_int(this, l_dx, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -203,7 +203,7 @@ AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
     local -i l_instanceId=0 l_sprite=0
     (( l_instanceId = p_instanceId ))
-    (( l_sprite = jm_createImage_5__hUIIII__x0_int_int_int_int(AllBinarySpriteRotationAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this))) ))
+    (( l_sprite = jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinarySpriteRotationAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinarySpriteRotationAnimationFactory__uget_scaleProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -221,7 +221,7 @@ AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimatio
     local -i this=${1/#$jMIN/$jMINX} p_animationInterface=${2/#$jMIN/$jMINX}
     local -i l_animationInterface=0
     (( l_animationInterface = p_animationInterface ))
-    (( jm_getInstance_1__hI(this, 0) )); return
+    (( jm_getInstance_1__hI__xint(this, 0) )); return
     (( 0 )); return
 }
 functions -M AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation 2 2

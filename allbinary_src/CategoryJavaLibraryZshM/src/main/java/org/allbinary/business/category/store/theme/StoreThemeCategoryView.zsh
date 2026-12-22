@@ -56,7 +56,7 @@ StoreThemeCategoryView__new_1() {
 functions -M StoreThemeCategoryView__new_1 1 1
 StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_storeThemeCategoryInterface=0 l_themeValidationArray=0 l_size=0 l_index=0 jfirst_N69871=0 l_themeValidation=0
+    local -i l_document=0 l_node=0 l_storeThemeCategoryInterface=0 l_themeValidationArray=0 l_size=0 l_index=0 jfirst_N69916=0 l_themeValidation=0
     (( l_document = p_document ))
     (( l_node = CategoryView__m_toXmlNode_1__hO__xDocument(this, l_document) ))
     if (( (jexc != 0) )); then
@@ -79,12 +79,12 @@ StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69871 = 1 ))
+    (( jfirst_N69916 = 1 ))
     while true; do
-        if (( (!jfirst_N69871) )); then
+        if (( (!jfirst_N69916) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69871 = 0 ))
+        (( jfirst_N69916 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -92,7 +92,7 @@ StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_themeValidation, l_document)) ))
+        (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_themeValidation, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi

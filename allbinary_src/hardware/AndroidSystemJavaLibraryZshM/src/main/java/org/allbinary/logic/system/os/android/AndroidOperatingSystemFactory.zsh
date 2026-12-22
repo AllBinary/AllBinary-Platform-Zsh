@@ -93,7 +93,7 @@ AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jm_compareTo_2__hSS(AndroidOperatingSystemFactory__uget_tsUtil(this), l_osName, jgetf_ANDROID(OperatingSystems__s_getInstance_0())) == 0))) && (jexc == 0)) )); then
+        if (( (jt(jb((jm_compareTo_2__hSS__xString_String(AndroidOperatingSystemFactory__uget_tsUtil(this), l_osName, jgetf_ANDROID(OperatingSystems__s_getInstance_0())) == 0))) && (jexc == 0)) )); then
             (( l_GenericOperatingSystem = jr_keep(AndroidOS__new_0(), l_GenericOperatingSystem) ))
             if (( (jexc != 0) )); then
                 break
@@ -125,7 +125,7 @@ AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(AndroidOperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_9a20e9e785fcedb9)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AndroidOperatingSystemFactory__uget_logUtil(this), jr_str(jr_lit(jls_9a20e9e785fcedb9)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -79,59 +79,59 @@ InitInfoEntity__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_CREATE_TABLE(InitInfoEntity__uget_sqlStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_CREATE_TABLE(InitInfoEntity__uget_sqlStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, InitInfoEntity__uget_tableName(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, InitInfoEntity__uget_tableName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_START(InitInfoEntity__uget_sqlStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_START(InitInfoEntity__uget_sqlStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, InitInfoEntity__uget_NOTHING(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, InitInfoEntity__uget_NOTHING(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(InitInfoEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(InitInfoEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_TESTING(InitInfo__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_TESTING(InitInfo__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(InitInfoEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(InitInfoEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_TESTHTMLPATH(InitInfo__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_TESTHTMLPATH(InitInfo__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(InitInfoEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(InitInfoEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAINPATH(InitInfo__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAINPATH(InitInfo__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(InitInfoEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(InitInfoEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_PRIMARY_KEY(InitInfoEntity__uget_sqlStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_PRIMARY_KEY(InitInfoEntity__uget_sqlStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, InitInfoEntity__uget_NOTHING(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, InitInfoEntity__uget_NOTHING(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_END(InitInfoEntity__uget_sqlStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_END(InitInfoEntity__uget_sqlStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -139,7 +139,7 @@ InitInfoEntity__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTable_1__hS(this, InitInfoEntity__uget_tableName(this)) ))
+    (( jm_setTable_1__hS__xString(this, InitInfoEntity__uget_tableName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -180,8 +180,8 @@ InitInfoEntity__m_get_0() {
             fi
             (( 1 )); return
         else
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( PreLogUtil__s_put_3__hSSS(InitInfoEntity__uget_NOT_IN_DB(this), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_GET(this)) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( PreLogUtil__s_put_3__hSOS__xString_Any_String(InitInfoEntity__uget_NOT_IN_DB(this), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_GET(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -195,8 +195,8 @@ InitInfoEntity__m_get_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_GET(this), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_GET(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -230,8 +230,8 @@ InitInfoEntity__m_is_0() {
         if (( jt(jb((l_hashMap != 0))) )); then
             (( 1 )); return
         else
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( PreLogUtil__s_put_3__hSSS(InitInfoEntity__uget_NOT_IN_DB(this), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_IS(this)) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( PreLogUtil__s_put_3__hSOS__xString_Any_String(InitInfoEntity__uget_NOT_IN_DB(this), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_IS(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -245,8 +245,8 @@ InitInfoEntity__m_is_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_IS(this), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_IS(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -263,7 +263,7 @@ InitInfoEntity__m_is_0() {
 functions -M InitInfoEntity__m_is_0 1 1
 InitInfoEntity__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( InitInfoEntity__u_updateWhere_3__hSSU__xString_String_0(this, InitInfoEntity__uget_NOTHING(this), InitInfoEntity__uget_NOTHING(this), jm_toHashMap_0(InitInfo__s_getInstance_0())) ))
+    (( InitInfoEntity__u_updateWhere_3__hSSO__xString_String_HashMap(this, InitInfoEntity__uget_NOTHING(this), InitInfoEntity__uget_NOTHING(this), jm_toHashMap_0(InitInfo__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -278,19 +278,19 @@ InitInfoEntity__m_add_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_values, InitInfoEntity__uget_NOTHING(this)) ))
+        (( jm_add_1__hO__xAny(l_values, InitInfoEntity__uget_NOTHING(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_values, jm_getTesting_0(InitInfo__s_getInstance_0())) ))
+        (( jm_add_1__hO__xAny(l_values, jm_getTesting_0(InitInfo__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_values, jm_getTestHtmlPath_0(InitInfo__s_getInstance_0())) ))
+        (( jm_add_1__hO__xAny(l_values, jm_getTestHtmlPath_0(InitInfo__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_values, jm_getMainPath_0(InitInfo__s_getInstance_0())) ))
+        (( jm_add_1__hO__xAny(l_values, jm_getMainPath_0(InitInfo__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -303,8 +303,8 @@ InitInfoEntity__m_add_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_ADD(this), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jgetf_EXCEPTION(InitInfoEntity__uget_commonStrings(this)), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_ADD(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -321,7 +321,7 @@ functions -M InitInfoEntity__m_add_0 1 1
 InitInfoEntity__m_createTable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0
-    if (( (jt(InitSql__m_createTable_1__hS(this, InitInfoEntity__uget_tableData(this))) && (jexc == 0)) )); then
+    if (( (jt(InitSql__m_createTable_1__hS__xString(this, InitInfoEntity__uget_tableData(this))) && (jexc == 0)) )); then
         (( jr_concat(InitInfoEntity__uget_tableName(this), InitInfoEntity__uget_CREATED_SUCCESS(this)) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -330,15 +330,15 @@ InitInfoEntity__m_createTable_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, InitInfoEntity__uget_FAILED_TO_CREATE(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, InitInfoEntity__uget_FAILED_TO_CREATE(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, InitInfoEntity__uget_tableData(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, InitInfoEntity__uget_tableData(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

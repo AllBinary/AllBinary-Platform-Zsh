@@ -68,7 +68,7 @@ CategoryView__m_getCategoryInterface_0() {
 functions -M CategoryView__m_getCategoryInterface_0 1 1
 CategoryView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_childCategoryVector=0 l_size=0 l_i=0 jfirst_N71105=0 l_anyType=0 l_categoryPropertiesInterface=0 l_categoryInterface=0 l_isImpl=0 l_childCategoryNode=0
+    local -i l_document=0 l_node=0 l_childCategoryVector=0 l_size=0 l_i=0 jfirst_N71171=0 l_anyType=0 l_categoryPropertiesInterface=0 l_categoryInterface=0 l_isImpl=0 l_childCategoryNode=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
@@ -78,8 +78,8 @@ CategoryView__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(CategoryView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_47e197f7f40b0c9c)), jr_strOfLong(jm_size_0(l_childCategoryVector))), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(CategoryView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_47e197f7f40b0c9c)), jr_strOfLong(jm_size_0(l_childCategoryVector))), this, jr_str(jr_lit(jls_54c2c814e0bd60a8))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -91,25 +91,25 @@ CategoryView__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N71105 = 1 ))
+    (( jfirst_N71171 = 1 ))
     while true; do
-        if (( (!jfirst_N71105) )); then
+        if (( (!jfirst_N71171) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N71105 = 0 ))
+        (( jfirst_N71171 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( l_anyType = jm_get_1__hI(l_childCategoryVector, l_i) ))
+        (( l_anyType = jm_get_1__hI__xint(l_childCategoryVector, l_i) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_categoryPropertiesInterface = 0 ))
-        if (( (jt(InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str(jr_lit(jls_c630fd44f434214f)), l_anyType)) && (jexc == 0)) )); then
+        if (( (jt(InterfaceUtil__s_isImplemented_2__hSO__xString_Object(jr_str(jr_lit(jls_c630fd44f434214f)), l_anyType)) && (jexc == 0)) )); then
             (( l_categoryPropertiesInterface = l_anyType ))
         elif (( (jexc != 0) )); then
             break
-        elif (( (jt(InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str(jr_lit(jls_a34438917ad78ab2)), l_anyType)) && (jexc == 0)) )); then
+        elif (( (jt(InterfaceUtil__s_isImplemented_2__hSO__xString_Object(jr_str(jr_lit(jls_a34438917ad78ab2)), l_anyType)) && (jexc == 0)) )); then
             (( l_categoryInterface = l_anyType ))
             (( l_categoryPropertiesInterface = jm_getProperties_0(l_categoryInterface) ))
             if (( (jexc != 0) )); then
@@ -118,7 +118,7 @@ CategoryView__m_toXmlNode_1__pO__xDocument() {
         elif (( (jexc != 0) )); then
             break
         else
-            (( l_isImpl = InterfaceUtil__s_viewAll_2__hUS__x0_String(jr_classNameOf(l_anyType), jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
+            (( l_isImpl = InterfaceUtil__s_viewAll_2__hOS__xClass_String(jr_classNameOf(l_anyType), jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
             if (( (jexc != 0) )); then
                 break
             fi

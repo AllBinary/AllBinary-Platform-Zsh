@@ -110,7 +110,7 @@ AbPathData__m_getExtensionWithDot_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX}
     local -i l_filePath=0 l_indexOfFileExtensionDelmiter=0 l_extension=0
     (( l_filePath = p_filePath ))
-    (( l_indexOfFileExtensionDelmiter = jm_getExtensionIndex_1__hS(this, l_filePath) ))
+    (( l_indexOfFileExtensionDelmiter = jm_getExtensionIndex_1__hS__xString(this, l_filePath) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,7 +132,7 @@ AbPathData__m_getExtension_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_filePath=${2/#$jMIN/$jMINX}
     local -i l_filePath=0 l_indexOfFileExtensionDelmiter=0 l_extension=0
     (( l_filePath = p_filePath ))
-    (( l_indexOfFileExtensionDelmiter = jm_getExtensionIndex_1__hS(this, l_filePath) ))
+    (( l_indexOfFileExtensionDelmiter = jm_getExtensionIndex_1__hS__xString(this, l_filePath) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -172,7 +172,7 @@ AbPathData__m_getNameFromPath_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_getNameFromPath_1__hS(this, l_categoryName) )); return
+        (( jm_getNameFromPath_1__hS__xString(this, l_categoryName) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
@@ -203,7 +203,7 @@ AbPathData__m_removeNameFromPath_1__pS() {
         (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return
     fi
     if (( (jt(jb((jm_length_0(l_path) == ji((l_endIndex + 1))))) && (jexc == 0)) )); then
-        (( jm_removeNameFromPath_1__hS(this, jm_substring_2__hII(l_path, 0, ji((l_endIndex - 1)))) )); return
+        (( jm_removeNameFromPath_1__hS__xString(this, jm_substring_2__hII(l_path, 0, ji((l_endIndex - 1)))) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else

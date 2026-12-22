@@ -74,7 +74,7 @@ PressStartMenuPaintable__init_0() {
         (( PressStartMenuPaintable__uset_startString(this, PressStartMenuPaintable__uget_PRESS_START(this)) ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(AppletUtil__s_isAppletLoader_1__hO(this)) && (jexc == 0)) )); then
+    elif (( (jt(AppletUtil__s_isAppletLoader_1__hO__xAny(this)) && (jexc == 0)) )); then
         (( PressStartMenuPaintable__uset_startString(this, PressStartMenuPaintable__uget_KEY_START(this)) ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -103,7 +103,7 @@ PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PressStartMenuPaintable__uset_beginWidth(this, (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), PressStartMenuPaintable__uget_startString(this)), 1))) ))
+    (( PressStartMenuPaintable__uset_beginWidth(this, (jishr(jm_stringWidth_1__hS__xString(jm_getFont_0(l_graphics), PressStartMenuPaintable__uget_startString(this)), 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -124,14 +124,14 @@ PressStartMenuPaintable__m_paint_1__pO__xGraphics() {
     (( l_graphics = p_graphics ))
     if (( (jt(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this))) && (jexc == 0)) )); then
         if (( (jt(jm_isFlash_0(this)) && (jexc == 0)) )); then
-            (( jm_setFlash_1__hZ(this, 0) ))
+            (( jm_setFlash_1__hZ__xboolean(this, 0) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         else
-            (( jm_setFlash_1__hZ(this, 1) ))
+            (( jm_setFlash_1__hZ__xboolean(this, 1) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -144,7 +144,7 @@ PressStartMenuPaintable__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_drawString_4__hSIII(l_graphics, PressStartMenuPaintable__uget_startString(this), ji((jm_getLastHalfWidth_0(PressStartMenuPaintable__uget_displayInfo(this)) - PressStartMenuPaintable__uget_beginWidth(this))), ji((jm_getLastHeight_0(PressStartMenuPaintable__uget_displayInfo(this)) - PressStartMenuPaintable__uget_line(this))), PressStartMenuPaintable__uget_anchor(this)) ))
+        (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, PressStartMenuPaintable__uget_startString(this), ji((jm_getLastHalfWidth_0(PressStartMenuPaintable__uget_displayInfo(this)) - PressStartMenuPaintable__uget_beginWidth(this))), ji((jm_getLastHeight_0(PressStartMenuPaintable__uget_displayInfo(this)) - PressStartMenuPaintable__uget_line(this))), PressStartMenuPaintable__uget_anchor(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

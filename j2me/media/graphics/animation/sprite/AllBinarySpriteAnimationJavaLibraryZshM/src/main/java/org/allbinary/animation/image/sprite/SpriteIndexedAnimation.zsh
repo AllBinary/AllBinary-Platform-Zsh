@@ -47,7 +47,7 @@ SpriteIndexedAnimation__init_4() {
     (( SpriteIndexedAnimation__uset_image(this, l_image) ))
     (( SpriteIndexedAnimation__uset_basicColorArray(this, l_basicColorArray) ))
     if (( (jt(jb((jt(jb((jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)) != 0))) && jt(jb((jm_getSize_0(this) != jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))))))) && (jexc == 0)) )); then
-        (( jthrow(Exception__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())), jm_getSize_0(this)), jr_str(jr_lit(jls_e26b735b5bcf7977))), jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))))) ))
+        (( jthrow(Exception__new_1(jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())), jm_getSize_0(this)), jr_str(jr_lit(jls_e26b735b5bcf7977))), jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -77,20 +77,20 @@ SpriteIndexedAnimation__m_getAnimationSize_0() {
 functions -M SpriteIndexedAnimation__m_getAnimationSize_0 1 1
 SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX}
-    local -i l_basicColor=0 l_index=0 jfirst_N73830=0
+    local -i l_basicColor=0 l_index=0 jfirst_N73920=0
     (( l_basicColor = p_basicColor ))
     (( l_index = 0 ))
-    (( jfirst_N73830 = 1 ))
+    (( jfirst_N73920 = 1 ))
     while true; do
-        if (( (!jfirst_N73830) )); then
+        if (( (!jfirst_N73920) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73830 = 0 ))
+        (( jfirst_N73920 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))))) || (jexc != 0)) )); then
             break
         fi
         if (( (jt(jb((l_basicColor == jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index)))) && (jexc == 0)) )); then
-            (( jm_setFrame_1__hI(this, l_index) ))
+            (( jm_setFrame_1__hI__xint(this, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -124,11 +124,11 @@ SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int() {
     (( l_frame = p_frame ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setFrame_1__hI(this, l_frame) ))
+    (( jm_setFrame_1__hI__xint(this, l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y) ))
+    (( jm_setPosition_2__hII__xint_int(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -145,7 +145,7 @@ SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setPosition_2__hII(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y) ))
+    (( jm_setPosition_2__hII__xint_int(SpriteIndexedAnimation__uget_sprite(this), l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -195,7 +195,7 @@ SpriteIndexedAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
     (( l_frame = p_frame ))
-    (( jm_setFrame_1__hI(SpriteIndexedAnimation__uget_sprite(this), l_frame) ))
+    (( jm_setFrame_1__hI__xint(SpriteIndexedAnimation__uget_sprite(this), l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

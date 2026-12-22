@@ -75,7 +75,7 @@ NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPos
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapCellPosition=${2/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0 l_layerInterface=0
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
-    (( l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition) ))
+    (( l_layerInterface = jm_getLayerInterface_1__hO__xCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -81,7 +81,7 @@ AngleFactory__s_getInstance_0() {
 functions -M AngleFactory__s_getInstance_0 0 0
 AngleFactory__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_commonPhoneStrings=0 l_total=0 l_index=0 jfirst_N68529=0 jfirst_N68764=0 jfirst_N68999=0 jfirst_N69234=0
+    local -i l_commonPhoneStrings=0 l_total=0 l_index=0 jfirst_N68608=0 jfirst_N68905=0 jfirst_N69202=0 jfirst_N69499=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -104,12 +104,12 @@ AngleFactory__init_0() {
         (( 0 )); return
     fi
     (( l_index = 1 ))
-    (( jfirst_N68529 = 1 ))
+    (( jfirst_N68608 = 1 ))
     while true; do
-        if (( (!jfirst_N68529) )); then
+        if (( (!jfirst_N68608) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68529 = 0 ))
+        (( jfirst_N68608 = 0 ))
         if (( (!jt(jb((l_index < 90)))) )); then
             break
         fi
@@ -130,12 +130,12 @@ AngleFactory__init_0() {
         (( 0 )); return
     fi
     (( l_index = 91 ))
-    (( jfirst_N68764 = 1 ))
+    (( jfirst_N68905 = 1 ))
     while true; do
-        if (( (!jfirst_N68764) )); then
+        if (( (!jfirst_N68905) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68764 = 0 ))
+        (( jfirst_N68905 = 0 ))
         if (( (!jt(jb((l_index < 180)))) )); then
             break
         fi
@@ -156,12 +156,12 @@ AngleFactory__init_0() {
         (( 0 )); return
     fi
     (( l_index = 181 ))
-    (( jfirst_N68999 = 1 ))
+    (( jfirst_N69202 = 1 ))
     while true; do
-        if (( (!jfirst_N68999) )); then
+        if (( (!jfirst_N69202) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68999 = 0 ))
+        (( jfirst_N69202 = 0 ))
         if (( (!jt(jb((l_index < 270)))) )); then
             break
         fi
@@ -182,12 +182,12 @@ AngleFactory__init_0() {
         (( 0 )); return
     fi
     (( l_index = 271 ))
-    (( jfirst_N69234 = 1 ))
+    (( jfirst_N69499 = 1 ))
     while true; do
-        if (( (!jfirst_N69234) )); then
+        if (( (!jfirst_N69499) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69234 = 0 ))
+        (( jfirst_N69499 = 0 ))
         if (( (!jt(jb((l_index < l_total)))) )); then
             break
         fi
@@ -217,7 +217,7 @@ AngleFactory__m_getAt_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0 l_adjustedIndex=0
     (( l_index = p_index ))
-    (( l_adjustedIndex = jm_adjustAngleToFrameAngle_1__hI(AngleFactory__uget_frameUtil(this), l_index) ))
+    (( l_adjustedIndex = jm_adjustAngleToFrameAngle_1__hI__xint(AngleFactory__uget_frameUtil(this), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -253,7 +253,7 @@ AngleFactory__m_getGeneralDirection_0() {
 functions -M AngleFactory__m_getGeneralDirection_0 1 1
 AngleFactory__s_main_1__pA() {
     local -i p_args=${1/#$jMIN/$jMINX}
-    local -i l_args=0 l_stringMaker=0 l_angleFactory=0 l_index=0 jfirst_N70150=0
+    local -i l_args=0 l_stringMaker=0 l_angleFactory=0 l_index=0 jfirst_N70576=0
     (( AngleFactory__clinit() ))
     (( l_args = p_args ))
     (( l_stringMaker = StringMaker__new_0() ))
@@ -265,16 +265,16 @@ AngleFactory__s_main_1__pA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70150 = 1 ))
+    (( jfirst_N70576 = 1 ))
     while true; do
-        if (( (!jfirst_N70150) )); then
+        if (( (!jfirst_N70576) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70150 = 0 ))
+        (( jfirst_N70576 = 0 ))
         if (( (!jt(jb((l_index < 360)))) )); then
             break
         fi
-        (( jm_append_1__hS(jm_appendshort_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_index), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_getValue_0(jm_getClosestDirection_1__hI(l_angleFactory, l_index))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(jm_appendshort_1__hI__xshort(jm_append_1__hS__xString(jm_appendint_1__hI__xint(l_stringMaker, l_index), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_getValue_0(jm_getClosestDirection_1__hI__xint(l_angleFactory, l_index))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -282,7 +282,7 @@ AngleFactory__s_main_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSSS(LogUtil__s_getInstance_0(), jm_toString_0(l_stringMaker), jr_str(jr_lit(jls_99c1c6f91bb9262d)), jr_str(jr_lit(jls_99c1c6f91bb9262d))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(LogUtil__s_getInstance_0(), jm_toString_0(l_stringMaker), jr_str(jr_lit(jls_99c1c6f91bb9262d)), jr_str(jr_lit(jls_99c1c6f91bb9262d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

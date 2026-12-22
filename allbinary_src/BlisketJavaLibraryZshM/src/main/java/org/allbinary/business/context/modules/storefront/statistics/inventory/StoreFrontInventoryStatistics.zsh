@@ -33,7 +33,7 @@ StoreFrontInventoryStatistics__initFields() {
 functions -M StoreFrontInventoryStatistics__initFields 1 1
 StoreFrontInventoryStatistics__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFrontInterface=${2/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_inventoryEntityInterface=0 l_itemVector=0 l_size=0 l_index=0 jfirst_N69906=0 l_itemInterface=0 l_numberInStock=0 l_itemPriceMoney=0
+    local -i l_storeFrontInterface=0 l_inventoryEntityInterface=0 l_itemVector=0 l_size=0 l_index=0 jfirst_N69936=0 l_itemInterface=0 l_numberInStock=0 l_itemPriceMoney=0
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -57,20 +57,20 @@ StoreFrontInventoryStatistics__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69906 = 1 ))
+    (( jfirst_N69936 = 1 ))
     while true; do
-        if (( (!jfirst_N69906) )); then
+        if (( (!jfirst_N69936) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69906 = 0 ))
+        (( jfirst_N69936 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_itemInterface = jm_get_1__hI(l_itemVector, l_index) ))
+        (( l_itemInterface = jm_get_1__hI__xint(l_itemVector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_numberInStock = jm_intValue_0(Integer__s_valueOfString_1(jm_getNumber_0(l_itemInterface))) ))
+        (( l_numberInStock = jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(jm_getNumber_0(l_itemInterface)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -79,11 +79,11 @@ StoreFrontInventoryStatistics__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_multiply_1__hI(l_itemPriceMoney, l_numberInStock) ))
+        (( jm_multiply_1__hI__xint(l_itemPriceMoney, l_numberInStock) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(StoreFrontInventoryStatistics__uget_totalInventorySaleValueMoney(this), jm_toString_0(l_itemPriceMoney)) ))
+        (( jm_add_1__hS__xString(StoreFrontInventoryStatistics__uget_totalInventorySaleValueMoney(this), jm_toString_0(l_itemPriceMoney)) ))
         if (( (jexc != 0) )); then
             break
         fi

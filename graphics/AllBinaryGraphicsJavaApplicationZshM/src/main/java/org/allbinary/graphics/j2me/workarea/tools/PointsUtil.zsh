@@ -76,7 +76,7 @@ PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint() {
     (( l_pointVector = p_pointVector ))
     (( l_angle = p_angle ))
     (( l_fulcrumPoint = p_fulcrumPoint ))
-    (( jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_0(VectorRotationGenerator__s_getInstance_0(), jm_getX_0(l_fulcrumPoint), jm_getY_0(l_fulcrumPoint), l_pointVector, jm_getAt_1__hI(AngleFactory__s_getInstance_0(), jm_intValue_0(l_angle))) )); return
+    (( jm_getListAtAngle_4__hIIOO__xint_int_BasicArrayList_Angle(VectorRotationGenerator__s_getInstance_0(), jm_getX_0(l_fulcrumPoint), jm_getY_0(l_fulcrumPoint), l_pointVector, jm_getAt_1__hI__xint(AngleFactory__s_getInstance_0(), jm_intValue_0(l_angle))) )); return
     (( 0 )); return
 }
 functions -M PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint 4 4

@@ -48,7 +48,7 @@ TechRTSFormInput__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( TechRTSFormInput__uset_noMoneyGameNotificationEvent(this, GameNotificationEvent__new_5(this, jgetf_NO_MONEY(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2), jgetf_WHITE(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0()))) ))
+    (( TechRTSFormInput__uset_noMoneyGameNotificationEvent(this, GameNotificationEvent__new_5(this, jgetf_NO_MONEY(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 2), jgetf_WHITE(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,7 +80,7 @@ TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManag
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_1__hU(TechRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface)) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(TechRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -112,7 +112,7 @@ TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamagea
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_b334ad0eebfd9d3d))), jm_isUpgradeable_0(l_rtsInterface))), this, jgetf_PROCESS(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ__xboolean(jm_append_1__hS__xString(l_stringMaker, jr_str(jr_lit(jls_b334ad0eebfd9d3d))), jm_isUpgradeable_0(l_rtsInterface))), this, jgetf_PROCESS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -125,20 +125,20 @@ TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamagea
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+        (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_cost), jr_str(jr_lit(jls_652b9d9a570db8bf))), jm_getTotalMoney_0(l_capital))), this, jgetf_PROCESS(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(l_stringMaker, l_cost), jr_str(jr_lit(jls_652b9d9a570db8bf))), jm_getTotalMoney_0(l_capital))), this, jgetf_PROCESS(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( (jt(jb((l_cost <= jm_getTotalMoney_0(l_capital)))) && (jexc == 0)) )); then
-            (( jm_add_1__hU(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0()) ))
+            (( jm_add_1__hO__xSound(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_removeMoney_1__hI(l_capital, l_cost) ))
+            (( jm_removeMoney_1__hI__xint(l_capital, l_cost) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -150,19 +150,19 @@ TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamagea
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_fireEvent_1__hO(TechEventHandler__s_getInstance_0(), TechRTSFormInput__uget_EVENT(this)) ))
+            (( jm_fireEvent_1__hO__xAllBinaryEventObject(TechEventHandler__s_getInstance_0(), TechRTSFormInput__uget_EVENT(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         else
-            (( jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0()) ))
+            (( jm_add_1__hO__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
             if (( (jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) && (jexc == 0)) )); then
-                (( jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), TechRTSFormInput__uget_noMoneyGameNotificationEvent(this)) ))
+                (( jm_fireEvent_1__hO__xAllBinaryEventObject(GameNotificationEventHandler__s_getInstance_0(), TechRTSFormInput__uget_noMoneyGameNotificationEvent(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi

@@ -57,22 +57,22 @@ AccelerometerSensorUpdateProcessor__m_process_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) && (jexc == 0)) )); then
-        (( jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()) ))
+    if (( (jt(jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) && (jexc == 0)) )); then
+        (( jm_setCompleteMotionGestureInputEventListener_1__hO__xCompleteMotionGestureInputEventListenerInterface(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))) && (jexc == 0)) )); then
-        (( jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()) ))
+    elif (( (jt(jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))) && (jexc == 0)) )); then
+        (( jm_setCompleteMotionGestureInputEventListener_1__hO__xCompleteMotionGestureInputEventListenerInterface(AccelerometerSensorFactory__s_getInstance_0(), SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(l_sensorFeatureFactory))) && (jexc == 0)) )); then
-        (( jm_setCompleteMotionGestureInputEventListener_1__hU(AccelerometerSensorFactory__s_getInstance_0(), NoCompleteMotionGestureInputEventListener__s_getInstance_0()) ))
+    elif (( (jt(jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(l_sensorFeatureFactory))) && (jexc == 0)) )); then
+        (( jm_setCompleteMotionGestureInputEventListener_1__hO__xCompleteMotionGestureInputEventListenerInterface(AccelerometerSensorFactory__s_getInstance_0(), NoCompleteMotionGestureInputEventListener__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

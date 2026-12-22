@@ -49,7 +49,7 @@ AndroidGameStatistics__initFields() {
 functions -M AndroidGameStatistics__initFields 1 1
 AndroidGameStatistics__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringUtil=0 l_index=0 jfirst_N66951=0
+    local -i l_stringUtil=0 l_index=0 jfirst_N66961=0
     (( BaseGameStatistics__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -60,12 +60,12 @@ AndroidGameStatistics__init_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N66951 = 1 ))
+    (( jfirst_N66961 = 1 ))
     while true; do
-        if (( (!jfirst_N66951) )); then
+        if (( (!jfirst_N66961) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66951 = 0 ))
+        (( jfirst_N66961 = 0 ))
         if (( (!jt(jb((l_index < jr_alen(AndroidGameStatistics__uget_ANDROID_STRING_ARRAY(this)))))) )); then
             break
         fi
@@ -124,18 +124,18 @@ AndroidGameStatistics__m_nextOnDraw_0() {
 functions -M AndroidGameStatistics__m_nextOnDraw_0 1 1
 AndroidGameStatistics__m_toStringArray_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringArray=0 l_index=0 jfirst_N67467=0 l_totalTime=0
+    local -i l_stringArray=0 l_index=0 jfirst_N67554=0 l_totalTime=0
     (( l_stringArray = BaseGameStatistics__m_toStringArray_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67467 = 1 ))
+    (( jfirst_N67554 = 1 ))
     while true; do
-        if (( (!jfirst_N67467) )); then
+        if (( (!jfirst_N67554) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67467 = 0 ))
+        (( jfirst_N67554 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_stringArray))))) || (jexc != 0)) )); then
             break
         fi
@@ -147,7 +147,7 @@ AndroidGameStatistics__m_toStringArray_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_totalTime = jm_getElapsed_1__hL(jm_getTimeDelayHelper_0(this), jgetf_startTime(AndroidGameStatistics__uget_gameTickTimeDelayHelper(this))) ))
+    (( l_totalTime = jm_getElapsed_1__hL__xlong(jm_getTimeDelayHelper_0(this), jgetf_startTime(AndroidGameStatistics__uget_gameTickTimeDelayHelper(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -175,7 +175,7 @@ functions -M AndroidGameStatistics__m_toStringArray_0 1 1
 AndroidGameStatistics__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_totalTime=0 l_stringBuffer=0 l_drawsOverTime=0
-    (( l_totalTime = jm_getElapsed_1__hL(jm_getTimeDelayHelper_0(this), jgetf_startTime(AndroidGameStatistics__uget_gameTickTimeDelayHelper(this))) ))
+    (( l_totalTime = jm_getElapsed_1__hL__xlong(jm_getTimeDelayHelper_0(this), jgetf_startTime(AndroidGameStatistics__uget_gameTickTimeDelayHelper(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -185,20 +185,20 @@ AndroidGameStatistics__m_toString_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, BaseGameStatistics__m_toStringAt_1__hL(this, l_totalTime)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, BaseGameStatistics__m_toStringAt_1__hL__xlong(this, l_totalTime)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((AndroidGameStatistics__uget_totalOnDraws(this) > 0))) )); then
-            (( jm_append_1__hS(l_stringBuffer, AndroidGameStatistics__uget_TOTAL_ONDRAWS(this)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, AndroidGameStatistics__uget_TOTAL_ONDRAWS(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_strOfLong(AndroidGameStatistics__uget_totalOnDraws(this))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_strOfLong(AndroidGameStatistics__uget_totalOnDraws(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, AndroidGameStatistics__uget_ONDRAWS_RATE(this)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, AndroidGameStatistics__uget_ONDRAWS_RATE(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -206,7 +206,7 @@ AndroidGameStatistics__m_toString_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_drawsOverTime) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_drawsOverTime) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

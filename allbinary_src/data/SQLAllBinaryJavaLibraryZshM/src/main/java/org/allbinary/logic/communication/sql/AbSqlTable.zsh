@@ -91,33 +91,33 @@ AbSqlTable__m_getTableName_0() {
 functions -M AbSqlTable__m_getTableName_0 1 1
 AbSqlTable__m_createTable_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_data=${2/#$jMIN/$jMINX}
-    local -i l_data=0 jret_N71132=0 l_e=0
+    local -i l_data=0 jret_N71204=0 l_e=0
     (( l_data = p_data ))
     while true; do
-        (( jm_executeSQLStatement_1__hS(this, l_data) ))
+        (( jm_executeSQLStatement_1__hS__xString(this, l_data) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(AbSqlTable__uget_logUtil(this), jr_concat(jr_concat(jr_concat(AbSqlTable__uget_TABLE_CREATION_SUCCESS(this), AbSqlTable__uget_tableName(this)), jr_str(jr_lit(jls_206d87189bbf8614))), l_data), this, AbSqlTable__uget_METHOD_CREATED_TABLE(this)) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(AbSqlTable__uget_logUtil(this), jr_concat(jr_concat(jr_concat(AbSqlTable__uget_TABLE_CREATION_SUCCESS(this), AbSqlTable__uget_tableName(this)), jr_str(jr_lit(jls_206d87189bbf8614))), l_data), this, AbSqlTable__uget_METHOD_CREATED_TABLE(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71132 = jr_concat(AbSqlTable__uget_tableName(this), jgetf_CREATE_RETURN(AbSqlTable__uget_sqlStrings(this))) ))
+        (( jret_N71204 = jr_concat(AbSqlTable__uget_tableName(this), jgetf_CREATE_RETURN(AbSqlTable__uget_sqlStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71132 )); return
+        (( jret_N71204 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlTable__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_c86f8eee20025c11)), AbSqlTable__uget_tableName(this)), jr_str(jr_lit(jls_206d87189bbf8614))), l_data), this, AbSqlTable__uget_METHOD_CREATED_TABLE(this), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(AbSqlTable__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_c86f8eee20025c11)), AbSqlTable__uget_tableName(this)), jr_str(jr_lit(jls_206d87189bbf8614))), l_data), this, AbSqlTable__uget_METHOD_CREATED_TABLE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -140,12 +140,12 @@ AbSqlTable__m_dropTable_0() {
         (( 0 )); return
     fi
     while true; do
-        (( jm_executeSQLStatement_1__hS(this, l_sqlStatement) ))
+        (( jm_executeSQLStatement_1__hS__xString(this, l_sqlStatement) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(AbSqlTable__uget_logUtil(this), jr_concat(AbSqlTable__uget_SUCCESS_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlTable__uget_METHOD_DROP_TABLE(this)) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(AbSqlTable__uget_logUtil(this), jr_concat(AbSqlTable__uget_SUCCESS_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlTable__uget_METHOD_DROP_TABLE(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -158,8 +158,8 @@ AbSqlTable__m_dropTable_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(AbSqlTable__uget_logUtil(this), jr_concat(AbSqlTable__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlTable__uget_METHOD_DROP_TABLE(this), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(AbSqlTable__uget_logUtil(this), jr_concat(AbSqlTable__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlTable__uget_METHOD_DROP_TABLE(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

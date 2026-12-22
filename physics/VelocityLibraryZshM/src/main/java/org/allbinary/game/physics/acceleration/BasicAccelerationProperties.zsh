@@ -41,11 +41,11 @@ BasicAccelerationProperties__init_2() {
         (( 0 )); return
     fi
     (( BasicAccelerationProperties__initFields(this) ))
-    (( jm_setForward_1__hI(this, l_forward) ))
+    (( jm_setForward_1__hI__xint(this, l_forward) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setReverse_1__hI(this, l_reverse) ))
+    (( jm_setReverse_1__hI__xint(this, l_reverse) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

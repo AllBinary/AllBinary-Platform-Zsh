@@ -36,7 +36,7 @@ HorizontalScreenPatrolAI__clinit() {
     fi
     (( HorizontalScreenPatrolAI__sinit = 1 ))
     (( BasicAI__clinit() ))
-    (( HorizontalScreenPatrolAI__sv_SOUND = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 433) ))
+    (( HorizontalScreenPatrolAI__sv_SOUND = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 433) ))
     (( 0 )); return
 }
 functions -M HorizontalScreenPatrolAI__clinit 0 0
@@ -84,7 +84,7 @@ HorizontalScreenPatrolAI__init_3() {
         (( 0 )); return
     fi
     (( HorizontalScreenPatrolAI__initFields(this) ))
-    (( HorizontalScreenPatrolAI__uset_sound(this, jm_get_1__hO(l_hashtable, HorizontalScreenPatrolAI__sget_SOUND())) ))
+    (( HorizontalScreenPatrolAI__uset_sound(this, jm_get_1__hO__xAny(l_hashtable, HorizontalScreenPatrolAI__sget_SOUND())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -113,7 +113,7 @@ HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allBinaryLayerManager=0 l_layerInterface=0 l_currentOwnerLayerX=0 l_y=0 l_gameLayerManager=0 l_FIRE=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
-    (( BasicAI__m_processKeyAI_1__hI(this, HorizontalScreenPatrolAI__uget_keyDirection(this)) ))
+    (( BasicAI__m_processKeyAI_1__hI__xint(this, HorizontalScreenPatrolAI__uget_keyDirection(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,20 +127,20 @@ HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
             (( 0 )); return
         fi
         if (( (jt(jb((l_currentOwnerLayerX < ji((0 - jm_getWidth_0(l_layerInterface)))))) && (jexc == 0)) )); then
-            (( l_y = jm_getAbsoluteNextIntAllowZero_1__hI(MyRandomFactory__s_getInstance_0(), 50) ))
+            (( l_y = jm_getAbsoluteNextIntAllowZero_1__hI__xint(MyRandomFactory__s_getInstance_0(), 50) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_setPosition_3__hIII(l_layerInterface, ji((ji((jm_getLastWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this)) + jm_getWidth_0(l_layerInterface))) + 50)), l_y, jm_getZP_0(l_layerInterface)) ))
+            (( jm_setPosition_3__hIII__xint_int_int(l_layerInterface, ji((ji((jm_getLastWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this)) + jm_getWidth_0(l_layerInterface))) + 50)), l_y, jm_getZP_0(l_layerInterface)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
             (( HorizontalScreenPatrolAI__uset_firedIndex(this, 0) ))
-            (( HorizontalScreenPatrolAI__uset_firingX(this, ji((jm_getLastHalfWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this)) + jm_getNextInt_1__hI(MyRandomFactory__s_getInstance_0(), jm_getLastHalfWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this)))))) ))
+            (( HorizontalScreenPatrolAI__uset_firingX(this, ji((jm_getLastHalfWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this)) + jm_getNextInt_1__hI__xint(MyRandomFactory__s_getInstance_0(), jm_getLastHalfWidth_0(HorizontalScreenPatrolAI__uget_displayInfoSingleton(this)))))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_add_1__hO(HorizontalScreenPatrolAI__uget_secondaryPlayerQueue(this), HorizontalScreenPatrolAI__uget_sound(this)) ))
+            (( jm_add_1__hO__xSound(HorizontalScreenPatrolAI__uget_secondaryPlayerQueue(this), HorizontalScreenPatrolAI__uget_sound(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -148,7 +148,7 @@ HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager() {
             (( 0 )); return
         fi
         if (( (jt(jb((jt(jb((l_currentOwnerLayerX < HorizontalScreenPatrolAI__uget_firingX(this)))) && jt(jb((l_currentOwnerLayerX > ji((0 - jm_getWidth_0(l_layerInterface))))))))) && (jexc == 0)) )); then
-            (( BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1()) ))
+            (( BasicAI__m_processKeyAI_1__hI__xint(this, Canvas__sget_KEY_NUM1()) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

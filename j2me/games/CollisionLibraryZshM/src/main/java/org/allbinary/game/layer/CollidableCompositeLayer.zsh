@@ -76,7 +76,7 @@ CollidableCompositeLayer__init_4() {
     fi
     (( CollidableCompositeLayer__initFields(this) ))
     if (( (jt(jb((l_collidableBaseBehaviorFactory != CollidableNeverCollideBehaviorFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory)) ))
+        (( jm_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -100,7 +100,7 @@ CollidableCompositeLayer__new_4() {
 functions -M CollidableCompositeLayer__new_4 4 4
 CollidableCompositeLayer__m_getArtificialIntelligenceInterface_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_NOT_IMPLEMENTED(CollidableCompositeLayer__uget_commonStrings(this)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_NOT_IMPLEMENTED(CollidableCompositeLayer__uget_commonStrings(this)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -140,11 +140,11 @@ CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getCollidableInferface_0(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jm_getCollidableInferface_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

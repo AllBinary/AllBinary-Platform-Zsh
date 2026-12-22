@@ -57,12 +57,12 @@ OpenGLOptions__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_OPTIONS(l_openGLFeatureFactory))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_OPENGL_OPTIONS(l_openGLFeatureFactory))) && (jexc == 0)) )); then
         (( l_openGLMultipleList = BasicArrayListD__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hU(l_openGLMultipleList, jgetf_OPENGL(l_openGLFeatureFactory)) ))
+        (( jm_add_1__hO__xAny(l_openGLMultipleList, jgetf_OPENGL(l_openGLFeatureFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -74,11 +74,11 @@ OpenGLOptions__m_init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)) ))
+        (( jm_add_1__hO__xAny(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hU(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory)) ))
+        (( jm_add_1__hO__xAny(l_openGLVersionSelectorMultipleList, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -90,11 +90,11 @@ OpenGLOptions__m_init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)) ))
+        (( jm_add_1__hO__xAny(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hU(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory)) ))
+        (( jm_add_1__hO__xAny(l_openGLImageColorMultipleList, jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

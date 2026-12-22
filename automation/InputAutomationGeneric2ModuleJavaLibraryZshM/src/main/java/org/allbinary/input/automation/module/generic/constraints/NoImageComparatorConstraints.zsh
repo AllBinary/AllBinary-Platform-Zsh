@@ -37,7 +37,7 @@ NoImageComparatorConstraints__init_0() {
         (( 0 )); return
     fi
     (( NoImageComparatorConstraints__initFields(this) ))
-    (( jm_setMaxNonMatchingPixelDeltas_1__hI(this, Integer__sget_MAX_VALUE()) ))
+    (( jm_setMaxNonMatchingPixelDeltas_1__hI__xint(this, Integer__sget_MAX_VALUE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

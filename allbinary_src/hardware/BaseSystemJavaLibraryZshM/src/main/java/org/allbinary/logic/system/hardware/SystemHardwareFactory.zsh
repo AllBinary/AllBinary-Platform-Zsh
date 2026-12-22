@@ -97,7 +97,7 @@ SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(SystemHardwareFactory__uget_logUtil(this), jr_str(jr_lit(jls_fb46311bf1eba9f7)), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(SystemHardwareFactory__uget_logUtil(this), jr_str(jr_lit(jls_fb46311bf1eba9f7)), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -106,7 +106,7 @@ SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(SystemHardwareFactory__uget_logUtil(this), jgetf_EXCEPTION(SystemHardwareFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(SystemHardwareFactory__uget_logUtil(this), jgetf_EXCEPTION(SystemHardwareFactory__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -129,19 +129,19 @@ SystemHardwareFactory__s_static_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_osBuffer, jr_str(jr_lit(jls_cbf2e5d32408be18))) ))
+    (( jm_append_1__hS__xString(l_osBuffer, jr_str(jr_lit(jls_cbf2e5d32408be18))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jb((jgetf_hardwareInterface(l_systemHardwareFactory) != 0))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_osBuffer, jm_toString_0(jgetf_hardwareInterface(l_systemHardwareFactory))) ))
+        (( jm_append_1__hS__xString(l_osBuffer, jm_toString_0(jgetf_hardwareInterface(l_systemHardwareFactory))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_append_1__hS(l_osBuffer, jgetf_NULL_STRING(StringUtil__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_osBuffer, jgetf_NULL_STRING(StringUtil__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

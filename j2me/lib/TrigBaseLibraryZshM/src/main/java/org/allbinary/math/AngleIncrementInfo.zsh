@@ -67,19 +67,19 @@ AngleIncrementInfo__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AngleIncrementInfo__uset_DOWN_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_DOWN(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this)))) ))
+    (( AngleIncrementInfo__uset_DOWN_FRAME(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_DOWN(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AngleIncrementInfo__uset_UP_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getValue_0(jgetf_UP(l_angleFactory)))) ))
+    (( AngleIncrementInfo__uset_UP_FRAME(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, jm_getValue_0(jgetf_UP(l_angleFactory)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AngleIncrementInfo__uset_LEFT_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_LEFT(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this)))) ))
+    (( AngleIncrementInfo__uset_LEFT_FRAME(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_LEFT(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AngleIncrementInfo__uset_RIGHT_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_RIGHT(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this)))) ))
+    (( AngleIncrementInfo__uset_RIGHT_FRAME(this, jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_RIGHT(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,7 +102,7 @@ AngleIncrementInfo__m_getFrameAngle_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
     (( l_frame = p_frame ))
-    (( jm_getFrameAngle_2__hII(AngleIncrementInfo__uget_frameUtil(this), l_frame, AngleIncrementInfo__uget_angleIncrement(this)) )); return
+    (( jm_getFrameAngle_2__hII__xint_int(AngleIncrementInfo__uget_frameUtil(this), l_frame, AngleIncrementInfo__uget_angleIncrement(this)) )); return
     (( 0 )); return
 }
 functions -M AngleIncrementInfo__m_getFrameAngle_1__pI 2 2
@@ -114,7 +114,7 @@ AngleIncrementInfo__m_getAngleIncrement_0() {
 functions -M AngleIncrementInfo__m_getAngleIncrement_0 1 1
 AngleIncrementInfo__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_appendshort_1__hI(jm_append_1__hS(StringMaker__new_0(), AngleIncrementInfo__sget_INCREMENT()), AngleIncrementInfo__uget_angleIncrement(this))) )); return
+    (( jm_toString_0(jm_appendshort_1__hI__xshort(jm_append_1__hS__xString(StringMaker__new_0(), AngleIncrementInfo__sget_INCREMENT()), AngleIncrementInfo__uget_angleIncrement(this))) )); return
     (( 0 )); return
 }
 functions -M AngleIncrementInfo__m_toString_0 1 1
@@ -122,7 +122,7 @@ AngleIncrementInfo__m_getClosestGeneralDirection_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0 l_closestDirection=0
     (( l_angle = p_angle ))
-    (( l_closestDirection = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 360) ))
+    (( l_closestDirection = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 360) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

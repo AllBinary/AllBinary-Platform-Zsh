@@ -91,7 +91,7 @@ functions -M TouchButtonFactory__new_0 0 0
 TouchButtonFactory__m_defaultList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this)) ))
-    (( jm_toggle_2__hZO__xboolean_0(this, 0, TouchButtonFactory__uget_LIST(this)) ))
+    (( jm_toggle_2__hZO__xboolean_BasicArrayList(this, 0, TouchButtonFactory__uget_LIST(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

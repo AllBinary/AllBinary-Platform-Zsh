@@ -82,7 +82,7 @@ LogConfigTypeFactory__init_0() {
         (( 0 )); return
     fi
     (( LogConfigTypeFactory__initFields(this) ))
-    (( jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_INIT_SERVER(this)) ))
+    (( jm_add_1__hO__xAny(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_INIT_SERVER(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

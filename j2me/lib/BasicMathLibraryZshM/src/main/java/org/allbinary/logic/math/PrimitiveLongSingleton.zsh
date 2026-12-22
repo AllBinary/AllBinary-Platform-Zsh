@@ -93,16 +93,16 @@ PrimitiveLongSingleton__s_getInstance_0() {
 functions -M PrimitiveLongSingleton__s_getInstance_0 0 0
 PrimitiveLongSingleton__m_getNumberFromChar_1__pC() {
     local -i this=${1/#$jMIN/$jMINX} p_numberAsChar=${2/#$jMIN/$jMINX}
-    local -i l_numberAsChar=0 l_size=0 l_index=0 jfirst_N66717=0
+    local -i l_numberAsChar=0 l_size=0 l_index=0 jfirst_N66835=0
     (( l_numberAsChar = p_numberAsChar ))
     (( l_size = jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this)) ))
     (( l_index = 0 ))
-    (( jfirst_N66717 = 1 ))
+    (( jfirst_N66835 = 1 ))
     while true; do
-        if (( (!jfirst_N66717) )); then
+        if (( (!jfirst_N66835) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66717 = 0 ))
+        (( jfirst_N66835 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -115,7 +115,7 @@ PrimitiveLongSingleton__m_getNumberFromChar_1__pC() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jthrow(Exception__new_1(jm_toString_0(jm_appendchar_1__hC(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_acb8d7af47a0b66d))), l_numberAsChar)))) ))
+    (( jthrow(Exception__new_1(jm_toString_0(jm_appendchar_1__hC__xchar(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_acb8d7af47a0b66d))), l_numberAsChar)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

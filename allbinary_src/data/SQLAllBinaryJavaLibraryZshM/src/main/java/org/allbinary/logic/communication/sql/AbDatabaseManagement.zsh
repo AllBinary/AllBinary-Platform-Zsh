@@ -153,23 +153,23 @@ AbDatabaseManagement__new_b_1() {
 functions -M AbDatabaseManagement__new_b_1 1 1
 AbDatabaseManagement__m_getHostName_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_addr=0 jret_N71384=0 l_e=0
+    local -i l_addr=0 jret_N71437=0 l_e=0
     while true; do
         (( l_addr = InetAddress__s_getLocalHost_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71384 = jm_getHostName_0(l_addr) ))
+        (( jret_N71437 = jm_getHostName_0(l_addr) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71384 )); return
+        (( jret_N71437 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AbDatabaseManagement__uget_logUtil(this), AbDatabaseManagement__uget_FAILED(this), this, AbDatabaseManagement__uget_GET_HOST_NAME(this), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AbDatabaseManagement__uget_logUtil(this), AbDatabaseManagement__uget_FAILED(this), this, AbDatabaseManagement__uget_GET_HOST_NAME(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -192,39 +192,39 @@ AbDatabaseManagement__m_addDbUser_4__pSSSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_GRANT_ALL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, AbDatabaseManagement__uget_GRANT_ALL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_db) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_db) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_DOT_STAR(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, AbDatabaseManagement__uget_DOT_STAR(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_TO(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, AbDatabaseManagement__uget_TO(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_userName) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_userName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_hostName) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_hostName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_IDENTIFIED_BY(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, AbDatabaseManagement__uget_IDENTIFIED_BY(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_password) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_password) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_WITH_GRANT_OPTION(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, AbDatabaseManagement__uget_WITH_GRANT_OPTION(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -232,15 +232,15 @@ AbDatabaseManagement__m_addDbUser_4__pSSSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), l_sqlStatement) ))
+    (( jm_append_1__hS__xString(AbDatabaseManagement__uget_sqlCommandLog(this), l_sqlStatement) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), jgetf_NEW_LINE(AbDatabaseManagement__uget_commonSeps(this))) ))
+    (( jm_append_1__hS__xString(AbDatabaseManagement__uget_sqlCommandLog(this), jgetf_NEW_LINE(AbDatabaseManagement__uget_commonSeps(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AbSqlBean__m_executeSQLStatement_1__hS(this, l_sqlStatement) ))
+    (( AbSqlBean__m_executeSQLStatement_1__hS__xString(this, l_sqlStatement) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -255,7 +255,7 @@ AbDatabaseManagement__m_addDbUser_3__pSSS() {
     (( l_userName = p_userName ))
     (( l_password = p_password ))
     while true; do
-        (( jm_addDbUser_4__hSSSS(this, AbDatabaseManagement__uget_AT_LOCALHOST(this), l_db, l_userName, l_password) ))
+        (( jm_addDbUser_4__hSSSS__xString_String_String_String(this, AbDatabaseManagement__uget_AT_LOCALHOST(this), l_db, l_userName, l_password) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -264,7 +264,7 @@ AbDatabaseManagement__m_addDbUser_3__pSSS() {
             break
         fi
         if (( jt(jb((l_hostName != 0))) )); then
-            (( jm_addDbUser_4__hSSSS(this, l_hostName, l_db, l_userName, l_password) ))
+            (( jm_addDbUser_4__hSSSS__xString_String_String_String(this, l_hostName, l_db, l_userName, l_password) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -275,7 +275,7 @@ AbDatabaseManagement__m_addDbUser_3__pSSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AbDatabaseManagement__uget_logUtil(this), jr_concat(AbDatabaseManagement__uget_UNABLE_TO_CREATE_USER(this), l_userName), this, AbDatabaseManagement__uget_METHOD_ADD_USER(this), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AbDatabaseManagement__uget_logUtil(this), jr_concat(AbDatabaseManagement__uget_UNABLE_TO_CREATE_USER(this), l_userName), this, AbDatabaseManagement__uget_METHOD_ADD_USER(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -296,29 +296,29 @@ AbDatabaseManagement__m_addDb_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), l_sqlStatement) ))
+        (( jm_append_1__hS__xString(AbDatabaseManagement__uget_sqlCommandLog(this), l_sqlStatement) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), jgetf_NEW_LINE(AbDatabaseManagement__uget_commonSeps(this))) ))
+        (( jm_append_1__hS__xString(AbDatabaseManagement__uget_sqlCommandLog(this), jgetf_NEW_LINE(AbDatabaseManagement__uget_commonSeps(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( AbSqlBean__m_executeSQLStatement_1__hS(this, l_sqlStatement) ))
+        (( AbSqlBean__m_executeSQLStatement_1__hS__xString(this, l_sqlStatement) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( 1 )); return
+        (( Boolean__sget_TRUE() )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AbDatabaseManagement__uget_logUtil(this), jr_concat(AbDatabaseManagement__uget_UNABLE_TO_CREATE_DATABASE(this), l_db), this, AbDatabaseManagement__uget_METHOD_ADD_DB(this), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AbDatabaseManagement__uget_logUtil(this), jr_concat(AbDatabaseManagement__uget_UNABLE_TO_CREATE_DATABASE(this), l_db), this, AbDatabaseManagement__uget_METHOD_ADD_DB(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

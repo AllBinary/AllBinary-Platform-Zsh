@@ -66,7 +66,7 @@ TestingInputSingleton__init_0() {
         (( 0 )); return
     fi
     (( TestingInputSingleton__initFields(this) ))
-    (( GameInputProcessorUtil__s_init_1__hA(TestingInputSingleton__uget_inputProcessorArray(this)) ))
+    (( GameInputProcessorUtil__s_init_1__hA__xGameInputProcessorA(TestingInputSingleton__uget_inputProcessorArray(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -119,7 +119,7 @@ TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterf
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameInputProcessorUtil__s_init_1__hA(TestingInputSingleton__uget_inputProcessorArray(this)) ))
+    (( GameInputProcessorUtil__s_init_1__hA__xGameInputProcessorA(TestingInputSingleton__uget_inputProcessorArray(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -128,7 +128,7 @@ TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterf
 functions -M TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface 2 2
 TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX} p_list=${3/#$jMIN/$jMINX}
-    local -i l_allbinaryLayerManager=0 l_list=0 l_key=0 l_gameKeyEvent=0 l_size=0 l_index=0 jfirst_N79241=0
+    local -i l_allbinaryLayerManager=0 l_list=0 l_key=0 l_gameKeyEvent=0 l_size=0 l_index=0 jfirst_N79403=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_list = p_list ))
     (( l_key = 0 ))
@@ -138,12 +138,12 @@ TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicAr
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N79241 = 1 ))
+    (( jfirst_N79403 = 1 ))
     while true; do
-        if (( (!jfirst_N79241) )); then
+        if (( (!jfirst_N79403) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79241 = 0 ))
+        (( jfirst_N79403 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -155,7 +155,7 @@ TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicAr
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_processEvent_2__hOU__xAllBinaryLayerManager_0(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE()) ))
+        (( jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -170,7 +170,7 @@ TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_allbinaryLayerManager=${2/#$jMIN/$jMINX}
     local -i l_allbinaryLayerManager=0
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
-    (( jm_processInputList_2__hOU__xAllBinaryLayerManager_0(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this)) ))
+    (( jm_processInputList_2__hOO__xAllBinaryLayerManager_BasicArrayList(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

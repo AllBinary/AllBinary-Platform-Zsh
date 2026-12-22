@@ -52,7 +52,7 @@ FtpConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setServer_1__hS(jm_getFtpConfigurationInterface_0(this), l_server) ))
+    (( jm_setServer_1__hS__xString(jm_getFtpConfigurationInterface_0(this), l_server) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -60,7 +60,7 @@ FtpConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setUserName_1__hS(jm_getFtpConfigurationInterface_0(this), l_userName) ))
+    (( jm_setUserName_1__hS__xString(jm_getFtpConfigurationInterface_0(this), l_userName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -68,7 +68,7 @@ FtpConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPassword_1__hS(jm_getFtpConfigurationInterface_0(this), l_password) ))
+    (( jm_setPassword_1__hS__xString(jm_getFtpConfigurationInterface_0(this), l_password) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,7 +76,7 @@ FtpConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPath_1__hS(jm_getFtpConfigurationInterface_0(this), l_path) ))
+    (( jm_setPath_1__hS__xString(jm_getFtpConfigurationInterface_0(this), l_path) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

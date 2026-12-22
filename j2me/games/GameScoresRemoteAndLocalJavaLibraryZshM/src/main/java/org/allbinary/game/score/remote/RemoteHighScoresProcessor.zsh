@@ -70,7 +70,7 @@ RemoteHighScoresProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInforma
     (( l_remoteHighScores = p_remoteHighScores ))
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_gameInfo = p_gameInfo ))
-    (( jm_putF_3__hSOS__xString_0_String(RemoteHighScoresProcessor__uget_logUtil(this), jr_str(jr_lit(jls_830ce39b01dc554c)), this, jgetf_PROCESS(RemoteHighScoresProcessor__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RemoteHighScoresProcessor__uget_logUtil(this), jr_str(jr_lit(jls_830ce39b01dc554c)), this, jgetf_PROCESS(RemoteHighScoresProcessor__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -82,7 +82,7 @@ RemoteHighScoresProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInforma
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putAll_2__hUO__x0_ABHashtable(HashtableUtil__s_getInstance_0(), jm_toHashtable_0(l_gameInfo), l_hashtable) ))
+    (( jm_putAll_2__hOO__xABHashtable_ABHashtable(HashtableUtil__s_getInstance_0(), jm_toHashtable_0(l_gameInfo), l_hashtable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -98,7 +98,7 @@ RemoteHighScoresProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInforma
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hSS(l_hashtable, jgetf_ORIENTATION(l_displayInfoSingleton), jm_toStringb_1__hZ(BooleanFactory__s_getInstance_0(), jm_isPortrait_0(l_displayInfoSingleton))) ))
+    (( jm_put_2__hSS(l_hashtable, jgetf_ORIENTATION(l_displayInfoSingleton), jm_toStringb_1__hZ__xboolean(BooleanFactory__s_getInstance_0(), jm_isPortrait_0(l_displayInfoSingleton))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -107,7 +107,7 @@ RemoteHighScoresProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInforma
         (( 0 )); return
     fi
     if (( jt(XmlRpcAbeClient__sget_isOnline()) )); then
-        (( l_resultHashtable = jm_get_2__hOO__xABHashtable_0(XmlRpcRemoteHighScoresClient__new_3(l_abeClientInformation, jr_str(jr_lit(jls_f8b0040c0594cb95)), jr_str(jr_lit(jls_4e829c1ddf92c565))), l_hashtable, RemoteHighScoresProcessor__uget_noCrypt(this)) ))
+        (( l_resultHashtable = jm_get_2__hOO__xAny_CryptInterface(XmlRpcRemoteHighScoresClient__new_3(l_abeClientInformation, jr_str(jr_lit(jls_f8b0040c0594cb95)), jr_str(jr_lit(jls_4e829c1ddf92c565))), l_hashtable, RemoteHighScoresProcessor__uget_noCrypt(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

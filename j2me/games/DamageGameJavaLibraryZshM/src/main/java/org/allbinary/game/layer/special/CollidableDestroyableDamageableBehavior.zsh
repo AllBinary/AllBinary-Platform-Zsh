@@ -80,7 +80,7 @@ CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeL
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
     (( l_ownerCollidableDestroyableDamageableLayer = l_ownerLayer ))
     (( l_collidableDestroyableDamageableLayer = l_collidableInterfaceCompositeInterface ))
-    (( jm_damage_2__hII(l_ownerCollidableDestroyableDamageableLayer, jm_getDamage_1__hI(l_collidableDestroyableDamageableLayer, 0), 0) ))
+    (( jm_damage_2__hII__xint_int(l_ownerCollidableDestroyableDamageableLayer, jm_getDamage_1__hI__xint(l_collidableDestroyableDamageableLayer, 0), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -92,7 +92,7 @@ CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollida
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_156c905bd3ffc8ce)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jr_str(jr_lit(jls_156c905bd3ffc8ce)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -105,7 +105,7 @@ CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableC
     local -i l_ownerLayer=0 l_collidableInterfaceCompositeInterface=0
     (( l_ownerLayer = p_ownerLayer ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_156c905bd3ffc8ce)), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jr_str(jr_lit(jls_156c905bd3ffc8ce)), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

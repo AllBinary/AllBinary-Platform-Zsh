@@ -72,7 +72,7 @@ LogConfig__init_1() {
         (( 0 )); return
     fi
     (( LogConfig__initFields(this) ))
-    (( l_enabledValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_ENABLE(EntryData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
+    (( l_enabledValueNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_ENABLE(EntryData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,7 +80,7 @@ LogConfig__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( LogConfig__uset_isEnabled(this, jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), l_isEnabledString)) ))
+    (( LogConfig__uset_isEnabled(this, jm_getFromString_1__hS__xString(BooleanUtil__s_getInstance_0(), l_isEnabledString)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ LogConfig__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_nameValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(l_logConfigData), jm_getChildNodes_0(l_node)) ))
+    (( l_nameValueNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_NAME(l_logConfigData), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -96,7 +96,7 @@ LogConfig__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_descriptionValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_DESCRIPTION(l_logConfigData), jm_getChildNodes_0(l_node)) ))
+    (( l_descriptionValueNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_DESCRIPTION(l_logConfigData), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -104,7 +104,7 @@ LogConfig__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_fileValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_FILE(l_logConfigData), jm_getChildNodes_0(l_node)) ))
+    (( l_fileValueNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_FILE(l_logConfigData), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

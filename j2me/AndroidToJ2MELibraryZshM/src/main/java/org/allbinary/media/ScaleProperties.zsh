@@ -67,7 +67,7 @@ ScaleProperties__new_0() {
 functions -M ScaleProperties__new_0 0 0
 ScaleProperties__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), ScaleProperties__uget_shouldScale(this)), jr_str(jr_lit(jls_cab4ef3f0a27fc7b))), ScaleProperties__uget_scaleX(this)), jr_str(jr_lit(jls_ceee2257abb89765))), ScaleProperties__uget_scaleY(this)), jr_str(jr_lit(jls_118f849b5c3bfe98))), ScaleProperties__uget_scaleWidth(this)), jr_str(jr_lit(jls_811486a1d5d4826a))), ScaleProperties__uget_scaleHeight(this))) )); return
+    (( jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendfloat_1__hD__xfloat(jm_append_1__hS__xString(jm_appendfloat_1__hD__xfloat(jm_append_1__hS__xString(jm_appendboolean_1__hZ__xboolean(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), ScaleProperties__uget_shouldScale(this)), jr_str(jr_lit(jls_cab4ef3f0a27fc7b))), ScaleProperties__uget_scaleX(this)), jr_str(jr_lit(jls_ceee2257abb89765))), ScaleProperties__uget_scaleY(this)), jr_str(jr_lit(jls_118f849b5c3bfe98))), ScaleProperties__uget_scaleWidth(this)), jr_str(jr_lit(jls_811486a1d5d4826a))), ScaleProperties__uget_scaleHeight(this))) )); return
     (( 0 )); return
 }
 functions -M ScaleProperties__m_toString_0 1 1

@@ -78,13 +78,13 @@ InventoryEntityFactory__new_0() {
 functions -M InventoryEntityFactory__new_0 0 0
 InventoryEntityFactory__m_getInventoryEntityInstance_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N71735=0 l_e=0 l_commonStrings=0
+    local -i jret_N71742=0 l_e=0 l_commonStrings=0
     while true; do
-        (( jret_N71735 = InventoryEntity__new_0() ))
+        (( jret_N71742 = InventoryEntity__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71735 )); return
+        (( jret_N71742 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -94,8 +94,8 @@ InventoryEntityFactory__m_getInventoryEntityInstance_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(InventoryEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_6c02ee66139c0945)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(InventoryEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_6c02ee66139c0945)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

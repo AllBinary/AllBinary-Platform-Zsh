@@ -512,7 +512,7 @@ AndroidKeyFactory__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(AndroidKeyFactory__uget_logUtil(this), jr_str(jr_lit(jls_e2cbb97c818ce4b3)), this, jgetf_INIT(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(AndroidKeyFactory__uget_logUtil(this), jr_str(jr_lit(jls_e2cbb97c818ce4b3)), this, jgetf_INIT(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

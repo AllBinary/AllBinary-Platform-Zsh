@@ -72,7 +72,7 @@ LogConfig__init_1() {
         (( 0 )); return
     fi
     (( LogConfig__initFields(this) ))
-    (( l_enabledValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_ENABLE(EntryData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
+    (( l_enabledValueNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_ENABLE(EntryData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,7 +80,7 @@ LogConfig__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( LogConfig__uset_isEnabled(this, jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), l_isEnabledString)) ))
+    (( LogConfig__uset_isEnabled(this, jm_getFromString_1__hS__xString(BooleanUtil__s_getInstance_0(), l_isEnabledString)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,7 +88,7 @@ LogConfig__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_nameValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_NAME(l_logConfigData), jm_getChildNodes_0(l_node)) ))
+    (( l_nameValueNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_NAME(l_logConfigData), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -96,7 +96,7 @@ LogConfig__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_descriptionValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_DESCRIPTION(l_logConfigData), jm_getChildNodes_0(l_node)) ))
+    (( l_descriptionValueNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_DESCRIPTION(l_logConfigData), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -104,7 +104,7 @@ LogConfig__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_fileValueNode = DomSearchHelper__s_getNode_2__hSU__xString_0(jgetf_FILE(l_logConfigData), jm_getChildNodes_0(l_node)) ))
+    (( l_fileValueNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_FILE(l_logConfigData), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -202,23 +202,23 @@ LogConfig__m_getDoc_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getFileName_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getFileName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_file = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer)) ))
+    (( l_file = AbFile__s_createAbFile_1__hS__xString(jm_toString_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_document = DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(l_file)) ))
+    (( l_document = DomDocumentHelper__s_create_1__hO__xInputStream(AbFileLocalInputStream__new_1(l_file)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -228,7 +228,7 @@ LogConfig__m_getDoc_0() {
 functions -M LogConfig__m_getDoc_0 1 1
 LogConfig__m_getTypeVector_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logKeyVector=0 l_document=0 l_logConfigTypesNodeList=0 l_logConfigTypesNode=0 l_logConfigTypeNodeVector=0 l_size=0 l_i=0 jfirst_N74381=0 l_node=0 l_logType=0
+    local -i l_logKeyVector=0 l_document=0 l_logConfigTypesNodeList=0 l_logConfigTypesNode=0 l_logConfigTypeNodeVector=0 l_size=0 l_i=0 jfirst_N74693=0 l_node=0 l_logType=0
     (( l_logKeyVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -245,7 +245,7 @@ LogConfig__m_getTypeVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_logConfigTypeNodeVector = DomSearchHelper__s_getAllNodes_2__hSU__xString_0(jgetf_NAME(LogConfigTypeData__s_getInstance_0()), jm_getChildNodes_0(l_logConfigTypesNode)) ))
+    (( l_logConfigTypeNodeVector = DomSearchHelper__s_getAllNodes_2__hSO__xString_NodeList(jgetf_NAME(LogConfigTypeData__s_getInstance_0()), jm_getChildNodes_0(l_logConfigTypesNode)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -254,16 +254,16 @@ LogConfig__m_getTypeVector_0() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N74381 = 1 ))
+    (( jfirst_N74693 = 1 ))
     while true; do
-        if (( (!jfirst_N74381) )); then
+        if (( (!jfirst_N74693) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N74381 = 0 ))
+        (( jfirst_N74693 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( l_node = jm_get_1__hI(l_logConfigTypeNodeVector, l_i) ))
+        (( l_node = jm_get_1__hI__xint(l_logConfigTypeNodeVector, l_i) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -271,7 +271,7 @@ LogConfig__m_getTypeVector_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xLogConfigType(l_logKeyVector, l_logType) ))
+        (( jm_add_1__hO__xAny(l_logKeyVector, l_logType) ))
         if (( (jexc != 0) )); then
             break
         fi

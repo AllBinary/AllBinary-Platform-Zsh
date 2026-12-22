@@ -28,7 +28,7 @@ OpenGLESGL10Image__clinit() {
 functions -M OpenGLESGL10Image__clinit 0 0
 OpenGLESGL10Image__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( OpenGLESGL10Image__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0()))) ))
+    (( OpenGLESGL10Image__uset_textureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hO__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -120,16 +120,16 @@ OpenGLESGL10Image__m_set_1__pO__xGL() {
     (( l_gl = p_gl ))
     (( l_gl10 = l_gl ))
     if (( (jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10)) && (jexc == 0)) )); then
-        (( jm_load_6__hOIIOIZ__xGL10_int_int_0_int_boolean(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1) ))
+        (( jm_load_6__hOIIOIZ__xGL10_int_int_Image_int_boolean(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_glDisable_1__hI(l_gl10, GL10__sget_GL_TEXTURE_2D()) ))
+        (( jm_glDisable_1__hI__xint(l_gl10, GL10__sget_GL_TEXTURE_2D()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( OpenGLESGL10Image__uset_openGLESImageDraw(this, OpenGLESGL10Image__uget_realOpenGLESImageDraw(this)) ))
-        (( jm_logError_2__hOO__xGL10_0(OpenGLLogUtil__s_getInstance_0(), l_gl10, this) ))
+        (( jm_logError_2__hOO__xGL10_Image(OpenGLLogUtil__s_getInstance_0(), l_gl10, this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -189,7 +189,7 @@ OpenGLESGL10Image_1__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( OpenGLESGL10Image_1__uset_textureVertexFloatBuffer(this, OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this)) ))
+    (( OpenGLESGL10Image_1__uset_textureVertexFloatBuffer(this, jgetf_textureVertexFloatBuffer(OpenGLESGL10Image_1__uget_jouter(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -197,7 +197,7 @@ OpenGLESGL10Image_1__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( OpenGLESGL10Image_1__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0()))) ))
+    (( OpenGLESGL10Image_1__uset_regionTextureVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hO__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 2))), ByteOrder__s_nativeOrder_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -205,11 +205,11 @@ OpenGLESGL10Image_1__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( OpenGLESGL10Image_1__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hU(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 3))), ByteOrder__s_nativeOrder_0()))) ))
+    (( OpenGLESGL10Image_1__uset_regionRectangleVertexFloatBuffer(this, jm_asFloatBuffer_0(jm_order_1__hO__xByteOrder(ByteBuffer__s_allocateDirect_1__hI(ji((ji((4 * 4)) * 3))), ByteOrder__s_nativeOrder_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( OpenGLESGL10Image_1__uset_openGLESImageProperties(this, OpenGLESGL10Image_1__uget_openGLESImageProperties(this)) ))
+    (( OpenGLESGL10Image_1__uset_openGLESImageProperties(this, jgetf_openGLESImageProperties(OpenGLESGL10Image_1__uget_jouter(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -256,7 +256,7 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_flo
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this), 1, ji((jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this), 7) - l_height))) ))
+    (( jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this), 1, jd2f(jd((jf(jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this), 7)) - jf(l_height))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -276,15 +276,15 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_flo
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 0, jidiv(l_x_src, l_imageWidth)) ))
+    (( jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 0, jd2f(jd((jf(l_x_src) / jf(jd2f(jl2d(l_imageWidth))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 1, jidiv((ji((l_y_src + l_height))), l_imageHeight)) ))
+    (( jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 1, jd2f(jd((jf((jd2f(jd((jf(l_y_src) + jf(l_height)))))) / jf(jd2f(jl2d(l_imageHeight))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 2, jidiv((ji((l_x_src + l_width))), l_imageWidth)) ))
+    (( jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 2, jd2f(jd((jf((jd2f(jd((jf(l_x_src) + jf(l_width)))))) / jf(jd2f(jl2d(l_imageWidth))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -296,7 +296,7 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_flo
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5, jidiv(l_y_src, l_imageHeight)) ))
+    (( jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5, jd2f(jd((jf(l_y_src) / jf(jd2f(jl2d(l_imageHeight))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -308,15 +308,15 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_flo
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_u_center = jd2f(jd((jf((jladd(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 0), jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 2)))) / jf(jd(2.0))))) ))
+    (( l_u_center = jd2f(jd((jf((jd2f(jd((jf(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 0)) + jf(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 2))))))) / jf(jd(2.0))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_v_center = jd2f(jd((jf((jladd(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5), jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 1)))) / jf(jd(2.0))))) ))
+    (( l_v_center = jd2f(jd((jf((jd2f(jd((jf(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5)) + jf(jr_aget(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 1))))))) / jf(jd(2.0))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_rotateUVs_4__hUDDD__x0_float_float_float(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), l_u_center, l_v_center) ))
+    (( jm_rotateUVs_4__hADDD__xfloatA_float_float_float(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), l_u_center, l_v_center) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -324,76 +324,76 @@ OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_flo
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_imageProcessor = OpenGLESGL10Image_1__uget_imageProcessor(this) ))
-    (( jm_translate_4__hUODD__xGL10_0_float_float(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y))))) ))
+    (( l_imageProcessor = jgetf_imageProcessor(OpenGLESGL10Image_1__uget_jouter(this)) ))
+    (( jm_translate_4__hOODD__xGL10_OpenGLESImage_float_float(jgetf_openGLESImageTranslate(OpenGLESGL10Image_1__uget_jouter(this)), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
+    (( jm_scale_3__hODD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
+    (( jm_colorMask_5__hODDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_translate2_2__hUO__xGL10_0(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this)) ))
+    (( jm_translate2_2__hOO__xGL10_OpenGLESImage(jgetf_openGLESImageTranslate(OpenGLESGL10Image_1__uget_jouter(this)), l_gl, OpenGLESGL10Image_1__uget_jouter(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_1__hU(OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this)) ))
+    (( jm_put_1__hA__xfloatA(OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hUI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hOI__xBuffer_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glVertexPointer_4__hIIIU__xint_int_int_0(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this)) ))
+    (( jm_glVertexPointer_4__hIIIO__xint_int_int_Buffer(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
+    (( jm_glEnableClientState_1__hI__xint(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glEnable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
+    (( jm_glEnable_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glBindTexture_2__hII(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
+    (( jm_glBindTexture_2__hII__xint_int(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
+    (( jm_glEnableClientState_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_1__hU(OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this)) ))
+    (( jm_put_1__hA__xfloatA(OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hUI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hOI__xBuffer_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glTexCoordPointer_4__hIIIU__xint_int_int_0(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this)) ))
+    (( jm_glTexCoordPointer_4__hIIIO__xint_int_int_Buffer(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionTextureVertexFloatBuffer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDrawArrays_3__hIII(l_gl, GL10__sget_GL_TRIANGLE_STRIP(), 0, 4) ))
+    (( jm_glDrawArrays_3__hIII__xint_int_int(l_gl, GL10__sget_GL_TRIANGLE_STRIP(), 0, 4) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDisableClientState_1__hI(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
+    (( jm_glDisableClientState_1__hI__xint(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDisableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
+    (( jm_glDisableClientState_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDisable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
+    (( jm_glDisable_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -423,7 +423,7 @@ OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this), 1, ji((jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this), 7) - l_height))) ))
+    (( jr_aset(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this), 1, jd2f(jd((jf(jr_aget(OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this), 7)) - jf(jd2f(jl2d(l_height))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -479,84 +479,84 @@ OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_translate_4__hUODD__xGL10_0_float_float(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y))))) ))
+    (( jm_translate_4__hOODD__xGL10_OpenGLESImage_float_float(jgetf_openGLESImageTranslate(OpenGLESGL10Image_1__uget_jouter(this)), l_gl, OpenGLESGL10Image_1__uget_jouter(this), jd2f(jl2d(l_x)), jd2f(jl2d(ji((0 - l_y))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_imageProcessor = OpenGLESGL10Image_1__uget_imageProcessor(this) ))
-    (( jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
+    (( l_imageProcessor = jgetf_imageProcessor(OpenGLESGL10Image_1__uget_jouter(this)) ))
+    (( jm_scale_3__hODD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
+    (( jm_colorMask_5__hODDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_translate2_2__hUO__xGL10_0(OpenGLESGL10Image_1__uget_openGLESImageTranslate(this), l_gl, OpenGLESGL10Image_1__uget_jouter(this)) ))
+    (( jm_translate2_2__hOO__xGL10_OpenGLESImage(jgetf_openGLESImageTranslate(OpenGLESGL10Image_1__uget_jouter(this)), l_gl, OpenGLESGL10Image_1__uget_jouter(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_1__hU(OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this)) ))
+    (( jm_put_1__hA__xfloatA(OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), OpenGLESGL10Image_1__uget_regionRectangleFloatArray(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hUI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hOI__xBuffer_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glVertexPointer_4__hIIIU__xint_int_int_0(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this)) ))
+    (( jm_glVertexPointer_4__hIIIO__xint_int_int_Buffer(l_gl, 3, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_regionRectangleVertexFloatBuffer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
+    (( jm_glEnableClientState_1__hI__xint(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glEnable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
+    (( jm_glEnable_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glBindTexture_2__hII(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
+    (( jm_glBindTexture_2__hII__xint_int(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESGL10Image_1__uget_openGLESImageProperties(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glEnableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
+    (( jm_glEnableClientState_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_rotateUVs_4__hUDDD__x0_float_float_float(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), jd(0.5), jd(0.5)) ))
+    (( jm_rotateUVs_4__hADDD__xfloatA_float_float_float(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), jd2f(jl2d(ji((0 - jgetf_angle(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)))))), jd(0.5), jd(0.5)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hOI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hOI__xBuffer_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_1__hU(OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this)) ))
+    (( jm_put_1__hA__xfloatA(OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hOI__x0_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0) ))
+    (( jm_position_2__hOI__xBuffer_int(OpenGLESGL10Image_1__uget_glUtil(this), OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glTexCoordPointer_4__hIIIO__xint_int_int_0(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this)) ))
+    (( jm_glTexCoordPointer_4__hIIIO__xint_int_int_Buffer(l_gl, 2, GL10__sget_GL_FLOAT(), 0, OpenGLESGL10Image_1__uget_textureVertexFloatBuffer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDrawArrays_3__hIII(l_gl, GL10__sget_GL_TRIANGLE_STRIP(), 0, 4) ))
+    (( jm_glDrawArrays_3__hIII__xint_int_int(l_gl, GL10__sget_GL_TRIANGLE_STRIP(), 0, 4) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDisableClientState_1__hI(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
+    (( jm_glDisableClientState_1__hI__xint(l_gl, GL10__sget_GL_VERTEX_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDisableClientState_1__hI(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
+    (( jm_glDisableClientState_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_COORD_ARRAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_glDisable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
+    (( jm_glDisable_1__hI__xint(l_gl, GL10__sget_GL_TEXTURE_2D()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

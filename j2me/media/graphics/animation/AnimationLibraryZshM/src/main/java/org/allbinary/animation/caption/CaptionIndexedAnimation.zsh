@@ -89,7 +89,7 @@ CaptionIndexedAnimation__new_9() {
 functions -M CaptionIndexedAnimation__new_9 9 9
 CaptionIndexedAnimation__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_isTime_1__hL(CaptionIndexedAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_isTime_1__hL__xlong(CaptionIndexedAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_nextFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -98,7 +98,7 @@ CaptionIndexedAnimation__m_nextFrame_0() {
         (( 0 )); return
     fi
     if (( (jt(jm_isLastFrame_0(this)) && (jexc == 0)) )); then
-        (( jm_fireEvent_1__hO(AnimationEventHandler__s_getInstance_0(), CaptionIndexedAnimation__uget_END_EVENT(this)) ))
+        (( jm_fireEvent_1__hO__xAllBinaryEventObject(AnimationEventHandler__s_getInstance_0(), CaptionIndexedAnimation__uget_END_EVENT(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -133,7 +133,7 @@ CaptionIndexedAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_setFrame_1__hI(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_index) ))
+    (( jm_setFrame_1__hI__xint(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

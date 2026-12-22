@@ -90,7 +90,7 @@ AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicCol
     (( l_basicColor = p_basicColor ))
     (( l_changed = 0 ))
     if (( (jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0))) || jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))))))) && (jexc == 0)) )); then
-        (( jm_setColor_4__hOUIO__x0_0_int_BasicColor(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), jm_getImage_0(this), 0, l_basicColor) ))
+        (( jm_setColor_4__hOOIO__xImage_Image_int_BasicColor(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), jm_getImage_0(this), 0, l_basicColor) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -134,11 +134,11 @@ AllBinaryFlickerAndroidImageRotationAnimation__m_setAlpha_1__pI() {
     if (( jt(jb((AllBinaryFlickerAndroidImageRotationAnimation__uget_alphaP(this) != l_alpha))) )); then
         (( l_changed = 1 ))
     fi
-    (( ImageBaseRotationAnimation__m_setAlpha_1__hI(this, l_alpha) ))
+    (( ImageBaseRotationAnimation__m_setAlpha_1__hI__xint(this, l_alpha) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAlpha_4__hOUII__x0_0_int_int(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), jm_getImage_0(this), 0, AllBinaryFlickerAndroidImageRotationAnimation__uget_alphaP(this)) ))
+    (( jm_setAlpha_4__hOOII__xImage_Image_int_int(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), jm_getImage_0(this), 0, AllBinaryFlickerAndroidImageRotationAnimation__uget_alphaP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -191,7 +191,7 @@ AllBinaryFlickerAndroidImageRotationAnimation__m_previousRotation_0() {
 functions -M AllBinaryFlickerAndroidImageRotationAnimation__m_previousRotation_0 1 1
 AllBinaryFlickerAndroidImageRotationAnimation__m_updateImage_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_rotate_4__hUOOU__x0_Image_Matrix_0(AllBinaryFlickerAndroidImageRotationAnimation__uget_androidImageUtil(this), jm_getImage_0(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix(this), jgetf_paint(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this))) ))
+    (( jm_rotate_4__hOOOO__xImage_Image_Matrix_Paint(AllBinaryFlickerAndroidImageRotationAnimation__uget_androidImageUtil(this), jm_getImage_0(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_originalImage(this), AllBinaryFlickerAndroidImageRotationAnimation__uget_matrix(this), jgetf_paint(AllBinaryFlickerAndroidImageRotationAnimation__uget_imageModifierUtil(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -206,7 +206,7 @@ AllBinaryFlickerAndroidImageRotationAnimation__m_setFrame_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setIndex_1__hI(AllBinaryFlickerAndroidImageRotationAnimation__uget_circularIndexUtil(this), l_index) ))
+    (( jm_setIndex_1__hI__xint(AllBinaryFlickerAndroidImageRotationAnimation__uget_circularIndexUtil(this), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -214,7 +214,7 @@ AllBinaryFlickerAndroidImageRotationAnimation__m_setFrame_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_adjustAngle_1__hI(AllBinaryFlickerAndroidImageRotationAnimation__uget_angleInfo(this), l_newFrame) ))
+    (( jm_adjustAngle_1__hI__xint(AllBinaryFlickerAndroidImageRotationAnimation__uget_angleInfo(this), l_newFrame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

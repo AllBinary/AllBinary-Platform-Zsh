@@ -60,12 +60,12 @@ AllBinaryRendererBase3__m_update_1__pO__xGL10() {
     local -i l_gl=0 l_openGLESImage=0
     (( l_gl = p_gl ))
     while (( (jt(jb((jm_size_0(AllBinaryRendererBase3__uget_list(this)) > 0))) && (jexc == 0)) )); do
-        (( l_openGLESImage = jm_removeAt_1__hI(AllBinaryRendererBase3__uget_list(this), 0) ))
+        (( l_openGLESImage = jm_removeAt_1__hI__xint(AllBinaryRendererBase3__uget_list(this), 0) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_openGLESImage != 0))) )); then
-            (( jm_set_1__hO__xGL10(l_openGLESImage, l_gl) ))
+            (( jm_set_1__hO__xGL(l_openGLESImage, l_gl) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -81,7 +81,7 @@ AllBinaryRendererBase3__m_add_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0
     (( l_image = p_image ))
-    (( jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this), l_image) ))
+    (( jm_add_1__hO__xAny(AllBinaryRendererBase3__uget_list(this), l_image) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

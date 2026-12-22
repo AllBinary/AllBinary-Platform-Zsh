@@ -73,7 +73,7 @@ VectorAnimationUtil__new_0() {
 functions -M VectorAnimationUtil__new_0 0 0
 VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int() {
     local -i this=${1/#$jMIN/$jMINX} p_vector=${2/#$jMIN/$jMINX} p_pointsPerFrame=${3/#$jMIN/$jMINX}
-    local -i l_vector=0 l_pointsPerFrame=0 l_size=0 l_points=0 l_nextBasicArrayList=0 l_framePoints=0 l_index=0 jfirst_N66680=0 l_pointIndex=0 jfirst_N66784=0
+    local -i l_vector=0 l_pointsPerFrame=0 l_size=0 l_points=0 l_nextBasicArrayList=0 l_framePoints=0 l_index=0 jfirst_N66705=0 l_pointIndex=0 jfirst_N66834=0
     (( l_vector = p_vector ))
     (( l_pointsPerFrame = p_pointsPerFrame ))
     (( l_size = jm_size_0(l_vector) ))
@@ -87,12 +87,12 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__
     (( l_nextBasicArrayList = 0 ))
     (( l_framePoints = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N66680 = 1 ))
+    (( jfirst_N66705 = 1 ))
     while true; do
-        if (( (!jfirst_N66680) )); then
+        if (( (!jfirst_N66705) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66680 = 0 ))
+        (( jfirst_N66705 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -105,12 +105,12 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__
             break
         fi
         (( l_pointIndex = 0 ))
-        (( jfirst_N66784 = 1 ))
+        (( jfirst_N66834 = 1 ))
         while true; do
-            if (( (!jfirst_N66784) )); then
+            if (( (!jfirst_N66834) )); then
                 (( l_pointIndex = ji((l_pointIndex + 1)) ))
             fi
-            (( jfirst_N66784 = 0 ))
+            (( jfirst_N66834 = 0 ))
             if (( ((!jt(jb((l_pointIndex < jr_alen(l_framePoints))))) || (jexc != 0)) )); then
                 break
             fi
@@ -136,7 +136,7 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__
 functions -M VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int 3 3
 VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_vector=${2/#$jMIN/$jMINX}
-    local -i l_vector=0 l_size=0 l_points=0 l_nextBasicArrayList=0 l_framePoints=0 l_index=0 jfirst_N67376=0 l_pointIndex=0 jfirst_N67548=0
+    local -i l_vector=0 l_size=0 l_points=0 l_nextBasicArrayList=0 l_framePoints=0 l_index=0 jfirst_N67530=0 l_pointIndex=0 jfirst_N67743=0
     (( l_vector = p_vector ))
     (( l_size = jm_size_0(l_vector) ))
     if (( (jexc != 0) )); then
@@ -149,12 +149,12 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayLis
     (( l_nextBasicArrayList = 0 ))
     (( l_framePoints = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N67376 = 1 ))
+    (( jfirst_N67530 = 1 ))
     while true; do
-        if (( (!jfirst_N67376) )); then
+        if (( (!jfirst_N67530) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67376 = 0 ))
+        (( jfirst_N67530 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -171,12 +171,12 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayLis
             break
         fi
         (( l_pointIndex = 0 ))
-        (( jfirst_N67548 = 1 ))
+        (( jfirst_N67743 = 1 ))
         while true; do
-            if (( (!jfirst_N67548) )); then
+            if (( (!jfirst_N67743) )); then
                 (( l_pointIndex = ji((l_pointIndex + 1)) ))
             fi
-            (( jfirst_N67548 = 0 ))
+            (( jfirst_N67743 = 0 ))
             if (( ((!jt(jb((l_pointIndex < jr_alen(l_framePoints))))) || (jexc != 0)) )); then
                 break
             fi
@@ -202,7 +202,7 @@ VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayLis
 functions -M VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList 2 2
 VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_points=0 l_size=0 l_index=0 jfirst_N68045=0 l_nextPoint=0
+    local -i l_list=0 l_points=0 l_size=0 l_index=0 jfirst_N68340=0 l_nextPoint=0
     (( l_list = p_list ))
     (( l_points = jr_newArray2(jm_size_0(l_list), 2) ))
     if (( (jexc != 0) )); then
@@ -213,12 +213,12 @@ VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayLis
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68045 = 1 ))
+    (( jfirst_N68340 = 1 ))
     while true; do
-        if (( (!jfirst_N68045) )); then
+        if (( (!jfirst_N68340) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68045 = 0 ))
+        (( jfirst_N68340 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

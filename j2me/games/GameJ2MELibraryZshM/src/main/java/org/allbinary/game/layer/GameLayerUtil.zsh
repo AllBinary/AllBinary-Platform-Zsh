@@ -64,7 +64,7 @@ GameLayerUtil__s_isOnScreen_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameLayerUtil__s_isInside_8__hIIIIIIII(jm_getX_0(l_viewPosition), jm_getY_0(l_viewPosition), jm_getX2_0(l_viewPosition), jm_getY2_0(l_viewPosition), 0, 0, jm_getLastWidth_0(l_displayInfo), jm_getLastHeight_0(l_displayInfo)) )); return
+    (( GameLayerUtil__s_isInside_8__hIIIIIIII__xint_int_int_int_int_int_int_int(jm_getX_0(l_viewPosition), jm_getY_0(l_viewPosition), jm_getX2_0(l_viewPosition), jm_getY2_0(l_viewPosition), 0, 0, jm_getLastWidth_0(l_displayInfo), jm_getLastHeight_0(l_displayInfo)) )); return
     (( 0 )); return
 }
 functions -M GameLayerUtil__s_isOnScreen_1__pO 1 1

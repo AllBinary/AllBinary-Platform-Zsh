@@ -53,7 +53,7 @@ LongUtil__new_0() {
 functions -M LongUtil__new_0 0 0
 LongUtil__s_fillIn_1__pS() {
     local -i p_end=${1/#$jMIN/$jMINX}
-    local -i l_end=0 l_frameStringBuffer=0 l_commonPhoneStrings=0 l_size=0 l_index=0 jfirst_N66401=0
+    local -i l_end=0 l_frameStringBuffer=0 l_commonPhoneStrings=0 l_size=0 l_index=0 jfirst_N66428=0
     (( LongUtil__clinit() ))
     (( l_end = p_end ))
     (( l_frameStringBuffer = StringMaker__new_0() ))
@@ -70,16 +70,16 @@ LongUtil__s_fillIn_1__pS() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N66401 = 1 ))
+        (( jfirst_N66428 = 1 ))
         while true; do
-            if (( (!jfirst_N66401) )); then
+            if (( (!jfirst_N66428) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N66401 = 0 ))
+            (( jfirst_N66428 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( jm_append_1__hS(l_frameStringBuffer, jgetf_ZERO(l_commonPhoneStrings)) ))
+            (( jm_append_1__hS__xString(l_frameStringBuffer, jgetf_ZERO(l_commonPhoneStrings)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -90,7 +90,7 @@ LongUtil__s_fillIn_1__pS() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_frameStringBuffer, l_end) ))
+    (( jm_append_1__hS__xString(l_frameStringBuffer, l_end) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

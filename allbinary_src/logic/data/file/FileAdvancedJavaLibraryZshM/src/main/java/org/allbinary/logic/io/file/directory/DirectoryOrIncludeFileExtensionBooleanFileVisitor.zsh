@@ -87,7 +87,7 @@ DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO__xAbFile() {
     local -i l_file=0
     (( l_file = p_file ))
     if (( (jt(jm_isDirectory_0(l_file)) && (jexc == 0)) )); then
-        (( 1 )); return
+        (( Boolean__sget_TRUE() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -96,7 +96,7 @@ DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO__xAbFile() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     (( 0 )); return
 }

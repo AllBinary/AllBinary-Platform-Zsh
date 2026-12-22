@@ -32,7 +32,7 @@ VectorAnimation__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( VectorAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(0)) ))
+    (( VectorAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -41,7 +41,7 @@ VectorAnimation__initFields() {
 functions -M VectorAnimation__initFields 1 1
 VectorAnimation__s_createVectorAnimation_3__pAOO() {
     local -i p_currentPoints2=${1/#$jMIN/$jMINX} p_basicColor=${2/#$jMIN/$jMINX} p_animationBehavior=${3/#$jMIN/$jMINX}
-    local -i l_currentPoints2=0 l_basicColor=0 l_animationBehavior=0 l_currentPoints=0 l_size=0 l_index=0 jfirst_N69151=0
+    local -i l_currentPoints2=0 l_basicColor=0 l_animationBehavior=0 l_currentPoints=0 l_size=0 l_index=0 jfirst_N69169=0
     (( VectorAnimation__clinit() ))
     (( l_currentPoints2 = p_currentPoints2 ))
     (( l_basicColor = p_basicColor ))
@@ -55,12 +55,12 @@ VectorAnimation__s_createVectorAnimation_3__pAOO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69151 = 1 ))
+    (( jfirst_N69169 = 1 ))
     while true; do
-        if (( (!jfirst_N69151) )); then
+        if (( (!jfirst_N69169) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69151 = 0 ))
+        (( jfirst_N69169 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -168,7 +168,7 @@ VectorAnimation__m_setAlpha_1__pI() {
     if (( jt(jb((VectorAnimation__uget_alphaP(this) != l_alpha))) )); then
         (( l_changed = 1 ))
     fi
-    (( IndexedAnimation__m_setAlpha_1__hI(this, l_alpha) ))
+    (( IndexedAnimation__m_setAlpha_1__hI__xint(this, l_alpha) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -283,7 +283,7 @@ VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int() {
                 break
             fi
             if (( jt(jb((l_nextPointX != 1000))) )); then
-                (( jm_drawLine_4__hIIII(l_graphics, ji((jr_aget(l_point, 0) + l_x)), ji((jr_aget(l_point, 1) + l_y)), ji((l_nextPointX + l_x)), ji((l_nextPointY + l_y))) ))
+                (( jm_drawLine_4__hIIII__xint_int_int_int(l_graphics, ji((jr_aget(l_point, 0) + l_x)), ji((jr_aget(l_point, 1) + l_y)), ji((l_nextPointX + l_x)), ji((l_nextPointY + l_y))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -299,7 +299,7 @@ VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(VectorAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorAnimation__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1364e55f4f22e7a5)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(VectorAnimation__uget_logUtil(this), jgetf_EXCEPTION(VectorAnimation__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1364e55f4f22e7a5)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -316,7 +316,7 @@ VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setBasicColorP_2__hOU__xGraphics_0(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this)) ))
+    (( jm_setBasicColorP_2__hOO__xGraphics_BasicColor(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -337,7 +337,7 @@ VectorAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_setIndex_1__hI(VectorAnimation__uget_circularIndexUtil(this), l_index) ))
+    (( jm_setIndex_1__hI__xint(VectorAnimation__uget_circularIndexUtil(this), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -357,7 +357,7 @@ VectorAnimation__m_setPoints_1__pA__xintAAA() {
     local -i l_currentPoints=0
     (( l_currentPoints = p_currentPoints ))
     (( VectorAnimation__uset_currentPoints(this, l_currentPoints) ))
-    (( VectorAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(l_currentPoints))) ))
+    (( VectorAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(jr_alen(l_currentPoints))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -88,7 +88,7 @@ AbstractArrayListPool__m_add_1__pO__xCacheableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_cacheableInterface=${2/#$jMIN/$jMINX}
     local -i l_cacheableInterface=0
     (( l_cacheableInterface = p_cacheableInterface ))
-    (( jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface) ))
+    (( jm_add_1__hO__xAny(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,19 +97,19 @@ AbstractArrayListPool__m_add_1__pO__xCacheableInterface() {
 functions -M AbstractArrayListPool__m_add_1__pO__xCacheableInterface 2 2
 AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA() {
     local -i this=${1/#$jMIN/$jMINX} p_cacheableInterfaces=${2/#$jMIN/$jMINX}
-    local -i l_cacheableInterfaces=0 l_index=0 jfirst_N67341=0
+    local -i l_cacheableInterfaces=0 l_index=0 jfirst_N67379=0
     (( l_cacheableInterfaces = p_cacheableInterfaces ))
     (( l_index = 0 ))
-    (( jfirst_N67341 = 1 ))
+    (( jfirst_N67379 = 1 ))
     while true; do
-        if (( (!jfirst_N67341) )); then
+        if (( (!jfirst_N67379) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67341 = 0 ))
+        (( jfirst_N67379 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_cacheableInterfaces))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), jr_aget(l_cacheableInterfaces, l_index)) ))
+        (( jm_add_1__hO__xAny(AbstractArrayListPool__uget_buffers(this), jr_aget(l_cacheableInterfaces, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi

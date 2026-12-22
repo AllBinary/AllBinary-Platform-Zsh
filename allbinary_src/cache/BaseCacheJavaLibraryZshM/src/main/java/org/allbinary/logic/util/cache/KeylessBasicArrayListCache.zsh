@@ -72,7 +72,7 @@ KeylessBasicArrayListCache__m_get_0() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( l_list = jm_getAt_1__hI(this, ji((KeylessBasicArrayListCache__uset_index(this, ji((KeylessBasicArrayListCache__uget_index(this) + 1))) - 1))) ))
+        (( l_list = jm_getAt_1__hI__xint(this, ji((KeylessBasicArrayListCache__uset_index(this, ji((KeylessBasicArrayListCache__uget_index(this) + 1))) - 1))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -82,7 +82,7 @@ KeylessBasicArrayListCache__m_get_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(KeylessBasicArrayListCache__uget_logUtil(this), jgetf_EXCEPTION(KeylessBasicArrayListCache__uget_commonStrings(this)), this, jgetf_GET(KeylessBasicArrayListCache__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(KeylessBasicArrayListCache__uget_logUtil(this), jgetf_EXCEPTION(KeylessBasicArrayListCache__uget_commonStrings(this)), this, jgetf_GET(KeylessBasicArrayListCache__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -96,19 +96,19 @@ KeylessBasicArrayListCache__m_get_0() {
 functions -M KeylessBasicArrayListCache__m_get_0 1 1
 KeylessBasicArrayListCache__m_clear_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_basicArrayList=0 l_index=0 jfirst_N68422=0
+    local -i l_basicArrayList=0 l_index=0 jfirst_N68494=0
     (( IndexedBasicArrayListCache__m_clear_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_basicArrayList = 0 ))
     (( l_index = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1)) ))
-    (( jfirst_N68422 = 1 ))
+    (( jfirst_N68494 = 1 ))
     while true; do
-        if (( (!jfirst_N68422) )); then
+        if (( (!jfirst_N68494) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N68422 = 0 ))
+        (( jfirst_N68494 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -129,32 +129,32 @@ KeylessBasicArrayListCache__m_clear_0() {
 functions -M KeylessBasicArrayListCache__m_clear_0 1 1
 KeylessBasicArrayListCache__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_S_LABEL=0 l_basicArrayList=0 l_index=0 jfirst_N68816=0
+    local -i l_stringBuffer=0 l_S_LABEL=0 l_basicArrayList=0 l_index=0 jfirst_N68961=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5f90652d7918cc61))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5f90652d7918cc61))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(KeylessBasicArrayListCache__uget_list(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(KeylessBasicArrayListCache__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_S_LABEL = jr_str(jr_lit(jls_fff68f98414677f1)) ))
     (( l_basicArrayList = 0 ))
     (( l_index = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this)) - 1)) ))
-    (( jfirst_N68816 = 1 ))
+    (( jfirst_N68961 = 1 ))
     while true; do
-        if (( (!jfirst_N68816) )); then
+        if (( (!jfirst_N68961) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N68816 = 0 ))
+        (( jfirst_N68961 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_S_LABEL) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_S_LABEL) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -162,7 +162,7 @@ KeylessBasicArrayListCache__m_log_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_basicArrayList)) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(l_basicArrayList)) ))
         if (( (jexc != 0) )); then
             break
         fi

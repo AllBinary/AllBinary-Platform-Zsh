@@ -42,99 +42,99 @@ UniqueTokens__init_0() {
         (( 0 )); return
     fi
     (( UniqueTokens__initFields(this) ))
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_cb8cae050cffaad6))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_cb8cae050cffaad6))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_c77028ed7aef3949))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_c77028ed7aef3949))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jgetf_POUND(CommonPhoneStrings__s_getInstance_0())) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jgetf_POUND(CommonPhoneStrings__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_d39da613f96695e4))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_d39da613f96695e4))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_79849975473505fd))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_79849975473505fd))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_d51ffb8bdceaf327))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_d51ffb8bdceaf327))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jgetf_AMPERSAND(CommonSeps__s_getInstance_0())) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jgetf_AMPERSAND(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jgetf_STAR(CommonPhoneStrings__s_getInstance_0())) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jgetf_STAR(CommonPhoneStrings__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_7844db5a54f906c1))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_7844db5a54f906c1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_bd89b0f8193f8c54))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_bd89b0f8193f8c54))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_910f29381ac9dd24))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_910f29381ac9dd24))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_adbeef139f086582))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_adbeef139f086582))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_737b90d3e23fc1f9))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_737b90d3e23fc1f9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_f83ba479f0a70ee1))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_f83ba479f0a70ee1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_d646a899ef00959c))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_d646a899ef00959c))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_dbdd4bdfb4316daf))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_dbdd4bdfb4316daf))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_13edf26cbccaba68))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_13edf26cbccaba68))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_a6ccbd9f07424f42))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_a6ccbd9f07424f42))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_60f0933a262c16b7))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_60f0933a262c16b7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_1b759226eb6991d1))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_1b759226eb6991d1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_885bf69dc0168f36))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_885bf69dc0168f36))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_d9597743233abcfa))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_d9597743233abcfa))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_333e4515526b614d))) ))
+    (( jm_add_1__hO__xAny(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_333e4515526b614d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -154,7 +154,7 @@ UniqueTokens__new_0() {
 functions -M UniqueTokens__new_0 0 0
 UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_stringVector=${2/#$jMIN/$jMINX}
-    local -i l_stringVector=0 l_hashSet=0 l_index=0 l_commonSeps=0 l_keywords=0 l_tokenizer=0 l_keywordVector=0 l_forIndex=0 jfirst_N69998=0 l_cleanString=0 l_spaceTokenizer=0 l_subKeywordVector=0 l_spaceIndex=0 jfirst_N70417=0 l_subCleanString=0 l_e=0
+    local -i l_stringVector=0 l_hashSet=0 l_index=0 l_commonSeps=0 l_keywords=0 l_tokenizer=0 l_keywordVector=0 l_forIndex=0 jfirst_N70269=0 l_cleanString=0 l_spaceTokenizer=0 l_subKeywordVector=0 l_spaceIndex=0 jfirst_N70776=0 l_subCleanString=0 l_e=0
     (( l_stringVector = p_stringVector ))
     while true; do
         (( l_hashSet = HashSet__new_0() ))
@@ -167,7 +167,7 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList(
             break
         fi
         while (( (jt(jb((l_index < jm_size_0(l_stringVector)))) && (jexc == 0)) )); do
-            (( l_keywords = jm_get_1__hI(l_stringVector, l_index) ))
+            (( l_keywords = jm_get_1__hI__xint(l_stringVector, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -175,21 +175,21 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList(
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_keywordVector = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_keywords, BasicArrayListD__new_0()) ))
+            (( l_keywordVector = jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_keywords, BasicArrayListD__new_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
             (( l_forIndex = 0 ))
-            (( jfirst_N69998 = 1 ))
+            (( jfirst_N70269 = 1 ))
             while true; do
-                if (( (!jfirst_N69998) )); then
+                if (( (!jfirst_N70269) )); then
                     (( l_forIndex = ji((l_forIndex + 1)) ))
                 fi
-                (( jfirst_N69998 = 0 ))
+                (( jfirst_N70269 = 0 ))
                 if (( ((!jt(jb((l_forIndex < jm_size_0(l_keywordVector))))) || (jexc != 0)) )); then
                     break
                 fi
-                (( l_cleanString = jm_get_1__hI(l_keywordVector, l_forIndex) ))
+                (( l_cleanString = jm_get_1__hI__xint(l_keywordVector, l_forIndex) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -198,7 +198,7 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList(
                     break
                 fi
                 if (( (jt(jb((String__m_indexOfChar_1(l_cleanString, 45) != ((-1))))) && (jexc == 0)) )); then
-                    (( l_cleanString = jr_keep(jm_all_1__hS(Replace__new_2(jr_str(jr_lit(jls_910f29381ac9dd24)), jgetf_SPACE(l_commonSeps)), l_cleanString), l_cleanString) ))
+                    (( l_cleanString = jr_keep(jm_all_1__hS__xString(Replace__new_2(jr_str(jr_lit(jls_910f29381ac9dd24)), jgetf_SPACE(l_commonSeps)), l_cleanString), l_cleanString) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -214,25 +214,25 @@ UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList(
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_subKeywordVector = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0()) ))
+                    (( l_subKeywordVector = jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0()) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                     (( l_spaceIndex = 0 ))
-                    (( jfirst_N70417 = 1 ))
+                    (( jfirst_N70776 = 1 ))
                     while true; do
-                        if (( (!jfirst_N70417) )); then
+                        if (( (!jfirst_N70776) )); then
                             (( l_spaceIndex = ji((l_spaceIndex + 1)) ))
                         fi
-                        (( jfirst_N70417 = 0 ))
+                        (( jfirst_N70776 = 0 ))
                         if (( ((!jt(jb((l_spaceIndex < jm_size_0(l_subKeywordVector))))) || (jexc != 0)) )); then
                             break
                         fi
-                        (( l_subCleanString = jm_get_1__hI(l_subKeywordVector, l_spaceIndex) ))
+                        (( l_subCleanString = jm_get_1__hI__xint(l_subKeywordVector, l_spaceIndex) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
-                        if (( (jt(jb((jt(jnot(UniqueTokens__u_isSpecialCharacter_1__hS(this, l_subCleanString))) && jt(jnot(UniqueTokens__u_numberOnly_1__hS(this, l_subCleanString)))))) && (jexc == 0)) )); then
+                        if (( (jt(jb((jt(jnot(UniqueTokens__u_isSpecialCharacter_1__hS__xString(this, l_subCleanString))) && jt(jnot(UniqueTokens__u_numberOnly_1__hS__xString(this, l_subCleanString)))))) && (jexc == 0)) )); then
                             (( jm_add_1__hS(l_hashSet, l_subCleanString) ))
                             if (( (jexc != 0) )); then
                                 break
@@ -298,19 +298,19 @@ UniqueTokens__m_numberOnly_1__pS() {
 functions -M UniqueTokens__m_numberOnly_1__pS 2 2
 UniqueTokens__m_isSpecialCharacter_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_subCleaningString=${2/#$jMIN/$jMINX}
-    local -i l_subCleaningString=0 l_index=0 jfirst_N71047=0
+    local -i l_subCleaningString=0 l_index=0 jfirst_N71495=0
     (( l_subCleaningString = p_subCleaningString ))
     (( l_index = 0 ))
-    (( jfirst_N71047 = 1 ))
+    (( jfirst_N71495 = 1 ))
     while true; do
-        if (( (!jfirst_N71047) )); then
+        if (( (!jfirst_N71495) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71047 = 0 ))
+        (( jfirst_N71495 = 0 ))
         if (( ((!jt(jb((l_index < jm_size_0(UniqueTokens__uget_specialCharacters(this)))))) || (jexc != 0)) )); then
             break
         fi
-        if (( (jt(jb((jm_compareTo_1__hS(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) == 0))) && (jexc == 0)) )); then
+        if (( (jt(jb((jm_compareTo_1__hS(l_subCleaningString, jm_get_1__hI__xint(UniqueTokens__uget_specialCharacters(this), l_index)) == 0))) && (jexc == 0)) )); then
             (( 1 )); return
         elif (( (jexc != 0) )); then
             break

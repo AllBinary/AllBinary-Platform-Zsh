@@ -75,7 +75,7 @@ CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_Command
         (( 0 )); return
     fi
     if (( (jt(jb((jt(jnot(jm_isGameInitialized_0(this))) && jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)))))))) && (jexc == 0)) )); then
-        (( jm_setGameInitialized_1__hZ(this, 1) ))
+        (( jm_setGameInitialized_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -87,7 +87,7 @@ CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_Command
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit(jls_c4e30f2ecff2c9bb))) ))
+        (( jm_addNormalPortion_2__hIS__xint_String(l_progressCanvas, 50, jr_str(jr_lit(jls_c4e30f2ecff2c9bb))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -95,7 +95,7 @@ CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_Command
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit(jls_2cc359cb8de97ccc))) ))
+        (( jm_addNormalPortion_2__hIS__xint_String(l_progressCanvas, 50, jr_str(jr_lit(jls_2cc359cb8de97ccc))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -103,7 +103,7 @@ CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_Command
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str(jr_lit(jls_95823572e0a6d668))) ))
+        (( jm_addNormalPortion_2__hIS__xint_String(l_progressCanvas, 50, jr_str(jr_lit(jls_95823572e0a6d668))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -118,7 +118,7 @@ CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_Command
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BaseGameInitialization__m_resourceInitialization_1__hI(this, l_level) ))
+    (( BaseGameInitialization__m_resourceInitialization_1__hI__xint(this, l_level) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

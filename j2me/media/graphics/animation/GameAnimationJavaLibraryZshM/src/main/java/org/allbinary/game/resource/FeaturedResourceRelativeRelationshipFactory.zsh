@@ -78,7 +78,7 @@ FeaturedResourceRelativeRelationshipFactory__s_getInstance_0() {
 functions -M FeaturedResourceRelativeRelationshipFactory__s_getInstance_0 0 0
 FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_layer=${3/#$jMIN/$jMINX}
-    local -i l_resource=0 l_layer=0 l_featureReleaseList=0 l_size=0 l_index=0 jfirst_N69865=0 l_featureInterface=0 l_list=0
+    local -i l_resource=0 l_layer=0 l_featureReleaseList=0 l_size=0 l_index=0 jfirst_N69886=0 l_featureInterface=0 l_list=0
     (( l_resource = p_resource ))
     (( l_layer = p_layer ))
     (( l_featureReleaseList = jm_getList_0(this) ))
@@ -90,12 +90,12 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69865 = 1 ))
+    (( jfirst_N69886 = 1 ))
     while true; do
-        if (( (!jfirst_N69865) )); then
+        if (( (!jfirst_N69886) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69865 = 0 ))
+        (( jfirst_N69886 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -104,7 +104,7 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
             break
         fi
         if (( (jt(jm_isFeature_0(l_featureInterface)) && (jexc == 0)) )); then
-            (( l_list = jm_getResourceRelativeRelationshipList_1__hS(l_featureInterface, l_resource) ))
+            (( l_list = jm_getResourceRelativeRelationshipList_1__hS__xString(l_featureInterface, l_resource) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -120,7 +120,7 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_da5f35821bdf37e5))), l_resource)))) ))
+    (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_da5f35821bdf37e5))), l_resource)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -129,7 +129,7 @@ FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pS
 functions -M FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer 3 3
 FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_layer=${3/#$jMIN/$jMINX}
-    local -i l_list=0 l_layer=0 l_pointFactory=0 l_newList=0 l_size=0 l_index=0 jfirst_N70457=0 l_relativeRelationship=0
+    local -i l_list=0 l_layer=0 l_pointFactory=0 l_newList=0 l_size=0 l_index=0 jfirst_N70568=0 l_relativeRelationship=0
     (( l_list = p_list ))
     (( l_layer = p_layer ))
     (( l_pointFactory = PointFactory__s_getInstance_0() ))
@@ -145,12 +145,12 @@ FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70457 = 1 ))
+    (( jfirst_N70568 = 1 ))
     while true; do
-        if (( (!jfirst_N70457) )); then
+        if (( (!jfirst_N70568) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70457 = 0 ))
+        (( jfirst_N70568 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -158,7 +158,7 @@ FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xRelativeLayerRelationship(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))) ))
+        (( jm_add_1__hO__xAny(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII__xint_int(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             break
         fi

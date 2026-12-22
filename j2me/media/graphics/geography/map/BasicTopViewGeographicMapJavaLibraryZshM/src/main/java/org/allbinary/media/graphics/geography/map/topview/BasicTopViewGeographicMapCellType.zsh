@@ -46,7 +46,7 @@ BasicTopViewGeographicMapCellType__s_createType_3__pSII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hI(l_types, l_type) ))
+    (( jm_add_1__hO__xAny(l_types, Integer__s_valueOf_1__hI(l_type)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -56,7 +56,7 @@ BasicTopViewGeographicMapCellType__s_createType_3__pSII() {
 functions -M BasicTopViewGeographicMapCellType__s_createType_3__pSII 3 3
 BasicTopViewGeographicMapCellType__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX} p_types=${3/#$jMIN/$jMINX} p_cost=${4/#$jMIN/$jMINX}
-    local -i l_name=0 l_types=0 l_cost=0 l_size=0 l_typeArray=0 l_typeAsInteger=0 l_type=0 l_index=0 jfirst_N68323=0
+    local -i l_name=0 l_types=0 l_cost=0 l_size=0 l_typeArray=0 l_typeAsInteger=0 l_type=0 l_index=0 jfirst_N68377=0
     (( l_name = p_name ))
     (( l_types = p_types ))
     (( l_cost = p_cost ))
@@ -76,16 +76,16 @@ BasicTopViewGeographicMapCellType__init_3() {
     (( l_typeAsInteger = 0 ))
     (( l_type = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N68323 = 1 ))
+    (( jfirst_N68377 = 1 ))
     while true; do
-        if (( (!jfirst_N68323) )); then
+        if (( (!jfirst_N68377) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68323 = 0 ))
+        (( jfirst_N68377 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_typeAsInteger = (jm_get_1__hI(l_types, l_index)) ))
+        (( l_typeAsInteger = (jm_get_1__hI__xint(l_types, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -133,25 +133,25 @@ BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType() {
     local -i this=${1/#$jMIN/$jMINX} p_type=${2/#$jMIN/$jMINX}
     local -i l_type=0
     (( l_type = p_type ))
-    (( jm_hasType_1__hI(this, jm_getType_0(l_type)) )); return
+    (( jm_hasType_1__hI__xint(this, jm_getType_0(l_type)) )); return
     (( 0 )); return
 }
 functions -M BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType 2 2
 BasicTopViewGeographicMapCellType__m_hasType_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_type=${2/#$jMIN/$jMINX}
-    local -i l_type=0 l_size=0 l_index=0 jfirst_N68949=0
+    local -i l_type=0 l_size=0 l_index=0 jfirst_N69114=0
     (( l_type = p_type ))
     (( l_size = jr_alen(BasicTopViewGeographicMapCellType__uget_types(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68949 = 1 ))
+    (( jfirst_N69114 = 1 ))
     while true; do
-        if (( (!jfirst_N68949) )); then
+        if (( (!jfirst_N69114) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68949 = 0 ))
+        (( jfirst_N69114 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -176,7 +176,7 @@ BasicTopViewGeographicMapCellType__m_getTypes_0() {
 functions -M BasicTopViewGeographicMapCellType__m_getTypes_0 1 1
 BasicTopViewGeographicMapCellType__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringMaker=0 l_size=0 l_index=0 jfirst_N69276=0
+    local -i l_stringMaker=0 l_size=0 l_index=0 jfirst_N69488=0
     (( l_stringMaker = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -186,16 +186,16 @@ BasicTopViewGeographicMapCellType__m_toString_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69276 = 1 ))
+    (( jfirst_N69488 = 1 ))
     while true; do
-        if (( (!jfirst_N69276) )); then
+        if (( (!jfirst_N69488) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69276 = 0 ))
+        (( jfirst_N69488 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, jr_aget(BasicTopViewGeographicMapCellType__uget_types(this), l_index)), jgetf_COMMA(CommonSeps__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(jm_appendint_1__hI__xint(l_stringMaker, jr_aget(BasicTopViewGeographicMapCellType__uget_types(this), l_index)), jgetf_COMMA(CommonSeps__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi

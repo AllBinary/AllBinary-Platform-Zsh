@@ -62,7 +62,7 @@ LicenseRegistrationUtil__s_process_2__pOS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( PreLogUtil__s_put_3__hSSS(jr_concat(jgetf_START_LABEL(CommonLabels__s_getInstance_0()), jr_str(jr_lit(jls_4c8900de71094a83))), jr_str(jr_lit(jls_31922b87a251634e)), jgetf_PROCESS(l_commonStrings)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_concat(jgetf_START_LABEL(CommonLabels__s_getInstance_0()), jr_str(jr_lit(jls_4c8900de71094a83))), jr_str(jr_lit(jls_31922b87a251634e)), jgetf_PROCESS(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -70,7 +70,7 @@ LicenseRegistrationUtil__s_process_2__pOS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setRegistrationCode_1__hS(l_registrationConfiguration, l_registrationId) ))
+        (( jm_setRegistrationCode_1__hS__xString(l_registrationConfiguration, l_registrationId) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -90,7 +90,7 @@ LicenseRegistrationUtil__s_process_2__pOS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_get_1__hO__xABHashtable(XmlRpcRemoteLicenseRegistrationClient__new_1(l_abeClientInformation), l_hashtable) ))
+        (( jm_get_1__hO__xAny(XmlRpcRemoteLicenseRegistrationClient__new_1(l_abeClientInformation), l_hashtable) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -99,7 +99,7 @@ LicenseRegistrationUtil__s_process_2__pOS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSSSU__xString_String_String_0(jr_str(jr_lit(jls_ecf4c86f44215bef)), jr_str(jr_lit(jls_31922b87a251634e)), jr_str(jr_lit(jls_4c8900de71094a83)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jr_str(jr_lit(jls_ecf4c86f44215bef)), jr_str(jr_lit(jls_31922b87a251634e)), jr_str(jr_lit(jls_4c8900de71094a83)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

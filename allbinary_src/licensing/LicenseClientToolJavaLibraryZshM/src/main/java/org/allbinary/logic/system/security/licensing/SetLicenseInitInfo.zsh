@@ -51,28 +51,28 @@ SetLicenseInitInfo__initFields() {
 functions -M SetLicenseInitInfo__initFields 1 1
 SetLicenseInitInfo__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_options=${2/#$jMIN/$jMINX}
-    local -i l_options=0 l_index=0 jfirst_N70439=0
+    local -i l_options=0 l_index=0 jfirst_N70460=0
     (( l_options = p_options ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( SetLicenseInitInfo__initFields(this) ))
-    (( jm_setFilePath_1__hS(LicenseInitInfoUtil__s_getInstance_0(), jr_concat(PrintLicenseInitInfo__sget_PATH(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()))) ))
+    (( jm_setFilePath_1__hS__xString(LicenseInitInfoUtil__s_getInstance_0(), jr_concat(PrintLicenseInitInfo__sget_PATH(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 1 ))
-    (( jfirst_N70439 = 1 ))
+    (( jfirst_N70460 = 1 ))
     while true; do
-        if (( (!jfirst_N70439) )); then
+        if (( (!jfirst_N70460) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70439 = 0 ))
+        (( jfirst_N70460 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_options))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_add_1__hS(SetLicenseInitInfo__uget_vector(this), jr_aget(l_options, l_index)) ))
+        (( jm_add_1__hO__xAny(SetLicenseInitInfo__uget_vector(this), jr_aget(l_options, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -102,7 +102,7 @@ SetLicenseInitInfo__m_getLicenseInitInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), jgetf_INITFILENAME(l_licenseInitInfoUtil))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFile_1__hS__xString(FileFactory__s_getInstance_0(), jgetf_INITFILENAME(l_licenseInitInfoUtil))) && (jexc == 0)) )); then
         (( jm_read_0(l_licenseInitInfoUtil) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -148,7 +148,7 @@ SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList() {
             break
         fi
         while (( (jt(jm_ready_0(l_lineNumberReader)) && (jexc == 0)) )); do
-            (( jm_addServer_1__hU(l_licenseInitInfo, jm_readLine_0(l_lineNumberReader)) ))
+            (( jm_addServer_1__hS__xString(l_licenseInitInfo, jm_readLine_0(l_lineNumberReader)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -193,7 +193,7 @@ SetLicenseInitInfo__s_main_1__pA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_createNewLicenseInitInfo_1__hO__xBasicArrayListD(l_initInfo, BasicArrayListD__new_0()) ))
+    (( jm_createNewLicenseInitInfo_1__hO__xBasicArrayList(l_initInfo, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

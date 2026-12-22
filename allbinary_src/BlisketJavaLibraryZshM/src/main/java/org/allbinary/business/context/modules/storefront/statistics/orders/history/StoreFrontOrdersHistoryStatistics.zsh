@@ -33,7 +33,7 @@ StoreFrontOrdersHistoryStatistics__initFields() {
 functions -M StoreFrontOrdersHistoryStatistics__initFields 1 1
 StoreFrontOrdersHistoryStatistics__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFrontInterface=${2/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_orderHistoryEntityInterface=0 l_orderHistoryInterfaceVector=0 l_numberOfOrders=0 l_orderHistoryInterface=0 l_size=0 l_index=0 jfirst_N71042=0
+    local -i l_storeFrontInterface=0 l_orderHistoryEntityInterface=0 l_orderHistoryInterfaceVector=0 l_numberOfOrders=0 l_orderHistoryInterface=0 l_size=0 l_index=0 jfirst_N71103=0
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -71,33 +71,33 @@ StoreFrontOrdersHistoryStatistics__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71042 = 1 ))
+    (( jfirst_N71103 = 1 ))
     while true; do
-        if (( (!jfirst_N71042) )); then
+        if (( (!jfirst_N71103) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71042 = 0 ))
+        (( jfirst_N71103 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_orderHistoryInterface = jm_get_1__hI(l_orderHistoryInterfaceVector, l_index) ))
+        (( l_orderHistoryInterface = jm_get_1__hI__xint(l_orderHistoryInterfaceVector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_numberOfOrders = jladd(l_numberOfOrders, 1) ))
-        (( jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_subTotalMoney(this), jm_getSubTotal_0(l_orderHistoryInterface)) ))
+        (( jm_add_1__hO__xMoney(StoreFrontOrdersHistoryStatistics__uget_subTotalMoney(this), jm_getSubTotal_0(l_orderHistoryInterface)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_shippingCostMoney(this), jm_getShippingCost_0(l_orderHistoryInterface)) ))
+        (( jm_add_1__hO__xMoney(StoreFrontOrdersHistoryStatistics__uget_shippingCostMoney(this), jm_getShippingCost_0(l_orderHistoryInterface)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_taxesMoney(this), jm_getTaxes_0(l_orderHistoryInterface)) ))
+        (( jm_add_1__hO__xMoney(StoreFrontOrdersHistoryStatistics__uget_taxesMoney(this), jm_getTaxes_0(l_orderHistoryInterface)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_totalMoney(this), jm_getTotal_0(l_orderHistoryInterface)) ))
+        (( jm_add_1__hO__xMoney(StoreFrontOrdersHistoryStatistics__uget_totalMoney(this), jm_getTotal_0(l_orderHistoryInterface)) ))
         if (( (jexc != 0) )); then
             break
         fi

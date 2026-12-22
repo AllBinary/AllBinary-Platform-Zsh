@@ -62,7 +62,7 @@ StringLocationPaintable__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_drawString_4__hSIII(l_graphics, StringLocationPaintable__uget_value(this), l_x, l_y, 0) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, StringLocationPaintable__uget_value(this), l_x, l_y, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

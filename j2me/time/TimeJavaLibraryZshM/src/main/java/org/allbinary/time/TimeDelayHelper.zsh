@@ -154,7 +154,7 @@ TimeDelayHelper__m_isElapsed_2__pLL() {
     local -i l_currentTime=0 l_time=0
     (( l_currentTime = p_currentTime ))
     (( l_time = p_time ))
-    if (( (jt(jb((jm_getElapsed_1__hL(this, l_currentTime) > l_time))) && (jexc == 0)) )); then
+    if (( (jt(jb((jm_getElapsed_1__hL__xlong(this, l_currentTime) > l_time))) && (jexc == 0)) )); then
         (( 1 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -233,7 +233,7 @@ TimeDelayHelper__m_toStringAt_1__pL() {
     local -i this=${1/#$jMIN/$jMINX} p_currentTime=${2/#$jMIN/$jMINX}
     local -i l_currentTime=0 l_elapsed=0 l_commonLabels=0 l_elapsedAsString=0
     (( l_currentTime = p_currentTime ))
-    (( l_elapsed = jm_getElapsed_1__hL(this, l_currentTime) ))
+    (( l_elapsed = jm_getElapsed_1__hL__xlong(this, l_currentTime) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -246,7 +246,7 @@ TimeDelayHelper__m_toStringAt_1__pL() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonLabels)), TimeDelayHelper__uget_startTime(this)), jgetf_CURRENT(l_commonLabels)), l_currentTime), jgetf_ELAPSED(l_commonLabels)), l_elapsedAsString)) )); return
+        (( jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START(l_commonLabels)), TimeDelayHelper__uget_startTime(this)), jgetf_CURRENT(l_commonLabels)), l_currentTime), jgetf_ELAPSED(l_commonLabels)), l_elapsedAsString)) )); return
     else
         (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return
     fi
@@ -260,7 +260,7 @@ TimeDelayHelper__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_elapsed = jm_getElapsed_1__hL(this, l_currentTime) ))
+    (( l_elapsed = jm_getElapsed_1__hL__xlong(this, l_currentTime) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -273,7 +273,7 @@ TimeDelayHelper__m_toString_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonLabels)), TimeDelayHelper__uget_startTime(this)), jgetf_CURRENT(l_commonLabels)), l_currentTime), jgetf_ELAPSED(l_commonLabels)), l_elapsedAsString)) )); return
+        (( jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START(l_commonLabels)), TimeDelayHelper__uget_startTime(this)), jgetf_CURRENT(l_commonLabels)), l_currentTime), jgetf_ELAPSED(l_commonLabels)), l_elapsedAsString)) )); return
     else
         (( jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) )); return
     fi

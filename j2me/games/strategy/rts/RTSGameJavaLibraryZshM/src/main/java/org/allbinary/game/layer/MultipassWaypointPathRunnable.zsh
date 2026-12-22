@@ -132,11 +132,11 @@ MultipassWaypointPathRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setRunning_1__hZ(this, 0) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -200,7 +200,7 @@ MultipassWaypointPathRunnable__m_processFirstRunnable_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_geographicMapCellPosition=0 l_localPathFindingInfo=0 l_e=0 l_commonStrings=0
     while true; do
-        (( jm_start_1__hU(jm_getWaypointRunnableLogHelper_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this)), MultipassWaypointPathRunnable__uget_pathFindingLayer(this)) ))
+        (( jm_start_1__hO__xPathFindingLayerInterface(jm_getWaypointRunnableLogHelper_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this)), MultipassWaypointPathRunnable__uget_pathFindingLayer(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -223,7 +223,7 @@ MultipassWaypointPathRunnable__m_processFirstRunnable_0() {
             break
         fi
         (( l_localPathFindingInfo = MultipassWaypointPathRunnable__uget_pathFindingInfo(this) ))
-        (( MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO__xGeographicMapCellPosition_PathFindingInfo_0(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this))) ))
+        (( MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -246,11 +246,11 @@ MultipassWaypointPathRunnable__m_processFirstRunnable_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setRunning_1__hZ(this, 0) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -274,7 +274,7 @@ MultipassWaypointPathRunnable__m_processSecondRunnable_0() {
             break
         fi
         (( l_localPathFindingInfo = MultipassWaypointPathRunnable__uget_pathFindingInfo(this) ))
-        (( MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO__xGeographicMapCellPosition_PathFindingInfo_0(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this))) ))
+        (( MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -295,11 +295,11 @@ MultipassWaypointPathRunnable__m_processSecondRunnable_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setRunning_1__hZ(this, 0) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -322,11 +322,11 @@ MultipassWaypointPathRunnable__m_processEndRunnable_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setWaypointPathsList_1__hO(l_waypointBehavior, MultipassWaypointPathRunnable__uget_list(this)) ))
+        (( jm_setWaypointPathsList_1__hO__xBasicArrayList(l_waypointBehavior, MultipassWaypointPathRunnable__uget_list(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_end_1__hU(jm_getWaypointRunnableLogHelper_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this)), MultipassWaypointPathRunnable__uget_pathFindingLayer(this)) ))
+        (( jm_end_1__hO__xPathFindingLayerInterface(jm_getWaypointRunnableLogHelper_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this)), MultipassWaypointPathRunnable__uget_pathFindingLayer(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -339,11 +339,11 @@ MultipassWaypointPathRunnable__m_processEndRunnable_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(MultipassWaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setRunning_1__hZ(this, 0) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

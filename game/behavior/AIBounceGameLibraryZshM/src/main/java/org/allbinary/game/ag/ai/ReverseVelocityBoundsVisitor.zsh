@@ -80,7 +80,7 @@ functions -M ReverseVelocityBoundsVisitor__m_getY_0 1 1
 ReverseVelocityBoundsVisitor__m_minX_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( (jt(jb((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this))) < 0))) && (jexc == 0)) )); then
-        (( jm_multiplyint_1__hI(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), ((-1))) ))
+        (( jm_multiplyint_1__hI__xint(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), ((-1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -93,7 +93,7 @@ functions -M ReverseVelocityBoundsVisitor__m_minX_0 1 1
 ReverseVelocityBoundsVisitor__m_maxX_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( (jt(jb((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this))) > 0))) && (jexc == 0)) )); then
-        (( jm_multiplyint_1__hI(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), ((-1))) ))
+        (( jm_multiplyint_1__hI__xint(jm_getVelocityXBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), ((-1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -106,7 +106,7 @@ functions -M ReverseVelocityBoundsVisitor__m_maxX_0 1 1
 ReverseVelocityBoundsVisitor__m_minY_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( (jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this))) < 0))) && (jexc == 0)) )); then
-        (( jm_multiplyint_1__hI(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), ((-1))) ))
+        (( jm_multiplyint_1__hI__xint(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), ((-1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -119,7 +119,7 @@ functions -M ReverseVelocityBoundsVisitor__m_minY_0 1 1
 ReverseVelocityBoundsVisitor__m_maxY_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( (jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this))) > 0))) && (jexc == 0)) )); then
-        (( jm_multiplyint_1__hI(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), ((-1))) ))
+        (( jm_multiplyint_1__hI__xint(jm_getVelocityYBasicDecimalP_0(ReverseVelocityBoundsVisitor__uget_velocityInterface(this)), ((-1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

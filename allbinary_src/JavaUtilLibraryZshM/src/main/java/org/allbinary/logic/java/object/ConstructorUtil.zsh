@@ -53,7 +53,7 @@ ConstructorUtil__new_0() {
 functions -M ConstructorUtil__new_0 0 0
 ConstructorUtil__s_viewAll_2__pOS() {
     local -i p_myClass=${1/#$jMIN/$jMINX} p_lineBreak=${2/#$jMIN/$jMINX}
-    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_constructor=0 l_index=0 jfirst_N66843=0
+    local -i l_myClass=0 l_lineBreak=0 l_stringBuffer=0 l_constructor=0 l_index=0 jfirst_N66868=0
     (( ConstructorUtil__clinit() ))
     (( l_myClass = p_myClass ))
     (( l_lineBreak = p_lineBreak ))
@@ -65,25 +65,25 @@ ConstructorUtil__s_viewAll_2__pOS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_bb987be1f4e57ff4))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_bb987be1f4e57ff4))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N66843 = 1 ))
+    (( jfirst_N66868 = 1 ))
     while true; do
-        if (( (!jfirst_N66843) )); then
+        if (( (!jfirst_N66868) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66843 = 0 ))
+        (( jfirst_N66868 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_constructor))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS__x0_String(jr_aget(l_constructor, l_index), l_lineBreak)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, ConstructorUtil__s_view_2__hOS__xConstructor_String(jr_aget(l_constructor, l_index), l_lineBreak)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -97,7 +97,7 @@ ConstructorUtil__s_viewAll_2__pOS() {
 functions -M ConstructorUtil__s_viewAll_2__pOS 2 2
 ConstructorUtil__s_view_2__pOS() {
     local -i p_constructor=${1/#$jMIN/$jMINX} p_lineBreak=${2/#$jMIN/$jMINX}
-    local -i l_constructor=0 l_lineBreak=0 l_commonSeps=0 l_stringBuffer=0 l_classes=0 l_index=0 jfirst_N67322=0
+    local -i l_constructor=0 l_lineBreak=0 l_commonSeps=0 l_stringBuffer=0 l_classes=0 l_index=0 jfirst_N67415=0
     (( ConstructorUtil__clinit() ))
     (( l_constructor = p_constructor ))
     (( l_lineBreak = p_lineBreak ))
@@ -110,7 +110,7 @@ ConstructorUtil__s_view_2__pOS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_constructor)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(l_constructor)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -119,28 +119,28 @@ ConstructorUtil__s_view_2__pOS() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N67322 = 1 ))
+        (( jfirst_N67415 = 1 ))
         while true; do
-            if (( (!jfirst_N67322) )); then
+            if (( (!jfirst_N67415) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N67322 = 0 ))
+            (( jfirst_N67415 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_classes))))) || (jexc != 0)) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_aget(l_classes, l_index))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(jr_aget(l_classes, l_index))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_COLON(l_commonSeps)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COLON(l_commonSeps)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_appendint_1__hI(l_stringBuffer, l_index) ))
+            (( jm_appendint_1__hI__xint(l_stringBuffer, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -148,7 +148,7 @@ ConstructorUtil__s_view_2__pOS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_lineBreak) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_lineBreak) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

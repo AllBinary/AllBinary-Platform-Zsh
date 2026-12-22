@@ -97,7 +97,7 @@ GameGraphicsResourceUtil__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(GameGraphicsResourceUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(GameGraphicsResourceUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -134,28 +134,28 @@ GameGraphicsResourceUtil__m_getString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
         (( l_graphicsFeature = jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jm_isFeature_1__hU(l_features, jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
+    elif (( (jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
         (( l_graphicsFeature = jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jm_isFeature_1__hU(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
+    elif (( (jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
         (( l_graphicsFeature = jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
+    elif (( (jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
         (( l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -179,7 +179,7 @@ GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -187,28 +187,28 @@ GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFeature_1__hU(l_features, jgetf_VECTOR_GRAPHICS(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_VECTOR_GRAPHICS(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
         :
     elif (( (jexc != 0) )); then
         (( 0 )); return
-    elif (( (jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
+    elif (( (jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory))) && (jexc == 0)) )); then
         if (( (jt(jb((jt(jb((l_graphicsFeature == jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)))) || jt(jb((l_graphicsFeature == jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory))))))) && (jexc == 0)) )); then
             :
         elif (( (jexc != 0) )); then
             (( 0 )); return
         elif (( (jt(jb((l_graphicsFeature == jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory)))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, GameGraphicsResourceUtil__uget_SPRITE(this)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, GameGraphicsResourceUtil__uget_SPRITE(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         elif (( (jt(jb((l_graphicsFeature == jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory)))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, GameGraphicsResourceUtil__uget_QUARTER(this)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, GameGraphicsResourceUtil__uget_QUARTER(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_append_1__hS(l_stringBuffer, GameGraphicsResourceUtil__uget_SPRITE(this)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, GameGraphicsResourceUtil__uget_SPRITE(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -223,7 +223,7 @@ GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     elif (( (jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jgetf_OBJ_MODEL(CanvasStrings__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_OBJ_MODEL(CanvasStrings__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

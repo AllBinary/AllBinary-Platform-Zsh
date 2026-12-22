@@ -159,7 +159,7 @@ RootCategoryPropertiesAbstract__m_getFileName_0() {
 functions -M RootCategoryPropertiesAbstract__m_getFileName_0 1 1
 RootCategoryPropertiesAbstract__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M RootCategoryPropertiesAbstract__m_isValid_0 1 1
@@ -185,7 +185,7 @@ RootCategoryPropertiesAbstract__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_categoryVector, RootCategoryPropertiesAbstract__uget_category(this)) ))
+    (( jm_add_1__hO__xAny(l_categoryVector, RootCategoryPropertiesAbstract__uget_category(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

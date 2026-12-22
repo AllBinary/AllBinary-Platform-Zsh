@@ -74,44 +74,44 @@ LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLa
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_topLeftGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterface, jm_getXP_0(l_layerInterface), jm_getYP_0(l_layerInterface)) ))
+    (( l_topLeftGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII__xint_int(l_geographicMapInterface, jm_getXP_0(l_layerInterface), jm_getYP_0(l_layerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_topRightGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterface, ji((jm_getXP_0(l_layerInterface) + jm_getWidth_0(l_layerInterface))), jm_getYP_0(l_layerInterface)) ))
+    (( l_topRightGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII__xint_int(l_geographicMapInterface, ji((jm_getXP_0(l_layerInterface) + jm_getWidth_0(l_layerInterface))), jm_getYP_0(l_layerInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_bottomLeftGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterface, jm_getXP_0(l_layerInterface), ji((jm_getYP_0(l_layerInterface) + jm_getHeight_0(l_layerInterface)))) ))
+    (( l_bottomLeftGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII__xint_int(l_geographicMapInterface, jm_getXP_0(l_layerInterface), ji((jm_getYP_0(l_layerInterface) + jm_getHeight_0(l_layerInterface)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_bottomRightGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterface, ji((jm_getXP_0(l_layerInterface) + jm_getWidth_0(l_layerInterface))), ji((jm_getYP_0(l_layerInterface) + jm_getHeight_0(l_layerInterface)))) ))
+    (( l_bottomRightGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII__xint_int(l_geographicMapInterface, ji((jm_getXP_0(l_layerInterface) + jm_getWidth_0(l_layerInterface))), ji((jm_getYP_0(l_layerInterface) + jm_getHeight_0(l_layerInterface)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_topLeftGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) )); then
-        (( jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_topLeftGeographicMapCellPosition) ))
+        (( jm_add_1__hO__xAny(l_reusableList, l_topLeftGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     if (( jt(jb((jt(jb((l_topRightGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jb((l_topLeftGeographicMapCellPosition != l_topRightGeographicMapCellPosition)))))) )); then
-        (( jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_topRightGeographicMapCellPosition) ))
+        (( jm_add_1__hO__xAny(l_reusableList, l_topRightGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    if (( (jt(jb((jt(jb((l_bottomLeftGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomLeftGeographicMapCellPosition)))))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomLeftGeographicMapCellPosition) ))
+    if (( (jt(jb((jt(jb((l_bottomLeftGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO__xAny(l_reusableList, l_bottomLeftGeographicMapCellPosition)))))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(l_reusableList, l_bottomLeftGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jt(jb((l_bottomRightGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomRightGeographicMapCellPosition)))))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomRightGeographicMapCellPosition) ))
+    if (( (jt(jb((jt(jb((l_bottomRightGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO__xAny(l_reusableList, l_bottomRightGeographicMapCellPosition)))))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(l_reusableList, l_bottomRightGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -134,44 +134,44 @@ LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBin
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_topLeftGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterface, ji((jm_getXP_0(l_layerInterface) + l_dx)), ji((jm_getYP_0(l_layerInterface) + l_dy))) ))
+    (( l_topLeftGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII__xint_int(l_geographicMapInterface, ji((jm_getXP_0(l_layerInterface) + l_dx)), ji((jm_getYP_0(l_layerInterface) + l_dy))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_topRightGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterface, ji((ji((jm_getXP_0(l_layerInterface) + jm_getWidth_0(l_layerInterface))) + l_dx)), ji((jm_getYP_0(l_layerInterface) + l_dy))) ))
+    (( l_topRightGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII__xint_int(l_geographicMapInterface, ji((ji((jm_getXP_0(l_layerInterface) + jm_getWidth_0(l_layerInterface))) + l_dx)), ji((jm_getYP_0(l_layerInterface) + l_dy))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_bottomLeftGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterface, ji((jm_getXP_0(l_layerInterface) + l_dx)), ji((ji((jm_getYP_0(l_layerInterface) + jm_getHeight_0(l_layerInterface))) + l_dy))) ))
+    (( l_bottomLeftGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII__xint_int(l_geographicMapInterface, ji((jm_getXP_0(l_layerInterface) + l_dx)), ji((ji((jm_getYP_0(l_layerInterface) + jm_getHeight_0(l_layerInterface))) + l_dy))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_bottomRightGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterface, ji((ji((jm_getXP_0(l_layerInterface) + jm_getWidth_0(l_layerInterface))) + l_dx)), ji((ji((jm_getYP_0(l_layerInterface) + jm_getHeight_0(l_layerInterface))) + l_dy))) ))
+    (( l_bottomRightGeographicMapCellPosition = jm_getCellPositionAtXYNoThrow_2__hII__xint_int(l_geographicMapInterface, ji((ji((jm_getXP_0(l_layerInterface) + jm_getWidth_0(l_layerInterface))) + l_dx)), ji((ji((jm_getYP_0(l_layerInterface) + jm_getHeight_0(l_layerInterface))) + l_dy))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_topLeftGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) )); then
-        (( jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_topLeftGeographicMapCellPosition) ))
+        (( jm_add_1__hO__xAny(l_reusableList, l_topLeftGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     if (( jt(jb((jt(jb((l_topRightGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jb((l_topLeftGeographicMapCellPosition != l_topRightGeographicMapCellPosition)))))) )); then
-        (( jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_topRightGeographicMapCellPosition) ))
+        (( jm_add_1__hO__xAny(l_reusableList, l_topRightGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    if (( (jt(jb((jt(jb((l_bottomLeftGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomLeftGeographicMapCellPosition)))))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomLeftGeographicMapCellPosition) ))
+    if (( (jt(jb((jt(jb((l_bottomLeftGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO__xAny(l_reusableList, l_bottomLeftGeographicMapCellPosition)))))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(l_reusableList, l_bottomLeftGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jt(jb((l_bottomRightGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomRightGeographicMapCellPosition)))))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomRightGeographicMapCellPosition) ))
+    if (( (jt(jb((jt(jb((l_bottomRightGeographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) && jt(jnot(jm_contains_1__hO__xAny(l_reusableList, l_bottomRightGeographicMapCellPosition)))))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(l_reusableList, l_bottomRightGeographicMapCellPosition) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

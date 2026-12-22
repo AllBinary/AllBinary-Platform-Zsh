@@ -97,7 +97,7 @@ TrueTypeFontUtilBase__init_1() {
     (( TrueTypeFontUtilBase__uset_fontSize(this, ji(((ji((20 + 6))) * TrueTypeFontUtilBase__uget_scale(this)))) ))
     (( TrueTypeFontUtilBase__uset_baseCharWidth(this, ji((TrueTypeFontUtilBase__uget_fontSize(this) + (ji((6 * TrueTypeFontUtilBase__uget_scale(this))))))) ))
     (( TrueTypeFontUtilBase__uset_cellSize(this, ji((TrueTypeFontUtilBase__uget_fontSize(this) + (ji((6 * TrueTypeFontUtilBase__uget_scale(this))))))) ))
-    (( TrueTypeFontUtilBase__uset_textureSize(this, jm_getAsTextureSize_1__hI(this, ji((TrueTypeFontUtilBase__uget_CELLS_PER_ROW(this) * TrueTypeFontUtilBase__uget_cellSize(this))))) ))
+    (( TrueTypeFontUtilBase__uset_textureSize(this, jm_getAsTextureSize_1__hI__xint(this, ji((TrueTypeFontUtilBase__uget_CELLS_PER_ROW(this) * TrueTypeFontUtilBase__uget_cellSize(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

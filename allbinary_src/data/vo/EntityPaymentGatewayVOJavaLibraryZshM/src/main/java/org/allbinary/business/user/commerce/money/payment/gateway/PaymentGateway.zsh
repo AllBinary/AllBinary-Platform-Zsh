@@ -79,27 +79,27 @@ PaymentGateway__m_getFormData_1__pO__xHashMap() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PaymentGateway__uset_enable(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(jgetf_ENABLE(EntryData__s_getInstance_0()))))) ))
+    (( PaymentGateway__uset_enable(this, jm_getNonNull_1__hS__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(jgetf_ENABLE(EntryData__s_getInstance_0()))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PaymentGateway__uset_paymentMethod(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentData__sget_METHOD())))) ))
+    (( PaymentGateway__uset_paymentMethod(this, jm_getNonNull_1__hS__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentData__sget_METHOD())))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PaymentGateway__uset_mode(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_MODE())))) ))
+    (( PaymentGateway__uset_mode(this, jm_getNonNull_1__hS__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_MODE())))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PaymentGateway__uset_testProtocol(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTPROTOCOL())))) ))
+    (( PaymentGateway__uset_testProtocol(this, jm_getNonNull_1__hS__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTPROTOCOL())))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PaymentGateway__uset_testServer(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTSERVER())))) ))
+    (( PaymentGateway__uset_testServer(this, jm_getNonNull_1__hS__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTSERVER())))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PaymentGateway__uset_testPort(this, jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTPORT())))) ))
+    (( PaymentGateway__uset_testPort(this, jm_getNonNull_1__hS__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTPORT())))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -766,7 +766,7 @@ PaymentGateway__m_setTimeEntered_1__pS() {
 functions -M PaymentGateway__m_setTimeEntered_1__pS 2 2
 PaymentGateway__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toHashMap_1__hZ(this, 1) )); return
+    (( jm_toHashMap_1__hZ__xboolean(this, 1) )); return
     (( 0 )); return
 }
 functions -M PaymentGateway__m_toHashMap_0 1 1
@@ -835,11 +835,11 @@ PaymentGateway__m_toHashMap_1__pZ() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_USERNAME()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_userName(this))) ))
+        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_USERNAME()), jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_userName(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_PASSWORD()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_password(this))) ))
+        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_PASSWORD()), jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_password(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -890,35 +890,35 @@ PaymentGateway__m_toHashMap_1__pZ() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL1()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special1(this))) ))
+        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL1()), jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special1(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL2()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special2(this))) ))
+        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL2()), jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special2(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL3()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special3(this))) ))
+        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL3()), jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special3(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL4()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special4(this))) ))
+        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL4()), jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special4(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL5()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special5(this))) ))
+        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL5()), jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special5(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL6()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special6(this))) ))
+        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL6()), jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special6(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL7()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special7(this))) ))
+        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL7()), jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special7(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL8()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special8(this))) ))
+        (( jm_put_2__hSS(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL8()), jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special8(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -970,7 +970,7 @@ PaymentGateway__m_toHashMap_1__pZ() {
 functions -M PaymentGateway__m_toHashMap_1__pZ 2 2
 PaymentGateway__m_toVector_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toVector_1__hZ(this, 1) )); return
+    (( jm_toVector_1__hZ__xboolean(this, 1) )); return
     (( 0 )); return
 }
 functions -M PaymentGateway__m_toVector_0 1 1
@@ -982,110 +982,55 @@ PaymentGateway__m_toVector_1__pZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_enable(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_enable(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_storeName(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_storeName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, jm_getName_0(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, jm_getName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_paymentMethod(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_paymentMethod(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_mode(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_mode(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_testProtocol(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_testProtocol(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_testServer(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_testServer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_testPort(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_testPort(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_testPath(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_testPath(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_serverProtocol(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_serverProtocol(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_server(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_server(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_serverPort(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_serverPort(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_serverPath(this)) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    if (( jt(l_isEncrypted) )); then
-        (( l_superCrypt = SuperCrypt__new_1(PaymentGatewayData__sget_CRYPTNUM()) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-        (( jm_add_1__hS(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_userName(this))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-        (( jm_add_1__hS(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_password(this))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-    else
-        (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_userName(this)) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-        (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_password(this)) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-    fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_timeout(this)) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_proxyProtocol(this)) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_proxyServer(this)) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_proxyPort(this)) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_proxyPath(this)) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_proxyUserName(this)) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_proxyPassword(this)) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_proxyTimeout(this)) ))
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_serverPath(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1094,76 +1039,131 @@ PaymentGateway__m_toVector_1__pZ() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hS(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special1(this))) ))
+        (( jm_add_1__hO__xAny(l_updateVector, jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_userName(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hS(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special2(this))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-        (( jm_add_1__hS(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special3(this))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-        (( jm_add_1__hS(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special4(this))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-        (( jm_add_1__hS(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special5(this))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-        (( jm_add_1__hS(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special6(this))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-        (( jm_add_1__hS(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special7(this))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-        (( jm_add_1__hS(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special8(this))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-        (( jm_add_1__hS(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special9(this))) ))
+        (( jm_add_1__hO__xAny(l_updateVector, jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_password(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_special1(this)) ))
+        (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_userName(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_special2(this)) ))
+        (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_password(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_special3(this)) ))
+    fi
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_timeout(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_proxyProtocol(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_proxyServer(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_proxyPort(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_proxyPath(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_proxyUserName(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_proxyPassword(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_proxyTimeout(this)) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( jt(l_isEncrypted) )); then
+        (( l_superCrypt = SuperCrypt__new_1(PaymentGatewayData__sget_CRYPTNUM()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_special4(this)) ))
+        (( jm_add_1__hO__xAny(l_updateVector, jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special1(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_special5(this)) ))
+        (( jm_add_1__hO__xAny(l_updateVector, jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special2(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_special6(this)) ))
+        (( jm_add_1__hO__xAny(l_updateVector, jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special3(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_special7(this)) ))
+        (( jm_add_1__hO__xAny(l_updateVector, jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special4(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_special8(this)) ))
+        (( jm_add_1__hO__xAny(l_updateVector, jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special5(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hS(l_updateVector, PaymentGateway__uget_special9(this)) ))
+        (( jm_add_1__hO__xAny(l_updateVector, jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special6(this))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_add_1__hO__xAny(l_updateVector, jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special7(this))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_add_1__hO__xAny(l_updateVector, jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special8(this))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_add_1__hO__xAny(l_updateVector, jm_encrypt_1__hS__xString(l_superCrypt, PaymentGateway__uget_special9(this))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    else
+        (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_special1(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_special2(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_special3(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_special4(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_special5(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_special6(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_special7(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_special8(this)) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_add_1__hO__xAny(l_updateVector, PaymentGateway__uget_special9(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -102,15 +102,15 @@ ImageComparisonResultFrameCacheable__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_classNameOf(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_classNameOf(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_fba78a80810c6ddb))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_fba78a80810c6ddb))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendlong_1__hO(l_stringBuffer, jm_getFrame_0(this)) ))
+    (( jm_appendlong_1__hL__xlong(l_stringBuffer, jm_longValue_0(jm_getFrame_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

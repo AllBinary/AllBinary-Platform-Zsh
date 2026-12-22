@@ -72,7 +72,7 @@ SecretComposite__m_encrypt_1__pA__xbyteA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this)) ))
+    (( jm_init_2__hIO__xint_SecretKey(SecretComposite__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -84,25 +84,25 @@ SecretComposite__m_decrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
     local -i l_array=0
     (( l_array = p_array ))
-    (( jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this)) ))
+    (( jm_init_2__hIO__xint_SecretKey(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_mutilate_1__hU(this, jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array)) )); return
+    (( jm_mutilate_1__hA__xbyteA(this, jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array)) )); return
     (( 0 )); return
 }
 functions -M SecretComposite__m_decrypt_1__pA__xbyteA 2 2
 SecretComposite__m_mutilate_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
-    local -i l_array=0 l_index=0 jfirst_N66844=0 l_value=0
+    local -i l_array=0 l_index=0 jfirst_N66926=0 l_value=0
     (( l_array = p_array ))
     (( l_index = 0 ))
-    (( jfirst_N66844 = 1 ))
+    (( jfirst_N66926 = 1 ))
     while true; do
-        if (( (!jfirst_N66844) )); then
+        if (( (!jfirst_N66926) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66844 = 0 ))
+        (( jfirst_N66926 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(SecretComposite__uget_key(this)))))) || (jexc != 0)) )); then
             break
         fi

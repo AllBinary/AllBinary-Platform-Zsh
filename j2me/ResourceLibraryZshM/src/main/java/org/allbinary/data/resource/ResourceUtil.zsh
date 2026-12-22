@@ -95,7 +95,7 @@ ResourceUtil__m_setLoadingPaths_2__pSS() {
     local -i l_path=0 l_ext=0
     (( l_path = p_path ))
     (( l_ext = p_ext ))
-    (( jm_putF_3__hSOS__xString_0_String(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str(jr_lit(jls_482edfa5d397afc1))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_str(jr_lit(jls_482edfa5d397afc1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,7 +106,7 @@ ResourceUtil__m_setClassLoader_1__pO__xClassLoader() {
     local -i this=${1/#$jMIN/$jMINX} p_classLoader=${2/#$jMIN/$jMINX}
     local -i l_classLoader=0
     (( l_classLoader = p_classLoader ))
-    (( jm_putF_3__hSOS__xString_0_String(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_02a9d31d4de8db95))), jr_classNameOf(l_classLoader))), this, jr_str(jr_lit(jls_205946cd36297f78))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_02a9d31d4de8db95))), jr_classNameOf(l_classLoader))), this, jr_str(jr_lit(jls_205946cd36297f78))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -118,17 +118,17 @@ ResourceUtil__m_getResourceAsStream_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0 l_inputStream=0
     (( l_resource = p_resource ))
-    (( l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 2) ))
+    (( l_inputStream = jm_getResourceAsStreamAtStart_2__hSI__xString_int(this, l_resource, 2) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_inputStream == 0))) )); then
-        (( l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 1) ))
+        (( l_inputStream = jm_getResourceAsStreamAtStart_2__hSI__xString_int(this, l_resource, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((l_inputStream == 0))) )); then
-            (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_b667dc9f8bec306d))), l_resource)))) ))
+            (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_b667dc9f8bec306d))), l_resource)))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

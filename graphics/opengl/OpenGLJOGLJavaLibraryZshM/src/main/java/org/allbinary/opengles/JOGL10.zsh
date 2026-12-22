@@ -86,7 +86,7 @@ JOGL10__init_2() {
     fi
     (( JOGL10__initFields(this) ))
     (( JOGL10__uset_gl10(this, l_gl2) ))
-    (( JOGL10__uset_glu(this, GLU__s_createGLU_1__hO(JOGL10__uget_gl10(this))) ))
+    (( JOGL10__uset_glu(this, GLU__s_createGLU_1__hO__xGL2(JOGL10__uget_gl10(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

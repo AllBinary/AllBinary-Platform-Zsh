@@ -10,8 +10,7 @@
 typeset -gi RemoteInfo__sinit=0
 typeset -gi RemoteInfo__sv_NEW_PLAYER_ID=0
 RemoteInfo__sget_NEW_PLAYER_ID() {
-    (( RemoteInfo__clinit() ))
-    (( RemoteInfo__sv_NEW_PLAYER_ID )); return
+    (( 0 )); return
 }
 functions -M RemoteInfo__sget_NEW_PLAYER_ID 0 0
 RemoteInfo__sset_NEW_PLAYER_ID() {

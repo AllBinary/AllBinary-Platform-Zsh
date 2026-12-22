@@ -90,7 +90,7 @@ ImageComparisonWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent(
     local -i this=${1/#$jMIN/$jMINX} p_capturedImageWorkerResultsEvent=${2/#$jMIN/$jMINX}
     local -i l_capturedImageWorkerResultsEvent=0
     (( l_capturedImageWorkerResultsEvent = p_capturedImageWorkerResultsEvent ))
-    (( jm_add_1__hO__xCapturedImageWorkerResultsEvent(ImageComparisonWorker__uget_bufferedImageVector(this), l_capturedImageWorkerResultsEvent) ))
+    (( jm_add_1__hO__xAny(ImageComparisonWorker__uget_bufferedImageVector(this), l_capturedImageWorkerResultsEvent) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -120,11 +120,11 @@ ImageComparisonWorker__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_timeHelper=0 l_capturedImageWorkerResultsEvent=0 l_imageComparisonResult=0 l_frame=0 l_imageComparisonResultFrameCacheable=0 l_message=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(ImageComparisonWorker__uget_logUtil(this), jgetf_START(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ImageComparisonWorker__uget_logUtil(this), jgetf_START(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setRunning_1__hZ(this, 1) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -136,21 +136,21 @@ ImageComparisonWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_isFrameAllowed_1__hI(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), ImageComparisonWorker__uget_index2(this))) && (jexc == 0)) )); then
+        if (( (jt(jm_isFrameAllowed_1__hI__xint(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), ImageComparisonWorker__uget_index2(this))) && (jexc == 0)) )); then
             (( l_capturedImageWorkerResultsEvent = jr_newArray(2) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jr_aset(l_capturedImageWorkerResultsEvent, 0, jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 0)) ))
+            (( jr_aset(l_capturedImageWorkerResultsEvent, 0, jm_get_1__hI__xint(ImageComparisonWorker__uget_bufferedImageVector(this), 0)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jr_aset(l_capturedImageWorkerResultsEvent, 1, jm_get_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 1)) ))
+            (( jr_aset(l_capturedImageWorkerResultsEvent, 1, jm_get_1__hI__xint(ImageComparisonWorker__uget_bufferedImageVector(this), 1)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jb((jt(jm_isImageValid_1__hU(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)))) && jt(jm_isImageValid_1__hU(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1))))))) && (jexc == 0)) )); then
-                (( l_imageComparisonResult = jm_compare_5__hUUUUI__x0_0_0_0_int(ImageComparisonWorker__uget_imageComparator(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), 0) ))
+            if (( (jt(jb((jt(jm_isImageValid_1__hO__xBufferedImage(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)))) && jt(jm_isImageValid_1__hO__xBufferedImage(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1))))))) && (jexc == 0)) )); then
+                (( l_imageComparisonResult = jm_compare_5__hOOOOI__xBufferedImage_BufferedImage_Long_Long_int(ImageComparisonWorker__uget_imageComparator(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), 0) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -162,22 +162,22 @@ ImageComparisonWorker__m_run_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_add_1__hO__xImageComparisonResultFrameCacheable(ImageComparisonResultCacheSingleton__s_getInstance_0(), l_imageComparisonResultFrameCacheable) ))
+                (( jm_add_1__hO__xCacheableInterface(ImageComparisonResultCacheSingleton__s_getInstance_0(), l_imageComparisonResultFrameCacheable) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_fireEvent_1__hO__xImageComparisonResultsEvent(this, ImageComparisonResultsEvent__new_2(this, l_imageComparisonResult)) ))
+                (( jm_fireEvent_1__hO__xAllBinaryEventObject(this, ImageComparisonResultsEvent__new_2(this, l_imageComparisonResult)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(ImageComparisonWorker__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hO__xLong(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_9fdb51f4df17b9de))), jm_toString_0(l_imageComparisonResult)), jr_str(jr_lit(jls_4596e50e0599599a))), l_frame)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(ImageComparisonWorker__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_9fdb51f4df17b9de))), jm_toString_0(l_imageComparisonResult)), jr_str(jr_lit(jls_4596e50e0599599a))), jm_longValue_0(l_frame))), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             else
-                (( jm_putF_3__hSOS__xString_0_String(ImageComparisonWorker__uget_logUtil(this), jr_str(jr_lit(jls_23161769e4c4ad77)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(ImageComparisonWorker__uget_logUtil(this), jr_str(jr_lit(jls_23161769e4c4ad77)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -185,24 +185,24 @@ ImageComparisonWorker__m_run_0() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_removeAt_1(ImageComparisonWorker__uget_bufferedImageVector(this), 0) ))
+        (( jm_remove_1__hO__xAny(ImageComparisonWorker__uget_bufferedImageVector(this), Integer__s_valueOf_1__hI(0)) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( ImageComparisonWorker__uset_index2(this, ji((ImageComparisonWorker__uget_index2(this) + 1))) ))
-        (( l_message = jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5d71473a3180b40a))), ImageComparisonWorker__uget_index2(this)), jgetf_ELAPSED(CommonLabels__s_getInstance_0())), jm_getElapsedTNT_0(l_timeHelper))) ))
+        (( l_message = jm_toString_0(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_5d71473a3180b40a))), ImageComparisonWorker__uget_index2(this)), jgetf_ELAPSED(CommonLabels__s_getInstance_0())), jm_getElapsedTNT_0(l_timeHelper))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(ImageComparisonWorker__uget_logUtil(this), l_message, this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ImageComparisonWorker__uget_logUtil(this), l_message, this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setRunning_1__hZ(this, 0) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(ImageComparisonWorker__uget_logUtil(this), jgetf_END(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ImageComparisonWorker__uget_logUtil(this), jgetf_END(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -211,7 +211,7 @@ ImageComparisonWorker__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(ImageComparisonWorker__uget_logUtil(this), jgetf_EXCEPTION(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ImageComparisonWorker__uget_logUtil(this), jgetf_EXCEPTION(ImageComparisonWorker__uget_commonStrings(this)), this, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

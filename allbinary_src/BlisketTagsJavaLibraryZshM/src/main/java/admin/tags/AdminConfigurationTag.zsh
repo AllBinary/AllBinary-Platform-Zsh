@@ -37,11 +37,11 @@ AdminConfigurationTag__init_0() {
         (( 0 )); return
     fi
     (( AdminConfigurationTag__initFields(this) ))
-    (( jm_setTagHelperFactory_1__hO__xAdminConfigurationHelperFactory(this, AdminConfigurationHelperFactory__new_0()) ))
+    (( jm_setTagHelperFactory_1__hO__xTagHelperFactoryInterface(this, AdminConfigurationHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTagRequestHelperFactory_1__hO__xAdminConfigurationRequestHelperFactory(this, AdminConfigurationRequestHelperFactory__new_0()) ))
+    (( jm_setTagRequestHelperFactory_1__hO__xTagHelperFactoryInterface(this, AdminConfigurationRequestHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

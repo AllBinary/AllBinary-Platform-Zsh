@@ -85,13 +85,13 @@ NumberStringHudFactory__s_getInstance_0() {
 functions -M NumberStringHudFactory__s_getInstance_0 0 0
 NumberStringHudFactory__m_createHud_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N69440=0 l_e=0 l_logUtil=0 l_commonStrings=0
+    local -i jret_N69458=0 l_e=0 l_logUtil=0 l_commonStrings=0
     while true; do
-        (( jret_N69440 = NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0())) ))
+        (( jret_N69458 = NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N69440 )); return
+        (( jret_N69458 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -105,7 +105,7 @@ NumberStringHudFactory__m_createHud_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

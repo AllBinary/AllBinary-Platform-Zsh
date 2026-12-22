@@ -79,7 +79,7 @@ EditCssStyleValidation__init_b_1() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
     local -i l_hashMap=0
     (( l_hashMap = p_hashMap ))
-    (( CssStyleValidation__init_1(this, l_hashMap) ))
+    (( CssStyleValidation__init_b_1(this, l_hashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,7 +127,7 @@ EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument() {
 functions -M EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument 2 2
 EditCssStyleValidation__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_styleNode=0 l_size=0 l_i=0 jfirst_N69724=0 l_styleDomNodeInterface=0
+    local -i l_document=0 l_node=0 l_styleNode=0 l_size=0 l_i=0 jfirst_N69788=0 l_styleDomNodeInterface=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, jgetf_NAME(StylesData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
@@ -141,7 +141,7 @@ EditCssStyleValidation__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO__xDocument(ColorsView__new_0(), l_document)) ))
+    (( jm_appendChild_1__hO__xNode(l_styleNode, jm_toXmlNode_1__hO__xDocument(ColorsView__new_0(), l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -150,20 +150,20 @@ EditCssStyleValidation__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N69724 = 1 ))
+    (( jfirst_N69788 = 1 ))
     while true; do
-        if (( (!jfirst_N69724) )); then
+        if (( (!jfirst_N69788) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N69724 = 0 ))
+        (( jfirst_N69788 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( l_styleDomNodeInterface = jm_get_1__hI(EditCssStyleValidation__uget_cssStyleElementVector(this), l_i) ))
+        (( l_styleDomNodeInterface = jm_get_1__hI__xint(EditCssStyleValidation__uget_cssStyleElementVector(this), l_i) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface, l_document)) ))
+        (( jm_appendChild_1__hO__xNode(l_styleNode, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi

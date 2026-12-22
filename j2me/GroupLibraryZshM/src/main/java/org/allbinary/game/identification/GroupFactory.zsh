@@ -107,7 +107,7 @@ GroupFactory__m_getNextGroupByName_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setName_1__hS(l_group, l_name) ))
+    (( jm_setName_1__hS__xString(l_group, l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -152,16 +152,16 @@ GroupFactory__m_init_2__pIA__xshort_StringA() {
         elif (( (jexc != 0) )); then
             break
         else
-            (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+            (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_name = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, l_TEAM), l_size)) ))
+            (( l_name = jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(l_stringMaker, l_TEAM), l_size)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( jm_add_1__hO__xGroup(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3)))))) ))
+        (( jm_add_1__hO__xAny(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3)))))) ))
         if (( (jexc != 0) )); then
             break
         fi

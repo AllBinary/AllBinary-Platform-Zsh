@@ -83,11 +83,11 @@ PreLogUtil__s_put_3__pSOS() {
             (( 0 )); return
         fi
     fi
-    (( l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_anyType))) ))
+    (( l_className = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_anyType))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_message = jm_getS_3__hSSS(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage) ))
+    (( l_message = jm_getS_3__hSSS__xString_String_String(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,7 +116,7 @@ PreLogUtil__s_putOE_4__pSOSO() {
             (( 0 )); return
         fi
     fi
-    (( l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_anyType))) ))
+    (( l_className = jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_anyType))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -138,7 +138,7 @@ PreLogUtil__s_putS_3__pSSS() {
     (( l_specialMessage = p_specialMessage ))
     (( l_className = p_className ))
     (( l_functionName = p_functionName ))
-    (( l_message = jm_getS_3__hSSS(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage) ))
+    (( l_message = jm_getS_3__hSSS__xString_String_String(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

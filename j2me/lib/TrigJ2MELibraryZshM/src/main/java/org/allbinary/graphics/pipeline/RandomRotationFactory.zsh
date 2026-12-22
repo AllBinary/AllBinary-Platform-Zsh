@@ -92,7 +92,7 @@ RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_rotateToAngle_1__hU(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI(this, l_howMuch))) ))
+    (( jm_rotateToAngle_1__hO__xAngle(l_graphicsPipe, jm_getAt_1__hI__xint(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI__xint(this, l_howMuch))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -104,7 +104,7 @@ RandomRotationFactory__m_getNextRandomAngle_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_howMuch=${2/#$jMIN/$jMINX}
     local -i l_howMuch=0
     (( l_howMuch = p_howMuch ))
-    (( jm_getNextInt_1__hI(RandomRotationFactory__uget_myRandomFactory(this), ji((l_howMuch * 10))) )); return
+    (( jm_getNextInt_1__hI__xint(RandomRotationFactory__uget_myRandomFactory(this), ji((l_howMuch * 10))) )); return
     (( 0 )); return
 }
 functions -M RandomRotationFactory__m_getNextRandomAngle_1__pI 2 2

@@ -64,7 +64,7 @@ functions -M PaymentGatewayComponent__new_2 2 2
 PaymentGatewayComponent__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_paymentType=0 l_paymentGatewayDomNodeFactoryInterface=0 l_domNodeInterface=0
-    (( l_paymentType = jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(PaymentGatewayComponent__uget_paymentGatewayInterface(this))) ))
+    (( l_paymentType = jm_get_1__hS__xString(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(PaymentGatewayComponent__uget_paymentGatewayInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -72,7 +72,7 @@ PaymentGatewayComponent__m_addDomNodeInterfaces_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_domNodeInterface = jm_getInstance_1__hO(l_paymentGatewayDomNodeFactoryInterface, PaymentGatewayComponent__uget_paymentGatewayInterface(this)) ))
+    (( l_domNodeInterface = jm_getInstance_1__hO__xPaymentGatewayInterface(l_paymentGatewayDomNodeFactoryInterface, PaymentGatewayComponent__uget_paymentGatewayInterface(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,25 +85,25 @@ PaymentGatewayComponent__m_addDomNodeInterfaces_0() {
 functions -M PaymentGatewayComponent__m_addDomNodeInterfaces_0 1 1
 PaymentGatewayComponent__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N70798=0 l_e=0 l_error=0
+    local -i jret_N70854=0 l_e=0 l_error=0
     while true; do
         (( jm_addDomNodeInterfaces_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70798 = HttpStoreComponentView__m_view_0(this) ))
+        (( jret_N70854 = HttpStoreComponentView__m_view_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70798 )); return
+        (( jret_N70854 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_2cd389f23c7b5aab)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(PaymentGatewayComponent__uget_logUtil(this), jgetf_EXCEPTION(PaymentGatewayComponent__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(PaymentGatewayComponent__uget_logUtil(this), jgetf_EXCEPTION(PaymentGatewayComponent__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

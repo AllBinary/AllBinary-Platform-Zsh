@@ -77,7 +77,7 @@ TrackingEventCircularStaticPool__s_getInstance_0() {
 functions -M TrackingEventCircularStaticPool__s_getInstance_0 0 0
 TrackingEventCircularStaticPool__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0()) ))
+    (( jm_initAllBinaryEventCircularPool_1__hO__xAllBinaryEventObjectFactoryInterface(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

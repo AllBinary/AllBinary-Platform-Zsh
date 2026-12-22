@@ -44,7 +44,7 @@ SoftwareInformation__init_3() {
     (( SoftwareInformation__initFields(this) ))
     (( SoftwareInformation__uset_name(this, l_name) ))
     (( SoftwareInformation__uset_version(this, l_version) ))
-    (( SoftwareInformation__uset_shortName(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_shortName), KotlinUtil__s_getShortName_0()))) ))
+    (( SoftwareInformation__uset_shortName(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), l_shortName), KotlinUtil__s_getShortName_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -90,23 +90,23 @@ SoftwareInformation__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_NAME) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_NAME) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_VERSION) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_VERSION) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getVersion_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getVersion_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

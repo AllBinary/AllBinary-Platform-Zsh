@@ -150,7 +150,7 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream) ))
+        (( jm_close_1__hO__xCloseable(SimpleFileUtil__uget_streamUtil(this), l_inputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -159,11 +159,11 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream) ))
+        (( jm_close_1__hO__xCloseable(SimpleFileUtil__uget_streamUtil(this), l_inputStream) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(SimpleFileUtil__uget_logUtil(this), jgetf_EXCEPTION(SimpleFileUtil__uget_commonStrings(this)), this, jgetf_ADD(SimpleFileUtil__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(SimpleFileUtil__uget_logUtil(this), jgetf_EXCEPTION(SimpleFileUtil__uget_commonStrings(this)), this, jgetf_ADD(SimpleFileUtil__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -202,7 +202,7 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_stringList, l_s) ))
+        (( jm_add_1__hO__xAny(l_stringList, l_s) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -217,7 +217,7 @@ SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(
 functions -M SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int 5 5
 SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA() {
     local -i this=${1/#$jMIN/$jMINX} p_stringArray=${2/#$jMIN/$jMINX}
-    local -i l_stringArray=0 l_stringMaker=0 l_size=0 l_index=0 jfirst_N73413=0
+    local -i l_stringArray=0 l_stringMaker=0 l_size=0 l_index=0 jfirst_N73687=0
     (( l_stringArray = p_stringArray ))
     (( l_stringMaker = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -228,16 +228,16 @@ SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73413 = 1 ))
+    (( jfirst_N73687 = 1 ))
     while true; do
-        if (( (!jfirst_N73413) )); then
+        if (( (!jfirst_N73687) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73413 = 0 ))
+        (( jfirst_N73687 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringMaker, jr_aget(l_stringArray, l_index)) ))
+        (( jm_append_1__hS__xString(l_stringMaker, jr_aget(l_stringArray, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi

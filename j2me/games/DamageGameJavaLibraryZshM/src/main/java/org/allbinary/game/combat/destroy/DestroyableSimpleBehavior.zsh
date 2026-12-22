@@ -72,7 +72,7 @@ DestroyableSimpleBehavior__m_setDestroyed_1__pZ() {
     (( l_destroyed = p_destroyed ))
     (( DestroyableSimpleBehavior__uset_destroyed(this, l_destroyed) ))
     if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
-        (( jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), DestroyableSimpleBehavior__uget_ownerLayer(this)) ))
+        (( jm_add_1__hO__xAllBinaryLayer(DestroyedLayerProcessor__s_getInstance_0(), DestroyableSimpleBehavior__uget_ownerLayer(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

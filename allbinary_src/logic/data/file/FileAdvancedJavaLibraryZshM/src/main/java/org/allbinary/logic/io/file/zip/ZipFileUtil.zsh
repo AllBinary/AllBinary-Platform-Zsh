@@ -81,11 +81,11 @@ ZipFileUtil__s_getInstance_0() {
 functions -M ZipFileUtil__s_getInstance_0 0 0
 ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_outFilename=${2/#$jMIN/$jMINX} p_fileBasicArrayList=${3/#$jMIN/$jMINX}
-    local -i l_outFilename=0 l_fileBasicArrayList=0 l_zipFile=0 l_outputStream=0 l_streamUtil=0 l_stringBuffer=0 l_byteArray=0 l_fileInputStream=0 l_size=0 l_current=0 l_i=0 jfirst_N72468=0 l_file=0 l_e=0
+    local -i l_outFilename=0 l_fileBasicArrayList=0 l_zipFile=0 l_outputStream=0 l_streamUtil=0 l_stringBuffer=0 l_byteArray=0 l_fileInputStream=0 l_size=0 l_current=0 l_i=0 jfirst_N72531=0 l_file=0 l_e=0
     (( l_outFilename = p_outFilename ))
     (( l_fileBasicArrayList = p_fileBasicArrayList ))
     while true; do
-        (( l_zipFile = AbFile__s_createAbFile_1__hS(l_outFilename) ))
+        (( l_zipFile = AbFile__s_createAbFile_1__hS__xString(l_outFilename) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -124,16 +124,16 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
         fi
         (( l_current = 0 ))
         (( l_i = 0 ))
-        (( jfirst_N72468 = 1 ))
+        (( jfirst_N72531 = 1 ))
         while true; do
-            if (( (!jfirst_N72468) )); then
+            if (( (!jfirst_N72531) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N72468 = 0 ))
+            (( jfirst_N72531 = 0 ))
             if (( (!jt(jb((l_i < l_size)))) )); then
                 break
             fi
-            (( l_file = jm_get_1__hI(l_fileBasicArrayList, l_i) ))
+            (( l_file = jm_get_1__hI__xint(l_fileBasicArrayList, l_i) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -142,23 +142,23 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
             elif (( (jexc != 0) )); then
                 break
             elif (( (jt(jm_isFile_0(l_file)) && (jexc == 0)) )); then
-                (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+                (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendint_1__hI(l_stringBuffer, l_current) ))
+                (( jm_appendint_1__hI__xint(l_stringBuffer, l_current) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2bd71e5a72b50943))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_2bd71e5a72b50943))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file)) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_file)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(ZipFileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_6e00c92b5a2a8939))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(ZipFileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_6e00c92b5a2a8939))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -171,7 +171,7 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_get_3__hOOA__xAbFileInputStream_ZipOutputStream_byteA(l_streamUtil, l_fileInputStream, l_outputStream, l_byteArray) ))
+                    (( jm_get_3__hOOA__xInputStream_OutputStream_byteA(l_streamUtil, l_fileInputStream, l_outputStream, l_byteArray) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -179,7 +179,7 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_close_1__hO__xAbFileInputStream(l_streamUtil, l_fileInputStream) ))
+                    (( jm_close_1__hO__xCloseable(l_streamUtil, l_fileInputStream) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -188,7 +188,7 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
                 if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
                     (( l_e = jexc ))
                     (( jexc = 0 ))
-                    (( jm_putF_3__hSOS__xString_0_String(ZipFileUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3d70cc3506bfc5cd)), jm_getPath_0(l_file)), this, jr_str(jr_lit(jls_6e00c92b5a2a8939))) ))
+                    (( jm_putF_3__hSOS__xString_Any_String(ZipFileUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3d70cc3506bfc5cd)), jm_getPath_0(l_file)), this, jr_str(jr_lit(jls_6e00c92b5a2a8939))) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -204,7 +204,7 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_close_1__hO__xZipOutputStream(l_streamUtil, l_outputStream) ))
+        (( jm_close_1__hO__xCloseable(l_streamUtil, l_outputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -213,7 +213,7 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(ZipFileUtil__uget_logUtil(this), jgetf_EXCEPTION(ZipFileUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_5063fe67fa58a8c7)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ZipFileUtil__uget_logUtil(this), jgetf_EXCEPTION(ZipFileUtil__uget_commonStrings(this)), this, jr_str(jr_lit(jls_5063fe67fa58a8c7)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -226,7 +226,7 @@ ZipFileUtil__m_create_2__pSO__xString_BasicArrayList() {
 functions -M ZipFileUtil__m_create_2__pSO__xString_BasicArrayList 3 3
 ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String() {
     local -i this=${1/#$jMIN/$jMINX} p_path=${2/#$jMIN/$jMINX} p_zipFile=${3/#$jMIN/$jMINX} p_fileName=${4/#$jMIN/$jMINX}
-    local -i l_path=0 l_zipFile=0 l_fileName=0 l_buffer=0 l_inputStream=0 l_zipEntry=0 l_stringBuffer=0 l_fileUtil=0 l_entryName=0 l_entryFile=0 l_dataOutputStream=0 jsave_N73424=0
+    local -i l_path=0 l_zipFile=0 l_fileName=0 l_buffer=0 l_inputStream=0 l_zipEntry=0 l_stringBuffer=0 l_fileUtil=0 l_entryName=0 l_entryFile=0 l_dataOutputStream=0 jsave_N73669=0
     (( l_path = p_path ))
     (( l_zipFile = p_zipFile ))
     (( l_fileName = p_fileName ))
@@ -259,47 +259,47 @@ ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String() {
             elif (( (jexc != 0) )); then
                 break
             else
-                (( l_entryFile = AbFile__s_createAbFile_1__hS(jr_concat(l_path, l_entryName)) ))
+                (( l_entryFile = AbFile__s_createAbFile_1__hS__xString(jr_concat(l_path, l_entryName)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+                (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_956386bb74a70fe2))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_956386bb74a70fe2))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, l_entryName) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, l_entryName) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ad77120a6c161421))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ad77120a6c161421))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isFile_0(l_entryFile)) ))
+                (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isFile_0(l_entryFile)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5b5831b4592a81a4))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5b5831b4592a81a4))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isDirectory_0(l_entryFile)) ))
+                (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isDirectory_0(l_entryFile)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_8ac38a559a6aa4fc))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_8ac38a559a6aa4fc))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jm_getParent_0(l_entryFile)) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_getParent_0(l_entryFile)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(ZipFileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_7da9769ade9705a3))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(ZipFileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_7da9769ade9705a3))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -307,7 +307,7 @@ ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_write_3__hOOA__xZipInputStream_AbDataOutputStream_byteA(l_fileUtil, l_inputStream, l_dataOutputStream, l_buffer) ))
+                (( jm_write_3__hOOA__xInputStream_AbDataOutputStream_byteA(l_fileUtil, l_inputStream, l_dataOutputStream, l_buffer) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -322,14 +322,14 @@ ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String() {
         fi
         break
     done
-    (( jsave_N73424 = jexc ))
+    (( jsave_N73669 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO__xZipInputStream(StreamUtil__s_getInstance_0(), l_inputStream) ))
+    (( jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_inputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N73424 ))
+        (( jexc = jsave_N73669 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

@@ -42,11 +42,11 @@ StaticPagesTag__init_0() {
         (( 0 )); return
     fi
     (( StaticPagesTag__initFields(this) ))
-    (( jm_setTagHelperFactory_1__hO__xStaticPagesHelperFactory(this, StaticPagesHelperFactory__new_0()) ))
+    (( jm_setTagHelperFactory_1__hO__xTagHelperFactoryInterface(this, StaticPagesHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTagRequestHelperFactory_1__hO__xStaticPagesRequestHelperFactory(this, StaticPagesRequestHelperFactory__new_0()) ))
+    (( jm_setTagRequestHelperFactory_1__hO__xTagHelperFactoryInterface(this, StaticPagesRequestHelperFactory__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,7 +76,7 @@ StaticPagesTag__m_generateStaticPages_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_anyType=0 l_helperClass=0 l_method=0 l_result=0 l_e=0 l_error=0
     while true; do
-        (( l_anyType = jm_getInstance_2__hUU(StaticPagesRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), StaticPagesTag__uget_pageContext(this)) ))
+        (( l_anyType = jm_getInstance_2__hOO__xHashMap_PageContext(StaticPagesRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), StaticPagesTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -88,7 +88,7 @@ StaticPagesTag__m_generateStaticPages_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xObject_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -106,8 +106,8 @@ StaticPagesTag__m_generateStaticPages_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_446d9f8872e94d34)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(StaticPagesTag__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e9d91a9023b7f480)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(StaticPagesTag__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e9d91a9023b7f480)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -126,7 +126,7 @@ StaticPagesTag__m_makePublic_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_anyType=0 l_helperClass=0 l_method=0 l_result=0 l_e=0 l_error=0
     while true; do
-        (( l_anyType = jm_getInstance_2__hUU(StaticPagesRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), StaticPagesTag__uget_pageContext(this)) ))
+        (( l_anyType = jm_getInstance_2__hOO__xHashMap_PageContext(StaticPagesRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), StaticPagesTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -138,7 +138,7 @@ StaticPagesTag__m_makePublic_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xObject_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -156,8 +156,8 @@ StaticPagesTag__m_makePublic_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_e7309c77838d8155)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(StaticPagesTag__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7dbb08ed4b0c2d81)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(StaticPagesTag__uget_logUtil(this), jgetf_EXCEPTION(StaticPagesTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7dbb08ed4b0c2d81)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -174,7 +174,7 @@ StaticPagesTag__m_makePublic_0() {
 functions -M StaticPagesTag__m_makePublic_0 1 1
 StaticPagesTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_output=0 jret_N71508=0 l_e=0
+    local -i l_output=0 jret_N71734=0 l_e=0
     while true; do
         if (( (jt(jm_isEnabled_0(this)) && (jexc == 0)) )); then
             if (( (jt(jb((jm_getCommand_0(this) != 0))) && (jexc == 0)) )); then
@@ -187,7 +187,7 @@ StaticPagesTag__m_doStartTag_0() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                         (( jm_print_1__hS(jm_getOut_0(StaticPagesTag__uget_pageContext(this)), l_output) ))
                         if (( (jexc != 0) )); then
                             break
@@ -202,7 +202,7 @@ StaticPagesTag__m_doStartTag_0() {
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                         (( jm_print_1__hS(jm_getOut_0(StaticPagesTag__uget_pageContext(this)), l_output) ))
                         if (( (jexc != 0) )); then
                             break
@@ -213,11 +213,11 @@ StaticPagesTag__m_doStartTag_0() {
                 elif (( (jexc != 0) )); then
                     break
                 else
-                    (( jret_N71508 = TableTag__m_doStartTag_0(this) ))
+                    (( jret_N71734 = TableTag__m_doStartTag_0(this) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jret_N71508 )); return
+                    (( jret_N71734 )); return
                 fi
             elif (( (jexc != 0) )); then
                 break
@@ -231,7 +231,7 @@ StaticPagesTag__m_doStartTag_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(StaticPagesTag__uget_pageContext(this), l_e) ))
+        (( AbResponseHandler__s_sendJspTagLicensingRedirect_2__hOO__xPageContext_Exception(StaticPagesTag__uget_pageContext(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -239,7 +239,7 @@ StaticPagesTag__m_doStartTag_0() {
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( AbResponseHandler__s_sendJspTagRedirect_2__hUU(StaticPagesTag__uget_pageContext(this), l_e) ))
+        (( AbResponseHandler__s_sendJspTagRedirect_2__hOO__xPageContext_Exception(StaticPagesTag__uget_pageContext(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

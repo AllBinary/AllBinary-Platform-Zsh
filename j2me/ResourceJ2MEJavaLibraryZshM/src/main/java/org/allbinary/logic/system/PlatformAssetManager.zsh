@@ -78,7 +78,7 @@ PlatformAssetManager__m_getResourceAsStream_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_inputStream = jm_getResourceAsStream_1__hS(l_resourceUtil, l_resource) ))
+    (( l_inputStream = jm_getResourceAsStream_1__hS__xString(l_resourceUtil, l_resource) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

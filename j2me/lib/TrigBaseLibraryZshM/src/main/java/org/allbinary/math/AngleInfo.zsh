@@ -58,7 +58,7 @@ AngleInfo__s_getInstance_1__pI() {
     local -i l_angleIncrement=0
     (( AngleInfo__clinit() ))
     (( l_angleIncrement = p_angleIncrement ))
-    (( AngleInfo__new_1(jm_getAt_1__hI(AngleIncrementInfoFactory__s_getInstance_0(), l_angleIncrement)) )); return
+    (( AngleInfo__new_1(jm_getAt_1__hI__xshort(AngleIncrementInfoFactory__s_getInstance_0(), l_angleIncrement)) )); return
     (( 0 )); return
 }
 functions -M AngleInfo__s_getInstance_1__pI 1 1
@@ -95,7 +95,7 @@ AngleInfo__m_adjustAngle_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAngle_1__hI(this, jr_i16(jm_adjustAngleToFrameAngle_1__hI(AngleInfo__uget_frameUtil(this), l_newAngle))) ))
+    (( jm_setAngle_1__hI__xshort(this, jr_i16(jm_adjustAngleToFrameAngle_1__hI__xint(AngleInfo__uget_frameUtil(this), l_newAngle))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -129,19 +129,19 @@ AngleInfo__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, AngleInfo__sget_ANGLE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, AngleInfo__sget_ANGLE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendshort_1__hI(l_stringBuffer, AngleInfo__uget_angle(this)) ))
+    (( jm_appendshort_1__hI__xshort(l_stringBuffer, AngleInfo__uget_angle(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getAngleIncrementInfo_0(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), jm_getAngleIncrementInfo_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

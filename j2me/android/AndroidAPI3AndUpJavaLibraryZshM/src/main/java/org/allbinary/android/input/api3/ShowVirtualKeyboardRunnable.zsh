@@ -70,7 +70,7 @@ ShowVirtualKeyboardRunnable__m_run_0() {
         fi
         (( l_viewCompositeInterface = ShowVirtualKeyboardRunnable__uget_activity(this) ))
         if (( jt(jb((l_viewCompositeInterface == 0))) )); then
-            (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_a95af4bdfa86fe96)), this) ))
+            (( ForcedLogUtil__s_log_2__hSO__xString_Any(jr_str(jr_lit(jls_a95af4bdfa86fe96)), this) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -92,7 +92,7 @@ ShowVirtualKeyboardRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(ShowVirtualKeyboardRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ShowVirtualKeyboardRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

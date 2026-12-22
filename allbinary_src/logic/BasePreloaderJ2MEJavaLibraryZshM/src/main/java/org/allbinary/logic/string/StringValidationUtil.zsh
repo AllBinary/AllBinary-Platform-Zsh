@@ -95,16 +95,16 @@ StringValidationUtil__m_containsSpaces_1__pS() {
 functions -M StringValidationUtil__m_containsSpaces_1__pS 2 2
 StringValidationUtil__m_isNumber_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
-    local -i l_value=0 l_numberOfDecimalPoints=0 l_index=0 jfirst_N66526=0 l_digit=0
+    local -i l_value=0 l_numberOfDecimalPoints=0 l_index=0 jfirst_N66553=0 l_digit=0
     (( l_value = p_value ))
     (( l_numberOfDecimalPoints = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N66526 = 1 ))
+    (( jfirst_N66553 = 1 ))
     while true; do
-        if (( (!jfirst_N66526) )); then
+        if (( (!jfirst_N66553) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66526 = 0 ))
+        (( jfirst_N66553 = 0 ))
         if (( ((!jt(jb((l_index < jm_length_0(l_value))))) || (jexc != 0)) )); then
             break
         fi
@@ -112,7 +112,7 @@ StringValidationUtil__m_isNumber_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jnot(jm_isNumberFromChar_1__hC(this, l_digit))) && jt(jb((l_digit != 46)))))) && (jexc == 0)) )); then
+        if (( (jt(jb((jt(jnot(jm_isNumberFromChar_1__hC__xchar(this, l_digit))) && jt(jb((l_digit != 46)))))) && (jexc == 0)) )); then
             (( 0 )); return
         elif (( (jexc != 0) )); then
             break
@@ -163,12 +163,12 @@ StringValidationUtil__m_isValidRequiredNumber_3__pSII() {
     (( l_value = p_value ))
     (( l_min = p_min ))
     (( l_max = p_max ))
-    if (( (jt(jb((jt(jb((jt(jm_isEmpty_1__hS(this, l_value)) || jt(jb((jm_length_0(l_value) < l_min)))))) || jt(jb((jm_length_0(l_value) > l_max)))))) && (jexc == 0)) )); then
+    if (( (jt(jb((jt(jb((jt(jm_isEmpty_1__hS__xString(this, l_value)) || jt(jb((jm_length_0(l_value) < l_min)))))) || jt(jb((jm_length_0(l_value) > l_max)))))) && (jexc == 0)) )); then
         (( 0 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isNumber_1__hS(this, l_value))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isNumber_1__hS__xString(this, l_value))) && (jexc == 0)) )); then
         (( 0 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -203,12 +203,12 @@ StringValidationUtil__m_isValidNotRequiredNumber_3__pSII() {
     (( l_min = p_min ))
     (( l_max = p_max ))
     if (( (jt(jb((jm_length_0(l_value) > 0))) && (jexc == 0)) )); then
-        if (( (jt(jb((jt(jb((jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) == 0))) || jt(jb((jm_length_0(l_value) < l_min)))))) || jt(jb((jm_length_0(l_value) > l_max)))))) && (jexc == 0)) )); then
+        if (( (jt(jb((jt(jb((jt(jb((jm_compareTo_2__hSS__xString_String(StringValidationUtil__uget_tsUtil(this), l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) == 0))) || jt(jb((jm_length_0(l_value) < l_min)))))) || jt(jb((jm_length_0(l_value) > l_max)))))) && (jexc == 0)) )); then
             (( 0 )); return
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jnot(jm_isNumber_1__hS(this, l_value))) && (jexc == 0)) )); then
+        if (( (jt(jnot(jm_isNumber_1__hS__xString(this, l_value))) && (jexc == 0)) )); then
             (( 0 )); return
         elif (( (jexc != 0) )); then
             (( 0 )); return
@@ -224,7 +224,7 @@ StringValidationUtil__m_isEmpty_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX}
     local -i l_string=0
     (( l_string = p_string ))
-    if (( (jt(jb((jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) != 0))) && jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_EMPTY_STRING(StringValidationUtil__uget_stringUtil(this))) != 0)))))) && (jexc == 0)) )); then
+    if (( (jt(jb((jt(jb((jm_compareTo_2__hSS__xString_String(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) != 0))) && jt(jb((jm_compareTo_2__hSS__xString_String(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_EMPTY_STRING(StringValidationUtil__uget_stringUtil(this))) != 0)))))) && (jexc == 0)) )); then
         (( 0 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return

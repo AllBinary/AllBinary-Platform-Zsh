@@ -76,7 +76,7 @@ ImageComparisonResult__init_6() {
     fi
     (( ImageComparisonResult__uset_frameOne(this, l_frameOne) ))
     (( ImageComparisonResult__uset_frameTwo(this, l_frameTwo) ))
-    (( jm_setTolerance_1__hI(this, 0) ))
+    (( jm_setTolerance_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -125,15 +125,15 @@ ImageComparisonResult__init_6() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(ImageComparisonResult__uget_logUtil(this), jr_str(jr_lit(jls_d989caefc99a66c7)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ImageComparisonResult__uget_logUtil(this), jr_str(jr_lit(jls_d989caefc99a66c7)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ff0b9da417c2a626)), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ff0b9da417c2a626)), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ffef5143d1b0528b)), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ImageComparisonResult__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ffef5143d1b0528b)), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)), this, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -169,7 +169,7 @@ ImageComparisonResult__m_add_1__pO__xPixelDelta() {
     local -i this=${1/#$jMIN/$jMINX} p_pixel=${2/#$jMIN/$jMINX}
     local -i l_pixel=0
     (( l_pixel = p_pixel ))
-    (( jm_add_1__hO__xPixelDelta(ImageComparisonResult__uget_nonMatchingPixelVector(this), l_pixel) ))
+    (( jm_add_1__hO__xAny(ImageComparisonResult__uget_nonMatchingPixelVector(this), l_pixel) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -184,7 +184,7 @@ ImageComparisonResult__m_getNonMatchingPixelVector_0() {
 functions -M ImageComparisonResult__m_getNonMatchingPixelVector_0 1 1
 ImageComparisonResult__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_c06274517e80ef59))), ImageComparisonResult__uget_name(this)), jr_str(jr_lit(jls_7fd501f40fadd1a6))), ImageComparisonResult__uget_pixelsThatMatch(this)), jr_str(jr_lit(jls_770223856c006ec7))), jm_size_0(jm_getNonMatchingPixelVector_0(this))), jr_str(jr_lit(jls_cc871472bf9d3b10))), ImageComparisonResult__uget_pixelsIgnored(this)), jr_str(jr_lit(jls_d190021905dabf3f))), jm_getMatchingPercent_0(this))) )); return
+    (( jm_toString_0(jm_appendfloat_1__hD__xfloat(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_c06274517e80ef59))), ImageComparisonResult__uget_name(this)), jr_str(jr_lit(jls_7fd501f40fadd1a6))), ImageComparisonResult__uget_pixelsThatMatch(this)), jr_str(jr_lit(jls_770223856c006ec7))), jm_size_0(jm_getNonMatchingPixelVector_0(this))), jr_str(jr_lit(jls_cc871472bf9d3b10))), ImageComparisonResult__uget_pixelsIgnored(this)), jr_str(jr_lit(jls_d190021905dabf3f))), jm_getMatchingPercent_0(this))) )); return
     (( 0 )); return
 }
 functions -M ImageComparisonResult__m_toString_0 1 1

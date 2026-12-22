@@ -44,12 +44,12 @@ StoreFrontComponent__init_1() {
         (( 0 )); return
     fi
     (( StoreFrontComponent__initFields(this) ))
-    (( StoreFrontComponent__uset_newStoreFrontInterface(this, StoreFront__new_1(jm_getRequest_0(jm_getPageContext_0(this)))) ))
+    (( StoreFrontComponent__uset_newStoreFrontInterface(this, StoreFront__new_b_1(jm_getRequest_0(jm_getPageContext_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jb((jm_getName_0(StoreFrontComponent__uget_newStoreFrontInterface(this)) == 0))) && (jexc == 0)) )); then
-        (( jm_setName_1__hS(StoreFrontComponent__uget_newStoreFrontInterface(this), jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
+        (( jm_setName_1__hS__xString(StoreFrontComponent__uget_newStoreFrontInterface(this), jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -73,20 +73,20 @@ StoreFrontComponent__new_1() {
 functions -M StoreFrontComponent__new_1 1 1
 StoreFrontComponent__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N71227=0 l_e=0
+    local -i jret_N71274=0 l_e=0
     while true; do
-        (( jret_N71227 = HttpStoreComponentView__m_view_0(this) ))
+        (( jret_N71274 = HttpStoreComponentView__m_view_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71227 )); return
+        (( jret_N71274 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(StoreFrontComponent__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontComponent__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ff60c592e56c3339)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(StoreFrontComponent__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontComponent__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ff60c592e56c3339)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

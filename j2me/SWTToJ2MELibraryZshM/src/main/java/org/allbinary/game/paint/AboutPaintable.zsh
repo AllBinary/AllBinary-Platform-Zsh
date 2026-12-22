@@ -98,7 +98,7 @@ AboutPaintable__new_2() {
 functions -M AboutPaintable__new_2 2 2
 AboutPaintable__m_updateMeasurement_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_font=0 l_infoSize=0 l_index=0 jfirst_N70383=0 l_size=0 jfirst_N70593=0
+    local -i l_graphics=0 l_font=0 l_infoSize=0 l_index=0 jfirst_N70496=0 l_size=0 jfirst_N70757=0
     (( l_graphics = p_graphics ))
     (( l_font = jm_getFont_0(l_graphics) ))
     if (( (jexc != 0) )); then
@@ -108,7 +108,7 @@ AboutPaintable__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AboutPaintable__uset_aboutBeginWidth(this, (jishr(jm_stringWidth_1__hS(l_font, AboutPaintable__uget_ABOUT(this)), 1))) ))
+    (( AboutPaintable__uset_aboutBeginWidth(this, (jishr(jm_stringWidth_1__hS__xString(l_font, AboutPaintable__uget_ABOUT(this)), 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,16 +117,16 @@ AboutPaintable__m_updateMeasurement_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70383 = 1 ))
+    (( jfirst_N70496 = 1 ))
     while true; do
-        if (( (!jfirst_N70383) )); then
+        if (( (!jfirst_N70496) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70383 = 0 ))
+        (( jfirst_N70496 = 0 ))
         if (( (!jt(jb((l_index < l_infoSize)))) )); then
             break
         fi
-        (( jr_aset(AboutPaintable__uget_infoBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(AboutPaintable__uget_info(this), l_index)), 1))) ))
+        (( jr_aset(AboutPaintable__uget_infoBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS__xString(l_font, jr_aget(AboutPaintable__uget_info(this), l_index)), 1))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -139,16 +139,16 @@ AboutPaintable__m_updateMeasurement_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70593 = 1 ))
+    (( jfirst_N70757 = 1 ))
     while true; do
-        if (( (!jfirst_N70593) )); then
+        if (( (!jfirst_N70757) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70593 = 0 ))
+        (( jfirst_N70757 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jr_aset(AboutPaintable__uget_developersBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(AboutPaintable__uget_developers(this), l_index)), 1))) ))
+        (( jr_aset(AboutPaintable__uget_developersBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS__xString(l_font, jr_aget(AboutPaintable__uget_developers(this), l_index)), 1))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -171,7 +171,7 @@ AboutPaintable__m_getPaintableArrayInstance_0() {
 functions -M AboutPaintable__m_getPaintableArrayInstance_0 1 1
 AboutPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_halfWidth=0 l_infoSize=0 l_index=0 jfirst_N71124=0 l_size=0 jfirst_N71377=0
+    local -i l_graphics=0 l_halfWidth=0 l_infoSize=0 l_index=0 jfirst_N71397=0 l_size=0 jfirst_N71715=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
@@ -181,7 +181,7 @@ AboutPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hSIII(l_graphics, AboutPaintable__uget_ABOUT(this), ji((l_halfWidth - AboutPaintable__uget_aboutBeginWidth(this))), ji((2 * AboutPaintable__uget_charHeight(this))), AboutPaintable__uget_anchor(this)) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, AboutPaintable__uget_ABOUT(this), ji((l_halfWidth - AboutPaintable__uget_aboutBeginWidth(this))), ji((2 * AboutPaintable__uget_charHeight(this))), AboutPaintable__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -190,16 +190,16 @@ AboutPaintable__m_paint_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71124 = 1 ))
+    (( jfirst_N71397 = 1 ))
     while true; do
-        if (( (!jfirst_N71124) )); then
+        if (( (!jfirst_N71397) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71124 = 0 ))
+        (( jfirst_N71397 = 0 ))
         if (( (!jt(jb((l_index < l_infoSize)))) )); then
             break
         fi
-        (( jm_drawString_4__hSIII(l_graphics, jr_aget(AboutPaintable__uget_info(this), l_index), ji((l_halfWidth - jr_aget(AboutPaintable__uget_infoBeginWidth(this), l_index))), ji(((ji((4 + l_index))) * AboutPaintable__uget_charHeight(this))), AboutPaintable__uget_anchor(this)) ))
+        (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jr_aget(AboutPaintable__uget_info(this), l_index), ji((l_halfWidth - jr_aget(AboutPaintable__uget_infoBeginWidth(this), l_index))), ji(((ji((4 + l_index))) * AboutPaintable__uget_charHeight(this))), AboutPaintable__uget_anchor(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -212,16 +212,16 @@ AboutPaintable__m_paint_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71377 = 1 ))
+    (( jfirst_N71715 = 1 ))
     while true; do
-        if (( (!jfirst_N71377) )); then
+        if (( (!jfirst_N71715) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71377 = 0 ))
+        (( jfirst_N71715 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_drawString_4__hSIII(l_graphics, jr_aget(AboutPaintable__uget_developers(this), l_index), ji((l_halfWidth - jr_aget(AboutPaintable__uget_developersBeginWidth(this), l_index))), ji(((ji((ji((5 + l_infoSize)) + l_index))) * AboutPaintable__uget_charHeight(this))), AboutPaintable__uget_anchor(this)) ))
+        (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jr_aget(AboutPaintable__uget_developers(this), l_index), ji((l_halfWidth - jr_aget(AboutPaintable__uget_developersBeginWidth(this), l_index))), ji(((ji((ji((5 + l_infoSize)) + l_index))) * AboutPaintable__uget_charHeight(this))), AboutPaintable__uget_anchor(this)) ))
         if (( (jexc != 0) )); then
             break
         fi

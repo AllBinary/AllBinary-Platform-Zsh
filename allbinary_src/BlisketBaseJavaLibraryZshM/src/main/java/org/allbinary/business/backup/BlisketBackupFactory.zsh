@@ -107,7 +107,7 @@ BlisketBackupFactory__m_backup_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7c746476ba822f24))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7c746476ba822f24))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -115,11 +115,11 @@ BlisketBackupFactory__m_backup_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -131,7 +131,7 @@ BlisketBackupFactory__m_backup_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_fileBasicArrayList = jm_getFileBasicArrayList_1__hS(this, l_backupPath) ))
+        (( l_fileBasicArrayList = jm_getFileBasicArrayList_1__hS__xString(this, l_backupPath) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -144,7 +144,7 @@ BlisketBackupFactory__m_backup_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(BlisketBackupFactory__uget_logUtil(this), jgetf_EXCEPTION(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7c746476ba822f24)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(BlisketBackupFactory__uget_logUtil(this), jgetf_EXCEPTION(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7c746476ba822f24)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -157,9 +157,9 @@ BlisketBackupFactory__m_backup_0() {
 functions -M BlisketBackupFactory__m_backup_0 1 1
 BlisketBackupFactory__m_backupViews_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_storeFrontsEntity=0 l_storeFrontNamesBasicArrayList=0 l_size=0 l_nextStore=0 l_viewsPath=0 l_index=0 jfirst_N75444=0 l_e=0
+    local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_storeFrontsEntity=0 l_storeFrontNamesBasicArrayList=0 l_size=0 l_nextStore=0 l_viewsPath=0 l_index=0 jfirst_N75671=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_a24a5310fbfda51f))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_a24a5310fbfda51f))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -167,11 +167,11 @@ BlisketBackupFactory__m_backupViews_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -202,32 +202,32 @@ BlisketBackupFactory__m_backupViews_0() {
         (( l_nextStore = 0 ))
         (( l_viewsPath = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N75444 = 1 ))
+        (( jfirst_N75671 = 1 ))
         while true; do
-            if (( (!jfirst_N75444) )); then
+            if (( (!jfirst_N75671) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N75444 = 0 ))
+            (( jfirst_N75671 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_nextStore = jr_keep(jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index), l_nextStore) ))
+            (( l_nextStore = jr_keep(jm_get_1__hI__xint(l_storeFrontNamesBasicArrayList, l_index), l_nextStore) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+            (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_VIEWS_PATH(PATH_GLOBALS__s_getInstance_0())) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_VIEWS_PATH(PATH_GLOBALS__s_getInstance_0())) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_nextStore) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_nextStore) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -235,31 +235,31 @@ BlisketBackupFactory__m_backupViews_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+            (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_70d95d0b80619042))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_70d95d0b80619042))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_nextStore) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_nextStore) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_28143d9655da1b13))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_28143d9655da1b13))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_viewsPath) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_viewsPath) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_a24a5310fbfda51f))) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_a24a5310fbfda51f))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_addAllList_1__hO(l_fileBasicArrayList, jm_getFileBasicArrayList_1__hS(this, l_viewsPath)) ))
+            (( jm_addAllList_1__hO__xBasicArrayList(l_fileBasicArrayList, jm_getFileBasicArrayList_1__hS__xString(this, l_viewsPath)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -276,7 +276,7 @@ BlisketBackupFactory__m_backupViews_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(BlisketBackupFactory__uget_logUtil(this), jgetf_EXCEPTION(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_a24a5310fbfda51f)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(BlisketBackupFactory__uget_logUtil(this), jgetf_EXCEPTION(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_a24a5310fbfda51f)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -289,9 +289,9 @@ BlisketBackupFactory__m_backupViews_0() {
 functions -M BlisketBackupFactory__m_backupViews_0 1 1
 BlisketBackupFactory__m_backupResources_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_storeFrontsEntity=0 l_storeFrontNamesBasicArrayList=0 l_size=0 l_nextStore=0 l_storeFrontInterface=0 l_resourcesPath=0 l_index=0 jfirst_N76794=0 l_e=0
+    local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_storeFrontsEntity=0 l_storeFrontNamesBasicArrayList=0 l_size=0 l_nextStore=0 l_storeFrontInterface=0 l_resourcesPath=0 l_index=0 jfirst_N77272=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d580cac639a42849))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d580cac639a42849))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -299,11 +299,11 @@ BlisketBackupFactory__m_backupResources_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -335,36 +335,36 @@ BlisketBackupFactory__m_backupResources_0() {
         (( l_storeFrontInterface = 0 ))
         (( l_resourcesPath = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N76794 = 1 ))
+        (( jfirst_N77272 = 1 ))
         while true; do
-            if (( (!jfirst_N76794) )); then
+            if (( (!jfirst_N77272) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N76794 = 0 ))
+            (( jfirst_N77272 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_nextStore = jr_keep(jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index), l_nextStore) ))
+            (( l_nextStore = jr_keep(jm_get_1__hI__xint(l_storeFrontNamesBasicArrayList, l_index), l_nextStore) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_storeFrontInterface = jr_keep(jm_getStoreFrontInterface_1__hS(l_storeFrontsEntity, l_nextStore), l_storeFrontInterface) ))
+            (( l_storeFrontInterface = jr_keep(jm_getStoreFrontInterface_1__hS__xString(l_storeFrontsEntity, l_nextStore), l_storeFrontInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+            (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getCurrentHostNamePath_0(l_storeFrontInterface)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getCurrentHostNamePath_0(l_storeFrontInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getCategoryPath_0(l_storeFrontInterface)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getCategoryPath_0(l_storeFrontInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -372,31 +372,31 @@ BlisketBackupFactory__m_backupResources_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+            (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_84cb65544c94d804))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_84cb65544c94d804))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_nextStore) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_nextStore) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_28143d9655da1b13))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_28143d9655da1b13))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_resourcesPath) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_resourcesPath) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_d580cac639a42849))) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_d580cac639a42849))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_addAllList_1__hO(l_fileBasicArrayList, jm_getFileBasicArrayList_1__hS(this, l_resourcesPath)) ))
+            (( jm_addAllList_1__hO__xBasicArrayList(l_fileBasicArrayList, jm_getFileBasicArrayList_1__hS__xString(this, l_resourcesPath)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -413,7 +413,7 @@ BlisketBackupFactory__m_backupResources_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(BlisketBackupFactory__uget_logUtil(this), jgetf_EXCEPTION(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d580cac639a42849)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(BlisketBackupFactory__uget_logUtil(this), jgetf_EXCEPTION(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d580cac639a42849)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -426,9 +426,9 @@ BlisketBackupFactory__m_backupResources_0() {
 functions -M BlisketBackupFactory__m_backupResources_0 1 1
 BlisketBackupFactory__m_backupJsps_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_storeFrontsEntity=0 l_storeFrontNamesBasicArrayList=0 l_size=0 l_nextStore=0 l_index=0 jfirst_N78134=0 l_e=0
+    local -i l_stringBuffer=0 l_backupPath=0 l_path=0 l_fileBasicArrayList=0 l_storeFrontsEntity=0 l_storeFrontNamesBasicArrayList=0 l_size=0 l_nextStore=0 l_index=0 jfirst_N78872=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_bc469068b4fe2678))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_bc469068b4fe2678))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -436,11 +436,11 @@ BlisketBackupFactory__m_backupJsps_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -470,36 +470,36 @@ BlisketBackupFactory__m_backupJsps_0() {
         fi
         (( l_nextStore = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N78134 = 1 ))
+        (( jfirst_N78872 = 1 ))
         while true; do
-            if (( (!jfirst_N78134) )); then
+            if (( (!jfirst_N78872) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N78134 = 0 ))
+            (( jfirst_N78872 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_nextStore = jr_keep(jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index), l_nextStore) ))
+            (( l_nextStore = jr_keep(jm_get_1__hI__xint(l_storeFrontNamesBasicArrayList, l_index), l_nextStore) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_a71f03beb428a776)), l_nextStore), this, jr_str(jr_lit(jls_bc469068b4fe2678))) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_concat(jr_str(jr_lit(jls_a71f03beb428a776)), l_nextStore), this, jr_str(jr_lit(jls_bc469068b4fe2678))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+            (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_nextStore) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_nextStore) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_addAllList_1__hO(l_fileBasicArrayList, jm_getFileBasicArrayList_1__hS(this, jm_toString_0(l_stringBuffer))) ))
+            (( jm_addAllList_1__hO__xBasicArrayList(l_fileBasicArrayList, jm_getFileBasicArrayList_1__hS__xString(this, jm_toString_0(l_stringBuffer))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -516,7 +516,7 @@ BlisketBackupFactory__m_backupJsps_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(BlisketBackupFactory__uget_logUtil(this), jgetf_EXCEPTION(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_bc469068b4fe2678)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(BlisketBackupFactory__uget_logUtil(this), jgetf_EXCEPTION(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_bc469068b4fe2678)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -537,27 +537,27 @@ BlisketBackupFactory__m_backup_2__pOS__xBasicArrayList_String() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+        (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_cbf6721183bfbcf2))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_cbf6721183bfbcf2))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_zipFile) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_zipFile) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ee4c27ad4c3bf17e))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ee4c27ad4c3bf17e))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_fileBasicArrayList)) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(l_fileBasicArrayList)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_2c7a316a4ddcd2f4)), jm_toString_0(l_stringBuffer)), this, jr_str(jr_lit(jls_7c746476ba822f24))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_concat(jr_str(jr_lit(jls_2c7a316a4ddcd2f4)), jm_toString_0(l_stringBuffer)), this, jr_str(jr_lit(jls_7c746476ba822f24))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -565,7 +565,7 @@ BlisketBackupFactory__m_backup_2__pOS__xBasicArrayList_String() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(BlisketBackupFactory__uget_logUtil(this), jr_str(jr_lit(jls_c5326f9ed21921b5)), this, jr_str(jr_lit(jls_7c746476ba822f24))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(BlisketBackupFactory__uget_logUtil(this), jr_str(jr_lit(jls_c5326f9ed21921b5)), this, jr_str(jr_lit(jls_7c746476ba822f24))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -574,7 +574,7 @@ BlisketBackupFactory__m_backup_2__pOS__xBasicArrayList_String() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(BlisketBackupFactory__uget_logUtil(this), jgetf_EXCEPTION(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7c746476ba822f24)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(BlisketBackupFactory__uget_logUtil(this), jgetf_EXCEPTION(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7c746476ba822f24)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -374,7 +374,7 @@ BasicStoreFront__m_getSubStores_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_subStoreVector = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, BasicStoreFront__uget_subStores(this), BasicArrayListD__new_0()) ))
+        (( l_subStoreVector = jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, BasicStoreFront__uget_subStores(this), BasicArrayListD__new_0()) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -75,13 +75,13 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0
     (( l_resource = p_resource ))
-    (( jm_getRectangleXY_3__hSII(this, l_resource, 0, 0) )); return
+    (( jm_getRectangleXY_3__hSII__xString_int_int(this, l_resource, 0, 0) )); return
     (( 0 )); return
 }
 functions -M FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS 2 2
 FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_resource=0 l_x=0 l_y=0 l_pointFactory=0 l_list=0 l_scale=0 l_size=0 l_index=0 jfirst_N69194=0 l_featureInterface=0 l_rectangle=0
+    local -i l_resource=0 l_x=0 l_y=0 l_pointFactory=0 l_list=0 l_scale=0 l_size=0 l_index=0 jfirst_N69238=0 l_featureInterface=0 l_rectangle=0
     (( l_resource = p_resource ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -102,12 +102,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69194 = 1 ))
+    (( jfirst_N69238 = 1 ))
     while true; do
-        if (( (!jfirst_N69194) )); then
+        if (( (!jfirst_N69238) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69194 = 0 ))
+        (( jfirst_N69238 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -116,12 +116,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII() {
             break
         fi
         if (( (jt(jm_isFeature_0(l_featureInterface)) && (jexc == 0)) )); then
-            (( l_rectangle = jm_getRectangle_1__hS(l_featureInterface, l_resource) ))
+            (( l_rectangle = jm_getRectangle_1__hS__xString(l_featureInterface, l_resource) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( jt(jb((l_rectangle != RectangleFactory__sget_SINGLETON()))) )); then
-                (( Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, l_x, l_y), (jishr((ji((jm_getWidth_0(l_rectangle) * l_scale))), 1)), (jishr((ji((jm_getHeight_0(l_rectangle) * l_scale))), 1))) )); return
+                (( Rectangle__new_3(jm_createXY_2__hII__xint_int(l_pointFactory, l_x, l_y), (jishr((ji((jm_getWidth_0(l_rectangle) * l_scale))), 1)), (jishr((ji((jm_getHeight_0(l_rectangle) * l_scale))), 1))) )); return
             fi
         elif (( (jexc != 0) )); then
             break
@@ -130,7 +130,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_8215c40b63a9be63))), l_resource)))) ))
+    (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_8215c40b63a9be63))), l_resource)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,7 +141,7 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getProcedural_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0
     (( l_resource = p_resource ))
-    (( jm_getBasicAnimationInterfaceFactoryInstance_1__hS(this, l_resource) )); return
+    (( jm_getBasicAnimationInterfaceFactoryInstance_1__hS__xString(this, l_resource) )); return
     (( 0 )); return
 }
 functions -M FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getProcedural_1__pS 2 2
@@ -149,13 +149,13 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0
     (( l_resource = p_resource ))
-    (( jm_getBasicAnimationInterfaceFactoryInstance_1__hS(this, l_resource) )); return
+    (( jm_getBasicAnimationInterfaceFactoryInstance_1__hS__xString(this, l_resource) )); return
     (( 0 )); return
 }
 functions -M FeaturedAnimationInterfaceFactoryInterfaceFactory__m_get_1__pS 2 2
 FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
-    local -i l_resource=0 l_list=0 l_resourceTypeAvailableList=0 l_size=0 l_featureInterface=0 l_animationInterfaceFactoryInterface=0 l_index=0 jfirst_N70186=0 l_NO_ANIMATION_AVAILABLE_FROM=0 l_FOR_FACTORIES=0 l_FOR_RESOURCE=0 l_HAS_KEY=0 l_RESOURCES_LABEL=0 l_stringBuffer=0 l_size2=0 jfirst_N71431=0 jfirst_N71672=0 jfirst_N70550=0 l_result=0
+    local -i l_resource=0 l_list=0 l_resourceTypeAvailableList=0 l_size=0 l_featureInterface=0 l_animationInterfaceFactoryInterface=0 l_index=0 jfirst_N70377=0 l_NO_ANIMATION_AVAILABLE_FROM=0 l_FOR_FACTORIES=0 l_FOR_RESOURCE=0 l_HAS_KEY=0 l_RESOURCES_LABEL=0 l_stringBuffer=0 l_size2=0 jfirst_N71852=0 jfirst_N72144=0 jfirst_N70812=0 l_result=0
     (( l_resource = p_resource ))
     (( l_list = jm_getList_0(this) ))
     if (( (jexc != 0) )); then
@@ -172,12 +172,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
     (( l_featureInterface = 0 ))
     (( l_animationInterfaceFactoryInterface = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N70186 = 1 ))
+    (( jfirst_N70377 = 1 ))
     while true; do
-        if (( (!jfirst_N70186) )); then
+        if (( (!jfirst_N70377) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70186 = 0 ))
+        (( jfirst_N70377 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -186,11 +186,11 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             break
         fi
         if (( (jt(jm_isFeature_0(l_featureInterface)) && (jexc == 0)) )); then
-            (( jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(l_resourceTypeAvailableList, l_featureInterface) ))
+            (( jm_add_1__hO__xAny(l_resourceTypeAvailableList, l_featureInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_animationInterfaceFactoryInterface = jm_getBasicAnimationInterfaceFactoryInstance_1__hS(l_featureInterface, l_resource) ))
+            (( l_animationInterfaceFactoryInterface = jm_getBasicAnimationInterfaceFactoryInstance_1__hS__xString(l_featureInterface, l_resource) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -214,23 +214,23 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_NO_ANIMATION_AVAILABLE_FROM) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_NO_ANIMATION_AVAILABLE_FROM) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_resourceTypeAvailableList)) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(l_resourceTypeAvailableList)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, l_size) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, l_size) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_FOR_FACTORIES) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_FOR_FACTORIES) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -239,20 +239,20 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N71431 = 1 ))
+        (( jfirst_N71852 = 1 ))
         while true; do
-            if (( (!jfirst_N71431) )); then
+            if (( (!jfirst_N71852) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71431 = 0 ))
+            (( jfirst_N71852 = 0 ))
             if (( (!jt(jb((l_index < l_size2)))) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_get_1__hI(l_resourceTypeAvailableList, l_index))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jm_get_1__hI__xint(l_resourceTypeAvailableList, l_index))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -260,25 +260,25 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_FOR_RESOURCE) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_FOR_RESOURCE) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_resource) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_resource) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N71672 = 1 ))
+        (( jfirst_N72144 = 1 ))
         while true; do
-            if (( (!jfirst_N71672) )); then
+            if (( (!jfirst_N72144) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71672 = 0 ))
+            (( jfirst_N72144 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -287,19 +287,19 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
                 break
             fi
             if (( (jt(jm_isFeature_0(l_featureInterface)) && (jexc == 0)) )); then
-                (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(StringUtil__s_getInstance_0(), l_featureInterface)) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_featureInterface)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, l_HAS_KEY) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, l_HAS_KEY) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(jm_getHashtable_0(l_featureInterface))) ))
+                (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(jm_getHashtable_0(l_featureInterface))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_append_1__hS(l_stringBuffer, l_RESOURCES_LABEL) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, l_RESOURCES_LABEL) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -322,12 +322,12 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N70550 = 1 ))
+        (( jfirst_N70812 = 1 ))
         while true; do
-            if (( (!jfirst_N70550) )); then
+            if (( (!jfirst_N70812) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70550 = 0 ))
+            (( jfirst_N70812 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -335,11 +335,11 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_featureInterface)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_featureInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -351,11 +351,11 @@ FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceF
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+        (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c349902d88999355))), l_resource), jr_str(jr_lit(jls_7dfb4bb1c6ff70f2))), l_result)))) ))
+        (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c349902d88999355))), l_resource), jr_str(jr_lit(jls_7dfb4bb1c6ff70f2))), l_result)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

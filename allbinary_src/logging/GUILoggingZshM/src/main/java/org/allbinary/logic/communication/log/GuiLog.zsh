@@ -134,7 +134,7 @@ GuiLog__m_put_3__pSOS__xString_Any_String() {
     (( l_specialMessage = p_specialMessage ))
     (( l_anyType = p_anyType ))
     (( l_functionName = p_functionName ))
-    (( jm_put_4__hSOSN__xString_Any_String_0(this, l_specialMessage, l_anyType, l_functionName, 0) )); return
+    (( jm_put_4__hSOSO__xString_Any_String_Exception(this, l_specialMessage, l_anyType, l_functionName, 0) )); return
     (( 0 )); return
 }
 functions -M GuiLog__m_put_3__pSOS__xString_Any_String 4 4
@@ -146,11 +146,11 @@ GuiLog__m_put_4__pSOSO__xString_Any_String_Exception() {
     (( l_functionName = p_functionName ))
     (( l_exception = p_exception ))
     while true; do
-        (( l_data = jm_get_4__hSSSO__xString_String_String_Exception(GuiLog__uget_logFormatUtil(this), l_specialMessage, jr_classNameOf(l_anyType), l_functionName, l_exception) ))
+        (( l_data = jm_get_4__hSSSO__xString_String_String_Any(GuiLog__uget_logFormatUtil(this), l_specialMessage, jr_classNameOf(l_anyType), l_functionName, l_exception) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_showDialog_1__hS(this, l_data) ))
+        (( jm_showDialog_1__hS__xString(this, l_data) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -164,7 +164,7 @@ GuiLog__m_put_4__pSOSO__xString_Any_String_Exception() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_str(jr_lit(jls_21e73cf32f5197df)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_str(jr_lit(jls_21e73cf32f5197df)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -182,7 +182,7 @@ GuiLog__m_put_3__pSSS() {
     (( l_specialMessage = p_specialMessage ))
     (( l_className = p_className ))
     (( l_functionName = p_functionName ))
-    (( jm_put_4__hSSSN(this, l_specialMessage, l_className, l_functionName, 0) )); return
+    (( jm_put_4__hSSSO__xString_String_String_Exception(this, l_specialMessage, l_className, l_functionName, 0) )); return
     (( 0 )); return
 }
 functions -M GuiLog__m_put_3__pSSS 4 4
@@ -194,11 +194,11 @@ GuiLog__m_put_4__pSSSO__xString_String_String_Exception() {
     (( l_functionName = p_functionName ))
     (( l_exception = p_exception ))
     while true; do
-        (( l_data = jm_get_4__hSSSO__xString_String_String_Exception(GuiLog__uget_logFormatUtil(this), l_specialMessage, l_className, l_functionName, l_exception) ))
+        (( l_data = jm_get_4__hSSSO__xString_String_String_Any(GuiLog__uget_logFormatUtil(this), l_specialMessage, l_className, l_functionName, l_exception) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_showDialog_1__hS(this, l_data) ))
+        (( jm_showDialog_1__hS__xString(this, l_data) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -212,7 +212,7 @@ GuiLog__m_put_4__pSSSO__xString_String_String_Exception() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_str(jr_lit(jls_21e73cf32f5197df)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_str(jr_lit(jls_21e73cf32f5197df)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

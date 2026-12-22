@@ -121,7 +121,7 @@ RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_
     local -i l_allBinaryLayerManager=0 l_index=0 l_geographicMapCellPosition=0 l_point=0 l_randomCell=0 l_row=0 l_column=0 l_x=0 l_y=0 l_pickedUpLayerInterfaceFactory=0 l_tiledLayer=0 l_pickupLayer=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_index = p_index ))
-    (( l_geographicMapCellPosition = jm_get_1__hI(RaceTrackRandomDropCellPositionGenerator__uget_list(this), l_index) ))
+    (( l_geographicMapCellPosition = jm_get_1__hI__xint(RaceTrackRandomDropCellPositionGenerator__uget_list(this), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -129,7 +129,7 @@ RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_randomCell = jm_getAbsoluteNextInt_1__hI(RaceTrackRandomDropCellPositionGenerator__uget_myRandomFactory(this), RaceTrackRandomDropCellPositionGenerator__uget_totalCells(this)) ))
+    (( l_randomCell = jm_getAbsoluteNextInt_1__hI__xint(RaceTrackRandomDropCellPositionGenerator__uget_myRandomFactory(this), RaceTrackRandomDropCellPositionGenerator__uget_totalCells(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -165,7 +165,7 @@ RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1(l_allBinaryLayerManager, jr_strOf(l_pickupLayer)) ))
+    (( jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_pickupLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

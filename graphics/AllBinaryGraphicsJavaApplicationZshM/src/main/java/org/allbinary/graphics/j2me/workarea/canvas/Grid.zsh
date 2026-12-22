@@ -81,7 +81,7 @@ Grid__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_showGrid_1__hZ(this, jgetf_isGridOn(l_grid)) ))
+    (( jm_showGrid_1__hZ__xboolean(this, jgetf_isGridOn(l_grid)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -89,7 +89,7 @@ Grid__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setZoom_1__hI(this, jm_getZoom_0(l_grid)) ))
+    (( jm_setZoom_1__hI__xint(this, jm_getZoom_0(l_grid)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

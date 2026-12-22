@@ -101,7 +101,7 @@ FillAnimation__m_setAlpha_1__pI() {
     if (( jt(jb((FillAnimation__uget_alphaP(this) != l_alpha))) )); then
         (( l_changed = 1 ))
     fi
-    (( IndexedAnimation__m_setAlpha_1__hI(this, l_alpha) ))
+    (( IndexedAnimation__m_setAlpha_1__hI__xint(this, l_alpha) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

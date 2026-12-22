@@ -50,7 +50,7 @@ Group__init_2() {
     fi
     (( Group__initFields(this) ))
     (( Group__uset_teamId(this, l_teamId) ))
-    (( jm_setName_1__hS(this, l_teamName) ))
+    (( jm_setName_1__hS__xString(this, l_teamName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,19 +88,19 @@ Group__m_setName_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_GROUP_NAME_LABEL(l_groupCommonFactory)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_GROUP_NAME_LABEL(l_groupCommonFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, Group__uget_name(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, Group__uget_name(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_ID_LABEL(l_groupCommonFactory)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ID_LABEL(l_groupCommonFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendshort_1__hI(l_stringBuffer, Group__uget_teamId(this)) ))
+    (( jm_appendshort_1__hI__xshort(l_stringBuffer, Group__uget_teamId(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

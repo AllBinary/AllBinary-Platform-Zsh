@@ -41,7 +41,7 @@ NoMotionRectangleConstraints__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMinArea_1__hI(this, 0) ))
+    (( jm_setMinArea_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -49,7 +49,7 @@ NoMotionRectangleConstraints__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMaxMotionRectangles_1__hI(this, Integer__sget_MAX_VALUE()) ))
+    (( jm_setMaxMotionRectangles_1__hI__xint(this, Integer__sget_MAX_VALUE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

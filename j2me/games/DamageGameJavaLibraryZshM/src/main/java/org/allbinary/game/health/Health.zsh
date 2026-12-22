@@ -100,11 +100,11 @@ Health__init_1() {
         (( 0 )); return
     fi
     (( Health__initFields(this) ))
-    (( jm_setMaxHealth_1__hI(this, l_maxHealth) ))
+    (( jm_setMaxHealth_1__hI__xint(this, l_maxHealth) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHealth_1__hI(this, l_maxHealth) ))
+    (( jm_setHealth_1__hI__xint(this, l_maxHealth) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,14 +132,14 @@ Health__m_heal_1__pI() {
         (( 0 )); return
     fi
     if (( (jt(jb((l_newHealth > jm_getMaxHealth_0(this)))) && (jexc == 0)) )); then
-        (( jm_setHealth_1__hI(this, jm_getMaxHealth_0(this)) ))
+        (( jm_setHealth_1__hI__xint(this, jm_getMaxHealth_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setHealth_1__hI(this, l_newHealth) ))
+        (( jm_setHealth_1__hI__xint(this, l_newHealth) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -149,7 +149,7 @@ Health__m_heal_1__pI() {
 functions -M Health__m_heal_1__pI 2 2
 Health__m_healMax_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setHealth_1__hI(this, jm_getMaxHealth_0(this)) ))
+    (( jm_setHealth_1__hI__xint(this, jm_getMaxHealth_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -177,23 +177,23 @@ Health__m_damage_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5d1afff1fe521892))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5d1afff1fe521892))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, l_ahealth) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, l_ahealth) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_0(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( ForcedLogUtil__s_log_2__hSO__xString_0(jm_toString_0(l_stringBuffer), this) ))
+        (( ForcedLogUtil__s_log_2__hSO__xString_Any(jm_toString_0(l_stringBuffer), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -203,7 +203,7 @@ Health__m_damage_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHealth_1__hI(this, l_health) ))
+    (( jm_setHealth_1__hI__xint(this, l_health) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -282,19 +282,19 @@ Health__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, Health__sget_HEALTH_LABEL()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, Health__sget_HEALTH_LABEL()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, Health__uget_health(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, Health__uget_health(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, Health__sget_MAX_HEALTH_LABEL()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, Health__sget_MAX_HEALTH_LABEL()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, Health__uget_maxHealth(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, Health__uget_maxHealth(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

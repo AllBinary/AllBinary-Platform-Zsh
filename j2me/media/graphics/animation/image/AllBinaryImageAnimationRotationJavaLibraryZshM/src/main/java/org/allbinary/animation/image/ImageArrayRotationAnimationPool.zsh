@@ -84,7 +84,7 @@ ImageArrayRotationAnimationPool__m_remove_1__pO__xAny() {
     fi
     (( l_allBinaryImageRotationAnimationInfo = l_key ))
     (( l_imageArrayRotationAnimationCacheable = (l_cacheableInterface) ))
-    (( jm_setImageArray_1__hU(l_imageArrayRotationAnimationCacheable, jm_getImageArray_0(l_allBinaryImageRotationAnimationInfo)) ))
+    (( jm_setImageArray_1__hA__xImageA(l_imageArrayRotationAnimationCacheable, jm_getImageArray_0(l_allBinaryImageRotationAnimationInfo)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

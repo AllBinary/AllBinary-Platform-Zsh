@@ -137,7 +137,7 @@ PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addMapping_1__hO(jm_getInputMapping_0(this), jm_getDefault_0(this)) ))
+    (( jm_addMapping_1__hO__xInputToGameKeyMapping(jm_getInputMapping_0(this), jm_getDefault_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -167,16 +167,16 @@ PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
     local -i l_abeClientInformation=0
     (( l_abeClientInformation = p_abeClientInformation ))
-    (( jm_save_2__hOU__xAbeClientInformationInterface_0(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this))) ))
+    (( jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setInputToGameKeyMapping_1__hO(PersistentInputMapping__uget_inputMappingEvent(this), jm_getInputMapping_0(this)) ))
+    (( jm_setInputToGameKeyMapping_1__hO__xInputToGameKeyMapping(PersistentInputMapping__uget_inputMappingEvent(this), jm_getInputMapping_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jb((jm_getInputMappingEventListenerInterface_0(this) != 0))) && (jexc == 0)) )); then
-        (( jm_onInputMappingEvent_1__hO(jm_getInputMappingEventListenerInterface_0(this), PersistentInputMapping__uget_inputMappingEvent(this)) ))
+        (( jm_onInputMappingEvent_1__hO__xInputMappingEvent(jm_getInputMappingEventListenerInterface_0(this), PersistentInputMapping__uget_inputMappingEvent(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -188,9 +188,9 @@ PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface() {
 functions -M PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface 2 2
 PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_e=0 l_list=0 l_totalMappedTo=0 l_size=0 l_hashtable=0 l_enumeration=0 l_mappedToInput=0 l_gameActionInput=0 l_index=0 jfirst_N72090=0 l_stringBuffer=0
+    local -i l_abeClientInformation=0 l_e=0 l_list=0 l_totalMappedTo=0 l_size=0 l_hashtable=0 l_enumeration=0 l_mappedToInput=0 l_gameActionInput=0 l_index=0 jfirst_N72341=0 l_stringBuffer=0
     (( l_abeClientInformation = p_abeClientInformation ))
-    (( jm_putF_3__hSOS__xString_0_String(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -204,7 +204,7 @@ PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jgetf_EXCEPTION(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -238,12 +238,12 @@ PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface() {
     (( l_mappedToInput = 0 ))
     (( l_gameActionInput = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N72090 = 1 ))
+    (( jfirst_N72341 = 1 ))
     while true; do
-        if (( (!jfirst_N72090) )); then
+        if (( (!jfirst_N72341) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72090 = 0 ))
+        (( jfirst_N72341 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -260,7 +260,7 @@ PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_gameActionInput = jm_get_1__hO__xInput(l_hashtable, l_mappedToInput) ))
+            (( l_gameActionInput = jm_get_1__hO__xAny(l_hashtable, l_mappedToInput) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -281,23 +281,23 @@ PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c0307beea0a432e0))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c0307beea0a432e0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getTotalMapped_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getTotalMapped_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1103767f1c8dad6f))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_totalMappedTo) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_totalMappedTo) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(PersistentInputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(PersistentInputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

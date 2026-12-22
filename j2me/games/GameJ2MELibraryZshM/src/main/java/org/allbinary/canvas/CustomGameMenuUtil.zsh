@@ -59,7 +59,7 @@ CustomGameMenuUtil__s_add_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas)) && (jexc == 0)) )); then
+    if (( (jt(AppletUtil__s_isAppletLoader_1__hO__xAny(l_canvas)) && (jexc == 0)) )); then
         :
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -68,7 +68,7 @@ CustomGameMenuUtil__s_add_1__pO() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory)) ))
+        (( jm_addCommand_1__hO__xCommand(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

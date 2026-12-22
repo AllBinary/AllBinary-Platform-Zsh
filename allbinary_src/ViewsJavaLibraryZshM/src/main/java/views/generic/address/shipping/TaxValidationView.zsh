@@ -56,7 +56,7 @@ TaxValidationView__new_1() {
 functions -M TaxValidationView__new_1 1 1
 TaxValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N73707=0 l_aStreetAddress=0
+    local -i l_billingAddressesEntity=0 l_streetAddressList=0 l_size=0 l_index=0 jfirst_N73741=0 l_aStreetAddress=0
     (( l_billingAddressesEntity = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -66,29 +66,29 @@ TaxValidationView__m_isValid_0() {
         (( 0 )); return
     fi
     if (( jt(jb((l_streetAddressList == 0))) )); then
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     (( l_size = jm_size_0(l_streetAddressList) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73707 = 1 ))
+    (( jfirst_N73741 = 1 ))
     while true; do
-        if (( (!jfirst_N73707) )); then
+        if (( (!jfirst_N73741) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73707 = 0 ))
+        (( jfirst_N73741 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_aStreetAddress = jm_get_1__hI(l_streetAddressList, l_index) ))
+        (( l_aStreetAddress = jm_get_1__hI__xint(l_streetAddressList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0))) && (jexc == 0)) )); then
             (( TaxValidationView__uset_streetAddress(this, l_aStreetAddress) ))
-            (( 1 )); return
+            (( Boolean__sget_TRUE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
@@ -96,7 +96,7 @@ TaxValidationView__m_isValid_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( 0 )); return
+    (( Boolean__sget_FALSE() )); return
     (( 0 )); return
 }
 functions -M TaxValidationView__m_isValid_0 1 1

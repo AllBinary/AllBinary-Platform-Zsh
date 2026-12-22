@@ -98,18 +98,18 @@ Order__new_6() {
 functions -M Order__new_6 6 6
 Order__m_isIdValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_getId_0(this) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getId_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0)))))) || jt(jb((jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())))))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(this))))))) && (jexc == 0)) )); then
-        (( 0 )); return
+    if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_getId_0(this) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getId_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0)))))) || jt(jb((jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())))))) || jt(jnot(jm_isNumber_1__hS__xString(StringValidationUtil__s_getInstance_0(), jm_getId_0(this))))))) && (jexc == 0)) )); then
+        (( Boolean__sget_FALSE() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M Order__m_isIdValid_0 1 1
 Order__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M Order__m_isValid_0 1 1
@@ -120,7 +120,7 @@ Order__m_getIdValidationInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_getId_0(this) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getId_0(this), l_EMPTY_STRING) == 0)))))) || jt(jb((jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())))))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(this))))))) && (jexc == 0)) )); then
+    if (( (jt(jb((jt(jb((jt(jb((jt(jb((jm_getId_0(this) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getId_0(this), l_EMPTY_STRING) == 0)))))) || jt(jb((jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())))))) || jt(jnot(jm_isNumber_1__hS__xString(StringValidationUtil__s_getInstance_0(), jm_getId_0(this))))))) && (jexc == 0)) )); then
         (( jr_concat(jr_concat(jr_str(jr_lit(jls_2a5f83ba5fa4144c)), jr_strOfLong(OrderHistoryData__sget_MAXIDLEN())), jr_str(jr_lit(jls_73426286d74f14e5))) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -336,7 +336,7 @@ Order__m_toHashMapOrder_0() {
 functions -M Order__m_toHashMapOrder_0 1 1
 Order__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_keySet=0 l_keyArray=0 l_size=0 l_node=0 l_i=0 jfirst_N75109=0 l_name=0 l_value=0
+    local -i l_document=0 l_hashMap=0 l_keySet=0 l_keyArray=0 l_size=0 l_node=0 l_i=0 jfirst_N75555=0 l_name=0 l_value=0
     (( l_document = p_document ))
     (( l_hashMap = jm_toHashMapOrder_0(this) ))
     if (( (jexc != 0) )); then
@@ -359,12 +359,12 @@ Order__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N75109 = 1 ))
+    (( jfirst_N75555 = 1 ))
     while true; do
-        if (( (!jfirst_N75109) )); then
+        if (( (!jfirst_N75555) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N75109 = 0 ))
+        (( jfirst_N75555 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -376,11 +376,11 @@ Order__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_value = jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), l_value) ))
+        (( l_value = jm_getNonNull_1__hS__xString(StringUtil__s_getInstance_0(), l_value) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
+        (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -68,7 +68,7 @@ EndGameProcessor__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_highScoresBase=0 l_highScores=0
     if (( (jt(jm_isHighScoreSubmitted_0(EndGameProcessor__uget_gameCanvas(this))) && (jexc == 0)) )); then
-        if (( (jt(jm_isElapsedTNT_1__hL(jm_getGameStateTimeHelper_0(EndGameProcessor__uget_gameCanvas(this)), EndGameProcessor__uget_WAIT(this))) && (jexc == 0)) )); then
+        if (( (jt(jm_isElapsedTNT_1__hL__xlong(jm_getGameStateTimeHelper_0(EndGameProcessor__uget_gameCanvas(this)), EndGameProcessor__uget_WAIT(this))) && (jexc == 0)) )); then
             if (( (jt(jb((jm_getGameState_0(EndGameProcessor__uget_gameCanvas(this)) == jgetf_SHOW_END_RESULT_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this))))) && (jexc == 0)) )); then
                 (( l_highScoresBase = jgetf_highScoresHelper(EndGameProcessor__uget_gameCanvas(this)) ))
                 if (( (jexc != 0) )); then
@@ -87,11 +87,11 @@ EndGameProcessor__m_process_0() {
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this))) ))
+                    (( jm_setGameState_1__hO__xGameState(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this))) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(this), jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this))) ))
+                    (( jm_setHighScoresPaintable_1__hO__xPaintable(EndGameProcessor__uget_gameCanvas(this), jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this))) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
@@ -101,11 +101,11 @@ EndGameProcessor__m_process_0() {
             elif (( (jexc != 0) )); then
                 (( 0 )); return
             elif (( (jt(jb((jm_getGameState_0(EndGameProcessor__uget_gameCanvas(this)) == jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this))))) && (jexc == 0)) )); then
-                (( jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_END_RESULT_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this))) ))
+                (( jm_setGameState_1__hO__xGameState(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_END_RESULT_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(this), NullPaintable__s_getInstance_0()) ))
+                (( jm_setHighScoresPaintable_1__hO__xPaintable(EndGameProcessor__uget_gameCanvas(this), NullPaintable__s_getInstance_0()) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi

@@ -95,7 +95,7 @@ CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChange
     local -i l_text=0 l_textChangeListener=0
     (( l_text = p_text ))
     (( l_textChangeListener = p_textChangeListener ))
-    (( jm_setText_1__hS(this, l_text) ))
+    (( jm_setText_1__hS__xString(this, l_text) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -129,7 +129,7 @@ CustomTextBoxIndexedAnimation__m_setText_1__pS() {
     if (( jt(jb((CustomTextBoxIndexedAnimation__uget_lastText(this) != l_text))) )); then
         (( CustomTextBoxIndexedAnimation__uset_hasChanged(this, 1) ))
         (( CustomTextBoxIndexedAnimation__uset_lastText(this, l_text) ))
-        (( jm_setString_1__hS(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_text) ))
+        (( jm_setString_1__hS__xString(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_text) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -149,7 +149,7 @@ CustomTextBoxIndexedAnimation__m_onEventRaw_3__pIIZ() {
     (( l_keyCode = p_keyCode ))
     (( l_deviceId = p_deviceId ))
     (( l_repeated = p_repeated ))
-    (( jm_onEventRaw_3__hIIZ(CustomTextBoxIndexedAnimation__uget_customTextBox(this), l_keyCode, l_deviceId, l_repeated) ))
+    (( jm_onEventRaw_3__hIIZ__xint_int_boolean(CustomTextBoxIndexedAnimation__uget_customTextBox(this), l_keyCode, l_deviceId, l_repeated) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

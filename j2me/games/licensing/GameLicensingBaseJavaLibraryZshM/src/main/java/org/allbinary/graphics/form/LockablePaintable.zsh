@@ -28,7 +28,7 @@ LockablePaintable__clinit() {
 functions -M LockablePaintable__clinit 0 0
 LockablePaintable__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( LockablePaintable__uset_animation(this, jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_LOCKED_DEMO_GAME_FEATURE_RESOURCE(LockedResources__s_getInstance_0())), 0)) ))
+    (( LockablePaintable__uset_animation(this, jm_getInstance_1__hI__xint(jm_get_1__hS__xString(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_LOCKED_DEMO_GAME_FEATURE_RESOURCE(LockedResources__s_getInstance_0())), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

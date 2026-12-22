@@ -69,7 +69,7 @@ StreetAddress__init_1() {
         (( 0 )); return
     fi
     (( StreetAddress__initFields(this) ))
-    (( l_nameNode = DomSearchHelper__s_getNode_2__hSU__xString_0(StreetAddressData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
+    (( l_nameNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -77,7 +77,7 @@ StreetAddress__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_streetNode = DomSearchHelper__s_getNode_2__hSU__xString_0(StreetAddressData__sget_STREET(), jm_getChildNodes_0(l_node)) ))
+    (( l_streetNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_STREET(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -85,7 +85,7 @@ StreetAddress__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_cityNode = DomSearchHelper__s_getNode_2__hSU__xString_0(StreetAddressData__sget_CITY(), jm_getChildNodes_0(l_node)) ))
+    (( l_cityNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_CITY(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -93,7 +93,7 @@ StreetAddress__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_stateNode = DomSearchHelper__s_getNode_2__hSU__xString_0(StreetAddressData__sget_STATE(), jm_getChildNodes_0(l_node)) ))
+    (( l_stateNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_STATE(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -101,7 +101,7 @@ StreetAddress__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_codeNode = DomSearchHelper__s_getNode_2__hSU__xString_0(StreetAddressData__sget_CODE(), jm_getChildNodes_0(l_node)) ))
+    (( l_codeNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_CODE(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,7 +109,7 @@ StreetAddress__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_countryNode = DomSearchHelper__s_getNode_2__hSU__xString_0(StreetAddressData__sget_COUNTRY(), jm_getChildNodes_0(l_node)) ))
+    (( l_countryNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_COUNTRY(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -205,31 +205,31 @@ StreetAddress__init_c_1() {
         (( 0 )); return
     fi
     (( StreetAddress__initFields(this) ))
-    (( jm_setId_1__hU(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_ID())) ))
+    (( jm_setId_1__hS__xString(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_ID())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setName_1__hU(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_NAME())) ))
+    (( jm_setName_1__hS__xString(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_NAME())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setStreet_1__hU(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_STREET())) ))
+    (( jm_setStreet_1__hS__xString(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_STREET())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCity_1__hU(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_CITY())) ))
+    (( jm_setCity_1__hS__xString(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_CITY())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setState_1__hU(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_STATE())) ))
+    (( jm_setState_1__hS__xString(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_STATE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCode_1__hU(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_CODE())) ))
+    (( jm_setCode_1__hS__xString(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_CODE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCountry_1__hU(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_COUNTRY())) ))
+    (( jm_setCountry_1__hS__xString(this, jm_getParameter_1__hS(l_request, StreetAddressData__sget_COUNTRY())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -360,8 +360,8 @@ StreetAddress__new_d_1() {
 functions -M StreetAddress__new_d_1 1 1
 StreetAddress__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(StreetAddress__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ce7fd1af125f0a74)), jr_strOf(jm_toHashMap_0(this))), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(StreetAddress__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ce7fd1af125f0a74)), jr_strOf(jm_toHashMap_0(this))), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -483,11 +483,11 @@ StreetAddress__m_isEmpty_0() {
         (( 0 )); return
     fi
     if (( (jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jm_getName_0(this) == 0))) && jt(jb((jm_compareTo_1__hS(jm_getName_0(this), l_EMPTY_STRING) == 0)))))) && jt(jb((jm_getStreet_0(this) == 0)))))) && jt(jb((jm_compareTo_1__hS(jm_getStreet_0(this), l_EMPTY_STRING) == 0)))))) && jt(jb((jm_getCity_0(this) == 0)))))) && jt(jb((jm_compareTo_1__hS(jm_getCity_0(this), l_EMPTY_STRING) == 0)))))) && jt(jb((jm_getState_0(this) == 0)))))) && jt(jb((jm_compareTo_1__hS(jm_getState_0(this), l_EMPTY_STRING) == 0)))))) && jt(jb((jm_getCode_0(this) == 0)))))) && jt(jb((jm_compareTo_1__hS(jm_getCode_0(this), l_EMPTY_STRING) == 0)))))) && jt(jb((jm_getCountry_0(this) == 0)))))) && jt(jb((jm_compareTo_1__hS(jm_getCountry_0(this), l_EMPTY_STRING) == 0)))))) && (jexc == 0)) )); then
-        (( 1 )); return
+        (( Boolean__sget_TRUE() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( 0 )); return
+    (( Boolean__sget_FALSE() )); return
     (( 0 )); return
 }
 functions -M StreetAddress__m_isEmpty_0 1 1
@@ -499,11 +499,11 @@ StreetAddress__m_isValid_0() {
         (( 0 )); return
     fi
     if (( (jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jm_getName_0(this) == 0))) || jt(jb((jm_compareTo_1__hS(jm_getName_0(this), l_EMPTY_STRING) == 0)))))) || jt(jb((jm_getStreet_0(this) == 0)))))) || jt(jb((jm_compareTo_1__hS(jm_getStreet_0(this), l_EMPTY_STRING) == 0)))))) || jt(jb((jm_getCity_0(this) == 0)))))) || jt(jb((jm_compareTo_1__hS(jm_getCity_0(this), l_EMPTY_STRING) == 0)))))) || jt(jb((jm_getState_0(this) == 0)))))) || jt(jb((jm_compareTo_1__hS(jm_getState_0(this), l_EMPTY_STRING) == 0)))))) || jt(jb((jm_getCode_0(this) == 0)))))) || jt(jb((jm_compareTo_1__hS(jm_getCode_0(this), l_EMPTY_STRING) == 0)))))) || jt(jb((jm_getCountry_0(this) == 0)))))) || jt(jb((jm_compareTo_1__hS(jm_getCountry_0(this), l_EMPTY_STRING) == 0)))))) && (jexc == 0)) )); then
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M StreetAddress__m_isValid_0 1 1
@@ -514,7 +514,7 @@ StreetAddress__m_validationInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_fa85e2ee02a6a5fe))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_fa85e2ee02a6a5fe))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -522,72 +522,72 @@ StreetAddress__m_validationInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getName_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1c7cb60f078215f2))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, jm_getName_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1c7cb60f078215f2))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_48d7a1e4aaca226e))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-    elif (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getStreet_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0d4d06eabdd0003e))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_48d7a1e4aaca226e))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_48d7a1e4aaca226e))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getCity_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4531418589f93ab1))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, jm_getStreet_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0d4d06eabdd0003e))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_48d7a1e4aaca226e))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-    elif (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getState_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_60fa802c53d70f76))) ))
-        if (( (jexc != 0) )); then
-            (( 0 )); return
-        fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_48d7a1e4aaca226e))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_48d7a1e4aaca226e))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getCode_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e025aeb97b0663fa))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, jm_getCity_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_4531418589f93ab1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_48d7a1e4aaca226e))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_48d7a1e4aaca226e))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_getCountry_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_887fe0752e93a0b3))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, jm_getState_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_60fa802c53d70f76))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_48d7a1e4aaca226e))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_48d7a1e4aaca226e))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, jm_getCode_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_e025aeb97b0663fa))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_48d7a1e4aaca226e))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+    elif (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, jm_getCountry_0(this), StreetAddressData__sget_MIN(), StreetAddressData__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_887fe0752e93a0b3))) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_48d7a1e4aaca226e))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -613,7 +613,7 @@ StreetAddress__m_toValidationInfoNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO__xDocument(this, l_document)) ))
+        (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(this, l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -623,12 +623,12 @@ StreetAddress__m_toValidationInfoNode_1__pO__xDocument() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU__xString_0_String_0(StreetAddress__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_de9248c7f47d2d88)), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(StreetAddress__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_de9248c7f47d2d88)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -684,7 +684,7 @@ StreetAddress__m_toHashMap_0() {
 functions -M StreetAddress__m_toHashMap_0 1 1
 StreetAddress__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_stringUtil=0 l_hashMap=0 l_keySet=0 l_keyArray=0 l_size=0 l_node=0 l_i=0 jfirst_N79255=0 l_name=0 l_value=0
+    local -i l_document=0 l_stringUtil=0 l_hashMap=0 l_keySet=0 l_keyArray=0 l_size=0 l_node=0 l_i=0 jfirst_N80541=0 l_name=0 l_value=0
     (( l_document = p_document ))
     (( l_stringUtil = StringUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -711,12 +711,12 @@ StreetAddress__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N79255 = 1 ))
+    (( jfirst_N80541 = 1 ))
     while true; do
-        if (( (!jfirst_N79255) )); then
+        if (( (!jfirst_N80541) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N79255 = 0 ))
+        (( jfirst_N80541 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -724,11 +724,11 @@ StreetAddress__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_value = jm_getNonNull_1__hS(l_stringUtil, jm_get_1__hS(l_hashMap, l_name)) ))
+        (( l_value = jm_getNonNull_1__hS__xString(l_stringUtil, jm_get_1__hS(l_hashMap, l_name)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
+        (( jm_appendChild_1__hO__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value)) ))
         if (( (jexc != 0) )); then
             break
         fi

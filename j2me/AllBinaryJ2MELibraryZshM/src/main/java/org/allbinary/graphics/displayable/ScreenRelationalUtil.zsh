@@ -60,7 +60,7 @@ ScreenRelationalUtil__m_getScaleImage_1__pO__xImage() {
     local -i this=${1/#$jMIN/$jMINX} p_image=${2/#$jMIN/$jMINX}
     local -i l_image=0
     (( l_image = p_image ))
-    (( jm_getScaleWH_2__hII(this, jm_getWidth_0(l_image), jm_getHeight_0(l_image)) )); return
+    (( jm_getScaleWH_2__hII__xint_int(this, jm_getWidth_0(l_image), jm_getHeight_0(l_image)) )); return
     (( 0 )); return
 }
 functions -M ScreenRelationalUtil__m_getScaleImage_1__pO__xImage 2 2
@@ -69,7 +69,7 @@ ScreenRelationalUtil__m_getScaleWH_2__pII() {
     local -i l_aWidth=0 l_aHeight=0
     (( l_aWidth = p_aWidth ))
     (( l_aHeight = p_aHeight ))
-    (( jm_getScaleWHA_3__hIII(this, l_aWidth, l_aHeight, 20) )); return
+    (( jm_getScaleWHA_3__hIII__xint_int_int(this, l_aWidth, l_aHeight, 20) )); return
     (( 0 )); return
 }
 functions -M ScreenRelationalUtil__m_getScaleWH_2__pII 3 3
@@ -112,7 +112,7 @@ ScreenRelationalUtil__m_getScaledHeight_2__pII() {
     local -i l_aWidth=0 l_aHeight=0
     (( l_aWidth = p_aWidth ))
     (( l_aHeight = p_aHeight ))
-    (( jr_d2i((jd2f(jd((jf(jm_getScaleWH_2__hII(this, l_aWidth, l_aHeight)) * jf(jd2f(jl2d(l_aHeight)))))))) )); return
+    (( jr_d2i((jd2f(jd((jf(jm_getScaleWH_2__hII__xint_int(this, l_aWidth, l_aHeight)) * jf(jd2f(jl2d(l_aHeight)))))))) )); return
     (( 0 )); return
 }
 functions -M ScreenRelationalUtil__m_getScaledHeight_2__pII 3 3
@@ -122,7 +122,7 @@ ScreenRelationalUtil__m_getScaledHeightAdd_3__pIII() {
     (( l_aWidth = p_aWidth ))
     (( l_aHeight = p_aHeight ))
     (( l_add = p_add ))
-    (( jr_d2i((jd2f(jd((jf(jm_getScaleWHA_3__hIII(this, l_aWidth, l_aHeight, l_add)) * jf(jd2f(jl2d(l_aHeight)))))))) )); return
+    (( jr_d2i((jd2f(jd((jf(jm_getScaleWHA_3__hIII__xint_int_int(this, l_aWidth, l_aHeight, l_add)) * jf(jd2f(jl2d(l_aHeight)))))))) )); return
     (( 0 )); return
 }
 functions -M ScreenRelationalUtil__m_getScaledHeightAdd_3__pIII 4 4

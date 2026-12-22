@@ -76,7 +76,7 @@ RequestWorkFlowFactory__s_getInstance_4__pOOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), l_requestName, l_storeName) )); return
+    (( jm_get_2__hSS__xString_String(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), l_requestName, l_storeName) )); return
     (( 0 )); return
 }
 functions -M RequestWorkFlowFactory__s_getInstance_4__pOOOO 4 4
@@ -98,7 +98,7 @@ RequestWorkFlowFactory__s_getInstance_2__pOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), l_workFlowName, l_storeName) )); return
+    (( jm_get_2__hSS__xString_String(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), l_workFlowName, l_storeName) )); return
     (( 0 )); return
 }
 functions -M RequestWorkFlowFactory__s_getInstance_2__pOO 2 2

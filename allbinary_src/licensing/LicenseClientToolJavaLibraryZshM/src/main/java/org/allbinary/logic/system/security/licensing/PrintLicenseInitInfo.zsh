@@ -53,7 +53,7 @@ PrintLicenseInitInfo__init_1() {
         (( 0 )); return
     fi
     (( PrintLicenseInitInfo__initFields(this) ))
-    (( jm_setFilePath_1__hS(LicenseInitInfoUtil__s_getInstance_0(), jr_concat(PrintLicenseInitInfo__sget_PATH(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()))) ))
+    (( jm_setFilePath_1__hS__xString(LicenseInitInfoUtil__s_getInstance_0(), jr_concat(PrintLicenseInitInfo__sget_PATH(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,7 +79,7 @@ PrintLicenseInitInfo__m_getLicenseInitInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), jm_getFilePath_0(l_licenseInitInfoUtil))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFile_1__hS__xString(FileFactory__s_getInstance_0(), jm_getFilePath_0(l_licenseInitInfoUtil))) && (jexc == 0)) )); then
         (( jm_read_0(l_licenseInitInfoUtil) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -95,7 +95,7 @@ PrintLicenseInitInfo__m_getLicenseInitInfo_0() {
 functions -M PrintLicenseInitInfo__m_getLicenseInitInfo_0 1 1
 PrintLicenseInitInfo__m_printInitInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_licenseInitInfo=0 l_list=0 l_size=0 l_index=0 jfirst_N68617=0 l_e=0
+    local -i l_licenseInitInfo=0 l_list=0 l_size=0 l_index=0 jfirst_N68694=0 l_e=0
     while true; do
         (( l_licenseInitInfo = jm_getLicenseInitInfo_0(this) ))
         if (( (jexc != 0) )); then
@@ -114,16 +114,16 @@ PrintLicenseInitInfo__m_printInitInfo_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N68617 = 1 ))
+        (( jfirst_N68694 = 1 ))
         while true; do
-            if (( (!jfirst_N68617) )); then
+            if (( (!jfirst_N68694) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N68617 = 0 ))
+            (( jfirst_N68694 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( jr_println(jr_concat(jr_str(jr_lit(jls_530931797cb83722)), jr_strOf(jm_get_1__hI(l_list, l_index)))) ))
+            (( jr_println(jr_concat(jr_str(jr_lit(jls_530931797cb83722)), jr_strOf(jm_get_1__hI__xint(l_list, l_index)))) ))
             if (( (jexc != 0) )); then
                 break
             fi

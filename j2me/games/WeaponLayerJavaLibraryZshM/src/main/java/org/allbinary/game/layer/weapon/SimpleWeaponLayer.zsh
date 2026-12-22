@@ -32,7 +32,7 @@ SimpleWeaponLayer__initFields() {
 functions -M SimpleWeaponLayer__initFields 1 1
 SimpleWeaponLayer__s_createDestroyed_0() {
     (( SimpleWeaponLayer__clinit() ))
-    (( jm_getInstanceAnimation_1__hU(jm_getProcedural_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_THIRD_EXPLOSION_RESOURCE(ExplosionResources__s_getInstance_0())), jm_getInstance_1__hI(NullIndexedAnimationFactory__s_getFactoryInstance_0(), 0)) )); return
+    (( jm_getInstanceAnimation_1__hO__xAnimation(jm_getProcedural_1__hS__xString(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_THIRD_EXPLOSION_RESOURCE(ExplosionResources__s_getInstance_0())), jm_getInstance_1__hI__xint(NullIndexedAnimationFactory__s_getFactoryInstance_0(), 0)) )); return
     (( 0 )); return
 }
 functions -M SimpleWeaponLayer__s_createDestroyed_0 0 0
@@ -52,7 +52,7 @@ SimpleWeaponLayer__init_8() {
         (( 0 )); return
     fi
     (( SimpleWeaponLayer__initFields(this) ))
-    (( jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(this, CollidableWeaponBehavior__new_1(1)) ))
+    (( jm_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, CollidableWeaponBehavior__new_1(1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

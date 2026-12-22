@@ -52,7 +52,7 @@ IndexedBasicArrayListCache__s_createCache_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_1__hI(l_indexedBasicArrayListCache, l_size) ))
+    (( jm_init_1__hI__xint(l_indexedBasicArrayListCache, l_size) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -83,20 +83,20 @@ IndexedBasicArrayListCache__new_0() {
 functions -M IndexedBasicArrayListCache__new_0 0 0
 IndexedBasicArrayListCache__m_init_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_size=${2/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N67157=0
+    local -i l_size=0 l_index=0 jfirst_N67194=0
     (( l_size = p_size ))
     if (( jt(jb((IndexedBasicArrayListCache__uget_size(this) < l_size))) )); then
-        (( jm_ensureCapacity_1__hI(IndexedBasicArrayListCache__uget_list(this), l_size) ))
+        (( jm_ensureCapacity_1__hI__xint(IndexedBasicArrayListCache__uget_list(this), l_size) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( l_index = ji((l_size - 1)) ))
-        (( jfirst_N67157 = 1 ))
+        (( jfirst_N67194 = 1 ))
         while true; do
-            if (( (!jfirst_N67157) )); then
+            if (( (!jfirst_N67194) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N67157 = 0 ))
+            (( jfirst_N67194 = 0 ))
             if (( (!jt(jb((l_index >= IndexedBasicArrayListCache__uget_size(this))))) )); then
                 break
             fi
@@ -141,7 +141,7 @@ IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_cacheableInterface=${2/#$jMIN/$jMINX}
     local -i l_cacheableInterface=0
     (( l_cacheableInterface = p_cacheableInterface ))
-    (( jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface) ))
+    (( jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -78,15 +78,15 @@ WaypointEventHandlerFactory__s_getInstance_1__pO() {
 }
 functions -M WaypointEventHandlerFactory__s_getInstance_1__pO 1 1
 WaypointEventHandlerFactory__s_removeAll_0() {
-    local -i l_index=0 jfirst_N69105=0
+    local -i l_index=0 jfirst_N69151=0
     (( WaypointEventHandlerFactory__clinit() ))
     (( l_index = ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1)) ))
-    (( jfirst_N69105 = 1 ))
+    (( jfirst_N69151 = 1 ))
     while true; do
-        if (( (!jfirst_N69105) )); then
+        if (( (!jfirst_N69151) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N69105 = 0 ))
+        (( jfirst_N69151 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi

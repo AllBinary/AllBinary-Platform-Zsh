@@ -70,17 +70,17 @@ TextItemUserIdentifierVisitor__m_visit_1__pO__xAny() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jm_isNumber_1__hS(l_stringValidationUtil, l_value)) && (jexc == 0)) )); then
+        if (( (jt(jm_isNumber_1__hS__xString(l_stringValidationUtil, l_value)) && (jexc == 0)) )); then
             (( jgetf_TRUE(BooleanFactory__s_getInstance_0()) )); return
         elif (( (jexc != 0) )); then
             (( 0 )); return
-        elif (( (jt(jm_isLetter_1__hC(this, l_charValue)) && (jexc == 0)) )); then
+        elif (( (jt(jm_isLetter_1__hC__xchar(this, l_charValue)) && (jexc == 0)) )); then
             (( jgetf_TRUE(BooleanFactory__s_getInstance_0()) )); return
         elif (( (jexc != 0) )); then
             (( 0 )); return
         else
             while true; do
-                (( jm_fireError_1__hS(TextNotificationUtil__s_getInstance_0(), jr_str(jr_lit(jls_39892b388e8e3f6a))) ))
+                (( jm_fireError_1__hS__xString(TextNotificationUtil__s_getInstance_0(), jr_str(jr_lit(jls_39892b388e8e3f6a))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -93,7 +93,7 @@ TextItemUserIdentifierVisitor__m_visit_1__pO__xAny() {
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_put_4__hSOSU__xString_0_String_0(TextItemUserIdentifierVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e) ))
+                (( jm_put_4__hSOSO__xString_Any_String_Any(TextItemUserIdentifierVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi

@@ -81,7 +81,7 @@ GameFeatureFormUtil__s_getInstance_0() {
 functions -M GameFeatureFormUtil__s_getInstance_0 0 0
 GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_name=0 l_option=0 l_stringMaker=0 l_choiceGroup=0 l_list=0 l_features=0 l_ADD_CHOICE=0 l_GET_CHOICE_GROUP=0 l_size=0 l_index=0 jfirst_N80828=0 l_gameFeature=0
+    local -i l_hashtable=0 l_name=0 l_option=0 l_stringMaker=0 l_choiceGroup=0 l_list=0 l_features=0 l_ADD_CHOICE=0 l_GET_CHOICE_GROUP=0 l_size=0 l_index=0 jfirst_N80887=0 l_gameFeature=0
     (( l_hashtable = p_hashtable ))
     (( l_name = p_name ))
     (( l_option = p_option ))
@@ -108,12 +108,12 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80828 = 1 ))
+    (( jfirst_N80887 = 1 ))
     while true; do
-        if (( (!jfirst_N80828) )); then
+        if (( (!jfirst_N80887) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80828 = 0 ))
+        (( jfirst_N80887 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -121,20 +121,20 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+        (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(GameFeatureFormUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), l_ADD_CHOICE), jm_toString_0(l_gameFeature))), this, l_GET_CHOICE_GROUP) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GameFeatureFormUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, l_name), l_ADD_CHOICE), jm_toString_0(l_gameFeature))), this, l_GET_CHOICE_GROUP) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_2__hSU__xString_0(l_choiceGroup, jm_toString_0(l_gameFeature), NullImage__sget_NULL_IMAGE()) ))
+        (( jm_append_2__hSO__xString_Image(l_choiceGroup, jm_toString_0(l_gameFeature), NullImage__sget_NULL_IMAGE()) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) && (jexc == 0)) )); then
-            (( jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 1) ))
+            (( jm_setSelectedIndex_2__hIZ__xint_boolean(l_choiceGroup, l_index, 1) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -151,7 +151,7 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
 functions -M GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int 4 4
 GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
     local -i this=${1/#$jMIN/$jMINX} p_form=${2/#$jMIN/$jMINX} p_hashtable=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_form=0 l_hashtable=0 l_option=0 l_stringMaker=0 l_ADDING_CHOICE_GROUP=0 l_ADD_CHOICE_GROUP=0 l_size=0 l_objectArray=0 l_name=0 l_index=0 jfirst_N81645=0
+    local -i l_form=0 l_hashtable=0 l_option=0 l_stringMaker=0 l_ADDING_CHOICE_GROUP=0 l_ADD_CHOICE_GROUP=0 l_size=0 l_objectArray=0 l_name=0 l_index=0 jfirst_N81832=0
     (( l_form = p_form ))
     (( l_hashtable = p_hashtable ))
     (( l_option = p_option ))
@@ -171,12 +171,12 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
     fi
     (( l_name = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N81645 = 1 ))
+    (( jfirst_N81832 = 1 ))
     while true; do
-        if (( (!jfirst_N81645) )); then
+        if (( (!jfirst_N81832) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N81645 = 0 ))
+        (( jfirst_N81832 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -184,15 +184,15 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+        (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(GameFeatureFormUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_ADDING_CHOICE_GROUP), l_name)), this, l_ADD_CHOICE_GROUP) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GameFeatureFormUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringMaker, l_ADDING_CHOICE_GROUP), l_name)), this, l_ADD_CHOICE_GROUP) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendItem_2__hOO__xCommandForm_0(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(this, l_hashtable, l_name, l_option)) ))
+        (( jm_appendItem_2__hOO__xForm_LcduiItem(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(this, l_hashtable, l_name, l_option)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -205,23 +205,23 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
 functions -M GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int 4 4
 GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm() {
     local -i this=${1/#$jMIN/$jMINX} p_form=${2/#$jMIN/$jMINX}
-    local -i l_form=0 l_size=0 l_index=0 jfirst_N82135=0 l_item=0
+    local -i l_form=0 l_size=0 l_index=0 jfirst_N82410=0 l_item=0
     (( l_form = p_form ))
     (( l_size = jm_size_0(l_form) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N82135 = 1 ))
+    (( jfirst_N82410 = 1 ))
     while true; do
-        if (( (!jfirst_N82135) )); then
+        if (( (!jfirst_N82410) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N82135 = 0 ))
+        (( jfirst_N82410 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_item = jm_get_1__hI(l_form, l_index) ))
+        (( l_item = jm_get_1__hI__xint(l_form, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi

@@ -68,7 +68,7 @@ AnalogLocationInputFactory__m_addPlayer_1__pI() {
     (( l_playerInputId = p_playerInputId ))
     (( l_analogLocationInput = AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT() ))
     if (( (jt(jb((l_playerInputId < jm_size_0(AnalogLocationInputFactory__uget_list(this))))) && (jexc == 0)) )); then
-        (( l_analogLocationInput = jm_get_1__hI(AnalogLocationInputFactory__uget_list(this), l_playerInputId) ))
+        (( l_analogLocationInput = jm_get_1__hI__xint(AnalogLocationInputFactory__uget_list(this), l_playerInputId) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -80,7 +80,7 @@ AnalogLocationInputFactory__m_addPlayer_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput) ))
+        (( jm_add_1__hO__xAny(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -92,7 +92,7 @@ AnalogLocationInputFactory__m_getInstanceForPlayer_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_playerInputId=${2/#$jMIN/$jMINX}
     local -i l_playerInputId=0
     (( l_playerInputId = p_playerInputId ))
-    (( jm_get_1__hI(AnalogLocationInputFactory__uget_list(this), l_playerInputId) )); return
+    (( jm_get_1__hI__xint(AnalogLocationInputFactory__uget_list(this), l_playerInputId) )); return
     (( 0 )); return
 }
 functions -M AnalogLocationInputFactory__m_getInstanceForPlayer_1__pI 2 2

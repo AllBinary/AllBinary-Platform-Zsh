@@ -73,7 +73,7 @@ AllBinaryCollisionManager__s_getInstance_0() {
 functions -M AllBinaryCollisionManager__s_getInstance_0 0 0
 AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX} p_collidableInterfaceCompositeInterface=${3/#$jMIN/$jMINX} p_startIndex=${4/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_collidableInterfaceCompositeInterface=0 l_startIndex=0 l_size=0 l_index=0 jfirst_N69984=0 l_collidableInterfaceCompositeInterface2=0
+    local -i l_layerManager=0 l_collidableInterfaceCompositeInterface=0 l_startIndex=0 l_size=0 l_index=0 jfirst_N69995=0 l_collidableInterfaceCompositeInterface2=0
     (( l_layerManager = p_layerManager ))
     (( l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface ))
     (( l_startIndex = p_startIndex ))
@@ -82,16 +82,16 @@ AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceC
         (( 0 )); return
     fi
     (( l_index = ji((l_startIndex + 1)) ))
-    (( jfirst_N69984 = 1 ))
+    (( jfirst_N69995 = 1 ))
     while true; do
-        if (( (!jfirst_N69984) )); then
+        if (( (!jfirst_N69995) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69984 = 0 ))
+        (( jfirst_N69995 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index) ))
+        (( l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI__xint(l_layerManager, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi

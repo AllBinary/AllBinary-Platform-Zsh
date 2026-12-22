@@ -93,7 +93,7 @@ AndroidServicesUtil__s_getInstance_0() {
 functions -M AndroidServicesUtil__s_getInstance_0 0 0
 AndroidServicesUtil__m_isServiceRunning_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
-    local -i l_name=0 l_activityManager=0 l_runningServicesList=0 l_runningServiceInfo=0 l_serviceComponent=0 l_serviceName=0 l_size=0 l_index=0 jfirst_N77671=0
+    local -i l_name=0 l_activityManager=0 l_runningServicesList=0 l_runningServiceInfo=0 l_serviceComponent=0 l_serviceName=0 l_size=0 l_index=0 jfirst_N77721=0
     (( l_name = p_name ))
     (( l_activityManager = jm_getSystemService_1__hU(jm_getContext_0(AndroidServicesUtil__uget_resourceUtil(this)), Context__sget_ACTIVITY_SERVICE()) ))
     if (( (jexc != 0) )); then
@@ -111,12 +111,12 @@ AndroidServicesUtil__m_isServiceRunning_1__pS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N77671 = 1 ))
+    (( jfirst_N77721 = 1 ))
     while true; do
-        if (( (!jfirst_N77671) )); then
+        if (( (!jfirst_N77721) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77671 = 0 ))
+        (( jfirst_N77721 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -141,7 +141,7 @@ AndroidServicesUtil__m_isServiceRunning_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(AndroidServicesUtil__uget_logUtil(this), jr_concat(AndroidServicesUtil__uget_SERVICE_NOT_FOUND_RUNNING(this), l_name), this, AndroidServicesUtil__uget_IS_SERVICE_RUNNING(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(AndroidServicesUtil__uget_logUtil(this), jr_concat(AndroidServicesUtil__uget_SERVICE_NOT_FOUND_RUNNING(this), l_name), this, AndroidServicesUtil__uget_IS_SERVICE_RUNNING(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

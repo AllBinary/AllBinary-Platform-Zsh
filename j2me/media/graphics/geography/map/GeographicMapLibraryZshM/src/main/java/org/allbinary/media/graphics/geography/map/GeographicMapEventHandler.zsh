@@ -80,8 +80,8 @@ GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_gameLayer=${2/#$jMIN/$jMINX}
     local -i l_gameLayer=0
     (( l_gameLayer = p_gameLayer ))
-    if (( (jt(jnot(jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer) ))
+    if (( (jt(jnot(jm_contains_1__hO__xAny(GeographicMapEventHandler__uget_list(this), l_gameLayer))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(GeographicMapEventHandler__uget_list(this), l_gameLayer) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -108,7 +108,7 @@ GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface) ))
+    (( jm_remove_1__hO__xAny(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -121,16 +121,16 @@ GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 GeographicMapEventHandler__m_fireEvent_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N69982=0 l_gameLayer=0 l_e=0
+    local -i l_index=0 jfirst_N70036=0 l_gameLayer=0 l_e=0
     (( l_index = jm_size_0(GeographicMapEventHandler__uget_list(this)) ))
-    (( jfirst_N69982 = 1 ))
+    (( jfirst_N70036 = 1 ))
     while true; do
-        (( jfirst_N69982 = 0 ))
+        (( jfirst_N70036 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         while true; do
-            (( l_gameLayer = jm_get_1__hI(GeographicMapEventHandler__uget_list(this), l_index) ))
+            (( l_gameLayer = jm_get_1__hI__xint(GeographicMapEventHandler__uget_list(this), l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -143,7 +143,7 @@ GeographicMapEventHandler__m_fireEvent_0() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU__xString_0_String_0(GeographicMapEventHandler__uget_logUtil(this), jgetf_EXCEPTION(GeographicMapEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(GeographicMapEventHandler__uget_logUtil(this), jgetf_EXCEPTION(GeographicMapEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi

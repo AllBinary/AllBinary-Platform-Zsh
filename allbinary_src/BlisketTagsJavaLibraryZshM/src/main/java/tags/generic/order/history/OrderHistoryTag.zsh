@@ -68,7 +68,7 @@ OrderHistoryTag__m_setOrderStatus_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_anyType=0 l_helperClass=0 l_method=0 l_result=0 l_e=0 l_error=0
     while true; do
-        (( l_anyType = jm_getInstance_2__hUU(OrderHistoryHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), OrderHistoryTag__uget_pageContext(this)) ))
+        (( l_anyType = jm_getInstance_2__hOO__xHashMap_PageContext(OrderHistoryHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), OrderHistoryTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -80,7 +80,7 @@ OrderHistoryTag__m_setOrderStatus_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_invoke_2__hON__xAny_0(l_method, l_anyType, 0) ))
+        (( l_result = jm_invoke_2__hON__xObject_0(l_method, l_anyType, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -98,8 +98,8 @@ OrderHistoryTag__m_setOrderStatus_0() {
         (( l_e = jexc ))
         (( jexc = 0 ))
         (( l_error = jr_str(jr_lit(jls_56518ba6a7c533dd)) ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryTag__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7e21d2c19b0a4f96)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderHistoryTag__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7e21d2c19b0a4f96)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -116,13 +116,13 @@ OrderHistoryTag__m_setOrderStatus_0() {
 functions -M OrderHistoryTag__m_setOrderStatus_0 1 1
 OrderHistoryTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N71732=0 l_e=0
+    local -i jret_N71898=0 l_e=0
     while true; do
-        (( jm_setName_1__hS(this, jr_str(jr_lit(jls_a7d2c9af51b7aa3d))) ))
+        (( jm_setName_1__hS__xString(this, jr_str(jr_lit(jls_a7d2c9af51b7aa3d))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setObjectFile_1__hS(this, jr_str(jr_lit(jls_e01a641bbaaf6971))) ))
+        (( jm_setObjectFile_1__hS__xString(this, jr_str(jr_lit(jls_e01a641bbaaf6971))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -148,11 +148,11 @@ OrderHistoryTag__m_doStartTag_0() {
                     break
                 fi
             fi
-            (( jret_N71732 = StoreValidationTransformTag__m_doStartTag_0(this) ))
+            (( jret_N71898 = StoreValidationTransformTag__m_doStartTag_0(this) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N71732 )); return
+            (( jret_N71898 )); return
         elif (( (jexc != 0) )); then
             break
         fi
@@ -165,7 +165,7 @@ OrderHistoryTag__m_doStartTag_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(OrderHistoryTag__uget_pageContext(this), l_e) ))
+        (( AbResponseHandler__s_sendJspTagLicensingRedirect_2__hOO__xPageContext_Exception(OrderHistoryTag__uget_pageContext(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -173,7 +173,7 @@ OrderHistoryTag__m_doStartTag_0() {
     elif (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( AbResponseHandler__s_sendJspTagRedirect_2__hUU(OrderHistoryTag__uget_pageContext(this), l_e) ))
+        (( AbResponseHandler__s_sendJspTagRedirect_2__hOO__xPageContext_Exception(OrderHistoryTag__uget_pageContext(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

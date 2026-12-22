@@ -58,7 +58,7 @@ OSGIActivatorUtil__s_registerAsService_3__pOOS() {
     (( l_bundleContext = p_bundleContext ))
     (( l_anyType = p_anyType ))
     (( l_serviceName = p_serviceName ))
-    (( OSGIActivatorUtil__s_registerAsService_4__hOOSU__xBundleContext_Any_String_0(l_bundleContext, l_anyType, l_serviceName, jm_createHashtable_0(StdUtil__s_getInstance_0())) ))
+    (( OSGIActivatorUtil__s_registerAsService_4__hOOSO__xBundleContext_Any_String_ABHashtable(l_bundleContext, l_anyType, l_serviceName, jm_createHashtable_0(StdUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,7 +73,7 @@ OSGIActivatorUtil__s_registerAsService_4__pOOSO() {
     (( l_anyType = p_anyType ))
     (( l_serviceName = p_serviceName ))
     (( l_properties = p_properties ))
-    (( l_serviceRegistration = jm_registerService_3__hSOO__xString_Any_ABHashtable(l_bundleContext, l_serviceName, l_anyType, l_properties) ))
+    (( l_serviceRegistration = jm_registerService_3__hSOO__xString_Any_Dictionary(l_bundleContext, l_serviceName, l_anyType, l_properties) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -81,7 +81,7 @@ OSGIActivatorUtil__s_registerAsService_4__pOOSO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_serviceReference = jm_getServiceReference_1__hS(l_bundleContext, l_serviceName) ))
+    (( l_serviceReference = jm_getServiceReference_1__hS__xString(l_bundleContext, l_serviceName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

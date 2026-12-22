@@ -46,7 +46,7 @@ HealthBar__init_4() {
     (( HealthBar__uset_allbinaryLayer(this, l_layerInterface) ))
     (( HealthBar__uset_animationInterface(this, l_animationInterface) ))
     (( HealthBar__uset_healthInterface(this, l_healthInterface) ))
-    (( jm_addListener_1__hO(HealthBar__uget_healthInterface(this), this) ))
+    (( jm_addListener_1__hO__xHealthListenerInterface(HealthBar__uget_healthInterface(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -71,7 +71,7 @@ HealthBar__new_4() {
 functions -M HealthBar__new_4 4 4
 HealthBar__m_onHealthChange_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_onHealthChange_1__hI(HealthBar__uget_animationInterface(this), jidiv(ji((jm_getHealth_0(HealthBar__uget_healthInterface(this)) * jm_getWidth_0(HealthBar__uget_allbinaryLayer(this)))), jm_getMaxHealth_0(HealthBar__uget_healthInterface(this)))) ))
+    (( jm_onHealthChange_1__hI__xint(HealthBar__uget_animationInterface(this), jidiv(ji((jm_getHealth_0(HealthBar__uget_healthInterface(this)) * jm_getWidth_0(HealthBar__uget_allbinaryLayer(this)))), jm_getMaxHealth_0(HealthBar__uget_healthInterface(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

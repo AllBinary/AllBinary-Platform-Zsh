@@ -84,7 +84,7 @@ RootStoreThemeCategoryProperties__init_b_2() {
     local -i l_transformInfoInterface=0 l_node=0
     (( l_transformInfoInterface = p_transformInfoInterface ))
     (( l_node = p_node ))
-    (( RootStoreCategoryProperties__init_2(this, l_transformInfoInterface, l_node) ))
+    (( RootStoreCategoryProperties__init_b_2(this, l_transformInfoInterface, l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,7 +109,7 @@ RootStoreThemeCategoryProperties__init_c_2() {
     local -i l_transformInfoInterface=0 l_categoryPropertiesHashMap=0
     (( l_transformInfoInterface = p_transformInfoInterface ))
     (( l_categoryPropertiesHashMap = p_categoryPropertiesHashMap ))
-    (( RootStoreCategoryProperties__init_2(this, l_transformInfoInterface, l_categoryPropertiesHashMap) ))
+    (( RootStoreCategoryProperties__init_c_2(this, l_transformInfoInterface, l_categoryPropertiesHashMap) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -133,7 +133,7 @@ RootStoreThemeCategoryProperties__m_initPath_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_transformInfoHttpStoreInterface=0 l_storeFrontInterface=0 l_stringBuffer=0 l_abPath=0 l_httpServletRequest=0
     (( l_transformInfoHttpStoreInterface = RootStoreThemeCategoryProperties__uget_transformInfoInterface(this) ))
-    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(l_transformInfoHttpStoreInterface)) ))
+    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS__xString(jm_getStoreName_0(l_transformInfoHttpStoreInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,23 +141,23 @@ RootStoreThemeCategoryProperties__m_initPath_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_storeFrontInterface)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(l_storeFrontInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_THEMEPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_THEMEPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

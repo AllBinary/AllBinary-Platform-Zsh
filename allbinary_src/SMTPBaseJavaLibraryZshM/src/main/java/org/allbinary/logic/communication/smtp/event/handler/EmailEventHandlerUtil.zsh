@@ -78,28 +78,28 @@ EmailEventHandlerUtil__new_0() {
 functions -M EmailEventHandlerUtil__new_0 0 0
 EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_userEmailEventNameData=${3/#$jMIN/$jMINX} p_userVector=${4/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_userEmailEventNameData=0 l_userVector=0 l_stringBuffer=0 l_userEmailEventHandler=0 l_size=0 l_index=0 jfirst_N71346=0 l_userInterface=0 l_vector=0
+    local -i l_abeClientInformation=0 l_userEmailEventNameData=0 l_userVector=0 l_stringBuffer=0 l_userEmailEventHandler=0 l_size=0 l_index=0 jfirst_N71424=0 l_userInterface=0 l_vector=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_userEmailEventNameData = p_userEmailEventNameData ))
     (( l_userVector = p_userVector ))
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_cd5fb0ca0628f38c))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_cd5fb0ca0628f38c))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_userVector)) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(l_userVector)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_8180dec573466846))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_8180dec573466846))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(EmailEventHandlerUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_51daa258c8b4539e))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(EmailEventHandlerUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_51daa258c8b4539e))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -110,7 +110,7 @@ EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListener_1__hO__xLogUserEmailEventListenerModule(l_userEmailEventHandler, LogUserEmailEventListenerModule__new_0()) ))
+    (( jm_addListener_1__hO__xUserEmailEventListenerInterface(l_userEmailEventHandler, LogUserEmailEventListenerModule__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -119,16 +119,16 @@ EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71346 = 1 ))
+    (( jfirst_N71424 = 1 ))
     while true; do
-        if (( (!jfirst_N71346) )); then
+        if (( (!jfirst_N71424) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71346 = 0 ))
+        (( jfirst_N71424 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_userInterface = jm_get_1__hI(l_userVector, l_index) ))
+        (( l_userInterface = jm_get_1__hI__xint(l_userVector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -175,7 +175,7 @@ EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__pOOO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xUserEmailEventListenerInterface(l_vector, l_userEmailEventListenerInterface) ))
+    (( jm_add_1__hO__xAny(l_vector, l_userEmailEventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

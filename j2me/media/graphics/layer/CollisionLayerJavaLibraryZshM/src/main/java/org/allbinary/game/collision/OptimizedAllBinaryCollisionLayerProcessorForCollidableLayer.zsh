@@ -53,7 +53,7 @@ OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0() {
 functions -M OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0 0 0
 OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX} p_layerInterface=${3/#$jMIN/$jMINX} p_startIndex=${4/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_layerInterface=0 l_startIndex=0 l_collidableInterfaceCompositeInterface=0 l_collidableBase=0 l_layerManager=0 l_size=0 l_collidableInterfaceCompositeInterface2=0 l_collidableBase2=0 l_index=0 jfirst_N70590=0
+    local -i l_allBinaryLayerManager=0 l_layerInterface=0 l_startIndex=0 l_collidableInterfaceCompositeInterface=0 l_collidableBase=0 l_layerManager=0 l_size=0 l_collidableInterfaceCompositeInterface2=0 l_collidableBase2=0 l_index=0 jfirst_N70629=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_layerInterface = p_layerInterface ))
     (( l_startIndex = p_startIndex ))
@@ -74,16 +74,16 @@ OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI
         (( l_collidableInterfaceCompositeInterface2 = 0 ))
         (( l_collidableBase2 = 0 ))
         (( l_index = ji((l_startIndex + 1)) ))
-        (( jfirst_N70590 = 1 ))
+        (( jfirst_N70629 = 1 ))
         while true; do
-            if (( (!jfirst_N70590) )); then
+            if (( (!jfirst_N70629) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70590 = 0 ))
+            (( jfirst_N70629 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index) ))
+            (( l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI__xint(l_layerManager, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi

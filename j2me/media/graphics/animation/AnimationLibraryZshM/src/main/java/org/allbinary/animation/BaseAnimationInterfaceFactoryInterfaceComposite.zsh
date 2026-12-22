@@ -60,7 +60,7 @@ BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
     local -i l_instanceId=0
     (( l_instanceId = p_instanceId ))
-    (( jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0) )); return
+    (( jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0) )); return
     (( 0 )); return
 }
 functions -M BaseAnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI 2 2

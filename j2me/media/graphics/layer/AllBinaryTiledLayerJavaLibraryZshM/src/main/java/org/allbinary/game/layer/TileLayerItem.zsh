@@ -114,7 +114,7 @@ TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setPosition_3__hIII(TileLayerItem__uget_tiledLayer(this), l_x, l_y, jm_getZP_0(TileLayerItem__uget_tiledLayer(this))) ))
+    (( jm_setPosition_3__hIII__xint_int_int(TileLayerItem__uget_tiledLayer(this), l_x, l_y, jm_getZP_0(TileLayerItem__uget_tiledLayer(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

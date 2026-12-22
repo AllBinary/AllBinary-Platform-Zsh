@@ -44,7 +44,7 @@ BillingAddressesEntity__init_1() {
         (( 0 )); return
     fi
     (( BillingAddressesEntity__initFields(this) ))
-    (( BillingAddressesEntity__u_setTableName_1__hS(this, BillingAddressesEntity__uget_TABLENAME(this)) ))
+    (( BillingAddressesEntity__u_setTableName_1__hS__xString(this, BillingAddressesEntity__uget_TABLENAME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

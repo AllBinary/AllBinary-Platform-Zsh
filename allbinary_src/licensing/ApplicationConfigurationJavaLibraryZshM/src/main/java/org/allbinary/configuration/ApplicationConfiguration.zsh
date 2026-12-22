@@ -74,7 +74,7 @@ ApplicationConfiguration__init_0() {
     fi
     (( ApplicationConfiguration__initFields(this) ))
     while true; do
-        if (( (jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), ApplicationConfiguration__uget_FILE(this))) && (jexc == 0)) )); then
+        if (( (jt(jm_isFile_1__hS__xString(FileFactory__s_getInstance_0(), ApplicationConfiguration__uget_FILE(this))) && (jexc == 0)) )); then
             (( jm_read_0(this) ))
             if (( (jexc != 0) )); then
                 break
@@ -96,7 +96,7 @@ ApplicationConfiguration__init_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(ApplicationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ApplicationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -125,7 +125,7 @@ ApplicationConfiguration__m_read_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_fileInputStream = jm_getFileInputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ApplicationConfiguration__uget_FILE(this)) ))
+    (( l_fileInputStream = jm_getFileInputStreamInstance_2__hSS__xString_String(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ApplicationConfiguration__uget_FILE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -138,12 +138,12 @@ ApplicationConfiguration__m_read_0() {
         (( 0 )); return
     fi
     if (( jt(jb((l_fullScreen == 0))) )); then
-        (( jm_setFullscreen_1__hZ(this, 0) ))
+        (( jm_setFullscreen_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((l_fullScreen == 1))) )); then
-        (( jm_setFullscreen_1__hZ(this, 1) ))
+        (( jm_setFullscreen_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -158,12 +158,12 @@ ApplicationConfiguration__m_read_0() {
         (( 0 )); return
     fi
     if (( jt(jb((l_progressBarView == 0))) )); then
-        (( jm_setProgressBarView_1__hZ(this, 0) ))
+        (( jm_setProgressBarView_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((l_progressBarView == 1))) )); then
-        (( jm_setProgressBarView_1__hZ(this, 1) ))
+        (( jm_setProgressBarView_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -178,12 +178,12 @@ ApplicationConfiguration__m_read_0() {
         (( 0 )); return
     fi
     if (( jt(jb((l_showTitleBar == 0))) )); then
-        (( jm_setShowTitleBar_1__hZ(this, 0) ))
+        (( jm_setShowTitleBar_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((l_showTitleBar == 1))) )); then
-        (( jm_setShowTitleBar_1__hZ(this, 1) ))
+        (( jm_setShowTitleBar_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -193,7 +193,7 @@ ApplicationConfiguration__m_read_0() {
             (( 0 )); return
         fi
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a2327e2f172ca7df)), jm_toString_0(this)), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a2327e2f172ca7df)), jm_toString_0(this)), this, jr_str(jr_lit(jls_81f14637ab2ad676))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -202,10 +202,10 @@ ApplicationConfiguration__m_read_0() {
 functions -M ApplicationConfiguration__m_read_0 1 1
 ApplicationConfiguration__m_write_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_closeable=0 l_fileInputStreamFactory=0 l_fileOutputStream=0 l_dataOutputStream=0 l_e=0 jsave_N73196=0
+    local -i l_closeable=0 l_fileInputStreamFactory=0 l_fileOutputStream=0 l_dataOutputStream=0 l_e=0 jsave_N73426=0
     (( l_closeable = NullCloseable__sget_NULL_CLOSEABLE() ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6bcb755cd2c2cbdb)), jm_toString_0(this)), this, jr_str(jr_lit(jls_80d0afcb851477df))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6bcb755cd2c2cbdb)), jm_toString_0(this)), this, jr_str(jr_lit(jls_80d0afcb851477df))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -213,7 +213,7 @@ ApplicationConfiguration__m_write_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ApplicationConfiguration__uget_FILE(this)) ))
+        (( l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS__xString_String(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ApplicationConfiguration__uget_FILE(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -278,14 +278,14 @@ ApplicationConfiguration__m_write_0() {
         fi
         break
     done
-    (( jsave_N73196 = jexc ))
+    (( jsave_N73426 = jexc ))
     (( jexc = 0 ))
     (( jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N73196 ))
+        (( jexc = jsave_N73426 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -304,7 +304,7 @@ ApplicationConfiguration__m_update_1__pO__xFeature() {
         fi
         if (( (jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) && (jexc == 0)) )); then
             if (( (jt(jnot(jm_isFullscreen_0(this))) && (jexc == 0)) )); then
-                (( jm_setFullscreen_1__hZ(this, 1) ))
+                (( jm_setFullscreen_1__hZ__xboolean(this, 1) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -319,7 +319,7 @@ ApplicationConfiguration__m_update_1__pO__xFeature() {
             (( 0 )); return
         else
             if (( (jt(jm_isFullscreen_0(this)) && (jexc == 0)) )); then
-                (( jm_setFullscreen_1__hZ(this, 0) ))
+                (( jm_setFullscreen_1__hZ__xboolean(this, 0) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -386,27 +386,27 @@ ApplicationConfiguration__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_926145a9edf7c1d9))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_926145a9edf7c1d9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isFullscreen_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isFullscreen_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_df70c123775a392e))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_df70c123775a392e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isProgressBarView_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isProgressBarView_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_14cd6337662a39f7))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_14cd6337662a39f7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isShowTitleBar_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isShowTitleBar_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -19,8 +19,7 @@
 typeset -gi PaymentGatewayData__sinit=0
 typeset -gi PaymentGatewayData__sv_CRYPTNUM=0
 PaymentGatewayData__sget_CRYPTNUM() {
-    (( PaymentGatewayData__clinit() ))
-    (( PaymentGatewayData__sv_CRYPTNUM )); return
+    (( 5 )); return
 }
 functions -M PaymentGatewayData__sget_CRYPTNUM 0 0
 PaymentGatewayData__sset_CRYPTNUM() {

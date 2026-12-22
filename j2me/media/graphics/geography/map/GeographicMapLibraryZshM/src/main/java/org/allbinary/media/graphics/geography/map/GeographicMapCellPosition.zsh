@@ -57,11 +57,11 @@ GeographicMapCellPosition__init_6() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GeographicMapCellPosition__uset_point(this, jm_createXY_2__hII(l_pointFactory, l_x, l_y)) ))
+    (( GeographicMapCellPosition__uset_point(this, jm_createXY_2__hII__xint_int(l_pointFactory, l_x, l_y)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GeographicMapCellPosition__uset_midPoint(this, jm_createXY_2__hII(l_pointFactory, ji((l_x + (jishr(l_width, 1)))), ji((l_y + (jishr(l_height, 1)))))) ))
+    (( GeographicMapCellPosition__uset_midPoint(this, jm_createXY_2__hII__xint_int(l_pointFactory, ji((l_x + (jishr(l_width, 1)))), ji((l_y + (jishr(l_height, 1)))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

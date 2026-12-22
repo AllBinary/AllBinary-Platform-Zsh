@@ -82,16 +82,16 @@ OpenGLLogUtil__m_logError_1__pO__xGL10() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_GL_ERROR_LABEL(OpenGLStrings__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_GL_ERROR_LABEL(OpenGLStrings__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, l_error) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, l_error) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((l_error == 1281))) )); then
-            (( jm_append_1__hS(l_stringBuffer, OpenGLLogUtil__uget_MAX_TEXTURE(this)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, OpenGLLogUtil__uget_MAX_TEXTURE(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -103,18 +103,18 @@ OpenGLLogUtil__m_logError_1__pO__xGL10() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_appendint_1__hI(l_stringBuffer, jr_aget(l_maxTextureSize, 0)) ))
+            (( jm_appendint_1__hI__xint(l_stringBuffer, jr_aget(l_maxTextureSize, 0)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
         if (( jt(jb((l_error == 1280))) )); then
-            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, jgetf_SET(OpenGLStrings__s_getInstance_0())) ))
+            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(l_stringBuffer), this, jgetf_SET(OpenGLStrings__s_getInstance_0())) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         else
-            (( ForcedLogUtil__s_log_2__hSO__xString_0(jm_toString_0(l_stringBuffer), this) ))
+            (( ForcedLogUtil__s_log_2__hSO__xString_Any(jm_toString_0(l_stringBuffer), this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -137,16 +137,16 @@ OpenGLLogUtil__m_logError_2__pOO__xGL10_Image() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_GL_ERROR_LABEL(OpenGLStrings__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_GL_ERROR_LABEL(OpenGLStrings__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, l_error) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, l_error) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((l_error == 1281))) )); then
-            (( jm_append_1__hS(l_stringBuffer, OpenGLLogUtil__uget_MAX_TEXTURE(this)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, OpenGLLogUtil__uget_MAX_TEXTURE(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -158,20 +158,20 @@ OpenGLLogUtil__m_logError_2__pOO__xGL10_Image() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_appendint_1__hI(l_stringBuffer, jr_aget(l_maxTextureSize, 0)) ))
+            (( jm_appendint_1__hI__xint(l_stringBuffer, jr_aget(l_maxTextureSize, 0)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
-        (( jm_append_1__hS(l_stringBuffer, OpenGLLogUtil__uget_IMAGE(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, OpenGLLogUtil__uget_IMAGE(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_image)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_image)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, OpenGLLogUtil__uget_LOG_ERROR(this)) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(l_stringBuffer), this, OpenGLLogUtil__uget_LOG_ERROR(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

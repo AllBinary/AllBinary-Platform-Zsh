@@ -102,7 +102,7 @@ AbstractInputAutomationWorker__m_startDataWorkers_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(AbstractInputAutomationWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_177a9bddd8cb1980)), jm_toString_0(jm_getState_0(AbstractInputAutomationWorker__uget_captureThread(this)))), this, jr_str(jr_lit(jls_00902c407ee2580f))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(AbstractInputAutomationWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_177a9bddd8cb1980)), jm_toString_0(jm_getState_0(AbstractInputAutomationWorker__uget_captureThread(this)))), this, jr_str(jr_lit(jls_00902c407ee2580f))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -119,7 +119,7 @@ functions -M AbstractInputAutomationWorker__m_startDataWorkers_0 1 1
 AbstractInputAutomationWorker__m_waitForDataWorkers_0() {
     local -i this=${1/#$jMIN/$jMINX}
     while (( (jt(AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this)) && (jexc == 0)) )); do
-        (( jm_putF_3__hSOS__xString_0_String(AbstractInputAutomationWorker__uget_logUtil(this), jr_str(jr_lit(jls_dc8d0944b401f619)), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(AbstractInputAutomationWorker__uget_logUtil(this), jr_str(jr_lit(jls_dc8d0944b401f619)), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -136,7 +136,7 @@ AbstractInputAutomationWorker__m_waitForDataWorkers_0() {
 functions -M AbstractInputAutomationWorker__m_waitForDataWorkers_0 1 1
 AbstractInputAutomationWorker__m_stopDataWorkers_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setRunning_1__hZ(jm_getCaptureWorker_0(this), 0) ))
+    (( jm_setRunning_1__hZ__xboolean(jm_getCaptureWorker_0(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -156,11 +156,11 @@ AbstractInputAutomationWorker__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_timeHelper=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(AbstractInputAutomationWorker__uget_logUtil(this), jgetf_START(AbstractInputAutomationWorker__uget_commonStrings(this)), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(AbstractInputAutomationWorker__uget_logUtil(this), jgetf_START(AbstractInputAutomationWorker__uget_commonStrings(this)), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setRunning_1__hZ(this, 1) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -178,7 +178,7 @@ AbstractInputAutomationWorker__m_run_0() {
                 break
             fi
             (( AbstractInputAutomationWorker__uset_index(this, jladd(AbstractInputAutomationWorker__uget_index(this), 1)) ))
-            (( jm_putF_3__hSOS__xString_0_String(AbstractInputAutomationWorker__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), jr_str(jr_lit(jls_4f54b576601ef4a0))), jr_strOfLong(AbstractInputAutomationWorker__uget_index(this))), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(AbstractInputAutomationWorker__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), jr_str(jr_lit(jls_4f54b576601ef4a0))), jr_strOfLong(AbstractInputAutomationWorker__uget_index(this))), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -194,7 +194,7 @@ AbstractInputAutomationWorker__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(AbstractInputAutomationWorker__uget_logUtil(this), jgetf_END(AbstractInputAutomationWorker__uget_commonStrings(this)), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(AbstractInputAutomationWorker__uget_logUtil(this), jgetf_END(AbstractInputAutomationWorker__uget_commonStrings(this)), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -203,7 +203,7 @@ AbstractInputAutomationWorker__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(AbstractInputAutomationWorker__uget_logUtil(this), jgetf_EXCEPTION(AbstractInputAutomationWorker__uget_commonStrings(this)), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AbstractInputAutomationWorker__uget_logUtil(this), jgetf_EXCEPTION(AbstractInputAutomationWorker__uget_commonStrings(this)), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

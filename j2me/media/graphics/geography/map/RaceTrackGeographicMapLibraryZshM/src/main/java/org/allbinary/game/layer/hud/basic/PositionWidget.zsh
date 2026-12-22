@@ -75,7 +75,7 @@ PositionWidget__m_set_1__pI() {
     local -i l_position=0
     (( l_position = p_position ))
     (( PositionWidget__uset_position(this, l_position) ))
-    (( PositionWidget__uset_positionString(this, PositionWidget__s_toString_1__hI(jm_get_0(this))) ))
+    (( PositionWidget__uset_positionString(this, PositionWidget__s_toString_1__hI__xint(jm_get_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,27 +102,27 @@ PositionWidget__s_toString_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_strOfLong(l_position)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_strOfLong(l_position)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_position == 1))) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_d6df18218b8784da))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_d6df18218b8784da))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((l_position == 2))) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1e08ea7f2288a1f3))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1e08ea7f2288a1f3))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( jt(jb((l_position == 3))) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_6798f1b9d2bee51d))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_6798f1b9d2bee51d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f53d7b76d1c61f94))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_f53d7b76d1c61f94))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -84,7 +84,7 @@ DistanceUtil__m_getDistance_4__pIIII() {
     (( l_y2 = p_y2 ))
     (( l_dx = ji((l_x1 - l_x2)) ))
     (( l_dy = ji((l_y1 - l_y2)) ))
-    (( jm_sqrt_1__hI(DistanceUtil__uget_mathUtil(this), ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy)))))) )); return
+    (( jm_sqrt_1__hI__xint(DistanceUtil__uget_mathUtil(this), ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy)))))) )); return
     (( 0 )); return
 }
 functions -M DistanceUtil__m_getDistance_4__pIIII 5 5

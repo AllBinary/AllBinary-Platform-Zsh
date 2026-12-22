@@ -68,11 +68,11 @@ UserConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_timeCreatedView = TimeCreatedView__new_1(l_timeCreatedNode) ))
+    (( l_timeCreatedView = TimeCreatedView__new_b_1(l_timeCreatedNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTimeCreated_1__hU(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeCreated_0(l_timeCreatedView)) ))
+    (( jm_setTimeCreated_1__hO__xTimeCreated(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeCreated_0(l_timeCreatedView)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,11 +80,11 @@ UserConfigurationView__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_timeLastModifiedView = TimeLastModifiedView__new_1(l_timeLastModifiedNode) ))
+    (( l_timeLastModifiedView = TimeLastModifiedView__new_b_1(l_timeLastModifiedNode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setTimeLastModified_1__hU(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeLastModified_0(l_timeLastModifiedView)) ))
+    (( jm_setTimeLastModified_1__hO__xTimeLastModified(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeLastModified_0(l_timeLastModifiedView)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -142,11 +142,11 @@ UserConfigurationView__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_userEmailConfigurationView = UserEmailConfigurationView__new_1(jm_getUserEmailConfigurationInterface_0(UserConfigurationView__uget_userConfigurationInterface(this))) ))
+    (( l_userEmailConfigurationView = UserEmailConfigurationView__new_b_1(jm_getUserEmailConfigurationInterface_0(UserConfigurationView__uget_userConfigurationInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailConfigurationView, l_document)) ))
+    (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailConfigurationView, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -154,7 +154,7 @@ UserConfigurationView__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_timeCreatedView, l_document)) ))
+    (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_timeCreatedView, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -162,7 +162,7 @@ UserConfigurationView__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_timeLastModifiedView, l_document)) ))
+    (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_timeLastModifiedView, l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

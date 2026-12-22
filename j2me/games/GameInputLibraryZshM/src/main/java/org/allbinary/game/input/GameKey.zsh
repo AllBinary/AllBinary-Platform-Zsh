@@ -71,7 +71,7 @@ GameKey__new_2() {
 functions -M GameKey__new_2 2 2
 GameKey__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_f614d4832f6480b1))), Input__m_toString_0(this))) )); return
+    (( jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_f614d4832f6480b1))), Input__m_toString_0(this))) )); return
     (( 0 )); return
 }
 functions -M GameKey__m_toString_0 1 1

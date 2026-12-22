@@ -67,14 +67,12 @@ TimeTypeTest__s_millisForHourLocal_1__pI() {
 functions -M TimeTypeTest__s_millisForHourLocal_1__pI 1 1
 TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jiterable_N67050=0 jiterator_N67050=0 l_h=0 l_util=0
-    (( jiterable_N67050 = jr_arrayOfN(6, 0, 1, 2, 3, 4, 5) ))
-    (( jiterator_N67050 = jm_iterator_0(jiterable_N67050) ))
-    while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N67050) != 0)) )); do
-        (( l_h = jm_next_0(jiterator_N67050) ))
-        if (( (jexc != 0) )); then
-            break
-        fi
+    local -i jiterable_N67102=0 jindex_N67102=0 l_h=0 l_util=0
+    (( jiterable_N67102 = jr_arrayOfN(6, 0, 1, 2, 3, 4, 5) ))
+    (( jindex_N67102 = 0 ))
+    while (( (jindex_N67102 < jr_alen(jiterable_N67102)) )); do
+        (( l_h = jr_aget(jiterable_N67102, jindex_N67102) ))
+        (( jindex_N67102 = (jindex_N67102 + 1) ))
         (( l_util = TestableTimeTypeUtil__new_1(l_h) ))
         if (( (jexc != 0) )); then
             break
@@ -92,14 +90,12 @@ TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0() {
 functions -M TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0 1 1
 TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jiterable_N67272=0 jiterator_N67272=0 l_h=0 l_util=0
-    (( jiterable_N67272 = jr_arrayOfN(5, 19, 20, 21, 22, 23) ))
-    (( jiterator_N67272 = jm_iterator_0(jiterable_N67272) ))
-    while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N67272) != 0)) )); do
-        (( l_h = jm_next_0(jiterator_N67272) ))
-        if (( (jexc != 0) )); then
-            break
-        fi
+    local -i jiterable_N67361=0 jindex_N67361=0 l_h=0 l_util=0
+    (( jiterable_N67361 = jr_arrayOfN(5, 19, 20, 21, 22, 23) ))
+    (( jindex_N67361 = 0 ))
+    while (( (jindex_N67361 < jr_alen(jiterable_N67361)) )); do
+        (( l_h = jr_aget(jiterable_N67361, jindex_N67361) ))
+        (( jindex_N67361 = (jindex_N67361 + 1) ))
         (( l_util = TestableTimeTypeUtil__new_1(l_h) ))
         if (( (jexc != 0) )); then
             break
@@ -117,14 +113,12 @@ TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0() {
 functions -M TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0 1 1
 TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jiterable_N67490=0 jiterator_N67490=0 l_h=0 l_util=0
-    (( jiterable_N67490 = jr_arrayOfN(2, 6, 18) ))
-    (( jiterator_N67490 = jm_iterator_0(jiterable_N67490) ))
-    while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N67490) != 0)) )); do
-        (( l_h = jm_next_0(jiterator_N67490) ))
-        if (( (jexc != 0) )); then
-            break
-        fi
+    local -i jiterable_N67614=0 jindex_N67614=0 l_h=0 l_util=0
+    (( jiterable_N67614 = jr_arrayOfN(2, 6, 18) ))
+    (( jindex_N67614 = 0 ))
+    while (( (jindex_N67614 < jr_alen(jiterable_N67614)) )); do
+        (( l_h = jr_aget(jiterable_N67614, jindex_N67614) ))
+        (( jindex_N67614 = (jindex_N67614 + 1) ))
         (( l_util = TestableTimeTypeUtil__new_1(l_h) ))
         if (( (jexc != 0) )); then
             break
@@ -164,23 +158,21 @@ TimeTypeTest__m_getNightOrDay_returns_expected_label_0() {
 functions -M TimeTypeTest__m_getNightOrDay_returns_expected_label_0 1 1
 TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_util=0 jiterable_N67978=0 jiterator_N67978=0 l_h=0 l_millis=0
+    local -i l_util=0 jiterable_N68169=0 jindex_N68169=0 l_h=0 l_millis=0
     (( l_util = TimeTypeUtil__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jiterable_N67978 = jr_arrayOfN(5, 0, 6, 12, 18, 23) ))
-    (( jiterator_N67978 = jm_iterator_0(jiterable_N67978) ))
-    while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N67978) != 0)) )); do
-        (( l_h = jm_next_0(jiterator_N67978) ))
+    (( jiterable_N68169 = jr_arrayOfN(5, 0, 6, 12, 18, 23) ))
+    (( jindex_N68169 = 0 ))
+    while (( (jindex_N68169 < jr_alen(jiterable_N68169)) )); do
+        (( l_h = jr_aget(jiterable_N68169, jindex_N68169) ))
+        (( jindex_N68169 = (jindex_N68169 + 1) ))
+        (( l_millis = TimeTypeTest__s_millisForHourLocal_1__hI__xint(l_h) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h) ))
-        if (( (jexc != 0) )); then
-            break
-        fi
-        (( Assertions__s_assertEquals_3__hIIS(l_h, jm_getHourOfDay_1__hL(l_util, l_millis), jr_concat(jr_str(jr_lit(jls_1e7a42ed004efb0a)), jr_strOfLong(l_h))) ))
+        (( Assertions__s_assertEquals_3__hIIS(l_h, jm_getHourOfDay_1__hL__xlong(l_util, l_millis), jr_concat(jr_str(jr_lit(jls_1e7a42ed004efb0a)), jr_strOfLong(l_h))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -193,23 +185,21 @@ TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0() {
 functions -M TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0 1 1
 TimeTypeTest__m_isNight_long_expected_ranges_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_util=0 jiterable_N68254=0 jiterator_N68254=0 l_h=0 l_millis=0 jiterable_N68470=0 jiterator_N68470=0
+    local -i l_util=0 jiterable_N68489=0 jindex_N68489=0 l_h=0 l_millis=0 jiterable_N68755=0 jindex_N68755=0
     (( l_util = TimeTypeUtil__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jiterable_N68254 = jr_arrayOfN(11, 0, 1, 2, 3, 4, 5, 19, 20, 21, 22, 23) ))
-    (( jiterator_N68254 = jm_iterator_0(jiterable_N68254) ))
-    while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N68254) != 0)) )); do
-        (( l_h = jm_next_0(jiterator_N68254) ))
+    (( jiterable_N68489 = jr_arrayOfN(11, 0, 1, 2, 3, 4, 5, 19, 20, 21, 22, 23) ))
+    (( jindex_N68489 = 0 ))
+    while (( (jindex_N68489 < jr_alen(jiterable_N68489)) )); do
+        (( l_h = jr_aget(jiterable_N68489, jindex_N68489) ))
+        (( jindex_N68489 = (jindex_N68489 + 1) ))
+        (( l_millis = TimeTypeTest__s_millisForHourLocal_1__hI__xint(l_h) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h) ))
-        if (( (jexc != 0) )); then
-            break
-        fi
-        (( Assertions__s_assertTrue_2__hZS(jm_isNight_1__hL(l_util, l_millis), jr_concat(jr_str(jr_lit(jls_705d356cdd9597ac)), jr_strOfLong(l_h))) ))
+        (( Assertions__s_assertTrue_2__hZS(jm_isNight_1__hL__xlong(l_util, l_millis), jr_concat(jr_str(jr_lit(jls_705d356cdd9597ac)), jr_strOfLong(l_h))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -217,18 +207,16 @@ TimeTypeTest__m_isNight_long_expected_ranges_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jiterable_N68470 = jr_arrayOfN(4, 6, 7, 12, 18) ))
-    (( jiterator_N68470 = jm_iterator_0(jiterable_N68470) ))
-    while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N68470) != 0)) )); do
-        (( l_h = jm_next_0(jiterator_N68470) ))
+    (( jiterable_N68755 = jr_arrayOfN(4, 6, 7, 12, 18) ))
+    (( jindex_N68755 = 0 ))
+    while (( (jindex_N68755 < jr_alen(jiterable_N68755)) )); do
+        (( l_h = jr_aget(jiterable_N68755, jindex_N68755) ))
+        (( jindex_N68755 = (jindex_N68755 + 1) ))
+        (( l_millis = TimeTypeTest__s_millisForHourLocal_1__hI__xint(l_h) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h) ))
-        if (( (jexc != 0) )); then
-            break
-        fi
-        (( Assertions__s_assertFalse_2__hZS(jm_isNight_1__hL(l_util, l_millis), jr_concat(jr_str(jr_lit(jls_a3a4ef59f50ea052)), jr_strOfLong(l_h))) ))
+        (( Assertions__s_assertFalse_2__hZS(jm_isNight_1__hL__xlong(l_util, l_millis), jr_concat(jr_str(jr_lit(jls_a3a4ef59f50ea052)), jr_strOfLong(l_h))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -246,19 +234,19 @@ TimeTypeTest__m_getNightOrDay_long_consistency_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_nightMillis = TimeTypeTest__s_millisForHourLocal_1__hI(0) ))
+    (( l_nightMillis = TimeTypeTest__s_millisForHourLocal_1__hI__xint(0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_dayMillis = TimeTypeTest__s_millisForHourLocal_1__hI(12) ))
+    (( l_dayMillis = TimeTypeTest__s_millisForHourLocal_1__hI__xint(12) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Assertions__s_assertEquals_2__hSS(jgetf_NIGHT(l_util), jm_getNightOrDay_1__hL(l_util, l_nightMillis)) ))
+    (( Assertions__s_assertEquals_2__hSS(jgetf_NIGHT(l_util), jm_getNightOrDay_1__hL__xlong(l_util, l_nightMillis)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Assertions__s_assertEquals_2__hSS(jgetf_DAY(l_util), jm_getNightOrDay_1__hL(l_util, l_dayMillis)) ))
+    (( Assertions__s_assertEquals_2__hSS(jgetf_DAY(l_util), jm_getNightOrDay_1__hL__xlong(l_util, l_dayMillis)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -267,27 +255,25 @@ TimeTypeTest__m_getNightOrDay_long_consistency_0() {
 functions -M TimeTypeTest__m_getNightOrDay_long_consistency_0 1 1
 TimeTypeTest__m_boundaries_day_for_long_based_api_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_util=0 jiterable_N69042=0 jiterator_N69042=0 l_h=0 l_millis=0
+    local -i l_util=0 jiterable_N69411=0 jindex_N69411=0 l_h=0 l_millis=0
     (( l_util = TimeTypeUtil__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jiterable_N69042 = jr_arrayOfN(2, 6, 18) ))
-    (( jiterator_N69042 = jm_iterator_0(jiterable_N69042) ))
-    while (( ((jexc == 0) && (jm_hasNext_0(jiterator_N69042) != 0)) )); do
-        (( l_h = jm_next_0(jiterator_N69042) ))
+    (( jiterable_N69411 = jr_arrayOfN(2, 6, 18) ))
+    (( jindex_N69411 = 0 ))
+    while (( (jindex_N69411 < jr_alen(jiterable_N69411)) )); do
+        (( l_h = jr_aget(jiterable_N69411, jindex_N69411) ))
+        (( jindex_N69411 = (jindex_N69411 + 1) ))
+        (( l_millis = TimeTypeTest__s_millisForHourLocal_1__hI__xint(l_h) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h) ))
+        (( Assertions__s_assertFalse_1__hZ(jm_isNight_1__hL__xlong(l_util, l_millis)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( Assertions__s_assertFalse_1__hZ(jm_isNight_1__hL(l_util, l_millis)) ))
-        if (( (jexc != 0) )); then
-            break
-        fi
-        (( Assertions__s_assertEquals_2__hSS(jgetf_DAY(l_util), jm_getNightOrDay_1__hL(l_util, l_millis)) ))
+        (( Assertions__s_assertEquals_2__hSS(jgetf_DAY(l_util), jm_getNightOrDay_1__hL__xlong(l_util, l_millis)) ))
         if (( (jexc != 0) )); then
             break
         fi

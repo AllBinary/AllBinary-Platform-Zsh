@@ -50,7 +50,7 @@ CommandForm__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CommandForm__uset_repaintProcessor(this, jm_create_1__hO(ScreenRepaintProcessorFactory__s_getInstance_0(), this)) ))
+    (( CommandForm__uset_repaintProcessor(this, jm_create_1__hO__xDisplayable(ScreenRepaintProcessorFactory__s_getInstance_0(), this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,7 +97,7 @@ CommandForm__init_4() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(CommandForm__uget_logUtil(this), jgetf_EXCEPTION(CommandForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(CommandForm__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(CommandForm__uget_logUtil(this), jgetf_EXCEPTION(CommandForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(CommandForm__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -129,7 +129,7 @@ CommandForm__m_initCommands_1__pO__xCommandListener() {
 functions -M CommandForm__m_initCommands_1__pO__xCommandListener 2 2
 CommandForm__m_open_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -138,7 +138,7 @@ CommandForm__m_open_0() {
 functions -M CommandForm__m_open_0 1 1
 CommandForm__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jgetf_CLOSE(CommandForm__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jgetf_CLOSE(CommandForm__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -177,18 +177,18 @@ CommandForm__m_addCommand_1__pO__xCommand() {
 functions -M CommandForm__m_addCommand_1__pO__xCommand 2 2
 CommandForm__m_removeAllCommands_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N78666=0
+    local -i l_size=0 l_index=0 jfirst_N78826=0
     (( l_size = jm_size_0(CommandForm__uget_commandStack(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N78666 = 1 ))
+    (( jfirst_N78826 = 1 ))
     while true; do
-        if (( (!jfirst_N78666) )); then
+        if (( (!jfirst_N78826) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78666 = 0 ))
+        (( jfirst_N78826 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

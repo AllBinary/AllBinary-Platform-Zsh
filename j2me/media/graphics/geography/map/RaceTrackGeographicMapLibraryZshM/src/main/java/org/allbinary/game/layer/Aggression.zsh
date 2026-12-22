@@ -28,15 +28,15 @@ Aggression__clinit() {
 functions -M Aggression__clinit 0 0
 Aggression__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( Aggression__uset_ram(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
+    (( Aggression__uset_ram(this, jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Aggression__uset_projectile(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
+    (( Aggression__uset_projectile(this, jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Aggression__uset_drops(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
+    (( Aggression__uset_drops(this, jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

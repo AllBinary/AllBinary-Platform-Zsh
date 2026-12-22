@@ -69,11 +69,11 @@ AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int() {
     (( l_frame = p_frame ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setFrame_1__hI(this, l_frame) ))
+    (( jm_setFrame_1__hI__xint(this, l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x + AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y + AdjustedSpriteIndexedAnimation__uget_dy(this)))) ))
+    (( jm_setPosition_2__hII__xint_int(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x + AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y + AdjustedSpriteIndexedAnimation__uget_dy(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -90,7 +90,7 @@ AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_g = p_g ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x + AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y + AdjustedSpriteIndexedAnimation__uget_dy(this)))) ))
+    (( jm_setPosition_2__hII__xint_int(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x + AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y + AdjustedSpriteIndexedAnimation__uget_dy(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -105,7 +105,7 @@ AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_g=${2/#$jMIN/$jMINX}
     local -i l_g=0
     (( l_g = p_g ))
-    (( jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this)) ))
+    (( jm_setPosition_2__hII__xint_int(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

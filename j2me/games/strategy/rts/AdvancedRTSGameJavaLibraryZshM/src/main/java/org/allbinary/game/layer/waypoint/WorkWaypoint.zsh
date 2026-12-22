@@ -35,7 +35,7 @@ WorkWaypoint__clinit() {
     fi
     (( WorkWaypoint__sinit = 1 ))
     (( Waypoint__clinit() ))
-    (( WorkWaypoint__sv_ID = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 25) ))
+    (( WorkWaypoint__sv_ID = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 25) ))
     (( 0 )); return
 }
 functions -M WorkWaypoint__clinit 0 0
@@ -70,7 +70,7 @@ WorkWaypoint__new_1() {
 functions -M WorkWaypoint__new_1 1 1
 WorkWaypoint__m_visit_1__pO__xUnitLayer() {
     local -i this=${1/#$jMIN/$jMINX} p_unitLayer=${2/#$jMIN/$jMINX}
-    local -i l_unitLayer=0 l_size=0 l_occupyList=0 l_outOfResources=0 l_geologicalGeographicMapCellPosition=0 l_geologicalResource=0 l_index=0 jfirst_N79352=0 l_maxResourceLoad=0 l_waypointInfoHudPaintable=0 l_unitWaypointBehavior=0 l_rtsLayer=0
+    local -i l_unitLayer=0 l_size=0 l_occupyList=0 l_outOfResources=0 l_geologicalGeographicMapCellPosition=0 l_geologicalResource=0 l_index=0 jfirst_N79416=0 l_maxResourceLoad=0 l_waypointInfoHudPaintable=0 l_unitWaypointBehavior=0 l_rtsLayer=0
     (( l_unitLayer = p_unitLayer ))
     if (( (jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) != jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this)), 0)))) && (jexc == 0)) )); then
         (( 0 )); return
@@ -90,13 +90,13 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer() {
         (( l_geologicalGeographicMapCellPosition = 0 ))
         (( l_geologicalResource = 0 ))
         (( l_index = jm_size_0(l_occupyList) ))
-        (( jfirst_N79352 = 1 ))
+        (( jfirst_N79416 = 1 ))
         while true; do
-            (( jfirst_N79352 = 0 ))
+            (( jfirst_N79416 = 0 ))
             if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_geologicalGeographicMapCellPosition = jm_get_1__hI(l_occupyList, l_index) ))
+            (( l_geologicalGeographicMapCellPosition = jm_get_1__hI__xint(l_occupyList, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -110,11 +110,11 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_removeAt_1(l_geologicalResource, l_maxResourceLoad) ))
+                (( jm_remove_1__hI__xint(l_geologicalResource, l_maxResourceLoad) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setLoad_1__hI(l_unitLayer, l_maxResourceLoad) ))
+                (( jm_setLoad_1__hI__xint(l_unitLayer, l_maxResourceLoad) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -144,19 +144,19 @@ WorkWaypoint__m_visit_1__pO__xUnitLayer() {
             fi
             (( l_rtsLayer = 0 ))
             while (( (jt(jb((jm_size_0(jm_getConnectedWaypointList_0(this)) > 0))) && (jexc == 0)) )); do
-                (( l_rtsLayer = jm_get_1__hI(jm_getConnectedWaypointList_0(this), 0) ))
+                (( l_rtsLayer = jm_get_1__hI__xint(jm_getConnectedWaypointList_0(this), 0) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
                 if (( (jt(jm_isDestroyed_0(l_rtsLayer)) && (jexc == 0)) )); then
-                    (( jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer) ))
+                    (( jm_remove_1__hO__xAny(jm_getConnectedWaypointList_0(this), l_rtsLayer) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                 elif (( (jexc != 0) )); then
                     break
                 else
-                    (( jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior, 0, l_rtsLayer) ))
+                    (( jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0, l_rtsLayer) ))
                     if (( (jexc != 0) )); then
                         break
                     fi

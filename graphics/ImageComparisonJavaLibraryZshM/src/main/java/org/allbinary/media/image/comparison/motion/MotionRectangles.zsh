@@ -50,7 +50,7 @@ MotionRectangles__init_2() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0()) ))
+    (( jm_setVector_1__hO__xBasicArrayList(this, BasicArrayListD__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

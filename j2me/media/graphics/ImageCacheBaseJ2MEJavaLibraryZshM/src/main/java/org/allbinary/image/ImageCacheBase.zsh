@@ -73,19 +73,19 @@ ImageCacheBase__initFields() {
 functions -M ImageCacheBase__initFields 1 1
 ImageCacheBase__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N74935=0 jfirst_N75077=0
+    local -i l_index=0 jfirst_N74973=0 jfirst_N75150=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( ImageCacheBase__initFields(this) ))
     (( l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1)) ))
-    (( jfirst_N74935 = 1 ))
+    (( jfirst_N74973 = 1 ))
     while true; do
-        if (( (!jfirst_N74935) )); then
+        if (( (!jfirst_N74973) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N74935 = 0 ))
+        (( jfirst_N74973 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -98,12 +98,12 @@ ImageCacheBase__init_0() {
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1)) ))
-    (( jfirst_N75077 = 1 ))
+    (( jfirst_N75150 = 1 ))
     while true; do
-        if (( (!jfirst_N75077) )); then
+        if (( (!jfirst_N75150) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N75077 = 0 ))
+        (( jfirst_N75150 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -146,14 +146,14 @@ ImageCacheBase__m_getImage_1__pO__xAny() {
 functions -M ImageCacheBase__m_getImage_1__pO__xAny 2 2
 ImageCacheBase__m_releaseAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N75433=0
+    local -i l_index=0 jfirst_N75564=0
     (( l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1)) ))
-    (( jfirst_N75433 = 1 ))
+    (( jfirst_N75564 = 1 ))
     while true; do
-        if (( (!jfirst_N75433) )); then
+        if (( (!jfirst_N75564) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N75433 = 0 ))
+        (( jfirst_N75564 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -161,7 +161,7 @@ ImageCacheBase__m_releaseAll_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addAllList_1__hO(jr_aget(ImageCacheBase__uget_availableListOfList(this), l_index), jr_aget(ImageCacheBase__uget_listOfList(this), l_index)) ))
+        (( jm_addAllList_1__hO__xBasicArrayList(jr_aget(ImageCacheBase__uget_availableListOfList(this), l_index), jr_aget(ImageCacheBase__uget_listOfList(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -169,7 +169,7 @@ ImageCacheBase__m_releaseAll_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ImageCacheBase__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_7138352670cee5cc))), jm_toString_0(this))), this, jr_str(jr_lit(jls_eee4245d4a87ab83))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ImageCacheBase__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_7138352670cee5cc))), jm_toString_0(this))), this, jr_str(jr_lit(jls_eee4245d4a87ab83))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -178,7 +178,7 @@ ImageCacheBase__m_releaseAll_0() {
 functions -M ImageCacheBase__m_releaseAll_0 1 1
 ImageCacheBase__m_getIndexWH_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX} p_height=${3/#$jMIN/$jMINX}
-    local -i l_width=0 l_height=0 l_foundIndex=0 l_size=0 l_index=0 jfirst_N75812=0
+    local -i l_width=0 l_height=0 l_foundIndex=0 l_size=0 l_index=0 jfirst_N76036=0
     (( l_width = p_width ))
     (( l_height = p_height ))
     (( l_foundIndex = ((-1)) ))
@@ -187,12 +187,12 @@ ImageCacheBase__m_getIndexWH_2__pII() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75812 = 1 ))
+    (( jfirst_N76036 = 1 ))
     while true; do
-        if (( (!jfirst_N75812) )); then
+        if (( (!jfirst_N76036) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75812 = 0 ))
+        (( jfirst_N76036 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -222,7 +222,7 @@ ImageCacheBase__m_getFromAvailable_3__pIII() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_removeAt_1__hI(l_list, ji((jm_size_0(l_list) - 1))) )); return
+            (( jm_removeAt_1__hI__xint(l_list, ji((jm_size_0(l_list) - 1))) )); return
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -261,7 +261,7 @@ ImageCacheBase__m_createImage_3__pSII() {
     (( l_caller = p_caller ))
     (( l_width = p_width ))
     (( l_height = p_height ))
-    (( jm_createImage_3__hSII(ImageCacheBase__uget_imageFactory(this), l_caller, l_width, l_height) )); return
+    (( jm_createImage_3__hSII__xString_int_int(ImageCacheBase__uget_imageFactory(this), l_caller, l_width, l_height) )); return
     (( 0 )); return
 }
 functions -M ImageCacheBase__m_createImage_3__pSII 4 4
@@ -276,18 +276,18 @@ ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream() {
 functions -M ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream 3 3
 ImageCacheBase__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_index=0 jfirst_N76953=0 l_width=0 l_height=0 l_total=0 l_totalAvailable=0
+    local -i l_stringBuffer=0 l_index=0 jfirst_N77309=0 l_width=0 l_height=0 l_total=0 l_totalAvailable=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((ImageCacheBase__uget_nextIndex(this) - 1)) ))
-    (( jfirst_N76953 = 1 ))
+    (( jfirst_N77309 = 1 ))
     while true; do
-        if (( (!jfirst_N76953) )); then
+        if (( (!jfirst_N77309) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N76953 = 0 ))
+        (( jfirst_N77309 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -307,39 +307,39 @@ ImageCacheBase__m_toString_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0e248563c9eba169))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0e248563c9eba169))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, l_width) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, l_width) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_dd902106bc02853e))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_dd902106bc02853e))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, l_height) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, l_height) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, l_total) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, l_total) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_9ac68c82806aa679))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_9ac68c82806aa679))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, l_totalAvailable) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, l_totalAvailable) ))
         if (( (jexc != 0) )); then
             break
         fi

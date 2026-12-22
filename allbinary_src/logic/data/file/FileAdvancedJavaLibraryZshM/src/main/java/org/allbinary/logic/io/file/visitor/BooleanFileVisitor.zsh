@@ -48,7 +48,7 @@ BooleanFileVisitor__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_85665084e6b2facc)), jm_toString_0(jm_getFilterStringBasicArrayList_0(this))), this, jgetf_CONSTRUCTOR(BooleanFileVisitor__uget_commonStrings(this))) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_concat(jr_str(jr_lit(jls_85665084e6b2facc)), jm_toString_0(jm_getFilterStringBasicArrayList_0(this))), this, jgetf_CONSTRUCTOR(BooleanFileVisitor__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -77,7 +77,7 @@ BooleanFileVisitor__m_visit_1__pO__xAny() {
 functions -M BooleanFileVisitor__m_visit_1__pO__xAny 2 2
 BooleanFileVisitor__m_visit_1__pO__xAbFile() {
     local -i this=${1/#$jMIN/$jMINX} p_file=${2/#$jMIN/$jMINX}
-    local -i l_file=0 l_list=0 l_size=0 l_nextFileFilterString=0 l_index=0 jfirst_N68408=0
+    local -i l_file=0 l_list=0 l_size=0 l_nextFileFilterString=0 l_index=0 jfirst_N68463=0
     (( l_file = p_file ))
     (( l_list = jm_getFilterStringBasicArrayList_0(this) ))
     if (( (jexc != 0) )); then
@@ -89,21 +89,21 @@ BooleanFileVisitor__m_visit_1__pO__xAbFile() {
     fi
     (( l_nextFileFilterString = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N68408 = 1 ))
+    (( jfirst_N68463 = 1 ))
     while true; do
-        if (( (!jfirst_N68408) )); then
+        if (( (!jfirst_N68463) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68408 = 0 ))
+        (( jfirst_N68463 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_nextFileFilterString = jm_get_1__hI(l_list, l_index) ))
+        (( l_nextFileFilterString = jm_get_1__hI__xint(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jm_booleanValue_0(jm_visit_2__hOS__xAbFile_String(this, l_file, l_nextFileFilterString))) && (jexc == 0)) )); then
-            (( 1 )); return
+            (( Boolean__sget_TRUE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
@@ -111,7 +111,7 @@ BooleanFileVisitor__m_visit_1__pO__xAbFile() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( 0 )); return
+    (( Boolean__sget_FALSE() )); return
     (( 0 )); return
 }
 functions -M BooleanFileVisitor__m_visit_1__pO__xAbFile 2 2
@@ -134,7 +134,7 @@ BooleanFileVisitor__m_visit_2__pOS__xAbFile_String() {
     local -i l_file=0 l_fileNameString=0
     (( l_file = p_file ))
     (( l_fileNameString = p_fileNameString ))
-    (( 0 )); return
+    (( Boolean__sget_FALSE() )); return
     (( 0 )); return
 }
 functions -M BooleanFileVisitor__m_visit_2__pOS__xAbFile_String 3 3

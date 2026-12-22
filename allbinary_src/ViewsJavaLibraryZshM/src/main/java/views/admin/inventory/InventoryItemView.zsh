@@ -123,7 +123,7 @@ functions -M InventoryItemView__m_getTypeId_0 1 1
 InventoryItemView__m_getFormData_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_imageFileItemObject=0 l_fileItem=0 l_pathData=0 l_pathUtil=0 l_stringBuffer=0
-    (( jm_setRequestHashMap_1__hU(this, jm_toHashMap_0(MultipartRequestParams__new_1(InventoryItemView__uget_request(this)))) ))
+    (( jm_setRequestHashMap_1__hO__xHashMap(this, jm_toHashMap_0(MultipartRequestParams__new_1(InventoryItemView__uget_request(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -134,7 +134,7 @@ InventoryItemView__m_getFormData_0() {
     if (( (jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject)) && (jexc == 0)) )); then
         (( l_fileItem = l_imageFileItemObject ))
         if (( (jt(jb((jt(jb((l_fileItem != 0))) && jt(jb((jm_getSize_0(l_fileItem) > 1)))))) && (jexc == 0)) )); then
-            (( InventoryItemView__uset_imageFileName(this, jm_generateFileName_1__hS(HttpRequestUtil__s_getInstance_0(), jm_getName_0(l_fileItem))) ))
+            (( InventoryItemView__uset_imageFileName(this, jm_generateFileName_1__hS__xString(HttpRequestUtil__s_getInstance_0(), jm_getName_0(l_fileItem))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -146,36 +146,36 @@ InventoryItemView__m_getFormData_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( InventoryItemView__uset_mediaData(this, MediaData__s_get_1__hS(jm_getExtension_1__hS(l_pathData, InventoryItemView__uget_imageFileName(this)))) ))
+            (( InventoryItemView__uset_mediaData(this, MediaData__s_get_1__hS__xString(jm_getExtension_1__hS__xString(l_pathData, InventoryItemView__uget_imageFileName(this)))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( InventoryItemView__uset_imageFileName(this, jm_getWithoutExtension_1__hS(l_pathUtil, InventoryItemView__uget_imageFileName(this))) ))
+            (( InventoryItemView__uset_imageFileName(this, jm_getWithoutExtension_1__hS__xString(l_pathUtil, InventoryItemView__uget_imageFileName(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( l_stringBuffer = StringMaker__new_0() ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_943e65aeb7348f2d))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_943e65aeb7348f2d))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, InventoryItemView__uget_imageFileName(this)) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, InventoryItemView__uget_imageFileName(this)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_22e3138648c51027))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_22e3138648c51027))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jm_getName_0(InventoryItemView__uget_mediaData(this))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(InventoryItemView__uget_mediaData(this))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(InventoryItemView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_631308d52060724b))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(InventoryItemView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_631308d52060724b))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -197,7 +197,7 @@ InventoryItemView__m_getFormData_0() {
 functions -M InventoryItemView__m_getFormData_0 1 1
 InventoryItemView__m_addDomNodeInterfaces_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_vector=0 l_downloadableItem=0 l_size=0 l_index=0 jfirst_N76619=0
+    local -i l_vector=0 l_downloadableItem=0 l_size=0 l_index=0 jfirst_N76869=0
     (( l_vector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -208,20 +208,20 @@ InventoryItemView__m_addDomNodeInterfaces_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N76619 = 1 ))
+    (( jfirst_N76869 = 1 ))
     while true; do
-        if (( (!jfirst_N76619) )); then
+        if (( (!jfirst_N76869) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N76619 = 0 ))
+        (( jfirst_N76869 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_downloadableItem = jm_get_1__hI(InventoryItemView__uget_downloadableItemVector(this), l_index) ))
+        (( l_downloadableItem = jm_get_1__hI__xint(InventoryItemView__uget_downloadableItemVector(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xDownloadableItemView(l_vector, DownloadableItemView__new_1(l_downloadableItem)) ))
+        (( jm_add_1__hO__xAny(l_vector, DownloadableItemView__new_1(l_downloadableItem)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -229,7 +229,7 @@ InventoryItemView__m_addDomNodeInterfaces_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addDomNodeInterface_1__hO__xBasicItemView(this, BasicItemView__new_2(InventoryItemView__uget_itemInterface(this), l_vector)) ))
+    (( jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, BasicItemView__new_2(InventoryItemView__uget_itemInterface(this), l_vector)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -244,24 +244,24 @@ InventoryItemView__m_getItemInterface_0() {
 functions -M InventoryItemView__m_getItemInterface_0 1 1
 InventoryItemView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N76943=0 l_e=0
+    local -i jret_N77254=0 l_e=0
     while true; do
         (( jm_addDomNodeInterfaces_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N76943 = HttpStoreComponentView__m_view_0(this) ))
+        (( jret_N77254 = HttpStoreComponentView__m_view_0(this) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N76943 )); return
+        (( jret_N77254 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(InventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(InventoryItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(InventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(InventoryItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -281,7 +281,7 @@ InventoryItemView__m_view_0() {
 functions -M InventoryItemView__m_view_0 1 1
 InventoryItemView__m_processImageFiles_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_set=0 l_fieldNameArray=0 l_size=0 l_index=0 jfirst_N77318=0 l_fieldName=0 l_storeFrontInterface=0 l_inventoryUploadMediaUtil=0 l_fileItem=0
+    local -i l_set=0 l_fieldNameArray=0 l_size=0 l_index=0 jfirst_N77683=0 l_fieldName=0 l_storeFrontInterface=0 l_inventoryUploadMediaUtil=0 l_fileItem=0
     (( l_set = jm_keySet_0(jm_getRequestHashMap_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -295,12 +295,12 @@ InventoryItemView__m_processImageFiles_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N77318 = 1 ))
+    (( jfirst_N77683 = 1 ))
     while true; do
-        if (( (!jfirst_N77318) )); then
+        if (( (!jfirst_N77683) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77318 = 0 ))
+        (( jfirst_N77683 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -309,7 +309,7 @@ InventoryItemView__m_processImageFiles_0() {
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(l_fieldName, jgetf_IMAGE(InventoryItemView__uget_basicItemData(this))) == 0))) && (jexc == 0)) )); then
-            (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
+            (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS__xString(jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -321,7 +321,7 @@ InventoryItemView__m_processImageFiles_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( InventoryItemView__uset_itemInterface(this, jm_saveFiles_3__hUSO__x0_String_0(l_inventoryUploadMediaUtil, jm_get_0(l_fileItem), InventoryItemView__uget_imageFileName(this), InventoryItemView__uget_mediaData(this))) ))
+            (( InventoryItemView__uset_itemInterface(this, jm_saveFiles_3__hASO__xbyteA_String_MediaData(l_inventoryUploadMediaUtil, jm_get_0(l_fileItem), InventoryItemView__uget_imageFileName(this), InventoryItemView__uget_mediaData(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi

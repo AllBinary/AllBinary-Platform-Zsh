@@ -56,11 +56,11 @@ BasicPlayer__init_0() {
         (( 0 )); return
     fi
     (( BasicPlayer__initFields(this) ))
-    (( jm_setLoopCount_1__hI(this, 0) ))
+    (( jm_setLoopCount_1__hI__xint(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setState_1__hI(this, Player__sget_UNREALIZED()) ))
+    (( jm_setState_1__hI__xint(this, Player__sget_UNREALIZED()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -107,8 +107,8 @@ BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener() {
     local -i this=${1/#$jMIN/$jMINX} p_playerListener=${2/#$jMIN/$jMINX}
     local -i l_playerListener=0
     (( l_playerListener = p_playerListener ))
-    if (( (jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener) ))
+    if (( (jt(jnot(jm_contains_1__hO__xAny(BasicPlayer__uget_listenersList(this), l_playerListener))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(BasicPlayer__uget_listenersList(this), l_playerListener) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -122,7 +122,7 @@ BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener() {
     local -i this=${1/#$jMIN/$jMINX} p_playerListener=${2/#$jMIN/$jMINX}
     local -i l_playerListener=0
     (( l_playerListener = p_playerListener ))
-    (( jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener) ))
+    (( jm_remove_1__hO__xAny(BasicPlayer__uget_listenersList(this), l_playerListener) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -208,7 +208,7 @@ BasicPlayer__m_setMediaTime_1__pL() {
 functions -M BasicPlayer__m_setMediaTime_1__pL 2 2
 BasicPlayer__m_start_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setState_1__hI(this, Player__sget_STARTED()) ))
+    (( jm_setState_1__hI__xint(this, Player__sget_STARTED()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -217,7 +217,7 @@ BasicPlayer__m_start_0() {
 functions -M BasicPlayer__m_start_0 1 1
 BasicPlayer__m_stop_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setState_1__hI(this, Player__sget_PREFETCHED()) ))
+    (( jm_setState_1__hI__xint(this, Player__sget_PREFETCHED()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

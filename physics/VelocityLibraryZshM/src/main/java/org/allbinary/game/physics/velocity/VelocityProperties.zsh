@@ -55,11 +55,11 @@ VelocityProperties__init_2() {
         (( 0 )); return
     fi
     (( VelocityProperties__initFields(this) ))
-    (( jm_setMaxForwardVelocity_1__hI(this, l_maxForwardVelocity) ))
+    (( jm_setMaxForwardVelocity_1__hI__xint(this, l_maxForwardVelocity) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setMaxReverseVelocity_1__hI(this, l_maxReverseVelocity) ))
+    (( jm_setMaxReverseVelocity_1__hI__xint(this, l_maxReverseVelocity) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -108,7 +108,7 @@ VelocityProperties__m_setMaxReverseVelocity_1__pI() {
 functions -M VelocityProperties__m_setMaxReverseVelocity_1__pI 2 2
 VelocityProperties__m_limitMaxXYForwardVelocity_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_limitMaxXYVelocity_1__hI(this, jm_getMaxForwardVelocity_0(this)) ))
+    (( jm_limitMaxXYVelocity_1__hI__xint(this, jm_getMaxForwardVelocity_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,7 +117,7 @@ VelocityProperties__m_limitMaxXYForwardVelocity_0() {
 functions -M VelocityProperties__m_limitMaxXYForwardVelocity_0 1 1
 VelocityProperties__m_limitMaxXYReverseVelocity_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_limitMaxXYVelocity_1__hI(this, jm_getMaxReverseVelocity_0(this)) ))
+    (( jm_limitMaxXYVelocity_1__hI__xint(this, jm_getMaxReverseVelocity_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -126,7 +126,7 @@ VelocityProperties__m_limitMaxXYReverseVelocity_0() {
 functions -M VelocityProperties__m_limitMaxXYReverseVelocity_0 1 1
 VelocityProperties__m_limitMaxYForwardVelocity_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_limitMaxYVelocity_1__hI(this, jm_getMaxForwardVelocity_0(this)) ))
+    (( jm_limitMaxYVelocity_1__hI__xint(this, jm_getMaxForwardVelocity_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -135,7 +135,7 @@ VelocityProperties__m_limitMaxYForwardVelocity_0() {
 functions -M VelocityProperties__m_limitMaxYForwardVelocity_0 1 1
 VelocityProperties__m_limitMaxYReverseVelocity_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_limitMaxYVelocity_1__hI(this, jm_getMaxReverseVelocity_0(this)) ))
+    (( jm_limitMaxYVelocity_1__hI__xint(this, jm_getMaxReverseVelocity_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -144,7 +144,7 @@ VelocityProperties__m_limitMaxYReverseVelocity_0() {
 functions -M VelocityProperties__m_limitMaxYReverseVelocity_0 1 1
 VelocityProperties__m_limitMaxXForwardVelocity_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_limitMaxXVelocity_1__hI(this, jm_getMaxForwardVelocity_0(this)) ))
+    (( jm_limitMaxXVelocity_1__hI__xint(this, jm_getMaxForwardVelocity_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -153,7 +153,7 @@ VelocityProperties__m_limitMaxXForwardVelocity_0() {
 functions -M VelocityProperties__m_limitMaxXForwardVelocity_0 1 1
 VelocityProperties__m_limitMaxXReverseVelocity_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_limitMaxXVelocity_1__hI(this, jm_getMaxReverseVelocity_0(this)) ))
+    (( jm_limitMaxXVelocity_1__hI__xint(this, jm_getMaxReverseVelocity_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -162,13 +162,13 @@ VelocityProperties__m_limitMaxXReverseVelocity_0() {
 functions -M VelocityProperties__m_limitMaxXReverseVelocity_0 1 1
 VelocityProperties__m_isOverXYMaxForwardVelocity_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_isOverXYMaxVelocity_1__hI(this, jm_getMaxForwardVelocity_0(this)) )); return
+    (( jm_isOverXYMaxVelocity_1__hI__xint(this, jm_getMaxForwardVelocity_0(this)) )); return
     (( 0 )); return
 }
 functions -M VelocityProperties__m_isOverXYMaxForwardVelocity_0 1 1
 VelocityProperties__m_isOverXYMaxReverseVelocity_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_isOverXYMaxVelocity_1__hI(this, jm_getMaxReverseVelocity_0(this)) )); return
+    (( jm_isOverXYMaxVelocity_1__hI__xint(this, jm_getMaxReverseVelocity_0(this)) )); return
     (( 0 )); return
 }
 functions -M VelocityProperties__m_isOverXYMaxReverseVelocity_0 1 1
@@ -189,11 +189,11 @@ VelocityProperties__m_limitMaxXYVelocity_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_maxVelocity=${2/#$jMIN/$jMINX}
     local -i l_maxVelocity=0
     (( l_maxVelocity = p_maxVelocity ))
-    (( jm_limitMaxXVelocity_1__hI(this, l_maxVelocity) ))
+    (( jm_limitMaxXVelocity_1__hI__xint(this, l_maxVelocity) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_limitMaxYVelocity_1__hI(this, l_maxVelocity) ))
+    (( jm_limitMaxYVelocity_1__hI__xint(this, l_maxVelocity) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -205,7 +205,7 @@ VelocityProperties__m_limitMaxPositiveYVelocity_1__pI() {
     local -i l_maxVelocity=0
     (( l_maxVelocity = p_maxVelocity ))
     if (( (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) > l_maxVelocity))) && (jexc == 0)) )); then
-        (( jm_setint_1__hI(VelocityProperties__uget_velocityYBasicDecimal(this), l_maxVelocity) ))
+        (( jm_setint_1__hI__xint(VelocityProperties__uget_velocityYBasicDecimal(this), l_maxVelocity) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -220,7 +220,7 @@ VelocityProperties__m_limitMaxNegativeYVelocity_1__pI() {
     local -i l_maxVelocity=0
     (( l_maxVelocity = p_maxVelocity ))
     if (( (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityYBasicDecimal(this)) < ji((0 - l_maxVelocity))))) && (jexc == 0)) )); then
-        (( jm_setint_1__hI(VelocityProperties__uget_velocityYBasicDecimal(this), ji((0 - l_maxVelocity))) ))
+        (( jm_setint_1__hI__xint(VelocityProperties__uget_velocityYBasicDecimal(this), ji((0 - l_maxVelocity))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -234,11 +234,11 @@ VelocityProperties__m_limitMaxYVelocity_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_maxVelocity=${2/#$jMIN/$jMINX}
     local -i l_maxVelocity=0
     (( l_maxVelocity = p_maxVelocity ))
-    (( jm_limitMaxPositiveYVelocity_1__hI(this, l_maxVelocity) ))
+    (( jm_limitMaxPositiveYVelocity_1__hI__xint(this, l_maxVelocity) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_limitMaxNegativeYVelocity_1__hI(this, l_maxVelocity) ))
+    (( jm_limitMaxNegativeYVelocity_1__hI__xint(this, l_maxVelocity) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -250,7 +250,7 @@ VelocityProperties__m_limitMaxXVelocity_1__pI() {
     local -i l_maxVelocity=0
     (( l_maxVelocity = p_maxVelocity ))
     if (( (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) > l_maxVelocity))) && (jexc == 0)) )); then
-        (( jm_setint_1__hI(VelocityProperties__uget_velocityXBasicDecimal(this), l_maxVelocity) ))
+        (( jm_setint_1__hI__xint(VelocityProperties__uget_velocityXBasicDecimal(this), l_maxVelocity) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -258,7 +258,7 @@ VelocityProperties__m_limitMaxXVelocity_1__pI() {
         (( 0 )); return
     fi
     if (( (jt(jb((jm_getUnscaled_0(VelocityProperties__uget_velocityXBasicDecimal(this)) < ji((0 - l_maxVelocity))))) && (jexc == 0)) )); then
-        (( jm_setint_1__hI(VelocityProperties__uget_velocityXBasicDecimal(this), ji((0 - l_maxVelocity))) ))
+        (( jm_setint_1__hI__xint(VelocityProperties__uget_velocityXBasicDecimal(this), ji((0 - l_maxVelocity))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -302,7 +302,7 @@ VelocityProperties__m_setVelocityi_3__pLII() {
     (( l_magnitude = p_magnitude ))
     (( l_angle = p_angle ))
     (( l_otherAngle = p_otherAngle ))
-    (( BasicVelocityProperties__m_setVelocityi_3__hLII(this, l_magnitude, l_angle, l_otherAngle) ))
+    (( BasicVelocityProperties__m_setVelocityi_3__hLII__xlong_int_int(this, l_magnitude, l_angle, l_otherAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -319,7 +319,7 @@ VelocityProperties__m_addVelocityi_3__pLII() {
     (( l_magnitude = p_magnitude ))
     (( l_angle = p_angle ))
     (( l_otherAngle = p_otherAngle ))
-    (( BasicVelocityProperties__m_addVelocityi_3__hLII(this, l_magnitude, l_angle, l_otherAngle) ))
+    (( BasicVelocityProperties__m_addVelocityi_3__hLII__xlong_int_int(this, l_magnitude, l_angle, l_otherAngle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

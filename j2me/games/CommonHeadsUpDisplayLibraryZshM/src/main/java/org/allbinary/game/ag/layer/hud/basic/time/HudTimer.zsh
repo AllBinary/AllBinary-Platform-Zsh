@@ -60,7 +60,7 @@ HudTimer__init_1() {
         (( 0 )); return
     fi
     (( HudTimer__initFields(this) ))
-    (( HudTimer__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(l_maxTime)) ))
+    (( HudTimer__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI__xint(l_maxTime)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -113,7 +113,7 @@ HudTimer__m_update_0() {
             (( HudTimer__uset_hundrethsString(this, HudTimer__uget_MAX(this)) ))
         fi
     elif (( jt(jb((l_lastLowerTime != HudTimer__uget_hundredthTime(this)))) )); then
-        (( HudTimer__uset_hundrethsString(this, jm_getCharArray_1__hI(HudTimer__uget_primitiveLongUtil(this), ji(HudTimer__uget_hundredthTime(this)))) ))
+        (( HudTimer__uset_hundrethsString(this, jm_getCharArray_1__hI__xint(HudTimer__uget_primitiveLongUtil(this), ji(HudTimer__uget_hundredthTime(this)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

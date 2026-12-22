@@ -98,8 +98,8 @@ UserEmailEventsConfiguration__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(UserEmailEventsConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailEventsConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f00e3887fb98af38))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(UserEmailEventsConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailEventsConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_f00e3887fb98af38))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -119,8 +119,8 @@ UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmail
     local -i this=${1/#$jMIN/$jMINX} p_userEmailEventConfigurationInterface=${2/#$jMIN/$jMINX}
     local -i l_userEmailEventConfigurationInterface=0
     (( l_userEmailEventConfigurationInterface = p_userEmailEventConfigurationInterface ))
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(UserEmailEventsConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4532221ac64acce7)), jm_log_0(l_userEmailEventConfigurationInterface)), this, jr_str(jr_lit(jls_bd9a012a335c99b0))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(UserEmailEventsConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4532221ac64acce7)), jm_log_0(l_userEmailEventConfigurationInterface)), this, jr_str(jr_lit(jls_bd9a012a335c99b0))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

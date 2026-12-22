@@ -70,12 +70,12 @@ GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(GameFeatureItemCommandListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0())) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GameFeatureItemCommandListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) )); then
-            (( jm_change_2__hOO__x0_GameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this), l_item) ))
+            (( jm_change_2__hOO__xGameOptionsForm_GameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this), l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -89,7 +89,7 @@ GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(GameFeatureItemCommandListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(GameFeatureItemCommandListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -87,7 +87,7 @@ InputAutomationConfiguration__m_setInstalled_1__pZ() {
     local -i l_installed=0
     (( l_installed = p_installed ))
     (( InputAutomationConfiguration__uset_installed(this, l_installed) ))
-    (( jm_putF_3__hSOS__xString_0_String(InputAutomationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3ad2d79d94de4d99)), jr_strOfBool(l_installed)), this, jr_str(jr_lit(jls_9354a0bceb49d33e))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3ad2d79d94de4d99)), jr_strOfBool(l_installed)), this, jr_str(jr_lit(jls_9354a0bceb49d33e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -115,7 +115,7 @@ InputAutomationConfiguration__m_save_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_jaxbContext = JAXBContext__s_newInstance_1__hU__xClass(jr_str(jr_lit(jls_3974a5d0c2d02b73))) ))
+    (( l_jaxbContext = JAXBContext__s_newInstance_1__hO__xClass(jr_str(jr_lit(jls_3974a5d0c2d02b73))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,11 +127,11 @@ InputAutomationConfiguration__m_save_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_marshal_2__hOO__x0_Document(l_marshaller, this, l_document) ))
+    (( jm_marshal_2__hOO__xInputAutomationConfiguration_Document(l_marshaller, this, l_document) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( DomDocumentFileHelper__s_save_2__hUO__x0_Document(FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file), l_document) ))
+    (( DomDocumentFileHelper__s_save_2__hOO__xAbFile_Document(FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file), l_document) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

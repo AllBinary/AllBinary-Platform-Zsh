@@ -68,7 +68,7 @@ BasicArrayListResetablePool__m_remove_1__pO__xAny() {
         (( 0 )); return
     fi
     if (( jt(jb((l_size > 0))) )); then
-        (( jm_removeAt_1__hI(BasicArrayListResetablePool__uget_buffers(this), ji((l_size - 1))) )); return
+        (( jm_removeAt_1__hI__xint(BasicArrayListResetablePool__uget_buffers(this), ji((l_size - 1))) )); return
     else
         (( jm_getInstance_1__hO__xAny(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key) )); return
     fi

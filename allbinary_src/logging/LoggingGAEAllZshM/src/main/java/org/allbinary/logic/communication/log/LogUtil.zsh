@@ -113,7 +113,7 @@ LogUtil__m_putF_3__pSOS__xString_Any_String() {
     (( l_specialMessage = p_specialMessage ))
     (( l_anyType = p_anyType ))
     (( l_functionName = p_functionName ))
-    (( jm_put_4__hSOSU__xString_Any_String_0(this, l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -126,7 +126,7 @@ LogUtil__m_putFS_3__pSSS() {
     (( l_specialMessage = p_specialMessage ))
     (( l_className = p_className ))
     (( l_functionName = p_functionName ))
-    (( jm_putS_4__hSSSU__xString_String_String_0(this, l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
+    (( jm_putS_4__hSSSO__xString_String_String_Any(this, l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -157,17 +157,17 @@ LogUtil__m_put_4__pSOSO__xString_Any_String_Any() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( l_message = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage) ))
+        (( l_message = jm_getS_3__hSSS__xString_String_String(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_exception != 0))) )); then
-            (( jm_log_3__hUSO__x0_String_Any(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception) ))
+            (( jm_log_3__hOSO__xLevel_String_Object(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jm_log_2__hUS__x0_String(LogUtil__uget_logger(this), Level__sget_INFO(), l_message) ))
+            (( jm_log_2__hOS__xLevel_String(LogUtil__uget_logger(this), Level__sget_INFO(), l_message) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -192,17 +192,17 @@ LogUtil__m_putS_4__pSSSO__xString_String_String_Any() {
     (( l_functionName = p_functionName ))
     (( l_exception = p_exception ))
     while true; do
-        (( l_message = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage) ))
+        (( l_message = jm_getS_3__hSSS__xString_String_String(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_exception != 0))) )); then
-            (( jm_log_3__hUSO__x0_String_Any(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception) ))
+            (( jm_log_3__hOSO__xLevel_String_Object(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jm_log_2__hUS__x0_String(LogUtil__uget_logger(this), Level__sget_INFO(), l_message) ))
+            (( jm_log_2__hOS__xLevel_String(LogUtil__uget_logger(this), Level__sget_INFO(), l_message) ))
             if (( (jexc != 0) )); then
                 break
             fi

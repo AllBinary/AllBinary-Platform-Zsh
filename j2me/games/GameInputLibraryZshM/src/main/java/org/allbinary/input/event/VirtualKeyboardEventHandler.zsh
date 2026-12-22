@@ -101,7 +101,7 @@ VirtualKeyboardEventHandler__m_open_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_fireEvent_1__hO(this, VirtualKeyboardEventHandler__uget_SHOW_EVENT(this)) ))
+        (( jm_fireEvent_1__hO__xAllBinaryEventObject(this, VirtualKeyboardEventHandler__uget_SHOW_EVENT(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -110,7 +110,7 @@ VirtualKeyboardEventHandler__m_open_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(VirtualKeyboardEventHandler__uget_logUtil(this), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(VirtualKeyboardEventHandler__uget_logUtil(this), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -129,7 +129,7 @@ VirtualKeyboardEventHandler__m_close_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_fireEvent_1__hO(this, VirtualKeyboardEventHandler__uget_HIDE_EVENT(this)) ))
+        (( jm_fireEvent_1__hO__xAllBinaryEventObject(this, VirtualKeyboardEventHandler__uget_HIDE_EVENT(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -138,7 +138,7 @@ VirtualKeyboardEventHandler__m_close_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(VirtualKeyboardEventHandler__uget_logUtil(this), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this)), this, jgetf_CLOSE(VirtualKeyboardEventHandler__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(VirtualKeyboardEventHandler__uget_logUtil(this), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this)), this, jgetf_CLOSE(VirtualKeyboardEventHandler__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

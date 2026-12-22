@@ -53,7 +53,7 @@ StoreFrontFactory__new_0() {
 functions -M StoreFrontFactory__new_0 0 0
 StoreFrontFactory__s_getInstance_1__pS() {
     local -i p_storeName=${1/#$jMIN/$jMINX}
-    local -i l_storeName=0 l_logUtil=0 l_storeFronts=0 jret_N72681=0 l_e=0 l_commonStrings=0
+    local -i l_storeName=0 l_logUtil=0 l_storeFronts=0 jret_N72691=0 l_e=0 l_commonStrings=0
     (( StoreFrontFactory__clinit() ))
     (( l_storeName = p_storeName ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
@@ -65,11 +65,11 @@ StoreFrontFactory__s_getInstance_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72681 = jm_getStoreFrontInterface_1__hS(l_storeFronts, l_storeName) ))
+        (( jret_N72691 = jm_getStoreFrontInterface_1__hS__xString(l_storeFronts, l_storeName) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72681 )); return
+        (( jret_N72691 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -79,8 +79,8 @@ StoreFrontFactory__s_getInstance_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_61ae78c1d503d139)), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_61ae78c1d503d139)), jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

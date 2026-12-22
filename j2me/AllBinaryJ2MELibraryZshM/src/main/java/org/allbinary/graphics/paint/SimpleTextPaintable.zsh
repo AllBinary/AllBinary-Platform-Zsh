@@ -90,7 +90,7 @@ SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( SimpleTextPaintable__uset_topScoresWidth(this, (jishr(jm_stringWidth_1__hS(l_font, SimpleTextPaintable__uget_text(this)), 1))) ))
+    (( SimpleTextPaintable__uset_topScoresWidth(this, (jishr(jm_stringWidth_1__hS__xString(l_font, SimpleTextPaintable__uget_text(this)), 1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -117,11 +117,11 @@ SimpleTextPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getBasicColorP_0(this))) ))
+    (( jm_setColor_1__hI__xint(l_graphics, jm_intValue_0(jm_getBasicColorP_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawString_4__hSIII(l_graphics, SimpleTextPaintable__uget_text(this), ji(((jishr(l_width, 1)) - SimpleTextPaintable__uget_topScoresWidth(this))), SimpleTextPaintable__uget_fontHeight(this), SimpleTextPaintable__uget_anchor(this)) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, SimpleTextPaintable__uget_text(this), ji(((jishr(l_width, 1)) - SimpleTextPaintable__uget_topScoresWidth(this))), SimpleTextPaintable__uget_fontHeight(this), SimpleTextPaintable__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

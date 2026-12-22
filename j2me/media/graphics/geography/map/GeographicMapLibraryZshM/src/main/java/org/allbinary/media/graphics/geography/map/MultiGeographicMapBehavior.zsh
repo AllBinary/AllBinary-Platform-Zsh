@@ -52,7 +52,7 @@ MultiGeographicMapBehavior__new_0() {
 functions -M MultiGeographicMapBehavior__new_0 0 0
 MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_geographicMapCellTypeArray=${3/#$jMIN/$jMINX} p_geographicMapCellPosition=${4/#$jMIN/$jMINX}
-    local -i l_geographicMapInterfaceArray=0 l_geographicMapCellTypeArray=0 l_geographicMapCellPosition=0 l_size=0 l_cellType=0 l_index=0 jfirst_N68073=0
+    local -i l_geographicMapInterfaceArray=0 l_geographicMapCellTypeArray=0 l_geographicMapCellPosition=0 l_size=0 l_cellType=0 l_index=0 jfirst_N68083=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
     (( l_geographicMapCellTypeArray = p_geographicMapCellTypeArray ))
     (( l_geographicMapCellPosition = p_geographicMapCellPosition ))
@@ -62,9 +62,9 @@ MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_Geogra
     fi
     (( l_cellType = GeographicMapCellType__sget_NULL_GEOGRAPHIC_MAP_CELL_TYPE() ))
     (( l_index = l_size ))
-    (( jfirst_N68073 = 1 ))
+    (( jfirst_N68083 = 1 ))
     while true; do
-        (( jfirst_N68073 = 0 ))
+        (( jfirst_N68083 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi

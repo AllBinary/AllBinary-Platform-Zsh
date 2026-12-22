@@ -18,8 +18,7 @@
 typeset -gi GraphicsAnalysisUtil__sinit=0
 typeset -gi GraphicsAnalysisUtil__sv_MAX=0
 GraphicsAnalysisUtil__sget_MAX() {
-    (( GraphicsAnalysisUtil__clinit() ))
-    (( GraphicsAnalysisUtil__sv_MAX )); return
+    (( 122 )); return
 }
 functions -M GraphicsAnalysisUtil__sget_MAX 0 0
 GraphicsAnalysisUtil__sset_MAX() {
@@ -67,23 +66,23 @@ GraphicsAnalysisUtil__new_0() {
 functions -M GraphicsAnalysisUtil__new_0 0 0
 GraphicsAnalysisUtil__s_getNominator_4__pOOOO() {
     local -i p_bufferedImage=${1/#$jMIN/$jMINX} p_min_x=${2/#$jMIN/$jMINX} p_max_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_min_x=0 l_max_x=0 l_y=0 l_index=0 jfirst_N67176=0 l_colorInteger=0 l_automaticCacheInterface=0 l_colorCacheable=0 l_color=0
+    local -i l_bufferedImage=0 l_min_x=0 l_max_x=0 l_y=0 l_index=0 jfirst_N67178=0 l_colorInteger=0 l_automaticCacheInterface=0 l_colorCacheable=0 l_color=0
     (( GraphicsAnalysisUtil__clinit() ))
     (( l_bufferedImage = p_bufferedImage ))
     (( l_min_x = p_min_x ))
     (( l_max_x = p_max_x ))
     (( l_y = p_y ))
     (( l_index = jm_intValue_0(l_max_x) ))
-    (( jfirst_N67176 = 1 ))
+    (( jfirst_N67178 = 1 ))
     while true; do
-        if (( (!jfirst_N67176) )); then
+        if (( (!jfirst_N67178) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N67176 = 0 ))
+        (( jfirst_N67178 = 0 ))
         if (( ((!jt(jb((l_index > jm_intValue_0(l_min_x))))) || (jexc != 0)) )); then
             break
         fi
-        (( l_colorInteger = Integer__s_valueOf_1__hU(jm_getRGB_2__hII(l_bufferedImage, l_index, jm_intValue_0(l_y))) ))
+        (( l_colorInteger = Integer__s_valueOf_1__hI(jm_getRGB_2__hII(l_bufferedImage, l_index, jm_intValue_0(l_y))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -91,7 +90,7 @@ GraphicsAnalysisUtil__s_getNominator_4__pOOOO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_colorCacheable = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger) ))
+        (( l_colorCacheable = jm_get_1__hO__xAny(l_automaticCacheInterface, l_colorInteger) ))
         if (( (jexc != 0) )); then
             break
         fi

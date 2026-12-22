@@ -96,7 +96,7 @@ GeologicalGameResources__m_append_2__pSS() {
     local -i l_ROOT=0 l_sizeString=0
     (( l_ROOT = p_ROOT ))
     (( l_sizeString = p_sizeString ))
-    (( BasicGameResources__m_append_2__hSS(this, l_ROOT, l_sizeString) ))
+    (( BasicGameResources__m_append_2__hSS__xString_String(this, l_ROOT, l_sizeString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,7 +106,7 @@ functions -M GeologicalGameResources__m_append_2__pSS 3 3
 GeologicalGameResources__m_getString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     if (( (jt(AndroidUtil__s_isAndroid_0()) && (jexc == 0)) )); then
-        (( jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0())) )); return
+        (( jm_getStringForFeature_1__hO__xGraphicsFeature(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0())) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else

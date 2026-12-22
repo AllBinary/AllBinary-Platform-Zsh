@@ -46,7 +46,7 @@ ContextConfiguration__init_0() {
         (( 0 )); return
     fi
     (( ContextConfiguration__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(ContextConfiguration__uget_logUtil(this), jgetf_START(ContextConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca9a1a2330aa50a7))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ContextConfiguration__uget_logUtil(this), jgetf_START(ContextConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_ca9a1a2330aa50a7))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -77,7 +77,7 @@ ContextConfiguration__init_1() {
         (( 0 )); return
     fi
     (( ContextConfiguration__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(ContextConfiguration__uget_logUtil(this), jgetf_START(ContextConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_be145eef9a6fc759))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ContextConfiguration__uget_logUtil(this), jgetf_START(ContextConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_be145eef9a6fc759))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

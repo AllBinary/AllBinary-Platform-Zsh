@@ -97,11 +97,11 @@ HighScoreRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_46e8dd1b201593cc))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jm_toString_0(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(l_stringMaker, jr_str(jr_lit(jls_46e8dd1b201593cc))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas) ))
+        (( jm_onChangeRepaint_1__hO__xCanvas(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -113,11 +113,11 @@ HighScoreRunnable__m_run_0() {
                 break
             fi
         fi
-        (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+        (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_6e3bd667c95fcf33))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jm_toString_0(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(l_stringMaker, jr_str(jr_lit(jls_6e3bd667c95fcf33))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -130,7 +130,7 @@ HighScoreRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

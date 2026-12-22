@@ -58,7 +58,7 @@ CategoriesView__new_1() {
 functions -M CategoriesView__new_1 1 1
 CategoriesView__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_childArray=0 l_size=0 l_i=0 jfirst_N68993=0 l_childCategoryInterface=0 l_childCategoryNode=0
+    local -i l_document=0 l_node=0 l_childArray=0 l_size=0 l_i=0 jfirst_N69031=0 l_childCategoryInterface=0 l_childCategoryNode=0
     (( l_document = p_document ))
     (( l_node = jm_toXmlNode_1__hO__xDocument(CategoryView__new_1(CategoriesView__uget_categoryInterface(this)), l_document) ))
     if (( (jexc != 0) )); then
@@ -73,12 +73,12 @@ CategoriesView__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N68993 = 1 ))
+    (( jfirst_N69031 = 1 ))
     while true; do
-        if (( (!jfirst_N68993) )); then
+        if (( (!jfirst_N69031) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N68993 = 0 ))
+        (( jfirst_N69031 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi

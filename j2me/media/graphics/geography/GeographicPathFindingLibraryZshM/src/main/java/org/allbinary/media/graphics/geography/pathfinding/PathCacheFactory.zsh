@@ -130,7 +130,7 @@ PathCacheFactory__m_getOrCreate_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_pathIdInteger=${2/#$jMIN/$jMINX}
     local -i l_pathIdInteger=0 l_listCanBeNull=0
     (( l_pathIdInteger = p_pathIdInteger ))
-    (( l_listCanBeNull = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathIdInteger) ))
+    (( l_listCanBeNull = jm_get_1__hO__xAny(PathCacheFactory__uget_hashtable(this), l_pathIdInteger) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

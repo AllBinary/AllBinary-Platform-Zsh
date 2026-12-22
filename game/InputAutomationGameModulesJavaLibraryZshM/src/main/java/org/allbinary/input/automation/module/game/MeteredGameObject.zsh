@@ -53,7 +53,7 @@ MeteredGameObject__initFields() {
 functions -M MeteredGameObject__initFields 1 1
 MeteredGameObject__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImage=${2/#$jMIN/$jMINX} p_minX=${3/#$jMIN/$jMINX} p_maxX=${4/#$jMIN/$jMINX} p_y=${5/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_minX=0 l_maxX=0 l_y=0 l_index=0 jfirst_N67251=0 l_nominator=0
+    local -i l_bufferedImage=0 l_minX=0 l_maxX=0 l_y=0 l_index=0 jfirst_N67331=0 l_nominator=0
     (( l_bufferedImage = p_bufferedImage ))
     (( l_minX = p_minX ))
     (( l_maxX = p_maxX ))
@@ -79,25 +79,25 @@ MeteredGameObject__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSize_1__hU(this, jlsub(l_maxX, l_minX)) ))
+    (( jm_setSize_1__hO__xInteger(this, Integer__s_valueOf_1__hI(ji((jm_intValue_0(l_maxX) - jm_intValue_0(l_minX))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67251 = 1 ))
+    (( jfirst_N67331 = 1 ))
     while true; do
-        if (( (!jfirst_N67251) )); then
+        if (( (!jfirst_N67331) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67251 = 0 ))
+        (( jfirst_N67331 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_bufferedImage))))) || (jexc != 0)) )); then
             break
         fi
-        (( l_nominator = GraphicsAnalysisUtil__s_getNominator_4__hOOOO(jr_aget(l_bufferedImage, l_index), jm_getMinX_0(this), jm_getMaxX_0(this), jm_getY_0(this)) ))
+        (( l_nominator = GraphicsAnalysisUtil__s_getNominator_4__hOOOO__xBufferedImage_Integer_Integer_Integer(jr_aget(l_bufferedImage, l_index), jm_getMinX_0(this), jm_getMaxX_0(this), jm_getY_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jr_aset(jm_getRatios_0(this), l_index, Double__new_1(jd((jf(l_nominator) / jf(jm_getSize_0(this)))))) ))
+        (( jr_aset(jm_getRatios_0(this), l_index, Double__new_1(jd((jf(l_nominator) / jf(jl2d(jm_intValue_0(jm_getSize_0(this)))))))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -105,28 +105,28 @@ MeteredGameObject__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) > jf(jd(0.93))))) && (jexc == 0)) )); then
-        (( jm_setGood_1__hZ(this, 1) ))
+    if (( (jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) > jf(jd(0.9300000071525574))))) && (jexc == 0)) )); then
+        (( jm_setGood_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setGood_1__hZ(this, 0) ))
+        (( jm_setGood_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     if (( (jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) < jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), 0)))))) && (jexc == 0)) )); then
-        (( jm_setDropping_1__hZ(this, 1) ))
+        (( jm_setDropping_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setDropping_1__hZ(this, 0) ))
+        (( jm_setDropping_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -182,7 +182,7 @@ MeteredGameObject__m_getRatios_0() {
 functions -M MeteredGameObject__m_getRatios_0 1 1
 MeteredGameObject__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_commonSeps=0 l_index=0 jfirst_N68308=0
+    local -i l_stringBuffer=0 l_commonSeps=0 l_index=0 jfirst_N68585=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -191,30 +191,30 @@ MeteredGameObject__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, MeteredGameObject__uget_RATIOS_LABEL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, MeteredGameObject__uget_RATIOS_LABEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68308 = 1 ))
+    (( jfirst_N68585 = 1 ))
     while true; do
-        if (( (!jfirst_N68308) )); then
+        if (( (!jfirst_N68585) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68308 = 0 ))
+        (( jfirst_N68585 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(jm_getRatios_0(this)))))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(jm_getRatios_0(this), l_index))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jr_aget(jm_getRatios_0(this), l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((l_index < ji((jr_alen(jm_getRatios_0(this)) - 1))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -225,27 +225,27 @@ MeteredGameObject__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, MeteredGameObject__uget_IS_GOOD_LABEL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, MeteredGameObject__uget_IS_GOOD_LABEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isGood_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isGood_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, MeteredGameObject__uget_IS_DROPPPING_LABEL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, MeteredGameObject__uget_IS_DROPPPING_LABEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isDropping_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isDropping_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -61,11 +61,11 @@ CapitalEvent__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_49922379b07078f1))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_49922379b07078f1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getValue_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getValue_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -89,19 +89,19 @@ MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int()
             (( 0 )); return
         fi
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_hashMap = jm_getImageBufferPropertyHashMap_1__hO__xBufferedImage(this, l_bufferedImage) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(MediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3c67b031b5c09b9b)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_279110aa7d2b9eca))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(MediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3c67b031b5c09b9b)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_279110aa7d2b9eca))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_imageFile = AbFile__s_createAbFile_1__hS(jr_concat(l_category, l_newImageFileName)) ))
+    (( l_imageFile = AbFile__s_createAbFile_1__hS__xString(jr_concat(l_category, l_newImageFileName)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -127,7 +127,7 @@ MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int()
             (( 0 )); return
         fi
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_commonLabels = CommonLabels__s_getInstance_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -136,71 +136,71 @@ MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int()
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f42677e1f43021f7))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_f42677e1f43021f7))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_originalImageFile)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_originalImageFile)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a858a5606828c9d7))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_a858a5606828c9d7))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_newImageFileName) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_newImageFileName) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1cbda18acf1da626))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_1cbda18acf1da626))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_category) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_category) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a72d61986d04918b))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_a72d61986d04918b))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_mediaData)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(l_mediaData)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ffc2d7efecd84080))), jgetf_WIDTH_LABEL(l_commonLabels)) ))
+        (( jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ffc2d7efecd84080))), jgetf_WIDTH_LABEL(l_commonLabels)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, l_newWidth) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, l_newWidth) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ffc2d7efecd84080))), jgetf_HEIGHT_LABEL(l_commonLabels)) ))
+        (( jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ffc2d7efecd84080))), jgetf_HEIGHT_LABEL(l_commonLabels)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, l_newHeight) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, l_newHeight) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ed23e91dc22156ce))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ed23e91dc22156ce))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_originalImageFile)) ))
+        (( jm_appendlong_1__hL__xlong(l_stringBuffer, jm_length_0(l_originalImageFile)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2f44ca0ae1ca9a88))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_2f44ca0ae1ca9a88))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_imageFile)) ))
+        (( jm_appendlong_1__hL__xlong(l_stringBuffer, jm_length_0(l_imageFile)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(MediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_279110aa7d2b9eca))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(MediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_279110aa7d2b9eca))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -212,7 +212,7 @@ MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int()
 functions -M MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int 7 7
 MediaUtil__s_getImageBufferPropertyHashMap_1__pO() {
     local -i p_bufferedImage=${1/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_hashMap=0 l_propertyStringArray=0 l_index=0 jfirst_N73765=0 l_propertyObject=0
+    local -i l_bufferedImage=0 l_hashMap=0 l_propertyStringArray=0 l_index=0 jfirst_N74084=0 l_propertyObject=0
     (( MediaUtil__clinit() ))
     (( l_bufferedImage = p_bufferedImage ))
     (( l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
@@ -225,12 +225,12 @@ MediaUtil__s_getImageBufferPropertyHashMap_1__pO() {
     fi
     if (( jt(jb((l_propertyStringArray != 0))) )); then
         (( l_index = 0 ))
-        (( jfirst_N73765 = 1 ))
+        (( jfirst_N74084 = 1 ))
         while true; do
-            if (( (!jfirst_N73765) )); then
+            if (( (!jfirst_N74084) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73765 = 0 ))
+            (( jfirst_N74084 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_propertyStringArray))))) || (jexc != 0)) )); then
                 break
             fi

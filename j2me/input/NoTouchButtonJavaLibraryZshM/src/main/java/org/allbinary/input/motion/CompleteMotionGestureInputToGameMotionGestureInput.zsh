@@ -77,7 +77,7 @@ CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0() {
 functions -M CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0 0 0
 CompleteMotionGestureInputToGameMotionGestureInput__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_str(jr_lit(jls_366d5909d86472fa)), this, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this))) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_str(jr_lit(jls_366d5909d86472fa)), this, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

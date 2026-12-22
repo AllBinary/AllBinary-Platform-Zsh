@@ -94,7 +94,7 @@ GameInfo__init_5() {
     (( GameInfo__initFields(this) ))
     (( GameInfo__uset_gameType(this, l_gameType) ))
     (( GameInfo__uset_gameMode(this, l_gameMode) ))
-    (( jm_setHighestLevel_1__hI(this, l_highestLevel) ))
+    (( jm_setHighestLevel_1__hI__xint(this, l_highestLevel) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -158,7 +158,7 @@ GameInfo__m_setCurrentLevel_1__pI() {
     local -i l_currentLevel=0
     (( l_currentLevel = p_currentLevel ))
     (( GameInfo__uset_currentLevel(this, l_currentLevel) ))
-    (( jm_putF_3__hSOS__xString_0_String(GameInfo__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), GameInfo__uget_NEW_LEVEL(this)), jm_getCurrentLevel_0(this))), this, GameInfo__uget_SET_CURRENT_LEVEL(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GameInfo__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), GameInfo__uget_NEW_LEVEL(this)), jm_getCurrentLevel_0(this))), this, GameInfo__uget_SET_CURRENT_LEVEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -172,7 +172,7 @@ GameInfo__m_nextGameLevel_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(GameInfo__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NEXT(CommonLabels__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), GameInfo__uget_NEW_LEVEL(this)), jm_getCurrentLevel_0(this))), this, GameInfo__uget_NEXT_GAME_LEVEL(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GameInfo__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_NEXT(CommonLabels__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), GameInfo__uget_NEW_LEVEL(this)), jm_getCurrentLevel_0(this))), this, GameInfo__uget_NEXT_GAME_LEVEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -243,79 +243,79 @@ GameInfo__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_GAME_TYPE(GameInfo__uget_gameInfoData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_GAME_TYPE(GameInfo__uget_gameInfoData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getGameType_0(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jm_getGameType_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_GAME_MODE(GameInfo__uget_gameInfoData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_GAME_MODE(GameInfo__uget_gameInfoData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(GameInfo__uget_gameMode(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(GameInfo__uget_gameMode(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_PLAYER_TYPE(GameInfo__uget_gameInfoData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_PLAYER_TYPE(GameInfo__uget_gameInfoData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), GameInfo__uget_playerType(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), GameInfo__uget_playerType(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_HIGHEST_LEVEL(GameInfo__uget_gameInfoData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_HIGHEST_LEVEL(GameInfo__uget_gameInfoData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getHighestLevel_0(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getHighestLevel_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_CURRENT_LEVEL(GameInfo__uget_gameInfoData(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_CURRENT_LEVEL(GameInfo__uget_gameInfoData(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EQUALS(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, GameInfo__uget_currentLevel(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, GameInfo__uget_currentLevel(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

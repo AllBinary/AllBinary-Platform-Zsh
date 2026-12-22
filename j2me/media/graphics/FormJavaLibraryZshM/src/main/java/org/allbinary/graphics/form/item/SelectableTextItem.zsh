@@ -79,12 +79,12 @@ SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int() {
         (( 0 )); return
     fi
     if (( jt(jb((l_stringComponent != 0))) )); then
-        (( jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getForegroundBasicColor_0(l_stringComponent))) ))
+        (( jm_setColor_1__hI__xint(l_graphics, jm_intValue_0(jm_getForegroundBasicColor_0(l_stringComponent))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_drawString_4__hSIII(l_graphics, jm_getLabel_0(this), ji((l_x + 2)), l_y, 0) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jm_getLabel_0(this), ji((l_x + 2)), l_y, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

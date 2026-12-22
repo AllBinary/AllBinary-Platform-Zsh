@@ -101,7 +101,7 @@ GameInputMappingCanvas__init_4() {
         (( 0 )); return
     fi
     (( GameInputMappingCanvas__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jgetf_START(GameInputMappingCanvas__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameInputMappingCanvas__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GameInputMappingCanvas__uget_logUtil(this), jgetf_START(GameInputMappingCanvas__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameInputMappingCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -121,7 +121,7 @@ GameInputMappingCanvas__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameInputMappingCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__x0_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0)) ))
+    (( GameInputMappingCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hOZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -167,15 +167,15 @@ GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0())) ))
+    (( jm_addCommand_1__hO__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hO(this, GameInputMappingCanvas__sget_DEFAULT()) ))
+    (( jm_addCommand_1__hO__xCommand(this, GameInputMappingCanvas__sget_DEFAULT()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, GameInputMappingInstructionsCanvas__sget_DISPLAY()) ))
+    (( jm_addCommand_1__hO__xCommand(this, GameInputMappingInstructionsCanvas__sget_DISPLAY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -190,7 +190,7 @@ GameInputMappingCanvas__m_keyPressed_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_keyCode=${2/#$jMIN/$jMINX}
     local -i l_keyCode=0
     (( l_keyCode = p_keyCode ))
-    (( jm_keyPressedByDevice_2__hII(this, l_keyCode, 0) ))
+    (( jm_keyPressedByDevice_2__hII__xint_int(this, l_keyCode, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -201,7 +201,7 @@ GameInputMappingCanvas__m_keyReleased_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_keyCode=${2/#$jMIN/$jMINX}
     local -i l_keyCode=0
     (( l_keyCode = p_keyCode ))
-    (( jm_keyReleasedByDevice_2__hII(this, l_keyCode, 0) ))
+    (( jm_keyReleasedByDevice_2__hII__xint_int(this, l_keyCode, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -212,7 +212,7 @@ GameInputMappingCanvas__m_keyRepeated_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_keyCode=${2/#$jMIN/$jMINX}
     local -i l_keyCode=0
     (( l_keyCode = p_keyCode ))
-    (( jm_keyRepeatedByDevice_2__hII(this, l_keyCode, 0) ))
+    (( jm_keyRepeatedByDevice_2__hII__xint_int(this, l_keyCode, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -224,11 +224,11 @@ GameInputMappingCanvas__m_keyPressedByDevice_2__pII() {
     local -i l_keyCode=0 l_deviceId=0
     (( l_keyCode = p_keyCode ))
     (( l_deviceId = p_deviceId ))
-    (( jm_addGameKey_2__hIZ(this, l_keyCode, 0) ))
+    (( jm_addGameKey_2__hIZ__xint_boolean(this, l_keyCode, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( GameCommandCanvas__m_keyPressedByDevice_2__hII(this, l_keyCode, 0) ))
+    (( GameCommandCanvas__m_keyPressedByDevice_2__hII__xint_int(this, l_keyCode, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -241,15 +241,15 @@ GameInputMappingCanvas__m_addGameKey_2__pIZ() {
     (( l_keyCode = p_keyCode ))
     (( l_repeated = p_repeated ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_82ff6bb5cabc597a))), Integer__s_toHexString_1__hI(l_keyCode))), this, jgetf_ADD_KEY_EVENT(GameInputMappingCanvas__uget_gameInputStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_82ff6bb5cabc597a))), Integer__s_toHexString_1__hI(l_keyCode))), this, jgetf_ADD_KEY_EVENT(GameInputMappingCanvas__uget_gameInputStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_gameKey = jm_getInstanceForCanvas_2__hOI__x0_int(GameInputMappingCanvas__uget_inputToGameKeyMapping(this), this, l_keyCode) ))
+        (( l_gameKey = jm_getInstanceForCanvas_2__hOI__xCanvas_int(GameInputMappingCanvas__uget_inputToGameKeyMapping(this), this, l_keyCode) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_input = jm_getInstanceById_1__hI(GameInputMappingCanvas__uget_inputFactory(this), l_keyCode) ))
+        (( l_input = jm_getInstanceById_1__hI__xint(GameInputMappingCanvas__uget_inputFactory(this), l_keyCode) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -262,7 +262,7 @@ GameInputMappingCanvas__m_addGameKey_2__pIZ() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(GameInputMappingCanvas__uget_logUtil(this), jr_str(jr_lit(jls_4b5a67fa7649aa92)), this, jgetf_ADD_KEY_EVENT(GameInputMappingCanvas__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(GameInputMappingCanvas__uget_logUtil(this), jr_str(jr_lit(jls_4b5a67fa7649aa92)), this, jgetf_ADD_KEY_EVENT(GameInputMappingCanvas__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -282,23 +282,23 @@ GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_93415d61f66c806e))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_93415d61f66c806e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_585714383829d4ee))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_585714383829d4ee))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(GameInputMappingCanvas__uget_stringUtil(this), l_input)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(GameInputMappingCanvas__uget_stringUtil(this), l_input)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_PROCESS(GameInputMappingCanvas__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_PROCESS(GameInputMappingCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -320,17 +320,17 @@ GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey() {
     local -i this=${1/#$jMIN/$jMINX} p_gameKey=${2/#$jMIN/$jMINX}
     local -i l_gameKey=0
     (( l_gameKey = p_gameKey ))
-    (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a73ca26510fbf00d))), jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_str(jr_lit(jls_6cdf79cbe24dc9a3))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_a73ca26510fbf00d))), jm_toString_1__hO__xAny(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_str(jr_lit(jls_6cdf79cbe24dc9a3))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( GameInputMappingCanvas__uset_selectedGameKey(this, l_gameKey) ))
     (( GameInputMappingCanvas__uset_selectedInput(this, GameInputMappingCanvas__uget_NONE(this)) ))
-    (( jm_update_2__hOO(GameInputMappingCanvas__uget_helpPaintable(this), GameInputMappingCanvas__uget_selectedGameKey(this), GameInputMappingCanvas__uget_selectedInput(this)) ))
+    (( jm_update_2__hOO__xGameKey_Input(GameInputMappingCanvas__uget_helpPaintable(this), GameInputMappingCanvas__uget_selectedGameKey(this), GameInputMappingCanvas__uget_selectedInput(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_onChangeRepaint_1__hO(GameInputMappingCanvas__uget_repaintBehavior(this), this) ))
+    (( jm_onChangeRepaint_1__hO__xCanvas(GameInputMappingCanvas__uget_repaintBehavior(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -346,46 +346,46 @@ GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a4f2ceaccb466e7b))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_a4f2ceaccb466e7b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), GameInputMappingCanvas__uget_selectedGameKey(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(GameInputMappingCanvas__uget_stringUtil(this), GameInputMappingCanvas__uget_selectedGameKey(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_585714383829d4ee))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_585714383829d4ee))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), GameInputMappingCanvas__uget_selectedInput(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(GameInputMappingCanvas__uget_stringUtil(this), GameInputMappingCanvas__uget_selectedInput(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_6eead135b90d8d35))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_6eead135b90d8d35))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((GameInputMappingCanvas__uget_selectedInput(this) == GameInputMappingCanvas__uget_NONE(this)))) )); then
-        (( l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), GameInputMappingCanvas__uget_selectedGameKey(this)) ))
+        (( l_list = jm_getMappedInput_1__hO__xInput(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), GameInputMappingCanvas__uget_selectedGameKey(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_isInputAlreadyMappedToSelectedAction = jm_contains_1__hO__xInput(l_list, l_input) ))
+        (( l_isInputAlreadyMappedToSelectedAction = jm_contains_1__hO__xAny(l_list, l_input) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(l_isInputAlreadyMappedToSelectedAction) )); then
-            (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_7958fcb7433c9bd1))), jm_toString_1__hO__xInput(GameInputMappingCanvas__uget_stringUtil(this), l_input))), this, jr_str(jr_lit(jls_6eead135b90d8d35))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_7958fcb7433c9bd1))), jm_toString_1__hO__xAny(GameInputMappingCanvas__uget_stringUtil(this), l_input))), this, jr_str(jr_lit(jls_6eead135b90d8d35))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
             (( GameInputMappingCanvas__uset_selectedInput(this, l_input) ))
-            (( jm_update_2__hOO(GameInputMappingCanvas__uget_helpPaintable(this), GameInputMappingCanvas__uget_selectedGameKey(this), GameInputMappingCanvas__uget_selectedInput(this)) ))
+            (( jm_update_2__hOO__xGameKey_Input(GameInputMappingCanvas__uget_helpPaintable(this), GameInputMappingCanvas__uget_selectedGameKey(this), GameInputMappingCanvas__uget_selectedInput(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_onChangeRepaint_1__hO(GameInputMappingCanvas__uget_repaintBehavior(this), this) ))
+            (( jm_onChangeRepaint_1__hO__xCanvas(GameInputMappingCanvas__uget_repaintBehavior(this), this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -417,7 +417,7 @@ GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input() {
     (( l_gameKey = p_gameKey ))
     (( l_input = p_input ))
     (( l_METHOD_NAME = jr_str(jr_lit(jls_a4087de2f979bb93)) ))
-    (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jgetf_START(GameInputMappingCanvas__uget_commonStrings(this)), this, l_METHOD_NAME) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GameInputMappingCanvas__uget_logUtil(this), jgetf_START(GameInputMappingCanvas__uget_commonStrings(this)), this, l_METHOD_NAME) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -430,27 +430,27 @@ GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_d448472311aee335))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_d448472311aee335))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), GameInputMappingCanvas__uget_selectedGameKey(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(GameInputMappingCanvas__uget_stringUtil(this), GameInputMappingCanvas__uget_selectedGameKey(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_585714383829d4ee))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_585714383829d4ee))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), GameInputMappingCanvas__uget_selectedInput(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(GameInputMappingCanvas__uget_stringUtil(this), GameInputMappingCanvas__uget_selectedInput(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_add_2__hOO__x0_Input(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), GameInputMappingCanvas__uget_selectedGameKey(this), l_input) ))
+        (( jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), GameInputMappingCanvas__uget_selectedGameKey(this), l_input) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -462,7 +462,7 @@ GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jr_str(jr_lit(jls_5b7b31883e6f189e)), this, l_METHOD_NAME) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GameInputMappingCanvas__uget_logUtil(this), jr_str(jr_lit(jls_5b7b31883e6f189e)), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -478,7 +478,7 @@ GameInputMappingCanvas__m_deleteCurrentMapping_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_METHOD_NAME=0 l_list=0 l_stringBuffer=0
     (( l_METHOD_NAME = jr_str(jr_lit(jls_01dbb577208a9b1d)) ))
-    (( l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), GameInputMappingCanvas__uget_selectedGameKey(this)) ))
+    (( l_list = jm_getMappedInput_1__hO__xInput(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), GameInputMappingCanvas__uget_selectedGameKey(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -487,31 +487,31 @@ GameInputMappingCanvas__m_deleteCurrentMapping_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a4f2ceaccb466e7b))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_a4f2ceaccb466e7b))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e965e3d15281986c))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_e965e3d15281986c))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), GameInputMappingCanvas__uget_selectedGameKey(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(GameInputMappingCanvas__uget_stringUtil(this), GameInputMappingCanvas__uget_selectedGameKey(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_585714383829d4ee))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_585714383829d4ee))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this), GameInputMappingCanvas__uget_selectedInput(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(GameInputMappingCanvas__uget_stringUtil(this), GameInputMappingCanvas__uget_selectedInput(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_remove_2__hOO(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), GameInputMappingCanvas__uget_selectedGameKey(this), GameInputMappingCanvas__uget_selectedInput(this)) ))
+        (( jm_remove_2__hOO__xInput_Input(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this)), GameInputMappingCanvas__uget_selectedGameKey(this), GameInputMappingCanvas__uget_selectedInput(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -523,7 +523,7 @@ GameInputMappingCanvas__m_deleteCurrentMapping_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_putF_3__hSOS__xString_0_String(GameInputMappingCanvas__uget_logUtil(this), jr_str(jr_lit(jls_c8fedca64f5fac06)), this, l_METHOD_NAME) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GameInputMappingCanvas__uget_logUtil(this), jr_str(jr_lit(jls_c8fedca64f5fac06)), this, l_METHOD_NAME) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -533,15 +533,15 @@ GameInputMappingCanvas__m_deleteCurrentMapping_0() {
 functions -M GameInputMappingCanvas__m_deleteCurrentMapping_0 1 1
 GameInputMappingCanvas__m_setDefault_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setDefault_1__hO(GameInputMappingCanvas__uget_inputMapping(this), GameInputMappingCanvas__uget_abeClientInformation(this)) ))
+    (( jm_setDefault_1__hO__xAbeClientInformationInterface(GameInputMappingCanvas__uget_inputMapping(this), GameInputMappingCanvas__uget_abeClientInformation(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_2__hOO(GameInputMappingCanvas__uget_helpPaintable(this), GameInputMappingCanvas__uget_NONE(this), GameInputMappingCanvas__uget_NONE(this)) ))
+    (( jm_update_2__hOO__xGameKey_Input(GameInputMappingCanvas__uget_helpPaintable(this), GameInputMappingCanvas__uget_NONE(this), GameInputMappingCanvas__uget_NONE(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_onChangeRepaint_1__hO(GameInputMappingCanvas__uget_repaintBehavior(this), this) ))
+    (( jm_onChangeRepaint_1__hO__xCanvas(GameInputMappingCanvas__uget_repaintBehavior(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -550,15 +550,15 @@ GameInputMappingCanvas__m_setDefault_0() {
 functions -M GameInputMappingCanvas__m_setDefault_0 1 1
 GameInputMappingCanvas__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_update_1__hO(GameInputMappingCanvas__uget_inputMapping(this), GameInputMappingCanvas__uget_abeClientInformation(this)) ))
+    (( jm_update_1__hO__xAbeClientInformationInterface(GameInputMappingCanvas__uget_inputMapping(this), GameInputMappingCanvas__uget_abeClientInformation(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_2__hOO(GameInputMappingCanvas__uget_helpPaintable(this), GameInputMappingCanvas__uget_selectedGameKey(this), GameInputMappingCanvas__uget_selectedInput(this)) ))
+    (( jm_update_2__hOO__xGameKey_Input(GameInputMappingCanvas__uget_helpPaintable(this), GameInputMappingCanvas__uget_selectedGameKey(this), GameInputMappingCanvas__uget_selectedInput(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_onChangeRepaint_1__hO(GameInputMappingCanvas__uget_repaintBehavior(this), this) ))
+    (( jm_onChangeRepaint_1__hO__xCanvas(GameInputMappingCanvas__uget_repaintBehavior(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

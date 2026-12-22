@@ -69,11 +69,11 @@ VisualWaypointLayer__m_createHudPaintable_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_1__hU(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(VisualWaypointLayer__uget_allBinaryGameLayerManagerP(this))) ))
+    (( jm_setBasicColorP_1__hO__xBasicColor(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(VisualWaypointLayer__uget_allBinaryGameLayerManagerP(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setRtsLayer_1__hO(l_rtsLayerHudPaintable, this) ))
+    (( jm_setRtsLayer_1__hO__xRTSLayer(l_rtsLayerHudPaintable, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

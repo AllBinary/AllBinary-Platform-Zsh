@@ -183,7 +183,7 @@ AllBinaryJ2SEImageRotationAnimation__m_setAlpha_1__pI() {
     if (( jt(jb((AllBinaryJ2SEImageRotationAnimation__uget_alphaP(this) != l_alpha))) )); then
         (( l_changed = 1 ))
     fi
-    (( ImageBaseRotationAnimation__m_setAlpha_1__hI(this, l_alpha) ))
+    (( ImageBaseRotationAnimation__m_setAlpha_1__hI__xint(this, l_alpha) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -208,7 +208,7 @@ AllBinaryJ2SEImageRotationAnimation__m_setScale_2__pDD() {
     (( AllBinaryJ2SEImageRotationAnimation__uset_scaleX(this, l_scaleX) ))
     (( AllBinaryJ2SEImageRotationAnimation__uset_scaleY(this, l_scaleY) ))
     if (( jt(jb((jt(jb((jf(AllBinaryJ2SEImageRotationAnimation__uget_scaleX(this)) != jf(AllBinaryJ2SEImageRotationAnimation__uget_lastScaleX(this))))) || jt(jb((jf(AllBinaryJ2SEImageRotationAnimation__uget_scaleY(this)) != jf(AllBinaryJ2SEImageRotationAnimation__uget_lastScaleY(this)))))))) )); then
-        (( jm_update_8__hOAAIDDDD__x0_0_0_int_float_float_float_float(AllBinaryJ2SEImageRotationAnimation__uget_scaleProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_realOriginalImage(this), AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this), AllBinaryJ2SEImageRotationAnimation__uget_scaleX(this), AllBinaryJ2SEImageRotationAnimation__uget_scaleY(this), AllBinaryJ2SEImageRotationAnimation__uget_maxScaleX(this), AllBinaryJ2SEImageRotationAnimation__uget_maxScaleY(this)) ))
+        (( jm_update_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(AllBinaryJ2SEImageRotationAnimation__uget_scaleProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_realOriginalImage(this), AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this), AllBinaryJ2SEImageRotationAnimation__uget_scaleX(this), AllBinaryJ2SEImageRotationAnimation__uget_scaleY(this), AllBinaryJ2SEImageRotationAnimation__uget_maxScaleX(this), AllBinaryJ2SEImageRotationAnimation__uget_maxScaleY(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -229,7 +229,7 @@ AllBinaryJ2SEImageRotationAnimation__m_setMaxScale_2__pDD() {
     (( l_maxScaleY = p_maxScaleY ))
     (( AllBinaryJ2SEImageRotationAnimation__uset_maxScaleX(this, l_maxScaleX) ))
     (( AllBinaryJ2SEImageRotationAnimation__uset_maxScaleY(this, l_maxScaleY) ))
-    (( jm_update_8__hOAAIDDDD__x0_0_0_int_float_float_float_float(AllBinaryJ2SEImageRotationAnimation__uget_scaleProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_realOriginalImage(this), AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this), AllBinaryJ2SEImageRotationAnimation__uget_scaleX(this), AllBinaryJ2SEImageRotationAnimation__uget_scaleY(this), AllBinaryJ2SEImageRotationAnimation__uget_maxScaleX(this), AllBinaryJ2SEImageRotationAnimation__uget_maxScaleY(this)) ))
+    (( jm_update_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(AllBinaryJ2SEImageRotationAnimation__uget_scaleProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_realOriginalImage(this), AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this), AllBinaryJ2SEImageRotationAnimation__uget_scaleX(this), AllBinaryJ2SEImageRotationAnimation__uget_scaleY(this), AllBinaryJ2SEImageRotationAnimation__uget_maxScaleX(this), AllBinaryJ2SEImageRotationAnimation__uget_maxScaleY(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -268,19 +268,19 @@ AllBinaryJ2SEImageRotationAnimation__m_previousRotation_0() {
 functions -M AllBinaryJ2SEImageRotationAnimation__m_previousRotation_0 1 1
 AllBinaryJ2SEImageRotationAnimation__m_updateImage_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_rotateImage_3__hOOI__x0_0_int(AllBinaryJ2SEImageRotationAnimation__uget_imageRotationUtil(this), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), 0), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), ji((jm_getAngle_0(AllBinaryJ2SEImageRotationAnimation__uget_angleInfo(this)) + 90))) ))
+    (( jm_rotateImage_3__hOOI__xImage_Image_int(AllBinaryJ2SEImageRotationAnimation__uget_imageRotationUtil(this), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), 0), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), ji((jm_getAngle_0(AllBinaryJ2SEImageRotationAnimation__uget_angleInfo(this)) + 90))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_updateAlpha_5__hOUOII__x0_0_0_int_int(AllBinaryJ2SEImageRotationAnimation__uget_alphaProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_imageModifierUtil(this), NullImage__sget_NULL_IMAGE(), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), 0, AllBinaryJ2SEImageRotationAnimation__uget_alphaP(this)) ))
+    (( jm_updateAlpha_5__hOOOII__xImageModifierUtil_Image_Image_int_int(AllBinaryJ2SEImageRotationAnimation__uget_alphaProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_imageModifierUtil(this), NullImage__sget_NULL_IMAGE(), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), 0, AllBinaryJ2SEImageRotationAnimation__uget_alphaP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_updateColor_5__hOUOIU__x0_0_0_int_0(AllBinaryJ2SEImageRotationAnimation__uget_setColorProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_imageModifierUtil(this), NullImage__sget_NULL_IMAGE(), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), 0, AllBinaryJ2SEImageRotationAnimation__uget_basicColor(this)) ))
+    (( jm_updateColor_5__hOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(AllBinaryJ2SEImageRotationAnimation__uget_setColorProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_imageModifierUtil(this), NullImage__sget_NULL_IMAGE(), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), 0, AllBinaryJ2SEImageRotationAnimation__uget_basicColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_updateColor_5__hOUOIU__x0_0_0_int_0(AllBinaryJ2SEImageRotationAnimation__uget_changeColorProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_imageModifierUtil(this), NullImage__sget_NULL_IMAGE(), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), 0, AllBinaryJ2SEImageRotationAnimation__uget_changeBasicColorP(this)) ))
+    (( jm_updateColor_5__hOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(AllBinaryJ2SEImageRotationAnimation__uget_changeColorProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_imageModifierUtil(this), NullImage__sget_NULL_IMAGE(), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), 0, AllBinaryJ2SEImageRotationAnimation__uget_changeBasicColorP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -295,7 +295,7 @@ AllBinaryJ2SEImageRotationAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( ImageBaseRotationAnimation__m_setFrame_1__hI(this, l_index) ))
+    (( ImageBaseRotationAnimation__m_setFrame_1__hI__xint(this, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -326,7 +326,7 @@ AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_drawImage_4__hOIII__x0_int_int_int(l_graphics, AllBinaryJ2SEImageRotationAnimation__uget_imageToShow(this), l_x, l_y, AllBinaryJ2SEImageRotationAnimation__uget_anchor(this)) ))
+    (( jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, AllBinaryJ2SEImageRotationAnimation__uget_imageToShow(this), l_x, l_y, AllBinaryJ2SEImageRotationAnimation__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -335,7 +335,7 @@ AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
 functions -M AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 AllBinaryJ2SEImageRotationAnimation__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N77936=0 l_size=0 jfirst_N78105=0
+    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N78561=0 l_size=0 jfirst_N78765=0
     (( ImageBaseRotationAnimation__m_close_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -349,16 +349,16 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N77936 = 1 ))
+    (( jfirst_N78561 = 1 ))
     while true; do
-        if (( (!jfirst_N77936) )); then
+        if (( (!jfirst_N78561) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N77936 = 0 ))
+        (( jfirst_N78561 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
-        (( jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), l_index)) ))
+        (( jm_disposeImage_1__hO__xImage(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -371,16 +371,16 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N78105 = 1 ))
+    (( jfirst_N78765 = 1 ))
     while true; do
-        if (( (!jfirst_N78105) )); then
+        if (( (!jfirst_N78765) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78105 = 0 ))
+        (( jfirst_N78765 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), l_index)) ))
+        (( jm_disposeImage_1__hO__xImage(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -388,11 +388,11 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_disposeImage_1__hO(l_disposalUtil, AllBinaryJ2SEImageRotationAnimation__uget_realOriginalImage(this)) ))
+    (( jm_disposeImage_1__hO__xImage(l_disposalUtil, AllBinaryJ2SEImageRotationAnimation__uget_realOriginalImage(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_disposeImage_1__hO(l_disposalUtil, AllBinaryJ2SEImageRotationAnimation__uget_imageToShow(this)) ))
+    (( jm_disposeImage_1__hO__xImage(l_disposalUtil, AllBinaryJ2SEImageRotationAnimation__uget_imageToShow(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -401,7 +401,7 @@ AllBinaryJ2SEImageRotationAnimation__m_close_0() {
 functions -M AllBinaryJ2SEImageRotationAnimation__m_close_0 1 1
 AllBinaryJ2SEImageRotationAnimation__m_finalize_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N78454=0 l_size=0 jfirst_N78623=0
+    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N79175=0 l_size=0 jfirst_N79379=0
     (( ImageBaseRotationAnimation__m_finalize_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -415,16 +415,16 @@ AllBinaryJ2SEImageRotationAnimation__m_finalize_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N78454 = 1 ))
+    (( jfirst_N79175 = 1 ))
     while true; do
-        if (( (!jfirst_N78454) )); then
+        if (( (!jfirst_N79175) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78454 = 0 ))
+        (( jfirst_N79175 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
-        (( jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), l_index)) ))
+        (( jm_disposeImage_1__hO__xImage(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -437,16 +437,16 @@ AllBinaryJ2SEImageRotationAnimation__m_finalize_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N78623 = 1 ))
+    (( jfirst_N79379 = 1 ))
     while true; do
-        if (( (!jfirst_N78623) )); then
+        if (( (!jfirst_N79379) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78623 = 0 ))
+        (( jfirst_N79379 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), l_index)) ))
+        (( jm_disposeImage_1__hO__xImage(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -454,11 +454,11 @@ AllBinaryJ2SEImageRotationAnimation__m_finalize_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_disposeImage_1__hO(l_disposalUtil, AllBinaryJ2SEImageRotationAnimation__uget_realOriginalImage(this)) ))
+    (( jm_disposeImage_1__hO__xImage(l_disposalUtil, AllBinaryJ2SEImageRotationAnimation__uget_realOriginalImage(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_disposeImage_1__hO(l_disposalUtil, AllBinaryJ2SEImageRotationAnimation__uget_imageToShow(this)) ))
+    (( jm_disposeImage_1__hO__xImage(l_disposalUtil, AllBinaryJ2SEImageRotationAnimation__uget_imageToShow(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

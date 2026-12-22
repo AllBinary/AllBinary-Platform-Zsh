@@ -97,7 +97,7 @@ SensorGameUpdateProcessor__m_isAnySensor_0() {
 functions -M SensorGameUpdateProcessor__m_isAnySensor_0 1 1
 SensorGameUpdateProcessor__m_setNoSensors_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setInputSensor_1__hU(this, NoAllBinarySensor__s_getInstance_0()) ))
+    (( jm_setInputSensor_1__hO__xAllBinarySensor(this, NoAllBinarySensor__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

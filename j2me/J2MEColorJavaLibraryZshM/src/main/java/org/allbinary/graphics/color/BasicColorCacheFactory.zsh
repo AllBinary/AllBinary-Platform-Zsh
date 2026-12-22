@@ -91,12 +91,12 @@ BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_integer=${2/#$jMIN/$jMINX}
     local -i l_integer=0 l_basicColor=0
     (( l_integer = p_integer ))
-    (( l_basicColor = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this), l_integer) ))
+    (( l_basicColor = jm_get_1__hO__xAny(BasicColorCacheFactory__uget_hashtable(this), l_integer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_basicColor == 0))) )); then
-        (( l_basicColor = jm_createInstance_1__hI(BasicColorFactory__s_getInstance_0(), jm_intValue_0(l_integer)) ))
+        (( l_basicColor = jm_createInstance_1__hI__xint(BasicColorFactory__s_getInstance_0(), jm_intValue_0(l_integer)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

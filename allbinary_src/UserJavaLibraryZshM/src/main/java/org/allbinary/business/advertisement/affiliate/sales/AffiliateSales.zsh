@@ -53,7 +53,7 @@ AffiliateSales__new_0() {
 functions -M AffiliateSales__new_0 0 0
 AffiliateSales__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M AffiliateSales__m_isValid_0 1 1

@@ -78,24 +78,24 @@ LogTableEntityFactory__new_0() {
 functions -M LogTableEntityFactory__new_0 0 0
 LogTableEntityFactory__m_getLogTableEntityInstance_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N71104=0 l_e=0 l_commonStrings=0
+    local -i jret_N71111=0 l_e=0 l_commonStrings=0
     while true; do
-        (( jret_N71104 = LogTableEntity__new_0() ))
+        (( jret_N71111 = LogTableEntity__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71104 )); return
+        (( jret_N71111 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU__xString_0_String_0(LogTableEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(LogTableEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

@@ -59,13 +59,13 @@ SimultaneousCompoundIndexedAnimation__new_2() {
 functions -M SimultaneousCompoundIndexedAnimation__new_2 2 2
 SimultaneousCompoundIndexedAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_frameIndex=${2/#$jMIN/$jMINX}
-    local -i l_frameIndex=0 l_indexedAnimation=0 l_index=0 jfirst_N68138=0
+    local -i l_frameIndex=0 l_indexedAnimation=0 l_index=0 jfirst_N68151=0
     (( l_frameIndex = p_frameIndex ))
     (( l_indexedAnimation = 0 ))
     (( l_index = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this)) ))
-    (( jfirst_N68138 = 1 ))
+    (( jfirst_N68151 = 1 ))
     while true; do
-        (( jfirst_N68138 = 0 ))
+        (( jfirst_N68151 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -73,7 +73,7 @@ SimultaneousCompoundIndexedAnimation__m_setFrame_1__pI() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setFrame_1__hI(l_indexedAnimation, l_frameIndex) ))
+        (( jm_setFrame_1__hI__xint(l_indexedAnimation, l_frameIndex) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -108,12 +108,12 @@ SimultaneousCompoundIndexedAnimation__m_getSize_0() {
 functions -M SimultaneousCompoundIndexedAnimation__m_getSize_0 1 1
 SimultaneousCompoundIndexedAnimation__m_previousFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_indexedAnimation=0 l_index=0 jfirst_N68625=0
+    local -i l_indexedAnimation=0 l_index=0 jfirst_N68709=0
     (( l_indexedAnimation = 0 ))
     (( l_index = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this)) ))
-    (( jfirst_N68625 = 1 ))
+    (( jfirst_N68709 = 1 ))
     while true; do
-        (( jfirst_N68625 = 0 ))
+        (( jfirst_N68709 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -147,11 +147,11 @@ SimultaneousCompoundIndexedAnimation__m_getSequence_0() {
 functions -M SimultaneousCompoundIndexedAnimation__m_getSequence_0 1 1
 SimultaneousCompoundIndexedAnimation__m_nextFrame_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N68929=0
+    local -i l_index=0 jfirst_N69049=0
     (( l_index = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this)) ))
-    (( jfirst_N68929 = 1 ))
+    (( jfirst_N69049 = 1 ))
     while true; do
-        (( jfirst_N68929 = 0 ))
+        (( jfirst_N69049 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -168,7 +168,7 @@ SimultaneousCompoundIndexedAnimation__m_nextFrame_0() {
 functions -M SimultaneousCompoundIndexedAnimation__m_nextFrame_0 1 1
 SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_size=0 l_index=0 jfirst_N69127=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_size=0 l_index=0 jfirst_N69281=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -177,12 +177,12 @@ SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69127 = 1 ))
+    (( jfirst_N69281 = 1 ))
     while true; do
-        if (( (!jfirst_N69127) )); then
+        if (( (!jfirst_N69281) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69127 = 0 ))
+        (( jfirst_N69281 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -199,7 +199,7 @@ SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
 functions -M SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_x=${3/#$jMIN/$jMINX} p_y=${4/#$jMIN/$jMINX} p_z=${5/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_x=0 l_y=0 l_z=0 l_size=0 l_index=0 jfirst_N69408=0
+    local -i l_graphics=0 l_x=0 l_y=0 l_z=0 l_size=0 l_index=0 jfirst_N69601=0
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
@@ -209,12 +209,12 @@ SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_i
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69408 = 1 ))
+    (( jfirst_N69601 = 1 ))
     while true; do
-        if (( (!jfirst_N69408) )); then
+        if (( (!jfirst_N69601) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69408 = 0 ))
+        (( jfirst_N69601 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

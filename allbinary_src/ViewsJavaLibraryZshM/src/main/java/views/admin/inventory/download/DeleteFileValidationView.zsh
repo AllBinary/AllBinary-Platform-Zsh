@@ -87,8 +87,8 @@ DeleteFileValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_inventoryEntity=0 l_downloadItemsEntity=0 l_vector=0 l_e=0
     while true; do
-        if (( (jt(jb((jt(jb((DeleteFileValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this))))))) && (jexc == 0)) )); then
-            (( 0 )); return
+        if (( (jt(jb((jt(jb((DeleteFileValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS__xString(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this))))))) && (jexc == 0)) )); then
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
@@ -96,33 +96,33 @@ DeleteFileValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( DeleteFileValidationView__uset_itemInterface(this, jm_getItem_1__hS(l_inventoryEntity, DeleteFileValidationView__uget_id(this))) ))
+        (( DeleteFileValidationView__uset_itemInterface(this, jm_getItem_1__hS__xString(l_inventoryEntity, DeleteFileValidationView__uget_id(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((DeleteFileValidationView__uget_itemInterface(this) == 0))) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         fi
         (( l_downloadItemsEntity = jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_vector = jm_getForItem_2__hSS(l_downloadItemsEntity, DeleteFileValidationView__uget_id(this), DeleteFileValidationView__uget_downloadItemId(this)) ))
+        (( l_vector = jm_getForItem_2__hSS__xString_String(l_downloadItemsEntity, DeleteFileValidationView__uget_id(this), DeleteFileValidationView__uget_downloadItemId(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jm_size_0(l_vector) != 1))) && (jexc == 0)) )); then
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
-        (( 1 )); return
+        (( Boolean__sget_TRUE() )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -146,22 +146,22 @@ DeleteFileValidationView__m_toValidationInfoNode_1__pO__xDocument() {
 functions -M DeleteFileValidationView__m_toValidationInfoNode_1__pO__xDocument 2 2
 DeleteFileValidationView__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_downloadItemsEntity=0 l_vector=0 jret_N76559=0 l_e=0
+    local -i l_stringBuffer=0 l_downloadItemsEntity=0 l_vector=0 jret_N76815=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jt(jb((DeleteFileValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this))))))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5a4fe8e98c6cc97f))) ))
+        if (( (jt(jb((jt(jb((DeleteFileValidationView__uget_id(this) == 0))) || jt(jnot(jm_isNumber_1__hS__xString(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this))))))) && (jexc == 0)) )); then
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5a4fe8e98c6cc97f))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this)) == 0))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_cec479ff5852a886))) ))
+        if (( (jt(jb((jm_getItem_1__hS__xString(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this)) == 0))) && (jexc == 0)) )); then
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_cec479ff5852a886))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -172,12 +172,12 @@ DeleteFileValidationView__m_validationInfo_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_vector = jm_getForItem_2__hSS(l_downloadItemsEntity, DeleteFileValidationView__uget_id(this), DeleteFileValidationView__uget_downloadItemId(this)) ))
+        (( l_vector = jm_getForItem_2__hSS__xString_String(l_downloadItemsEntity, DeleteFileValidationView__uget_id(this), DeleteFileValidationView__uget_downloadItemId(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jm_size_0(l_vector) == 0))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4045ce7eaf5093a6))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_4045ce7eaf5093a6))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -185,18 +185,18 @@ DeleteFileValidationView__m_validationInfo_0() {
             break
         fi
         if (( (jt(jb((jm_size_0(l_vector) > 1))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c6b01803bcc94fae))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c6b01803bcc94fae))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jret_N76559 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N76815 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N76559 )); return
+        (( jret_N76815 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

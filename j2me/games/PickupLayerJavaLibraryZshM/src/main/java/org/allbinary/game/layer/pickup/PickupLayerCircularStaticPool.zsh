@@ -82,11 +82,11 @@ PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfac
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_initXYZ_3__hIII(l_pickupLayer, l_x, l_y, l_z) ))
+    (( jm_initXYZ_3__hIII__xint_int_int(l_pickupLayer, l_x, l_y, l_z) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_init_2__hOU__xPickedUpLayerInterfaceFactoryInterface_0(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface)) ))
+    (( jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

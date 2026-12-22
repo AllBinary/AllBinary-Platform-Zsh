@@ -72,7 +72,7 @@ BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsLis
     local -i l_gameInfo=0 l_highScoresResultsListener=0
     (( l_gameInfo = p_gameInfo ))
     (( l_highScoresResultsListener = p_highScoresResultsListener ))
-    (( jm_putF_3__hSOS__xString_0_String(BasicHighScoresFactory__uget_logUtil(this), jr_str(jr_lit(jls_0ecc72e6000a2d22)), this, BasicHighScoresFactory__uget_FETCH(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(BasicHighScoresFactory__uget_logUtil(this), jr_str(jr_lit(jls_0ecc72e6000a2d22)), this, BasicHighScoresFactory__uget_FETCH(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -90,11 +90,11 @@ BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresRe
     (( l_highScoresResultsListener = p_highScoresResultsListener ))
     (( l_preload = p_preload ))
     while true; do
-        (( jr_aset(BasicHighScoresFactory__uget_highScoresArray(this), 0, RecordStoreHighScores__s_getInstance_6__hOOSSSO__x0_GameInfo_String_String_String_ScoreComparator(BasicHighScoresFactory__uget_abeClientInformation(this), l_gameInfo, BasicHighScoresFactory__uget_TOP(this), BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES(this), BasicHighScoresFactory__uget_SCORES(this), ScoreComparator__new_1(1))) ))
+        (( jr_aset(BasicHighScoresFactory__uget_highScoresArray(this), 0, RecordStoreHighScores__s_getInstance_6__hOOSSSO__xAbeClientInformationInterface_GameInfo_String_String_String_RecordComparator(BasicHighScoresFactory__uget_abeClientInformation(this), l_gameInfo, BasicHighScoresFactory__uget_TOP(this), BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES(this), BasicHighScoresFactory__uget_SCORES(this), ScoreComparator__new_1(1))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setHighScoresArray_1__hA(l_highScoresResultsListener, BasicHighScoresFactory__uget_highScoresArray(this)) ))
+        (( jm_setHighScoresArray_1__hA__xHighScoresA(l_highScoresResultsListener, BasicHighScoresFactory__uget_highScoresArray(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -103,7 +103,7 @@ BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresRe
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(BasicHighScoresFactory__uget_logUtil(this), jgetf_EXCEPTION(BasicHighScoresFactory__uget_commonStrings(this)), this, BasicHighScoresFactory__uget_FETCH(this), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(BasicHighScoresFactory__uget_logUtil(this), jgetf_EXCEPTION(BasicHighScoresFactory__uget_commonStrings(this)), this, BasicHighScoresFactory__uget_FETCH(this), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

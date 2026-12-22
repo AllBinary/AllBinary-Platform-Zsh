@@ -83,7 +83,7 @@ FileItemUtil__m_getString_1__pO__xFileItemStream() {
 functions -M FileItemUtil__m_getString_1__pO__xFileItemStream 2 2
 FileItemUtil__m_getBytes_1__pO__xFileItemStream() {
     local -i this=${1/#$jMIN/$jMINX} p_fileItem=${2/#$jMIN/$jMINX}
-    local -i l_fileItem=0 l_streamUtil=0 l_inputStream=0 l_outputStream=0 l_stringBuffer=0 jretv=0 jretf=0 jsave_N70239=0
+    local -i l_fileItem=0 l_streamUtil=0 l_inputStream=0 l_outputStream=0 l_stringBuffer=0 jretv=0 jretf=0 jsave_N70278=0
     (( l_fileItem = p_fileItem ))
     (( l_streamUtil = StreamUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -101,7 +101,7 @@ FileItemUtil__m_getBytes_1__pO__xFileItemStream() {
             break
         fi
         if (( (jt(jm_isFormField_0(l_fileItem)) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(FileItemUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_370cf8a8d7843638)), jr_strOf(jm_getFieldName_0(l_fileItem))), this, jr_str(jr_lit(jls_ebd2f01f4a55a3c0))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(FileItemUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_370cf8a8d7843638)), jr_strOf(jm_getFieldName_0(l_fileItem))), this, jr_str(jr_lit(jls_ebd2f01f4a55a3c0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -112,28 +112,28 @@ FileItemUtil__m_getBytes_1__pO__xFileItemStream() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_79cdb9211fbf011b))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_79cdb9211fbf011b))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hU(l_stringBuffer, jm_getFieldName_0(l_fileItem)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getFieldName_0(l_fileItem)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_88b69ea2537b6254))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_88b69ea2537b6254))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_fileItem)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(l_fileItem)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(FileItemUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_ebd2f01f4a55a3c0))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(FileItemUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_ebd2f01f4a55a3c0))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( l_outputStream = jr_keep(jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384)), l_outputStream) ))
+        (( l_outputStream = jr_keep(jm_get_3__hOOA__xInputStream_OutputStream_byteA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384)), l_outputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -145,18 +145,18 @@ FileItemUtil__m_getBytes_1__pO__xFileItemStream() {
         break
         break
     done
-    (( jsave_N70239 = jexc ))
+    (( jsave_N70278 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO__xByteArrayOutputStream(l_streamUtil, l_outputStream) ))
+    (( jm_close_1__hO__xCloseable(l_streamUtil, l_outputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_close_1__hO__xInputStream(l_streamUtil, l_inputStream) ))
+    (( jm_close_1__hO__xCloseable(l_streamUtil, l_inputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N70239 ))
+        (( jexc = jsave_N70278 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -172,7 +172,7 @@ FileItemUtil__m_write_2__pOO__xFileItem_AbFile() {
     local -i l_fileItem=0 l_file=0
     (( l_fileItem = p_fileItem ))
     (( l_file = p_file ))
-    (( jm_write_1__hU(l_fileItem, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)) ))
+    (( jm_write_1__hO__xFile(l_fileItem, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

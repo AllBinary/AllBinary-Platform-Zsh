@@ -125,11 +125,11 @@ AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int
             fi
         else
             if (( (jt(jm_isCustomScaling_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this), l_image)) && (jexc == 0)) )); then
-                (( l_width2 = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd2f(jd((jf(jd2f(jl2d((l_scaleWidth)))) - jf(jd(0.5)))))) ))
+                (( l_width2 = jm_round_1__hD__xfloat(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd2f(jd((jf(jd2f(jl2d((l_scaleWidth)))) - jf(jd(0.5)))))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( l_height2 = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd2f(jd((jf(jd2f(jl2d((l_scaleHeight)))) - jf(jd(0.5)))))) ))
+                (( l_height2 = jm_round_1__hD__xfloat(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jd2f(jd((jf(jd2f(jl2d((l_scaleHeight)))) - jf(jd(0.5)))))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -146,15 +146,15 @@ AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int
                     (( 0 )); return
                 fi
                 if (( jt(jb((l_scaleWidth < l_width))) )); then
-                    (( l_scaleX = jd2f(jd((jf(l_scaleX) * jf(jd(2.35))))) ))
+                    (( l_scaleX = jd2f(jd((jf(l_scaleX) * jf(jd(2.3499999046325684))))) ))
                 fi
                 if (( jt(jb((l_scaleHeight < l_height))) )); then
-                    (( l_scaleY = jd2f(jd((jf(l_scaleY) * jf(jd(2.35))))) ))
+                    (( l_scaleY = jd2f(jd((jf(l_scaleY) * jf(jd(2.3499999046325684))))) ))
                 fi
             elif (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( l_scaledImage = jm_createImage2_7__hOODDDDZ__x0_Image_float_float_float_float_boolean(AnimationFactorySpriteScaleUtil__uget_imageScaleUtil(this), AnimationFactorySpriteScaleUtil__uget_imageCache(this), l_image, l_scaleX, jd(1.0), l_scaleY, jd(1.0), 1) ))
+            (( l_scaledImage = jm_createImage2_7__hOODDDDZ__xImageCache_Image_float_float_float_float_boolean(AnimationFactorySpriteScaleUtil__uget_imageScaleUtil(this), AnimationFactorySpriteScaleUtil__uget_imageCache(this), l_image, l_scaleX, jd(1.0), l_scaleY, jd(1.0), 1) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

@@ -87,7 +87,7 @@ ScreenListenerHandler__m_fireWithState_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_isFullScreen=${2/#$jMIN/$jMINX}
     local -i l_isFullScreen=0
     (( l_isFullScreen = p_isFullScreen ))
-    (( jm_onFullScreen_1__hZ(ScreenListenerHandler__uget_screenListenerInterface(this), l_isFullScreen) ))
+    (( jm_onFullScreen_1__hZ__xboolean(ScreenListenerHandler__uget_screenListenerInterface(this), l_isFullScreen) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

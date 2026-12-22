@@ -138,7 +138,7 @@ StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics() {
 functions -M StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 StartIntermissionPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_existingFont=0 l_displayInfo=0 l_beginWidth=0 l_index=0 jfirst_N83800=0
+    local -i l_graphics=0 l_existingFont=0 l_displayInfo=0 l_beginWidth=0 l_index=0 jfirst_N83965=0
     (( l_graphics = p_graphics ))
     (( jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics) ))
     if (( (jexc != 0) )); then
@@ -148,7 +148,7 @@ StartIntermissionPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFont_2__hOO__x0_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this), StartIntermissionPaintable__uget_font(this), l_graphics) ))
+    (( jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this), StartIntermissionPaintable__uget_font(this), l_graphics) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -156,23 +156,23 @@ StartIntermissionPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP3_3__hOOI__xGraphics_0_int(StartIntermissionPaintable__uget_basicSetColorUtil(this), l_graphics, StartIntermissionPaintable__uget_basicColor(this), StartIntermissionPaintable__uget_color(this)) ))
+    (( jm_setBasicColorP3_3__hOOI__xGraphics_BasicColor_int(StartIntermissionPaintable__uget_basicSetColorUtil(this), l_graphics, StartIntermissionPaintable__uget_basicColor(this), StartIntermissionPaintable__uget_color(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_beginWidth = 0 ))
     (( l_index = ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1)) ))
-    (( jfirst_N83800 = 1 ))
+    (( jfirst_N83965 = 1 ))
     while true; do
-        if (( (!jfirst_N83800) )); then
+        if (( (!jfirst_N83965) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N83800 = 0 ))
+        (( jfirst_N83965 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
         if (( jt(StartIntermissionPaintable__uget_hasChanged(this)) )); then
-            (( jr_aset(StartIntermissionPaintable__uget_lastWidth(this), l_index, (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index)), 1))) ))
+            (( jr_aset(StartIntermissionPaintable__uget_lastWidth(this), l_index, (jishr(jm_stringWidth_1__hS__xString(jm_getFont_0(l_graphics), jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index)), 1))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -181,7 +181,7 @@ StartIntermissionPaintable__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_drawString_4__hSIII(l_graphics, jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index), ji((jm_getLastHalfWidth_0(l_displayInfo) - l_beginWidth)), ji((jm_getLastHalfHeight_0(l_displayInfo) - jr_aget(StartIntermissionPaintable__uget_lineYOffsetArray(this), l_index))), StartIntermissionPaintable__uget_anchor(this)) ))
+        (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index), ji((jm_getLastHalfWidth_0(l_displayInfo) - l_beginWidth)), ji((jm_getLastHalfHeight_0(l_displayInfo) - jr_aget(StartIntermissionPaintable__uget_lineYOffsetArray(this), l_index))), StartIntermissionPaintable__uget_anchor(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -199,22 +199,22 @@ StartIntermissionPaintable__m_paint_1__pO__xGraphics() {
 functions -M StartIntermissionPaintable__m_paint_1__pO__xGraphics 2 2
 StartIntermissionPaintable__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_level=0 l_index=0 jfirst_N84546=0
+    local -i l_level=0 l_index=0 jfirst_N84883=0
     (( l_level = jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jr_aset(StartIntermissionPaintable__uget_stringArray(this), 0, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), StartIntermissionPaintable__uget_BEGIN_LEVEL(this)), l_level))) ))
+    (( jr_aset(StartIntermissionPaintable__uget_stringArray(this), 0, jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), StartIntermissionPaintable__uget_BEGIN_LEVEL(this)), l_level))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1)) ))
-    (( jfirst_N84546 = 1 ))
+    (( jfirst_N84883 = 1 ))
     while true; do
-        if (( (!jfirst_N84546) )); then
+        if (( (!jfirst_N84883) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N84546 = 0 ))
+        (( jfirst_N84883 = 0 ))
         if (( ((!jt(jb((l_index >= 1)))) || (jexc != 0)) )); then
             break
         fi

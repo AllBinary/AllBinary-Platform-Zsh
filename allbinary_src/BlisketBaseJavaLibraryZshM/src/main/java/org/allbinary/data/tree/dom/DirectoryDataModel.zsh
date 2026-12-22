@@ -95,7 +95,7 @@ DirectoryDataModel__m_getTransformDocumentInterface_0() {
 functions -M DirectoryDataModel__m_getTransformDocumentInterface_0 1 1
 DirectoryDataModel__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_dirNode=0 l_size=0 l_nextFile=0 l_fileNode=0 l_index=0 jfirst_N70985=0
+    local -i l_document=0 l_dirNode=0 l_size=0 l_nextFile=0 l_fileNode=0 l_index=0 jfirst_N71048=0
     (( l_document = p_document ))
     (( l_dirNode = jm_createElement_1__hS(l_document, jr_str(jr_lit(jls_e0a8bf5a3e5721e5))) ))
     if (( (jexc != 0) )); then
@@ -108,16 +108,16 @@ DirectoryDataModel__m_toXmlNode_1__pO__xDocument() {
     (( l_nextFile = 0 ))
     (( l_fileNode = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N70985 = 1 ))
+    (( jfirst_N71048 = 1 ))
     while true; do
-        if (( (!jfirst_N70985) )); then
+        if (( (!jfirst_N71048) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70985 = 0 ))
+        (( jfirst_N71048 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_nextFile = jm_get_1__hI(DirectoryDataModel__uget_fileBasicArrayList(this), l_index) ))
+        (( l_nextFile = jm_get_1__hI__xint(DirectoryDataModel__uget_fileBasicArrayList(this), l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -146,7 +146,7 @@ functions -M DirectoryDataModel__m_toXmlDoc_0 1 1
 DirectoryDataModel__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_node=0
-    (( l_node = jm_toXmlNode_1__hU(this, jm_getDoc_0(jm_getTransformDocumentInterface_0(this))) ))
+    (( l_node = jm_toXmlNode_1__hO__xDocument(this, jm_getDoc_0(jm_getTransformDocumentInterface_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -154,7 +154,7 @@ DirectoryDataModel__m_view_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(jm_getTransformDocumentInterface_0(this))) )); return
+    (( XmlDocumentHelper__s_toString_1__hO__xDocument(jm_getDoc_0(jm_getTransformDocumentInterface_0(this))) )); return
     (( 0 )); return
 }
 functions -M DirectoryDataModel__m_view_0 1 1

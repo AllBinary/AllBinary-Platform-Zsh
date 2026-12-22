@@ -81,7 +81,7 @@ FormUtil__m_createFormRectangle_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_rectangle = Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 30, 10), ji((jm_getLastWidth_0(l_displayInfo) - 30)), ji((jm_getLastHeight_0(l_displayInfo) - 35))) ))
+    (( l_rectangle = Rectangle__new_3(jm_createXY_2__hII__xint_int(l_pointFactory, 30, 10), ji((jm_getLastWidth_0(l_displayInfo) - 30)), ji((jm_getLastHeight_0(l_displayInfo) - 35))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -23,7 +23,7 @@ NullRotationAnimation__s_createTotalAngle_3__pOIO() {
     (( l_angleInfo = p_angleInfo ))
     (( l_totalAngle = p_totalAngle ))
     (( l_animationBehavior = p_animationBehavior ))
-    (( NullRotationAnimation__new_3(l_angleInfo, CircularIndexUtil__s_createInstance_1__hI(jidiv(l_totalAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior) )); return
+    (( NullRotationAnimation__new_3(l_angleInfo, CircularIndexUtil__s_createInstance_1__hI__xint(jidiv(l_totalAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior) )); return
     (( 0 )); return
 }
 functions -M NullRotationAnimation__s_createTotalAngle_3__pOIO 3 3
@@ -32,7 +32,7 @@ NullRotationAnimation__s_createQuarter_1__pO() {
     local -i l_animationBehavior=0
     (( NullRotationAnimation__clinit() ))
     (( l_animationBehavior = p_animationBehavior ))
-    (( NullRotationAnimation__new_3(AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), l_animationBehavior) )); return
+    (( NullRotationAnimation__new_3(AngleInfo__s_getInstance_1__hI__xshort(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI__xint(4), l_animationBehavior) )); return
     (( 0 )); return
 }
 functions -M NullRotationAnimation__s_createQuarter_1__pO 1 1

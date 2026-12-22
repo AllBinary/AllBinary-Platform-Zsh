@@ -83,7 +83,7 @@ AbCrypt__m_init_1__pS() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e) ))
+            (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -91,7 +91,7 @@ AbCrypt__m_init_1__pS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_key = jm_getByteArray_1__hS(AbCrypt__uget_tsUtil(this), l_keyAsString) ))
+        (( l_key = jm_getByteArray_1__hS__xString(AbCrypt__uget_tsUtil(this), l_keyAsString) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -120,7 +120,7 @@ AbCrypt__m_init_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit(jls_37c08f585c17f5d1)), this, jgetf_INIT(l_commonStrings), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jr_str(jr_lit(jls_37c08f585c17f5d1)), this, jgetf_INIT(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -133,20 +133,20 @@ AbCrypt__m_init_1__pS() {
 functions -M AbCrypt__m_init_1__pS 2 2
 AbCrypt__m_encrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
-    local -i l_array=0 jret_N68212=0 l_e=0
+    local -i l_array=0 jret_N68324=0 l_e=0
     (( l_array = p_array ))
     while true; do
-        (( jret_N68212 = jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array) ))
+        (( jret_N68324 = jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N68212 )); return
+        (( jret_N68324 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit(jls_dd73901c2fa68014)), this, jr_str(jr_lit(jls_a20a03fd57c26623)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jr_str(jr_lit(jls_dd73901c2fa68014)), this, jr_str(jr_lit(jls_a20a03fd57c26623)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -160,20 +160,20 @@ AbCrypt__m_encrypt_1__pA__xbyteA() {
 functions -M AbCrypt__m_encrypt_1__pA__xbyteA 2 2
 AbCrypt__m_decrypt_1__pA__xbyteA() {
     local -i this=${1/#$jMIN/$jMINX} p_array=${2/#$jMIN/$jMINX}
-    local -i l_array=0 jret_N68436=0 l_e=0
+    local -i l_array=0 jret_N68572=0 l_e=0
     (( l_array = p_array ))
     while true; do
-        (( jret_N68436 = jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array) ))
+        (( jret_N68572 = jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N68436 )); return
+        (( jret_N68572 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jr_str(jr_lit(jls_22f660162dab4e66)), this, jr_str(jr_lit(jls_e7f5efc7fcc17f95)), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jr_str(jr_lit(jls_22f660162dab4e66)), this, jr_str(jr_lit(jls_e7f5efc7fcc17f95)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

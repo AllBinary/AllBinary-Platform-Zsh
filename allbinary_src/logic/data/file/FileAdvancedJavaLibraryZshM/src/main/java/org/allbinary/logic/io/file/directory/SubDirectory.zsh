@@ -113,7 +113,7 @@ SubDirectory__m_search_2__pIO__xint_AbFile() {
 functions -M SubDirectory__m_search_2__pIO__xint_AbFile 3 3
 SubDirectory__s_toString_1__pO() {
     local -i p_files=${1/#$jMIN/$jMINX}
-    local -i l_files=0 l_stringBuffer=0 l_NEW_LINE=0 l_size=0 l_index=0 jfirst_N68567=0 l_file=0
+    local -i l_files=0 l_stringBuffer=0 l_NEW_LINE=0 l_size=0 l_index=0 jfirst_N68641=0 l_file=0
     (( SubDirectory__clinit() ))
     (( l_files = p_files ))
     (( l_stringBuffer = StringMaker__new_0() ))
@@ -129,24 +129,24 @@ SubDirectory__s_toString_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68567 = 1 ))
+    (( jfirst_N68641 = 1 ))
     while true; do
-        if (( (!jfirst_N68567) )); then
+        if (( (!jfirst_N68641) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68567 = 0 ))
+        (( jfirst_N68641 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_file = jm_get_1__hI(l_files, l_index) ))
+        (( l_file = jm_get_1__hI__xint(l_files, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getPath_0(l_file)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_NEW_LINE) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_NEW_LINE) ))
         if (( (jexc != 0) )); then
             break
         fi

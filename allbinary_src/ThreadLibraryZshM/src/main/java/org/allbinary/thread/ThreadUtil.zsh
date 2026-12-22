@@ -98,7 +98,7 @@ ThreadUtil__m_join_1__pO__xThread() {
     local -i l_thread=0
     (( l_thread = p_thread ))
     if (( (jt(jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread)) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(ThreadUtil__uget_logUtil(this), jr_str(jr_lit(jls_2c3e22031e8f6cc5)), this, ThreadUtil__uget_JOIN(this)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ThreadUtil__uget_logUtil(this), jr_str(jr_lit(jls_2c3e22031e8f6cc5)), this, ThreadUtil__uget_JOIN(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

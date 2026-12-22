@@ -63,7 +63,7 @@ BasicDirectionAIHelper__m_turnAI_1__pI() {
     local -i l_frame=0 l_keyDirection=0 l_directionAngle=0 l_angle=0 l_degrees=0
     (( l_frame = p_frame ))
     (( l_keyDirection = ((-1)) ))
-    (( l_directionAngle = jm_getFrameAngle_1__hI(jm_getAngleIncrementInfo_0(BasicDirectionAIHelper__uget_angleInfo(this)), l_frame) ))
+    (( l_directionAngle = jm_getFrameAngle_1__hI__xint(jm_getAngleIncrementInfo_0(BasicDirectionAIHelper__uget_angleInfo(this)), l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -96,12 +96,12 @@ BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0 l_angle=0
     (( l_frame = p_frame ))
-    (( l_angle = jr_i16(jm_getFrameAngle_1__hI(jm_getAngleIncrementInfo_0(BasicDirectionAIHelper__uget_angleInfo(this)), jm_intValue_0(l_frame))) ))
+    (( l_angle = jr_i16(jm_getFrameAngle_1__hI__xint(jm_getAngleIncrementInfo_0(BasicDirectionAIHelper__uget_angleInfo(this)), jm_intValue_0(l_frame))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jb((jm_getAngle_0(BasicDirectionAIHelper__uget_angleInfo(this)) != l_angle))) && (jexc == 0)) )); then
-        (( jm_turnAI_1__hI(this, jm_intValue_0(l_frame)) )); return
+        (( jm_turnAI_1__hI__xint(this, jm_intValue_0(l_frame)) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
@@ -124,28 +124,28 @@ BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection() {
         (( 0 )); return
     fi
     if (( (jt(jb((l_geographicMapDirectionData == jgetf_DOWN(l_directionFactory)))) && (jexc == 0)) )); then
-        (( l_keyDirection = jm_getAIKeyPressed_1__hU(this, jgetf_DOWN_FRAME(l_angleIncrementInfo)) ))
+        (( l_keyDirection = jm_getAIKeyPressed_1__hO__xInteger(this, jgetf_DOWN_FRAME(l_angleIncrementInfo)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     elif (( (jt(jb((l_geographicMapDirectionData == jgetf_UP(l_directionFactory)))) && (jexc == 0)) )); then
-        (( l_keyDirection = jm_getAIKeyPressed_1__hU(this, jgetf_UP_FRAME(l_angleIncrementInfo)) ))
+        (( l_keyDirection = jm_getAIKeyPressed_1__hO__xInteger(this, jgetf_UP_FRAME(l_angleIncrementInfo)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     elif (( (jt(jb((l_geographicMapDirectionData == jgetf_LEFT(l_directionFactory)))) && (jexc == 0)) )); then
-        (( l_keyDirection = jm_getAIKeyPressed_1__hU(this, jgetf_LEFT_FRAME(l_angleIncrementInfo)) ))
+        (( l_keyDirection = jm_getAIKeyPressed_1__hO__xInteger(this, jgetf_LEFT_FRAME(l_angleIncrementInfo)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     elif (( (jt(jb((l_geographicMapDirectionData == jgetf_RIGHT(l_directionFactory)))) && (jexc == 0)) )); then
-        (( l_keyDirection = jm_getAIKeyPressed_1__hU(this, jgetf_RIGHT_FRAME(l_angleIncrementInfo)) ))
+        (( l_keyDirection = jm_getAIKeyPressed_1__hO__xInteger(this, jgetf_RIGHT_FRAME(l_angleIncrementInfo)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -76,7 +76,7 @@ ProgressMidlet__m_exitProgress_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_isProgress=${2/#$jMIN/$jMINX}
     local -i l_isProgress=0 l_processor=0 l_primaryThreadPool=0 l_runnable=0 l_e=0 l_e2=0
     (( l_isProgress = p_isProgress ))
-    (( l_processor = jm_getExitInstance_1__hO(MidletExitProcessorFactory__s_getInstance_0(), this) ))
+    (( l_processor = jm_getExitInstance_1__hO__xMIDlet(MidletExitProcessorFactory__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -98,7 +98,7 @@ ProgressMidlet__m_exitProgress_1__pZ() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e3096899ad3235ac)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e3096899ad3235ac)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -112,7 +112,7 @@ ProgressMidlet__m_exitProgress_1__pZ() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e2 = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU__xString_0_String_0(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e3096899ad3235ac)), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e3096899ad3235ac)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

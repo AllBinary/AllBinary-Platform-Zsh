@@ -110,7 +110,7 @@ FrameLog__m_addInfo_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_infoString=${2/#$jMIN/$jMINX}
     local -i l_infoString=0
     (( l_infoString = p_infoString ))
-    (( jm_append_1__hS(FrameLog__uget_infoStringBuffer(this), l_infoString) ))
+    (( jm_append_1__hS__xString(FrameLog__uget_infoStringBuffer(this), l_infoString) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -119,23 +119,23 @@ FrameLog__m_addInfo_1__pS() {
 functions -M FrameLog__m_addInfo_1__pS 2 2
 FrameLog__m_addActions_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_vectorOfStrings=${2/#$jMIN/$jMINX}
-    local -i l_vectorOfStrings=0 l_size=0 l_index=0 jfirst_N67990=0
+    local -i l_vectorOfStrings=0 l_size=0 l_index=0 jfirst_N68037=0
     (( l_vectorOfStrings = p_vectorOfStrings ))
     (( l_size = jm_size_0(l_vectorOfStrings) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67990 = 1 ))
+    (( jfirst_N68037 = 1 ))
     while true; do
-        if (( (!jfirst_N67990) )); then
+        if (( (!jfirst_N68037) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67990 = 0 ))
+        (( jfirst_N68037 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_addAction_1__hS(this, jm_get_1__hI(l_vectorOfStrings, l_index)) ))
+        (( jm_addAction_1__hS__xString(this, jm_get_1__hI__xint(l_vectorOfStrings, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -150,11 +150,11 @@ FrameLog__m_addAction_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_action=${2/#$jMIN/$jMINX}
     local -i l_action=0
     (( l_action = p_action ))
-    (( jm_append_1__hS(FrameLog__uget_actionsStringBuffer(this), l_action) ))
+    (( jm_append_1__hS__xString(FrameLog__uget_actionsStringBuffer(this), l_action) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(FrameLog__uget_actionsStringBuffer(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(FrameLog__uget_actionsStringBuffer(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -168,15 +168,15 @@ FrameLog__m_write_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH()) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(FrameLog__uget_frame(this)))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS__xString(jm_toString_0(FrameLog__uget_frame(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_filePathStringBuffer, jr_str(jr_lit(jls_36f5dcd36574f072))) ))
+    (( jm_append_1__hS__xString(l_filePathStringBuffer, jr_str(jr_lit(jls_36f5dcd36574f072))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -188,23 +188,11 @@ FrameLog__m_write_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_write_1__hA(l_fileOutputStream, FrameLog__sget_frameBytes()) ))
+    (( jm_write_1__hA__xbyteA(l_fileOutputStream, FrameLog__sget_frameBytes()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__u_getFrame_0(this)))) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( jm_write_1__hC(l_fileOutputStream, 10) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( jm_write_1__hA(l_fileOutputStream, FrameLog__sget_info()) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_infoStringBuffer(this)))) ))
+    (( jm_write_1__hA__xbyteA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__u_getFrame_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -212,11 +200,23 @@ FrameLog__m_write_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_write_1__hA(l_fileOutputStream, FrameLog__sget_actions()) ))
+    (( jm_write_1__hA__xbyteA(l_fileOutputStream, FrameLog__sget_info()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_actionsStringBuffer(this)))) ))
+    (( jm_write_1__hA__xbyteA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_infoStringBuffer(this)))) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_write_1__hC(l_fileOutputStream, 10) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_write_1__hA__xbyteA(l_fileOutputStream, FrameLog__sget_actions()) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( jm_write_1__hA__xbyteA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_actionsStringBuffer(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

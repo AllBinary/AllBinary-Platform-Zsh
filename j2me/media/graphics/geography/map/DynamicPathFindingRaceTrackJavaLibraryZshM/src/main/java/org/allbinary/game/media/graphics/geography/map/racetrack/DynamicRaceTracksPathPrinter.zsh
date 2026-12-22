@@ -57,26 +57,26 @@ DynamicRaceTracksPathPrinter__new_0() {
 functions -M DynamicRaceTracksPathPrinter__new_0 0 0
 DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int() {
     local -i this=${1/#$jMIN/$jMINX} p_raceTrackGeographicMapInterfaceFactoryInterface=${2/#$jMIN/$jMINX} p_pathFindingInfo=${3/#$jMIN/$jMINX} p_size=${4/#$jMIN/$jMINX}
-    local -i l_raceTrackGeographicMapInterfaceFactoryInterface=0 l_pathFindingInfo=0 l_size=0 l_index=0 jfirst_N70585=0 l_geographicMapInterface=0 l_list=0 l_e=0 l_commonStrings=0
+    local -i l_raceTrackGeographicMapInterfaceFactoryInterface=0 l_pathFindingInfo=0 l_size=0 l_index=0 jfirst_N70587=0 l_geographicMapInterface=0 l_list=0 l_e=0 l_commonStrings=0
     (( l_raceTrackGeographicMapInterfaceFactoryInterface = p_raceTrackGeographicMapInterfaceFactoryInterface ))
     (( l_pathFindingInfo = p_pathFindingInfo ))
     (( l_size = p_size ))
     while true; do
         (( l_index = 0 ))
-        (( jfirst_N70585 = 1 ))
+        (( jfirst_N70587 = 1 ))
         while true; do
-            if (( (!jfirst_N70585) )); then
+            if (( (!jfirst_N70587) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N70585 = 0 ))
+            (( jfirst_N70587 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_geographicMapInterface = jm_getTrackInstance_1__hU(l_raceTrackGeographicMapInterfaceFactoryInterface, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_index)) ))
+            (( l_geographicMapInterface = jm_getTrackInstance_1__hO__xInteger(l_raceTrackGeographicMapInterfaceFactoryInterface, jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_list = jm_createList_4__hOUOI__xBasicGeographicMap_0_PathFindingInfo_int(PathGenerator__s_getInstance_0(), l_geographicMapInterface, RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_pathFindingInfo, 10) ))
+            (( l_list = jm_createList_4__hOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int(PathGenerator__s_getInstance_0(), l_geographicMapInterface, RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_pathFindingInfo, 10) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -101,7 +101,7 @@ DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapIn
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(DynamicRaceTracksPathPrinter__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(DynamicRaceTracksPathPrinter__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

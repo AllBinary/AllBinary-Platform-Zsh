@@ -62,7 +62,7 @@ PopupCommandFormInputProcessor__m_processInput_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_key=${2/#$jMIN/$jMINX}
     local -i l_key=0
     (( l_key = p_key ))
-    (( CommandFormInputProcessor__m_processInput_1__hI(this, l_key) )); return
+    (( CommandFormInputProcessor__m_processInput_1__hI__xint(this, l_key) )); return
     (( 0 )); return
 }
 functions -M PopupCommandFormInputProcessor__m_processInput_1__pI 2 2

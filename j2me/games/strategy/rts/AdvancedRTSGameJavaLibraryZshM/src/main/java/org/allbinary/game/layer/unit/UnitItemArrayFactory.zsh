@@ -111,7 +111,7 @@ UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_L
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_image = jm_getWithKey_1__hS(l_IMAGE_CACHE, jgetf_RESOURCE_ICON(l_flagResources)) ))
+    (( l_image = jm_getWithKey_1__hO__xAny(l_IMAGE_CACHE, jgetf_RESOURCE_ICON(l_flagResources)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -137,15 +137,15 @@ UnitItemArrayFactory__m_getResources_0() {
 functions -M UnitItemArrayFactory__m_getResources_0 1 1
 UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources() {
     local -i this=${1/#$jMIN/$jMINX} p_basicGameResources=${2/#$jMIN/$jMINX}
-    local -i l_basicGameResources=0 l_index=0 jfirst_N78949=0
+    local -i l_basicGameResources=0 l_index=0 jfirst_N79069=0
     (( l_basicGameResources = p_basicGameResources ))
     (( l_index = ji((jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1)) ))
-    (( jfirst_N78949 = 1 ))
+    (( jfirst_N79069 = 1 ))
     while true; do
-        if (( (!jfirst_N78949) )); then
+        if (( (!jfirst_N79069) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N78949 = 0 ))
+        (( jfirst_N79069 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi

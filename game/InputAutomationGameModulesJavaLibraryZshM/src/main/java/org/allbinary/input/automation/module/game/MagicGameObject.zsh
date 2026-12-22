@@ -69,15 +69,15 @@ MagicGameObject__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, MagicGameObject__uget_MP_LABEL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, MagicGameObject__uget_MP_LABEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, MeteredGameObject__m_toString_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, MeteredGameObject__m_toString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -78,7 +78,7 @@ ImageJ2MEScaleUtil__new_0() {
 functions -M ImageJ2MEScaleUtil__new_0 0 0
 ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_images=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX}
-    local -i l_images=0 l_width=0 l_height=0 l_scaledImages=0 l_index=0 jfirst_N77229=0
+    local -i l_images=0 l_width=0 l_height=0 l_scaledImages=0 l_index=0 jfirst_N77244=0
     (( l_images = p_images ))
     (( l_width = p_width ))
     (( l_height = p_height ))
@@ -87,13 +87,13 @@ ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int() {
         (( 0 )); return
     fi
     (( l_index = jr_alen(l_images) ))
-    (( jfirst_N77229 = 1 ))
+    (( jfirst_N77244 = 1 ))
     while true; do
-        (( jfirst_N77229 = 0 ))
+        (( jfirst_N77244 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( jr_aset(l_scaledImages, l_index, jm_scale_3__hOII__x0_int_int(this, jr_aget(l_images, l_index), l_width, l_height)) ))
+        (( jr_aset(l_scaledImages, l_index, jm_scale_3__hOII__xImage_int_int(this, jr_aget(l_images, l_index), l_width, l_height)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -127,7 +127,7 @@ ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int() {
             (( 0 )); return
         fi
     fi
-    (( l_scaledImage = Image__s_createImageWH_2__hII(l_width, l_height) ))
+    (( l_scaledImage = Image__s_createImageWH_2__hII__xint_int(l_width, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

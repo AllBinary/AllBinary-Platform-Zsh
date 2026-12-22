@@ -87,7 +87,7 @@ AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_OPENGL(l_openGLFeatureFactory))) && (jexc == 0)) )); then
         (( jm_process_0(DisplayInfoSingleton__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

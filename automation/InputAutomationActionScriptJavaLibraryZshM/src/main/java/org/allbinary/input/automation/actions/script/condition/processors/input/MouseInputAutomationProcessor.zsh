@@ -64,7 +64,7 @@ MouseInputAutomationProcessor__s_process_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSSS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a6ac7f9c1665acf7))), jm_toString_0(jm_getPoint_0(l_mouseActionScriptInputInterface))), jr_str(jr_lit(jls_f1cd29bc0948fcf7))), jm_getButtonClicks_0(l_mouseActionScriptInputInterface))), jr_str(jr_lit(jls_551e15ea416ee55f)), jgetf_PROCESS(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_a6ac7f9c1665acf7))), jm_toString_0(jm_getPoint_0(l_mouseActionScriptInputInterface))), jr_str(jr_lit(jls_f1cd29bc0948fcf7))), jm_getButtonClicks_0(l_mouseActionScriptInputInterface))), jr_str(jr_lit(jls_551e15ea416ee55f)), jgetf_PROCESS(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,34 +73,34 @@ MouseInputAutomationProcessor__s_process_1__pO() {
         (( 0 )); return
     fi
     if (( (jt(jb((jt(jb((jgetf_x(jm_getPoint_0(l_mouseActionScriptInputInterface)) != ((-1))))) && jt(jb((jgetf_y(jm_getPoint_0(l_mouseActionScriptInputInterface)) != ((-1)))))))) && (jexc == 0)) )); then
-        (( jm_mouseMove_1__hU(l_inputRobotInterface, jm_getPoint_0(l_mouseActionScriptInputInterface)) ))
+        (( jm_mouseMove_1__hO__xPoint(l_inputRobotInterface, jm_getPoint_0(l_mouseActionScriptInputInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Thread__s_sleep_1__hU(jm_getTime_0(l_mouseActionScriptInputInterface)) ))
+    (( Thread__s_sleep_1__hI(jm_getTime_0(l_mouseActionScriptInputInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jb((jm_getButtonClicks_0(l_mouseActionScriptInputInterface) != 0))) && (jexc == 0)) )); then
-        (( jm_mousePress_1__hI(l_inputRobotInterface, jm_getButtonClicks_0(l_mouseActionScriptInputInterface)) ))
+        (( jm_mousePress_1__hO__xInteger(l_inputRobotInterface, Integer__s_valueOf_1__hI(jm_getButtonClicks_0(l_mouseActionScriptInputInterface))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( Thread__s_sleep_1__hU(jm_getTime_0(l_mouseActionScriptInputInterface)) ))
+        (( Thread__s_sleep_1__hI(jm_getTime_0(l_mouseActionScriptInputInterface)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_mouseRelease_1__hI(l_inputRobotInterface, jm_getButtonClicks_0(l_mouseActionScriptInputInterface)) ))
+        (( jm_mouseRelease_1__hO__xInteger(l_inputRobotInterface, Integer__s_valueOf_1__hI(jm_getButtonClicks_0(l_mouseActionScriptInputInterface))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Thread__s_sleep_1__hU(jm_getTime_0(l_mouseActionScriptInputInterface)) ))
+    (( Thread__s_sleep_1__hI(jm_getTime_0(l_mouseActionScriptInputInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

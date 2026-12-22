@@ -138,7 +138,7 @@ functions -M BaseGameStatistics__m_nextRefresh_0 1 1
 BaseGameStatistics__m_getRefreshRate_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_elapsed=0 l_time=0
-    (( l_elapsed = jm_getElapsed_1__hL(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))) ))
+    (( l_elapsed = jm_getElapsed_1__hL__xlong(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -163,12 +163,12 @@ functions -M BaseGameStatistics__m_getTimeDelayHelper_0 1 1
 BaseGameStatistics__m_to2DCharArray_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_totalTime=0 l_framesPerSec=0 l_tens=0 l_removeTens=0 l_refreshesPerSec=0
-    (( l_totalTime = jm_getElapsed_1__hL(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))) ))
+    (( l_totalTime = jm_getElapsed_1__hL__xlong(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_totalTime = (jlshr(l_totalTime, BaseGameStatistics__uget_DEFAULT_SCALE_FACTOR(this))) ))
-    if (( (jt(jb((jt(jb((l_totalTime > 0))) && jt(jm_isTime_1__hL(BaseGameStatistics__uget_updateDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))))))) && (jexc == 0)) )); then
+    if (( (jt(jb((jt(jb((l_totalTime > 0))) && jt(jm_isTime_1__hL__xlong(BaseGameStatistics__uget_updateDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))))))) && (jexc == 0)) )); then
         (( l_framesPerSec = ji((jldiv(BaseGameStatistics__uget_totalFrames(this), l_totalTime))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -247,7 +247,7 @@ functions -M BaseGameStatistics__m_to2DCharArray_0 1 1
 BaseGameStatistics__m_toStringArray_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_totalTime=0 l_string=0
-    (( l_totalTime = jm_getElapsed_1__hL(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))) ))
+    (( l_totalTime = jm_getElapsed_1__hL__xlong(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -308,48 +308,48 @@ BaseGameStatistics__m_toStringAt_1__pL() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 0)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendlong_1__hL(l_stringBuffer, l_totalTime) ))
+    (( jm_appendlong_1__hL__xlong(l_stringBuffer, l_totalTime) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 2)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 2)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendlong_1__hL(l_stringBuffer, BaseGameStatistics__uget_totalFrames(this)) ))
+    (( jm_appendlong_1__hL__xlong(l_stringBuffer, BaseGameStatistics__uget_totalFrames(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 4)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 4)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendlong_1__hL(l_stringBuffer, jldiv(BaseGameStatistics__uget_totalFrames(this), l_totalTime)) ))
+    (( jm_appendlong_1__hL__xlong(l_stringBuffer, jldiv(BaseGameStatistics__uget_totalFrames(this), l_totalTime)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((BaseGameStatistics__uget_totalRefreshes(this) > 0))) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 6)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 6)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendlong_1__hL(l_stringBuffer, BaseGameStatistics__uget_totalRefreshes(this)) ))
+        (( jm_appendlong_1__hL__xlong(l_stringBuffer, BaseGameStatistics__uget_totalRefreshes(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 8)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_aget(BaseGameStatistics__uget_STRING_ARRAY(this), 8)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendlong_1__hL(l_stringBuffer, jldiv(BaseGameStatistics__uget_totalRefreshes(this), l_totalTime)) ))
+        (( jm_appendlong_1__hL__xlong(l_stringBuffer, jldiv(BaseGameStatistics__uget_totalRefreshes(this), l_totalTime)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -361,13 +361,13 @@ functions -M BaseGameStatistics__m_toStringAt_1__pL 2 2
 BaseGameStatistics__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_totalTime=0
-    (( l_totalTime = jm_getElapsed_1__hL(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))) ))
+    (( l_totalTime = jm_getElapsed_1__hL__xlong(BaseGameStatistics__uget_timeDelayHelper(this), jgetf_startTime(BaseGameStatistics__uget_gameTickTimeDelayHelper(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_totalTime = (jldiv(l_totalTime, 1000)) ))
     if (( jt(jb((l_totalTime > 0))) )); then
-        (( jm_toStringAt_1__hL(this, l_totalTime) )); return
+        (( jm_toStringAt_1__hL__xlong(this, l_totalTime) )); return
     else
         (( BaseGameStatistics__uget_NOT(this) )); return
     fi

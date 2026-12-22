@@ -78,11 +78,11 @@ StoreCustomizerComponentUtil__new_0() {
 functions -M StoreCustomizerComponentUtil__new_0 0 0
 StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_customizerUtil=0 l_allCustomizedViews=0 l_size=0 l_index=0 jfirst_N70659=0 l_nextTransformInfoInterface=0 l_allViewsToBeModified=0
+    local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_customizerUtil=0 l_allCustomizedViews=0 l_size=0 l_index=0 jfirst_N70713=0 l_nextTransformInfoInterface=0 l_allViewsToBeModified=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoInterface = p_transformInfoInterface ))
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_10fdcf08011e0425)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_10fdcf08011e0425)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -102,25 +102,25 @@ StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70659 = 1 ))
+    (( jfirst_N70713 = 1 ))
     while true; do
-        if (( (!jfirst_N70659) )); then
+        if (( (!jfirst_N70713) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70659 = 0 ))
+        (( jfirst_N70713 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_nextTransformInfoInterface = jm_get_1__hI(l_allCustomizedViews, l_index) ))
+        (( l_nextTransformInfoInterface = jm_get_1__hI__xint(l_allCustomizedViews, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_allViewsToBeModified = jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO__xTransformInfoInterface_TransformInfo(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface) ))
+        (( l_allViewsToBeModified = jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO__xTransformInfoInterface_TransformInfoInterface(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ce1c894d587bb54c)), jm_getName_0(l_nextTransformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ce1c894d587bb54c)), jm_getName_0(l_nextTransformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -141,7 +141,7 @@ StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_
 functions -M StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface 3 3
 StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoInterface=${3/#$jMIN/$jMINX} p_allViewsToBeModifiedVector=${4/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_allViewsToBeModifiedVector=0 l_customizerUtil=0 l_size=0 l_index=0 jfirst_N71236=0 l_nextTransformInfoInterface=0 l_specifiedTransformInfoInterface=0
+    local -i l_abeClientInformation=0 l_transformInfoInterface=0 l_allViewsToBeModifiedVector=0 l_customizerUtil=0 l_size=0 l_index=0 jfirst_N71379=0 l_nextTransformInfoInterface=0 l_specifiedTransformInfoInterface=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoInterface = p_transformInfoInterface ))
     (( l_allViewsToBeModifiedVector = p_allViewsToBeModifiedVector ))
@@ -154,32 +154,32 @@ StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71236 = 1 ))
+    (( jfirst_N71379 = 1 ))
     while true; do
-        if (( (!jfirst_N71236) )); then
+        if (( (!jfirst_N71379) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71236 = 0 ))
+        (( jfirst_N71379 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_nextTransformInfoInterface = jm_get_1__hI(l_allViewsToBeModifiedVector, l_index) ))
+        (( l_nextTransformInfoInterface = jm_get_1__hI__xint(l_allViewsToBeModifiedVector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_specifiedTransformInfoInterface = jm_getTransformInfoInterfaceToCustomize_2__hOO__xTransformInfoInterface_TransformInfo(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface) ))
+        (( l_specifiedTransformInfoInterface = jm_getTransformInfoInterfaceToCustomize_2__hOO__xTransformInfoInterface_TransformInfoInterface(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface) ))
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_767702c7d2af2b39)), jm_getName_0(l_specifiedTransformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_767702c7d2af2b39)), jm_getName_0(l_specifiedTransformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfo_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface) ))
+        (( jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface) ))
         if (( (jexc != 0) )); then
             break
         fi

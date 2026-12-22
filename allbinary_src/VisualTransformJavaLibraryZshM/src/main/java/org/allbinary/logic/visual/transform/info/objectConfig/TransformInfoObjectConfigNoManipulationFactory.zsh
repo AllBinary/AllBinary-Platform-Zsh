@@ -78,7 +78,7 @@ TransformInfoObjectConfigNoManipulationFactory__new_0() {
 functions -M TransformInfoObjectConfigNoManipulationFactory__new_0 0 0
 TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath() {
     local -i this=${1/#$jMIN/$jMINX} p_transformInfoInterface=${2/#$jMIN/$jMINX} p_objectConfigFileAbPath=${3/#$jMIN/$jMINX}
-    local -i l_transformInfoInterface=0 l_objectConfigFileAbPath=0 l_transformInfoObjectConfigData=0 l_data=0 jret_N70215=0 l_e=0 l_commonStrings=0
+    local -i l_transformInfoInterface=0 l_objectConfigFileAbPath=0 l_transformInfoObjectConfigData=0 l_data=0 jret_N70246=0 l_e=0 l_commonStrings=0
     (( l_transformInfoInterface = p_transformInfoInterface ))
     (( l_objectConfigFileAbPath = p_objectConfigFileAbPath ))
     while true; do
@@ -90,11 +90,11 @@ TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransform
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70215 = TransformInfoObjectConfig__new_2(l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data)) ))
+        (( jret_N70246 = TransformInfoObjectConfig__new_2(l_transformInfoInterface, DomDocumentHelper__s_create_1__hS__xString(l_data)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70215 )); return
+        (( jret_N70246 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -104,8 +104,8 @@ TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransform
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(TransformInfoObjectConfigNoManipulationFactory__uget_logUtil(this), jr_str(jr_lit(jls_c7c4f18e2a2be1a7)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(TransformInfoObjectConfigNoManipulationFactory__uget_logUtil(this), jr_str(jr_lit(jls_c7c4f18e2a2be1a7)), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

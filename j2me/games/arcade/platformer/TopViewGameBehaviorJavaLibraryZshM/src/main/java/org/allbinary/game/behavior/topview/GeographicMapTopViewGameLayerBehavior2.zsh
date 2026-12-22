@@ -88,7 +88,7 @@ GeographicMapTopViewGameLayerBehavior2__m_gravity_4__pOAAO__xVelocityProperties_
             (( 0 )); return
         fi
         if (( jt(jnot(l_hasSolidBlock)) )); then
-            (( jm_process_2__hOI__xVelocityProperties_int(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(this))) ))
+            (( jm_process_2__hOI__xBasicVelocityProperties_int(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -122,7 +122,7 @@ GeographicMapTopViewGameLayerBehavior2__m_getPositionTopLeft_4__pAOII__xBasicGeo
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getCellPositionAtXYNoThrow_2__hII(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition) )); return
+    (( jm_getCellPositionAtXYNoThrow_2__hII__xint_int(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition) )); return
     (( 0 )); return
 }
 functions -M GeographicMapTopViewGameLayerBehavior2__m_getPositionTopLeft_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int 5 5
@@ -141,7 +141,7 @@ GeographicMapTopViewGameLayerBehavior2__m_getPositionTopRight_4__pAOII__xBasicGe
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getCellPositionAtXYNoThrow_2__hII(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition) )); return
+    (( jm_getCellPositionAtXYNoThrow_2__hII__xint_int(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition) )); return
     (( 0 )); return
 }
 functions -M GeographicMapTopViewGameLayerBehavior2__m_getPositionTopRight_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int 5 5
@@ -160,7 +160,7 @@ GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomLeft_4__pAOII__xBasic
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getCellPositionAtXYNoThrow_2__hII(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition) )); return
+    (( jm_getCellPositionAtXYNoThrow_2__hII__xint_int(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition) )); return
     (( 0 )); return
 }
 functions -M GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomLeft_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int 5 5
@@ -179,7 +179,7 @@ GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomRight_4__pAOII__xBasi
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getCellPositionAtXYNoThrow_2__hII(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition) )); return
+    (( jm_getCellPositionAtXYNoThrow_2__hII__xint_int(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition) )); return
     (( 0 )); return
 }
 functions -M GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomRight_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int 5 5
@@ -196,7 +196,7 @@ GeographicMapTopViewGameLayerBehavior2__m_getLeftPosition_2__pAO__xBasicGeograph
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getCellPositionAtXYNoThrow_2__hII(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition) )); return
+    (( jm_getCellPositionAtXYNoThrow_2__hII__xint_int(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition) )); return
     (( 0 )); return
 }
 functions -M GeographicMapTopViewGameLayerBehavior2__m_getLeftPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer 3 3
@@ -213,7 +213,7 @@ GeographicMapTopViewGameLayerBehavior2__m_getRightPosition_2__pAO__xBasicGeograp
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_getCellPositionAtXYNoThrow_2__hII(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition) )); return
+    (( jm_getCellPositionAtXYNoThrow_2__hII__xint_int(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition) )); return
     (( 0 )); return
 }
 functions -M GeographicMapTopViewGameLayerBehavior2__m_getRightPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer 3 3
@@ -381,7 +381,7 @@ GeographicMapTopViewGameLayerBehavior2__m_left_4__pAAOO__xBasicGeographicMapA_Ge
         (( 0 )); return
     fi
     if (( jt(jb((l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) )); then
-        (( l_possibleStepGeographicMapCellPosition = jm_getAt_2__hII(jm_getGeographicMapCellPositionFactory_0(jr_aget(l_geographicMapInterfaceArray, 0)), jm_getColumn_0(l_geographicMapCellPosition), ji((jm_getRow_0(l_geographicMapCellPosition) - 1))) ))
+        (( l_possibleStepGeographicMapCellPosition = jm_getAt_2__hII__xint_int(jm_getGeographicMapCellPositionFactory_0(jr_aget(l_geographicMapInterfaceArray, 0)), jm_getColumn_0(l_geographicMapCellPosition), ji((jm_getRow_0(l_geographicMapCellPosition) - 1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -401,7 +401,7 @@ GeographicMapTopViewGameLayerBehavior2__m_left_4__pAAOO__xBasicGeographicMapA_Ge
                     (( 0 )); return
                 fi
             else
-                (( jm_setint_1__hI(jm_getVelocityXBasicDecimalP_0(l_velocityProperties), 0) ))
+                (( jm_setint_1__hI__xint(jm_getVelocityXBasicDecimalP_0(l_velocityProperties), 0) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
@@ -429,7 +429,7 @@ GeographicMapTopViewGameLayerBehavior2__m_right_4__pAAOO__xBasicGeographicMapA_G
         (( 0 )); return
     fi
     if (( jt(jb((l_geographicMapCellPosition != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) )); then
-        (( l_possibleStepGeographicMapCellPosition = jm_getAt_2__hII(jm_getGeographicMapCellPositionFactory_0(jr_aget(l_geographicMapInterfaceArray, 0)), jm_getColumn_0(l_geographicMapCellPosition), ji((jm_getRow_0(l_geographicMapCellPosition) - 1))) ))
+        (( l_possibleStepGeographicMapCellPosition = jm_getAt_2__hII__xint_int(jm_getGeographicMapCellPositionFactory_0(jr_aget(l_geographicMapInterfaceArray, 0)), jm_getColumn_0(l_geographicMapCellPosition), ji((jm_getRow_0(l_geographicMapCellPosition) - 1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -449,7 +449,7 @@ GeographicMapTopViewGameLayerBehavior2__m_right_4__pAAOO__xBasicGeographicMapA_G
                     (( 0 )); return
                 fi
             else
-                (( jm_setint_1__hI(jm_getVelocityXBasicDecimalP_0(l_velocityProperties), 0) ))
+                (( jm_setint_1__hI__xint(jm_getVelocityXBasicDecimalP_0(l_velocityProperties), 0) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi

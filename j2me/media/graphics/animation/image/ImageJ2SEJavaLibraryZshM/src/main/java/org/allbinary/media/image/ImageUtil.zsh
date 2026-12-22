@@ -112,13 +112,13 @@ ImageUtil__m_create_2__pII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_createCompatibleImage_3__hIIU__xint_int_0(l_graphicsConfiguration, l_width, l_height, Transparency__sget_TRANSLUCENT()) )); return
+    (( jm_createCompatibleImage_3__hIII(l_graphicsConfiguration, l_width, l_height, Transparency__sget_TRANSLUCENT()) )); return
     (( 0 )); return
 }
 functions -M ImageUtil__m_create_2__pII 3 3
 ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_percent=${3/#$jMIN/$jMINX} p_scale=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_percent=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N72307=0 l_newWidth=0 l_newHeight=0
+    local -i l_bufferedImageArray=0 l_percent=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N72364=0 l_newWidth=0 l_newHeight=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_percent = p_percent ))
     (( l_scale = p_scale ))
@@ -132,12 +132,12 @@ ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean()
     fi
     (( l_bufferedImage = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N72307 = 1 ))
+    (( jfirst_N72364 = 1 ))
     while true; do
-        if (( (!jfirst_N72307) )); then
+        if (( (!jfirst_N72364) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72307 = 0 ))
+        (( jfirst_N72364 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -167,7 +167,7 @@ ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean()
 functions -M ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean 4 4
 ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_percent=${3/#$jMIN/$jMINX} p_scale=${4/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_percent=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N72922=0 l_newWidth=0 l_newHeight=0
+    local -i l_bufferedImageArray=0 l_percent=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N73076=0 l_newWidth=0 l_newHeight=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_percent = p_percent ))
     (( l_scale = p_scale ))
@@ -181,12 +181,12 @@ ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean() {
     fi
     (( l_bufferedImage = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N72922 = 1 ))
+    (( jfirst_N73076 = 1 ))
     while true; do
-        if (( (!jfirst_N72922) )); then
+        if (( (!jfirst_N73076) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72922 = 0 ))
+        (( jfirst_N73076 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -216,7 +216,7 @@ ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean() {
 functions -M ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean 4 4
 ImageUtil__m_createBufferedImage3_4__pAIIZ__xBufferedImageA_int_int_boolean() {
     local -i this=${1/#$jMIN/$jMINX} p_bufferedImageArray=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX} p_height=${4/#$jMIN/$jMINX} p_scale=${5/#$jMIN/$jMINX}
-    local -i l_bufferedImageArray=0 l_width=0 l_height=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_index=0 jfirst_N73492=0
+    local -i l_bufferedImageArray=0 l_width=0 l_height=0 l_scale=0 l_size=0 l_scaledBufferedImageArray=0 l_index=0 jfirst_N73733=0
     (( l_bufferedImageArray = p_bufferedImageArray ))
     (( l_width = p_width ))
     (( l_height = p_height ))
@@ -230,16 +230,16 @@ ImageUtil__m_createBufferedImage3_4__pAIIZ__xBufferedImageA_int_int_boolean() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73492 = 1 ))
+    (( jfirst_N73733 = 1 ))
     while true; do
-        if (( (!jfirst_N73492) )); then
+        if (( (!jfirst_N73733) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73492 = 0 ))
+        (( jfirst_N73733 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ__x0_int_int_boolean(this, jr_aget(l_bufferedImageArray, l_index), l_width, l_height, l_scale)) ))
+        (( jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this, jr_aget(l_bufferedImageArray, l_index), l_width, l_height, l_scale)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -441,31 +441,31 @@ ImageUtil__m_toString_1__pO__xBufferedImage() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c16732044176892d))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c16732044176892d))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getWidth_0(l_bufferedImage)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getWidth_0(l_bufferedImage)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(l_bufferedImage)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getHeight_0(l_bufferedImage)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0af29f8e15d2fad5))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0af29f8e15d2fad5))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_getType_0(l_bufferedImage)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_getType_0(l_bufferedImage)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

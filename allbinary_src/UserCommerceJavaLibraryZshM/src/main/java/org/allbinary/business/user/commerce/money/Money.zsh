@@ -97,8 +97,8 @@ Money__init_b_1() {
         (( 0 )); return
     fi
     (( Money__initFields(this) ))
-    if (( (jt(jb((jt(jb((l_usDollarStr != 0))) && jt(jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), l_usDollarStr))))) && (jexc == 0)) )); then
-        (( Money__uset_units(this, Long__new_1(Money__u_convertUsdToUnits_1__hS(this, l_usDollarStr))) ))
+    if (( (jt(jb((jt(jb((l_usDollarStr != 0))) && jt(jm_isNumber_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_usDollarStr))))) && (jexc == 0)) )); then
+        (( Money__uset_units(this, Long__new_1(Money__u_convertUsdToUnits_1__hS__xString(this, l_usDollarStr))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -164,7 +164,7 @@ Money__m_add_1__pO__xMoney() {
     local -i this=${1/#$jMIN/$jMINX} p_moreMoney=${2/#$jMIN/$jMINX}
     local -i l_moreMoney=0
     (( l_moreMoney = p_moreMoney ))
-    (( jm_add_1__hS(this, jm_toString_0(l_moreMoney)) ))
+    (( jm_add_1__hS__xString(this, jm_toString_0(l_moreMoney)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -175,7 +175,7 @@ Money__m_add_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_usDollarStr=${2/#$jMIN/$jMINX}
     local -i l_usDollarStr=0
     (( l_usDollarStr = p_usDollarStr ))
-    (( Money__uset_units(this, Long__new_1(jladd(jm_longValue_0(Money__uget_units(this)), Money__u_convertUsdToUnits_1__hS(this, l_usDollarStr)))) ))
+    (( Money__uset_units(this, Long__new_1(jladd(jm_longValue_0(Money__uget_units(this)), Money__u_convertUsdToUnits_1__hS__xString(this, l_usDollarStr)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -186,7 +186,7 @@ Money__m_subtract_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_usDollarStr=${2/#$jMIN/$jMINX}
     local -i l_usDollarStr=0
     (( l_usDollarStr = p_usDollarStr ))
-    (( Money__uset_units(this, Long__new_1(jlsub(jm_longValue_0(Money__uget_units(this)), Money__u_convertUsdToUnits_1__hS(this, l_usDollarStr)))) ))
+    (( Money__uset_units(this, Long__new_1(jlsub(jm_longValue_0(Money__uget_units(this)), Money__u_convertUsdToUnits_1__hS__xString(this, l_usDollarStr)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -232,21 +232,21 @@ Money__m_convertUnitsTo_1__pS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_0(Long__new_1(l_dollar))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(Long__new_1(l_dollar))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((l_cents < 10))) )); then
-            (( jm_append_1__hS(l_stringBuffer, jgetf_ZERO(CommonPhoneStrings__s_getInstance_0())) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ZERO(CommonPhoneStrings__s_getInstance_0())) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_0(Long__new_1(l_cents))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(Long__new_1(l_cents))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -294,11 +294,11 @@ Money__m_convertUsdToUnits_1__pS() {
             (( 0 )); return
         fi
     fi
-    (( l_localUnit = jm_longValue_0(Long__new_1(jlmul(jm_longValue_0(Long__new_1(l_dollarStr)), 100))) ))
+    (( l_localUnit = jm_longValue_0(Long__new_1(jlmul(jm_longValue_0(Long__new_1(Long__s_parseLong_1(l_dollarStr))), 100))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_localUnit = jladd(l_localUnit, jm_longValue_0(Long__new_1(l_centsStr))) ))
+    (( l_localUnit = jladd(l_localUnit, jm_longValue_0(Long__new_1(Long__s_parseLong_1(l_centsStr)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -320,7 +320,7 @@ Money__m_getUnitsLong_0() {
 functions -M Money__m_getUnitsLong_0 1 1
 Money__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jr_newString1(Money__u_convertUnitsTo_1__hS(this, Money__uget_DEFAULT_CURRENCY(this))) )); return
+    (( jr_newString1(Money__u_convertUnitsTo_1__hS__xString(this, Money__uget_DEFAULT_CURRENCY(this))) )); return
     (( 0 )); return
 }
 functions -M Money__m_toString_0 1 1

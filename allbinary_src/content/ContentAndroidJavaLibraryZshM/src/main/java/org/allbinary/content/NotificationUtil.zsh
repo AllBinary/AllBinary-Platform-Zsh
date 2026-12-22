@@ -107,7 +107,7 @@ NotificationUtil__m_notify_3__pOSS__xCommand_String_String() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_integer = jm_getResourceId_1__hS(ResourceUtil__s_getInstance_0(), l_resource) ))
+    (( l_integer = jm_getResourceId_1__hS__xString(ResourceUtil__s_getInstance_0(), l_resource) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -125,7 +125,7 @@ NotificationUtil__m_notify_3__pOSS__xCommand_String_String() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(NotificationUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_NOT_IMPLEMENTED(l_commonStrings)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(NotificationUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_NOT_IMPLEMENTED(l_commonStrings)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

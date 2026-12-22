@@ -49,13 +49,13 @@ ImageArrayBaseRotationAnimation__init_3() {
     (( l_originalImageArray = p_originalImageArray ))
     (( l_angleInfo = p_angleInfo ))
     (( l_animationBehavior = p_animationBehavior ))
-    (( RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI(jidiv(360, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior) ))
+    (( RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI__xint(jidiv(360, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( ImageArrayBaseRotationAnimation__initFields(this) ))
     (( ImageArrayBaseRotationAnimation__uset_originalImageArray(this, l_originalImageArray) ))
-    (( jm_setImageArray_1__hU(this, jm_getImageArray_1__hA__xImageA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray)) ))
+    (( jm_setImageArray_1__hA__xImageA(this, jm_getImageArray_1__hA__xImageA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -89,7 +89,7 @@ ImageArrayBaseRotationAnimation__m_setAlpha_1__pI() {
     local -i l_alpha=0 l_index=0
     (( l_alpha = p_alpha ))
     if (( jt(jb((ImageArrayBaseRotationAnimation__uget_alphaP(this) != l_alpha))) )); then
-        (( RotationAnimation__m_setAlpha_1__hI(this, l_alpha) ))
+        (( RotationAnimation__m_setAlpha_1__hI__xint(this, l_alpha) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -101,7 +101,7 @@ ImageArrayBaseRotationAnimation__m_setAlpha_1__pI() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setAlpha_4__hOOII__x0_0_int_int(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this)) ))
+        (( jm_setAlpha_4__hOOII__xImage_Image_int_int(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -120,7 +120,7 @@ ImageArrayBaseRotationAnimation__m_nextRotation_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAlpha_4__hOOII__x0_0_int_int(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this)) ))
+    (( jm_setAlpha_4__hOOII__xImage_Image_int_int(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -142,7 +142,7 @@ ImageArrayBaseRotationAnimation__m_previousRotation_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAlpha_4__hOOII__x0_0_int_int(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this)) ))
+    (( jm_setAlpha_4__hOOII__xImage_Image_int_int(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -157,7 +157,7 @@ ImageArrayBaseRotationAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index2=${2/#$jMIN/$jMINX}
     local -i l_index2=0 l_index=0
     (( l_index2 = p_index2 ))
-    (( RotationAnimation__m_setFrame_1__hI(this, l_index2) ))
+    (( RotationAnimation__m_setFrame_1__hI__xint(this, l_index2) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -165,7 +165,7 @@ ImageArrayBaseRotationAnimation__m_setFrame_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAlpha_4__hOOII__x0_0_int_int(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this)) ))
+    (( jm_setAlpha_4__hOOII__xImage_Image_int_int(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -198,7 +198,7 @@ ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ImageArrayBaseRotationAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(ImageArrayBaseRotationAnimation__uget_totalFrames(this))) ))
+    (( ImageArrayBaseRotationAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(ImageArrayBaseRotationAnimation__uget_totalFrames(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -211,7 +211,7 @@ ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
     (( l_graphics = p_graphics ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_drawImage_4__hOIII__x0_int_int_int(l_graphics, ImageArrayBaseRotationAnimation__uget_currentImage(this), l_x, l_y, ImageArrayBaseRotationAnimation__uget_anchor(this)) ))
+    (( jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, ImageArrayBaseRotationAnimation__uget_currentImage(this), l_x, l_y, ImageArrayBaseRotationAnimation__uget_anchor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -220,7 +220,7 @@ ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
 functions -M ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 ImageArrayBaseRotationAnimation__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N75223=0 l_size=0 jfirst_N75392=0
+    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N75579=0 l_size=0 jfirst_N75783=0
     (( l_disposalUtil = DisposalUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -230,16 +230,16 @@ ImageArrayBaseRotationAnimation__m_close_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75223 = 1 ))
+    (( jfirst_N75579 = 1 ))
     while true; do
-        if (( (!jfirst_N75223) )); then
+        if (( (!jfirst_N75579) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75223 = 0 ))
+        (( jfirst_N75579 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
-        (( jm_disposeImage_1__hO(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index)) ))
+        (( jm_disposeImage_1__hO__xImage(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -252,16 +252,16 @@ ImageArrayBaseRotationAnimation__m_close_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75392 = 1 ))
+    (( jfirst_N75783 = 1 ))
     while true; do
-        if (( (!jfirst_N75392) )); then
+        if (( (!jfirst_N75783) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75392 = 0 ))
+        (( jfirst_N75783 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_disposeImage_1__hO(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index)) ))
+        (( jm_disposeImage_1__hO__xImage(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -269,7 +269,7 @@ ImageArrayBaseRotationAnimation__m_close_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_disposeImage_1__hO(l_disposalUtil, ImageArrayBaseRotationAnimation__uget_currentImage(this)) ))
+    (( jm_disposeImage_1__hO__xImage(l_disposalUtil, ImageArrayBaseRotationAnimation__uget_currentImage(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -278,7 +278,7 @@ ImageArrayBaseRotationAnimation__m_close_0() {
 functions -M ImageArrayBaseRotationAnimation__m_close_0 1 1
 ImageArrayBaseRotationAnimation__m_finalize_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N75681=0 l_size=0 jfirst_N75850=0
+    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N76120=0 l_size=0 jfirst_N76324=0
     (( l_disposalUtil = DisposalUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -288,16 +288,16 @@ ImageArrayBaseRotationAnimation__m_finalize_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75681 = 1 ))
+    (( jfirst_N76120 = 1 ))
     while true; do
-        if (( (!jfirst_N75681) )); then
+        if (( (!jfirst_N76120) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75681 = 0 ))
+        (( jfirst_N76120 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
-        (( jm_disposeImage_1__hO(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index)) ))
+        (( jm_disposeImage_1__hO__xImage(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -310,16 +310,16 @@ ImageArrayBaseRotationAnimation__m_finalize_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75850 = 1 ))
+    (( jfirst_N76324 = 1 ))
     while true; do
-        if (( (!jfirst_N75850) )); then
+        if (( (!jfirst_N76324) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75850 = 0 ))
+        (( jfirst_N76324 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_disposeImage_1__hO(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index)) ))
+        (( jm_disposeImage_1__hO__xImage(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -327,7 +327,7 @@ ImageArrayBaseRotationAnimation__m_finalize_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_disposeImage_1__hO(l_disposalUtil, ImageArrayBaseRotationAnimation__uget_currentImage(this)) ))
+    (( jm_disposeImage_1__hO__xImage(l_disposalUtil, ImageArrayBaseRotationAnimation__uget_currentImage(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -113,11 +113,11 @@ HighScoreUtil__m_update_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
     local -i l_name=0
     (( l_name = p_name ))
-    (( jm_save_3__hOOS__x0_0_String(HighScoreNamePersistanceSingleton__s_getInstance_0(), HighScoreUtil__uget_abeClientInformation(this), HighScoreUtil__uget_gameInfo(this), l_name) ))
+    (( jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(HighScoreNamePersistanceSingleton__s_getInstance_0(), HighScoreUtil__uget_abeClientInformation(this), HighScoreUtil__uget_gameInfo(this), l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setName_1__hS(HighScoreUtil__uget_highScore(this), l_name) ))
+    (( jm_setName_1__hS__xString(HighScoreUtil__uget_highScore(this), l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -126,8 +126,8 @@ HighScoreUtil__m_update_1__pS() {
 functions -M HighScoreUtil__m_update_1__pS 2 2
 HighScoreUtil__m_saveHighScore_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_highScores=0 l_highScoresAsString=0 l_index=0 jfirst_N80167=0
-    (( jm_putF_3__hSOS__xString_0_String(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str(jr_lit(jls_a3e56dd859883685))) ))
+    local -i l_size=0 l_highScores=0 l_highScoresAsString=0 l_index=0 jfirst_N80369=0
+    (( jm_putF_3__hSOS__xString_Any_String(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str(jr_lit(jls_a3e56dd859883685))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,11 +136,11 @@ HighScoreUtil__m_saveHighScore_0() {
         (( 0 )); return
     fi
     if (( jt(jb((jt(HighScoreUtil__uget_firstTime(this)) && jt(jb((l_size == 0)))))) )); then
-        (( jm_putF_3__hSOS__xString_0_String(HighScoreUtil__uget_logUtil(this), jr_str(jr_lit(jls_09b0612f2607d98c)), this, jr_str(jr_lit(jls_a3e56dd859883685))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(HighScoreUtil__uget_logUtil(this), jr_str(jr_lit(jls_09b0612f2607d98c)), this, jr_str(jr_lit(jls_a3e56dd859883685))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_fetchHighScores_2__hOO(HighScoreUtil__uget_highScoresFactoryInterface(this), HighScoreUtil__uget_gameInfo(this), this) ))
+        (( jm_fetchHighScores_2__hOO__xGameInfo_HighScoresResultsListener(HighScoreUtil__uget_highScoresFactoryInterface(this), HighScoreUtil__uget_gameInfo(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -149,12 +149,12 @@ HighScoreUtil__m_saveHighScore_0() {
     (( l_highScores = 0 ))
     (( l_highScoresAsString = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N80167 = 1 ))
+    (( jfirst_N80369 = 1 ))
     while true; do
-        if (( (!jfirst_N80167) )); then
+        if (( (!jfirst_N80369) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80167 = 0 ))
+        (( jfirst_N80369 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -162,7 +162,7 @@ HighScoreUtil__m_saveHighScore_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addHighScore_1__hO(l_highScores, HighScoreUtil__uget_highScore(this)) ))
+        (( jm_addHighScore_1__hO__xHighScore(l_highScores, HighScoreUtil__uget_highScore(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -170,7 +170,7 @@ HighScoreUtil__m_saveHighScore_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_be407255949b5b85))), l_highScoresAsString)), this, jr_str(jr_lit(jls_a3e56dd859883685))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_be407255949b5b85))), l_highScoresAsString)), this, jr_str(jr_lit(jls_a3e56dd859883685))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -178,7 +178,7 @@ HighScoreUtil__m_saveHighScore_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHighScoresArray_1__hA(HighScoreUtil__uget_highScoresHelper(this), HighScoreUtil__uget_highScoresArray(this)) ))
+    (( jm_setHighScoresArray_1__hA__xHighScoresA(HighScoreUtil__uget_highScoresHelper(this), HighScoreUtil__uget_highScoresArray(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -193,7 +193,7 @@ HighScoreUtil__m_submit_1__pO__xMyCanvas() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_commandAction_2__hOO__x0_MyCanvas(l_commandListener, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND(), l_myCanvas) ))
+    (( jm_commandAction_2__hOO__xCommand_Displayable(l_commandListener, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND(), l_myCanvas) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

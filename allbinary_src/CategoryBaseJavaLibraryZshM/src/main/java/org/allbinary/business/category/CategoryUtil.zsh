@@ -80,7 +80,7 @@ CategoryUtil__s_getNameFromNode_1__pO() {
     if (( jt(jb((l_attrNode != 0))) )); then
         (( jm_getValue_0(l_attrNode) )); return
     else
-        (( l_labelNode = DomSearchHelper__s_getNodeNoThrow_2__hSU__xString_0(jgetf_LABEL(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
+        (( l_labelNode = DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList(jgetf_LABEL(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_node)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

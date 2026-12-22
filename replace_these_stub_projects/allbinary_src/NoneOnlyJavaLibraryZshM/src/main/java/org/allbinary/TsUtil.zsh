@@ -84,7 +84,7 @@ TsUtil__m_waitFor_2__pOL__xAny_long() {
     (( l_any = p_any ))
     (( l_timeoutMillis = p_timeoutMillis ))
     (( l_anyType = l_any ))
-    (( jm_wait_1__hL(l_anyType, l_timeoutMillis) ))
+    (( jm_wait_1__hO__xObject(l_anyType, l_timeoutMillis) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -123,7 +123,7 @@ TsUtil__m_equalsNotstring_2__pOO__xAny_Any() {
     local -i l_anyType=0 l_object2=0
     (( l_anyType = p_anyType ))
     (( l_object2 = p_object2 ))
-    (( jm_equals_1__hO__xAny(l_anyType, l_object2) )); return
+    (( jm_equals_1__hO__xObject(l_anyType, l_object2) )); return
     (( 0 )); return
 }
 functions -M TsUtil__m_equalsNotstring_2__pOO__xAny_Any 3 3

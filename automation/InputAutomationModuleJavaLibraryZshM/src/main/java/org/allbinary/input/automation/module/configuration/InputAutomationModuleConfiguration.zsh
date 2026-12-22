@@ -100,11 +100,11 @@ InputAutomationModuleConfiguration__init_3() {
         (( 0 )); return
     fi
     (( InputAutomationModuleConfiguration__initFields(this) ))
-    (( jm_setName_1__hS(this, l_name) ))
+    (( jm_setName_1__hS__xString(this, l_name) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setClassName_1__hS(this, l_className) ))
+    (( jm_setClassName_1__hS__xString(this, l_className) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -140,7 +140,7 @@ InputAutomationModuleConfiguration__init_1() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setClassName_1__hS(this, jr_classNameOf(InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this))) ))
+    (( jm_setClassName_1__hS__xString(this, jr_classNameOf(InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -174,7 +174,7 @@ InputAutomationModuleConfiguration__m_init_2__pOO__xAbeClientInformationInterfac
             (( 0 )); return
         fi
         if (( jt(jb((l_classNameNode != 0))) )); then
-            (( jm_setClassName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode)) ))
+            (( jm_setClassName_1__hS__xString(this, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -183,13 +183,13 @@ InputAutomationModuleConfiguration__m_init_2__pOO__xAbeClientInformationInterfac
                 (( 0 )); return
             fi
         else
-            (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_str(jr_lit(jls_6cc8399f78cc23ac)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_str(jr_lit(jls_6cc8399f78cc23ac)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
     else
-        (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(InputAutomationData__sget_NAME(), jr_str(jr_lit(jls_e73cf43d7e0f623e))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(InputAutomationData__sget_NAME(), jr_str(jr_lit(jls_e73cf43d7e0f623e))), this, jr_str(jr_lit(jls_2df6bd72b229b6d4))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -202,11 +202,11 @@ InputAutomationModuleConfiguration__m_init_1__pO__xAbeClientInformationInterface
     local -i l_abeClientInformation=0 l_e=0
     (( l_abeClientInformation = p_abeClientInformation ))
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5e76f9640107b2bb)), InputAutomationModuleConfiguration__u_getName_0(this)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5e76f9640107b2bb)), InputAutomationModuleConfiguration__u_getName_0(this)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f95cfb631e762aa9)), InputAutomationModuleConfiguration__uget_className(this)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f95cfb631e762aa9)), InputAutomationModuleConfiguration__uget_className(this)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -219,7 +219,7 @@ InputAutomationModuleConfiguration__m_init_1__pO__xAbeClientInformationInterface
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(InputAutomationModuleConfiguration__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationModuleConfiguration__uget_commonStrings(this)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(InputAutomationModuleConfiguration__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationModuleConfiguration__uget_commonStrings(this)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -264,7 +264,7 @@ InputAutomationModuleConfiguration__m_setName_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_name=${2/#$jMIN/$jMINX}
     local -i l_name=0
     (( l_name = p_name ))
-    (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5e76f9640107b2bb)), l_name), this, jr_str(jr_lit(jls_d052f719fdfc2f25))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5e76f9640107b2bb)), l_name), this, jr_str(jr_lit(jls_d052f719fdfc2f25))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -282,7 +282,7 @@ InputAutomationModuleConfiguration__m_setClassName_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_className=${2/#$jMIN/$jMINX}
     local -i l_className=0
     (( l_className = p_className ))
-    (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1a92eb74f2674f1e)), l_className), this, jr_str(jr_lit(jls_ae97a0f420211868))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1a92eb74f2674f1e)), l_className), this, jr_str(jr_lit(jls_ae97a0f420211868))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -300,12 +300,12 @@ InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO__x
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationModuleInterface=${2/#$jMIN/$jMINX}
     local -i l_inputAutomationModuleInterface=0
     (( l_inputAutomationModuleInterface = p_inputAutomationModuleInterface ))
-    (( jm_putF_3__hSOS__xString_0_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_332da6b54de7f64c)), jr_strOf(l_inputAutomationModuleInterface)), this, jr_str(jr_lit(jls_477161e3ec34e045))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_332da6b54de7f64c)), jr_strOf(l_inputAutomationModuleInterface)), this, jr_str(jr_lit(jls_477161e3ec34e045))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( InputAutomationModuleConfiguration__uset_inputAutomationModuleInterface(this, l_inputAutomationModuleInterface) ))
-    (( jm_setName_1__hS(this, jm_getName_0(InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this))) ))
+    (( jm_setName_1__hS__xString(this, jm_getName_0(InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -44,8 +44,8 @@ GeneratorStoreFrontContextView__init_1() {
         (( 0 )); return
     fi
     (( GeneratorStoreFrontContextView__initFields(this) ))
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(GeneratorStoreFrontContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(GeneratorStoreFrontContextView__uget_commonStrings(this))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(GeneratorStoreFrontContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(GeneratorStoreFrontContextView__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -71,11 +71,11 @@ GeneratorStoreFrontContextView__m_view_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_group=${2/#$jMIN/$jMINX}
     local -i l_group=0 l_result=0
     (( l_group = p_group ))
-    (( l_result = jm_generateComponentsFromObjectConfig_3__hUUS__x0_0_String(TransformsGeneratorUtil__s_getInstance_0(), GeneratorStoreFrontContextView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this), l_group) ))
+    (( l_result = jm_generateComponentsFromObjectConfig_3__hOOS__xAbeClientInformationInterface_TransformInfoInterface_String(TransformsGeneratorUtil__s_getInstance_0(), GeneratorStoreFrontContextView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this), l_group) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_JSPEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_result )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -87,20 +87,20 @@ GeneratorStoreFrontContextView__m_view_1__pS() {
 functions -M GeneratorStoreFrontContextView__m_view_1__pS 2 2
 GeneratorStoreFrontContextView__m_view_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i jret_N70291=0 l_e=0
+    local -i jret_N70360=0 l_e=0
     while true; do
-        (( jret_N70291 = jm_view_1__hS(this, jgetf_ALL(TransformInfosData__s_getInstance_0())) ))
+        (( jret_N70360 = jm_view_1__hS__xString(this, jgetf_ALL(TransformInfosData__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70291 )); return
+        (( jret_N70360 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(GeneratorStoreFrontContextView__uget_logUtil(this), jgetf_EXCEPTION(GeneratorStoreFrontContextView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(GeneratorStoreFrontContextView__uget_logUtil(this), jgetf_EXCEPTION(GeneratorStoreFrontContextView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

@@ -36,13 +36,13 @@ CompoundRotationAnimation__init_2() {
     local -i l_animationInterfaceArray=0 l_animationBehavior=0
     (( l_animationInterfaceArray = p_animationInterfaceArray ))
     (( l_animationBehavior = p_animationBehavior ))
-    (( RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), l_animationBehavior) ))
+    (( RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI__xshort(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI__xint(4), l_animationBehavior) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( CompoundRotationAnimation__initFields(this) ))
     (( CompoundRotationAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
-    (( CompoundRotationAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(CompoundRotationAnimation__uget_animationInterfaceArray(this)))) ))
+    (( CompoundRotationAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(jr_alen(CompoundRotationAnimation__uget_animationInterfaceArray(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -65,7 +65,7 @@ CompoundRotationAnimation__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_setFrame_1__hI(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(this))), l_index) ))
+    (( jm_setFrame_1__hI__xint(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(this))), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -183,7 +183,7 @@ CompoundRotationAnimation__m_nextAnimation_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrame_1__hI(this, l_frame) ))
+    (( jm_setFrame_1__hI__xint(this, l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -201,7 +201,7 @@ CompoundRotationAnimation__m_previousAnimation_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrame_1__hI(this, l_frame) ))
+    (( jm_setFrame_1__hI__xint(this, l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -216,11 +216,11 @@ CompoundRotationAnimation__m_setAnimation_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setIndex_1__hI(CompoundRotationAnimation__uget_circularIndexUtil(this), l_index) ))
+    (( jm_setIndex_1__hI__xint(CompoundRotationAnimation__uget_circularIndexUtil(this), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrame_1__hI(this, l_frame) ))
+    (( jm_setFrame_1__hI__xint(this, l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -253,7 +253,7 @@ CompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_newAngle=${2/#$jMIN/$jMINX}
     local -i l_newAngle=0
     (( l_newAngle = p_newAngle ))
-    (( jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle)) ))
+    (( jm_adjustFrame_1__hI__xshort(this, jm_getValue_0(l_newAngle)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -264,7 +264,7 @@ CompoundRotationAnimation__m_adjustFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
     (( l_angle = p_angle ))
-    (( jm_adjustFrame_1__hI(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle) ))
+    (( jm_adjustFrame_1__hI__xshort(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -293,12 +293,12 @@ CompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimatio
 functions -M CompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA 2 2
 CompoundRotationAnimation__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_index=0 jfirst_N71590=0
+    local -i l_gl=0 l_index=0 jfirst_N71947=0
     (( l_gl = p_gl ))
     (( l_index = jr_alen(CompoundRotationAnimation__uget_animationInterfaceArray(this)) ))
-    (( jfirst_N71590 = 1 ))
+    (( jfirst_N71947 = 1 ))
     while true; do
-        (( jfirst_N71590 = 0 ))
+        (( jfirst_N71947 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi

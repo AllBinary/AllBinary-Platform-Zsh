@@ -95,7 +95,7 @@ DataOutputStreamFactory__m_getInstance_2__pSS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileStreamFactory, l_filePath, l_fileName) ))
+    (( l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS__xString_String(l_fileStreamFactory, l_filePath, l_fileName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

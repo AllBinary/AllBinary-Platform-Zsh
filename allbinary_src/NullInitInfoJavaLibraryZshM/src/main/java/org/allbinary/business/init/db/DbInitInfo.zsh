@@ -62,7 +62,7 @@ DbInitInfo__m_getUrl_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( PreLogUtil__s_put_3__hSOS__xString_0_String(jr_concat(jr_str(jr_lit(jls_9b7bf1f1acb33b8a)), l_url), this, jr_str(jr_lit(jls_394837f868976292))) ))
+    (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jr_concat(jr_str(jr_lit(jls_9b7bf1f1acb33b8a)), l_url), this, jr_str(jr_lit(jls_394837f868976292))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

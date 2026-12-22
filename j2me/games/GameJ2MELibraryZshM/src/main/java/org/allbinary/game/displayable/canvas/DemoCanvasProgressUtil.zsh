@@ -72,7 +72,7 @@ DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_startBackground_1__hZ(l_progressCanvas, l_background) ))
+    (( jm_startBackground_1__hZ__xboolean(l_progressCanvas, l_background) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,11 +88,11 @@ DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setDefaultPaintableInterface_1__hO__xPaintableComposite(l_demoCanvas, PaintableComposite__new_1(l_paintableArray)) ))
+    (( jm_setDefaultPaintableInterface_1__hO__xPaintable(l_demoCanvas, PaintableComposite__new_1(l_paintableArray)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPaintableInterface_1__hU(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas)) ))
+    (( jm_setPaintableInterface_1__hO__xPaintableInterface(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

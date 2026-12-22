@@ -74,11 +74,11 @@ CommonSeps__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CommonSeps__uset_COLON_SEP(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CommonSeps__uget_COLON(this)), CommonSeps__uget_SPACE(this)))) ))
+    (( CommonSeps__uset_COLON_SEP(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), CommonSeps__uget_COLON(this)), CommonSeps__uget_SPACE(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CommonSeps__uset_COMMA_SEP(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CommonSeps__uget_COMMA(this)), CommonSeps__uget_SPACE(this)))) ))
+    (( CommonSeps__uset_COMMA_SEP(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), CommonSeps__uget_COMMA(this)), CommonSeps__uget_SPACE(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

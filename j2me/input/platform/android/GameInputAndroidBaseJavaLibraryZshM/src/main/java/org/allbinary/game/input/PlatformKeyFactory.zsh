@@ -73,7 +73,7 @@ PlatformKeyFactory__m_getString_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_keyCode=${2/#$jMIN/$jMINX}
     local -i l_keyCode=0
     (( l_keyCode = p_keyCode ))
-    (( AndroidGameKey__s_getString_1__hI(l_keyCode) )); return
+    (( AndroidGameKey__s_getString_1__hI__xint(l_keyCode) )); return
     (( 0 )); return
 }
 functions -M PlatformKeyFactory__m_getString_1__pI 2 2

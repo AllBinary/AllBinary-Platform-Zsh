@@ -36,7 +36,7 @@ Scoreable__clinit() {
     fi
     (( Scoreable__sinit = 1 ))
     (( Object__clinit() ))
-    (( Scoreable__sv_ID = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 3) ))
+    (( Scoreable__sv_ID = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 3) ))
     (( 0 )); return
 }
 functions -M Scoreable__clinit 0 0

@@ -79,11 +79,11 @@ HtmlCell__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( HtmlCell__u_addAttribute_2__hSS(this, HtmlCell__uget_HEIGHT(this), HtmlCell__uget_height(this)) ))
+    (( HtmlCell__u_addAttribute_2__hSS__xString_String(this, HtmlCell__uget_HEIGHT(this), HtmlCell__uget_height(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( HtmlCell__u_addAttribute_2__hSS(this, HtmlCell__uget_WIDTH(this), HtmlCell__uget_width(this)) ))
+    (( HtmlCell__u_addAttribute_2__hSS__xString_String(this, HtmlCell__uget_WIDTH(this), HtmlCell__uget_width(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -112,7 +112,7 @@ HtmlCell__m_addText_1__pS() {
 functions -M HtmlCell__m_addText_1__pS 2 2
 HtmlCell__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringUtil=0 l_result=0 l_attributeKeys=0 l_attributeSize=0 l_i=0 jfirst_N67293=0 l_key=0 l_value=0
+    local -i l_stringUtil=0 l_result=0 l_attributeKeys=0 l_attributeSize=0 l_i=0 jfirst_N67421=0 l_key=0 l_value=0
     (( l_stringUtil = StringUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -133,12 +133,12 @@ HtmlCell__m_toString_0() {
     (( l_result = jr_concat(l_result, HtmlCell__uget_START(this)) ))
     (( l_result = jr_concat(l_result, jr_str(jr_lit(jls_9286618fe0b2c104))) ))
     (( l_i = 0 ))
-    (( jfirst_N67293 = 1 ))
+    (( jfirst_N67421 = 1 ))
     while true; do
-        if (( (!jfirst_N67293) )); then
+        if (( (!jfirst_N67421) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N67293 = 0 ))
+        (( jfirst_N67421 = 0 ))
         if (( (!jt(jb((l_i < l_attributeSize)))) )); then
             break
         fi

@@ -82,8 +82,8 @@ TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClien
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoInterface = p_transformInfoInterface ))
     (( l_group = p_group ))
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7bc4797763fc477f)), l_group), this, jr_str(jr_lit(jls_63490a0f98068c92))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7bc4797763fc477f)), l_group), this, jr_str(jr_lit(jls_63490a0f98068c92))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -98,8 +98,8 @@ TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClien
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_40273e07bc5456f8)), l_group), this, jr_str(jr_lit(jls_63490a0f98068c92))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_40273e07bc5456f8)), l_group), this, jr_str(jr_lit(jls_63490a0f98068c92))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -112,45 +112,45 @@ TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClien
 functions -M TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClientInformationInterface_TransformInfoInterface_String 4 4
 TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_transformInfoObjectConfigInterface=${3/#$jMIN/$jMINX} p_transformInfoInterface=${4/#$jMIN/$jMINX} p_group=${5/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_transformInfoObjectConfigInterface=0 l_transformInfoInterface=0 l_group=0 l_transformInfoObjectConfigComponentVector=0 l_stringBuffer=0 l_size=0 l_index=0 jfirst_N70744=0 l_transformInfoObjectConfigComponent=0
+    local -i l_abeClientInformation=0 l_transformInfoObjectConfigInterface=0 l_transformInfoInterface=0 l_group=0 l_transformInfoObjectConfigComponentVector=0 l_stringBuffer=0 l_size=0 l_index=0 jfirst_N70938=0 l_transformInfoObjectConfigComponent=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_transformInfoObjectConfigInterface = p_transformInfoObjectConfigInterface ))
     (( l_transformInfoInterface = p_transformInfoInterface ))
     (( l_group = p_group ))
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7bc4797763fc477f)), l_group), this, jr_str(jr_lit(jls_2eb23a6fcb007e5d))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7bc4797763fc477f)), l_group), this, jr_str(jr_lit(jls_2eb23a6fcb007e5d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_transformInfoObjectConfigComponentVector = jm_getTransformsGroup_1__hS(l_transformInfoObjectConfigInterface, l_group) ))
+    (( l_transformInfoObjectConfigComponentVector = jm_getTransformsGroup_1__hS__xString(l_transformInfoObjectConfigInterface, l_group) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_75b7af2917501cea))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_75b7af2917501cea))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_transformInfoObjectConfigComponentVector)) ))
+        (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(l_transformInfoObjectConfigComponentVector)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0c3c00213e1c6629))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_0c3c00213e1c6629))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_group) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_group) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_putF_3__hSOS__xString_0_String(TransformsGeneratorUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_2eb23a6fcb007e5d))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(TransformsGeneratorUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_2eb23a6fcb007e5d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -170,16 +170,16 @@ TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClie
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70744 = 1 ))
+    (( jfirst_N70938 = 1 ))
     while true; do
-        if (( (!jfirst_N70744) )); then
+        if (( (!jfirst_N70938) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70744 = 0 ))
+        (( jfirst_N70938 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_transformInfoObjectConfigComponent = jm_get_1__hI(l_transformInfoObjectConfigComponentVector, l_index) ))
+        (( l_transformInfoObjectConfigComponent = jm_get_1__hI__xint(l_transformInfoObjectConfigComponentVector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -191,8 +191,8 @@ TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClie
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_86d0c5126c67db14)), l_group), this, jr_str(jr_lit(jls_2eb23a6fcb007e5d))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_86d0c5126c67db14)), l_group), this, jr_str(jr_lit(jls_2eb23a6fcb007e5d))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -203,15 +203,15 @@ TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClie
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_47aa1035c13ff688))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_47aa1035c13ff688))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_getName_0(l_transformInfoInterface)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_getName_0(l_transformInfoInterface)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f183b925d42a0528))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_f183b925d42a0528))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

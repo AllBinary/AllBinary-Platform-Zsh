@@ -40,7 +40,7 @@ NativeLibraryHelperWrapper__init_1() {
         (( 0 )); return
     fi
     (( NativeLibraryHelperWrapper__initFields(this) ))
-    (( jm_setLibraryName_1__hS(this, l_libraryName) ))
+    (( jm_setLibraryName_1__hS__xString(this, l_libraryName) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -90,7 +90,7 @@ NativeLibraryHelperWrapper__m_load_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( NativeLibraryHelperWrapper__uset_anyType(this, jm_newInstance_1__hA__xAnyA(l_constructor, l_params)) ))
+    (( NativeLibraryHelperWrapper__uset_anyType(this, jm_newInstance_1__hA__xObjectA(l_constructor, l_params)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,7 +102,7 @@ NativeLibraryHelperWrapper__m_load_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_invoke_2__hON(l_method, NativeLibraryHelperWrapper__uget_anyType(this), 0) ))
+    (( jm_invoke_2__hON__xObject_0(l_method, NativeLibraryHelperWrapper__uget_anyType(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

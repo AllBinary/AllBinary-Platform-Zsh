@@ -89,7 +89,7 @@ GLUtil__m_makeFloatBuffer3_3__pDDD() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_order_1__hU(l_b, ByteOrder__s_nativeOrder_0()) ))
+    (( jm_order_1__hO__xByteOrder(l_b, ByteOrder__s_nativeOrder_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,7 +109,7 @@ GLUtil__m_makeFloatBuffer3_3__pDDD() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0) ))
+    (( jm_position_2__hOI__xBuffer_int(this, l_buffer, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -128,7 +128,7 @@ GLUtil__m_makeFloatBuffer4_4__pDDDD() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_order_1__hU(l_b, ByteOrder__s_nativeOrder_0()) ))
+    (( jm_order_1__hO__xByteOrder(l_b, ByteOrder__s_nativeOrder_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -152,7 +152,7 @@ GLUtil__m_makeFloatBuffer4_4__pDDDD() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0) ))
+    (( jm_position_2__hOI__xBuffer_int(this, l_buffer, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -164,11 +164,11 @@ GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer() {
     local -i this=${1/#$jMIN/$jMINX} p_byteBuffer=${2/#$jMIN/$jMINX}
     local -i l_byteBuffer=0 l_b=0 l_buffer=0 l_unsigned=0 l_v=0
     (( l_byteBuffer = p_byteBuffer ))
-    (( l_b = ByteBuffer__s_allocateDirect_1__hU(ji((jm_limit_0(l_byteBuffer) * GLUtil__uget_BYTES_PER_FLOAT(this)))) ))
+    (( l_b = ByteBuffer__s_allocateDirect_1__hI(ji((jm_limit_0(l_byteBuffer) * GLUtil__uget_BYTES_PER_FLOAT(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_order_1__hU(l_b, ByteOrder__s_nativeOrder_0()) ))
+    (( jm_order_1__hO__xByteOrder(l_b, ByteOrder__s_nativeOrder_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -179,7 +179,7 @@ GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer() {
     (( l_unsigned = 0 ))
     (( l_v = 0 ))
     while (( (jt(jm_hasRemaining_0(l_byteBuffer)) && (jexc == 0)) )); do
-        (( l_unsigned = (((ji(jm_get_0(l_byteBuffer))) & 255)) ))
+        (( l_unsigned = (((jm_get_0(l_byteBuffer)) & 255)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -192,7 +192,7 @@ GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0) ))
+    (( jm_position_2__hOI__xBuffer_int(this, l_buffer, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -211,7 +211,7 @@ GLUtil__m_position_2__pOI__xBuffer_int() {
 functions -M GLUtil__m_position_2__pOI__xBuffer_int 3 3
 GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float() {
     local -i this=${1/#$jMIN/$jMINX} p_uvs=${2/#$jMIN/$jMINX} p_angleDegrees=${3/#$jMIN/$jMINX} p_pivotU=${4/#$jMIN/$jMINX} p_pivotV=${5/#$jMIN/$jMINX}
-    local -i l_uvs=0 l_angleDegrees=0 l_pivotU=0 l_pivotV=0 l_angleRad=0 l_cosA=0 l_sinA=0 l_i=0 jfirst_N67646=0 l_u=0 l_v=0 l_du=0 l_dv=0 l_ru=0 l_rv=0
+    local -i l_uvs=0 l_angleDegrees=0 l_pivotU=0 l_pivotV=0 l_angleRad=0 l_cosA=0 l_sinA=0 l_i=0 jfirst_N67877=0 l_u=0 l_v=0 l_du=0 l_dv=0 l_ru=0 l_rv=0
     (( l_uvs = p_uvs ))
     (( l_angleDegrees = p_angleDegrees ))
     (( l_pivotU = p_pivotU ))
@@ -229,12 +229,12 @@ GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N67646 = 1 ))
+    (( jfirst_N67877 = 1 ))
     while true; do
-        if (( (!jfirst_N67646) )); then
+        if (( (!jfirst_N67877) )); then
             (( l_i = ji((l_i + 2)) ))
         fi
-        (( jfirst_N67646 = 0 ))
+        (( jfirst_N67877 = 0 ))
         if (( ((!jt(jb((l_i < jr_alen(l_uvs))))) || (jexc != 0)) )); then
             break
         fi

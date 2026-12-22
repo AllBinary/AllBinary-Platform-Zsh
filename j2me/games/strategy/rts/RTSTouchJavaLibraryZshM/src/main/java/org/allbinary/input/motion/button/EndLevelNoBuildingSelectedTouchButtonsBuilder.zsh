@@ -59,7 +59,7 @@ EndLevelNoBuildingSelectedTouchButtonsBuilder__m_getList_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_list=0 l_e=0
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_logUtil(this), jgetf_START(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_logUtil(this), jgetf_START(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -67,11 +67,11 @@ EndLevelNoBuildingSelectedTouchButtonsBuilder__m_getList_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addAllList_1__hU(l_list, jm_getList_0(BasicTouchButtonsBuilder__new_0())) ))
+        (( jm_addAllList_1__hO__xBasicArrayList(l_list, jm_getList_0(BasicTouchButtonsBuilder__new_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addAllList_1__hU(l_list, jm_getList_0(BuildingScrollTouchButtonsBuilder__new_0())) ))
+        (( jm_addAllList_1__hO__xBasicArrayList(l_list, jm_getList_0(BuildingScrollTouchButtonsBuilder__new_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -85,7 +85,7 @@ EndLevelNoBuildingSelectedTouchButtonsBuilder__m_getList_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

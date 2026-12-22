@@ -115,18 +115,18 @@ Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager() {
 functions -M Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager 2 2
 Waypoint__m_releaseCachedPaths_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_columnIndex=0 jfirst_N80683=0 l_rowIndex=0 jfirst_N80691=0 l_pathsList=0
+    local -i l_columnIndex=0 jfirst_N80785=0 l_rowIndex=0 jfirst_N80793=0 l_pathsList=0
     (( l_columnIndex = jr_alen(Waypoint__uget_paths(this)) ))
-    (( jfirst_N80683 = 1 ))
+    (( jfirst_N80785 = 1 ))
     while true; do
-        (( jfirst_N80683 = 0 ))
+        (( jfirst_N80785 = 0 ))
         if (( ((!jt(jb(((l_columnIndex = ((((l_columnIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_rowIndex = jr_alen(Waypoint__uget_paths(this)) ))
-        (( jfirst_N80691 = 1 ))
+        (( jfirst_N80793 = 1 ))
         while true; do
-            (( jfirst_N80691 = 0 ))
+            (( jfirst_N80793 = 0 ))
             if (( ((!jt(jb(((l_rowIndex = ((((l_rowIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
             fi
@@ -187,24 +187,24 @@ Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition() {
 functions -M Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition 2 2
 Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition() {
     local -i this=${1/#$jMIN/$jMINX} p_startGeographicMapCellPosition=${2/#$jMIN/$jMINX}
-    local -i l_startGeographicMapCellPosition=0 l_endGeographicMapCellPosition=0 l_index=0 jfirst_N81561=0
+    local -i l_startGeographicMapCellPosition=0 l_endGeographicMapCellPosition=0 l_index=0 jfirst_N81824=0
     (( l_startGeographicMapCellPosition = p_startGeographicMapCellPosition ))
-    (( l_endGeographicMapCellPosition = jm_getRandom_1__hO(Waypoint__uget_basicArrayListUtil(this), Waypoint__uget_endList(this)) ))
+    (( l_endGeographicMapCellPosition = jm_getRandom_1__hO__xBasicArrayList(Waypoint__uget_basicArrayListUtil(this), Waypoint__uget_endList(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_startGeographicMapCellPosition == l_endGeographicMapCellPosition))) )); then
         (( l_index = ji((jm_size_0(Waypoint__uget_endList(this)) - 1)) ))
-        (( jfirst_N81561 = 1 ))
+        (( jfirst_N81824 = 1 ))
         while true; do
-            if (( (!jfirst_N81561) )); then
+            if (( (!jfirst_N81824) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N81561 = 0 ))
+            (( jfirst_N81824 = 0 ))
             if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_endGeographicMapCellPosition = jm_get_1__hI(Waypoint__uget_endList(this), l_index) ))
+            (( l_endGeographicMapCellPosition = jm_get_1__hI__xint(Waypoint__uget_endList(this), l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -278,7 +278,7 @@ Waypoint__m_createPaths_1__pO__xGeographicMapCellPosition() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_pathFindingInfo = jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray) ))
+    (( l_pathFindingInfo = jm_getInstancePathFindingInfo_2__hOA__xBasicGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -302,7 +302,7 @@ Waypoint__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -322,18 +322,18 @@ Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent() {
 functions -M Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent 2 2
 Waypoint__m_clearPaths_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_columnIndex=0 jfirst_N83182=0 l_rowIndex=0 jfirst_N83190=0
+    local -i l_columnIndex=0 jfirst_N83696=0 l_rowIndex=0 jfirst_N83704=0
     (( l_columnIndex = jr_alen(Waypoint__uget_paths(this)) ))
-    (( jfirst_N83182 = 1 ))
+    (( jfirst_N83696 = 1 ))
     while true; do
-        (( jfirst_N83182 = 0 ))
+        (( jfirst_N83696 = 0 ))
         if (( ((!jt(jb(((l_columnIndex = ((((l_columnIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
         (( l_rowIndex = jr_alen(Waypoint__uget_paths(this)) ))
-        (( jfirst_N83190 = 1 ))
+        (( jfirst_N83704 = 1 ))
         while true; do
-            (( jfirst_N83190 = 0 ))
+            (( jfirst_N83704 = 0 ))
             if (( ((!jt(jb(((l_rowIndex = ((((l_rowIndex - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
             fi
@@ -384,19 +384,19 @@ Waypoint__m_visit_1__pO__xPathFindingLayerInterface() {
             (( 0 )); return
         fi
         while (( (jt(jb((jm_size_0(jm_getConnectedWaypointList_0(this)) > 0))) && (jexc == 0)) )); do
-            (( l_rtsLayer = jm_get_1__hI(jm_getConnectedWaypointList_0(this), 0) ))
+            (( l_rtsLayer = jm_get_1__hI__xint(jm_getConnectedWaypointList_0(this), 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( (jt(jm_isDestroyed_0(l_rtsLayer)) && (jexc == 0)) )); then
-                (( jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer) ))
+                (( jm_remove_1__hO__xAny(jm_getConnectedWaypointList_0(this), l_rtsLayer) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             else
-                (( jm_handleCost_1__hO(l_unitLayer, Waypoint__uget_ownerLayer(this)) ))
+                (( jm_handleCost_1__hO__xPathFindingLayerInterface(l_unitLayer, Waypoint__uget_ownerLayer(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

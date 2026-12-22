@@ -105,17 +105,17 @@ ResourceUtil__m_getResourceAsStream_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0 l_inputStream=0
     (( l_resource = p_resource ))
-    (( l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 2) ))
+    (( l_inputStream = jm_getResourceAsStreamAtStart_2__hSI__xString_int(this, l_resource, 2) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((l_inputStream == 0))) )); then
-        (( l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 1) ))
+        (( l_inputStream = jm_getResourceAsStreamAtStart_2__hSI__xString_int(this, l_resource, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((l_inputStream == 0))) )); then
-            (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_b667dc9f8bec306d))), l_resource)))) ))
+            (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_b667dc9f8bec306d))), l_resource)))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -130,7 +130,7 @@ ResourceUtil__m_getResourceAsStreamAtStart_2__pSI() {
     local -i l_resource=0 l_startIndex=0 l_inputStream=0 l_byteArray=0
     (( l_resource = p_resource ))
     (( l_startIndex = p_startIndex ))
-    (( l_inputStream = FileInputStream__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), ResourceUtil__uget_path(this)), l_resource), ResourceUtil__uget_ext(this)))) ))
+    (( l_inputStream = FileInputStream__new_1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), ResourceUtil__uget_path(this)), l_resource), ResourceUtil__uget_ext(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

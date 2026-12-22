@@ -37,7 +37,7 @@ AcceptableResponseUtil__clinit() {
     (( AcceptableResponseUtil__sinit = 1 ))
     (( Object__clinit() ))
     (( AcceptableResponseUtil__sv_instance = AcceptableResponseUtil__new_0() ))
-    (( jm_hashCode_1__hU(TsUtil__s_getInstance_0(), jgetf_HTML(AcceptableResponseFactory__s_getInstance_0())) ))
+    (( jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), jgetf_HTML(AcceptableResponseFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,7 +87,7 @@ AcceptableResponseUtil__m_get_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(AcceptableResponseUtil__uget_candidateVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(AcceptableResponseUtil__uget_candidateVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M AcceptableResponseUtil__m_get_1__pI 2 2
@@ -95,7 +95,7 @@ AcceptableResponseUtil__m_getTagName_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_get_1__hI(AcceptableResponseUtil__uget_tagNameVector(this), l_index) )); return
+    (( jm_get_1__hI__xint(AcceptableResponseUtil__uget_tagNameVector(this), l_index) )); return
     (( 0 )); return
 }
 functions -M AcceptableResponseUtil__m_getTagName_1__pI 2 2

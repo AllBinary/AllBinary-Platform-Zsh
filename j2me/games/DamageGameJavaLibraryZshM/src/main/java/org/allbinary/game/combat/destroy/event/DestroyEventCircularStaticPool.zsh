@@ -80,7 +80,7 @@ DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_combatGameCanvas=${2/#$jMIN/$jMINX}
     local -i l_combatGameCanvas=0
     (( l_combatGameCanvas = p_combatGameCanvas ))
-    (( jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory(DestroyEventCircularStaticPool__uget_EVENT_POOL(this), DestroyEventFactory__new_1(l_combatGameCanvas)) ))
+    (( jm_initAllBinaryEventCircularPool_1__hO__xAllBinaryEventObjectFactoryInterface(DestroyEventCircularStaticPool__uget_EVENT_POOL(this), DestroyEventFactory__new_1(l_combatGameCanvas)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

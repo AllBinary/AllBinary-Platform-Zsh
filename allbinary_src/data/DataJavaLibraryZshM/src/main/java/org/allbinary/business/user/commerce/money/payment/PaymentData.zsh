@@ -18,8 +18,7 @@
 typeset -gi PaymentData__sinit=0
 typeset -gi PaymentData__sv_MIN=0
 PaymentData__sget_MIN() {
-    (( PaymentData__clinit() ))
-    (( PaymentData__sv_MIN )); return
+    (( 4 )); return
 }
 functions -M PaymentData__sget_MIN 0 0
 PaymentData__sset_MIN() {
@@ -31,8 +30,7 @@ PaymentData__sset_MIN() {
 functions -M PaymentData__sset_MIN 1 1
 typeset -gi PaymentData__sv_MAX=0
 PaymentData__sget_MAX() {
-    (( PaymentData__clinit() ))
-    (( PaymentData__sv_MAX )); return
+    (( 19 )); return
 }
 functions -M PaymentData__sget_MAX 0 0
 PaymentData__sset_MAX() {

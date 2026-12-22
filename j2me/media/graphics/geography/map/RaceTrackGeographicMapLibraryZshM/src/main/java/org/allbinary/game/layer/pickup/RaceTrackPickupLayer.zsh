@@ -51,7 +51,7 @@ RaceTrackPickupLayer__initFields() {
 functions -M RaceTrackPickupLayer__initFields 1 1
 RaceTrackPickupLayer__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( PickupLayer__init_7(this, RaceTrackPickupLayer__uget_NAME(this), RemoteInfo__sget_REMOTE_INFO(), 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), TileLayerPositionIntoViewPosition__new_0()) ))
+    (( PickupLayer__init_7(this, RaceTrackPickupLayer__uget_NAME(this), RemoteInfo__sget_REMOTE_INFO(), 0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY(), jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), TileLayerPositionIntoViewPosition__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -93,12 +93,12 @@ RaceTrackPickupLayer__m_setDestroyed_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_destroyed=${2/#$jMIN/$jMINX}
     local -i l_destroyed=0
     (( l_destroyed = p_destroyed ))
-    (( PickupLayer__m_setDestroyed_1__hZ(this, l_destroyed) ))
+    (( PickupLayer__m_setDestroyed_1__hZ__xboolean(this, l_destroyed) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
-        (( jm_removeListener_1__hO(RaceTrackPickupLayer__uget_viewPositionEventHandler(this), this) ))
+        (( jm_removeListener_1__hO__xEventListenerInterface(RaceTrackPickupLayer__uget_viewPositionEventHandler(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

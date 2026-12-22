@@ -67,7 +67,7 @@ UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCost_1__hS(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getUpgradeCost_0(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getDownGradeCost_0(this)))) ))
+    (( jm_setCost_1__hS__xString(this, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jm_getUpgradeCost_0(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getDownGradeCost_0(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -78,7 +78,7 @@ UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_drawString_4__hSIII(l_graphics, jm_getCost_0(this), jgetf_textX(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), 0) ))
+    (( jm_drawString_4__hSIII__xString_int_int_int(l_graphics, jm_getCost_0(this), jgetf_textX(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

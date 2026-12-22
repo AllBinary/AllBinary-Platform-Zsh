@@ -58,7 +58,7 @@ SelectAdvancedRTSLayerVisitor__new_1() {
 functions -M SelectAdvancedRTSLayerVisitor__new_1 1 1
 SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_selectedLayer=0 l_rtsGameLayer=0 l_assignWaypointsUtil=0 l_list=0 l_currentRTSLayer=0 l_unitLayer=0 l_index=0 jfirst_N78943=0
+    local -i l_anyType=0 l_selectedLayer=0 l_rtsGameLayer=0 l_assignWaypointsUtil=0 l_list=0 l_currentRTSLayer=0 l_unitLayer=0 l_index=0 jfirst_N78995=0
     (( l_anyType = p_anyType ))
     (( l_selectedLayer = l_anyType ))
     if (( (jt(jb((jt(jb((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) && jt(jb((jm_getType_0(l_selectedLayer) == BuildingLayer__s_getStaticType_0())))))) && (jexc == 0)) )); then
@@ -74,22 +74,22 @@ SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny() {
         (( l_currentRTSLayer = 0 ))
         (( l_unitLayer = 0 ))
         (( l_index = ji((jm_size_0(l_list) - 1)) ))
-        (( jfirst_N78943 = 1 ))
+        (( jfirst_N78995 = 1 ))
         while true; do
-            if (( (!jfirst_N78943) )); then
+            if (( (!jfirst_N78995) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N78943 = 0 ))
+            (( jfirst_N78995 = 0 ))
             if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
-            (( l_currentRTSLayer = jm_get_1__hI(l_list, l_index) ))
+            (( l_currentRTSLayer = jm_get_1__hI__xint(l_list, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
             if (( (jt(jb((jm_getType_0(l_currentRTSLayer) == UnitLayer__s_getStaticType_0()))) && (jexc == 0)) )); then
                 (( l_unitLayer = l_currentRTSLayer ))
-                (( jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(l_unitLayer, l_rtsGameLayer) ))
+                (( jm_setParentLayer_1__hO__xPathFindingLayerInterface(l_unitLayer, l_rtsGameLayer) ))
                 if (( (jexc != 0) )); then
                     break
                 fi

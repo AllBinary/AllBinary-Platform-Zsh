@@ -64,14 +64,14 @@ HitPointGameObject__init_4() {
     fi
     (( HitPointGameObject__initFields(this) ))
     if (( (jt(jb((jf(jm_doubleValue_0(jr_aget(jm_getRatios_0(this), ji((jr_alen(l_bufferedImage) - 1))))) < jf(jd(1.0))))) && (jexc == 0)) )); then
-        (( jm_setDamaged_1__hZ(this, 1) ))
+        (( jm_setDamaged_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setDamaged_1__hZ(this, 0) ))
+        (( jm_setDamaged_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -151,35 +151,35 @@ HitPointGameObject__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, HitPointGameObject__uget_HP_LABEL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, HitPointGameObject__uget_HP_LABEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, MeteredGameObject__m_toString_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, MeteredGameObject__m_toString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, HitPointGameObject__uget_IS_DAMAGED_LABEL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, HitPointGameObject__uget_IS_DAMAGED_LABEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isDamaged_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isDamaged_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, HitPointGameObject__uget_IS_CLOSE_DEATH_LABEL(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, HitPointGameObject__uget_IS_CLOSE_DEATH_LABEL(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isCloseDeath_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isCloseDeath_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

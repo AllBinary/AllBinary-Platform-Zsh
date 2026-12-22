@@ -58,7 +58,7 @@ BasketReview__new_0() {
 functions -M BasketReview__new_0 0 0
 BasketReview__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M BasketReview__m_isValid_0 1 1
@@ -66,7 +66,7 @@ BasketReview__m_addItem_1__pO__xItem() {
     local -i this=${1/#$jMIN/$jMINX} p_item=${2/#$jMIN/$jMINX}
     local -i l_item=0
     (( l_item = p_item ))
-    (( jm_add_1__hO__xItem(BasketReview__uget_items(this), l_item) ))
+    (( jm_add_1__hO__xAny(BasketReview__uget_items(this), l_item) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -81,7 +81,7 @@ BasketReview__m_getItems_0() {
 functions -M BasketReview__m_getItems_0 1 1
 BasketReview__m_removeItem_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
-    local -i l_id=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N73337=0 l_item=0
+    local -i l_id=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N73369=0 l_item=0
     (( l_id = p_id ))
     (( l_itemArray = jm_toArray_0(BasketReview__uget_items(this)) ))
     if (( (jexc != 0) )); then
@@ -92,12 +92,12 @@ BasketReview__m_removeItem_1__pS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73337 = 1 ))
+    (( jfirst_N73369 = 1 ))
     while true; do
-        if (( (!jfirst_N73337) )); then
+        if (( (!jfirst_N73369) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73337 = 0 ))
+        (( jfirst_N73369 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -106,7 +106,7 @@ BasketReview__m_removeItem_1__pS() {
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0))) && (jexc == 0)) )); then
-            (( jm_remove_1__hO__xItem(BasketReview__uget_items(this), l_item) ))
+            (( jm_remove_1__hO__xAny(BasketReview__uget_items(this), l_item) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -122,7 +122,7 @@ BasketReview__m_removeItem_1__pS() {
 functions -M BasketReview__m_removeItem_1__pS 2 2
 BasketReview__m_adjustItem_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX} p_num=${3/#$jMIN/$jMINX}
-    local -i l_id=0 l_num=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N73708=0 l_item=0
+    local -i l_id=0 l_num=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N73799=0 l_item=0
     (( l_id = p_id ))
     (( l_num = p_num ))
     (( l_itemArray = jm_toArray_0(BasketReview__uget_items(this)) ))
@@ -134,12 +134,12 @@ BasketReview__m_adjustItem_2__pSS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73708 = 1 ))
+    (( jfirst_N73799 = 1 ))
     while true; do
-        if (( (!jfirst_N73708) )); then
+        if (( (!jfirst_N73799) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73708 = 0 ))
+        (( jfirst_N73799 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -148,7 +148,7 @@ BasketReview__m_adjustItem_2__pSS() {
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0))) && (jexc == 0)) )); then
-            (( jm_setNumber_1__hS(l_item, l_num) ))
+            (( jm_setNumber_1__hS__xString(l_item, l_num) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -164,7 +164,7 @@ BasketReview__m_adjustItem_2__pSS() {
 functions -M BasketReview__m_adjustItem_2__pSS 3 3
 BasketReview__m_getTotalWeight_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_weightFloat=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N74120=0 l_item=0
+    local -i l_weightFloat=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N74272=0 l_item=0
     (( l_weightFloat = jd(0.0) ))
     (( l_itemArray = jm_toArray_0(BasketReview__uget_items(this)) ))
     if (( (jexc != 0) )); then
@@ -175,12 +175,12 @@ BasketReview__m_getTotalWeight_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74120 = 1 ))
+    (( jfirst_N74272 = 1 ))
     while true; do
-        if (( (!jfirst_N74120) )); then
+        if (( (!jfirst_N74272) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74120 = 0 ))
+        (( jfirst_N74272 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -188,7 +188,7 @@ BasketReview__m_getTotalWeight_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_weightFloat = jd2f(jd((jf(l_weightFloat) + jf(jm_floatValue_0(Float__new_1(jm_getWeight_0(l_item))))))) ))
+        (( l_weightFloat = jd2f(jd((jf(l_weightFloat) + jf(jm_floatValue_0(Float__new_1(Float__s_parseFloat_1(jm_getWeight_0(l_item)))))))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -208,7 +208,7 @@ BasketReview__m_getNumberOfItems_0() {
 functions -M BasketReview__m_getNumberOfItems_0 1 1
 BasketReview__m_getIds_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_idSet=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N74585=0 l_item=0
+    local -i l_idSet=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N74805=0 l_item=0
     (( l_idSet = HashSet__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -222,12 +222,12 @@ BasketReview__m_getIds_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74585 = 1 ))
+    (( jfirst_N74805 = 1 ))
     while true; do
-        if (( (!jfirst_N74585) )); then
+        if (( (!jfirst_N74805) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74585 = 0 ))
+        (( jfirst_N74805 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -249,7 +249,7 @@ BasketReview__m_getIds_0() {
 functions -M BasketReview__m_getIds_0 1 1
 BasketReview__m_getNumberOf_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_id=${2/#$jMIN/$jMINX}
-    local -i l_id=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N74915=0 l_item=0
+    local -i l_id=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N75185=0 l_item=0
     (( l_id = p_id ))
     (( l_itemArray = jm_toArray_0(BasketReview__uget_items(this)) ))
     if (( (jexc != 0) )); then
@@ -260,12 +260,12 @@ BasketReview__m_getNumberOf_1__pS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74915 = 1 ))
+    (( jfirst_N75185 = 1 ))
     while true; do
-        if (( (!jfirst_N74915) )); then
+        if (( (!jfirst_N75185) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74915 = 0 ))
+        (( jfirst_N75185 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -274,7 +274,7 @@ BasketReview__m_getNumberOf_1__pS() {
             break
         fi
         if (( (jt(jb((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) == 0))) && (jexc == 0)) )); then
-            (( Integer__new_1(jm_getNumber_0(l_item)) )); return
+            (( Integer__new_1(Integer__s_parseInt_1(jm_getNumber_0(l_item))) )); return
         elif (( (jexc != 0) )); then
             break
         fi
@@ -288,7 +288,7 @@ BasketReview__m_getNumberOf_1__pS() {
 functions -M BasketReview__m_getNumberOf_1__pS 2 2
 BasketReview__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N75377=0 l_item=0
+    local -i l_document=0 l_node=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N75715=0 l_item=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, BasketData__sget_BASKET()) ))
     if (( (jexc != 0) )); then
@@ -303,12 +303,12 @@ BasketReview__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75377 = 1 ))
+    (( jfirst_N75715 = 1 ))
     while true; do
-        if (( (!jfirst_N75377) )); then
+        if (( (!jfirst_N75715) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75377 = 0 ))
+        (( jfirst_N75715 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -316,7 +316,7 @@ BasketReview__m_toXmlNode_1__pO__xDocument() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document)) ))
+        (( jm_appendChild_1__hO__xNode(l_node, jm_toXmlNode_1__hO__xDocument(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document)) ))
         if (( (jexc != 0) )); then
             break
         fi

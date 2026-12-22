@@ -73,11 +73,11 @@ AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
     local -i l_instanceId=0 l_image=0
     (( l_instanceId = p_instanceId ))
-    (( l_image = jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this)) ))
+    (( l_image = jm_createImage_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( AllBinaryFlickerAndroidImageRotationAnimation__new_5(jm_getImage_0(this), l_image, AngleInfo__s_getInstance_1__hI(AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this))) )); return
+    (( AllBinaryFlickerAndroidImageRotationAnimation__new_5(jm_getImage_0(this), l_image, AngleInfo__s_getInstance_1__hI__xshort(AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this))) )); return
     (( 0 )); return
 }
 functions -M AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getInstance_1__pI 2 2

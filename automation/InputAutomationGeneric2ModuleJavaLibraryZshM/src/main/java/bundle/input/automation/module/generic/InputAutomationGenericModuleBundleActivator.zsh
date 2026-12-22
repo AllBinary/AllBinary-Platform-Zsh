@@ -58,11 +58,11 @@ InputAutomationGenericModuleBundleActivator__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setInputAutomationModuleInterface_1__hU(this, jm_getInputAutomationModuleInterfaceArray_0(l_inputAutomationGenericModuleServiceFactory)) ))
+    (( jm_setInputAutomationModuleInterface_1__hA__xInputAutomationModuleFactoryInterfaceA(this, jm_getInputAutomationModuleInterfaceArray_0(l_inputAutomationGenericModuleServiceFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setServiceFactory_1__hO__xInputAutomationGenericModuleServiceFactory(this, l_inputAutomationGenericModuleServiceFactory) ))
+    (( jm_setServiceFactory_1__hO__xServiceFactory(this, l_inputAutomationGenericModuleServiceFactory) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

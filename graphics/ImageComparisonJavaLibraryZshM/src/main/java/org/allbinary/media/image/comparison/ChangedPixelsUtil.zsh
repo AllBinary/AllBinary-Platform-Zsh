@@ -18,8 +18,7 @@
 typeset -gi ChangedPixelsUtil__sinit=0
 typeset -gi ChangedPixelsUtil__sv_START_X=0
 ChangedPixelsUtil__sget_START_X() {
-    (( ChangedPixelsUtil__clinit() ))
-    (( ChangedPixelsUtil__sv_START_X )); return
+    (( 0 )); return
 }
 functions -M ChangedPixelsUtil__sget_START_X 0 0
 ChangedPixelsUtil__sset_START_X() {
@@ -31,8 +30,7 @@ ChangedPixelsUtil__sset_START_X() {
 functions -M ChangedPixelsUtil__sset_START_X 1 1
 typeset -gi ChangedPixelsUtil__sv_START_Y=0
 ChangedPixelsUtil__sget_START_Y() {
-    (( ChangedPixelsUtil__clinit() ))
-    (( ChangedPixelsUtil__sv_START_Y )); return
+    (( 0 )); return
 }
 functions -M ChangedPixelsUtil__sget_START_Y 0 0
 ChangedPixelsUtil__sset_START_Y() {
@@ -44,8 +42,7 @@ ChangedPixelsUtil__sset_START_Y() {
 functions -M ChangedPixelsUtil__sset_START_Y 1 1
 typeset -gi ChangedPixelsUtil__sv_OFFSET=0
 ChangedPixelsUtil__sget_OFFSET() {
-    (( ChangedPixelsUtil__clinit() ))
-    (( ChangedPixelsUtil__sv_OFFSET )); return
+    (( 0 )); return
 }
 functions -M ChangedPixelsUtil__sget_OFFSET 0 0
 ChangedPixelsUtil__sset_OFFSET() {
@@ -57,8 +54,7 @@ ChangedPixelsUtil__sset_OFFSET() {
 functions -M ChangedPixelsUtil__sset_OFFSET 1 1
 typeset -gi ChangedPixelsUtil__sv_SCAN_SIZE=0
 ChangedPixelsUtil__sget_SCAN_SIZE() {
-    (( ChangedPixelsUtil__clinit() ))
-    (( ChangedPixelsUtil__sv_SCAN_SIZE )); return
+    (( 0 )); return
 }
 functions -M ChangedPixelsUtil__sget_SCAN_SIZE 0 0
 ChangedPixelsUtil__sset_SCAN_SIZE() {
@@ -123,7 +119,7 @@ ChangedPixelsUtil__new_0() {
 functions -M ChangedPixelsUtil__new_0 0 0
 ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
     local -i p_imageComparisonInfo=${1/#$jMIN/$jMINX}
-    local -i l_imageComparisonInfo=0 l_bufferedImageCacheables=0 l_originalBufferedImage=0 l_bufferedImageInfo=0 l_poolInterface=0 l_index=0 jfirst_N68472=0 l_bufferedImageCacheable=0 l_vector=0 l_size=0 jfirst_N68912=0 l_pixelDelta=0
+    local -i l_imageComparisonInfo=0 l_bufferedImageCacheables=0 l_originalBufferedImage=0 l_bufferedImageInfo=0 l_poolInterface=0 l_index=0 jfirst_N68529=0 l_bufferedImageCacheable=0 l_vector=0 l_size=0 jfirst_N69046=0 l_pixelDelta=0
     (( ChangedPixelsUtil__clinit() ))
     (( l_imageComparisonInfo = p_imageComparisonInfo ))
     (( l_bufferedImageCacheables = 0 ))
@@ -135,7 +131,7 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_bufferedImageInfo = BufferedImageInfoFactory__s_getInstance_3__hIII(jgetf_imageWidth(l_imageComparisonInfo), jgetf_imageHeight(l_imageComparisonInfo), jm_getType_0(l_originalBufferedImage)) ))
+    (( l_bufferedImageInfo = BufferedImageInfoFactory__s_getInstance_3__hIII__xint_int_int(jgetf_imageWidth(l_imageComparisonInfo), jgetf_imageHeight(l_imageComparisonInfo), jm_getType_0(l_originalBufferedImage)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -144,16 +140,16 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68472 = 1 ))
+    (( jfirst_N68529 = 1 ))
     while true; do
-        if (( (!jfirst_N68472) )); then
+        if (( (!jfirst_N68529) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68472 = 0 ))
+        (( jfirst_N68529 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_bufferedImageCacheables))))) || (jexc != 0)) )); then
             break
         fi
-        (( l_bufferedImageCacheable = jm_remove_1__hO__xBufferedImageInfo(l_poolInterface, l_bufferedImageInfo) ))
+        (( l_bufferedImageCacheable = jm_remove_1__hO__xAny(l_poolInterface, l_bufferedImageInfo) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -161,7 +157,7 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setRGB_7__hIIIIAII__xint_int_int_int_0_int_int(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, l_index)), ChangedPixelsUtil__sget_START_X(), ChangedPixelsUtil__sget_START_Y(), jm_getWidth_0(l_bufferedImageInfo), jm_getHeight_0(l_bufferedImageInfo), ChangedPixelsUtil__sget_CLEAR_INT_ARRAY(), ChangedPixelsUtil__sget_OFFSET(), ChangedPixelsUtil__sget_SCAN_SIZE()) ))
+        (( jm_setRGB_7__hIIIIAII__xint_int_int_int_intA_int_int(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, l_index)), ChangedPixelsUtil__sget_START_X(), ChangedPixelsUtil__sget_START_Y(), jm_getWidth_0(l_bufferedImageInfo), jm_getHeight_0(l_bufferedImageInfo), ChangedPixelsUtil__sget_CLEAR_INT_ARRAY(), ChangedPixelsUtil__sget_OFFSET(), ChangedPixelsUtil__sget_SCAN_SIZE()) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -178,16 +174,16 @@ ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N68912 = 1 ))
+    (( jfirst_N69046 = 1 ))
     while true; do
-        if (( (!jfirst_N68912) )); then
+        if (( (!jfirst_N69046) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68912 = 0 ))
+        (( jfirst_N69046 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_pixelDelta = jm_get_1__hI(l_vector, l_index) ))
+        (( l_pixelDelta = jm_get_1__hI__xint(l_vector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi

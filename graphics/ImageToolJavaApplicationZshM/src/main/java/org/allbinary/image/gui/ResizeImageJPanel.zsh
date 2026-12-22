@@ -41,7 +41,7 @@ ResizeImageJPanel__initFields() {
 functions -M ResizeImageJPanel__initFields 1 1
 ResizeImageJPanel__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_imageProcessorInput=${2/#$jMIN/$jMINX}
-    local -i l_imageProcessorInput=0 l_numberStringArray=0 l_index=0 jfirst_N72797=0 l_araster=0
+    local -i l_imageProcessorInput=0 l_numberStringArray=0 l_index=0 jfirst_N72831=0 l_araster=0
     (( l_imageProcessorInput = p_imageProcessorInput ))
     (( JPanel__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -62,12 +62,12 @@ ResizeImageJPanel__init_1() {
         (( 0 )); return
     fi
     (( l_index = 1 ))
-    (( jfirst_N72797 = 1 ))
+    (( jfirst_N72831 = 1 ))
     while true; do
-        if (( (!jfirst_N72797) )); then
+        if (( (!jfirst_N72831) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72797 = 0 ))
+        (( jfirst_N72831 = 0 ))
         if (( (!jt(jb((l_index < 100)))) )); then
             break
         fi
@@ -274,11 +274,11 @@ ResizeImageJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI__x0_short(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ResizeImageJPanel__uget_jLabel1(this)), ResizeImageJPanel__uget_jLabel2(this)), ResizeImageJPanel__uget_jLabel3(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJTextField(jm_addComponent_1__hO__xJTextField(jm_addComponent_4__hOIUI__xJComboBox_int_0_short(jm_createParallelGroup_2__hUZ__x0_boolean(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment()), 0), ResizeImageJPanel__uget_jComboBox1(this), 0, GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ResizeImageJPanel__uget_jTextField1(this)), ResizeImageJPanel__uget_jTextField2(this))), jgetf_UNRELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJButton(jm_addComponent_4__hOUUU__xJTextField_0_0_0(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ResizeImageJPanel__uget_floatPercentJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ResizeImageJPanel__uget_adjustFor16AboveJButton(this)), ResizeImageJPanel__uget_adjustFor16BelowJButton(this))), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())), jm_addGap_3__hIII(jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJButton(jm_createSequentialGroup_0(l_layout), ResizeImageJPanel__uget_updateJButton(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ResizeImageJPanel__uget_aboveJButton(this)), 0, 250, Short__sget_MAX_VALUE()))) ))
+    (( jm_setHorizontalGroup_1__hO__xParallelGroup(l_layout, jm_addGroup_1__hO__xSequentialGroup(jm_addGroup_1__hO__xSequentialGroup(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hO__xParallelGroup(jm_addPreferredGap_1__hU(jm_addGroup_1__hO__xParallelGroup(jm_addPreferredGap_1__hU(jm_addGroup_1__hO__xParallelGroup(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ResizeImageJPanel__uget_jLabel1(this)), ResizeImageJPanel__uget_jLabel2(this)), ResizeImageJPanel__uget_jLabel3(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJTextField(jm_addComponent_1__hO__xJTextField(jm_addComponent_4__hOIII__xJComboBox_int_int_short(jm_createParallelGroup_2__hUZ__x0_boolean(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment()), 0), ResizeImageJPanel__uget_jComboBox1(this), 0, GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ResizeImageJPanel__uget_jTextField1(this)), ResizeImageJPanel__uget_jTextField2(this))), jgetf_UNRELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJButton(jm_addComponent_4__hOIII__xJTextField_int_int_int(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), ResizeImageJPanel__uget_floatPercentJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ResizeImageJPanel__uget_adjustFor16AboveJButton(this)), ResizeImageJPanel__uget_adjustFor16BelowJButton(this))), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())), jm_addGap_3__hIII(jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJButton(jm_createSequentialGroup_0(l_layout), ResizeImageJPanel__uget_updateJButton(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ResizeImageJPanel__uget_aboveJButton(this)), 0, 250, Short__sget_MAX_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_addGap_3__hIII(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), jm_addComponent_4__hOUUU__xJTextField_0_0_0(jm_addComponent_4__hOUUU__xJComboBox_0_0_0(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ResizeImageJPanel__uget_jLabel1(this)), ResizeImageJPanel__uget_jComboBox1(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ResizeImageJPanel__uget_floatPercentJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJLabel(jm_addComponent_4__hOUUU__xJTextField_0_0_0(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ResizeImageJPanel__uget_jTextField1(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ResizeImageJPanel__uget_jLabel2(this)), ResizeImageJPanel__uget_adjustFor16AboveJButton(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJButton(jm_addComponent_4__hOUUU__xJTextField_0_0_0(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ResizeImageJPanel__uget_jLabel3(this)), ResizeImageJPanel__uget_jTextField2(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ResizeImageJPanel__uget_adjustFor16BelowJButton(this))), 18, 18, 18), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJButton(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ResizeImageJPanel__uget_aboveJButton(this)), ResizeImageJPanel__uget_updateJButton(this))), 175, Short__sget_MAX_VALUE()))) ))
+    (( jm_setVerticalGroup_1__hO__xParallelGroup(l_layout, jm_addGroup_1__hO__xSequentialGroup(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hO__xParallelGroup(jm_addGap_3__hIII(jm_addGroup_1__hO__xParallelGroup(jm_addPreferredGap_1__hU(jm_addGroup_1__hO__xParallelGroup(jm_addPreferredGap_1__hU(jm_addGroup_1__hO__xParallelGroup(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), jm_addComponent_4__hOIII__xJTextField_int_int_int(jm_addComponent_4__hOIII__xJComboBox_int_int_int(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ResizeImageJPanel__uget_jLabel1(this)), ResizeImageJPanel__uget_jComboBox1(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ResizeImageJPanel__uget_floatPercentJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJLabel(jm_addComponent_4__hOIII__xJTextField_int_int_int(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ResizeImageJPanel__uget_jTextField1(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ResizeImageJPanel__uget_jLabel2(this)), ResizeImageJPanel__uget_adjustFor16AboveJButton(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJButton(jm_addComponent_4__hOIII__xJTextField_int_int_int(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ResizeImageJPanel__uget_jLabel3(this)), ResizeImageJPanel__uget_jTextField2(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ResizeImageJPanel__uget_adjustFor16BelowJButton(this))), 18, 18, 18), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJButton(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ResizeImageJPanel__uget_aboveJButton(this)), ResizeImageJPanel__uget_updateJButton(this))), 175, Short__sget_MAX_VALUE()))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -359,7 +359,7 @@ ResizeImageJPanel_1__new_1() {
 functions -M ResizeImageJPanel_1__new_1 1 1
 ResizeImageJPanel_1__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logUtil=0 l_imageUtil=0 l_percent=0 l_percentAsFloat=0 l_imageProcessorInput=0 l_files=0 l_generatedBufferedImageArray=0 l_width=0 l_height=0 l_araster=0 l_imagePersistanceUtil=0 l_index=0 jfirst_N74331=0 l_e=0
+    local -i l_logUtil=0 l_imageUtil=0 l_percent=0 l_percentAsFloat=0 l_imageProcessorInput=0 l_files=0 l_generatedBufferedImageArray=0 l_width=0 l_height=0 l_araster=0 l_imagePersistanceUtil=0 l_index=0 jfirst_N74658=0 l_e=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -369,11 +369,11 @@ ResizeImageJPanel_1__m_run_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_percent = Integer__s_valueOfString_1(jm_getSelectedItem_0(ResizeImageJPanel_1__uget_jComboBox1(this))) ))
+        (( l_percent = Integer__s_valueOf_1(Integer__s_parseInt_1(jm_getSelectedItem_0(jgetf_jComboBox1(ResizeImageJPanel_1__uget_jouter(this))))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_percentAsFloat = Float__s_parseFloat_1__hU(jm_getText_0(ResizeImageJPanel_1__uget_floatPercentJTextField(this))) ))
+        (( l_percentAsFloat = Float__s_valueOf_1__hD(Float__s_parseFloat_1__hS(jm_getText_0(jgetf_floatPercentJTextField(ResizeImageJPanel_1__uget_jouter(this))))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -387,29 +387,29 @@ ResizeImageJPanel_1__m_run_0() {
         fi
         (( l_generatedBufferedImageArray = 0 ))
         if (( (jt(jb((jm_intValue_0(l_percentAsFloat) != ((-1))))) && (jexc == 0)) )); then
-            (( l_generatedBufferedImageArray = jr_keep(jm_createBufferedImage2_3__hUOZ__x0_Float_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_percentAsFloat, 1), l_generatedBufferedImageArray) ))
+            (( l_generatedBufferedImageArray = jr_keep(jm_createBufferedImage2_3__hADZ__xBufferedImageA_float_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), jm_floatValue_0(l_percentAsFloat), 1), l_generatedBufferedImageArray) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jb((jm_intValue_0(l_percent) != ((-1))))) && (jexc == 0)) )); then
-            (( l_generatedBufferedImageArray = jr_keep(jm_createBufferedImageForResize_3__hUOZ__x0_Integer_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_percent, 1), l_generatedBufferedImageArray) ))
+            (( l_generatedBufferedImageArray = jr_keep(jm_createBufferedImageForResize_3__hAIZ__xBufferedImageA_int_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), jm_intValue_0(l_percent), 1), l_generatedBufferedImageArray) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         else
-            (( l_width = Integer__s_valueOfString_1(jm_getText_0(ResizeImageJPanel_1__uget_jTextField1(this))) ))
+            (( l_width = Integer__s_valueOf_1(Integer__s_parseInt_1(jm_getText_0(jgetf_jTextField1(ResizeImageJPanel_1__uget_jouter(this))))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_height = Integer__s_valueOfString_1(jm_getText_0(ResizeImageJPanel_1__uget_jTextField2(this))) ))
+            (( l_height = Integer__s_valueOf_1(Integer__s_parseInt_1(jm_getText_0(jgetf_jTextField2(ResizeImageJPanel_1__uget_jouter(this))))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_generatedBufferedImageArray = jr_keep(jm_createBufferedImage3_4__hUOOZ__x0_Integer_Integer_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_width, l_height, 1), l_generatedBufferedImageArray) ))
+            (( l_generatedBufferedImageArray = jr_keep(jm_createBufferedImage3_4__hAIIZ__xBufferedImageA_int_int_boolean(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), jm_intValue_0(l_width), jm_intValue_0(l_height), 1), l_generatedBufferedImageArray) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -434,16 +434,16 @@ ResizeImageJPanel_1__m_run_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N74331 = 1 ))
+        (( jfirst_N74658 = 1 ))
         while true; do
-            if (( (!jfirst_N74331) )); then
+            if (( (!jfirst_N74658) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N74331 = 0 ))
+            (( jfirst_N74658 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_generatedBufferedImageArray))))) || (jexc != 0)) )); then
                 break
             fi
-            (( jm_saveWithBatik_2__hUO(l_imagePersistanceUtil, FileWrapperUtil__s_wrapFile_1__hO(jr_aget(l_files, l_index)), jr_aget(l_generatedBufferedImageArray, l_index)) ))
+            (( jm_saveWithBatik_2__hOO__xAbFile_BufferedImage(l_imagePersistanceUtil, FileWrapperUtil__s_wrapFile_1__hO__xFile(jr_aget(l_files, l_index)), jr_aget(l_generatedBufferedImageArray, l_index)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -460,7 +460,7 @@ ResizeImageJPanel_1__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(ResizeImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(ResizeImageJPanel_1__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(ResizeImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(ResizeImageJPanel_1__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -501,7 +501,7 @@ ResizeImageJPanel_2__new_1() {
 functions -M ResizeImageJPanel_2__new_1 1 1
 ResizeImageJPanel_2__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logUtil=0 l_imageProcessorInput=0 l_size=0 l_bufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N74955=0 l_e=0
+    local -i l_logUtil=0 l_imageProcessorInput=0 l_size=0 l_bufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N75373=0 l_e=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -521,12 +521,12 @@ ResizeImageJPanel_2__m_run_0() {
         fi
         (( l_bufferedImage = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N74955 = 1 ))
+        (( jfirst_N75373 = 1 ))
         while true; do
-            if (( (!jfirst_N74955) )); then
+            if (( (!jfirst_N75373) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N74955 = 0 ))
+            (( jfirst_N75373 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -534,11 +534,11 @@ ResizeImageJPanel_2__m_run_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setText_1__hS(ResizeImageJPanel_2__uget_jTextField1(this), jr_strOfLong(jm_getWidth_0(l_bufferedImage))) ))
+            (( jm_setText_1__hS(jgetf_jTextField1(ResizeImageJPanel_2__uget_jouter(this)), jr_strOfLong(jm_getWidth_0(l_bufferedImage))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setText_1__hS(ResizeImageJPanel_2__uget_jTextField2(this), jr_strOfLong(jm_getHeight_0(l_bufferedImage))) ))
+            (( jm_setText_1__hS(jgetf_jTextField2(ResizeImageJPanel_2__uget_jouter(this)), jr_strOfLong(jm_getHeight_0(l_bufferedImage))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -555,7 +555,7 @@ ResizeImageJPanel_2__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(ResizeImageJPanel_2__uget_commonStrings(this)), this, jgetf_RUN(ResizeImageJPanel_2__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(ResizeImageJPanel_2__uget_commonStrings(this)), this, jgetf_RUN(ResizeImageJPanel_2__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -596,7 +596,7 @@ ResizeImageJPanel_3__new_1() {
 functions -M ResizeImageJPanel_3__new_1 1 1
 ResizeImageJPanel_3__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logUtil=0 l_imageProcessorInput=0 l_size=0 l_bufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N75654=0 l_e=0
+    local -i l_logUtil=0 l_imageProcessorInput=0 l_size=0 l_bufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N76177=0 l_e=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -616,12 +616,12 @@ ResizeImageJPanel_3__m_run_0() {
         fi
         (( l_bufferedImage = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N75654 = 1 ))
+        (( jfirst_N76177 = 1 ))
         while true; do
-            if (( (!jfirst_N75654) )); then
+            if (( (!jfirst_N76177) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N75654 = 0 ))
+            (( jfirst_N76177 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -629,11 +629,11 @@ ResizeImageJPanel_3__m_run_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setText_1__hS(ResizeImageJPanel_3__uget_jTextField1(this), jr_strOfLong(ji((jidiv(jm_getWidth_0(l_bufferedImage), 16) * 16)))) ))
+            (( jm_setText_1__hS(jgetf_jTextField1(ResizeImageJPanel_3__uget_jouter(this)), jr_strOfLong(ji((jidiv(jm_getWidth_0(l_bufferedImage), 16) * 16)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setText_1__hS(ResizeImageJPanel_3__uget_jTextField2(this), jr_strOfLong(ji((jidiv(jm_getHeight_0(l_bufferedImage), 16) * 16)))) ))
+            (( jm_setText_1__hS(jgetf_jTextField2(ResizeImageJPanel_3__uget_jouter(this)), jr_strOfLong(ji((jidiv(jm_getHeight_0(l_bufferedImage), 16) * 16)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -650,7 +650,7 @@ ResizeImageJPanel_3__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(ResizeImageJPanel_3__uget_commonStrings(this)), this, jgetf_RUN(ResizeImageJPanel_3__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(ResizeImageJPanel_3__uget_commonStrings(this)), this, jgetf_RUN(ResizeImageJPanel_3__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -691,7 +691,7 @@ ResizeImageJPanel_4__new_1() {
 functions -M ResizeImageJPanel_4__new_1 1 1
 ResizeImageJPanel_4__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_logUtil=0 l_imageProcessorInput=0 l_size=0 l_bufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N76389=0 l_e=0
+    local -i l_logUtil=0 l_imageProcessorInput=0 l_size=0 l_bufferedImageArray=0 l_bufferedImage=0 l_index=0 jfirst_N77033=0 l_e=0
     (( l_logUtil = LogUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -711,12 +711,12 @@ ResizeImageJPanel_4__m_run_0() {
         fi
         (( l_bufferedImage = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N76389 = 1 ))
+        (( jfirst_N77033 = 1 ))
         while true; do
-            if (( (!jfirst_N76389) )); then
+            if (( (!jfirst_N77033) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N76389 = 0 ))
+            (( jfirst_N77033 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -724,11 +724,11 @@ ResizeImageJPanel_4__m_run_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setText_1__hS(ResizeImageJPanel_4__uget_jTextField1(this), jr_strOfLong(ji(((ji(((jidiv(jm_getWidth_0(l_bufferedImage), 16)) + 1))) * 16)))) ))
+            (( jm_setText_1__hS(jgetf_jTextField1(ResizeImageJPanel_4__uget_jouter(this)), jr_strOfLong(ji(((ji(((jidiv(jm_getWidth_0(l_bufferedImage), 16)) + 1))) * 16)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setText_1__hS(ResizeImageJPanel_4__uget_jTextField2(this), jr_strOfLong(ji(((ji(((jidiv(jm_getHeight_0(l_bufferedImage), 16)) + 1))) * 16)))) ))
+            (( jm_setText_1__hS(jgetf_jTextField2(ResizeImageJPanel_4__uget_jouter(this)), jr_strOfLong(ji(((ji(((jidiv(jm_getHeight_0(l_bufferedImage), 16)) + 1))) * 16)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -745,7 +745,7 @@ ResizeImageJPanel_4__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(ResizeImageJPanel_4__uget_commonStrings(this)), this, jgetf_RUN(ResizeImageJPanel_4__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(ResizeImageJPanel_4__uget_commonStrings(this)), this, jgetf_RUN(ResizeImageJPanel_4__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -788,7 +788,7 @@ ResizeImageJPanel_5__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hU__xActionEvent(this, l_evt) ))
+    (( ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -827,7 +827,7 @@ ResizeImageJPanel_6__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hU__xActionEvent(this, l_evt) ))
+    (( ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -866,7 +866,7 @@ ResizeImageJPanel_7__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hU__xActionEvent(this, l_evt) ))
+    (( ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -905,7 +905,7 @@ ResizeImageJPanel_8__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hU__xActionEvent(this, l_evt) ))
+    (( ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

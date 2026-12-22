@@ -76,7 +76,7 @@ BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor() {
     local -i l_graphics=0 l_basicColor=0
     (( l_graphics = p_graphics ))
     (( l_basicColor = p_basicColor ))
-    (( jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor)) ))
+    (( jm_setColor_1__hI__xint(l_graphics, jm_intValue_0(l_basicColor)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -89,7 +89,7 @@ BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int() {
     (( l_graphics = p_graphics ))
     (( l_basicColor = p_basicColor ))
     (( l_value = p_value ))
-    (( jm_setColor_1__hI(l_graphics, l_value) ))
+    (( jm_setColor_1__hI__xint(l_graphics, l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

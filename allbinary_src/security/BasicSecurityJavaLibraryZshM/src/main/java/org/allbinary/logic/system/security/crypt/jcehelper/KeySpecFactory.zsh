@@ -86,7 +86,7 @@ KeySpecFactory__new_0() {
 functions -M KeySpecFactory__new_0 0 0
 KeySpecFactory__m_getInstance_2__pSA__xString_byteA() {
     local -i this=${1/#$jMIN/$jMINX} p_algorithm=${2/#$jMIN/$jMINX} p_keyData=${3/#$jMIN/$jMINX}
-    local -i l_algorithm=0 l_keyData=0 l_tsUtil=0 jret_N67086=0 jret_N67051=0 l_e=0 l_commonStrings=0
+    local -i l_algorithm=0 l_keyData=0 l_tsUtil=0 jret_N67137=0 jret_N67098=0 l_e=0 l_commonStrings=0
     (( l_algorithm = p_algorithm ))
     (( l_keyData = p_keyData ))
     while true; do
@@ -94,20 +94,20 @@ KeySpecFactory__m_getInstance_2__pSA__xString_byteA() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this)) == 0))) && (jexc == 0)) )); then
-            (( jret_N67086 = DESKeySpec__new_1(l_keyData) ))
+        if (( (jt(jb((jm_compareTo_2__hSS__xString_String(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this)) == 0))) && (jexc == 0)) )); then
+            (( jret_N67137 = DESKeySpec__new_1(l_keyData) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N67086 )); return
+            (( jret_N67137 )); return
         elif (( (jexc != 0) )); then
             break
-        elif (( (jt(jb((jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this)) == 0))) && (jexc == 0)) )); then
-            (( jret_N67051 = DESedeKeySpec__new_1(l_keyData) ))
+        elif (( (jt(jb((jm_compareTo_2__hSS__xString_String(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this)) == 0))) && (jexc == 0)) )); then
+            (( jret_N67098 = DESedeKeySpec__new_1(l_keyData) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N67051 )); return
+            (( jret_N67098 )); return
         elif (( (jexc != 0) )); then
             break
         else
@@ -125,7 +125,7 @@ KeySpecFactory__m_getInstance_2__pSA__xString_byteA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( PreLogUtil__s_putOE_4__hSOSO__xString_Any_String_Any(jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

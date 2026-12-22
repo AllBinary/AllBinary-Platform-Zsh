@@ -19,8 +19,7 @@
 typeset -gi RTSLayer__sinit=0
 typeset -gi RTSLayer__sv_id=0
 RTSLayer__sget_id() {
-    (( RTSLayer__clinit() ))
-    (( RTSLayer__sv_id )); return
+    (( 0 )); return
 }
 functions -M RTSLayer__sget_id 0 0
 RTSLayer__sset_id() {
@@ -32,8 +31,7 @@ RTSLayer__sset_id() {
 functions -M RTSLayer__sset_id 1 1
 typeset -gi RTSLayer__sv_MAIN_INDEX=0
 RTSLayer__sget_MAIN_INDEX() {
-    (( RTSLayer__clinit() ))
-    (( RTSLayer__sv_MAIN_INDEX )); return
+    (( 0 )); return
 }
 functions -M RTSLayer__sget_MAIN_INDEX 0 0
 RTSLayer__sset_MAIN_INDEX() {
@@ -45,8 +43,7 @@ RTSLayer__sset_MAIN_INDEX() {
 functions -M RTSLayer__sset_MAIN_INDEX 1 1
 typeset -gi RTSLayer__sv_SECONDARY_INDEX=0
 RTSLayer__sget_SECONDARY_INDEX() {
-    (( RTSLayer__clinit() ))
-    (( RTSLayer__sv_SECONDARY_INDEX )); return
+    (( 1 )); return
 }
 functions -M RTSLayer__sget_SECONDARY_INDEX 0 0
 RTSLayer__sset_SECONDARY_INDEX() {
@@ -201,36 +198,36 @@ RTSLayer__init_16() {
     (( RTSLayer__uset_rootName(this, l_rootName) ))
     (( RTSLayer__uset_healthInterface(this, l_healthInterface) ))
     (( RTSLayer__uset_rtsFormInput(this, l_rtsFormInput) ))
-    (( jm_setPosition_3__hIII(this, l_x, l_y, RTSLayer__uget_z(this)) ))
+    (( jm_setPosition_3__hIII__xint_int_int(this, l_x, l_y, RTSLayer__uget_z(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RTSLayer__uset_verticleBuildAnimationInterface(this, jm_getInstance_1__hI(l_verticleBuildAnimationInterfaceFactoryInterface, 0)) ))
+    (( RTSLayer__uset_verticleBuildAnimationInterface(this, jm_getInstance_1__hI__xint(l_verticleBuildAnimationInterfaceFactoryInterface, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RTSLayer__uset_buildAnimationInterface(this, jm_getInstance_1__hI(l_buildAnimationInterfaceFactoryInterface, 0)) ))
+    (( RTSLayer__uset_buildAnimationInterface(this, jm_getInstance_1__hI__xint(l_buildAnimationInterfaceFactoryInterface, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RTSLayer__uset_baseAnimationInterface(this, jm_getInstance_1__hI(l_baseAnimationInterfaceFactoryInterface, 0)) ))
+    (( RTSLayer__uset_baseAnimationInterface(this, jm_getInstance_1__hI__xint(l_baseAnimationInterfaceFactoryInterface, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RTSLayer__uset_emptyAnimationInterface(this, jm_getInstance_1__hI(l_emptyAnimationInterfaceFactoryInterface, 0)) ))
+    (( RTSLayer__uset_emptyAnimationInterface(this, jm_getInstance_1__hI__xint(l_emptyAnimationInterfaceFactoryInterface, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RTSLayer__uset_indexedButShouldBeRotationAnimationInterface(this, jm_getInstance_1__hI(l_animationInterfaceFactoryInterface, 0)) ))
+    (( RTSLayer__uset_indexedButShouldBeRotationAnimationInterface(this, jm_getInstance_1__hI__xint(l_animationInterfaceFactoryInterface, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( RTSLayer__uset_initAnimationInterface(this, RTSLayer__uget_indexedButShouldBeRotationAnimationInterface(this)) ))
-    (( RTSLayer__uset_destroyAnimationInterface(this, jm_getInstanceAnimation_1__hO(l_proceduralAnimationInterfaceFactoryInterface, RTSLayer__uget_indexedButShouldBeRotationAnimationInterface(this))) ))
+    (( RTSLayer__uset_destroyAnimationInterface(this, jm_getInstanceAnimation_1__hO__xAnimation(l_proceduralAnimationInterfaceFactoryInterface, RTSLayer__uget_indexedButShouldBeRotationAnimationInterface(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_animation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0) ))
+    (( l_animation = jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -318,7 +315,7 @@ RTSLayer__m_select_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RTSLayer__uset_rangeAnimation(this, RTSLayer__uget_initRangeAnimation(this)) ))
     (( RTSLayer__uset_sensorRangeAnimation(this, RTSLayer__uget_initSensorRangeAnimation(this)) ))
-    (( jm_setSelected_1__hZ(this, 1) ))
+    (( jm_setSelected_1__hZ__xboolean(this, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -328,13 +325,13 @@ functions -M RTSLayer__m_select_0 1 1
 RTSLayer__m_deselect_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_animation=0
-    (( l_animation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0) ))
+    (( l_animation = jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( RTSLayer__uset_rangeAnimation(this, l_animation) ))
     (( RTSLayer__uset_sensorRangeAnimation(this, l_animation) ))
-    (( jm_setSelected_1__hZ(this, 0) ))
+    (( jm_setSelected_1__hZ__xboolean(this, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -369,7 +366,7 @@ RTSLayer__m_getScrollSelectionForm_0() {
 functions -M RTSLayer__m_getScrollSelectionForm_0 1 1
 RTSLayer__m_initInputProcessors_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( GameInputProcessorUtil__s_init_1__hA(RTSLayer__uget_inputProcessorArray(this)) ))
+    (( GameInputProcessorUtil__s_init_1__hA__xGameInputProcessorA(RTSLayer__uget_inputProcessorArray(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -407,7 +404,7 @@ RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(RTSLayer__uget_logUtil(this), jgetf_EXCEPTION(RTSLayer__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7aa250d1cde0b946)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(RTSLayer__uget_logUtil(this), jgetf_EXCEPTION(RTSLayer__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7aa250d1cde0b946)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -487,7 +484,7 @@ RTSLayer__m_getSourceId_0() {
 functions -M RTSLayer__m_getSourceId_0 1 1
 RTSLayer__m_downgrade_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_downgrade_1__hO(RTSLayer__uget_rtsLayerUtil(this), this) ))
+    (( jm_downgrade_1__hO__xRTSLayer(RTSLayer__uget_rtsLayerUtil(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -496,7 +493,7 @@ RTSLayer__m_downgrade_0() {
 functions -M RTSLayer__m_downgrade_0 1 1
 RTSLayer__m_upgrade_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_upgrade_1__hO(RTSLayer__uget_rtsLayerUtil(this), this) ))
+    (( jm_upgrade_1__hO__xRTSLayer(RTSLayer__uget_rtsLayerUtil(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -544,19 +541,19 @@ RTSLayer__m_isSelfUpgradeable_0() {
 functions -M RTSLayer__m_isSelfUpgradeable_0 1 1
 RTSLayer__m_getCost_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_getCost_1__hO(RTSLayer__uget_rtsLayerUtil(this), this) )); return
+    (( jm_getCost_1__hO__xRTSLayer(RTSLayer__uget_rtsLayerUtil(this), this) )); return
     (( 0 )); return
 }
 functions -M RTSLayer__m_getCost_0 1 1
 RTSLayer__m_getDowngradeCost_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_getDowngradeCost_1__hO(RTSLayer__uget_rtsLayerUtil(this), this) )); return
+    (( jm_getDowngradeCost_1__hO__xRTSLayer(RTSLayer__uget_rtsLayerUtil(this), this) )); return
     (( 0 )); return
 }
 functions -M RTSLayer__m_getDowngradeCost_0 1 1
 RTSLayer__m_getUpgradeCost_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_getUpgradeCost_1__hO(RTSLayer__uget_rtsLayerUtil(this), this) )); return
+    (( jm_getUpgradeCost_1__hO__xRTSLayer(RTSLayer__uget_rtsLayerUtil(this), this) )); return
     (( 0 )); return
 }
 functions -M RTSLayer__m_getUpgradeCost_0 1 1
@@ -701,11 +698,11 @@ RTSLayer__m_setDestroyed_1__pZ() {
     (( l_destroyed = p_destroyed ))
     (( RTSLayer__uset_destroyed(this, l_destroyed) ))
     if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
-        (( jm_add_1__hO(DestroyedLayerProcessor__s_getInstance_0(), this) ))
+        (( jm_add_1__hO__xAllBinaryLayer(DestroyedLayerProcessor__s_getInstance_0(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_removeListener_1__hO(ViewPositionEventHandler__s_getInstance_0(), this) ))
+        (( jm_removeListener_1__hO__xEventListenerInterface(ViewPositionEventHandler__s_getInstance_0(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -968,7 +965,7 @@ RTSLayer__m_setFrame_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
     local -i l_index=0
     (( l_index = p_index ))
-    (( jm_setFrame_1__hI(jm_getRotationAnimationInterface_0(this), l_index) ))
+    (( jm_setFrame_1__hI__xint(jm_getRotationAnimationInterface_0(this), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

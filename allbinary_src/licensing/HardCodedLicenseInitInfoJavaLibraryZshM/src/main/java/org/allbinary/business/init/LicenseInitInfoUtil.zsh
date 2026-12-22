@@ -104,7 +104,7 @@ LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo() {
 functions -M LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo 2 2
 LicenseInitInfoUtil__m_read_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_readAgain_1__hI(this, 0) )); return
+    (( jm_readAgain_1__hI__xint(this, 0) )); return
     (( 0 )); return
 }
 functions -M LicenseInitInfoUtil__m_read_0 1 1
@@ -120,7 +120,7 @@ LicenseInitInfoUtil__m_readAgain_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addServer_1__hS(l_licenseInitInfo, LicenseInitInfoUtil__uget_OFFICIAL_ALLBINARY_SERVICES_SERVER(this)) ))
+    (( jm_addServer_1__hS__xString(l_licenseInitInfo, LicenseInitInfoUtil__uget_OFFICIAL_ALLBINARY_SERVICES_SERVER(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -84,7 +84,7 @@ RemoveActionScriptItemJPanel__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( RemoveActionScriptItemJPanel__u_add_1__hO(this, RemoveActionScriptItemJPanel__uget_removeJButton(this)) ))
+    (( RemoveActionScriptItemJPanel__u_add_1__hO__xJButton(this, RemoveActionScriptItemJPanel__uget_removeJButton(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -100,13 +100,13 @@ RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent
         (( 0 )); return
     fi
     if (( jt(jb((l_genericProfileAction == 0))) )); then
-        (( jm_putF_3__hSOS__xString_0_String(RemoveActionScriptItemJPanel__uget_logUtil(this), jr_str(jr_lit(jls_0d55421521acc18b)), this, jr_str(jr_lit(jls_592386a8cd757bd9))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(RemoveActionScriptItemJPanel__uget_logUtil(this), jr_str(jr_lit(jls_0d55421521acc18b)), this, jr_str(jr_lit(jls_592386a8cd757bd9))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         (( 0 )); return
     fi
-    (( jm_removeCondition_1__hO(jm_getGenericProfileActionScript_0(l_genericProfileAction), RemoveActionScriptItemJPanel__uget_profileActionScriptConditionInterface(this)) ))
+    (( jm_removeCondition_1__hO__xProfileActionScriptNodeInterface(jm_getGenericProfileActionScript_0(l_genericProfileAction), RemoveActionScriptItemJPanel__uget_profileActionScriptConditionInterface(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -149,7 +149,7 @@ RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU__xActionEvent(this, l_evt) ))
+    (( RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

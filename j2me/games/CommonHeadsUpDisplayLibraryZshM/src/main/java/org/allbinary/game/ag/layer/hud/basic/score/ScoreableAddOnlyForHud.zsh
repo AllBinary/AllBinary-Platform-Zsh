@@ -41,7 +41,7 @@ ScoreableAddOnlyForHud__init_1() {
     fi
     (( ScoreableAddOnlyForHud__initFields(this) ))
     (( ScoreableAddOnlyForHud__uset_scoreHudWidget(this, l_scoreVectorGraphic) ))
-    (( jm_set_1__hI(jm_getScoreHudWidget_0(this), 0) ))
+    (( jm_set_1__hI__xint(jm_getScoreHudWidget_0(this), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -71,11 +71,11 @@ ScoreableAddOnlyForHud__m_addPoints_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX}
     local -i l_points=0
     (( l_points = p_points ))
-    (( Scoreable__m_addPoints_1__hI(this, l_points) ))
+    (( Scoreable__m_addPoints_1__hI__xint(this, l_points) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hI(jm_getScoreHudWidget_0(this), l_points) ))
+    (( jm_add_1__hI__xint(jm_getScoreHudWidget_0(this), l_points) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

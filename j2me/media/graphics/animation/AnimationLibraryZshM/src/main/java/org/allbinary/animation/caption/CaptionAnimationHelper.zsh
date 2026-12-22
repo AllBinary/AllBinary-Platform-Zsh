@@ -36,7 +36,7 @@ CaptionAnimationHelper__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CaptionAnimationHelper__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( CaptionAnimationHelper__uset_animation(this, jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -87,8 +87,8 @@ CaptionAnimationHelper__m_isShowing_0() {
 functions -M CaptionAnimationHelper__m_isShowing_0 1 1
 CaptionAnimationHelper__m_tick_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    if (( (jt(jm_isTime_1__hL(CaptionAnimationHelper__uget_timeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( CaptionAnimationHelper__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    if (( (jt(jm_isTime_1__hL__xlong(CaptionAnimationHelper__uget_timeHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( CaptionAnimationHelper__uset_animation(this, jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -107,7 +107,7 @@ CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setText_1__hS(CaptionAnimationHelper__uget_textAnimation(this), l_message) ))
+    (( jm_setText_1__hS__xString(CaptionAnimationHelper__uget_textAnimation(this), l_message) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

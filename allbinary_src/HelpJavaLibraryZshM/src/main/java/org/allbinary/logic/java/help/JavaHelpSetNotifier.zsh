@@ -73,7 +73,7 @@ JavaHelpSetNotifier__s_get_0() {
 functions -M JavaHelpSetNotifier__s_get_0 0 0
 JavaHelpSetNotifier__s_isNotified_1__pO() {
     local -i p_helpSet=${1/#$jMIN/$jMINX}
-    local -i l_helpSet=0 l_isNotified=0 l_url=0 l_size=0 l_urlArray=0 l_i=0 jfirst_N67186=0 l_nextURL=0
+    local -i l_helpSet=0 l_isNotified=0 l_url=0 l_size=0 l_urlArray=0 l_i=0 jfirst_N67213=0 l_nextURL=0
     (( JavaHelpSetNotifier__clinit() ))
     (( l_helpSet = p_helpSet ))
     (( l_isNotified = 0 ))
@@ -90,12 +90,12 @@ JavaHelpSetNotifier__s_isNotified_1__pO() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N67186 = 1 ))
+    (( jfirst_N67213 = 1 ))
     while true; do
-        if (( (!jfirst_N67186) )); then
+        if (( (!jfirst_N67213) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N67186 = 0 ))
+        (( jfirst_N67213 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -112,7 +112,7 @@ JavaHelpSetNotifier__s_isNotified_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xURL(JavaHelpSetNotifier__sget_vector(), l_url) ))
+    (( jm_add_1__hO__xAny(JavaHelpSetNotifier__sget_vector(), l_url) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

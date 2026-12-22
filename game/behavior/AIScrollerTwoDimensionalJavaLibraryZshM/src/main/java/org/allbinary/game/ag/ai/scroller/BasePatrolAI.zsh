@@ -75,10 +75,10 @@ BasePatrolAI__clinit() {
     fi
     (( BasePatrolAI__sinit = 1 ))
     (( BasicAI__clinit() ))
-    (( BasePatrolAI__sv_MAX_DISTANCE = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2) ))
-    (( BasePatrolAI__sv_DIRECTION_ARRAY = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 3) ))
-    (( BasePatrolAI__sv_FIRING_DISTANCE = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 4) ))
-    (( BasePatrolAI__sv_SPEED = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 5) ))
+    (( BasePatrolAI__sv_MAX_DISTANCE = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 2) ))
+    (( BasePatrolAI__sv_DIRECTION_ARRAY = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 3) ))
+    (( BasePatrolAI__sv_FIRING_DISTANCE = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 4) ))
+    (( BasePatrolAI__sv_SPEED = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 5) ))
     (( 0 )); return
 }
 functions -M BasePatrolAI__clinit 0 0
@@ -106,7 +106,7 @@ BasePatrolAI__init_3() {
         (( 0 )); return
     fi
     (( BasePatrolAI__initFields(this) ))
-    (( BasePatrolAI__uset_maxDistance(this, jm_get_1__hO(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE())) ))
+    (( BasePatrolAI__uset_maxDistance(this, jm_get_1__hO__xAny(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -167,7 +167,7 @@ BasePatrolAI__m_changeDirectionIfReachedPacingAreaMax_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_totalDistance = jm_abs_1__hI(l_mathUtil, BasePatrolAI__uget_xTotalDistance(this)) ))
+    (( l_totalDistance = jm_abs_1__hI__xint(l_mathUtil, BasePatrolAI__uget_xTotalDistance(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

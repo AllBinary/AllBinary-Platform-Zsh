@@ -75,7 +75,7 @@ FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener() {
     local -i l_fullScreenInterface=0 l_commandListener=0
     (( l_fullScreenInterface = p_fullScreenInterface ))
     (( l_commandListener = p_commandListener ))
-    (( jm_waitOnNotify_1__hI((l_fullScreenInterface), 0) ))
+    (( jm_waitOnNotify_1__hI__xint((l_fullScreenInterface), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -100,15 +100,15 @@ FullScreenUtil__m_init_1__pO__xCanvas() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory))) && (jexc == 0)) )); then
-        (( jm_setFullScreenMode_1__hZ(l_fullScreenInterface, 1) ))
+    if (( (jt(jm_isFeature_1__hO__xFeature(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory))) && (jexc == 0)) )); then
+        (( jm_setFullScreenMode_1__hZ__xboolean(l_fullScreenInterface, 1) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_setFullScreenMode_1__hZ(l_fullScreenInterface, 0) ))
+        (( jm_setFullScreenMode_1__hZ__xboolean(l_fullScreenInterface, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -128,7 +128,7 @@ FullScreenUtil__m_isScreenChange_1__pZ() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen))) && (jexc == 0)) )); then
+    if (( (jt(jb((jm_isFeature_1__hO__xFeature(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen))) && (jexc == 0)) )); then
         (( 1 )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -141,7 +141,7 @@ FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_fullScreenInterface=${2/#$jMIN/$jMINX}
     local -i l_fullScreenInterface=0
     (( l_fullScreenInterface = p_fullScreenInterface ))
-    (( jm_isScreenChange_1__hZ(this, jm_isFullScreenMode_0(l_fullScreenInterface)) )); return
+    (( jm_isScreenChange_1__hZ__xboolean(this, jm_isFullScreenMode_0(l_fullScreenInterface)) )); return
     (( 0 )); return
 }
 functions -M FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas 2 2

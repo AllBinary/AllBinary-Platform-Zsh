@@ -41,7 +41,7 @@ SimultaneousCompoundRotationAnimationInterfaceFactory__init_2() {
     fi
     (( SimultaneousCompoundRotationAnimationInterfaceFactory__initFields(this) ))
     if (( (jt(jb((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( ForcedLogUtil__s_log_2__hSO__xString_0(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
+        (( ForcedLogUtil__s_log_2__hSO__xString_Any(jr_str(jr_lit(jls_1fe83860bc76887c)), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

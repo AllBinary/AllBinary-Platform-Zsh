@@ -61,7 +61,7 @@ HealthIncludingLifeBar__init_5() {
     (( HealthIncludingLifeBar__uset_animationInterface(this, l_animationInterface) ))
     (( HealthIncludingLifeBar__uset_life(this, l_life) ))
     (( HealthIncludingLifeBar__uset_healthInterface(this, l_healthInterface) ))
-    (( jm_addListener_1__hO(HealthIncludingLifeBar__uget_healthInterface(this), this) ))
+    (( jm_addListener_1__hO__xHealthListenerInterface(HealthIncludingLifeBar__uget_healthInterface(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -86,7 +86,7 @@ HealthIncludingLifeBar__new_5() {
 functions -M HealthIncludingLifeBar__new_5 5 5
 HealthIncludingLifeBar__m_onHealthChange_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_onHealthChange_1__hI(HealthIncludingLifeBar__uget_animationInterface(this), jidiv((ji(((ji((jm_getHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) + (ji((jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) * jm_get_0(HealthIncludingLifeBar__uget_life(this)))))))) * jm_getWidth_0(HealthIncludingLifeBar__uget_allbinaryLayer(this))))), (ji((jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) + (ji((jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) * jm_getStartLives_0(HealthIncludingLifeBar__uget_life(this)))))))))) ))
+    (( jm_onHealthChange_1__hI__xint(HealthIncludingLifeBar__uget_animationInterface(this), jidiv((ji(((ji((jm_getHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) + (ji((jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) * jm_get_0(HealthIncludingLifeBar__uget_life(this)))))))) * jm_getWidth_0(HealthIncludingLifeBar__uget_allbinaryLayer(this))))), (ji((jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) + (ji((jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) * jm_getStartLives_0(HealthIncludingLifeBar__uget_life(this)))))))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

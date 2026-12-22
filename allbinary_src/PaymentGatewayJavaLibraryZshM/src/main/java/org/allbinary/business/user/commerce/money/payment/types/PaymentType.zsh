@@ -43,7 +43,7 @@ PaymentType__init_1() {
     (( PaymentType__uset_basicPaymentType(this, l_basicPaymentType) ))
     (( PaymentType__uset_paymentTransactionInterfaceFactoryInterface(this, 0) ))
     (( PaymentType__uset_paymentProcessorInterfaceFactoryInterface(this, 0) ))
-    (( jm_add_1__hO(PaymentTypeUtil__s_getInstance_0(), this) ))
+    (( jm_add_1__hO__xPaymentType(PaymentTypeUtil__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -76,7 +76,7 @@ PaymentType__init_3() {
     (( PaymentType__uset_basicPaymentType(this, l_basicPaymentType) ))
     (( PaymentType__uset_paymentTransactionInterfaceFactoryInterface(this, l_paymentTransactionInterfaceFactoryInterface) ))
     (( PaymentType__uset_paymentProcessorInterfaceFactoryInterface(this, l_paymentProcessorInterfaceFactoryInterface) ))
-    (( jm_add_1__hO(PaymentTypeUtil__s_getInstance_0(), this) ))
+    (( jm_add_1__hO__xPaymentType(PaymentTypeUtil__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -126,18 +126,18 @@ PaymentType__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addAllList_1__hU(l_vector, jm_toVector_0(jm_getBasicPaymentType_0(this))) ))
+    (( jm_addAllList_1__hO__xBasicArrayList(l_vector, jm_toVector_0(jm_getBasicPaymentType_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( jt(jb((PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this) != 0))) )); then
-        (( jm_add_1__hS(l_vector, jr_classNameOf(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this))) ))
+        (( jm_add_1__hO__xAny(l_vector, jr_classNameOf(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
     if (( jt(jb((PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this) != 0))) )); then
-        (( jm_add_1__hS(l_vector, jr_classNameOf(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this))) ))
+        (( jm_add_1__hO__xAny(l_vector, jr_classNameOf(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -153,7 +153,7 @@ PaymentType__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putAll_1__hU(l_hashMap, jm_toHashMap_0(jm_getBasicPaymentType_0(this))) ))
+    (( jm_putAll_1__hO__xHashMap(l_hashMap, jm_toHashMap_0(jm_getBasicPaymentType_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

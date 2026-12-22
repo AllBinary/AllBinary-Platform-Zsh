@@ -52,7 +52,7 @@ KeyNameDefaultComboBoxModelFactory__new_0() {
 }
 functions -M KeyNameDefaultComboBoxModelFactory__new_0 0 0
 KeyNameDefaultComboBoxModelFactory__s_getInstance_0() {
-    local -i l_defaultComboBoxModel=0 l_keyArray=0 l_index=0 jfirst_N66702=0 l_keyAsString=0
+    local -i l_defaultComboBoxModel=0 l_keyArray=0 l_index=0 jfirst_N66710=0 l_keyAsString=0
     (( KeyNameDefaultComboBoxModelFactory__clinit() ))
     (( l_defaultComboBoxModel = DefaultComboBoxModel__new_0() ))
     if (( (jexc != 0) )); then
@@ -63,16 +63,16 @@ KeyNameDefaultComboBoxModelFactory__s_getInstance_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N66702 = 1 ))
+    (( jfirst_N66710 = 1 ))
     while true; do
-        if (( (!jfirst_N66702) )); then
+        if (( (!jfirst_N66710) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N66702 = 0 ))
+        (( jfirst_N66710 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_keyArray))))) || (jexc != 0)) )); then
             break
         fi
-        (( l_keyAsString = AwtKeyEvent__s_getKeyText_1__hO(jr_aget(l_keyArray, l_index)) ))
+        (( l_keyAsString = AwtKeyEvent__s_getKeyText_1__hI(jm_intValue_0(jr_aget(l_keyArray, l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi

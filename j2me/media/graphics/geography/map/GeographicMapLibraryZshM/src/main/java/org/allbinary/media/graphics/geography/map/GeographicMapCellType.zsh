@@ -122,7 +122,7 @@ GeographicMapCellType__m_getType_0() {
 functions -M GeographicMapCellType__m_getType_0 1 1
 GeographicMapCellType__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), GeographicMapCellType__uget_type(this))) )); return
+    (( jm_toString_0(jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), GeographicMapCellType__uget_type(this))) )); return
     (( 0 )); return
 }
 functions -M GeographicMapCellType__m_toString_0 1 1

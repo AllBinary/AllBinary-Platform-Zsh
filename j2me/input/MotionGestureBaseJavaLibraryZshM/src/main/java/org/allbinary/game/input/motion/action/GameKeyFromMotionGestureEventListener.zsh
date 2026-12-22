@@ -63,7 +63,7 @@ GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject() 
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -82,14 +82,14 @@ GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO
         fi
         if (( jt(jb((l_gameKeyEvent != GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent(this)))) )); then
             if (( jt(jb((GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent(this) != GameKeyEvent__sget_NONE()))) )); then
-                (( jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent(this)) ))
+                (( jm_fireEvent_1__hO__xAllBinaryEventObject(UpGameKeyEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__uget_previousGameKeyEvent(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             fi
             (( GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent(this, l_gameKeyEvent) ))
             if (( jt(jb((jt(jb((l_gameKeyEvent != 0))) && jt(jb((l_gameKeyEvent != GameKeyEvent__sget_NONE())))))) )); then
-                (( jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent) ))
+                (( jm_fireEvent_1__hO__xAllBinaryEventObject(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -104,7 +104,7 @@ GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(GameKeyFromMotionGestureEventListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_0dc656ae0e2d8f4c)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(GameKeyFromMotionGestureEventListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_0dc656ae0e2d8f4c)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -48,15 +48,15 @@ BufferedImagePoolSingleton__clinit() {
     (( l_STATIC_BLOCK = jr_str(jr_lit(jls_f42c51e765af93c8)) ))
     (( l_instance = jr_str(jr_lit(jls_560446a830d56a42)) ))
     while true; do
-        (( jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK) ))
+        (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( BufferedImagePoolSingleton__sset_poolInterface(PoolInterfaceFactory__s_getInstance_3__hOUU__xBufferedImageCacheableFactory_0_0(BufferedImageCacheableFactory__new_0(), jgetf_VECTOR_POOL(PoolTypeFactory__s_getInstance_0()), jgetf_MAX_TIME_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0()))) ))
+        (( BufferedImagePoolSingleton__sset_poolInterface(PoolInterfaceFactory__s_getInstance_3__hOOO__xCacheableInterfaceFactoryInterface_PoolType_CachePolicy(BufferedImageCacheableFactory__new_0(), jgetf_VECTOR_POOL(PoolTypeFactory__s_getInstance_0()), jgetf_MAX_TIME_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0()))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK) ))
+        (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -65,7 +65,7 @@ BufferedImagePoolSingleton__clinit() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

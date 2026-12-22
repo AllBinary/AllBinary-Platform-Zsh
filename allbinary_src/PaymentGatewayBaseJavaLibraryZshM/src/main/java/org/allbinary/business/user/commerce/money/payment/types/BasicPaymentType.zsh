@@ -40,7 +40,7 @@ BasicPaymentType__init_1() {
         (( 0 )); return
     fi
     (( BasicPaymentType__initFields(this) ))
-    (( jm_init_1__hS(this, l_paymentMethod) ))
+    (( jm_init_1__hS__xString(this, l_paymentMethod) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -70,7 +70,7 @@ BasicPaymentType__init_3() {
         (( 0 )); return
     fi
     (( BasicPaymentType__initFields(this) ))
-    (( jm_init_1__hS(this, l_paymentMethod) ))
+    (( jm_init_1__hS__xString(this, l_paymentMethod) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,12 +116,12 @@ BasicPaymentType__m_init_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( BasicPaymentType__uset_name(this, jm_all_1__hS(l_replace, l_paymentMethod)) ))
+    (( BasicPaymentType__uset_name(this, jm_all_1__hS__xString(l_replace, l_paymentMethod)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( BasicPaymentType__uset_value(this, l_paymentMethod) ))
-    (( jm_add_1__hO(BasicPaymentTypeUtil__s_getInstance_0(), this) ))
+    (( jm_add_1__hO__xBasicPaymentType(BasicPaymentTypeUtil__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -177,11 +177,11 @@ BasicPaymentType__m_toVector_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, BasicPaymentType__uget_name(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, BasicPaymentType__uget_name(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hS(l_vector, BasicPaymentType__uget_value(this)) ))
+    (( jm_add_1__hO__xAny(l_vector, BasicPaymentType__uget_value(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -37,7 +37,7 @@ AnimationDamageFloaters__initFields() {
 functions -M AnimationDamageFloaters__initFields 1 1
 AnimationDamageFloaters__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_layerInterface=${2/#$jMIN/$jMINX} p_animationInterfaceArray=${3/#$jMIN/$jMINX} p_dx=${4/#$jMIN/$jMINX} p_dy=${5/#$jMIN/$jMINX}
-    local -i l_layerInterface=0 l_animationInterfaceArray=0 l_dx=0 l_dy=0 l_index=0 jfirst_N71441=0
+    local -i l_layerInterface=0 l_animationInterfaceArray=0 l_dx=0 l_dy=0 l_index=0 jfirst_N71451=0
     (( l_layerInterface = p_layerInterface ))
     (( l_animationInterfaceArray = p_animationInterfaceArray ))
     (( l_dx = p_dx ))
@@ -49,16 +49,16 @@ AnimationDamageFloaters__init_4() {
     (( AnimationDamageFloaters__initFields(this) ))
     (( AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
     (( l_index = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1)) ))
-    (( jfirst_N71441 = 1 ))
+    (( jfirst_N71451 = 1 ))
     while true; do
-        if (( (!jfirst_N71441) )); then
+        if (( (!jfirst_N71451) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N71441 = 0 ))
+        (( jfirst_N71451 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji((jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1))) ))
+        (( jm_setFrame_1__hI__xint(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji((jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -67,7 +67,7 @@ AnimationDamageFloaters__init_4() {
         (( 0 )); return
     fi
     (( AnimationDamageFloaters__uset_layerInterface(this, l_layerInterface) ))
-    (( AnimationDamageFloaters__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))) ))
+    (( AnimationDamageFloaters__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -96,7 +96,7 @@ AnimationDamageFloaters__m_add_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_i), 0) ))
+    (( jm_setFrame_1__hI__xint(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_i), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,7 +109,7 @@ AnimationDamageFloaters__m_add_1__pI() {
 functions -M AnimationDamageFloaters__m_add_1__pI 2 2
 AnimationDamageFloaters__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_viewPosition=0 l_x=0 l_y=0 l_index=0 jfirst_N72169=0 l_animationInterface=0 l_delta=0 l_e=0 l_commonStrings=0 l_canvasStrings=0
+    local -i l_graphics=0 l_viewPosition=0 l_x=0 l_y=0 l_index=0 jfirst_N72312=0 l_animationInterface=0 l_delta=0 l_e=0 l_commonStrings=0 l_canvasStrings=0
     (( l_graphics = p_graphics ))
     while true; do
         (( l_viewPosition = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this)) ))
@@ -125,12 +125,12 @@ AnimationDamageFloaters__m_paint_1__pO__xGraphics() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N72169 = 1 ))
+        (( jfirst_N72312 = 1 ))
         while true; do
-            if (( (!jfirst_N72169) )); then
+            if (( (!jfirst_N72312) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N72169 = 0 ))
+            (( jfirst_N72312 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))))) || (jexc != 0)) )); then
                 break
             fi
@@ -171,7 +171,7 @@ AnimationDamageFloaters__m_paint_1__pO__xGraphics() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(AnimationDamageFloaters__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PAINT(l_canvasStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(AnimationDamageFloaters__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PAINT(l_canvasStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

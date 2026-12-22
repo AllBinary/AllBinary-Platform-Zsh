@@ -39,7 +39,7 @@ BasicProfileActionScriptProcessorNode__init_1() {
         (( 0 )); return
     fi
     (( BasicProfileActionScriptProcessorNode__initFields(this) ))
-    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU__xString_0(GenericProfileActionScriptProcessorData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
+    (( l_actionNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(GenericProfileActionScriptProcessorData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

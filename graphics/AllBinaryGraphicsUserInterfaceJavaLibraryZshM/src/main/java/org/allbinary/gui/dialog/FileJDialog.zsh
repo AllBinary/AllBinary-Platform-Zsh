@@ -112,7 +112,7 @@ FileJDialog__m_initComponents_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( FileJDialog__u_setDefaultCloseOperation_1__hU(this, WindowConstants__sget_DISPOSE_ON_CLOSE()) ))
+    (( FileJDialog__u_setDefaultCloseOperation_1__hI(this, WindowConstants__sget_DISPOSE_ON_CLOSE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -147,7 +147,7 @@ FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0 l_files=0
     (( l_evt = p_evt ))
-    (( jm_putF_3__hSOS__xString_0_String(FileJDialog__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1821bf416b391296)), jr_strOf(jm_getActionCommand_0(l_evt))), this, jr_str(jr_lit(jls_d2dd9bc75466e186))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(FileJDialog__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1821bf416b391296)), jm_getActionCommand_0(l_evt)), this, jr_str(jr_lit(jls_d2dd9bc75466e186))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -236,7 +236,7 @@ FileJDialog_1__m_actionPerformed_1__pO__xActionEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU__xActionEvent(this, l_evt) ))
+    (( FileJDialog_1__u_jFileChooser1ActionPerformed_1__hO__xActionEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

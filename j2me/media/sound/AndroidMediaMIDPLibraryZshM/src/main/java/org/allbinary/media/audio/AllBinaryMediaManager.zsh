@@ -112,7 +112,7 @@ AllBinaryMediaManager__s_init_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jgetf_INIT(l_commonString)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jgetf_INIT(l_commonString)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -120,7 +120,7 @@ AllBinaryMediaManager__s_init_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit(jls_3621519a98122eba))) ))
+    (( jm_addNormalPortion_2__hIS__xint_String(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit(jls_3621519a98122eba))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,7 +132,7 @@ AllBinaryMediaManager__s_init_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonString), AllBinaryMediaManager__sget_THIS(), jgetf_INIT(l_commonString)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_END(l_commonString), AllBinaryMediaManager__sget_THIS(), jgetf_INIT(l_commonString)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,7 +141,7 @@ AllBinaryMediaManager__s_init_1__pO() {
 functions -M AllBinaryMediaManager__s_init_1__pO 1 1
 AllBinaryMediaManager__s_shutdown_1__pO() {
     local -i p_soundsFactoryInterface=${1/#$jMIN/$jMINX}
-    local -i l_soundsFactoryInterface=0 l_logUtil=0 l_commonString=0 l_soundInterfaceArray=0 l_player=0 l_player2=0 l_androidMediaPlayerWrapper=0 l_i=0 jfirst_N76318=0
+    local -i l_soundsFactoryInterface=0 l_logUtil=0 l_commonString=0 l_soundInterfaceArray=0 l_player=0 l_player2=0 l_androidMediaPlayerWrapper=0 l_i=0 jfirst_N76433=0
     (( AllBinaryMediaManager__clinit() ))
     (( l_soundsFactoryInterface = p_soundsFactoryInterface ))
     (( l_logUtil = LogUtil__s_getInstance_0() ))
@@ -152,7 +152,7 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jr_str(jr_lit(jls_aa08f4c243a0cad2))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jr_str(jr_lit(jls_aa08f4c243a0cad2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -169,12 +169,12 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
         (( l_player2 = 0 ))
         (( l_androidMediaPlayerWrapper = 0 ))
         (( l_i = 0 ))
-        (( jfirst_N76318 = 1 ))
+        (( jfirst_N76433 = 1 ))
         while true; do
-            if (( (!jfirst_N76318) )); then
+            if (( (!jfirst_N76433) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N76318 = 0 ))
+            (( jfirst_N76433 = 0 ))
             if (( ((!jt(jb((l_i < jr_alen(l_soundInterfaceArray))))) || (jexc != 0)) )); then
                 break
             fi
@@ -190,7 +190,7 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
                     fi
                     if (( jt(jb(jisa(jclass(l_player2), jcid_AndroidMediaPlayerWrapper))) )); then
                         (( l_androidMediaPlayerWrapper = l_player2 ))
-                        (( jm_waitForMediaPlayer_1__hU(MediaPlayerUtil__s_getInstance_0(), jm_getMediaPlayer_0(l_androidMediaPlayerWrapper)) ))
+                        (( jm_waitForMediaPlayer_1__hO__xMediaPlayer(MediaPlayerUtil__s_getInstance_0(), jm_getMediaPlayer_0(l_androidMediaPlayerWrapper)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
@@ -216,7 +216,7 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setInitialized_1__hZ(l_soundsFactoryInterface, 0) ))
+        (( jm_setInitialized_1__hZ__xboolean(l_soundsFactoryInterface, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -224,7 +224,7 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jr_str(jr_lit(jls_aa08f4c243a0cad2))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jr_str(jr_lit(jls_aa08f4c243a0cad2))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -233,7 +233,7 @@ AllBinaryMediaManager__s_shutdown_1__pO() {
 functions -M AllBinaryMediaManager__s_shutdown_1__pO 1 1
 AllBinaryMediaManager__s_createPlayer_1__pS() {
     local -i p_resource=${1/#$jMIN/$jMINX}
-    local -i l_resource=0 l_logUtil=0 jret_N77151=0 l_e=0
+    local -i l_resource=0 l_logUtil=0 jret_N77411=0 l_e=0
     (( AllBinaryMediaManager__clinit() ))
     (( l_resource = p_resource ))
     (( AllBinaryMediaManager__sset_mostUsedTotal(ji((AllBinaryMediaManager__sget_mostUsedTotal() + 1))) ))
@@ -241,19 +241,19 @@ AllBinaryMediaManager__s_createPlayer_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         while true; do
-            (( jret_N77151 = AndroidMediaPlayerWrapper__new_1(l_resource) ))
+            (( jret_N77411 = AndroidMediaPlayerWrapper__new_1(l_resource) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N77151 )); return
+            (( jret_N77411 )); return
             break
         done
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSSSU__xString_String_String_0(l_logUtil, jr_concat(jr_concat(jr_str(jr_lit(jls_2159f6500719696a)), jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())), jr_strOfLong(AllBinaryMediaManager__sget_mostUsedTotal())), AllBinaryMediaManager__sget_THIS(), jr_str(jr_lit(jls_ddeabf4d307a47a1)), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jr_concat(jr_concat(jr_str(jr_lit(jls_2159f6500719696a)), jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())), jr_strOfLong(AllBinaryMediaManager__sget_mostUsedTotal())), AllBinaryMediaManager__sget_THIS(), jr_str(jr_lit(jls_ddeabf4d307a47a1)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi

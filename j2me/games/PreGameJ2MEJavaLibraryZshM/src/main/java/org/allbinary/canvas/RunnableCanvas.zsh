@@ -122,7 +122,7 @@ RunnableCanvas__init_3() {
         (( 0 )); return
     fi
     (( RunnableCanvas__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_9add8fc5e9f73123))), jgetf_delay(RunnableCanvas__uget_loopTimeHelper(this)))), this, jgetf_CONSTRUCTOR(RunnableCanvas__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_9add8fc5e9f73123))), jgetf_delay(RunnableCanvas__uget_loopTimeHelper(this)))), this, jgetf_CONSTRUCTOR(RunnableCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,7 +136,7 @@ RunnableCanvas__init_3() {
             (( 0 )); return
         fi
     elif (( jt(l_hasParam) )); then
-        (( jm_putF_3__hSOS__xString_0_String(RunnableCanvas__uget_logUtil(this), jr_str(jr_lit(jls_baec6b471c8e0507)), this, jr_str(jr_lit(jls_355158911b094b50))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(RunnableCanvas__uget_logUtil(this), jr_str(jr_lit(jls_baec6b471c8e0507)), this, jr_str(jr_lit(jls_355158911b094b50))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -160,7 +160,7 @@ RunnableCanvas__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
     local -i l_cmdListener=0
     (( l_cmdListener = p_cmdListener ))
-    (( jm_putF_3__hSOS__xString_0_String(RunnableCanvas__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(RunnableCanvas__uget_commonStrings(this)), this, jr_str(jr_lit(jls_355158911b094b50))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RunnableCanvas__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(RunnableCanvas__uget_commonStrings(this)), this, jr_str(jr_lit(jls_355158911b094b50))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -194,12 +194,12 @@ RunnableCanvas__m_setRunning_1__pZ() {
     (( RunnableCanvas__uset_running(this, l_running) ))
     if (( jt(jnot(RunnableCanvas__uget_running(this))) )); then
         (( RunnableCanvas__uset_thread(this, NullThread__sget_NULL_THREAD()) ))
-        (( jm_notifyObject_1__hO(RunnableCanvas__uget_threadObjectUtil(this), this) ))
+        (( jm_notifyObject_1__hO__xAny(RunnableCanvas__uget_threadObjectUtil(this), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_putF_3__hSOS__xString_0_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), RunnableCanvas__uget_IS_RUNNING(this)), RunnableCanvas__uget_running(this))), this, RunnableCanvas__uget_SET_RUNNING(this)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ__xboolean(jm_append_1__hS__xString(StringMaker__new_0(), RunnableCanvas__uget_IS_RUNNING(this)), RunnableCanvas__uget_running(this))), this, RunnableCanvas__uget_SET_RUNNING(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -216,27 +216,27 @@ RunnableCanvas__m_isRunning_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, RunnableCanvas__uget_THREAD(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, RunnableCanvas__uget_THREAD(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((RunnableCanvas__uget_thread(this) != 0))) )); then
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(RunnableCanvas__uget_thread(this))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(RunnableCanvas__uget_thread(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
-        (( jm_append_1__hS(l_stringBuffer, RunnableCanvas__uget_NOT_EQUAL(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, RunnableCanvas__uget_NOT_EQUAL(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
         if (( jt(jb((RunnableCanvas__uget_currentThread(this) != 0))) )); then
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), RunnableCanvas__uget_currentThread(this))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), RunnableCanvas__uget_currentThread(this))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         fi
-        (( jm_putF_3__hSOS__xString_0_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, RunnableCanvas__uget_IS_RUNNING(this)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, RunnableCanvas__uget_IS_RUNNING(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -260,7 +260,7 @@ RunnableCanvas__m_setWait_1__pI() {
         (( 0 )); return
     fi
     (( RunnableCanvas__uset_pauseWait(this, jlmul(l_wait, 3)) ))
-    (( jm_putF_3__hSOS__xString_0_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_deebb63d4c8eab3e))), jgetf_delay(RunnableCanvas__uget_loopTimeHelper(this)))), this, jgetf_CONSTRUCTOR(RunnableCanvas__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_deebb63d4c8eab3e))), jgetf_delay(RunnableCanvas__uget_loopTimeHelper(this)))), this, jgetf_CONSTRUCTOR(RunnableCanvas__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -301,7 +301,7 @@ RunnableCanvas__m_showNotify_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(RunnableCanvas__uget_logUtil(this), jgetf_EXCEPTION(RunnableCanvas__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b83d285d472bf39c)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(RunnableCanvas__uget_logUtil(this), jgetf_EXCEPTION(RunnableCanvas__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b83d285d472bf39c)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -315,7 +315,7 @@ functions -M RunnableCanvas__m_showNotify_0 1 1
 RunnableCanvas__m_stopWaiting_0() {
     local -i this=${1/#$jMIN/$jMINX}
     (( RunnableCanvas__uset_notified(this, 1) ))
-    (( jm_notifyObject_1__hO(RunnableCanvas__uget_threadObjectUtil(this), this) ))
+    (( jm_notifyObject_1__hO__xAny(RunnableCanvas__uget_threadObjectUtil(this), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -332,12 +332,12 @@ RunnableCanvas__m_waitOnNotify_1__pL() {
     (( l_wait = p_wait ))
     if (( jt(jnot(RunnableCanvas__uget_notified(this))) )); then
         if (( jt(jb((l_wait > 0))) )); then
-            (( jm_waitObjectFor_2__hOL__x0_long(RunnableCanvas__uget_threadObjectUtil(this), this, l_wait) ))
+            (( jm_waitObjectFor_2__hOL__xAny_long(RunnableCanvas__uget_threadObjectUtil(this), this, l_wait) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         else
-            (( jm_waitObject_1__hO(RunnableCanvas__uget_threadObjectUtil(this), this) ))
+            (( jm_waitObject_1__hO__xAny(RunnableCanvas__uget_threadObjectUtil(this), this) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -385,7 +385,7 @@ RunnableCanvas__m_processLoopSleep_0() {
             (( 0 )); return
         fi
         if (( (jt(jb((jt(jm_isRunning_0(this)) && jt(jnot(jm_isSingleThread_0(this)))))) && (jexc == 0)) )); then
-            (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+            (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -393,7 +393,7 @@ RunnableCanvas__m_processLoopSleep_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS__xString_0_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, RunnableCanvas__uget_START_PAUSE(this)), l_currentTimeMillis), RunnableCanvas__uget_PAUSE_SLEEP(this)), RunnableCanvas__uget_pauseWait(this))), this, RunnableCanvas__uget_PROCESS_LOOP_SLEEP(this)) ))
+            (( jm_putF_3__hSOS__xString_Any_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(l_stringMaker, RunnableCanvas__uget_START_PAUSE(this)), l_currentTimeMillis), RunnableCanvas__uget_PAUSE_SLEEP(this)), RunnableCanvas__uget_pauseWait(this))), this, RunnableCanvas__uget_PROCESS_LOOP_SLEEP(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -403,11 +403,11 @@ RunnableCanvas__m_processLoopSleep_0() {
                     break
                 fi
                 if (( (jt(jnot(jm_isPausable_0(this))) && (jexc == 0)) )); then
-                    (( jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
+                    (( jm_delete_2__hII__xint_int(l_stringMaker, 0, jm_length_0(l_stringMaker)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_putF_3__hSOS__xString_0_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, RunnableCanvas__uget_END_PAUSE(this)), l_currentTimeMillis)), this, RunnableCanvas__uget_PROCESS_LOOP_SLEEP(this)) ))
+                    (( jm_putF_3__hSOS__xString_Any_String(RunnableCanvas__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL__xlong(jm_append_1__hS__xString(l_stringMaker, RunnableCanvas__uget_END_PAUSE(this)), l_currentTimeMillis)), this, RunnableCanvas__uget_PROCESS_LOOP_SLEEP(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -436,7 +436,7 @@ RunnableCanvas__m_processLoopSleep_0() {
     if (( jt(jb((l_elapsedTime > l_wait))) )); then
         (( l_elapsedTime = l_wait ))
     else
-        (( jm_processGameSleep_1__hL(this, jlsub(l_wait, l_elapsedTime)) ))
+        (( jm_processGameSleep_1__hL__xlong(this, jlsub(l_wait, l_elapsedTime)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

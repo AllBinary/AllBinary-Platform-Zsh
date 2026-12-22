@@ -42,19 +42,19 @@ IntermissionFactory__clinit() {
 functions -M IntermissionFactory__clinit 0 0
 IntermissionFactory__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( IntermissionFactory__uset_START_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_faab206937b6fc61)))) ))
+    (( IntermissionFactory__uset_START_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS__xString(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_faab206937b6fc61)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( IntermissionFactory__uset_WAIT_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_2525bd431abf41a7)))) ))
+    (( IntermissionFactory__uset_WAIT_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS__xString(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_2525bd431abf41a7)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( IntermissionFactory__uset_SHOW_RESULTS_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_c305290ba32843cc)))) ))
+    (( IntermissionFactory__uset_SHOW_RESULTS_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS__xString(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_c305290ba32843cc)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( IntermissionFactory__uset_SHOW_HIGH_SCORE_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_0bd66c5515ba32e0)))) ))
+    (( IntermissionFactory__uset_SHOW_HIGH_SCORE_LEVEL_INTERMISSION_GAME_STATE(this, jm_createGameState_1__hS__xString(GameStateFactory__s_getInstance_0(), jr_str(jr_lit(jls_0bd66c5515ba32e0)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

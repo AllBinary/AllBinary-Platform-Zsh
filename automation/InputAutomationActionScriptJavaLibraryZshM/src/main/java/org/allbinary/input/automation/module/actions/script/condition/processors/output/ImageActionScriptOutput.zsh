@@ -59,18 +59,18 @@ ImageActionScriptOutput__initFields() {
 functions -M ImageActionScriptOutput__initFields 1 1
 ImageActionScriptOutput__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N71757=0 l_childNode=0 l_booleanString=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N71818=0 l_childNode=0 l_booleanString=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptOutput__init_2(this, ImageActionScriptOutput__uget_NAME(this), l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( ImageActionScriptOutput__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(ImageActionScriptOutput__uget_logUtil(this), jgetf_START(ImageActionScriptOutput__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ImageActionScriptOutput__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ImageActionScriptOutput__uget_logUtil(this), jgetf_START(ImageActionScriptOutput__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ImageActionScriptOutput__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_actionNode = DomSearchHelper__s_getNode_2__hSU__xString_0(ImageActionScriptOutputData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
+    (( l_actionNode = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(ImageActionScriptOutputData__sget_NAME(), jm_getChildNodes_0(l_node)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -80,12 +80,12 @@ ImageActionScriptOutput__init_1() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N71757 = 1 ))
+        (( jfirst_N71818 = 1 ))
         while true; do
-            if (( (!jfirst_N71757) )); then
+            if (( (!jfirst_N71818) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N71757 = 0 ))
+            (( jfirst_N71818 = 0 ))
             if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
                 break
             fi
@@ -98,7 +98,7 @@ ImageActionScriptOutput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setSaved_1__hZ(this, jm_booleanValue_0(Boolean__new_1(l_booleanString))) ))
+                (( jm_setSaved_1__hZ__xboolean(this, jm_booleanValue_0(Boolean__new_1(Boolean__s_parseBoolean_1(l_booleanString)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -109,7 +109,7 @@ ImageActionScriptOutput__init_1() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_setSaved_1__hZ(this, jm_booleanValue_0(Boolean__new_1(l_booleanString))) ))
+                (( jm_setSaved_1__hZ__xboolean(this, jm_booleanValue_0(Boolean__new_1(Boolean__s_parseBoolean_1(l_booleanString)))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -215,7 +215,7 @@ ImageActionScriptOutput__m_toHashMap_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(ImageActionScriptOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ImageActionScriptOutput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b46d3375aab62504)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_d33dc81abebc5a3e))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -231,11 +231,11 @@ ImageActionScriptOutput__m_toXmlNode_1__pO__xDocument() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_newNode = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_0(l_document, ImageActionScriptOutputData__sget_NAME(), jm_toHashMap_0(this)) ))
+    (( l_newNode = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, ImageActionScriptOutputData__sget_NAME(), jm_toHashMap_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendChild_1__hU(l_newNode, jm_toXmlNode_1__hO__xDocument(jm_getImageTypes_0(this), l_document)) ))
+    (( jm_appendChild_1__hO__xNode(l_newNode, jm_toXmlNode_1__hO__xDocument(jm_getImageTypes_0(this), l_document)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -251,7 +251,7 @@ ImageActionScriptOutput__m_process_1__pO__xLong() {
     local -i this=${1/#$jMIN/$jMINX} p_frame=${2/#$jMIN/$jMINX}
     local -i l_frame=0
     (( l_frame = p_frame ))
-    (( ImageActionScriptOutputProcessor__s_process_2__hOO__x0_Long(this, l_frame) ))
+    (( ImageActionScriptOutputProcessor__s_process_2__hOO__xImageActionScriptOutputInterface_Long(this, l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -302,27 +302,27 @@ ImageActionScriptOutput__m_future_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c2cc00c3d61b6c50))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_c2cc00c3d61b6c50))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isSaved_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isSaved_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_32cfe9fd98a3f491))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_32cfe9fd98a3f491))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, jm_isDisplay_0(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, jm_isDisplay_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_9286618fe0b2c104))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_9286618fe0b2c104))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getImageTypes_0(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jm_getImageTypes_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -332,7 +332,7 @@ ImageActionScriptOutput__m_future_toString_0() {
 functions -M ImageActionScriptOutput__m_future_toString_0 1 1
 ImageActionScriptOutput__m_log_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(ImageActionScriptOutput__uget_logUtil(this), jm_future_toString_0(this), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(ImageActionScriptOutput__uget_logUtil(this), jm_future_toString_0(this), this, jr_str(jr_lit(jls_1e40a02eb4fde725))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

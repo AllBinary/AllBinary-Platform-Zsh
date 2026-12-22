@@ -187,7 +187,7 @@ ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float() {
 functions -M ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float 3 3
 ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImageArray=${2/#$jMIN/$jMINX}
-    local -i l_originalImageArray=0 l_size=0 l_imageArray=0 l_index=0 jfirst_N79889=0
+    local -i l_originalImageArray=0 l_size=0 l_imageArray=0 l_index=0 jfirst_N80073=0
     (( l_originalImageArray = p_originalImageArray ))
     (( l_size = jr_alen(l_originalImageArray) ))
     if (( (jexc != 0) )); then
@@ -202,12 +202,12 @@ ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N79889 = 1 ))
+    (( jfirst_N80073 = 1 ))
     while true; do
-        if (( (!jfirst_N79889) )); then
+        if (( (!jfirst_N80073) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N79889 = 0 ))
+        (( jfirst_N80073 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -215,7 +215,7 @@ ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_handleImage_3__hAIO__xImageA_int_0(this, l_imageArray, l_index, jr_aget(l_originalImageArray, l_index)) ))
+        (( jm_handleImage_3__hAIO__xImageA_int_Image(this, l_imageArray, l_index, jr_aget(l_originalImageArray, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -256,7 +256,7 @@ ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image() {
             fi
         fi
     else
-        (( jm_putF_3__hSOS__xString_0_String(ImageModifierUtil__uget_logUtil(this), jr_concat(jgetf_NULL(ImageModifierUtil__uget_resourceCallbackStrings(this)), jr_strOfBool(jm_isMutable_0(l_image))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil__uget_resourceCallbackStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ImageModifierUtil__uget_logUtil(this), jr_concat(jgetf_NULL(ImageModifierUtil__uget_resourceCallbackStrings(this)), jr_strOfBool(jm_isMutable_0(l_image))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil__uget_resourceCallbackStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -293,7 +293,7 @@ ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_putF_3__hSOS__xString_0_String(ImageModifierUtil__uget_logUtil(this), jr_concat(jgetf_EXCEPTION_LABEL(ImageModifierUtil__uget_commonStrings(this)), jgetf_DONE(ImageModifierUtil__uget_resourceCallbackStrings(this))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil__uget_resourceCallbackStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(ImageModifierUtil__uget_logUtil(this), jr_concat(jgetf_EXCEPTION_LABEL(ImageModifierUtil__uget_commonStrings(this)), jgetf_DONE(ImageModifierUtil__uget_resourceCallbackStrings(this))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil__uget_resourceCallbackStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -306,18 +306,18 @@ ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image() {
 functions -M ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image 5 5
 ImageModifierUtil__m_reset_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N81767=0
+    local -i l_size=0 l_index=0 jfirst_N82254=0
     (( l_size = jr_alen(ImageModifierUtil__uget_alphaArray(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N81767 = 1 ))
+    (( jfirst_N82254 = 1 ))
     while true; do
-        if (( (!jfirst_N81767) )); then
+        if (( (!jfirst_N82254) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N81767 = 0 ))
+        (( jfirst_N82254 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -372,7 +372,7 @@ ImageModifierUtil_1__m_onSuccess_1__pO__xAny() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jr_concat(jgetf_DONE(ImageModifierUtil_1__uget_resourceCallbackStrings(this)), jm_getName_0(ImageModifierUtil_1__uget_c_image(this))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil_1__uget_resourceCallbackStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jr_concat(jgetf_DONE(ImageModifierUtil_1__uget_resourceCallbackStrings(this)), jm_getName_0(ImageModifierUtil_1__uget_c_image(this))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil_1__uget_resourceCallbackStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -391,7 +391,7 @@ ImageModifierUtil_1__m_onFailure_1__pO__xThrowable() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ImageModifierUtil_1__uget_commonStrings(this))), jgetf_ERROR(ImageModifierUtil_1__uget_resourceCallbackStrings(this))), jm_getName_0(ImageModifierUtil_1__uget_c_image(this)))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil_1__uget_resourceCallbackStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(l_logUtil, jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(ImageModifierUtil_1__uget_commonStrings(this))), jgetf_ERROR(ImageModifierUtil_1__uget_resourceCallbackStrings(this))), jm_getName_0(ImageModifierUtil_1__uget_c_image(this)))), this, jgetf_HANDLE_IMAGE(ImageModifierUtil_1__uget_resourceCallbackStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

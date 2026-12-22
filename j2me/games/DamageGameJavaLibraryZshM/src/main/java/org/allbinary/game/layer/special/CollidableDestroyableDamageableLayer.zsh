@@ -135,7 +135,7 @@ CollidableDestroyableDamageableLayer__new_4() {
 functions -M CollidableDestroyableDamageableLayer__new_4 4 4
 CollidableDestroyableDamageableLayer__m_initPosition_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_setPosition_3__hIII(this, CollidableDestroyableDamageableLayer__uget_initX(this), CollidableDestroyableDamageableLayer__uget_initY(this), CollidableDestroyableDamageableLayer__uget_initZ(this)) ))
+    (( jm_setPosition_3__hIII__xint_int_int(this, CollidableDestroyableDamageableLayer__uget_initX(this), CollidableDestroyableDamageableLayer__uget_initY(this), CollidableDestroyableDamageableLayer__uget_initZ(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -431,7 +431,7 @@ CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0() {
 functions -M CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0 1 1
 CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_stringBuffer=${2/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_commonSeps=0 l_positionStrings=0 l_groupInterfaceArray=0 l_size=0 l_index=0 jfirst_N82088=0 l_pickupBehavior=0
+    local -i l_stringBuffer=0 l_commonSeps=0 l_positionStrings=0 l_groupInterfaceArray=0 l_size=0 l_index=0 jfirst_N82370=0 l_pickupBehavior=0
     (( l_stringBuffer = p_stringBuffer ))
     (( l_commonSeps = CommonSeps__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -445,7 +445,7 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -458,20 +458,20 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N82088 = 1 ))
+    (( jfirst_N82370 = 1 ))
     while true; do
-        if (( (!jfirst_N82088) )); then
+        if (( (!jfirst_N82370) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N82088 = 0 ))
+        (( jfirst_N82370 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(l_groupInterfaceArray, l_index))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(jr_aget(l_groupInterfaceArray, l_index))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_COMMA(l_commonSeps)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_COMMA(l_commonSeps)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -484,60 +484,60 @@ CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker() {
         (( 0 )); return
     fi
     if (( jt(jb((l_pickupBehavior != 0))) )); then
-        (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_pickupBehavior)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_pickupBehavior)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, CollidableDestroyableDamageableLayer__sget_READYFOREXPLOSION()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, CollidableDestroyableDamageableLayer__sget_READYFOREXPLOSION()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendboolean_1__hZ(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_readyForExplosion(this)) ))
+    (( jm_appendboolean_1__hZ__xboolean(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_readyForExplosion(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_INIT(CollidableDestroyableDamageableLayer__uget_commonStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_INIT(CollidableDestroyableDamageableLayer__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(l_commonSeps)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_X_LABEL(l_positionStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initX(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initX(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initX(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initX(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initZ(this)) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initZ(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

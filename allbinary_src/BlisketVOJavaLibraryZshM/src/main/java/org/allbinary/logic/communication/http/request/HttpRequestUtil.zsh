@@ -93,7 +93,7 @@ HttpRequestUtil__m_generateFileName_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_requestPath=${2/#$jMIN/$jMINX}
     local -i l_requestPath=0 l_beginIndex=0
     (( l_requestPath = p_requestPath ))
-    (( l_beginIndex = jm_getLastSeparatorIndex_1__hS(this, l_requestPath) ))
+    (( l_beginIndex = jm_getLastSeparatorIndex_1__hS__xString(this, l_requestPath) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

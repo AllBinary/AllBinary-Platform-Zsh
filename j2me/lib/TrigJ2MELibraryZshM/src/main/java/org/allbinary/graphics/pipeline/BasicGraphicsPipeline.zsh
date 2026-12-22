@@ -75,7 +75,7 @@ BasicGraphicsPipeline__m_createMatrix_0() {
 functions -M BasicGraphicsPipeline__m_createMatrix_0 1 1
 BasicGraphicsPipeline__m_translate_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_x=${2/#$jMIN/$jMINX} p_y=${3/#$jMIN/$jMINX}
-    local -i l_x=0 l_y=0 l_newBasicArrayList=0 l_size=0 l_pointFactory=0 l_secondPoint=0 l_index=0 jfirst_N67185=0
+    local -i l_x=0 l_y=0 l_newBasicArrayList=0 l_size=0 l_pointFactory=0 l_secondPoint=0 l_index=0 jfirst_N67220=0
     (( l_x = p_x ))
     (( l_y = p_y ))
     (( l_newBasicArrayList = BasicArrayListD__new_0() ))
@@ -92,12 +92,12 @@ BasicGraphicsPipeline__m_translate_2__pII() {
     fi
     (( l_secondPoint = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N67185 = 1 ))
+    (( jfirst_N67220 = 1 ))
     while true; do
-        if (( (!jfirst_N67185) )); then
+        if (( (!jfirst_N67220) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67185 = 0 ))
+        (( jfirst_N67220 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -106,14 +106,14 @@ BasicGraphicsPipeline__m_translate_2__pII() {
             break
         fi
         if (( (jt(jb((jm_getX_0(l_secondPoint) != 1000))) && (jexc == 0)) )); then
-            (( jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) + l_x)), ji((jm_getY_0(l_secondPoint) + l_y)))) ))
+            (( jm_add_1__hO__xAny(l_newBasicArrayList, jm_createXY_2__hII__xint_int(l_pointFactory, ji((jm_getX_0(l_secondPoint) + l_x)), ji((jm_getY_0(l_secondPoint) + l_y)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         else
-            (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint) ))
+            (( jm_add_1__hO__xAny(l_newBasicArrayList, l_secondPoint) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -130,7 +130,7 @@ BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
     (( l_angle = p_angle ))
-    (( jm_rotate_1__hI(this, jm_getValue_0(l_angle)) ))
+    (( jm_rotate_1__hI__xint(this, jm_getValue_0(l_angle)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -139,7 +139,7 @@ BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle() {
 functions -M BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle 2 2
 BasicGraphicsPipeline__m_rotate_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
-    local -i l_angle=0 l_newBasicArrayList=0 l_secondPoint=0 l_y=0 l_secondX=0 l_secondY=0 l_point=0 l_pointFactory=0 l_size=0 l_sin=0 l_cos=0 l_index=0 jfirst_N68031=0
+    local -i l_angle=0 l_newBasicArrayList=0 l_secondPoint=0 l_y=0 l_secondX=0 l_secondY=0 l_point=0 l_pointFactory=0 l_size=0 l_sin=0 l_cos=0 l_index=0 jfirst_N68189=0
     (( l_angle = p_angle ))
     (( l_newBasicArrayList = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -161,12 +161,12 @@ BasicGraphicsPipeline__m_rotate_1__pI() {
     (( l_sin = 0 ))
     (( l_cos = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N68031 = 1 ))
+    (( jfirst_N68189 = 1 ))
     while true; do
-        if (( (!jfirst_N68031) )); then
+        if (( (!jfirst_N68189) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N68031 = 0 ))
+        (( jfirst_N68189 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -175,11 +175,11 @@ BasicGraphicsPipeline__m_rotate_1__pI() {
             break
         fi
         if (( (jt(jb((jm_getX_0(l_secondPoint) != 1000))) && (jexc == 0)) )); then
-            (( l_sin = jm_sin_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this), l_angle) ))
+            (( l_sin = jm_sin_1__hI__xint(BasicGraphicsPipeline__uget_noDecimalTrigTable(this), l_angle) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_cos = jm_cos_1__hI(BasicGraphicsPipeline__uget_noDecimalTrigTable(this), l_angle) ))
+            (( l_cos = jm_cos_1__hI__xint(BasicGraphicsPipeline__uget_noDecimalTrigTable(this), l_angle) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -195,18 +195,18 @@ BasicGraphicsPipeline__m_rotate_1__pI() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_point = jm_createXY_2__hII(l_pointFactory, jidiv(ji(l_secondX), 10000), jidiv(ji(l_secondY), 10000)) ))
+            (( l_point = jm_createXY_2__hII__xint_int(l_pointFactory, jidiv(ji(l_secondX), 10000), jidiv(ji(l_secondY), 10000)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point) ))
+            (( jm_add_1__hO__xAny(l_newBasicArrayList, l_point) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         else
-            (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint) ))
+            (( jm_add_1__hO__xAny(l_newBasicArrayList, l_secondPoint) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -221,7 +221,7 @@ BasicGraphicsPipeline__m_rotate_1__pI() {
 functions -M BasicGraphicsPipeline__m_rotate_1__pI 2 2
 BasicGraphicsPipeline__m_mirror_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX}
-    local -i l_width=0 l_pointFactory=0 l_halfWidth=0 l_newBasicArrayList=0 l_secondPoint=0 l_newX=0 l_point=0 l_size=0 l_index=0 jfirst_N69012=0
+    local -i l_width=0 l_pointFactory=0 l_halfWidth=0 l_newBasicArrayList=0 l_secondPoint=0 l_newX=0 l_point=0 l_size=0 l_index=0 jfirst_N69370=0
     (( l_width = p_width ))
     (( l_pointFactory = PointFactory__s_getInstance_0() ))
     if (( (jexc != 0) )); then
@@ -240,12 +240,12 @@ BasicGraphicsPipeline__m_mirror_1__pI() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69012 = 1 ))
+    (( jfirst_N69370 = 1 ))
     while true; do
-        if (( (!jfirst_N69012) )); then
+        if (( (!jfirst_N69370) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69012 = 0 ))
+        (( jfirst_N69370 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -268,18 +268,18 @@ BasicGraphicsPipeline__m_mirror_1__pI() {
                     break
                 fi
             fi
-            (( l_point = jm_createXY_2__hII(l_pointFactory, l_newX, jm_getY_0(l_secondPoint)) ))
+            (( l_point = jm_createXY_2__hII__xint_int(l_pointFactory, l_newX, jm_getY_0(l_secondPoint)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point) ))
+            (( jm_add_1__hO__xAny(l_newBasicArrayList, l_point) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         else
-            (( jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint) ))
+            (( jm_add_1__hO__xAny(l_newBasicArrayList, l_secondPoint) ))
             if (( (jexc != 0) )); then
                 break
             fi

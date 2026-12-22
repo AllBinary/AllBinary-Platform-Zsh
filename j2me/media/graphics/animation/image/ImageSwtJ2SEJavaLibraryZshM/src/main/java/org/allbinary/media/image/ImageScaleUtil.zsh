@@ -121,8 +121,8 @@ ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float
     (( l_scaleDenominatorY = p_scaleDenominatorY ))
     (( l_cached = p_cached ))
     (( l_mutable = p_mutable ))
-    if (( (jt(jnot(jm_isFeature_1__hU(ImageScaleUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageScaleUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(ImageScaleUtil__uget_logUtil(this), ImageScaleUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageScaleUtil__uget_commonStrings(this))) ))
+    if (( (jt(jnot(jm_isFeature_1__hO__xFeature(ImageScaleUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageScaleUtil__uget_gameFeatureFactory(this))))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(ImageScaleUtil__uget_logUtil(this), ImageScaleUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageScaleUtil__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

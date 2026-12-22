@@ -95,7 +95,7 @@ GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics() {
 functions -M GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics 2 2
 GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_rtsLayer=0 l_list=0 l_total=0 l_index=0 jfirst_N77144=0 l_geographicMapCellPosition=0
+    local -i l_rtsLayer=0 l_list=0 l_total=0 l_index=0 jfirst_N77216=0 l_geographicMapCellPosition=0
     (( WaypointInfoHudPaintable__m_updateSelectionInfo_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -107,13 +107,13 @@ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0() {
     fi
     (( l_total = 0 ))
     (( l_index = jm_size_0(l_list) ))
-    (( jfirst_N77144 = 1 ))
+    (( jfirst_N77216 = 1 ))
     while true; do
-        (( jfirst_N77144 = 0 ))
+        (( jfirst_N77216 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_geographicMapCellPosition = jm_get_1__hI(l_list, l_index) ))
+        (( l_geographicMapCellPosition = jm_get_1__hI__xint(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -125,7 +125,7 @@ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_update_2__hUI__x0_int(GeologicalResourceInfoHudPaintable__uget_keyvalueDrawString(this), jm_getCharArray_1__hI(jm_getPrimitiveLongUtil_0(this), l_total), jm_getCurrentTotalDigits_0(jm_getPrimitiveLongUtil_0(this))) ))
+    (( jm_update_2__hAI__xcharA_int(GeologicalResourceInfoHudPaintable__uget_keyvalueDrawString(this), jm_getCharArray_1__hI__xint(jm_getPrimitiveLongUtil_0(this), l_total), jm_getCurrentTotalDigits_0(jm_getPrimitiveLongUtil_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

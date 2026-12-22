@@ -108,39 +108,39 @@ PlatformFormInputMappingFactory__m_getOrCreate_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_DPAD_UP(l_pcKeyFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_DPAD_UP(l_pcKeyFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DPAD_DOWN(l_pcKeyFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DPAD_DOWN(l_pcKeyFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_DPAD_LEFT(l_pcKeyFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_DPAD_LEFT(l_pcKeyFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_DPAD_RIGHT(l_pcKeyFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_DPAD_RIGHT(l_pcKeyFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_ENTER(l_pcKeyFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_ENTER(l_pcKeyFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_basicTouchInputFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_basicTouchInputFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_basicTouchInputFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_basicTouchInputFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_basicTouchInputFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_basicTouchInputFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_basicTouchInputFactory)) ))
+            (( jm_add_2__hOO__xInput_Input(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_basicTouchInputFactory)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -157,7 +157,7 @@ PlatformFormInputMappingFactory__m_getOrCreate_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(PlatformFormInputMappingFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(PlatformFormInputMappingFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

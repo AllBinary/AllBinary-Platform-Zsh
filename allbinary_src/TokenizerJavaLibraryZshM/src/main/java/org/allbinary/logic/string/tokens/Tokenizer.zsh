@@ -44,7 +44,7 @@ Tokenizer__init_1() {
         (( 0 )); return
     fi
     (( Tokenizer__initFields(this) ))
-    if (( (jt(jb((jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_sep, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0))) && (jexc == 0)) )); then
+    if (( (jt(jb((jm_compareTo_2__hSS__xString_String(TsUtil__s_getInstance_0(), l_sep, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0))) && (jexc == 0)) )); then
         (( jthrow(Exception__new_1(jr_str(jr_lit(jls_746702c97fc49886)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -108,7 +108,7 @@ Tokenizer__m_getInsideSep_1__pS() {
                 break
             fi
             if (( jt(jb((l_end != ((-1))))) )); then
-                (( jm_add_1__hS(l_tokenList, jm_substring_2__hII(l_string, ji((l_index + jm_length_0(Tokenizer__uget_sep(this)))), ji((l_end - (ji((jm_length_0(Tokenizer__uget_endSep(this)) - 1))))))) ))
+                (( jm_add_1__hO__xAny(l_tokenList, jm_substring_2__hII(l_string, ji((l_index + jm_length_0(Tokenizer__uget_sep(this)))), ji((l_end - (ji((jm_length_0(Tokenizer__uget_endSep(this)) - 1))))))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -143,7 +143,7 @@ Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList() {
             break
         fi
         if (( jt(jb((l_end != ((-1))))) )); then
-            (( jm_add_1__hS(l_tokenVector, jm_substring_2__hII(l_string, l_index, l_end)) ))
+            (( jm_add_1__hO__xAny(l_tokenVector, jm_substring_2__hII(l_string, l_index, l_end)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -152,7 +152,7 @@ Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList() {
                 break
             fi
         else
-            (( jm_add_1__hS(l_tokenVector, jm_substring_2__hII(l_string, l_index, jm_length_0(l_string))) ))
+            (( jm_add_1__hO__xAny(l_tokenVector, jm_substring_2__hII(l_string, l_index, jm_length_0(l_string))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -168,7 +168,7 @@ Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList() {
 functions -M Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList 3 3
 Tokenizer__m_getTokens_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_stringVector=${2/#$jMIN/$jMINX}
-    local -i l_stringVector=0 l_tokenHashtable=0 l_string=0 l_end=0 l_size=0 l_index=0 jfirst_N70873=0
+    local -i l_stringVector=0 l_tokenHashtable=0 l_string=0 l_end=0 l_size=0 l_index=0 jfirst_N71146=0
     (( l_stringVector = p_stringVector ))
     (( l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
@@ -184,12 +184,12 @@ Tokenizer__m_getTokens_1__pO__xBasicArrayList() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70873 = 1 ))
+    (( jfirst_N71146 = 1 ))
     while true; do
-        if (( (!jfirst_N70873) )); then
+        if (( (!jfirst_N71146) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70873 = 0 ))
+        (( jfirst_N71146 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

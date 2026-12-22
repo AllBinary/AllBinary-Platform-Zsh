@@ -50,7 +50,7 @@ CountedLayerInterfaceFactoryPart__initFields() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( CountedLayerInterfaceFactoryPart__uset_animationInterface(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( CountedLayerInterfaceFactoryPart__uset_animationInterface(this, jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -75,7 +75,7 @@ CountedLayerInterfaceFactoryPart__init_2() {
         (( 0 )); return
     fi
     (( CountedLayerInterfaceFactoryPart__initFields(this) ))
-    (( CountedLayerInterfaceFactoryPart__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(1000)) ))
+    (( CountedLayerInterfaceFactoryPart__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI__xint(1000)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,7 +106,7 @@ CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setXOffset_1__hI(this, ji((jm_charsWidth_3__hAII__x0_int_int(l_font, CountedLayerInterfaceFactoryPart__uget_totalString(this), 0, jm_getCurrentTotalDigits_0(CountedLayerInterfaceFactoryPart__uget_primitiveLongUtil(this))) + (jishr(jm_getSize_0(l_font), 1))))) ))
+    (( jm_setXOffset_1__hI__xint(this, ji((jm_charsWidth_3__hAII__xcharA_int_int(l_font, CountedLayerInterfaceFactoryPart__uget_totalString(this), 0, jm_getCurrentTotalDigits_0(CountedLayerInterfaceFactoryPart__uget_primitiveLongUtil(this))) + (jishr(jm_getSize_0(l_font), 1))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -138,7 +138,7 @@ CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_i
     (( l_y = p_y ))
     (( l_z = p_z ))
     if (( jt(jb((CountedLayerInterfaceFactoryPart__uget_total(this) > 0))) )); then
-        (( jm_setTotal_1__hI(this, ji((CountedLayerInterfaceFactoryPart__uget_total(this) - 1))) ))
+        (( jm_setTotal_1__hI__xint(this, ji((CountedLayerInterfaceFactoryPart__uget_total(this) - 1))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -163,7 +163,7 @@ CountedLayerInterfaceFactoryPart__m_setTotal_1__pI() {
     local -i l_total=0
     (( l_total = p_total ))
     (( CountedLayerInterfaceFactoryPart__uset_total(this, l_total) ))
-    (( CountedLayerInterfaceFactoryPart__uset_totalString(this, jm_getCharArray_1__hI(CountedLayerInterfaceFactoryPart__uget_primitiveLongUtil(this), l_total)) ))
+    (( CountedLayerInterfaceFactoryPart__uset_totalString(this, jm_getCharArray_1__hI__xint(CountedLayerInterfaceFactoryPart__uget_primitiveLongUtil(this), l_total)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

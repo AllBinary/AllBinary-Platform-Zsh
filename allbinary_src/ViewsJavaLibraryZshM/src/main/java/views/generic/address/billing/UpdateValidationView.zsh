@@ -60,8 +60,8 @@ UpdateValidationView__m_isValid_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jm_isValid_0(UpdateValidationView__uget_streetAddress(this)) == 0))) && (jexc == 0)) )); then
-        (( 0 )); return
+    if (( (jt(jb((jm_isValid_0(UpdateValidationView__uget_streetAddress(this)) == Boolean__sget_FALSE()))) && (jexc == 0)) )); then
+        (( Boolean__sget_FALSE() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -44,7 +44,7 @@ TerrainEvent__init_1() {
         (( 0 )); return
     fi
     (( TerrainEvent__initFields(this) ))
-    (( jm_setBasicTerrainInfo_1__hO(this, TerrainEvent__uget_basicTerrainInfo(this)) ))
+    (( jm_setBasicTerrainInfo_1__hO__xBasicTerrainInfo(this, TerrainEvent__uget_basicTerrainInfo(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -70,15 +70,15 @@ TerrainEvent__m_toString_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_6262a9557176bbeb))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_6262a9557176bbeb))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5b15767b3f1437dd))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_5b15767b3f1437dd))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_toString_0(TerrainEvent__uget_basicTerrainInfo(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(TerrainEvent__uget_basicTerrainInfo(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

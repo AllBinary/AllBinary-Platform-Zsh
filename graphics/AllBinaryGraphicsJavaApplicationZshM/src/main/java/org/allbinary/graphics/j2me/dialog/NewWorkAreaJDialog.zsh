@@ -90,7 +90,7 @@ NewWorkAreaJDialog__init_4() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_nameJTextField(this)) ))
+        (( jm_add_1__hO__xJTextField(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_nameJTextField(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -98,7 +98,7 @@ NewWorkAreaJDialog__init_4() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_xSizeJTextField(this)) ))
+        (( jm_add_1__hO__xJTextField(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_xSizeJTextField(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -106,7 +106,7 @@ NewWorkAreaJDialog__init_4() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_ySizeJTextField(this)) ))
+        (( jm_add_1__hO__xJTextField(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_ySizeJTextField(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -150,11 +150,11 @@ NewWorkAreaJDialog__m_disposeNewDialog_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_canvasWidth=0 l_canvasHeight=0 l_newName=0 l_workAreaJPanel=0 l_e=0
     while true; do
-        (( l_canvasWidth = Integer__new_1(jm_getText_0(NewWorkAreaJDialog__uget_xSizeJTextField(this))) ))
+        (( l_canvasWidth = Integer__new_1(Integer__s_parseInt_1(jm_getText_0(NewWorkAreaJDialog__uget_xSizeJTextField(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_canvasHeight = Integer__new_1(jm_getText_0(NewWorkAreaJDialog__uget_ySizeJTextField(this))) ))
+        (( l_canvasHeight = Integer__new_1(Integer__s_parseInt_1(jm_getText_0(NewWorkAreaJDialog__uget_ySizeJTextField(this)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -331,7 +331,7 @@ NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_evt=${2/#$jMIN/$jMINX}
     local -i l_evt=0
     (( l_evt = p_evt ))
-    (( NewWorkAreaJDialog_2__u_closeDialog_1__hU__xActionEvent(this, l_evt) ))
+    (( NewWorkAreaJDialog_2__u_closeDialog_1__hO__xAwtWindowEvent(this, l_evt) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -65,15 +65,15 @@ InputPersistance__new_1() {
 functions -M InputPersistance__new_1 1 1
 InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_recordStore=0 l_recordEnum=0 l_gameActionInputId=0 l_inputId=0 l_gameActionInput=0 l_input=0 l_hashtable=0 l_gameKeyFactory=0 l_stringBuffer=0 l_inputFactory=0 l_smallIntegerSingletonFactory=0 l_stdUtil=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 l_id=0 l_value=0 l_gameActionInputIdAsString=0 l_e=0 jsave_N72892=0
+    local -i l_abeClientInformation=0 l_recordStore=0 l_recordEnum=0 l_gameActionInputId=0 l_inputId=0 l_gameActionInput=0 l_input=0 l_hashtable=0 l_gameKeyFactory=0 l_stringBuffer=0 l_inputFactory=0 l_smallIntegerSingletonFactory=0 l_stdUtil=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 l_id=0 l_value=0 l_gameActionInputIdAsString=0 l_e=0 jsave_N72903=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
     while true; do
-        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
+        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ__xString_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_recordEnum = jm_enumerateRecords_3__hUUZ__x0_0_boolean(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1) ))
+        (( l_recordEnum = jm_enumerateRecords_3__hOOZ__xRecordFilter_RecordComparator_boolean(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -110,15 +110,15 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+            (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_putF_3__hSOS__xString_0_String(InputPersistance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, jgetf_LOADING_ID(InputPersistance__uget_persistanceStrings(this))), l_id)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this))) ))
+            (( jm_putF_3__hSOS__xString_Any_String(InputPersistance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(l_stringBuffer, jgetf_LOADING_ID(InputPersistance__uget_persistanceStrings(this))), l_id)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_recordAsBytes = jr_keep(jm_getRecord_2__hOI__xRecordStore_int(InputPersistance__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes) ))
+            (( l_recordAsBytes = jr_keep(jm_getRecord_2__hOI__xAny_int(InputPersistance__uget_tsUtil(this), l_recordStore, l_id), l_recordAsBytes) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -155,37 +155,37 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
                         break
                     fi
                     (( l_inputId = l_value ))
-                    (( l_gameActionInput = jr_keep(jm_getGameKey_1__hI(l_gameKeyFactory, ji(l_gameActionInputId)), l_gameActionInput) ))
+                    (( l_gameActionInput = jr_keep(jm_getGameKey_1__hI__xint(l_gameKeyFactory, ji(l_gameActionInputId)), l_gameActionInput) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( l_input = jr_keep(jm_getInstanceById_1__hI(l_inputFactory, ji(l_inputId)), l_input) ))
+                    (( l_input = jr_keep(jm_getInstanceById_1__hI__xint(l_inputFactory, ji(l_inputId)), l_input) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
                     if (( (jt(jb((jt(jb((l_input == jgetf_NO_INPUT(l_inputFactory)))) || jt(jb((l_gameActionInput == 0)))))) && (jexc == 0)) )); then
-                        (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+                        (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
                         if (( (jexc != 0) )); then
                             break
                         fi
                         if (( (jt(jb((l_input == jgetf_NO_INPUT(l_inputFactory)))) && (jexc == 0)) )); then
-                            (( jm_append_1__hS(l_stringBuffer, jgetf_ERROR_LOADING_ID(InputPersistance__uget_persistanceStrings(this))) ))
+                            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ERROR_LOADING_ID(InputPersistance__uget_persistanceStrings(this))) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
-                            (( jm_appendlong_1__hL(l_stringBuffer, l_inputId) ))
+                            (( jm_appendlong_1__hL__xlong(l_stringBuffer, l_inputId) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
-                            (( jm_append_1__hS(l_stringBuffer, jgetf_GAME_ACTION_INPUT(InputPersistance__uget_persistanceStrings(this))) ))
+                            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_GAME_ACTION_INPUT(InputPersistance__uget_persistanceStrings(this))) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
-                            (( jm_appendlong_1__hL(l_stringBuffer, l_gameActionInputId) ))
+                            (( jm_appendlong_1__hL__xlong(l_stringBuffer, l_gameActionInputId) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
-                            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this))) ))
+                            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(l_stringBuffer), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this))) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
@@ -193,27 +193,27 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
                             break
                         fi
                         if (( jt(jb((l_gameActionInput == 0))) )); then
-                            (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+                            (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
-                            (( jm_append_1__hS(l_stringBuffer, jgetf_ERROR_LOADING(InputPersistance__uget_persistanceStrings(this))) ))
+                            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ERROR_LOADING(InputPersistance__uget_persistanceStrings(this))) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
-                            (( jm_appendlong_1__hL(l_stringBuffer, l_gameActionInputId) ))
+                            (( jm_appendlong_1__hL__xlong(l_stringBuffer, l_gameActionInputId) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
-                            (( jm_append_1__hS(l_stringBuffer, jgetf_ID(InputPersistance__uget_persistanceStrings(this))) ))
+                            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ID(InputPersistance__uget_persistanceStrings(this))) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
-                            (( jm_appendlong_1__hL(l_stringBuffer, l_inputId) ))
+                            (( jm_appendlong_1__hL__xlong(l_stringBuffer, l_inputId) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
-                            (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this))) ))
+                            (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(l_stringBuffer), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this))) ))
                             if (( (jexc != 0) )); then
                                 break
                             fi
@@ -231,11 +231,11 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this), l_hashtable) ))
+                (( jm_add_1__hO__xAny(InputPersistance__uget_valueList(this), l_hashtable) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_add_1__hU(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id)) ))
+                (( jm_add_1__hO__xAny(InputPersistance__uget_idList(this), jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, l_id)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -259,10 +259,10 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
         fi
         break
     done
-    (( jsave_N72892 = jexc ))
+    (( jsave_N72903 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_recordStore != 0))) )); then
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -272,7 +272,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
         fi
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N72892 ))
+        (( jexc = jsave_N72903 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -282,7 +282,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
 functions -M InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface 2 2
 InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_hashtable=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_hashtable=0 l_recordStore=0 l_stringBuffer=0 l_byteArrayOutputStream=0 l_outputStream=0 l_gameActionInput=0 l_list=0 l_input=0 l_savedGameBytes=0 l_commonSeps=0 l_smallIntegerSingletonFactory=0 l_inputObjectArray=0 l_size=0 l_index=0 jfirst_N76198=0 l_index2=0 jfirst_N76335=0 l_gameActionInputIdAsString=0 l_inputIdAsString=0 l_e=0 jsave_N75410=0
+    local -i l_abeClientInformation=0 l_hashtable=0 l_recordStore=0 l_stringBuffer=0 l_byteArrayOutputStream=0 l_outputStream=0 l_gameActionInput=0 l_list=0 l_input=0 l_savedGameBytes=0 l_commonSeps=0 l_smallIntegerSingletonFactory=0 l_inputObjectArray=0 l_size=0 l_index=0 jfirst_N76797=0 l_index2=0 jfirst_N76965=0 l_gameActionInputIdAsString=0 l_inputIdAsString=0 l_e=0 jsave_N75884=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_hashtable = p_hashtable ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
@@ -291,11 +291,11 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
+        (( l_recordStore = jr_keep(RecordStore__s_openRecordStore_2__hSZ__xString_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1), l_recordStore) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -328,12 +328,12 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N76198 = 1 ))
+        (( jfirst_N76797 = 1 ))
         while true; do
-            if (( (!jfirst_N76198) )); then
+            if (( (!jfirst_N76797) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N76198 = 0 ))
+            (( jfirst_N76797 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -346,16 +346,16 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
                 break
             fi
             (( l_index2 = 0 ))
-            (( jfirst_N76335 = 1 ))
+            (( jfirst_N76965 = 1 ))
             while true; do
-                if (( (!jfirst_N76335) )); then
+                if (( (!jfirst_N76965) )); then
                     (( l_index2 = ji((l_index2 + 1)) ))
                 fi
-                (( jfirst_N76335 = 0 ))
+                (( jfirst_N76965 = 0 ))
                 if (( ((!jt(jb((l_index2 < jm_size_0(l_list))))) || (jexc != 0)) )); then
                     break
                 fi
-                (( l_gameActionInputIdAsString = jm_toString_0(jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getId_0(l_gameActionInput))) ))
+                (( l_gameActionInputIdAsString = jm_toString_0(jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, jm_getId_0(l_gameActionInput))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -371,7 +371,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( l_inputIdAsString = jm_toString_0(jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getId_0(l_input))) ))
+                (( l_inputIdAsString = jm_toString_0(jm_getAt_1__hI__xint(l_smallIntegerSingletonFactory, jm_getId_0(l_input))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -408,10 +408,10 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
         fi
         break
     done
-    (( jsave_N75410 = jexc ))
+    (( jsave_N75884 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_recordStore != 0))) )); then
-        (( PreLogUtil__s_put_3__hSOS__xString_0_String(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this))) ))
+        (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -421,7 +421,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
         fi
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N75410 ))
+        (( jexc = jsave_N75884 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

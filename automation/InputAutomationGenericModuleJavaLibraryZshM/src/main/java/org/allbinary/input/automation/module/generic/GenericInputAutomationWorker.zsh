@@ -45,7 +45,7 @@ GenericInputAutomationWorker__initFields() {
 functions -M GenericInputAutomationWorker__initFields 1 1
 GenericInputAutomationWorker__init_4() {
     local -i this=${1/#$jMIN/$jMINX} p_inputAutomationActionInterface=${2/#$jMIN/$jMINX} p_genericProfile=${3/#$jMIN/$jMINX} p_motionRectangleConstraintsInterface=${4/#$jMIN/$jMINX} p_imageComparatorConstraintsInterface=${5/#$jMIN/$jMINX}
-    local -i l_inputAutomationActionInterface=0 l_genericProfile=0 l_motionRectangleConstraintsInterface=0 l_imageComparatorConstraintsInterface=0 l_vector=0 l_size=0 l_index=0 jfirst_N70930=0 l_genericProfileDataWorkerType=0
+    local -i l_inputAutomationActionInterface=0 l_genericProfile=0 l_motionRectangleConstraintsInterface=0 l_imageComparatorConstraintsInterface=0 l_vector=0 l_size=0 l_index=0 jfirst_N71022=0 l_genericProfileDataWorkerType=0
     (( l_inputAutomationActionInterface = p_inputAutomationActionInterface ))
     (( l_genericProfile = p_genericProfile ))
     (( l_motionRectangleConstraintsInterface = p_motionRectangleConstraintsInterface ))
@@ -55,11 +55,11 @@ GenericInputAutomationWorker__init_4() {
         (( 0 )); return
     fi
     (( GenericInputAutomationWorker__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(GenericInputAutomationWorker__uget_logUtil(this), jgetf_START(GenericInputAutomationWorker__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GenericInputAutomationWorker__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GenericInputAutomationWorker__uget_logUtil(this), jgetf_START(GenericInputAutomationWorker__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GenericInputAutomationWorker__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setCaptureWorker_1__hU(this, GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile(l_genericProfile)) ))
+    (( jm_setCaptureWorker_1__hO__xCaptureWorkerInterface(this, GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile(l_genericProfile)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,30 +88,30 @@ GenericInputAutomationWorker__init_4() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70930 = 1 ))
+    (( jfirst_N71022 = 1 ))
     while true; do
-        if (( (!jfirst_N70930) )); then
+        if (( (!jfirst_N71022) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70930 = 0 ))
+        (( jfirst_N71022 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_genericProfileDataWorkerType = jm_get_1__hI(l_vector, l_index) ))
+        (( l_genericProfileDataWorkerType = jm_get_1__hI__xint(l_vector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4dc0ee1f25ee1df0)), jr_strOf(l_genericProfileDataWorkerType)), this, jgetf_CONSTRUCTOR(GenericInputAutomationWorker__uget_commonStrings(this))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4dc0ee1f25ee1df0)), jr_strOf(l_genericProfileDataWorkerType)), this, jgetf_CONSTRUCTOR(GenericInputAutomationWorker__uget_commonStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_COMPARISON()))) )); then
-            (( jm_addListenerInterface_1__hU(jm_getCaptureWorker_0(this), jm_getImageComparisonWorker_0(this)) ))
+            (( jm_addListenerInterface_1__hO__xEventListenerInterface(jm_getCaptureWorker_0(this), jm_getImageComparisonWorker_0(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( jt(jb((l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_MOTION()))) )); then
-            (( jm_addListenerInterface_1__hU(jm_getImageComparisonWorker_0(this), jm_getMotionRectanglesWorker_0(this)) ))
+            (( jm_addListenerInterface_1__hO__xEventListenerInterface(jm_getImageComparisonWorker_0(this), jm_getMotionRectanglesWorker_0(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -137,8 +137,8 @@ GenericInputAutomationWorker__new_4() {
 functions -M GenericInputAutomationWorker__new_4 4 4
 GenericInputAutomationWorker__m_processDataWorkerResults_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_cacheInterface=0 l_keyArray=0 l_hashMap=0 l_set=0 l_actionNameArray=0 l_size=0 l_index=0 jfirst_N72197=0 l_actionNameString=0 l_genericProfileAction=0 l_genericProfileActionScript=0 l_vector=0
-    (( jm_putF_3__hSOS__xString_0_String(GenericInputAutomationWorker__uget_logUtil(this), jgetf_START(GenericInputAutomationWorker__uget_commonStrings(this)), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
+    local -i l_cacheInterface=0 l_keyArray=0 l_hashMap=0 l_set=0 l_actionNameArray=0 l_size=0 l_index=0 jfirst_N72557=0 l_actionNameString=0 l_genericProfileAction=0 l_genericProfileActionScript=0 l_vector=0
+    (( jm_putF_3__hSOS__xString_Any_String(GenericInputAutomationWorker__uget_logUtil(this), jgetf_START(GenericInputAutomationWorker__uget_commonStrings(this)), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -155,7 +155,7 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
         (( 0 )); return
     fi
     if (( (jt(jb((jr_alen(l_keyArray) > 0))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(GenericInputAutomationWorker__uget_logUtil(this), jr_str(jr_lit(jls_9e39b094f7fbb2ad)), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GenericInputAutomationWorker__uget_logUtil(this), jr_str(jr_lit(jls_9e39b094f7fbb2ad)), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -163,8 +163,8 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        if (( (jt(jb((GenericInputAutomationWorker__u_getFrame_0(this) > GenericInputAutomationWorker__uget_lastFrame(this)))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ee7d164602e1c49e)), jr_strOf(GenericInputAutomationWorker__u_getFrame_0(this))), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
+        if (( (jt(jb((jm_longValue_0(GenericInputAutomationWorker__u_getFrame_0(this)) > jm_longValue_0(GenericInputAutomationWorker__uget_lastFrame(this))))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ee7d164602e1c49e)), jr_strOf(GenericInputAutomationWorker__u_getFrame_0(this))), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -176,7 +176,7 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_putF_3__hSOS__xString_0_String(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_75b7af2917501cea)), jr_strOfLong(jm_size_0(l_set))), jr_str(jr_lit(jls_a1507132c00bfcd5))), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
+            (( jm_putF_3__hSOS__xString_Any_String(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_75b7af2917501cea)), jr_strOfLong(jm_size_0(l_set))), jr_str(jr_lit(jls_a1507132c00bfcd5))), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -189,12 +189,12 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
                 (( 0 )); return
             fi
             (( l_index = 0 ))
-            (( jfirst_N72197 = 1 ))
+            (( jfirst_N72557 = 1 ))
             while true; do
-                if (( (!jfirst_N72197) )); then
+                if (( (!jfirst_N72557) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N72197 = 0 ))
+                (( jfirst_N72557 = 0 ))
                 if (( (!jt(jb((l_index < l_size)))) )); then
                     break
                 fi
@@ -202,7 +202,7 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b304b153f04f4197)), l_actionNameString), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
+                (( jm_putF_3__hSOS__xString_Any_String(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b304b153f04f4197)), l_actionNameString), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -218,7 +218,7 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( CaptureWorkerUtil__s_processProfileActionConditions_2__hOO__xBasicArrayList_0(l_vector, GenericInputAutomationWorker__u_getFrame_0(this)) ))
+                (( CaptureWorkerUtil__s_processProfileActionConditions_2__hOO__xBasicArrayList_Long(l_vector, GenericInputAutomationWorker__u_getFrame_0(this)) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -236,7 +236,7 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_putF_3__hSOS__xString_0_String(GenericInputAutomationWorker__uget_logUtil(this), jr_str(jr_lit(jls_eed5a31ab55e3ec4)), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(GenericInputAutomationWorker__uget_logUtil(this), jr_str(jr_lit(jls_eed5a31ab55e3ec4)), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -246,7 +246,7 @@ GenericInputAutomationWorker__m_processDataWorkerResults_0() {
 functions -M GenericInputAutomationWorker__m_processDataWorkerResults_0 1 1
 GenericInputAutomationWorker__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(GenericInputAutomationWorker__uget_logUtil(this), jgetf_START(GenericInputAutomationWorker__uget_commonStrings(this)), this, jgetf_PROCESS(GenericInputAutomationWorker__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(GenericInputAutomationWorker__uget_logUtil(this), jgetf_START(GenericInputAutomationWorker__uget_commonStrings(this)), this, jgetf_PROCESS(GenericInputAutomationWorker__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -48,15 +48,15 @@ WaypointLayer__init_10() {
         (( 0 )); return
     fi
     (( WaypointLayer__initFields(this) ))
-    (( jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this, CollidableWaypointBehavior__new_1(1)) ))
+    (( jm_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, CollidableWaypointBehavior__new_1(1)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0())) ))
+    (( jm_setWaypoint_1__hO__xWaypointBase(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setAnimationInterface_1__hU(this, WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface(this)) ))
+    (( jm_setAnimationInterface_1__hO__xAnimation(this, WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -116,7 +116,7 @@ WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(WaypointLayer__uget_logUtil(this), jgetf_EXCEPTION(WaypointLayer__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7aa250d1cde0b946)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(WaypointLayer__uget_logUtil(this), jgetf_EXCEPTION(WaypointLayer__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7aa250d1cde0b946)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -147,12 +147,12 @@ WaypointLayer__m_setDestroyed_1__pZ() {
     local -i this=${1/#$jMIN/$jMINX} p_destroyed=${2/#$jMIN/$jMINX}
     local -i l_destroyed=0
     (( l_destroyed = p_destroyed ))
-    (( AdvancedRTSGameLayer__m_setDestroyed_1__hZ(this, l_destroyed) ))
+    (( AdvancedRTSGameLayer__m_setDestroyed_1__hZ__xboolean(this, l_destroyed) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jm_isDestroyed_0(this)) && (jexc == 0)) )); then
-        (( jm_removeLayer_1__hO(WaypointCellPositionHistory__s_getInstance_0(), this) ))
+        (( jm_removeLayer_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__s_getInstance_0(), this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

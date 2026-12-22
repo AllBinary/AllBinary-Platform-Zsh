@@ -94,7 +94,7 @@ LurchRotationAI__m_update_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo))) ))
+        (( jm_setFrame_1__hI__xint(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -108,7 +108,7 @@ LurchRotationAI__m_update_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo))) ))
+        (( jm_setFrame_1__hI__xint(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

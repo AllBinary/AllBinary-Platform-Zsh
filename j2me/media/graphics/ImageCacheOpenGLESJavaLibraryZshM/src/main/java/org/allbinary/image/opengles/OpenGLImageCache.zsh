@@ -86,16 +86,16 @@ OpenGLImageCache__m_addListener_1__pO__xAny() {
 functions -M OpenGLImageCache__m_addListener_1__pO__xAny 2 2
 OpenGLImageCache__m_update_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_index=0 jfirst_N77617=0 l_openGLESImage=0
+    local -i l_gl=0 l_index=0 jfirst_N77648=0 l_openGLESImage=0
     (( l_gl = p_gl ))
     (( OpenGLImageCache__uset_gl(this, l_gl) ))
     (( l_index = ji((jm_size_0(OpenGLImageCache__uget_list(this)) - 1)) ))
-    (( jfirst_N77617 = 1 ))
+    (( jfirst_N77648 = 1 ))
     while true; do
-        if (( (!jfirst_N77617) )); then
+        if (( (!jfirst_N77648) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N77617 = 0 ))
+        (( jfirst_N77648 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -104,7 +104,7 @@ OpenGLImageCache__m_update_1__pO__xGL10() {
             break
         fi
         if (( jt(jb((l_openGLESImage != OpenGLESImage__sget_NULL_OPENGL_IMAGE()))) )); then
-            (( jm_set_1__hO__xGL10(l_openGLESImage, l_gl) ))
+            (( jm_set_1__hO__xGL(l_openGLESImage, l_gl) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -131,7 +131,7 @@ OpenGLImageCache__m_createImage_3__pSII() {
     done
     (( l_width = l_textureSize ))
     (( l_height = l_textureSize ))
-    (( l_image2 = jm_get_3__hSII(OpenGLImageCache__uget_imageCache(this), l_caller, l_width, l_height) ))
+    (( l_image2 = jm_get_3__hSII__xString_int_int(OpenGLImageCache__uget_imageCache(this), l_caller, l_width, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -140,7 +140,7 @@ OpenGLImageCache__m_createImage_3__pSII() {
         (( 0 )); return
     fi
     if (( jt(jb((l_image != NullImage__sget_NULL_IMAGE()))) )); then
-        (( jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image) ))
+        (( jm_add_1__hO__xAny(OpenGLImageCache__uget_list(this), l_image) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -163,7 +163,7 @@ OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream() {
         (( 0 )); return
     fi
     if (( jt(jb((l_image != NullImage__sget_NULL_IMAGE()))) )); then
-        (( jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image) ))
+        (( jm_add_1__hO__xAny(OpenGLImageCache__uget_list(this), l_image) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -183,7 +183,7 @@ OpenGLImageCache__m_init_1__pO__xImage() {
     local -i l_image=0 l_e=0
     (( l_image = p_image ))
     while true; do
-        if (( (jt(jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image)) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(OpenGLImageCache__uget_list(this), l_image)) && (jexc == 0)) )); then
             (( jthrow(RuntimeException__new_0()) ))
             if (( (jexc != 0) )); then
                 break
@@ -191,7 +191,7 @@ OpenGLImageCache__m_init_1__pO__xImage() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this), l_image) ))
+        (( jm_add_1__hO__xAny(OpenGLImageCache__uget_list(this), l_image) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -204,7 +204,7 @@ OpenGLImageCache__m_init_1__pO__xImage() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(OpenGLImageCache__uget_logUtil(this), jgetf_EXCEPTION(OpenGLImageCache__uget_commonStrings(this)), this, jgetf_INIT(OpenGLImageCache__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(OpenGLImageCache__uget_logUtil(this), jgetf_EXCEPTION(OpenGLImageCache__uget_commonStrings(this)), this, jgetf_INIT(OpenGLImageCache__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

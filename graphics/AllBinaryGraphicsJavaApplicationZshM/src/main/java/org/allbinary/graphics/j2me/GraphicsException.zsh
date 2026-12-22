@@ -51,11 +51,11 @@ GraphicsException__init_3() {
     fi
     (( GraphicsException__initFields(this) ))
     while true; do
-        (( jm_showDialog_1__hS(GraphicsException__uget_guiLog(this), l_msg) ))
+        (( jm_showDialog_1__hS__xString(GraphicsException__uget_guiLog(this), l_msg) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_4__hSOSO__xString_Any_String_0(GraphicsException__uget_logUtil(this), l_msg, l_obj, l_method, this) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(GraphicsException__uget_logUtil(this), l_msg, l_obj, l_method, this) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -95,11 +95,11 @@ GraphicsException__init_b_3() {
     fi
     (( GraphicsException__initFields(this) ))
     while true; do
-        (( jm_showDialog_1__hS(GraphicsException__uget_guiLog(this), l_msg) ))
+        (( jm_showDialog_1__hS__xString(GraphicsException__uget_guiLog(this), l_msg) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_put_4__hSSSO__xString_String_String_0(GraphicsException__uget_logUtil(this), l_msg, l_className, l_method, this) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(GraphicsException__uget_logUtil(this), l_msg, l_className, l_method, this) ))
         if (( (jexc != 0) )); then
             break
         fi

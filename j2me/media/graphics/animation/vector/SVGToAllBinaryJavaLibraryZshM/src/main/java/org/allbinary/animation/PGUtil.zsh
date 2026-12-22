@@ -58,7 +58,7 @@ PGUtil__s_getInstance_0() {
 functions -M PGUtil__s_getInstance_0 0 0
 PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_x0=${2/#$jMIN/$jMINX} p_y0=${3/#$jMIN/$jMINX} p_x1=${4/#$jMIN/$jMINX} p_y1=${5/#$jMIN/$jMINX} p_x2=${6/#$jMIN/$jMINX} p_y2=${7/#$jMIN/$jMINX} p_x3=${8/#$jMIN/$jMINX} p_y3=${9/#$jMIN/$jMINX} p_outX=${10/#$jMIN/$jMINX} p_outY=${11/#$jMIN/$jMINX} p_count=${12/#$jMIN/$jMINX} p_maxPoints=${13/#$jMIN/$jMINX}
-    local -i l_x0=0 l_y0=0 l_x1=0 l_y1=0 l_x2=0 l_y2=0 l_x3=0 l_y3=0 l_outX=0 l_outY=0 l_count=0 l_maxPoints=0 l_fixedPoint=0 l_steps=0 l_i=0 jfirst_N65848=0 l_t=0 l_mt=0 l_mt3=0 l_mt2t3=0 l_mtt23=0 l_t3=0 l_x=0 l_y=0
+    local -i l_x0=0 l_y0=0 l_x1=0 l_y1=0 l_x2=0 l_y2=0 l_x3=0 l_y3=0 l_outX=0 l_outY=0 l_count=0 l_maxPoints=0 l_fixedPoint=0 l_steps=0 l_i=0 jfirst_N65860=0 l_t=0 l_mt=0 l_mt3=0 l_mt2t3=0 l_mtt23=0 l_t3=0 l_x=0 l_y=0
     (( l_x0 = p_x0 ))
     (( l_y0 = p_y0 ))
     (( l_x1 = p_x1 ))
@@ -77,16 +77,16 @@ PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int
     fi
     (( l_steps = 10 ))
     (( l_i = 1 ))
-    (( jfirst_N65848 = 1 ))
+    (( jfirst_N65860 = 1 ))
     while true; do
-        if (( (!jfirst_N65848) )); then
+        if (( (!jfirst_N65860) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N65848 = 0 ))
+        (( jfirst_N65860 = 0 ))
         if (( (!jt(jb((l_i <= l_steps)))) )); then
             break
         fi
-        (( l_t = jm_div_2__hII(l_fixedPoint, jm_toFixed_1__hD(l_fixedPoint, jl2d(l_i)), jm_toFixed_1__hI(l_fixedPoint, l_steps)) ))
+        (( l_t = jm_div_2__hII__xint_int(l_fixedPoint, jm_toFixed_1__hD__xdouble(l_fixedPoint, jl2d(l_i)), jm_toFixed_1__hD__xfloat(l_fixedPoint, jd2f(jl2d(l_steps)))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -94,27 +94,27 @@ PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_mt3 = jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_mt, l_mt), l_mt) ))
+        (( l_mt3 = jm_mul_2__hII__xint_int(l_fixedPoint, jm_mul_2__hII__xint_int(l_fixedPoint, l_mt, l_mt), l_mt) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_mt2t3 = ji((3 * jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_mt, l_mt), l_t))) ))
+        (( l_mt2t3 = ji((3 * jm_mul_2__hII__xint_int(l_fixedPoint, jm_mul_2__hII__xint_int(l_fixedPoint, l_mt, l_mt), l_t))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_mtt23 = ji((3 * jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_mt, l_t), l_t))) ))
+        (( l_mtt23 = ji((3 * jm_mul_2__hII__xint_int(l_fixedPoint, jm_mul_2__hII__xint_int(l_fixedPoint, l_mt, l_t), l_t))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_t3 = jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_t, l_t), l_t) ))
+        (( l_t3 = jm_mul_2__hII__xint_int(l_fixedPoint, jm_mul_2__hII__xint_int(l_fixedPoint, l_t, l_t), l_t) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_x = ji((ji((ji((jm_mul_2__hII(l_fixedPoint, l_mt3, l_x0) + jm_mul_2__hII(l_fixedPoint, l_mt2t3, l_x1))) + jm_mul_2__hII(l_fixedPoint, l_mtt23, l_x2))) + jm_mul_2__hII(l_fixedPoint, l_t3, l_x3))) ))
+        (( l_x = ji((ji((ji((jm_mul_2__hII__xint_int(l_fixedPoint, l_mt3, l_x0) + jm_mul_2__hII__xint_int(l_fixedPoint, l_mt2t3, l_x1))) + jm_mul_2__hII__xint_int(l_fixedPoint, l_mtt23, l_x2))) + jm_mul_2__hII__xint_int(l_fixedPoint, l_t3, l_x3))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_y = ji((ji((ji((jm_mul_2__hII(l_fixedPoint, l_mt3, l_y0) + jm_mul_2__hII(l_fixedPoint, l_mt2t3, l_y1))) + jm_mul_2__hII(l_fixedPoint, l_mtt23, l_y2))) + jm_mul_2__hII(l_fixedPoint, l_t3, l_y3))) ))
+        (( l_y = ji((ji((ji((jm_mul_2__hII__xint_int(l_fixedPoint, l_mt3, l_y0) + jm_mul_2__hII__xint_int(l_fixedPoint, l_mt2t3, l_y1))) + jm_mul_2__hII__xint_int(l_fixedPoint, l_mtt23, l_y2))) + jm_mul_2__hII__xint_int(l_fixedPoint, l_t3, l_y3))) ))
         if (( (jexc != 0) )); then
             break
         fi

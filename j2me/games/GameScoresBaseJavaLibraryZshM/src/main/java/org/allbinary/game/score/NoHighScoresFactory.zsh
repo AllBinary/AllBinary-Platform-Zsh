@@ -85,11 +85,11 @@ NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListen
     local -i l_gameInfo=0 l_highScoresResultsListener=0
     (( l_gameInfo = p_gameInfo ))
     (( l_highScoresResultsListener = p_highScoresResultsListener ))
-    (( jm_putF_3__hSOS__xString_0_String(NoHighScoresFactory__uget_logUtil(this), jr_str(jr_lit(jls_59273918628ccec7)), this, jr_str(jr_lit(jls_62ed59126a358993))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(NoHighScoresFactory__uget_logUtil(this), jr_str(jr_lit(jls_59273918628ccec7)), this, jr_str(jr_lit(jls_62ed59126a358993))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHighScoresArray_1__hA(l_highScoresResultsListener, NoHighScoresFactory__uget_NO_HIGH_SCORES(this)) ))
+    (( jm_setHighScoresArray_1__hA__xHighScoresA(l_highScoresResultsListener, NoHighScoresFactory__uget_NO_HIGH_SCORES(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

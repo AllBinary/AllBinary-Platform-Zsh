@@ -149,7 +149,7 @@ GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_Geogra
 functions -M GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer 5 5
 GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_geographicMapCellTypeArray=${3/#$jMIN/$jMINX}
-    local -i l_geographicMapInterfaceArray=0 l_geographicMapCellTypeArray=0 l_size=0 l_basicTopViewGeographicMapCellTypeFactory=0 l_index=0 jfirst_N72578=0
+    local -i l_geographicMapInterfaceArray=0 l_geographicMapCellTypeArray=0 l_size=0 l_basicTopViewGeographicMapCellTypeFactory=0 l_index=0 jfirst_N72597=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
     (( l_geographicMapCellTypeArray = p_geographicMapCellTypeArray ))
     (( l_size = jr_alen(l_geographicMapInterfaceArray) ))
@@ -158,12 +158,12 @@ GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_
     fi
     (( l_basicTopViewGeographicMapCellTypeFactory = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N72578 = 1 ))
+    (( jfirst_N72597 = 1 ))
     while true; do
-        if (( (!jfirst_N72578) )); then
+        if (( (!jfirst_N72597) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72578 = 0 ))
+        (( jfirst_N72597 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -171,7 +171,7 @@ GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index))) && (jexc == 0)) )); then
+        if (( (jt(jm_isType_1__hO__xGeographicMapCellType(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index))) && (jexc == 0)) )); then
             (( 1 )); return
         elif (( (jexc != 0) )); then
             break
@@ -186,7 +186,7 @@ GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_
 functions -M GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA 3 3
 GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA() {
     local -i this=${1/#$jMIN/$jMINX} p_geographicMapInterfaceArray=${2/#$jMIN/$jMINX} p_geographicMapCellTypeArray=${3/#$jMIN/$jMINX}
-    local -i l_geographicMapInterfaceArray=0 l_geographicMapCellTypeArray=0 l_size=0 l_basicTopViewGeographicMapCellTypeFactory=0 l_index=0 jfirst_N72943=0
+    local -i l_geographicMapInterfaceArray=0 l_geographicMapCellTypeArray=0 l_size=0 l_basicTopViewGeographicMapCellTypeFactory=0 l_index=0 jfirst_N73015=0
     (( l_geographicMapInterfaceArray = p_geographicMapInterfaceArray ))
     (( l_geographicMapCellTypeArray = p_geographicMapCellTypeArray ))
     (( l_size = jr_alen(l_geographicMapInterfaceArray) ))
@@ -195,12 +195,12 @@ GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_Geogr
     fi
     (( l_basicTopViewGeographicMapCellTypeFactory = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N72943 = 1 ))
+    (( jfirst_N73015 = 1 ))
     while true; do
-        if (( (!jfirst_N72943) )); then
+        if (( (!jfirst_N73015) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72943 = 0 ))
+        (( jfirst_N73015 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -208,7 +208,7 @@ GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_Geogr
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_isType_1__hO(jgetf_OFF_MAP_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index))) && (jexc == 0)) )); then
+        if (( (jt(jm_isType_1__hO__xGeographicMapCellType(jgetf_OFF_MAP_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index))) && (jexc == 0)) )); then
             (( 1 )); return
         elif (( (jexc != 0) )); then
             break

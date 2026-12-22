@@ -82,11 +82,11 @@ VisibleCellPositionsSingleton__init_0() {
         (( 0 )); return
     fi
     (( VisibleCellPositionsSingleton__initFields(this) ))
-    (( jm_addListenerInterface_1__hO(LocalPlayerBuildingEventHandler__s_getInstance_0(), this) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(LocalPlayerBuildingEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListenerInterface_1__hO(ScrollMapEventHandler__s_getInstance_0(), this) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(ScrollMapEventHandler__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -141,7 +141,7 @@ VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -160,7 +160,7 @@ VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_scrollMapEvent=${2/#$jMIN/$jMINX}
     local -i l_scrollMapEvent=0
     (( l_scrollMapEvent = p_scrollMapEvent ))
-    (( jm_move_2__hII(this, jm_getDx_0(l_scrollMapEvent), jm_getDy_0(l_scrollMapEvent)) ))
+    (( jm_move_2__hII__xint_int(this, jm_getDx_0(l_scrollMapEvent), jm_getDy_0(l_scrollMapEvent)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -169,19 +169,19 @@ VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent() {
 functions -M VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent 2 2
 VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_index=0 jfirst_N71092=0 l_cellPosition=0
+    local -i l_list=0 l_index=0 jfirst_N71247=0 l_cellPosition=0
     (( l_list = p_list ))
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
-    (( jfirst_N71092 = 1 ))
+    (( jfirst_N71247 = 1 ))
     while true; do
-        if (( (!jfirst_N71092) )); then
+        if (( (!jfirst_N71247) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N71092 = 0 ))
+        (( jfirst_N71247 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_cellPosition = jm_get_1__hI(l_list, l_index) ))
+        (( l_cellPosition = jm_get_1__hI__xint(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -198,19 +198,19 @@ VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayLi
 functions -M VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList 2 2
 VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_index=0 jfirst_N71354=0 l_cellPosition=0
+    local -i l_list=0 l_index=0 jfirst_N71558=0 l_cellPosition=0
     (( l_list = p_list ))
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
-    (( jfirst_N71354 = 1 ))
+    (( jfirst_N71558 = 1 ))
     while true; do
-        if (( (!jfirst_N71354) )); then
+        if (( (!jfirst_N71558) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N71354 = 0 ))
+        (( jfirst_N71558 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_cellPosition = jm_get_1__hI(l_list, l_index) ))
+        (( l_cellPosition = jm_get_1__hI__xint(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -227,28 +227,28 @@ VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArra
 functions -M VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList 2 2
 VisibleCellPositionsSingleton__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_temp=0 l_index=0 jfirst_N71754=0 l_index2=0 jfirst_N71762=0
+    local -i l_temp=0 l_index=0 jfirst_N72039=0 l_index2=0 jfirst_N72047=0
     if (( jt(jb((VisibleCellPositionsSingleton__uget_currentIndex(this) == 0))) )); then
         (( l_temp = VisibleCellPositionsSingleton__uget_currentlyVisibleCellPositions(this) ))
         (( VisibleCellPositionsSingleton__uset_currentlyVisibleCellPositions(this, VisibleCellPositionsSingleton__uget_visibleCellPositions(this)) ))
         (( VisibleCellPositionsSingleton__uset_visibleCellPositions(this, l_temp) ))
         (( l_index = ji((jr_alen(VisibleCellPositionsSingleton__uget_visibleCellPositions(this)) - 1)) ))
-        (( jfirst_N71754 = 1 ))
+        (( jfirst_N72039 = 1 ))
         while true; do
-            if (( (!jfirst_N71754) )); then
+            if (( (!jfirst_N72039) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N71754 = 0 ))
+            (( jfirst_N72039 = 0 ))
             if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi
             (( l_index2 = ji((jr_alen(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), 0)) - 1)) ))
-            (( jfirst_N71762 = 1 ))
+            (( jfirst_N72047 = 1 ))
             while true; do
-                if (( (!jfirst_N71762) )); then
+                if (( (!jfirst_N72047) )); then
                     (( l_index2 = ji((l_index2 - 1)) ))
                 fi
-                (( jfirst_N71762 = 0 ))
+                (( jfirst_N72047 = 0 ))
                 if (( ((!jt(jb((l_index2 >= 0)))) || (jexc != 0)) )); then
                     break
                 fi
@@ -284,19 +284,19 @@ VisibleCellPositionsSingleton__m_shouldProcess_0() {
 functions -M VisibleCellPositionsSingleton__m_shouldProcess_0 1 1
 VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_index=0 jfirst_N72216=0 l_cellPosition=0
+    local -i l_list=0 l_index=0 jfirst_N72609=0 l_cellPosition=0
     (( l_list = p_list ))
     (( l_index = ji((jm_size_0(l_list) - 1)) ))
-    (( jfirst_N72216 = 1 ))
+    (( jfirst_N72609 = 1 ))
     while true; do
-        if (( (!jfirst_N72216) )); then
+        if (( (!jfirst_N72609) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N72216 = 0 ))
+        (( jfirst_N72609 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
-        (( l_cellPosition = jm_get_1__hI(l_list, l_index) ))
+        (( l_cellPosition = jm_get_1__hI__xint(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -330,7 +330,7 @@ VisibleCellPositionsSingleton__m_move_2__pII() {
     local -i l_dx=0 l_dy=0
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
-    (( jm_moveDXY_2__hII(jm_getSimpleTiledLayer_0(this), l_dx, l_dy) ))
+    (( jm_moveDXY_2__hII__xint_int(jm_getSimpleTiledLayer_0(this), l_dx, l_dy) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -341,7 +341,7 @@ VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
     local -i l_graphics=0
     (( l_graphics = p_graphics ))
-    (( jm_paint_2__hOA__xGraphics_0(VisibleCellPositionsSingleton__uget_paintSimpleTiledLayer(this), l_graphics, VisibleCellPositionsSingleton__uget_currentlyVisibleCellPositions(this)) ))
+    (( jm_paint_2__hOA__xGraphics_shortAA(VisibleCellPositionsSingleton__uget_paintSimpleTiledLayer(this), l_graphics, VisibleCellPositionsSingleton__uget_currentlyVisibleCellPositions(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

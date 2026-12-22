@@ -59,7 +59,7 @@ DefaultGameInitializationListener__init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler, this) ))
+    (( jm_addListenerInterface_1__hO__xEventListenerInterface(l_gameInitializedEventHandler, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -81,7 +81,7 @@ DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
     local -i l_eventObject=0
     (( l_eventObject = p_eventObject ))
-    (( ForcedLogUtil__s_log_2__hSO__xString_0(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
+    (( ForcedLogUtil__s_log_2__hSO__xString_Any(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -98,12 +98,12 @@ DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEv
         (( 0 )); return
     fi
     while true; do
-        (( jm_putF_3__hSOS__xString_0_String(DefaultGameInitializationListener__uget_logUtil(this), jgetf_START(l_commonStrings), this, l_ON_GAME_INITIALIZED) ))
+        (( jm_putF_3__hSOS__xString_Any_String(DefaultGameInitializationListener__uget_logUtil(this), jgetf_START(l_commonStrings), this, l_ON_GAME_INITIALIZED) ))
         if (( (jexc != 0) )); then
             break
         fi
         while (( (jt(jnot(jm_isHolderCreated_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(this)))) && (jexc == 0)) )); do
-            (( jm_putF_3__hSOS__xString_0_String(DefaultGameInitializationListener__uget_logUtil(this), jgetf_UPDATE(l_commonStrings), this, l_ON_GAME_INITIALIZED) ))
+            (( jm_putF_3__hSOS__xString_Any_String(DefaultGameInitializationListener__uget_logUtil(this), jgetf_UPDATE(l_commonStrings), this, l_ON_GAME_INITIALIZED) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -115,7 +115,7 @@ DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEv
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_init_1__hI(FeatureResourceInitializationUtil__s_getInstance_0(), jm_getLevel_0(l_gameInitializedEvent)) ))
+        (( jm_init_1__hI__xint(FeatureResourceInitializationUtil__s_getInstance_0(), jm_getLevel_0(l_gameInitializedEvent)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -132,7 +132,7 @@ DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEv
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(DefaultGameInitializationListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_ON_GAME_INITIALIZED, l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(DefaultGameInitializationListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_ON_GAME_INITIALIZED, l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

@@ -193,7 +193,7 @@ SelectionTool__m_getAngle_0() {
 functions -M SelectionTool__m_getAngle_0 1 1
 SelectionTool__m_makeSelection_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_xRect=0 l_xRect2=0 l_yRect=0 l_yRect2=0 l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N78300=0 l_item=0
+    local -i l_xRect=0 l_xRect2=0 l_yRect=0 l_yRect2=0 l_hashMap=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N78404=0 l_item=0
     (( l_xRect = jm_getXRect_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -223,22 +223,22 @@ SelectionTool__m_makeSelection_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N78300 = 1 ))
+    (( jfirst_N78404 = 1 ))
     while true; do
-        if (( (!jfirst_N78300) )); then
+        if (( (!jfirst_N78404) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78300 = 0 ))
+        (( jfirst_N78404 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_item = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index)) ))
+        (( l_item = jm_get_1__hO__xObject(l_hashMap, jr_aget(l_graphicItemArray, l_index)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0()))) && (jexc == 0)) )); then
-            if (( (jt(RectangleCollisionPointUtil__s_allPointsInsideCell_7__hIIIIUII__xint_int_int_int_0_int_int(l_xRect, l_yRect, l_xRect2, l_yRect2, jm_getPoints_0(jm_getPointsInterface_0(l_item)), jm_getXPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)), jm_getYPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)))) && (jexc == 0)) )); then
-                (( jm_setColor_1__hU(l_item, Color__sget_YELLOW()) ))
+            if (( (jt(RectangleCollisionPointUtil__s_allPointsInsideCell_7__hIIIIOII__xint_int_int_int_BasicArrayList_int_int(l_xRect, l_yRect, l_xRect2, l_yRect2, jm_getPoints_0(jm_getPointsInterface_0(l_item)), jm_getXPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)), jm_getYPixelsPerWorkAreaPixel_0(SelectionTool__uget_canvasJPanel(this)))) && (jexc == 0)) )); then
+                (( jm_setColor_1__hO__xColor(l_item, Color__sget_YELLOW()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -249,7 +249,7 @@ SelectionTool__m_makeSelection_0() {
             elif (( (jexc != 0) )); then
                 break
             elif (( jt(jnot(SelectionTool__uget_controlIdDown(this))) )); then
-                (( jm_setColor_1__hU(l_item, Color__sget_WHITE()) ))
+                (( jm_setColor_1__hO__xColor(l_item, Color__sget_WHITE()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -318,7 +318,7 @@ SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int() {
     (( l_dimension = p_dimension ))
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setColor_1__hO(l_g, SelectionTool__uget_rectColor(this)) ))
+    (( jm_setColor_1__hO__xColor(l_g, SelectionTool__uget_rectColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -416,11 +416,11 @@ SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int() {
     (( l_mouseEvent = p_mouseEvent ))
     (( l_xPixelsPerCell = p_xPixelsPerCell ))
     (( l_yPixelsPerCell = p_yPixelsPerCell ))
-    (( jm_putF_3__hSOS__xString_0_String(SelectionTool__uget_logUtil(this), jgetf_START(SelectionTool__uget_commonStrings(this)), this, jgetf_MOUSE_PRESSED(MouseStrings__s_getInstance_0())) ))
+    (( jm_putF_3__hSOS__xString_Any_String(SelectionTool__uget_logUtil(this), jgetf_START(SelectionTool__uget_commonStrings(this)), this, jgetf_MOUSE_PRESSED(MouseStrings__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( SelectionTool__uset_startPoint(this, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_mouseEvent), jm_getY_0(l_mouseEvent))) ))
+    (( SelectionTool__uset_startPoint(this, jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jm_getX_0(l_mouseEvent), jm_getY_0(l_mouseEvent))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -434,11 +434,11 @@ SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int() {
     (( l_mouseEvent = p_mouseEvent ))
     (( l_xPixelsPerCell = p_xPixelsPerCell ))
     (( l_yPixelsPerCell = p_yPixelsPerCell ))
-    (( jm_putF_3__hSOS__xString_0_String(SelectionTool__uget_logUtil(this), jgetf_START(SelectionTool__uget_commonStrings(this)), this, jgetf_MOUSE_RELEASED(MouseStrings__s_getInstance_0())) ))
+    (( jm_putF_3__hSOS__xString_Any_String(SelectionTool__uget_logUtil(this), jgetf_START(SelectionTool__uget_commonStrings(this)), this, jgetf_MOUSE_RELEASED(MouseStrings__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( SelectionTool__uset_endPoint(this, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_mouseEvent), jm_getY_0(l_mouseEvent))) ))
+    (( SelectionTool__uset_endPoint(this, jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jm_getX_0(l_mouseEvent), jm_getY_0(l_mouseEvent))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -456,7 +456,7 @@ SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int() {
     (( l_mouseEvent = p_mouseEvent ))
     (( l_xPixelsPerCell = p_xPixelsPerCell ))
     (( l_yPixelsPerCell = p_yPixelsPerCell ))
-    (( SelectionTool__uset_endPoint(this, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_mouseEvent), jm_getY_0(l_mouseEvent))) ))
+    (( SelectionTool__uset_endPoint(this, jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jm_getX_0(l_mouseEvent), jm_getY_0(l_mouseEvent))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

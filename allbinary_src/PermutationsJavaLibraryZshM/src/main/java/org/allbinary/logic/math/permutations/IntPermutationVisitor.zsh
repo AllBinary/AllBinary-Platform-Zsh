@@ -50,11 +50,11 @@ IntPermutationVisitor__m_visit_1__pO__xAny() {
     local -i this=${1/#$jMIN/$jMINX} p_anyType=${2/#$jMIN/$jMINX}
     local -i l_anyType=0
     (( l_anyType = p_anyType ))
-    (( jm_delete_2__hII(IntPermutationVisitor__uget_stringBuilder(this), 0, jm_length_0(IntPermutationVisitor__uget_stringBuilder(this))) ))
+    (( jm_delete_2__hII__xint_int(IntPermutationVisitor__uget_stringBuilder(this), 0, jm_length_0(IntPermutationVisitor__uget_stringBuilder(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_print_2__hAO__x0_StringMaker(this, IntPermutationVisitor__uget_data(this), IntPermutationVisitor__uget_stringBuilder(this)) ))
+    (( jm_print_2__hAO__xintA_StringMaker(this, IntPermutationVisitor__uget_data(this), IntPermutationVisitor__uget_stringBuilder(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,7 +79,7 @@ IntPermutationVisitor__m_print_1__pA__xintA() {
 functions -M IntPermutationVisitor__m_print_1__pA__xintA 2 2
 IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_data=${2/#$jMIN/$jMINX} p_stringBuilder=${3/#$jMIN/$jMINX}
-    local -i l_data=0 l_stringBuilder=0 l_commonSeps=0 l_size=0 l_i=0 jfirst_N67422=0
+    local -i l_data=0 l_stringBuilder=0 l_commonSeps=0 l_size=0 l_i=0 jfirst_N67485=0
     (( l_data = p_data ))
     (( l_stringBuilder = p_stringBuilder ))
     (( l_commonSeps = CommonSeps__s_getInstance_0() ))
@@ -91,20 +91,20 @@ IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N67422 = 1 ))
+    (( jfirst_N67485 = 1 ))
     while true; do
-        if (( (!jfirst_N67422) )); then
+        if (( (!jfirst_N67485) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N67422 = 0 ))
+        (( jfirst_N67485 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( jm_appendint_1__hI(l_stringBuilder, jr_aget(l_data, l_i)) ))
+        (( jm_appendint_1__hI__xint(l_stringBuilder, jr_aget(l_data, l_i)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuilder, jgetf_SPACE(l_commonSeps)) ))
+        (( jm_append_1__hS__xString(l_stringBuilder, jgetf_SPACE(l_commonSeps)) ))
         if (( (jexc != 0) )); then
             break
         fi

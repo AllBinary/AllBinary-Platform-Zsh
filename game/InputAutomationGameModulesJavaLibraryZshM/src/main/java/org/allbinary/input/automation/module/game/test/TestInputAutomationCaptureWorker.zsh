@@ -63,7 +63,7 @@ TestInputAutomationCaptureWorker__init_4() {
         (( 0 )); return
     fi
     (( TestInputAutomationCaptureWorker__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_MESSAGE(this), this, jgetf_CONSTRUCTOR(TestInputAutomationCaptureWorker__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_MESSAGE(this), this, jgetf_CONSTRUCTOR(TestInputAutomationCaptureWorker__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -88,13 +88,13 @@ TestInputAutomationCaptureWorker__new_4() {
 functions -M TestInputAutomationCaptureWorker__new_4 4 4
 TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_cacheInterface=0 l_anyType=0 l_hashMap=0 l_set=0 l_actionNameArray=0 l_size=0 l_index=0 jfirst_N72089=0 l_actionNameString=0 l_genericProfileAction=0 l_genericProfileActionScript=0 l_vector=0
+    local -i l_cacheInterface=0 l_anyType=0 l_hashMap=0 l_set=0 l_actionNameArray=0 l_size=0 l_index=0 jfirst_N72217=0 l_actionNameString=0 l_genericProfileAction=0 l_genericProfileActionScript=0 l_vector=0
     (( l_cacheInterface = CapturedBufferedImagesCacheSingleton__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jt(jb((jm_size_0(jm_keySet_0(l_cacheInterface)) > 0))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_AVAILABLE_SO_PROCESSING(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_AVAILABLE_SO_PROCESSING(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -119,12 +119,12 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N72089 = 1 ))
+        (( jfirst_N72217 = 1 ))
         while true; do
-            if (( (!jfirst_N72089) )); then
+            if (( (!jfirst_N72217) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N72089 = 0 ))
+            (( jfirst_N72217 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -155,7 +155,7 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
-        (( jm_putF_3__hSOS__xString_0_String(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_NOT_AVAILABLE(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
+        (( jm_putF_3__hSOS__xString_Any_String(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_NOT_AVAILABLE(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -165,7 +165,7 @@ TestInputAutomationCaptureWorker__m_processDataWorkerResults_0() {
 functions -M TestInputAutomationCaptureWorker__m_processDataWorkerResults_0 1 1
 TestInputAutomationCaptureWorker__m_process_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_putF_3__hSOS__xString_0_String(TestInputAutomationCaptureWorker__uget_logUtil(this), jgetf_START(TestInputAutomationCaptureWorker__uget_commonStrings(this)), this, jgetf_PROCESS(TestInputAutomationCaptureWorker__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(TestInputAutomationCaptureWorker__uget_logUtil(this), jgetf_START(TestInputAutomationCaptureWorker__uget_commonStrings(this)), this, jgetf_PROCESS(TestInputAutomationCaptureWorker__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

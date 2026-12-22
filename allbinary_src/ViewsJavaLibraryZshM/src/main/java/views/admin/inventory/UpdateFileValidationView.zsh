@@ -82,32 +82,32 @@ UpdateFileValidationView__m_isValid_0() {
             break
         fi
         if (( (jt(jb((jt(jb((l_command == 0))) || jt(jb((jm_compareTo_1__hS(l_command, UpdateFileValidationView__sget_UPDATEPRODUCT()) != 0)))))) && (jexc == 0)) )); then
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_dfc4c4c01324afc8)), l_command), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this))) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_putF_3__hSOS__xString_Any_String(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_dfc4c4c01324afc8)), l_command), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jm_isValid_0(BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this))) == 0))) && (jexc == 0)) )); then
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(UpdateFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_c11b3a7c4a75f50d)), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this))) ))
+        if (( (jt(jb((jm_isValid_0(BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this))) == Boolean__sget_FALSE()))) && (jexc == 0)) )); then
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_putF_3__hSOS__xString_Any_String(UpdateFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_c11b3a7c4a75f50d)), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
-        (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
+        (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS__xString(jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -115,15 +115,15 @@ UpdateFileValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, URLGLOBALS__s_getWebappPath_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getCurrentHostNamePath_0(l_storeFrontInterface)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getCurrentHostNamePath_0(l_storeFrontInterface)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jm_getCategory_0(UpdateFileValidationView__uget_itemInterface(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getCategory_0(UpdateFileValidationView__uget_itemInterface(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -131,20 +131,20 @@ UpdateFileValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_categoryFile = AbFile__s_createAbFile_1__hS(l_fullCategory) ))
+        (( l_categoryFile = AbFile__s_createAbFile_1__hS__xString(l_fullCategory) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jnot(jm_isDirectory_0(l_categoryFile))) && (jexc == 0)) )); then
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-                (( jm_putF_3__hSOS__xString_0_String(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_def6d637392eba7b)), l_fullCategory), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this))) ))
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+                (( jm_putF_3__hSOS__xString_Any_String(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_def6d637392eba7b)), l_fullCategory), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
             elif (( (jexc != 0) )); then
                 break
             fi
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
@@ -152,8 +152,8 @@ UpdateFileValidationView__m_isValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jb((jm_getItem_1__hS(l_inventoryEntity, jm_getId_0(UpdateFileValidationView__uget_itemInterface(this))) == 0))) && (jexc == 0)) )); then
-            (( 0 )); return
+        if (( (jt(jb((jm_getItem_1__hS__xString(l_inventoryEntity, jm_getId_0(UpdateFileValidationView__uget_itemInterface(this))) == 0))) && (jexc == 0)) )); then
+            (( Boolean__sget_FALSE() )); return
         elif (( (jexc != 0) )); then
             break
         fi
@@ -175,29 +175,29 @@ UpdateFileValidationView__m_isValid_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            if (( (jt(jb((jm_isValid_2__hSL(this, l_fileName, l_size) == 0))) && (jexc == 0)) )); then
-                (( 0 )); return
+            if (( (jt(jb((jm_isValid_2__hSL__xString_long(this, l_fileName, l_size) == Boolean__sget_FALSE()))) && (jexc == 0)) )); then
+                (( Boolean__sget_FALSE() )); return
             elif (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( 1 )); return
+        (( Boolean__sget_TRUE() )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(UpdateFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_ba9b3206e42a927e)), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(UpdateFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_ba9b3206e42a927e)), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -235,11 +235,11 @@ UpdateFileValidationView__m_validationInfo_0() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jm_validationInfo_0(BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this)))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jm_validationInfo_0(BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
+    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS__xString(jm_getStoreName_0(jm_getWeblisketSession_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -247,8 +247,8 @@ UpdateFileValidationView__m_validationInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-        (( jm_putF_3__hSOS__xString_0_String(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a987c58cffda1a84)), l_fullCategory), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
+    if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        (( jm_putF_3__hSOS__xString_Any_String(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a987c58cffda1a84)), l_fullCategory), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -256,8 +256,8 @@ UpdateFileValidationView__m_validationInfo_0() {
         (( 0 )); return
     fi
     while true; do
-        if (( (jt(jb((jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), jm_getId_0(UpdateFileValidationView__uget_itemInterface(this))) == 0))) && (jexc == 0)) )); then
-            (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_007e5fc4f21879b2))) ))
+        if (( (jt(jb((jm_getItem_1__hS__xString(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), jm_getId_0(UpdateFileValidationView__uget_itemInterface(this))) == 0))) && (jexc == 0)) )); then
+            (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_007e5fc4f21879b2))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -269,8 +269,8 @@ UpdateFileValidationView__m_validationInfo_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_MoneyException))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(UpdateFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_1cecf3d7c89b5b37)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(UpdateFileValidationView__uget_logUtil(this), jr_str(jr_lit(jls_1cecf3d7c89b5b37)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223))) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -321,43 +321,43 @@ UpdateFileValidationView__m_isValid_2__pSL() {
     fi
     if (( (jt(jb((l_size > jgetf_MINIMAGEFILESIZE(l_fileData)))) && (jexc == 0)) )); then
         if (( (jt(jb((l_size < jgetf_MAXIMAGEFILESIZE(l_fileData)))) && (jexc == 0)) )); then
-            if (( (jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)))) && (jexc == 0)) )); then
-                (( 0 )); return
+            if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)))) && (jexc == 0)) )); then
+                (( Boolean__sget_FALSE() )); return
             elif (( (jexc != 0) )); then
                 (( 0 )); return
             fi
         elif (( (jexc != 0) )); then
             (( 0 )); return
         else
-            if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
                 (( l_stringBuffer = StringMaker__new_0() ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_36c76afaf2a25a30))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_36c76afaf2a25a30))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_appendlong_1__hL(l_stringBuffer, l_size) ))
+                (( jm_appendlong_1__hL__xlong(l_stringBuffer, l_size) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_60f0933a262c16b7))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_60f0933a262c16b7))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_appendint_1__hI(l_stringBuffer, jgetf_MAXIMAGEFILESIZE(l_fileData)) ))
+                (( jm_appendint_1__hI__xint(l_stringBuffer, jgetf_MAXIMAGEFILESIZE(l_fileData)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_putF_3__hSOS__xString_0_String(UpdateFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this))) ))
+                (( jm_putF_3__hSOS__xString_Any_String(UpdateFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
             elif (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( 0 )); return
+            (( Boolean__sget_FALSE() )); return
         fi
         (( jm_processImageFiles_0(this) ))
         if (( (jexc != 0) )); then
@@ -366,7 +366,7 @@ UpdateFileValidationView__m_isValid_2__pSL() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M UpdateFileValidationView__m_isValid_2__pSL 3 3
@@ -384,24 +384,24 @@ UpdateFileValidationView__m_validationInfo_4__pOSSL__xStringMaker_String_String_
     if (( (jt(jb((l_size > jgetf_MINIMAGEFILESIZE(l_fileData)))) && (jexc == 0)) )); then
         if (( (jt(jb((jm_compareTo_1__hS(l_fileItemFieldName, jgetf_IMAGE(UpdateFileValidationView__uget_basicItemData(this))) == 0))) && (jexc == 0)) )); then
             if (( (jt(jb((l_size < jgetf_MAXIMAGEFILESIZE(l_fileData)))) && (jexc == 0)) )); then
-                if (( (jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)))) && (jexc == 0)) )); then
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_217f2ba95b1bcbff))) ))
+                if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)))) && (jexc == 0)) )); then
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_217f2ba95b1bcbff))) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_appendint_1__hI(l_stringBuffer, jgetf_MINLEN(l_fileData)) ))
+                    (( jm_appendint_1__hI__xint(l_stringBuffer, jgetf_MINLEN(l_fileData)) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_57a430bcf4f59246))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_57a430bcf4f59246))) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_appendint_1__hI(l_stringBuffer, jgetf_MAXLEN(l_fileData)) ))
+                    (( jm_appendint_1__hI__xint(l_stringBuffer, jgetf_MAXLEN(l_fileData)) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
-                    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2fba14d112dde5de))) ))
+                    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_2fba14d112dde5de))) ))
                     if (( (jexc != 0) )); then
                         (( 0 )); return
                     fi
@@ -411,23 +411,23 @@ UpdateFileValidationView__m_validationInfo_4__pOSSL__xStringMaker_String_String_
             elif (( (jexc != 0) )); then
                 (( 0 )); return
             else
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_8c3822873d58a18b))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_8c3822873d58a18b))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_appendint_1__hI(l_stringBuffer, jgetf_MINIMAGEFILESIZE(l_fileData)) ))
+                (( jm_appendint_1__hI__xint(l_stringBuffer, jgetf_MINIMAGEFILESIZE(l_fileData)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a3eba53512e8d262))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_a3eba53512e8d262))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_appendint_1__hI(l_stringBuffer, jgetf_MAXIMAGEFILESIZE(l_fileData)) ))
+                (( jm_appendint_1__hI__xint(l_stringBuffer, jgetf_MAXIMAGEFILESIZE(l_fileData)) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi
-                (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2fba14d112dde5de))) ))
+                (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_2fba14d112dde5de))) ))
                 if (( (jexc != 0) )); then
                     (( 0 )); return
                 fi

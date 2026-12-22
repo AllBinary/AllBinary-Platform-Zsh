@@ -72,7 +72,7 @@ BasicArrayListPool__m_remove_1__pO__xAny() {
         (( 0 )); return
     fi
     if (( jt(jb((l_size > 0))) )); then
-        (( jm_removeAt_1__hI(BasicArrayListPool__uget_buffers(this), ji((l_size - 1))) )); return
+        (( jm_removeAt_1__hI__xint(BasicArrayListPool__uget_buffers(this), ji((l_size - 1))) )); return
     else
         (( jm_getInstance_1__hO__xAny(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this), l_key) )); return
     fi
@@ -81,12 +81,12 @@ BasicArrayListPool__m_remove_1__pO__xAny() {
 functions -M BasicArrayListPool__m_remove_1__pO__xAny 2 2
 BasicArrayListPool__m_addAll_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_usedList=${2/#$jMIN/$jMINX}
-    local -i l_usedList=0 l_index=0 jfirst_N67181=0 l_anyType=0
+    local -i l_usedList=0 l_index=0 jfirst_N67228=0 l_anyType=0
     (( l_usedList = p_usedList ))
     (( l_index = jm_size_0(l_usedList) ))
-    (( jfirst_N67181 = 1 ))
+    (( jfirst_N67228 = 1 ))
     while true; do
-        (( jfirst_N67181 = 0 ))
+        (( jfirst_N67228 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -111,12 +111,12 @@ BasicArrayListPool__m_addAll_1__pO__xBasicArrayList() {
 functions -M BasicArrayListPool__m_addAll_1__pO__xBasicArrayList 2 2
 BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_usedList=${2/#$jMIN/$jMINX}
-    local -i l_usedList=0 l_index=0 jfirst_N67421=0 l_list=0
+    local -i l_usedList=0 l_index=0 jfirst_N67505=0 l_list=0
     (( l_usedList = p_usedList ))
     (( l_index = jm_size_0(l_usedList) ))
-    (( jfirst_N67421 = 1 ))
+    (( jfirst_N67505 = 1 ))
     while true; do
-        (( jfirst_N67421 = 0 ))
+        (( jfirst_N67505 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -125,11 +125,11 @@ BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList() {
             break
         fi
         if (( (jt(jb((jm_size_0(l_list) == 0))) && (jexc == 0)) )); then
-            (( jm_removeAt_1__hI(l_usedList, l_index) ))
+            (( jm_removeAt_1__hI__xint(l_usedList, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO__xBasicArrayListCacheable(this, l_list) ))
+            (( jm_add_1__hO__xCacheableInterface(this, l_list) ))
             if (( (jexc != 0) )); then
                 break
             fi

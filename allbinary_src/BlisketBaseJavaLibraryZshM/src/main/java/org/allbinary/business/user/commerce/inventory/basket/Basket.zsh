@@ -66,11 +66,11 @@ Basket__m_addItem_2__pSS() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_oldNumInt = Integer__s_valueOfString_1(l_oldNumStr) ))
+        (( l_oldNumInt = Integer__s_valueOf_1(Integer__s_parseInt_1(l_oldNumStr)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_numInt = Integer__s_valueOfString_1(l_num) ))
+        (( l_numInt = Integer__s_valueOf_1(Integer__s_parseInt_1(l_num)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -109,7 +109,7 @@ Basket__m_adjustItem_2__pSS() {
     local -i l_id=0 l_num=0
     (( l_id = p_id ))
     (( l_num = p_num ))
-    if (( (jt(jb((jm_intValue_0(Integer__s_valueOfString_1(l_num)) > 0))) && (jexc == 0)) )); then
+    if (( (jt(jb((jm_intValue_0(Integer__s_valueOf_1(Integer__s_parseInt_1(l_num))) > 0))) && (jexc == 0)) )); then
         (( jm_put_2__hSS(Basket__uget_items(this), l_id, l_num) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -127,7 +127,7 @@ Basket__m_adjustItem_2__pSS() {
 functions -M Basket__m_adjustItem_2__pSS 3 3
 Basket__m_getTotalWeight_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_itemsAndNumberInBasket=0 l_totalWeight=0 l_items=0 l_product=0 l_weightFloat=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N73207=0
+    local -i l_itemsAndNumberInBasket=0 l_totalWeight=0 l_items=0 l_product=0 l_weightFloat=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N73358=0
     (( l_itemsAndNumberInBasket = jm_getItems_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -152,12 +152,12 @@ Basket__m_getTotalWeight_0() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N73207 = 1 ))
+        (( jfirst_N73358 = 1 ))
         while true; do
-            if (( (!jfirst_N73207) )); then
+            if (( (!jfirst_N73358) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73207 = 0 ))
+            (( jfirst_N73358 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -165,15 +165,15 @@ Basket__m_getTotalWeight_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_weightFloat = Float__new_1(jm_getWeight_1__hS(InventoryEntity__new_0(), l_product)) ))
+            (( l_weightFloat = Float__new_1(Float__s_parseFloat_1(jm_getWeight_1__hS__xString(InventoryEntity__new_0(), l_product))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_weightFloat = Float__new_1(jd2f(jd((jf(jm_floatValue_0(Basket__u_getNumberOf_1__hS(this, l_product))) * jf(jm_floatValue_0(l_weightFloat)))))) ))
+            (( l_weightFloat = Float__new_1(jd2f(jd((jf(jm_floatValue_0(Basket__u_getNumberOf_1__hS__xString(this, l_product))) * jf(jm_floatValue_0(l_weightFloat)))))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_totalWeight, jm_toString_0(l_weightFloat)) ))
+            (( jm_add_1__hS__xString(l_totalWeight, jm_toString_0(l_weightFloat)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -219,13 +219,13 @@ Basket__m_getNumberOf_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( Integer__s_valueOfString_1(l_numStr) )); return
+    (( Integer__s_valueOf_1(Integer__s_parseInt_1(l_numStr)) )); return
     (( 0 )); return
 }
 functions -M Basket__m_getNumberOf_1__pS 2 2
 Basket__m_getSubTotal_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_itemsAndNumberInBasket=0 l_subTotal=0 l_items=0 l_inventoryEntityFactory=0 l_inventoryEntity=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N74283=0 l_product=0 l_itemInterface=0 l_productTotal=0
+    local -i l_itemsAndNumberInBasket=0 l_subTotal=0 l_items=0 l_inventoryEntityFactory=0 l_inventoryEntity=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N74595=0 l_product=0 l_itemInterface=0 l_productTotal=0
     (( l_itemsAndNumberInBasket = jm_getItems_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -256,12 +256,12 @@ Basket__m_getSubTotal_0() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N74283 = 1 ))
+        (( jfirst_N74595 = 1 ))
         while true; do
-            if (( (!jfirst_N74283) )); then
+            if (( (!jfirst_N74595) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N74283 = 0 ))
+            (( jfirst_N74595 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -269,7 +269,7 @@ Basket__m_getSubTotal_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( l_itemInterface = jm_getItem_1__hS(l_inventoryEntity, l_product) ))
+            (( l_itemInterface = jm_getItem_1__hS__xString(l_inventoryEntity, l_product) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -277,11 +277,11 @@ Basket__m_getSubTotal_0() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_multiply_1__hI(l_productTotal, jm_intValue_0(Basket__u_getNumberOf_1__hS(this, l_product))) ))
+            (( jm_multiply_1__hI__xint(l_productTotal, jm_intValue_0(Basket__u_getNumberOf_1__hS__xString(this, l_product))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_subTotal, jm_toString_0(l_productTotal)) ))
+            (( jm_add_1__hS__xString(l_subTotal, jm_toString_0(l_productTotal)) ))
             if (( (jexc != 0) )); then
                 break
             fi

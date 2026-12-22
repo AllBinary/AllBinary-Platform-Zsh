@@ -57,7 +57,7 @@ NoSound__init_0() {
         (( 0 )); return
     fi
     (( NoSound__initFields(this) ))
-    (( jm_setPlayerP_1__hU(this, NoPlayer__sget_NO_PLAYER()) ))
+    (( jm_setPlayerP_1__hO__xPlayer(this, NoPlayer__sget_NO_PLAYER()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

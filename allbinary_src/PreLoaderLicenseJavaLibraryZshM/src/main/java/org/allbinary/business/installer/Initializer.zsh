@@ -19,8 +19,7 @@
 typeset -gi Initializer__sinit=0
 typeset -gi Initializer__sv_MAXDB=0
 Initializer__sget_MAXDB() {
-    (( Initializer__clinit() ))
-    (( Initializer__sv_MAXDB )); return
+    (( 30 )); return
 }
 functions -M Initializer__sget_MAXDB 0 0
 Initializer__sset_MAXDB() {
@@ -32,8 +31,7 @@ Initializer__sset_MAXDB() {
 functions -M Initializer__sset_MAXDB 1 1
 typeset -gi Initializer__sv_MAX=0
 Initializer__sget_MAX() {
-    (( Initializer__clinit() ))
-    (( Initializer__sv_MAX )); return
+    (( 16 )); return
 }
 functions -M Initializer__sget_MAX 0 0
 Initializer__sset_MAX() {
@@ -45,8 +43,7 @@ Initializer__sset_MAX() {
 functions -M Initializer__sset_MAX 1 1
 typeset -gi Initializer__sv_MIN=0
 Initializer__sget_MIN() {
-    (( Initializer__clinit() ))
-    (( Initializer__sv_MIN )); return
+    (( 4 )); return
 }
 functions -M Initializer__sget_MIN 0 0
 Initializer__sset_MIN() {
@@ -58,8 +55,7 @@ Initializer__sset_MIN() {
 functions -M Initializer__sset_MIN 1 1
 typeset -gi Initializer__sv_MINPASSWORD=0
 Initializer__sget_MINPASSWORD() {
-    (( Initializer__clinit() ))
-    (( Initializer__sv_MINPASSWORD )); return
+    (( 0 )); return
 }
 functions -M Initializer__sget_MINPASSWORD 0 0
 Initializer__sset_MINPASSWORD() {
@@ -93,7 +89,7 @@ Initializer__initFields() {
 functions -M Initializer__initFields 1 1
 Initializer__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_map=${2/#$jMIN/$jMINX}
-    local -i l_map=0 l_stringBuffer=0 l_hashMap=0 l_keys=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N72888=0 l_key=0 l_values=0
+    local -i l_map=0 l_stringBuffer=0 l_hashMap=0 l_keys=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N72927=0 l_key=0 l_values=0
     (( l_map = p_map ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -121,12 +117,12 @@ Initializer__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72888 = 1 ))
+    (( jfirst_N72927 = 1 ))
     while true; do
-        if (( (!jfirst_N72888) )); then
+        if (( (!jfirst_N72927) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72888 = 0 ))
+        (( jfirst_N72927 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -142,27 +138,27 @@ Initializer__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+        (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4e5044d2eb1a1968))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_4e5044d2eb1a1968))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_key) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_key) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_06241f176de8f913))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_06241f176de8f913))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jr_aget(l_values, 0)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_aget(l_values, 0)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_putF_3__hSOS__xString_0_String(Initializer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_631308d52060724b))) ))
+        (( jm_putF_3__hSOS__xString_Any_String(Initializer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_631308d52060724b))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -371,7 +367,7 @@ Initializer__m_getFormData_1__pO__xHashMap() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(Initializer__uget_logUtil(this), jr_str(jr_lit(jls_fef0113f41cd4c96)), this, jr_str(jr_lit(jls_631308d52060724b)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(Initializer__uget_logUtil(this), jr_str(jr_lit(jls_fef0113f41cd4c96)), this, jr_str(jr_lit(jls_631308d52060724b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -397,12 +393,12 @@ Initializer__m_isJdbcDriverValid_1__pS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
             (( l_commonStrings = CommonStrings__s_getInstance_0() ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_put_4__hSOSU__xString_0_String_0(Initializer__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_IS_VALID(l_commonStrings), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(Initializer__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_IS_VALID(l_commonStrings), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -421,7 +417,7 @@ Initializer__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_isValid=0 l_stringValidationUtil=0
     (( l_isValid = 1 ))
-    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_userJdbcDriver(this)))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS__xString(this, Initializer__uget_userJdbcDriver(this)))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -430,97 +426,97 @@ Initializer__m_isValid_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_userName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_userName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_userUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_userUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, Initializer__uget_userPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidNotRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_userPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_historyJdbcDriver(this)))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS__xString(this, Initializer__uget_historyJdbcDriver(this)))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_historyName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_historyName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_historyUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_historyUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, Initializer__uget_historyPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidNotRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_historyPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_logJdbcDriver(this)))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS__xString(this, Initializer__uget_logJdbcDriver(this)))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_logName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_logName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_logUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_logUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, Initializer__uget_logPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidNotRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_logPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_inventoryJdbcDriver(this)))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS__xString(this, Initializer__uget_inventoryJdbcDriver(this)))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_inventoryName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_inventoryName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_inventoryUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_inventoryUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, Initializer__uget_inventoryPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidNotRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_inventoryPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_staticPagesJdbcDriver(this)))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS__xString(this, Initializer__uget_staticPagesJdbcDriver(this)))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_staticPagesName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_staticPagesName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_staticPagesUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_staticPagesUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, Initializer__uget_staticPagesPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isValidNotRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_staticPagesPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
         (( l_isValid = 0 ))
     elif (( (jexc != 0) )); then
         (( 0 )); return
@@ -537,15 +533,15 @@ Initializer__m_getJdbcDriverValidationInfo_1__pS() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ceb3395e0ecdf423))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_ceb3395e0ecdf423))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, l_jdbcDriver) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, l_jdbcDriver) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_6908e0fcc830e180))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_6908e0fcc830e180))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -560,39 +556,39 @@ Initializer__m_getJdbcDriverSolutionInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_20bb54b9dc4bded6))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_20bb54b9dc4bded6))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4ffb9dbac37f92e0))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_4ffb9dbac37f92e0))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_42a086a9c27ae9a4))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_42a086a9c27ae9a4))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_8fcecddd91f60b74))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_8fcecddd91f60b74))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2d3a53d8f7eb11e9))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_2d3a53d8f7eb11e9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_eb68af90cc713388))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_eb68af90cc713388))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4f47bb8630b8f77a))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_4f47bb8630b8f77a))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_d6707d40d7ff01a6))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_d6707d40d7ff01a6))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_95638ab4acfbeddb))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_95638ab4acfbeddb))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -608,9 +604,9 @@ Initializer__m_getInvalidInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_userJdbcDriver(this)))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS__xString(this, Initializer__uget_userJdbcDriver(this)))) && (jexc == 0)) )); then
         (( l_isJdbcDriversValid = 0 ))
-        (( jm_append_1__hS(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_userJdbcDriver(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS__xString(this, Initializer__uget_userJdbcDriver(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -621,156 +617,156 @@ Initializer__m_getInvalidInfo_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_userName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_43734d1f15d6ebbb)), jr_strOfLong(Initializer__sget_MAXDB())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_userName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_43734d1f15d6ebbb)), jr_strOfLong(Initializer__sget_MAXDB())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_userUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_f87e4378cc46914d)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_userUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_f87e4378cc46914d)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, Initializer__uget_userPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_f4109c264ca66a5b)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MINPASSWORD())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidNotRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_userPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_f4109c264ca66a5b)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MINPASSWORD())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_historyJdbcDriver(this)))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS__xString(this, Initializer__uget_historyJdbcDriver(this)))) && (jexc == 0)) )); then
         (( l_isJdbcDriversValid = 0 ))
-        (( jm_append_1__hS(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_historyJdbcDriver(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS__xString(this, Initializer__uget_historyJdbcDriver(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_historyName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_df50bf2c2ebef742)), jr_strOfLong(Initializer__sget_MAXDB())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_historyName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_df50bf2c2ebef742)), jr_strOfLong(Initializer__sget_MAXDB())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_historyUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_40845fbb119c8333)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_historyUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_40845fbb119c8333)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, Initializer__uget_historyPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_84d1888f6d016f40)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MINPASSWORD())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidNotRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_historyPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_84d1888f6d016f40)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MINPASSWORD())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_logJdbcDriver(this)))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS__xString(this, Initializer__uget_logJdbcDriver(this)))) && (jexc == 0)) )); then
         (( l_isJdbcDriversValid = 0 ))
-        (( jm_append_1__hS(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_logJdbcDriver(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS__xString(this, Initializer__uget_logJdbcDriver(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_logName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_a4ecb590739d58bb)), jr_strOfLong(Initializer__sget_MAXDB())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_logName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_a4ecb590739d58bb)), jr_strOfLong(Initializer__sget_MAXDB())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_logUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_3a4002f005a6b4d9)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_logUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_3a4002f005a6b4d9)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, Initializer__uget_logPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_0a50d521efd12b71)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MINPASSWORD())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidNotRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_logPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_0a50d521efd12b71)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MINPASSWORD())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_inventoryJdbcDriver(this)))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS__xString(this, Initializer__uget_inventoryJdbcDriver(this)))) && (jexc == 0)) )); then
         (( l_isJdbcDriversValid = 0 ))
-        (( jm_append_1__hS(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_inventoryJdbcDriver(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS__xString(this, Initializer__uget_inventoryJdbcDriver(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_inventoryName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_bf42fae34c270b06)), jr_strOfLong(Initializer__sget_MAXDB())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_inventoryName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_bf42fae34c270b06)), jr_strOfLong(Initializer__sget_MAXDB())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_inventoryUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_8233d55bdb739f11)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_inventoryUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_8233d55bdb739f11)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, Initializer__uget_inventoryPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_bbbee27f34e62959)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MINPASSWORD())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidNotRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_inventoryPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_bbbee27f34e62959)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MINPASSWORD())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_staticPagesJdbcDriver(this)))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isJdbcDriverValid_1__hS__xString(this, Initializer__uget_staticPagesJdbcDriver(this)))) && (jexc == 0)) )); then
         (( l_isJdbcDriversValid = 0 ))
-        (( jm_append_1__hS(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_staticPagesJdbcDriver(this))) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS__xString(this, Initializer__uget_staticPagesJdbcDriver(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_staticPagesName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_600e33475c5a085d)), jr_strOfLong(Initializer__sget_MAXDB())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_staticPagesName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_600e33475c5a085d)), jr_strOfLong(Initializer__sget_MAXDB())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_staticPagesUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_22f7182075df14d6)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_staticPagesUserName(this), Initializer__sget_MIN(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_22f7182075df14d6)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MIN())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, Initializer__uget_staticPagesPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
-        (( jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_aa4892aed10f5712)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MINPASSWORD())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
+    if (( (jt(jnot(jm_isValidNotRequired_3__hSII__xString_int_int(l_stringValidationUtil, Initializer__uget_staticPagesPassword(this), Initializer__sget_MINPASSWORD(), Initializer__sget_MAX()))) && (jexc == 0)) )); then
+        (( jm_append_1__hS__xString(l_stringBuffer, jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_aa4892aed10f5712)), jr_strOfLong(Initializer__sget_MAX())), jr_str(jr_lit(jls_07958bf1dbaefbcf))), jr_strOfLong(Initializer__sget_MINPASSWORD())), jr_str(jr_lit(jls_39f7d446102d73dc)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -778,7 +774,7 @@ Initializer__m_getInvalidInfo_0() {
         (( 0 )); return
     fi
     if (( jt(jnot(l_isJdbcDriversValid)) )); then
-        (( jm_append_1__hS(l_stringBuffer, Initializer__u_getJdbcDriverSolutionInfo_0(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, Initializer__u_getJdbcDriverSolutionInfo_0(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -790,7 +786,7 @@ functions -M Initializer__m_getInvalidInfo_0 1 1
 Initializer__m_set_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_userDbInitInfo=0 l_historyDbInitInfo=0 l_logDbInitInfo=0 l_staticPagesDbInitInfo=0 l_inventoryDbInitInfo=0
-    (( jm_putF_3__hSOS__xString_0_String(Initializer__uget_logUtil(this), jr_str(jr_lit(jls_731fda886a123369)), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(Initializer__uget_logUtil(this), jr_str(jr_lit(jls_731fda886a123369)), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -798,35 +794,35 @@ Initializer__m_set_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setJdbcDriver_1__hS(l_userDbInitInfo, Initializer__uget_userJdbcDriver(this)) ))
+    (( jm_setJdbcDriver_1__hS__xString(l_userDbInitInfo, Initializer__uget_userJdbcDriver(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setName_1__hS(l_userDbInitInfo, Initializer__uget_userName(this)) ))
+    (( jm_setName_1__hS__xString(l_userDbInitInfo, Initializer__uget_userName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setUserName_1__hS(l_userDbInitInfo, Initializer__uget_userUserName(this)) ))
+    (( jm_setUserName_1__hS__xString(l_userDbInitInfo, Initializer__uget_userUserName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPassword_1__hS(l_userDbInitInfo, Initializer__uget_userPassword(this)) ))
+    (( jm_setPassword_1__hS__xString(l_userDbInitInfo, Initializer__uget_userPassword(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSchema_1__hS(l_userDbInitInfo, Initializer__uget_userSchema(this)) ))
+    (( jm_setSchema_1__hS__xString(l_userDbInitInfo, Initializer__uget_userSchema(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setServer_1__hS(l_userDbInitInfo, Initializer__uget_userServer(this)) ))
+    (( jm_setServer_1__hS__xString(l_userDbInitInfo, Initializer__uget_userServer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPort_1__hS(l_userDbInitInfo, Initializer__uget_userPort(this)) ))
+    (( jm_setPort_1__hS__xString(l_userDbInitInfo, Initializer__uget_userPort(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHasRead_1__hZ(l_userDbInitInfo, 1) ))
+    (( jm_setHasRead_1__hZ__xboolean(l_userDbInitInfo, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -838,35 +834,35 @@ Initializer__m_set_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setJdbcDriver_1__hS(l_historyDbInitInfo, Initializer__uget_historyJdbcDriver(this)) ))
+    (( jm_setJdbcDriver_1__hS__xString(l_historyDbInitInfo, Initializer__uget_historyJdbcDriver(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setName_1__hS(l_historyDbInitInfo, Initializer__uget_historyName(this)) ))
+    (( jm_setName_1__hS__xString(l_historyDbInitInfo, Initializer__uget_historyName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setUserName_1__hS(l_historyDbInitInfo, Initializer__uget_historyUserName(this)) ))
+    (( jm_setUserName_1__hS__xString(l_historyDbInitInfo, Initializer__uget_historyUserName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPassword_1__hS(l_historyDbInitInfo, Initializer__uget_historyPassword(this)) ))
+    (( jm_setPassword_1__hS__xString(l_historyDbInitInfo, Initializer__uget_historyPassword(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSchema_1__hS(l_historyDbInitInfo, Initializer__uget_historySchema(this)) ))
+    (( jm_setSchema_1__hS__xString(l_historyDbInitInfo, Initializer__uget_historySchema(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setServer_1__hS(l_historyDbInitInfo, Initializer__uget_historyServer(this)) ))
+    (( jm_setServer_1__hS__xString(l_historyDbInitInfo, Initializer__uget_historyServer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPort_1__hS(l_historyDbInitInfo, Initializer__uget_historyPort(this)) ))
+    (( jm_setPort_1__hS__xString(l_historyDbInitInfo, Initializer__uget_historyPort(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHasRead_1__hZ(l_historyDbInitInfo, 1) ))
+    (( jm_setHasRead_1__hZ__xboolean(l_historyDbInitInfo, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -878,35 +874,35 @@ Initializer__m_set_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setJdbcDriver_1__hS(l_logDbInitInfo, Initializer__uget_logJdbcDriver(this)) ))
+    (( jm_setJdbcDriver_1__hS__xString(l_logDbInitInfo, Initializer__uget_logJdbcDriver(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setName_1__hS(l_logDbInitInfo, Initializer__uget_logName(this)) ))
+    (( jm_setName_1__hS__xString(l_logDbInitInfo, Initializer__uget_logName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setUserName_1__hS(l_logDbInitInfo, Initializer__uget_logUserName(this)) ))
+    (( jm_setUserName_1__hS__xString(l_logDbInitInfo, Initializer__uget_logUserName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPassword_1__hS(l_logDbInitInfo, Initializer__uget_logPassword(this)) ))
+    (( jm_setPassword_1__hS__xString(l_logDbInitInfo, Initializer__uget_logPassword(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSchema_1__hS(l_logDbInitInfo, Initializer__uget_logSchema(this)) ))
+    (( jm_setSchema_1__hS__xString(l_logDbInitInfo, Initializer__uget_logSchema(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setServer_1__hS(l_logDbInitInfo, Initializer__uget_logServer(this)) ))
+    (( jm_setServer_1__hS__xString(l_logDbInitInfo, Initializer__uget_logServer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPort_1__hS(l_logDbInitInfo, Initializer__uget_logPort(this)) ))
+    (( jm_setPort_1__hS__xString(l_logDbInitInfo, Initializer__uget_logPort(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHasRead_1__hZ(l_logDbInitInfo, 1) ))
+    (( jm_setHasRead_1__hZ__xboolean(l_logDbInitInfo, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -918,35 +914,35 @@ Initializer__m_set_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setJdbcDriver_1__hS(l_staticPagesDbInitInfo, Initializer__uget_staticPagesJdbcDriver(this)) ))
+    (( jm_setJdbcDriver_1__hS__xString(l_staticPagesDbInitInfo, Initializer__uget_staticPagesJdbcDriver(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setName_1__hS(l_staticPagesDbInitInfo, Initializer__uget_staticPagesName(this)) ))
+    (( jm_setName_1__hS__xString(l_staticPagesDbInitInfo, Initializer__uget_staticPagesName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setUserName_1__hS(l_staticPagesDbInitInfo, Initializer__uget_staticPagesUserName(this)) ))
+    (( jm_setUserName_1__hS__xString(l_staticPagesDbInitInfo, Initializer__uget_staticPagesUserName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPassword_1__hS(l_staticPagesDbInitInfo, Initializer__uget_staticPagesPassword(this)) ))
+    (( jm_setPassword_1__hS__xString(l_staticPagesDbInitInfo, Initializer__uget_staticPagesPassword(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSchema_1__hS(l_staticPagesDbInitInfo, Initializer__uget_staticPagesSchema(this)) ))
+    (( jm_setSchema_1__hS__xString(l_staticPagesDbInitInfo, Initializer__uget_staticPagesSchema(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setServer_1__hS(l_staticPagesDbInitInfo, Initializer__uget_staticPagesServer(this)) ))
+    (( jm_setServer_1__hS__xString(l_staticPagesDbInitInfo, Initializer__uget_staticPagesServer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPort_1__hS(l_staticPagesDbInitInfo, Initializer__uget_staticPagesPort(this)) ))
+    (( jm_setPort_1__hS__xString(l_staticPagesDbInitInfo, Initializer__uget_staticPagesPort(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHasRead_1__hZ(l_staticPagesDbInitInfo, 1) ))
+    (( jm_setHasRead_1__hZ__xboolean(l_staticPagesDbInitInfo, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -958,35 +954,35 @@ Initializer__m_set_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setJdbcDriver_1__hS(l_inventoryDbInitInfo, Initializer__uget_inventoryJdbcDriver(this)) ))
+    (( jm_setJdbcDriver_1__hS__xString(l_inventoryDbInitInfo, Initializer__uget_inventoryJdbcDriver(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setName_1__hS(l_inventoryDbInitInfo, Initializer__uget_inventoryName(this)) ))
+    (( jm_setName_1__hS__xString(l_inventoryDbInitInfo, Initializer__uget_inventoryName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setUserName_1__hS(l_inventoryDbInitInfo, Initializer__uget_inventoryUserName(this)) ))
+    (( jm_setUserName_1__hS__xString(l_inventoryDbInitInfo, Initializer__uget_inventoryUserName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPassword_1__hS(l_inventoryDbInitInfo, Initializer__uget_inventoryPassword(this)) ))
+    (( jm_setPassword_1__hS__xString(l_inventoryDbInitInfo, Initializer__uget_inventoryPassword(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setSchema_1__hS(l_inventoryDbInitInfo, Initializer__uget_inventorySchema(this)) ))
+    (( jm_setSchema_1__hS__xString(l_inventoryDbInitInfo, Initializer__uget_inventorySchema(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setServer_1__hS(l_inventoryDbInitInfo, Initializer__uget_inventoryServer(this)) ))
+    (( jm_setServer_1__hS__xString(l_inventoryDbInitInfo, Initializer__uget_inventoryServer(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setPort_1__hS(l_inventoryDbInitInfo, Initializer__uget_inventoryPort(this)) ))
+    (( jm_setPort_1__hS__xString(l_inventoryDbInitInfo, Initializer__uget_inventoryPort(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setHasRead_1__hZ(l_inventoryDbInitInfo, 1) ))
+    (( jm_setHasRead_1__hZ__xboolean(l_inventoryDbInitInfo, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -994,7 +990,7 @@ Initializer__m_set_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(Initializer__uget_logUtil(this), jr_str(jr_lit(jls_6d07261bd4edc33c)), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(Initializer__uget_logUtil(this), jr_str(jr_lit(jls_6d07261bd4edc33c)), this, jr_str(jr_lit(jls_dd973e016f0a8067))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

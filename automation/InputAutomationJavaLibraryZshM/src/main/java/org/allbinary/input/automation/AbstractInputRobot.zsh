@@ -73,11 +73,11 @@ AbstractInputRobot__m_mouseMove_1__pO__xPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_point=0
     (( l_point = p_point ))
-    (( jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point)) ))
+    (( jm_mouseMove_2__hOO__xInteger_Integer(this, Integer__s_valueOf_1__hI(jgetf_x(l_point)), Integer__s_valueOf_1__hI(jgetf_y(l_point))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(AbstractInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_7a4fae4bc912db69)), jr_strOfLong(jgetf_x(l_point))), jr_str(jr_lit(jls_cde30ef03a33059f))), jr_strOfLong(jgetf_y(l_point))), this, jr_str(jr_lit(jls_2bb14462e25034fb))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(AbstractInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_7a4fae4bc912db69)), jr_strOfLong(jgetf_x(l_point))), jr_str(jr_lit(jls_cde30ef03a33059f))), jr_strOfLong(jgetf_y(l_point))), this, jr_str(jr_lit(jls_2bb14462e25034fb))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -94,11 +94,11 @@ AbstractInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_mouseMove_2__hUU(this, jladd(jgetf_x(l_point), l_x), jladd(jgetf_y(l_point), l_y)) ))
+    (( jm_mouseMove_2__hOO__xInteger_Integer(this, Integer__s_valueOf_1__hI(ji((jgetf_x(l_point) + jm_intValue_0(l_x)))), Integer__s_valueOf_1__hI(ji((jgetf_y(l_point) + jm_intValue_0(l_y))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(AbstractInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_7a4fae4bc912db69)), jr_strOfLong(jgetf_x(l_point))), jr_str(jr_lit(jls_cde30ef03a33059f))), jr_strOfLong(jgetf_y(l_point))), jr_str(jr_lit(jls_7c0110c408dcb1c4))), jr_strOf(l_rectangle)), this, jr_str(jr_lit(jls_a4c85ba22cb2d5c1))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(AbstractInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_7a4fae4bc912db69)), jr_strOfLong(jgetf_x(l_point))), jr_str(jr_lit(jls_cde30ef03a33059f))), jr_strOfLong(jgetf_y(l_point))), jr_str(jr_lit(jls_7c0110c408dcb1c4))), jr_strOf(l_rectangle)), this, jr_str(jr_lit(jls_a4c85ba22cb2d5c1))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,7 +109,7 @@ AbstractInputRobot__m_mouseMoveToTarget_1__pO__xRectangle() {
     local -i this=${1/#$jMIN/$jMINX} p_rectangle=${2/#$jMIN/$jMINX}
     local -i l_rectangle=0
     (( l_rectangle = p_rectangle ))
-    (( jm_mouseMoveToTarget_3__hOII__xRectangle_int_int(this, l_rectangle, 0, 0) ))
+    (( jm_mouseMoveToTarget_3__hOOO__xRectangle_Integer_Integer(this, l_rectangle, Integer__s_valueOf_1__hI(0), Integer__s_valueOf_1__hI(0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

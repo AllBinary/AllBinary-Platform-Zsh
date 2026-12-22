@@ -77,14 +77,14 @@ CamelCaseUtil__s_getInstance_0() {
 functions -M CamelCaseUtil__s_getInstance_0 0 0
 CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker() {
     local -i this=${1/#$jMIN/$jMINX} p_string=${2/#$jMIN/$jMINX} p_stringBuilder=${3/#$jMIN/$jMINX}
-    local -i l_string=0 l_stringBuilder=0 l_stringValidationUtil=0 l_list=0 l_tokenizer=0 l_size=0 l_word=0 l_i=0 jfirst_N69269=0
+    local -i l_string=0 l_stringBuilder=0 l_stringValidationUtil=0 l_list=0 l_tokenizer=0 l_size=0 l_word=0 l_i=0 jfirst_N69323=0
     (( l_string = p_string ))
     (( l_stringBuilder = p_stringBuilder ))
     (( l_stringValidationUtil = StringValidationUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder)) ))
+    (( jm_delete_2__hII__xint_int(l_stringBuilder, 0, jm_length_0(l_stringBuilder)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -106,24 +106,24 @@ CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker() {
     fi
     (( l_word = 0 ))
     (( l_i = 0 ))
-    (( jfirst_N69269 = 1 ))
+    (( jfirst_N69323 = 1 ))
     while true; do
-        if (( (!jfirst_N69269) )); then
+        if (( (!jfirst_N69323) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N69269 = 0 ))
+        (( jfirst_N69323 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( l_word = jm_get_1__hI(l_list, l_i) ))
+        (( l_word = jm_get_1__hI__xint(l_list, l_i) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_word = (jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) ? l_word : jm_toString_0(jm_append_1__hS(jm_appendchar_1__hC(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1))))) ))
+        (( l_word = (jt(jm_isEmpty_1__hS__xString(l_stringValidationUtil, l_word)) ? l_word : jm_toString_0(jm_append_1__hS__xString(jm_appendchar_1__hC__xchar(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1))))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuilder, l_word) ))
+        (( jm_append_1__hS__xString(l_stringBuilder, l_word) ))
         if (( (jexc != 0) )); then
             break
         fi

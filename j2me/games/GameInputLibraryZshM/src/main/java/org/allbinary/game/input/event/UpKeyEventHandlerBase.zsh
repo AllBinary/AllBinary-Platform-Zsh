@@ -88,8 +88,8 @@ UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput() {
     local -i this=${1/#$jMIN/$jMINX} p_playerGameInput=${2/#$jMIN/$jMINX}
     local -i l_playerGameInput=0
     (( l_playerGameInput = p_playerGameInput ))
-    if (( (jt(jnot(jm_contains_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput))) && (jexc == 0)) )); then
-        (( jm_add_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput) ))
+    if (( (jt(jnot(jm_contains_1__hO__xAny(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput))) && (jexc == 0)) )); then
+        (( jm_add_1__hO__xAny(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -116,7 +116,7 @@ UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInter
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
+    (( jm_remove_1__hO__xAny(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -131,7 +131,7 @@ UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_eventListenerInterface=${2/#$jMIN/$jMINX}
     local -i l_eventListenerInterface=0
     (( l_eventListenerInterface = p_eventListenerInterface ))
-    (( jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
+    (( jm_remove_1__hO__xAny(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -144,12 +144,12 @@ UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface 2 2
 UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N68218=0 l_playerGameInput=0 l_e=0 l_eventListenerInterface=0
+    local -i l_eventObject=0 l_index=0 jfirst_N68283=0 l_playerGameInput=0 l_e=0 l_eventListenerInterface=0
     (( l_eventObject = p_eventObject ))
     (( l_index = jm_size_0(UpKeyEventHandlerBase__uget_list(this)) ))
-    (( jfirst_N68218 = 1 ))
+    (( jfirst_N68283 = 1 ))
     while true; do
-        (( jfirst_N68218 = 0 ))
+        (( jfirst_N68283 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -167,7 +167,7 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU__xString_0_String_0(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -183,7 +183,7 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger() {
     (( l_eventListenerInterface = 0 ))
     while (( (jt(jb((l_index < jm_size_0(UpKeyEventHandlerBase__uget_eventListenerInterfaceList(this))))) && (jexc == 0)) )); do
         while true; do
-            (( l_eventListenerInterface = jr_keep(jm_get_1__hI(UpKeyEventHandlerBase__uget_eventListenerInterfaceList(this), l_index), l_eventListenerInterface) ))
+            (( l_eventListenerInterface = jr_keep(jm_get_1__hI__xint(UpKeyEventHandlerBase__uget_eventListenerInterfaceList(this), l_index), l_eventListenerInterface) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -196,7 +196,7 @@ UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU__xString_0_String_0(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -227,43 +227,43 @@ UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterfa
 functions -M UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface 3 3
 UpKeyEventHandlerBase__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_index=0 jfirst_N69328=0 l_eventListenerInterface=0 l_e=0
+    local -i l_stringBuffer=0 l_index=0 jfirst_N69565=0 l_eventListenerInterface=0 l_e=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, BasicEventHandler__m_toString_0(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, BasicEventHandler__m_toString_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, UpKeyEventHandlerBase__sget_TOTAL_LISTENERS()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, UpKeyEventHandlerBase__sget_TOTAL_LISTENERS()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, jm_size_0(UpKeyEventHandlerBase__uget_list(this))) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, jm_size_0(UpKeyEventHandlerBase__uget_list(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69328 = 1 ))
+    (( jfirst_N69565 = 1 ))
     while true; do
-        if (( (!jfirst_N69328) )); then
+        if (( (!jfirst_N69565) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69328 = 0 ))
+        (( jfirst_N69565 = 0 ))
         if (( ((!jt(jb((l_index < jm_size_0(UpKeyEventHandlerBase__uget_list(this)))))) || (jexc != 0)) )); then
             break
         fi
         while true; do
-            (( l_eventListenerInterface = jm_get_1__hI(UpKeyEventHandlerBase__uget_list(this), l_index) ))
+            (( l_eventListenerInterface = jm_get_1__hI__xint(UpKeyEventHandlerBase__uget_list(this), l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, UpKeyEventHandlerBase__sget_LISTENER_LABEL()) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, UpKeyEventHandlerBase__sget_LISTENER_LABEL()) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_eventListenerInterface)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_eventListenerInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -272,7 +272,7 @@ UpKeyEventHandlerBase__m_toString_0() {
         if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
             (( l_e = jexc ))
             (( jexc = 0 ))
-            (( jm_put_4__hSOSU__xString_0_String_0(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_TOSTRING(UpKeyEventHandlerBase__uget_commonStrings(this)), l_e) ))
+            (( jm_put_4__hSOSO__xString_Any_String_Any(UpKeyEventHandlerBase__uget_logUtil(this), jgetf_EXCEPTION(UpKeyEventHandlerBase__uget_commonStrings(this)), this, jgetf_TOSTRING(UpKeyEventHandlerBase__uget_commonStrings(this)), l_e) ))
             if (( (jexc != 0) )); then
                 break
             fi

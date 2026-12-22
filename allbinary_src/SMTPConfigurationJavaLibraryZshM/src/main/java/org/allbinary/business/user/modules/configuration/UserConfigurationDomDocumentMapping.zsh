@@ -63,7 +63,7 @@ UserConfigurationDomDocumentMapping__m_toXmlDoc_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_node = jm_toXmlNode_1__hO__xDocument(UserConfigurationView__new_1(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this)), l_document) ))
+    (( l_node = jm_toXmlNode_1__hO__xDocument(UserConfigurationView__new_b_1(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this)), l_document) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -77,7 +77,7 @@ UserConfigurationDomDocumentMapping__m_toXmlDoc_0() {
 functions -M UserConfigurationDomDocumentMapping__m_toXmlDoc_0 1 1
 UserConfigurationDomDocumentMapping__m_toDomDocumentString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( XmlDocumentHelper__s_toString_1__hO(jm_toXmlDoc_0(this)) )); return
+    (( XmlDocumentHelper__s_toString_1__hO__xDocument(jm_toXmlDoc_0(this)) )); return
     (( 0 )); return
 }
 functions -M UserConfigurationDomDocumentMapping__m_toDomDocumentString_0 1 1

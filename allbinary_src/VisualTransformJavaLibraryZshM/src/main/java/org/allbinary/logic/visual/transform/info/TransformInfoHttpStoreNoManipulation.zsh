@@ -59,11 +59,11 @@ TransformInfoHttpStoreNoManipulation__m_setObjectConfigFile_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_value=${2/#$jMIN/$jMINX}
     local -i l_value=0
     (( l_value = p_value ))
-    (( jm_setObjectConfigFileName_1__hS(this, l_value) ))
+    (( jm_setObjectConfigFileName_1__hS__xString(this, l_value) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setObjectConfigInterface_1__hU(this, jm_getInstance_2__hOU(TransformInfoObjectConfigNoManipulationFactory__s_getInstance_0(), this, jm_getObjectConfigFilePath_0(this))) ))
+    (( jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfigInterface(this, jm_getInstance_2__hOO__xTransformInfoInterface_AbPath(TransformInfoObjectConfigNoManipulationFactory__s_getInstance_0(), this, jm_getObjectConfigFilePath_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -54,7 +54,7 @@ UserRoleB__init_2() {
         (( 0 )); return
     fi
     (( UserRoleB__initFields(this) ))
-    (( jm_add_1__hO(UserRoleB__sget_roleVector(), this) ))
+    (( jm_add_1__hO__xAny(UserRoleB__sget_roleVector(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -75,14 +75,14 @@ UserRoleB__new_2() {
 functions -M UserRoleB__new_2 2 2
 UserRoleB__s_getRole_1__pS() {
     local -i p_role=${1/#$jMIN/$jMINX}
-    local -i l_role=0 l_roleVector=0 l_size=0 l_index=0 jfirst_N68735=0 l_userRole=0
+    local -i l_role=0 l_roleVector=0 l_size=0 l_index=0 jfirst_N68771=0 l_userRole=0
     (( UserRoleB__clinit() ))
     (( l_role = p_role ))
     (( UserRoleFactory__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_role))) && (jexc == 0)) )); then
+    if (( (jt(jnot(jm_isEmpty_1__hS__xString(StringValidationUtil__s_getInstance_0(), l_role))) && (jexc == 0)) )); then
         (( l_roleVector = UserRoleB__s_getAll_0() ))
         if (( (jexc != 0) )); then
             (( 0 )); return
@@ -92,16 +92,16 @@ UserRoleB__s_getRole_1__pS() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N68735 = 1 ))
+        (( jfirst_N68771 = 1 ))
         while true; do
-            if (( (!jfirst_N68735) )); then
+            if (( (!jfirst_N68771) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N68735 = 0 ))
+            (( jfirst_N68771 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_userRole = jm_get_1__hI(l_roleVector, l_index) ))
+            (( l_userRole = jm_get_1__hI__xint(l_roleVector, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi

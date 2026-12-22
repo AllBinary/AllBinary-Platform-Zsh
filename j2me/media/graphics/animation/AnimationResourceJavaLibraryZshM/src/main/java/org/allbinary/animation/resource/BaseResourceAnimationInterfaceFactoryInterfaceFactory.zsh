@@ -84,11 +84,11 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a85e17dc4b2aa7b7))), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings)) ))
+    (( jm_putF_3__hSOS__xString_Any_String(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_a85e17dc4b2aa7b7))), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setInitialized_1__hZ(this, 1) ))
+    (( jm_setInitialized_1__hZ__xboolean(this, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -109,7 +109,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_Bas
     (( l_resource = p_resource ))
     (( l_animationInterfaceFactoryInterface = p_animationInterfaceFactoryInterface ))
     if (( (jt(jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource)) && (jexc == 0)) )); then
-        (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6b489aa3cb1cbc56))), l_resource)))) ))
+        (( jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_str(jr_lit(jls_6b489aa3cb1cbc56))), l_resource)))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -127,7 +127,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0 l_basicAnimationInterfaceFactoryInterfaceCanBeNull=0
     (( l_resource = p_resource ))
-    (( l_basicAnimationInterfaceFactoryInterfaceCanBeNull = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource) ))
+    (( l_basicAnimationInterfaceFactoryInterfaceCanBeNull = jm_get_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -142,7 +142,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0 l_rectangleCanBeNull=0
     (( l_resource = p_resource ))
-    (( l_rectangleCanBeNull = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource) ))
+    (( l_rectangleCanBeNull = jm_get_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -169,7 +169,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArra
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0 l_valueCanBeNull=0 l_rectangleArrayOfArrays=0
     (( l_resource = p_resource ))
-    (( l_valueCanBeNull = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource) ))
+    (( l_valueCanBeNull = jm_get_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -220,7 +220,7 @@ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI() 
 functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI 2 2
 BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this))) )); return
+    (( jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this))) )); return
     (( 0 )); return
 }
 functions -M BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0 1 1

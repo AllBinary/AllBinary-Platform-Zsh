@@ -55,11 +55,11 @@ Feature__init_1() {
     fi
     (( Feature__initFields(this) ))
     (( Feature__uset_name(this, l_name) ))
-    (( Feature__s_add_2__hSO__xString_0(l_name, this) ))
+    (( Feature__s_add_2__hSO__xString_Feature(l_name, this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO(ChangedGameFeatureListener__s_getInstance_0(), this) ))
+    (( jm_add_1__hO__xFeature(ChangedGameFeatureListener__s_getInstance_0(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -83,7 +83,7 @@ Feature__s_getInstance_1__pS() {
     local -i l_name=0
     (( Feature__clinit() ))
     (( l_name = p_name ))
-    (( jm_get_1__hS(Feature__sget_hashtable(), l_name) )); return
+    (( jm_get_1__hO__xAny(Feature__sget_hashtable(), l_name) )); return
     (( 0 )); return
 }
 functions -M Feature__s_getInstance_1__pS 1 1

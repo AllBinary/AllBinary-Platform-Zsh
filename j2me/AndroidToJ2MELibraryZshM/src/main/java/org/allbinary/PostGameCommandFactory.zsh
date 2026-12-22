@@ -83,14 +83,14 @@ PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas() {
         (( 0 )); return
     fi
     if (( (jt(jnot(jm_isOverScan_0(l_operatingSystemInterface))) && (jexc == 0)) )); then
-        (( jm_addCommand_1__hU(l_canvas, jgetf_TOGGLE_KEYBOARD(l_gameCommandsFactory)) ))
+        (( jm_addCommand_1__hO__xCommand(l_canvas, jgetf_TOGGLE_KEYBOARD(l_gameCommandsFactory)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas) ))
+    (( jm_addCommands_1__hO__xCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -102,7 +102,7 @@ GameKeyEventFactory__new_0() {
 functions -M GameKeyEventFactory__new_0 0 0
 GameKeyEventFactory__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_nullUtil=0 l_size=0 l_index=0 jfirst_N68434=0 l_index2=0 jfirst_N68442=0
+    local -i l_nullUtil=0 l_size=0 l_index=0 jfirst_N68485=0 l_index2=0 jfirst_N68493=0
     (( l_nullUtil = NullUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -112,20 +112,20 @@ GameKeyEventFactory__m_init_0() {
         (( 0 )); return
     fi
     (( l_index = GameKeyEventFactory__uget_MAX_SOURCES(this) ))
-    (( jfirst_N68434 = 1 ))
+    (( jfirst_N68485 = 1 ))
     while true; do
-        (( jfirst_N68434 = 0 ))
+        (( jfirst_N68485 = 0 ))
         if (( (!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
             break
         fi
         (( l_index2 = l_size ))
-        (( jfirst_N68442 = 1 ))
+        (( jfirst_N68493 = 1 ))
         while true; do
-            (( jfirst_N68442 = 0 ))
+            (( jfirst_N68493 = 0 ))
             if (( (!jt(jb(((l_index2 = ((((l_index2 - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) )); then
                 break
             fi
-            (( jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII__x0_int_int(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2)) ))
+            (( jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3__hOII__xAny_int_int(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2)) ))
             if (( (jexc != 0) )); then
                 break
             fi

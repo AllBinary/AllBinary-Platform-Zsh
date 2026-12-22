@@ -83,7 +83,7 @@ SaveGameForm__init_4() {
         (( 0 )); return
     fi
     (( SaveGameForm__initFields(this) ))
-    (( jm_putF_3__hSOS__xString_0_String(SaveGameForm__uget_logUtil(this), jgetf_START(SaveGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SaveGameForm__uget_commonStrings(this))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(SaveGameForm__uget_logUtil(this), jgetf_START(SaveGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SaveGameForm__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,7 +91,7 @@ SaveGameForm__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendItem_2__hOO__x0_TextField(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str(jr_lit(jls_5e76f9640107b2bb)), l_timeString, 30, TextField__sget_ANY())) ))
+    (( jm_appendItem_2__hOO__xForm_LcduiItem(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str(jr_lit(jls_5e76f9640107b2bb)), l_timeString, 30, TextField__sget_ANY())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -126,11 +126,11 @@ SaveGameForm__m_initCommands_1__pO__xCommandListener() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, jgetf_SAVE(l_gameCommandsFactory)) ))
+    (( jm_addCommand_1__hO__xCommand(this, jgetf_SAVE(l_gameCommandsFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory)) ))
+    (( jm_addCommand_1__hO__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

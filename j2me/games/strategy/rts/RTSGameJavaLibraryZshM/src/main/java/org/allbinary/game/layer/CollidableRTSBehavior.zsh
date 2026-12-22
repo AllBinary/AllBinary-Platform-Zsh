@@ -63,7 +63,7 @@ CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_Collidabl
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer) ))
+    (( l_collisionType = jm_getCollisionTypeWith_1__hO__xAllBinaryLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -97,7 +97,7 @@ CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCom
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer) ))
+    (( l_collisionType = jm_getCollisionTypeWith_1__hO__xAllBinaryLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

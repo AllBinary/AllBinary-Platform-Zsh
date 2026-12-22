@@ -46,7 +46,7 @@ OrderHistoryEntity__init_0() {
         (( 0 )); return
     fi
     (( OrderHistoryEntity__initFields(this) ))
-    (( jm_setTableName_1__hS(this, OrderHistoryEntity__uget_tableName(this)) ))
+    (( jm_setTableName_1__hS__xString(this, OrderHistoryEntity__uget_tableName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -74,7 +74,7 @@ OrderHistoryEntity__m_insert_2__pSO__xString_Order() {
         (( 0 )); return
     fi
     while true; do
-        (( l_paymentInterface = jm_getDefault_1__hS(PaymentEntity__new_0(), l_userName) ))
+        (( l_paymentInterface = jm_getDefault_1__hS__xString(PaymentEntity__new_0(), l_userName) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -90,15 +90,15 @@ OrderHistoryEntity__m_insert_2__pSO__xString_Order() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(l_order)) ))
+        (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS__xString(jm_getStoreName_0(l_order)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_shippingInterface = jm_getShippingInterface_1__hS(ShippingMethods__new_2(l_abeClientInformation, l_storeFrontInterface), jm_getShippingMethod_0(l_order)) ))
+        (( l_shippingInterface = jm_getShippingInterface_1__hS__xString(ShippingMethods__new_2(l_abeClientInformation, l_storeFrontInterface), jm_getShippingMethod_0(l_order)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_shippingCost = jm_getCost_1__hO__xOrder(l_shippingInterface, l_order) ))
+        (( l_shippingCost = jm_getCost_1__hO__xOrderInterface(l_shippingInterface, l_order) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -122,15 +122,15 @@ OrderHistoryEntity__m_insert_2__pSO__xString_Order() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_total, jm_toString_0(l_shippingCost)) ))
+        (( jm_add_1__hS__xString(l_total, jm_toString_0(l_shippingCost)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_total, jm_toString_0(l_subTotal)) ))
+        (( jm_add_1__hS__xString(l_total, jm_toString_0(l_subTotal)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_tax, jm_toString_0(l_total)) ))
+        (( jm_add_1__hS__xString(l_tax, jm_toString_0(l_total)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -138,7 +138,7 @@ OrderHistoryEntity__m_insert_2__pSO__xString_Order() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_total, jm_toString_0(l_tax)) ))
+        (( jm_add_1__hS__xString(l_total, jm_toString_0(l_tax)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -146,7 +146,7 @@ OrderHistoryEntity__m_insert_2__pSO__xString_Order() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_getNext_0(OrderHistoryIdGenerator__new_0())) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_getNext_0(OrderHistoryIdGenerator__new_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -154,15 +154,15 @@ OrderHistoryEntity__m_insert_2__pSO__xString_Order() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_getId_0(l_order)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_getId_0(l_order)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, l_userName) ))
+        (( jm_add_1__hO__xAny(l_vector, l_userName) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_getStoreName_0(l_order)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_getStoreName_0(l_order)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -174,40 +174,40 @@ OrderHistoryEntity__m_insert_2__pSO__xString_Order() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, l_ZERO) ))
+        (( jm_add_1__hO__xAny(l_vector, l_ZERO) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, l_time) ))
+        (( jm_add_1__hO__xAny(l_vector, l_time) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, l_ZERO) ))
+        (( jm_add_1__hO__xAny(l_vector, l_ZERO) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, l_ZERO) ))
+        (( jm_add_1__hO__xAny(l_vector, l_ZERO) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, OrderHistoryData__sget_PREPROCESSING()) ))
+        (( jm_add_1__hO__xAny(l_vector, OrderHistoryData__sget_PREPROCESSING()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_getPaymentMethod_0(l_order)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_getPaymentMethod_0(l_order)) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_paymentInterface != 0))) )); then
-            (( jm_add_1__hS(l_vector, jm_getName_0(l_paymentInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getName_0(l_paymentInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getType_0(l_paymentInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getType_0(l_paymentInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getExpiration_0(l_paymentInterface)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getExpiration_0(l_paymentInterface)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -215,175 +215,175 @@ OrderHistoryEntity__m_insert_2__pSO__xString_Order() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), jm_getNumber_0(l_paymentInterface))) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_encrypt_1__hS__xString(SuperCrypt__new_1(l_random), jm_getNumber_0(l_paymentInterface))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_toString_0(Integer__new_1(l_random))) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_toString_0(Integer__new_1(l_random))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_ZERO) ))
+            (( jm_add_1__hO__xAny(l_vector, l_ZERO) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( jt(jb((l_billingAddress != 0))) )); then
-            (( jm_add_1__hS(l_vector, jm_getName_0(l_billingAddress)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getName_0(l_billingAddress)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getStreet_0(l_billingAddress)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getStreet_0(l_billingAddress)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getCity_0(l_billingAddress)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getCity_0(l_billingAddress)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getState_0(l_billingAddress)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getState_0(l_billingAddress)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getCode_0(l_billingAddress)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getCode_0(l_billingAddress)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getCountry_0(l_billingAddress)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getCountry_0(l_billingAddress)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         if (( jt(jb((l_shippingAddress != 0))) )); then
-            (( jm_add_1__hS(l_vector, jm_getName_0(l_shippingAddress)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getName_0(l_shippingAddress)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getStreet_0(l_shippingAddress)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getStreet_0(l_shippingAddress)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getCity_0(l_shippingAddress)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getCity_0(l_shippingAddress)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getState_0(l_shippingAddress)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getState_0(l_shippingAddress)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getCode_0(l_shippingAddress)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getCode_0(l_shippingAddress)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, jm_getCountry_0(l_shippingAddress)) ))
+            (( jm_add_1__hO__xAny(l_vector, jm_getCountry_0(l_shippingAddress)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         else
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hS(l_vector, l_empty) ))
+            (( jm_add_1__hO__xAny(l_vector, l_empty) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
-        (( jm_add_1__hS(l_vector, jm_getShippingMethod_0(l_order)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_getShippingMethod_0(l_order)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_toString_0(l_subTotal)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_toString_0(l_subTotal)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_toString_0(l_shippingCost)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_toString_0(l_shippingCost)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_toString_0(l_tax)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_toString_0(l_tax)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_toString_0(l_total)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_toString_0(l_total)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_getSpecial_0(l_order)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_getSpecial_0(l_order)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_getUserComments_0(l_order)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_getUserComments_0(l_order)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_getUserCancelComments_0(l_order)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_getUserCancelComments_0(l_order)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_getStoreComments_0(l_order)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_getStoreComments_0(l_order)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hS(l_vector, jm_getStoreCancelComments_0(l_order)) ))
+        (( jm_add_1__hO__xAny(l_vector, jm_getStoreCancelComments_0(l_order)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -391,8 +391,8 @@ OrderHistoryEntity__m_insert_2__pSO__xString_Order() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(OrderHistoryEntity__uget_logUtil(this), jgetf_SUCCESS(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this)) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(OrderHistoryEntity__uget_logUtil(this), jgetf_SUCCESS(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -404,8 +404,8 @@ OrderHistoryEntity__m_insert_2__pSO__xString_Order() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3c5a15524b0c048b)), jr_strOf(l_vector)), this, OrderHistoryEntity__uget_INSERT(this), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderHistoryEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3c5a15524b0c048b)), jr_strOf(l_vector)), this, OrderHistoryEntity__uget_INSERT(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -428,8 +428,8 @@ OrderHistoryEntity__m_insert_1__pO__xBasicArrayList() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_putF_3__hSOS__xString_0_String(OrderHistoryEntity__uget_logUtil(this), jgetf_SUCCESS(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this)) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_putF_3__hSOS__xString_Any_String(OrderHistoryEntity__uget_logUtil(this), jgetf_SUCCESS(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -441,8 +441,8 @@ OrderHistoryEntity__m_insert_1__pO__xBasicArrayList() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, OrderHistoryEntity__uget_INSERT(this), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -502,8 +502,8 @@ OrderHistoryEntity__m_setStatus_2__pSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b8dea85dbbee0f66)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b8dea85dbbee0f66)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -552,8 +552,8 @@ OrderHistoryEntity__m_setPaymentMethod_2__pSS() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_put_4__hSOSU__xString_0_String_0(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9d07b54eb7e4c715)), l_e) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_put_4__hSOSO__xString_Any_String_Any(OrderHistoryEntity__uget_logUtil(this), jgetf_FAILURE(OrderHistoryEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9d07b54eb7e4c715)), l_e) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -569,7 +569,7 @@ OrderHistoryEntity__m_setPaymentMethod_2__pSS() {
 functions -M OrderHistoryEntity__m_setPaymentMethod_2__pSS 3 3
 OrderHistoryEntity__m_getStoreOrders_1__pO__xStoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFrontInterface=${2/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_orderReviewVector=0 l_whereHashMap=0 l_orderHashMapVector=0 l_size=0 l_i=0 jfirst_N86374=0 l_orderReviewHashMap=0 l_orderReview=0
+    local -i l_storeFrontInterface=0 l_orderReviewVector=0 l_whereHashMap=0 l_orderHashMapVector=0 l_size=0 l_i=0 jfirst_N87392=0 l_orderReviewHashMap=0 l_orderReview=0
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( l_orderReviewVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -592,24 +592,24 @@ OrderHistoryEntity__m_getStoreOrders_1__pO__xStoreFrontInterface() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N86374 = 1 ))
+    (( jfirst_N87392 = 1 ))
     while true; do
-        if (( (!jfirst_N86374) )); then
+        if (( (!jfirst_N87392) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N86374 = 0 ))
+        (( jfirst_N87392 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
-        (( l_orderReviewHashMap = jm_get_1__hI(l_orderHashMapVector, l_i) ))
+        (( l_orderReviewHashMap = jm_get_1__hI__xint(l_orderHashMapVector, l_i) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_orderReview = OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap) ))
+        (( l_orderReview = OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview) ))
+        (( jm_add_1__hO__xAny(l_orderReviewVector, l_orderReview) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -623,7 +623,7 @@ OrderHistoryEntity__m_getStoreOrders_1__pO__xStoreFrontInterface() {
 functions -M OrderHistoryEntity__m_getStoreOrders_1__pO__xStoreFrontInterface 2 2
 OrderHistoryEntity__m_getOrders_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_userName=${2/#$jMIN/$jMINX}
-    local -i l_userName=0 l_orderReviewVector=0 l_whereHashMap=0 l_orderHashMapVector=0 l_size=0 l_index=0 jfirst_N86916=0 l_orderReviewHashMap=0 l_orderReview=0
+    local -i l_userName=0 l_orderReviewVector=0 l_whereHashMap=0 l_orderHashMapVector=0 l_size=0 l_index=0 jfirst_N88012=0 l_orderReviewHashMap=0 l_orderReview=0
     (( l_userName = p_userName ))
     (( l_orderReviewVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -646,24 +646,24 @@ OrderHistoryEntity__m_getOrders_1__pS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N86916 = 1 ))
+    (( jfirst_N88012 = 1 ))
     while true; do
-        if (( (!jfirst_N86916) )); then
+        if (( (!jfirst_N88012) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N86916 = 0 ))
+        (( jfirst_N88012 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_orderReviewHashMap = jm_get_1__hI(l_orderHashMapVector, l_index) ))
+        (( l_orderReviewHashMap = jm_get_1__hI__xint(l_orderHashMapVector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_orderReview = OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap) ))
+        (( l_orderReview = OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview) ))
+        (( jm_add_1__hO__xAny(l_orderReviewVector, l_orderReview) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -677,7 +677,7 @@ OrderHistoryEntity__m_getOrders_1__pS() {
 functions -M OrderHistoryEntity__m_getOrders_1__pS 2 2
 OrderHistoryEntity__m_getOrders_3__pSSS() {
     local -i this=${1/#$jMIN/$jMINX} p_status=${2/#$jMIN/$jMINX} p_fromDate=${3/#$jMIN/$jMINX} p_toDate=${4/#$jMIN/$jMINX}
-    local -i l_status=0 l_fromDate=0 l_toDate=0 l_orderReviewVector=0 l_whereHashMap=0 l_orderHashMapVector=0 l_size=0 l_index=0 jfirst_N87486=0 l_orderReviewHashMap=0 l_orderReview=0
+    local -i l_status=0 l_fromDate=0 l_toDate=0 l_orderReviewVector=0 l_whereHashMap=0 l_orderHashMapVector=0 l_size=0 l_index=0 jfirst_N88666=0 l_orderReviewHashMap=0 l_orderReview=0
     (( l_status = p_status ))
     (( l_fromDate = p_fromDate ))
     (( l_toDate = p_toDate ))
@@ -702,24 +702,24 @@ OrderHistoryEntity__m_getOrders_3__pSSS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N87486 = 1 ))
+    (( jfirst_N88666 = 1 ))
     while true; do
-        if (( (!jfirst_N87486) )); then
+        if (( (!jfirst_N88666) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N87486 = 0 ))
+        (( jfirst_N88666 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_orderReviewHashMap = jm_get_1__hI(l_orderHashMapVector, l_index) ))
+        (( l_orderReviewHashMap = jm_get_1__hI__xint(l_orderHashMapVector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_orderReview = OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap) ))
+        (( l_orderReview = OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview) ))
+        (( jm_add_1__hO__xAny(l_orderReviewVector, l_orderReview) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -733,14 +733,14 @@ OrderHistoryEntity__m_getOrders_3__pSSS() {
 functions -M OrderHistoryEntity__m_getOrders_3__pSSS 4 4
 OrderHistoryEntity__m_getOrders_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_fromDate=${2/#$jMIN/$jMINX} p_toDate=${3/#$jMIN/$jMINX}
-    local -i l_fromDate=0 l_toDate=0 l_orderReviewVector=0 l_orderHashMapVector=0 l_size=0 l_index=0 jfirst_N87984=0 l_orderReviewHashMap=0 l_orderReview=0
+    local -i l_fromDate=0 l_toDate=0 l_orderReviewVector=0 l_orderHashMapVector=0 l_size=0 l_index=0 jfirst_N89232=0 l_orderReviewHashMap=0 l_orderReview=0
     (( l_fromDate = p_fromDate ))
     (( l_toDate = p_toDate ))
     (( l_orderReviewVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_orderHashMapVector = AbSqlBean__m_getRowsWhereBetween_3__hSSS(this, OrderHistoryData__sget_ORDERDATE(), l_fromDate, l_toDate) ))
+    (( l_orderHashMapVector = AbSqlBean__m_getRowsWhereBetween_3__hSSS__xString_String_String(this, OrderHistoryData__sget_ORDERDATE(), l_fromDate, l_toDate) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -749,24 +749,24 @@ OrderHistoryEntity__m_getOrders_2__pSS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N87984 = 1 ))
+    (( jfirst_N89232 = 1 ))
     while true; do
-        if (( (!jfirst_N87984) )); then
+        if (( (!jfirst_N89232) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N87984 = 0 ))
+        (( jfirst_N89232 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_orderReviewHashMap = jm_get_1__hI(l_orderHashMapVector, l_index) ))
+        (( l_orderReviewHashMap = jm_get_1__hI__xint(l_orderHashMapVector, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_orderReview = OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap) ))
+        (( l_orderReview = OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview) ))
+        (( jm_add_1__hO__xAny(l_orderReviewVector, l_orderReview) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -795,7 +795,7 @@ OrderHistoryEntity__m_getOrder_1__pS() {
         (( 0 )); return
     fi
     if (( jt(jb((l_orderReviewHashMap != 0))) )); then
-        (( l_orderHistory = OrderHistory__new_2(Basket__new_0(), l_orderReviewHashMap) ))
+        (( l_orderHistory = OrderHistory__new_b_2(Basket__new_0(), l_orderReviewHashMap) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -817,323 +817,323 @@ OrderHistoryEntity__m_createTableStatement_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_cd23a6f54e3e4d93))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_cd23a6f54e3e4d93))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryEntity__uget_tableName(this)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryEntity__uget_tableName(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7ab623058270858a))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_7ab623058270858a))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_ID(l_entryData)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ID(l_entryData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderData__sget_ID()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderData__sget_ID()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, UserData__sget_USERNAME()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, UserData__sget_USERNAME()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_SHIPPEDDATE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_SHIPPEDDATE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_ORDERDATE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_ORDERDATE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_TRANSDATE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_TRANSDATE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_CANCELDATE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_CANCELDATE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_STATUS()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_STATUS()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentData__sget_METHOD()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentData__sget_METHOD()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentData__sget_NAME()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentData__sget_NAME()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_61fe2127112fb9d9))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_61fe2127112fb9d9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentData__sget_TYPE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentData__sget_TYPE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_61fe2127112fb9d9))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_61fe2127112fb9d9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentData__sget_EXPIRATION()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentData__sget_EXPIRATION()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_61fe2127112fb9d9))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_61fe2127112fb9d9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, PaymentData__sget_NUMBER()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, PaymentData__sget_NUMBER()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_61fe2127112fb9d9))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_61fe2127112fb9d9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_ENCRYPTION(l_entryData)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ENCRYPTION(l_entryData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_3c6af179b5190e5b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, BillingAddressData__sget_NAME()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, BillingAddressData__sget_NAME()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, BillingAddressData__sget_STREET()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, BillingAddressData__sget_STREET()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, BillingAddressData__sget_CITY()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, BillingAddressData__sget_CITY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, BillingAddressData__sget_STATE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, BillingAddressData__sget_STATE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, BillingAddressData__sget_CODE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, BillingAddressData__sget_CODE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, BillingAddressData__sget_COUNTRY()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, BillingAddressData__sget_COUNTRY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingAddressData__sget_NAME()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingAddressData__sget_NAME()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingAddressData__sget_STREET()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingAddressData__sget_STREET()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingAddressData__sget_CITY()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingAddressData__sget_CITY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingAddressData__sget_STATE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingAddressData__sget_STATE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingAddressData__sget_CODE()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingAddressData__sget_CODE()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingAddressData__sget_COUNTRY()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingAddressData__sget_COUNTRY()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, ShippingMethodData__sget_NAME()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, ShippingMethodData__sget_NAME()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_SUBTOTAL()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_SUBTOTAL()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_SHIPPINGCOST()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_SHIPPINGCOST()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_TAX()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_TAX()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderHistoryData__sget_TOTAL()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderHistoryData__sget_TOTAL()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPECIAL(l_entryData)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPECIAL(l_entryData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_61fe2127112fb9d9))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_61fe2127112fb9d9))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderData__sget_CUSTOMERCOMMENT()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderData__sget_CUSTOMERCOMMENT()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_BLOB_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_BLOB_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderData__sget_CUSTOMERCANCELCOMMENT()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderData__sget_CUSTOMERCANCELCOMMENT()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_BLOB_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_BLOB_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderData__sget_STORECOMMENT()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderData__sget_STORECOMMENT()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_BLOB_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_BLOB_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, OrderData__sget_STORECANCELCOMMENT()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, OrderData__sget_STORECANCELCOMMENT()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_BLOB_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_BLOB_NOT_NULL(OrderHistoryEntity__uget_sqlTypeStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e36da700bf628230))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_e36da700bf628230))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_ID(l_entryData)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ID(l_entryData)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_da258b742b2b8181))) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jr_str(jr_lit(jls_da258b742b2b8181))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -1143,7 +1143,7 @@ OrderHistoryEntity__m_createTableStatement_0() {
 functions -M OrderHistoryEntity__m_createTableStatement_0 1 1
 OrderHistoryEntity__m_createTable_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( AbSqlBean__m_createTable_1__hS(this, jm_createTableStatement_0(this)) )); return
+    (( AbSqlBean__m_createTable_1__hS__xString(this, jm_createTableStatement_0(this)) )); return
     (( 0 )); return
 }
 functions -M OrderHistoryEntity__m_createTable_0 1 1

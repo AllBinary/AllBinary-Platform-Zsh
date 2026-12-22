@@ -36,7 +36,7 @@ InputProbability__clinit() {
     fi
     (( InputProbability__sinit = 1 ))
     (( Object__clinit() ))
-    (( InputProbability__sv_INPUT_PROBABILITY = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0) ))
+    (( InputProbability__sv_INPUT_PROBABILITY = jm_getAt_1__hI__xint(SmallIntegerSingletonFactory__s_getInstance_0(), 0) ))
     (( 0 )); return
 }
 functions -M InputProbability__clinit 0 0
@@ -107,7 +107,7 @@ InputProbability__m_toHashtable_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_put_2__hOO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY(), this) ))
+    (( jm_put_2__hOO__xInteger_InputProbability(l_hashtable, InputProbability__sget_INPUT_PROBABILITY(), this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

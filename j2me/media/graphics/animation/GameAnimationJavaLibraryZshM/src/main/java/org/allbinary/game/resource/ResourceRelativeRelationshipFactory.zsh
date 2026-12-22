@@ -63,7 +63,7 @@ ResourceRelativeRelationshipFactory__m_init_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_level=${2/#$jMIN/$jMINX}
     local -i l_level=0
     (( l_level = p_level ))
-    (( jm_setInitialized_1__hZ(this, 1) ))
+    (( jm_setInitialized_1__hZ__xboolean(this, 1) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -74,7 +74,7 @@ ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1__pS
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX}
     local -i l_resource=0 l_listCanBeNull=0
     (( l_resource = p_resource ))
-    (( l_listCanBeNull = jm_get_1__hS(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource) ))
+    (( l_listCanBeNull = jm_get_1__hO__xAny(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -90,7 +90,7 @@ ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__x
     local -i l_resource=0 l_hardPoint=0 l_list=0
     (( l_resource = p_resource ))
     (( l_hardPoint = p_hardPoint ))
-    (( l_list = jm_getResourceRelativeRelationshipList_1__hS(this, l_resource) ))
+    (( l_list = jm_getResourceRelativeRelationshipList_1__hS__xString(this, l_resource) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -102,7 +102,7 @@ ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__x
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xRelativeRelationship(l_list, l_hardPoint) ))
+    (( jm_add_1__hO__xAny(l_list, l_hardPoint) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -176,7 +176,7 @@ LinesGraphicItem__init_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(LinesGraphicItem__uget_logUtil(this), jgetf_EXCEPTION(LinesGraphicItem__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LinesGraphicItem__uget_commonStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(LinesGraphicItem__uget_logUtil(this), jgetf_EXCEPTION(LinesGraphicItem__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LinesGraphicItem__uget_commonStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -200,7 +200,7 @@ LinesGraphicItem__new_0() {
 functions -M LinesGraphicItem__new_0 0 0
 LinesGraphicItem__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_linesNode=${2/#$jMIN/$jMINX}
-    local -i l_linesNode=0 l_lineNodes=0 l_numberOfLines=0 l_index=0 jfirst_N78886=0 l_lineNode=0 l_pointNodes=0 l_pointOneNode=0 l_pointTwoNode=0
+    local -i l_linesNode=0 l_lineNodes=0 l_numberOfLines=0 l_index=0 jfirst_N78998=0 l_lineNode=0 l_pointNodes=0 l_pointOneNode=0 l_pointTwoNode=0
     (( l_linesNode = p_linesNode ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -216,7 +216,7 @@ LinesGraphicItem__init_1() {
         (( 0 )); return
     fi
     (( LinesGraphicItem__uset_active(this, 0) ))
-    (( l_lineNodes = jm_getWithoutTextNodes_1__hU(DomHelper__s_getInstance_0(), jm_getChildNodes_0(l_linesNode)) ))
+    (( l_lineNodes = jm_getWithoutTextNodes_1__hO__xNodeList(DomHelper__s_getInstance_0(), jm_getChildNodes_0(l_linesNode)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -225,20 +225,20 @@ LinesGraphicItem__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N78886 = 1 ))
+    (( jfirst_N78998 = 1 ))
     while true; do
-        if (( (!jfirst_N78886) )); then
+        if (( (!jfirst_N78998) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78886 = 0 ))
+        (( jfirst_N78998 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfLines)))) )); then
             break
         fi
-        (( l_lineNode = jm_get_1__hI(l_lineNodes, l_index) ))
+        (( l_lineNode = jm_get_1__hI__xint(l_lineNodes, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_pointNodes = jm_getWithoutTextNodes_1__hU(DomHelper__s_getInstance_0(), jm_getChildNodes_0(l_lineNode)) ))
+        (( l_pointNodes = jm_getWithoutTextNodes_1__hO__xNodeList(DomHelper__s_getInstance_0(), jm_getChildNodes_0(l_lineNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -246,7 +246,7 @@ LinesGraphicItem__init_1() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_addPoint_1__hU(this, jm_getChildNodes_0(l_pointOneNode)) ))
+        (( jm_addPoint_1__hO__xNodeList(this, jm_getChildNodes_0(l_pointOneNode)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -255,7 +255,7 @@ LinesGraphicItem__init_1() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_addPoint_1__hU(this, jm_getChildNodes_0(l_pointTwoNode)) ))
+            (( jm_addPoint_1__hO__xNodeList(this, jm_getChildNodes_0(l_pointTwoNode)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -300,7 +300,7 @@ LinesGraphicItem__m_init_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( LinesGraphicItem__uset_fulcrumPoint(this, jm_createXY_2__hII(PointFactory__s_getInstance_0(), 0, 0)) ))
+    (( LinesGraphicItem__uset_fulcrumPoint(this, jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), 0, 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -312,7 +312,7 @@ LinesGraphicItem__m_translate_2__pII() {
     local -i l_x=0 l_y=0 l_basicGraphicsPipeline=0
     (( l_x = p_x ))
     (( l_y = p_y ))
-    (( jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jr_str(jr_lit(jls_64f1e464b37bd16a)), jr_strOf(jm_getPoints_0(LinesGraphicItem__uget_points(this))))) ))
+    (( jm_setStatus_1__hS__xString(StatusFactory__s_getInstance_0(), jr_concat(jr_str(jr_lit(jls_64f1e464b37bd16a)), jr_strOf(jm_getPoints_0(LinesGraphicItem__uget_points(this))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -320,7 +320,7 @@ LinesGraphicItem__m_translate_2__pII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_translate_2__hII(l_basicGraphicsPipeline, l_x, l_y) ))
+    (( jm_translate_2__hII__xint_int(l_basicGraphicsPipeline, l_x, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -328,7 +328,7 @@ LinesGraphicItem__m_translate_2__pII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_addPoints_1__hU(LinesGraphicItem__uget_points(this), jm_getMatrix_0(l_basicGraphicsPipeline)) ))
+    (( jm_addPoints_1__hO__xBasicArrayList(LinesGraphicItem__uget_points(this), jm_getMatrix_0(l_basicGraphicsPipeline)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -353,7 +353,7 @@ LinesGraphicItem__m_addRotate_1__pD() {
     local -i this=${1/#$jMIN/$jMINX} p_theta=${2/#$jMIN/$jMINX}
     local -i l_theta=0
     (( l_theta = p_theta ))
-    (( jm_setRotate_1__hD(this, jd((jf(LinesGraphicItem__uget_theta(this)) + jf(l_theta)))) ))
+    (( jm_setRotate_1__hD__xdouble(this, jd((jf(LinesGraphicItem__uget_theta(this)) + jf(l_theta)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -364,7 +364,7 @@ LinesGraphicItem__m_setAngle_1__pD() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
     (( l_angle = p_angle ))
-    (( jm_setRotate_1__hD(this, Math__s_toRadians_1(l_angle)) ))
+    (( jm_setRotate_1__hD__xdouble(this, Math__s_toRadians_1(l_angle)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -375,7 +375,7 @@ LinesGraphicItem__m_addAngle_1__pD() {
     local -i this=${1/#$jMIN/$jMINX} p_angle=${2/#$jMIN/$jMINX}
     local -i l_angle=0
     (( l_angle = p_angle ))
-    (( jm_setRotate_1__hD(this, jd((jf(LinesGraphicItem__uget_theta(this)) + jf(Math__s_toRadians_1(l_angle))))) ))
+    (( jm_setRotate_1__hD__xdouble(this, jd((jf(LinesGraphicItem__uget_theta(this)) + jf(Math__s_toRadians_1(l_angle))))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -416,7 +416,7 @@ LinesGraphicItem__m_addPoint_1__pO__xNodeList() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_xInteger = Integer__new_1(jm_getNodeValue_0(l_xTextNode)) ))
+    (( l_xInteger = Integer__new_1(Integer__s_parseInt_1(jm_getNodeValue_0(l_xTextNode))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -428,11 +428,11 @@ LinesGraphicItem__m_addPoint_1__pO__xNodeList() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_yInteger = Integer__new_1(jm_getNodeValue_0(l_yTextNode)) ))
+    (( l_yInteger = Integer__new_1(Integer__s_parseInt_1(jm_getNodeValue_0(l_yTextNode))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_point = jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_intValue_0(l_xInteger), jm_intValue_0(l_yInteger)) ))
+    (( l_point = jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jm_intValue_0(l_xInteger), jm_intValue_0(l_yInteger)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -447,19 +447,19 @@ LinesGraphicItem__m_addPoint_1__pO__xGPoint() {
     local -i this=${1/#$jMIN/$jMINX} p_point=${2/#$jMIN/$jMINX}
     local -i l_point=0
     (( l_point = p_point ))
-    (( jm_add_1__hO__xGPoint(jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_point) ))
+    (( jm_add_1__hO__xAny(jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_point) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_putF_3__hSOS__xString_0_String(LinesGraphicItem__uget_logUtil(this), jm_toString_0(l_point), this, jr_str(jr_lit(jls_0607a4efa73341c5))) ))
+    (( jm_putF_3__hSOS__xString_Any_String(LinesGraphicItem__uget_logUtil(this), jm_toString_0(l_point), this, jr_str(jr_lit(jls_0607a4efa73341c5))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point))) ))
+    (( jm_add_1__hO__xAny(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), ji((jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1)))) ))
+    (( jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI__xint(LinesGraphicItem__uget_pointTreeNodeVector(this), ji((jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -475,7 +475,7 @@ LinesGraphicItem__m_removePoint_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_point = jm_removeAt_1__hI(jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_lastPoint) ))
+        (( l_point = jm_removeAt_1__hI__xint(jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_lastPoint) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -484,11 +484,11 @@ LinesGraphicItem__m_removePoint_0() {
             (( 0 )); return
         fi
         if (( jt(jb((l_index > 0))) )); then
-            (( jm_remove_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), l_index)) ))
+            (( jm_remove_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI__xint(LinesGraphicItem__uget_pointTreeNodeVector(this), l_index)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
-            (( jm_removeAt_1(LinesGraphicItem__uget_pointTreeNodeVector(this), l_index) ))
+            (( jm_remove_1__hO__xAny(LinesGraphicItem__uget_pointTreeNodeVector(this), Integer__s_valueOf_1__hI(l_index)) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -520,36 +520,36 @@ LinesGraphicItem__m_activate_0() {
 functions -M LinesGraphicItem__m_activate_0 1 1
 LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N82219=0 l_point=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N82906=0 l_point=0
     (( l_list = p_list ))
     (( l_size = jm_size_0(l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N82219 = 1 ))
+    (( jfirst_N82906 = 1 ))
     while true; do
-        if (( (!jfirst_N82219) )); then
+        if (( (!jfirst_N82906) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N82219 = 0 ))
+        (( jfirst_N82906 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_point = jm_get_1__hI(l_list, l_index) ))
+        (( l_point = jm_get_1__hI__xint(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( jt(jb((l_point != 0))) )); then
-            (( jm_add_1__hU(jm_getPoints_0(LinesGraphicItem__uget_points(this)), jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_point), jm_getY_0(l_point))) ))
+            (( jm_add_1__hO__xAny(jm_getPoints_0(LinesGraphicItem__uget_points(this)), jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jm_getX_0(l_point), jm_getY_0(l_point))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point))) ))
+            (( jm_add_1__hO__xAny(LinesGraphicItem__uget_pointTreeNodeVector(this), DefaultMutableTreeNode__new_1(jm_toString_0(l_point))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI(LinesGraphicItem__uget_pointTreeNodeVector(this), ji((jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1)))) ))
+            (( jm_add_1__hO__xDefaultMutableTreeNode(LinesGraphicItem__uget_treeNode(this), jm_get_1__hI__xint(LinesGraphicItem__uget_pointTreeNodeVector(this), ji((jm_size_0(LinesGraphicItem__uget_pointTreeNodeVector(this)) - 1)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -568,7 +568,7 @@ LinesGraphicItem__m_duplicate_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_duplicatePoints_1__hU(l_linesGraphicItem, jm_getPoints_0(LinesGraphicItem__uget_points(this))) ))
+    (( jm_duplicatePoints_1__hO__xBasicArrayList(l_linesGraphicItem, jm_getPoints_0(LinesGraphicItem__uget_points(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -596,7 +596,7 @@ LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint() {
 functions -M LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint 2 2
 LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_g=${2/#$jMIN/$jMINX} p_canvasAngle=${3/#$jMIN/$jMINX} p_dimension=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX}
-    local -i l_g=0 l_canvasAngle=0 l_dimension=0 l_x=0 l_y=0 l_graphics=0 l_tempPointVector=0 l_size=0 l_firstPoint=0 l_index=0 jfirst_N83615=0 l_secondPoint=0 l_e=0
+    local -i l_g=0 l_canvasAngle=0 l_dimension=0 l_x=0 l_y=0 l_graphics=0 l_tempPointVector=0 l_size=0 l_firstPoint=0 l_index=0 jfirst_N84580=0 l_secondPoint=0 l_e=0
     (( l_g = p_g ))
     (( l_canvasAngle = p_canvasAngle ))
     (( l_dimension = p_dimension ))
@@ -604,28 +604,28 @@ LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int()
     (( l_y = p_y ))
     while true; do
         (( l_graphics = l_g ))
-        (( jm_setColor_1__hO(l_graphics, LinesGraphicItem__u_getColor_0(this)) ))
+        (( jm_setColor_1__hO__xColor(l_graphics, LinesGraphicItem__u_getColor_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setStroke_1__hO__xBasicStroke(l_graphics, BasicStroke__new_1(l_x)) ))
+        (( jm_setStroke_1__hO__xBasicStroke(l_graphics, BasicStroke__new_1(jd2f(jl2d(l_x)))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jm_isActive_0(this)) && jt(jb((LinesGraphicItem__uget_currentMousePoint(this) != 0)))))) && (jexc == 0)) )); then
-            (( jm_add_1__hO(jm_getPoints_0(LinesGraphicItem__uget_points(this)), LinesGraphicItem__uget_currentMousePoint(this)) ))
+            (( jm_add_1__hO__xAny(jm_getPoints_0(LinesGraphicItem__uget_points(this)), LinesGraphicItem__uget_currentMousePoint(this)) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( l_tempPointVector = jm_doTransforms_3__hUOU__x0_Double_0(PointsUtil__s_getInstance_0(), jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_canvasAngle, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getWidth_0(l_dimension), jm_getHeight_0(l_dimension))) ))
+        (( l_tempPointVector = jm_doTransforms_3__hOOO__xBasicArrayList_Double_GPoint(PointsUtil__s_getInstance_0(), jm_getPoints_0(LinesGraphicItem__uget_points(this)), l_canvasAngle, jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jm_getWidth_0(l_dimension), jm_getHeight_0(l_dimension))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb((jt(jm_isActive_0(this)) && jt(jb((LinesGraphicItem__uget_currentMousePoint(this) != 0)))))) && (jexc == 0)) )); then
-            (( LinesGraphicItem__uset_currentMousePoint(this, jm_removeAt_1__hI(jm_getPoints_0(LinesGraphicItem__uget_points(this)), ji((jm_getSize_0(LinesGraphicItem__uget_points(this)) - 1)))) ))
+            (( LinesGraphicItem__uset_currentMousePoint(this, jm_removeAt_1__hI__xint(jm_getPoints_0(LinesGraphicItem__uget_points(this)), ji((jm_getSize_0(LinesGraphicItem__uget_points(this)) - 1)))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -638,22 +638,22 @@ LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int()
         fi
         (( l_firstPoint = 0 ))
         if (( jt(jb((l_size > 0))) )); then
-            (( l_firstPoint = jr_keep(jm_get_1__hI(l_tempPointVector, 0), l_firstPoint) ))
+            (( l_firstPoint = jr_keep(jm_get_1__hI__xint(l_tempPointVector, 0), l_firstPoint) ))
             if (( (jexc != 0) )); then
                 break
             fi
         fi
         (( l_index = 1 ))
-        (( jfirst_N83615 = 1 ))
+        (( jfirst_N84580 = 1 ))
         while true; do
-            if (( (!jfirst_N83615) )); then
+            if (( (!jfirst_N84580) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N83615 = 0 ))
+            (( jfirst_N84580 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
-            (( l_secondPoint = jm_get_1__hI(l_tempPointVector, l_index) ))
+            (( l_secondPoint = jm_get_1__hI__xint(l_tempPointVector, l_index) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -671,7 +671,7 @@ LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int()
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(LinesGraphicItem__uget_logUtil(this), jgetf_EXCEPTION(LinesGraphicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4caebbe8f440bb3b)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(LinesGraphicItem__uget_logUtil(this), jgetf_EXCEPTION(LinesGraphicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4caebbe8f440bb3b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -686,7 +686,7 @@ LinesGraphicItem__m_toDom_1__pO__xCanvasDom() {
     local -i this=${1/#$jMIN/$jMINX} p_canvasDom=${2/#$jMIN/$jMINX}
     local -i l_canvasDom=0
     (( l_canvasDom = p_canvasDom ))
-    (( jm_toDom_2__hOU__xCanvasDom_0(PointsDomUtil__s_getInstance_0(), l_canvasDom, jm_getPoints_0(LinesGraphicItem__uget_points(this))) )); return
+    (( jm_toDom_2__hOO__xCanvasDom_BasicArrayList(PointsDomUtil__s_getInstance_0(), l_canvasDom, jm_getPoints_0(LinesGraphicItem__uget_points(this))) )); return
     (( 0 )); return
 }
 functions -M LinesGraphicItem__m_toDom_1__pO__xCanvasDom 2 2
@@ -731,16 +731,16 @@ LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     while true; do
-        (( l_mousePoint = jm_createXY_2__hII(PointFactory__s_getInstance_0(), jgetf_x(jm_getPoint_0(l_mouseEvent)), jgetf_y(jm_getPoint_0(l_mouseEvent))) ))
+        (( l_mousePoint = jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jgetf_x(jm_getPoint_0(l_mouseEvent)), jgetf_y(jm_getPoint_0(l_mouseEvent))) ))
         if (( (jexc != 0) )); then
             break
         fi
         if (( (jt(jb(((((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON1_MASK(l_mouseEvent)))) == jgetf_BUTTON1_MASK(l_mouseEvent)))) && (jexc == 0)) )); then
-            (( l_point = jm_createXY_2__hII(PointFactory__s_getInstance_0(), jidiv(jm_getX_0(l_mousePoint), l_x), jidiv(jm_getY_0(l_mousePoint), l_y)) ))
+            (( l_point = jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jidiv(jm_getX_0(l_mousePoint), l_x), jidiv(jm_getY_0(l_mousePoint), l_y)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jr_str(jr_lit(jls_12bcdf4bce8da71a)), jm_toString_0(l_point))) ))
+            (( jm_setStatus_1__hS__xString(StatusFactory__s_getInstance_0(), jr_concat(jr_str(jr_lit(jls_12bcdf4bce8da71a)), jm_toString_0(l_point))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -751,7 +751,7 @@ LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int() {
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jb(((((jm_getModifiers_0(l_mouseEvent) & jgetf_BUTTON3_MASK(l_mouseEvent)))) == jgetf_BUTTON3_MASK(l_mouseEvent)))) && (jexc == 0)) )); then
-            (( jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str(jr_lit(jls_cfc6446f132be6ed))) ))
+            (( jm_setStatus_1__hS__xString(StatusFactory__s_getInstance_0(), jr_str(jr_lit(jls_cfc6446f132be6ed))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -768,7 +768,7 @@ LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(LinesGraphicItem__uget_logUtil(this), jgetf_EXCEPTION(LinesGraphicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4caebbe8f440bb3b)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(LinesGraphicItem__uget_logUtil(this), jgetf_EXCEPTION(LinesGraphicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4caebbe8f440bb3b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -827,11 +827,11 @@ LinesGraphicItem__m_mouseMoved_3__pOII__xMouseEvent_int_int() {
     (( l_x = p_x ))
     (( l_y = p_y ))
     while true; do
-        (( l_mousePoint = jm_createXY_2__hII(PointFactory__s_getInstance_0(), jgetf_x(jm_getPoint_0(l_mouseEvent)), jgetf_y(jm_getPoint_0(l_mouseEvent))) ))
+        (( l_mousePoint = jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jgetf_x(jm_getPoint_0(l_mouseEvent)), jgetf_y(jm_getPoint_0(l_mouseEvent))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_point = jm_createXY_2__hII(PointFactory__s_getInstance_0(), jidiv(jm_getX_0(l_mousePoint), l_x), jidiv(jm_getY_0(l_mousePoint), l_y)) ))
+        (( l_point = jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jidiv(jm_getX_0(l_mousePoint), l_x), jidiv(jm_getY_0(l_mousePoint), l_y)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -841,7 +841,7 @@ LinesGraphicItem__m_mouseMoved_3__pOII__xMouseEvent_int_int() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(LinesGraphicItem__uget_logUtil(this), jgetf_EXCEPTION(LinesGraphicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4caebbe8f440bb3b)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(LinesGraphicItem__uget_logUtil(this), jgetf_EXCEPTION(LinesGraphicItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4caebbe8f440bb3b)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -862,7 +862,7 @@ LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent() {
             break
         fi
         if (( (jt(jb((l_keyCode == jgetf_VK_ESCAPE(l_keyEvent)))) && (jexc == 0)) )); then
-            (( jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str(jr_lit(jls_b846319e0f66e99b))) ))
+            (( jm_setStatus_1__hS__xString(StatusFactory__s_getInstance_0(), jr_str(jr_lit(jls_b846319e0f66e99b))) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -873,28 +873,28 @@ LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent() {
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jb((l_keyCode == jgetf_VK_UP(l_keyEvent)))) && (jexc == 0)) )); then
-            (( jm_translate_2__hII(this, 0, ((-1))) ))
+            (( jm_translate_2__hII__xint_int(this, 0, ((-1))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jb((l_keyCode == jgetf_VK_DOWN(l_keyEvent)))) && (jexc == 0)) )); then
-            (( jm_translate_2__hII(this, 0, 1) ))
+            (( jm_translate_2__hII__xint_int(this, 0, 1) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jb((l_keyCode == jgetf_VK_LEFT(l_keyEvent)))) && (jexc == 0)) )); then
-            (( jm_translate_2__hII(this, ((-1)), 0) ))
+            (( jm_translate_2__hII__xint_int(this, ((-1)), 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         elif (( (jt(jb((l_keyCode == jgetf_VK_RIGHT(l_keyEvent)))) && (jexc == 0)) )); then
-            (( jm_translate_2__hII(this, 1, 0) ))
+            (( jm_translate_2__hII__xint_int(this, 1, 0) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -906,7 +906,7 @@ LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_put_4__hSOSU__xString_0_String_0(LinesGraphicItem__uget_logUtil(this), jgetf_EXCEPTION(LinesGraphicItem__uget_commonStrings(this)), this, jgetf_KEY_PRESSED(LinesGraphicItem__uget_gameInputStrings(this)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(LinesGraphicItem__uget_logUtil(this), jgetf_EXCEPTION(LinesGraphicItem__uget_commonStrings(this)), this, jgetf_KEY_PRESSED(LinesGraphicItem__uget_gameInputStrings(this)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

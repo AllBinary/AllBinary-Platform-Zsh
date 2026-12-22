@@ -127,12 +127,12 @@ ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float
     fi
     (( l_image = 0 ))
     if (( jt(l_cached) )); then
-        (( l_image = jm_get_3__hSII(l_imageCache, jr_classNameOf(this), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY))))))) ))
+        (( l_image = jm_get_3__hSII__xString_int_int(l_imageCache, jr_classNameOf(this), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY))))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     else
-        (( l_image = jm_get_3__hSII(l_imageCache, jr_str(jr_lit(jls_8669453ad58809df)), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY))))))) ))
+        (( l_image = jm_get_3__hSII__xString_int_int(l_imageCache, jr_str(jr_lit(jls_8669453ad58809df)), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY))))))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -157,14 +157,14 @@ ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_floa
     (( l_maxScaleX = p_maxScaleX ))
     (( l_maxScaleY = p_maxScaleY ))
     if (( (jt(jb((jt(jb((jf(jd2f(jd((jf(l_maxScaleX) * jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))))))) > jf(jd2f(jl2d(jm_getWidth_0(jr_aget(l_originalImageArray, 0)))))))) || jt(jb((jf(jd2f(jd((jf(l_maxScaleY) * jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))))))) > jf(jd2f(jl2d(jm_getHeight_0(jr_aget(l_originalImageArray, 0))))))))))) && (jexc == 0)) )); then
-        (( jr_aset(l_originalImageArray, 0, jm_createImage_4__hIIDD(ImageScaleUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage), l_maxScaleX, l_maxScaleY)) ))
+        (( jr_aset(l_originalImageArray, 0, jm_createImage_4__hIIDD__xint_int_float_float(ImageScaleUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage), l_maxScaleX, l_maxScaleY)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_scale_5__hOODDZ__xImage_0_float_float_boolean(this, l_originalImage, jr_aget(l_originalImageArray, 0), l_scaleX, l_scaleY, 0) ))
+    (( jm_scale_5__hOODDZ__xImage_Image_float_float_boolean(this, l_originalImage, jr_aget(l_originalImageArray, 0), l_scaleX, l_scaleY, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -196,7 +196,7 @@ ImageScaleUtil__m_scale_5__pOODDZ__xImage_Image_float_float_boolean() {
         (( 0 )); return
     fi
     if (( jt(l_clear) )); then
-        (( jm_setBackground_1__hU(l_g, jgetf_TRANSPARENT_COLOR(ImageScaleUtil__uget_imageJ2SEUtil(this))) ))
+        (( jm_setBackground_1__hO__xColor(l_g, jgetf_TRANSPARENT_COLOR(ImageScaleUtil__uget_imageJ2SEUtil(this))) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

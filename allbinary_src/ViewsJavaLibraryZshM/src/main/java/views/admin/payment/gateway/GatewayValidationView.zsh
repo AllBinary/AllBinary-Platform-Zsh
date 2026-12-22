@@ -56,7 +56,7 @@ GatewayValidationView__new_1() {
 functions -M GatewayValidationView__new_1 1 1
 GatewayValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M GatewayValidationView__m_isValid_0 1 1

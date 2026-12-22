@@ -45,7 +45,7 @@ PCGameKey__init_2() {
         (( 0 )); return
     fi
     if (( jt(jb((l_id >= 0))) )); then
-        (( jm_add_2__hIO__xint_0(InputFactory__s_getInstance_0(), l_id, this) ))
+        (( jm_add_2__hIO__xint_Input(InputFactory__s_getInstance_0(), l_id, this) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -76,7 +76,7 @@ PCGameKey__s_getString_1__pI() {
     local -i l_keyCode=0 l_input=0
     (( PCGameKey__clinit() ))
     (( l_keyCode = p_keyCode ))
-    (( l_input = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode) ))
+    (( l_input = jm_getInstanceById_1__hI__xint(InputFactory__s_getInstance_0(), l_keyCode) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

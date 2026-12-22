@@ -57,7 +57,7 @@ DomDocumentFileHelper__s_createDocument_1__pO() {
     (( DomDocumentFileHelper__clinit() ))
     (( l_xmlFile = p_xmlFile ))
     while true; do
-        (( jret_N71271 = DomDocumentHelper__s_create_1__hU(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_xmlFile)) ))
+        (( jret_N71271 = DomDocumentHelper__s_create_1__hO__xInputStream(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_xmlFile)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -80,7 +80,7 @@ DomDocumentFileHelper__s_createDocument_1__pO() {
 functions -M DomDocumentFileHelper__s_createDocument_1__pO 1 1
 DomDocumentFileHelper__s_save_2__pOO() {
     local -i p_file=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_file=0 l_document=0 l_dataOutputStream=0 l_copyTransformerFactory=0 l_copyTransformer=0 l_domSource=0 l_streamResult=0 l_e=0 jsave_N71470=0
+    local -i l_file=0 l_document=0 l_dataOutputStream=0 l_copyTransformerFactory=0 l_copyTransformer=0 l_domSource=0 l_streamResult=0 l_e=0 jsave_N71484=0
     (( DomDocumentFileHelper__clinit() ))
     (( l_file = p_file ))
     (( l_document = p_document ))
@@ -139,14 +139,14 @@ DomDocumentFileHelper__s_save_2__pOO() {
         fi
         break
     done
-    (( jsave_N71470 = jexc ))
+    (( jsave_N71484 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
+    (( jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_dataOutputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N71470 ))
+        (( jexc = jsave_N71484 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

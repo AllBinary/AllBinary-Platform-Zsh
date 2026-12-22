@@ -115,7 +115,7 @@ ScoreComparator__m_compare_2__pAA__xbyteA_byteA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9d95c2d7b3a21700)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9d95c2d7b3a21700)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -126,7 +126,7 @@ ScoreComparator__m_compare_2__pAA__xbyteA_byteA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9d95c2d7b3a21700)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9d95c2d7b3a21700)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -137,7 +137,7 @@ ScoreComparator__m_compare_2__pAA__xbyteA_byteA() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9d95c2d7b3a21700)), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_9d95c2d7b3a21700)), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -146,9 +146,9 @@ ScoreComparator__m_compare_2__pAA__xbyteA_byteA() {
         (( 0 )); return
     fi
     if (( jt(ScoreComparator__uget_isHighestBest(this)) )); then
-        (( jm_getHighTooLow_2__hLL(this, l_scoreOne, l_scoreTwo) )); return
+        (( jm_getHighTooLow_2__hLL__xlong_long(this, l_scoreOne, l_scoreTwo) )); return
     else
-        (( jm_getLowTooHigh_2__hLL(this, l_scoreOne, l_scoreTwo) )); return
+        (( jm_getLowTooHigh_2__hLL__xlong_long(this, l_scoreOne, l_scoreTwo) )); return
     fi
     (( 0 )); return
 }

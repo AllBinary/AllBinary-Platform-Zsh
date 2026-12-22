@@ -58,15 +58,15 @@ PaintableComposite__new_1() {
 functions -M PaintableComposite__new_1 1 1
 PaintableComposite__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_index=0 jfirst_N66519=0
+    local -i l_graphics=0 l_index=0 jfirst_N66527=0
     (( l_graphics = p_graphics ))
     (( l_index = ji((jr_alen(PaintableComposite__uget_paintableArray(this)) - 1)) ))
-    (( jfirst_N66519 = 1 ))
+    (( jfirst_N66527 = 1 ))
     while true; do
-        if (( (!jfirst_N66519) )); then
+        if (( (!jfirst_N66527) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N66519 = 0 ))
+        (( jfirst_N66527 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -83,15 +83,15 @@ PaintableComposite__m_paint_1__pO__xGraphics() {
 functions -M PaintableComposite__m_paint_1__pO__xGraphics 2 2
 PaintableComposite__m_paintThreed_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_index=0 jfirst_N66722=0
+    local -i l_graphics=0 l_index=0 jfirst_N66765=0
     (( l_graphics = p_graphics ))
     (( l_index = ji((jr_alen(PaintableComposite__uget_paintableArray(this)) - 1)) ))
-    (( jfirst_N66722 = 1 ))
+    (( jfirst_N66765 = 1 ))
     while true; do
-        if (( (!jfirst_N66722) )); then
+        if (( (!jfirst_N66765) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N66722 = 0 ))
+        (( jfirst_N66765 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi

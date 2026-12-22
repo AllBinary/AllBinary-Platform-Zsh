@@ -89,23 +89,23 @@ PreGameSelectionGameInputProcessor__m_process_0() {
 functions -M PreGameSelectionGameInputProcessor__m_process_0 1 1
 PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N85179=0 l_anyType=0 l_key=0 l_selectedIndex=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N85335=0 l_anyType=0 l_key=0 l_selectedIndex=0
     (( l_list = p_list ))
     (( l_size = jm_size_0(l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N85179 = 1 ))
+    (( jfirst_N85335 = 1 ))
     while true; do
-        if (( (!jfirst_N85179) )); then
+        if (( (!jfirst_N85335) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N85179 = 0 ))
+        (( jfirst_N85335 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_anyType = jm_get_1__hI(l_list, l_index) ))
+        (( l_anyType = jm_get_1__hI__xint(l_list, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -115,11 +115,11 @@ PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
         fi
         if (( jt(jb((jt(jb((jt(jb((jt(jb((l_key == Canvas__sget_LEFT()))) || jt(jb((l_key == Canvas__sget_RIGHT())))))) || jt(jb((l_key == Canvas__sget_UP())))))) || jt(jb((l_key == Canvas__sget_DOWN())))))) )); then
             if (( (jt(jm_isTimeTNT_0(PreGameSelectionGameInputProcessor__uget_inputTimeHelper(this))) && (jexc == 0)) )); then
-                (( jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
+                (( jm_add_1__hO__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jm_processInputKey_1__hI(jm_getPreGameSelectionForm_0(jm_getPreGameSelectorPaintable_0(this)), l_key) ))
+                (( jm_processInputKey_1__hI__xint(jm_getPreGameSelectionForm_0(jm_getPreGameSelectorPaintable_0(this)), l_key) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -134,11 +134,11 @@ PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList() {
             fi
             if (( (jt(jb((jt(jb((l_selectedIndex < PreGameSelectionGameInputProcessor__uget_lockedIndex(this)))) || jt(jnot(jm_isLocked_0(LockedUtil__s_getInstance_0())))))) && (jexc == 0)) )); then
                 if (( (jt(jnot(jm_isRunning_0(PreGameSelectionGameInputProcessor__uget_abRunnable(this)))) && (jexc == 0)) )); then
-                    (( jm_setRunning_1__hZ(PreGameSelectionGameInputProcessor__uget_abRunnable(this), 1) ))
+                    (( jm_setRunning_1__hZ__xboolean(PreGameSelectionGameInputProcessor__uget_abRunnable(this), 1) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
-                    (( jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this)) ))
+                    (( jm_processThread_1__hO__xRunnable(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this)) ))
                     if (( (jexc != 0) )); then
                         break
                     fi
@@ -244,23 +244,23 @@ PreGameSelectionRunnable__m_run_0() {
     local -i this=${1/#$jMIN/$jMINX}
     local -i l_e=0 l_logUtil=0 l_commonStrings=0
     while true; do
-        (( jm_setRunning_1__hZ(this, 1) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 1) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
+        (( jm_add_1__hO__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionRunnable__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionRunnable__uget_inputProcessor(this))) ))
+        (( jm_setGameState_1__hO__xGameState(jgetf_gameCanvas(PreGameSelectionRunnable__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionRunnable__uget_inputProcessor(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionRunnable__uget_inputProcessor(this))) ))
+        (( jm_removeListener_1__hO__xEventListenerInterface(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionRunnable__uget_inputProcessor(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setRunning_1__hZ(this, 0) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -269,7 +269,7 @@ PreGameSelectionRunnable__m_run_0() {
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
         (( l_e = jexc ))
         (( jexc = 0 ))
-        (( jm_setRunning_1__hZ(this, 0) ))
+        (( jm_setRunning_1__hZ__xboolean(this, 0) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -281,7 +281,7 @@ PreGameSelectionRunnable__m_run_0() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

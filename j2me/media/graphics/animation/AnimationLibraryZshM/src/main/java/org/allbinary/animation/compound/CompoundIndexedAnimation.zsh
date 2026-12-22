@@ -42,7 +42,7 @@ CompoundIndexedAnimation__init_2() {
     fi
     (( CompoundIndexedAnimation__initFields(this) ))
     (( CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray) ))
-    (( CompoundIndexedAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this)))) ))
+    (( CompoundIndexedAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI__xint(jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this)))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -69,7 +69,7 @@ CompoundIndexedAnimation__m_setFrame_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrame_1__hI(l_indexedAnimation, l_index) ))
+    (( jm_setFrame_1__hI__xint(l_indexedAnimation, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -178,7 +178,7 @@ CompoundIndexedAnimation__m_nextAnimation_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrame_1__hI(this, l_frame) ))
+    (( jm_setFrame_1__hI__xint(this, l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -196,7 +196,7 @@ CompoundIndexedAnimation__m_previousAnimation_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrame_1__hI(this, l_frame) ))
+    (( jm_setFrame_1__hI__xint(this, l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -211,11 +211,11 @@ CompoundIndexedAnimation__m_setAnimation_1__pI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setIndex_1__hI(CompoundIndexedAnimation__uget_circularIndexUtil(this), l_index) ))
+    (( jm_setIndex_1__hI__xint(CompoundIndexedAnimation__uget_circularIndexUtil(this), l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setFrame_1__hI(this, l_frame) ))
+    (( jm_setFrame_1__hI__xint(this, l_frame) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -238,12 +238,12 @@ CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA() {
 functions -M CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA 2 2
 CompoundIndexedAnimation__m_set_1__pO__xGL() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_index=0 jfirst_N70214=0
+    local -i l_gl=0 l_index=0 jfirst_N70469=0
     (( l_gl = p_gl ))
     (( l_index = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this)) ))
-    (( jfirst_N70214 = 1 ))
+    (( jfirst_N70469 = 1 ))
     while true; do
-        (( jfirst_N70214 = 0 ))
+        (( jfirst_N70469 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi

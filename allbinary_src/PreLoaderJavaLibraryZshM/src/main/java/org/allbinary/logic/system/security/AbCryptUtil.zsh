@@ -78,12 +78,12 @@ AbCryptUtil__new_0() {
 functions -M AbCryptUtil__new_0 0 0
 AbCryptUtil__m_decrypt_2__pOS__xInputStream_String() {
     local -i this=${1/#$jMIN/$jMINX} p_inputStream=${2/#$jMIN/$jMINX} p_key=${3/#$jMIN/$jMINX}
-    local -i l_inputStream=0 l_key=0 l_outputStream=0 l_abCrypt=0 jretv=0 jretf=0 jsave_N68465=0
+    local -i l_inputStream=0 l_key=0 l_outputStream=0 l_abCrypt=0 jretv=0 jretf=0 jsave_N68476=0
     (( l_inputStream = p_inputStream ))
     (( l_key = p_key ))
     (( l_outputStream = 0 ))
     while true; do
-        (( l_outputStream = jr_keep(jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384)), l_outputStream) ))
+        (( l_outputStream = jr_keep(jm_get_3__hOOA__xInputStream_OutputStream_byteA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384)), l_outputStream) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -91,11 +91,11 @@ AbCryptUtil__m_decrypt_2__pOS__xInputStream_String() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_init_1__hS(l_abCrypt, l_key) ))
+        (( jm_init_1__hS__xString(l_abCrypt, l_key) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jretv = jm_decrypt_1__hU(l_abCrypt, jm_toByteArray_0(l_outputStream)) ))
+        (( jretv = jm_decrypt_1__hA__xbyteA(l_abCrypt, jm_toByteArray_0(l_outputStream)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -103,18 +103,18 @@ AbCryptUtil__m_decrypt_2__pOS__xInputStream_String() {
         break
         break
     done
-    (( jsave_N68465 = jexc ))
+    (( jsave_N68476 = jexc ))
     (( jexc = 0 ))
-    (( jm_close_1__hO__xByteArrayOutputStream(AbCryptUtil__uget_streamUtil(this), l_outputStream) ))
+    (( jm_close_1__hO__xCloseable(AbCryptUtil__uget_streamUtil(this), l_outputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_close_1__hO__xInputStream(AbCryptUtil__uget_streamUtil(this), l_inputStream) ))
+    (( jm_close_1__hO__xCloseable(AbCryptUtil__uget_streamUtil(this), l_inputStream) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N68465 ))
+        (( jexc = jsave_N68476 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

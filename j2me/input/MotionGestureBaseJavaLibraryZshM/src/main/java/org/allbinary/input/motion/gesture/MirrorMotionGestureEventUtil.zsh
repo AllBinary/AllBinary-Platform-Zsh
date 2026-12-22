@@ -52,7 +52,7 @@ MirrorMotionGestureEventUtil__init_0() {
         (( 0 )); return
     fi
     (( MirrorMotionGestureEventUtil__initFields(this) ))
-    (( MirrorMotionGestureEventUtil__uset_motionEventCircularPool(this, MotionEventCircularPool__s_createPool_1__hI(Integer__sget_MAX_VALUE())) ))
+    (( MirrorMotionGestureEventUtil__uset_motionEventCircularPool(this, MotionEventCircularPool__s_createPool_1__hI__xint(Integer__sget_MAX_VALUE())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -75,15 +75,15 @@ MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int()
     local -i l_motionGestureEvent=0 l_halfWidth=0 l_event=0 l_previousNewX=0 l_currentNewX=0 l_pointFactory=0 l_mirroredPreviousPoint=0 l_mirroredCurrentPoint=0
     (( l_motionGestureEvent = p_motionGestureEvent ))
     (( l_halfWidth = p_halfWidth ))
-    (( l_event = jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent)) ))
+    (( l_event = jm_getInstance_1__hO__xMotionGestureInput(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_previousNewX = jm_getNewX_2__hII(this, jm_getX_0(jm_getPreviousPoint_0(l_motionGestureEvent)), l_halfWidth) ))
+    (( l_previousNewX = jm_getNewX_2__hII__xint_int(this, jm_getX_0(jm_getPreviousPoint_0(l_motionGestureEvent)), l_halfWidth) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_currentNewX = jm_getNewX_2__hII(this, jm_getX_0(jm_getCurrentPoint_0(l_motionGestureEvent)), l_halfWidth) ))
+    (( l_currentNewX = jm_getNewX_2__hII__xint_int(this, jm_getX_0(jm_getCurrentPoint_0(l_motionGestureEvent)), l_halfWidth) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -91,11 +91,11 @@ MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int()
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_mirroredPreviousPoint = jm_createXY_2__hII(l_pointFactory, l_previousNewX, jm_getY_0(jm_getPreviousPoint_0(l_motionGestureEvent))) ))
+    (( l_mirroredPreviousPoint = jm_createXY_2__hII__xint_int(l_pointFactory, l_previousNewX, jm_getY_0(jm_getPreviousPoint_0(l_motionGestureEvent))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_mirroredCurrentPoint = jm_createXY_2__hII(l_pointFactory, l_currentNewX, jm_getY_0(jm_getCurrentPoint_0(l_motionGestureEvent))) ))
+    (( l_mirroredCurrentPoint = jm_createXY_2__hII__xint_int(l_pointFactory, l_currentNewX, jm_getY_0(jm_getCurrentPoint_0(l_motionGestureEvent))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

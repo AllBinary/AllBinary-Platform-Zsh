@@ -82,7 +82,7 @@ VectorMirrorGenerator__new_0() {
 functions -M VectorMirrorGenerator__new_0 0 0
 VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
     local -i this=${1/#$jMIN/$jMINX} p_points=${2/#$jMIN/$jMINX} p_width=${3/#$jMIN/$jMINX}
-    local -i l_points=0 l_width=0 l_pointFactory=0 l_pointBasicArrayList=0 l_nextPoints=0 l_size2=0 l_size=0 l_pointsBasicArrayList=0 l_frame=0 jfirst_N68710=0 l_index=0 jfirst_N68828=0 jfirst_N69097=0 l_newPoints=0 l_e=0 l_commonStrings=0
+    local -i l_points=0 l_width=0 l_pointFactory=0 l_pointBasicArrayList=0 l_nextPoints=0 l_size2=0 l_size=0 l_pointsBasicArrayList=0 l_frame=0 jfirst_N68742=0 l_index=0 jfirst_N68887=0 jfirst_N69221=0 l_newPoints=0 l_e=0 l_commonStrings=0
     (( l_points = p_points ))
     (( l_width = p_width ))
     while true; do
@@ -102,12 +102,12 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
             break
         fi
         (( l_frame = 0 ))
-        (( jfirst_N68710 = 1 ))
+        (( jfirst_N68742 = 1 ))
         while true; do
-            if (( (!jfirst_N68710) )); then
+            if (( (!jfirst_N68742) )); then
                 (( l_frame = ji((l_frame + 1)) ))
             fi
-            (( jfirst_N68710 = 0 ))
+            (( jfirst_N68742 = 0 ))
             if (( (!jt(jb((l_frame < l_size)))) )); then
                 break
             fi
@@ -124,16 +124,16 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
                 break
             fi
             (( l_index = 0 ))
-            (( jfirst_N68828 = 1 ))
+            (( jfirst_N68887 = 1 ))
             while true; do
-                if (( (!jfirst_N68828) )); then
+                if (( (!jfirst_N68887) )); then
                     (( l_index = ji((l_index + 1)) ))
                 fi
-                (( jfirst_N68828 = 0 ))
+                (( jfirst_N68887 = 0 ))
                 if (( (!jt(jb((l_index < l_size2)))) )); then
                     break
                 fi
-                (( jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hII(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1))) ))
+                (( jm_add_1__hO__xAny(l_pointBasicArrayList, jm_createXY_2__hII__xint_int(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1))) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
@@ -141,7 +141,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList) ))
+            (( jm_add_1__hO__xAny(l_pointsBasicArrayList, l_pointBasicArrayList) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -150,16 +150,16 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N69097 = 1 ))
+        (( jfirst_N69221 = 1 ))
         while true; do
-            if (( (!jfirst_N69097) )); then
+            if (( (!jfirst_N69221) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N69097 = 0 ))
+            (( jfirst_N69221 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_points))))) || (jexc != 0)) )); then
                 break
             fi
-            (( jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width)) ))
+            (( jm_add_1__hO__xAny(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width)) ))
             if (( (jexc != 0) )); then
                 break
             fi
@@ -181,7 +181,7 @@ VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_put_4__hSOSU__xString_0_String_0(VectorMirrorGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
+        (( jm_put_4__hSOSO__xString_Any_String_Any(VectorMirrorGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -206,7 +206,7 @@ VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_mirror_1__hI(l_graphicsPipe, l_width) ))
+    (( jm_mirror_1__hI__xint(l_graphicsPipe, l_width) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

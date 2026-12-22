@@ -52,7 +52,7 @@ CollidableHelperFactory__new_0() {
 functions -M CollidableHelperFactory__new_0 0 0
 CollidableHelperFactory__s_getInstance_0() {
     (( CollidableHelperFactory__clinit() ))
-    if (( (jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_COLLISIONS_WITH_SOURCE(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+    if (( (jt(jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), jgetf_COLLISIONS_WITH_SOURCE(GameFeatureFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( CollisionHelper__new_1(AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return

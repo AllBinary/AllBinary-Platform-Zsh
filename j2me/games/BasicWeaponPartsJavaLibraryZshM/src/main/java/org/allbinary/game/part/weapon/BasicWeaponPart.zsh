@@ -36,13 +36,13 @@ BasicWeaponPart__clinit() {
     fi
     (( BasicWeaponPart__sinit = 1 ))
     (( Object__clinit() ))
-    (( BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = BasicWeaponPart__s_createBasicWeaponPart_1__hU(jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = BasicWeaponPart__s_createBasicWeaponPart_1__hO__xAnimation(jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
     (( 0 )); return
 }
 functions -M BasicWeaponPart__clinit 0 0
 BasicWeaponPart__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( BasicWeaponPart__uset_animationInterface(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+    (( BasicWeaponPart__uset_animationInterface(this, jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -136,7 +136,7 @@ BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short() {
     (( l_allbinaryLayerManager = p_allbinaryLayerManager ))
     (( l_angle = p_angle ))
     (( l_otherAngle = p_otherAngle ))
-    (( jm_processScore_5__hOIIOO__xAllBinaryLayerManager_short_short_0_0(this, l_allbinaryLayerManager, l_angle, l_otherAngle, jm_getWeaponProperties_0(this), BasicWeaponPart__uget_scoreableInterface(this)) ))
+    (( jm_processScore_5__hOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this, l_allbinaryLayerManager, l_angle, l_otherAngle, jm_getWeaponProperties_0(this), BasicWeaponPart__uget_scoreableInterface(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

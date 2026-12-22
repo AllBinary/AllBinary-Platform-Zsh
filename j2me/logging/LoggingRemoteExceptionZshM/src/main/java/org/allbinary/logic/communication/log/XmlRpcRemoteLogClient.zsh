@@ -68,7 +68,7 @@ XmlRpcRemoteLogClient__m_get_1__pO__xAny() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_serverUrl = jm_getLicenseServer_1__hI(XmlRpcRemoteLogClient__u_getClientInfo_0(this), jm_getServer_0(this)) ))
+        (( l_serverUrl = jm_getLicenseServer_1__hI__xint(XmlRpcRemoteLogClient__u_getClientInfo_0(this), jm_getServer_0(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -88,16 +88,16 @@ XmlRpcRemoteLogClient__m_get_1__pO__xAny() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_setBasicAuthentication_2__hSS(l_xmlRpcClient, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
+        (( jm_setBasicAuthentication_2__hSS__xString_String(l_xmlRpcClient, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
         (( l_hashtable = l_anyType ))
-        (( jm_add_1__hO__xABHashtable(l_param, l_hashtable) ))
+        (( jm_add_1__hO__xAny(l_param, l_hashtable) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( l_result = jm_executeWithCrypt_3__hSOO__xString_BasicArrayList_0(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, XmlRpcRemoteLogClient__uget_noCrypt(this)) ))
+        (( l_result = jm_executeWithCrypt_3__hSOO__xString_BasicArrayList_CryptInterface(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, XmlRpcRemoteLogClient__uget_noCrypt(this)) ))
         if (( (jexc != 0) )); then
             break
         fi

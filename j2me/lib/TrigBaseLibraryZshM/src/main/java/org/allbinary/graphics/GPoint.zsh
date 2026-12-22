@@ -121,7 +121,7 @@ GPoint__m_getRawZ_0() {
 functions -M GPoint__m_getRawZ_0 1 1
 GPoint__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( GPoint__s_toStringStatic_3__hIII(jm_getX_0(this), jm_getY_0(this), jm_getZ_0(this)) )); return
+    (( GPoint__s_toStringStatic_3__hIII__xint_int_int(jm_getX_0(this), jm_getY_0(this), jm_getZ_0(this)) )); return
     (( 0 )); return
 }
 functions -M GPoint__m_toString_0 1 1
@@ -140,39 +140,39 @@ GPoint__s_toStringStatic_3__pIII() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, GPoint__sget_POINT_LABEL()) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, GPoint__sget_POINT_LABEL()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_X_LABEL(l_positionStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_x) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_x) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_y) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_y) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings)) ))
+    (( jm_append_1__hS__xString(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendint_1__hI(l_stringBuffer, l_z) ))
+    (( jm_appendint_1__hI__xint(l_stringBuffer, l_z) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

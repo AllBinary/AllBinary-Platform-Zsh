@@ -56,17 +56,17 @@ UpdateTaxValidationView__new_1() {
 functions -M UpdateTaxValidationView__new_1 1 1
 UpdateTaxValidationView__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_count=0 l_size=0 l_index=0 jfirst_N75202=0 l_aStreetAddress=0
+    local -i l_storeFrontInterface=0 l_billingAddressesEntity=0 l_streetAddressList=0 l_count=0 l_size=0 l_index=0 jfirst_N75289=0 l_aStreetAddress=0
     (( UpdateTaxValidationView__uset_streetAddress(this, StreetAddress__new_1(jm_getRequest_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getTransformInfoInterface_0(this))) ))
+    (( l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS__xString(jm_getStoreName_0(jm_getTransformInfoInterface_0(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    if (( (jt(jb((jm_isValid_2__hUO__x0_StoreFrontInterface(jm_getInstance_2__hUO__x0_StoreFrontInterface(TaxFactory__s_getInstance_0(), UpdateTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface), UpdateTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0))) && (jexc == 0)) )); then
-        (( 0 )); return
+    if (( (jt(jb((jm_isValid_2__hOO__xStreetAddress_StoreFrontInterface(jm_getInstance_2__hOO__xAbeClientInformationInterface_StoreFrontInterface(TaxFactory__s_getInstance_0(), UpdateTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface), UpdateTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == Boolean__sget_FALSE()))) && (jexc == 0)) )); then
+        (( Boolean__sget_FALSE() )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -79,7 +79,7 @@ UpdateTaxValidationView__m_isValid_0() {
         (( 0 )); return
     fi
     if (( jt(jb((l_streetAddressList == 0))) )); then
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
     (( l_count = 0 ))
     (( l_size = jm_size_0(l_streetAddressList) ))
@@ -87,16 +87,16 @@ UpdateTaxValidationView__m_isValid_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75202 = 1 ))
+    (( jfirst_N75289 = 1 ))
     while true; do
-        if (( (!jfirst_N75202) )); then
+        if (( (!jfirst_N75289) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75202 = 0 ))
+        (( jfirst_N75289 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
-        (( l_aStreetAddress = jm_get_1__hI(l_streetAddressList, l_index) ))
+        (( l_aStreetAddress = jm_get_1__hI__xint(l_streetAddressList, l_index) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -110,9 +110,9 @@ UpdateTaxValidationView__m_isValid_0() {
         (( 0 )); return
     fi
     if (( jt(jb((l_count != 1))) )); then
-        (( 0 )); return
+        (( Boolean__sget_FALSE() )); return
     fi
-    (( 1 )); return
+    (( Boolean__sget_TRUE() )); return
     (( 0 )); return
 }
 functions -M UpdateTaxValidationView__m_isValid_0 1 1

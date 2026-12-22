@@ -52,7 +52,7 @@ InputAutomationTypeDefaultComboBoxModelFactory__new_0() {
 }
 functions -M InputAutomationTypeDefaultComboBoxModelFactory__new_0 0 0
 InputAutomationTypeDefaultComboBoxModelFactory__s_getInstance_0() {
-    local -i l_defaultComboBoxModel=0 l_set=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N67200=0
+    local -i l_defaultComboBoxModel=0 l_set=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N67224=0
     (( InputAutomationTypeDefaultComboBoxModelFactory__clinit() ))
     (( l_defaultComboBoxModel = DefaultComboBoxModel__new_0() ))
     if (( (jexc != 0) )); then
@@ -71,12 +71,12 @@ InputAutomationTypeDefaultComboBoxModelFactory__s_getInstance_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67200 = 1 ))
+    (( jfirst_N67224 = 1 ))
     while true; do
-        if (( (!jfirst_N67200) )); then
+        if (( (!jfirst_N67224) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67200 = 0 ))
+        (( jfirst_N67224 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

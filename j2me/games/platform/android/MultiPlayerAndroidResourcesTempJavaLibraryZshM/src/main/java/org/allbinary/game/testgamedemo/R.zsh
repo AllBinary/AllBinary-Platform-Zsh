@@ -85,8 +85,7 @@ functions -M attr__new_0 0 0
 typeset -gi drawable__sinit=0
 typeset -gi drawable__sv_testgamedemo_icon=0
 drawable__sget_testgamedemo_icon() {
-    (( drawable__clinit() ))
-    (( drawable__sv_testgamedemo_icon )); return
+    (( 2130837504 )); return
 }
 functions -M drawable__sget_testgamedemo_icon 0 0
 drawable__sset_testgamedemo_icon() {
@@ -98,8 +97,7 @@ drawable__sset_testgamedemo_icon() {
 functions -M drawable__sset_testgamedemo_icon 1 1
 typeset -gi drawable__sv_testgamedemo_wait_256_by_256=0
 drawable__sget_testgamedemo_wait_256_by_256() {
-    (( drawable__clinit() ))
-    (( drawable__sv_testgamedemo_wait_256_by_256 )); return
+    (( 2130837505 )); return
 }
 functions -M drawable__sget_testgamedemo_wait_256_by_256 0 0
 drawable__sset_testgamedemo_wait_256_by_256() {
@@ -150,8 +148,7 @@ functions -M drawable__new_0 0 0
 typeset -gi id__sinit=0
 typeset -gi id__sv_ad_area_bottom=0
 id__sget_ad_area_bottom() {
-    (( id__clinit() ))
-    (( id__sv_ad_area_bottom )); return
+    (( 2131099650 )); return
 }
 functions -M id__sget_ad_area_bottom 0 0
 id__sset_ad_area_bottom() {
@@ -163,8 +160,7 @@ id__sset_ad_area_bottom() {
 functions -M id__sset_ad_area_bottom 1 1
 typeset -gi id__sv_ad_area_left=0
 id__sget_ad_area_left() {
-    (( id__clinit() ))
-    (( id__sv_ad_area_left )); return
+    (( 2131099651 )); return
 }
 functions -M id__sget_ad_area_left 0 0
 id__sset_ad_area_left() {
@@ -176,8 +172,7 @@ id__sset_ad_area_left() {
 functions -M id__sset_ad_area_left 1 1
 typeset -gi id__sv_ad_area_right=0
 id__sget_ad_area_right() {
-    (( id__clinit() ))
-    (( id__sv_ad_area_right )); return
+    (( 2131099652 )); return
 }
 functions -M id__sget_ad_area_right 0 0
 id__sset_ad_area_right() {
@@ -189,8 +184,7 @@ id__sset_ad_area_right() {
 functions -M id__sset_ad_area_right 1 1
 typeset -gi id__sv_ad_area_top=0
 id__sget_ad_area_top() {
-    (( id__clinit() ))
-    (( id__sv_ad_area_top )); return
+    (( 2131099649 )); return
 }
 functions -M id__sget_ad_area_top 0 0
 id__sset_ad_area_top() {
@@ -202,8 +196,7 @@ id__sset_ad_area_top() {
 functions -M id__sset_ad_area_top 1 1
 typeset -gi id__sv_testgamedemo=0
 id__sget_testgamedemo() {
-    (( id__clinit() ))
-    (( id__sv_testgamedemo )); return
+    (( 2131099648 )); return
 }
 functions -M id__sget_testgamedemo 0 0
 id__sset_testgamedemo() {
@@ -215,8 +208,7 @@ id__sset_testgamedemo() {
 functions -M id__sset_testgamedemo 1 1
 typeset -gi id__sv_testgamedemo_gl=0
 id__sget_testgamedemo_gl() {
-    (( id__clinit() ))
-    (( id__sv_testgamedemo_gl )); return
+    (( 2131099653 )); return
 }
 functions -M id__sget_testgamedemo_gl 0 0
 id__sset_testgamedemo_gl() {
@@ -271,8 +263,7 @@ functions -M id__new_0 0 0
 typeset -gi layout__sinit=0
 typeset -gi layout__sv_testgamedemo_ad_overlay_layout=0
 layout__sget_testgamedemo_ad_overlay_layout() {
-    (( layout__clinit() ))
-    (( layout__sv_testgamedemo_ad_overlay_layout )); return
+    (( 2130903040 )); return
 }
 functions -M layout__sget_testgamedemo_ad_overlay_layout 0 0
 layout__sset_testgamedemo_ad_overlay_layout() {
@@ -284,8 +275,7 @@ layout__sset_testgamedemo_ad_overlay_layout() {
 functions -M layout__sset_testgamedemo_ad_overlay_layout 1 1
 typeset -gi layout__sv_testgamedemo_gl_layout=0
 layout__sget_testgamedemo_gl_layout() {
-    (( layout__clinit() ))
-    (( layout__sv_testgamedemo_gl_layout )); return
+    (( 2130903041 )); return
 }
 functions -M layout__sget_testgamedemo_gl_layout 0 0
 layout__sset_testgamedemo_gl_layout() {
@@ -297,8 +287,7 @@ layout__sset_testgamedemo_gl_layout() {
 functions -M layout__sset_testgamedemo_gl_layout 1 1
 typeset -gi layout__sv_testgamedemo_layout=0
 layout__sget_testgamedemo_layout() {
-    (( layout__clinit() ))
-    (( layout__sv_testgamedemo_layout )); return
+    (( 2130903042 )); return
 }
 functions -M layout__sget_testgamedemo_layout 0 0
 layout__sset_testgamedemo_layout() {
@@ -350,8 +339,7 @@ functions -M layout__new_0 0 0
 typeset -gi raw__sinit=0
 typeset -gi raw__sv_error=0
 raw__sget_error() {
-    (( raw__clinit() ))
-    (( raw__sv_error )); return
+    (( 2130968576 )); return
 }
 functions -M raw__sget_error 0 0
 raw__sset_error() {
@@ -363,8 +351,7 @@ raw__sset_error() {
 functions -M raw__sset_error 1 1
 typeset -gi raw__sv_licenseinitdata=0
 raw__sget_licenseinitdata() {
-    (( raw__clinit() ))
-    (( raw__sv_licenseinitdata )); return
+    (( 2130968577 )); return
 }
 functions -M raw__sget_licenseinitdata 0 0
 raw__sset_licenseinitdata() {
@@ -376,8 +363,7 @@ raw__sset_licenseinitdata() {
 functions -M raw__sset_licenseinitdata 1 1
 typeset -gi raw__sv_partner=0
 raw__sget_partner() {
-    (( raw__clinit() ))
-    (( raw__sv_partner )); return
+    (( 2130968578 )); return
 }
 functions -M raw__sget_partner 0 0
 raw__sset_partner() {
@@ -389,8 +375,7 @@ raw__sset_partner() {
 functions -M raw__sset_partner 1 1
 typeset -gi raw__sv_select=0
 raw__sget_select() {
-    (( raw__clinit() ))
-    (( raw__sv_select )); return
+    (( 2130968579 )); return
 }
 functions -M raw__sget_select 0 0
 raw__sset_select() {
@@ -402,8 +387,7 @@ raw__sset_select() {
 functions -M raw__sset_select 1 1
 typeset -gi raw__sv_test=0
 raw__sget_test() {
-    (( raw__clinit() ))
-    (( raw__sv_test )); return
+    (( 2130968580 )); return
 }
 functions -M raw__sget_test 0 0
 raw__sset_test() {
@@ -415,8 +399,7 @@ raw__sset_test() {
 functions -M raw__sset_test 1 1
 typeset -gi raw__sv_testgamedemo_wait_256_by_256=0
 raw__sget_testgamedemo_wait_256_by_256() {
-    (( raw__clinit() ))
-    (( raw__sv_testgamedemo_wait_256_by_256 )); return
+    (( 2130968581 )); return
 }
 functions -M raw__sget_testgamedemo_wait_256_by_256 0 0
 raw__sset_testgamedemo_wait_256_by_256() {
@@ -428,8 +411,7 @@ raw__sset_testgamedemo_wait_256_by_256() {
 functions -M raw__sset_testgamedemo_wait_256_by_256 1 1
 typeset -gi raw__sv_ouya_a=0
 raw__sget_ouya_a() {
-    (( raw__clinit() ))
-    (( raw__sv_ouya_a )); return
+    (( 2130968594 )); return
 }
 functions -M raw__sget_ouya_a 0 0
 raw__sset_ouya_a() {
@@ -441,8 +423,7 @@ raw__sset_ouya_a() {
 functions -M raw__sset_ouya_a 1 1
 typeset -gi raw__sv_ouya_key=0
 raw__sget_ouya_key() {
-    (( raw__clinit() ))
-    (( raw__sv_ouya_key )); return
+    (( 2130968595 )); return
 }
 functions -M raw__sget_ouya_key 0 0
 raw__sset_ouya_key() {
@@ -454,8 +435,7 @@ raw__sset_ouya_key() {
 functions -M raw__sset_ouya_key 1 1
 typeset -gi raw__sv_ouya_o=0
 raw__sget_ouya_o() {
-    (( raw__clinit() ))
-    (( raw__sv_ouya_o )); return
+    (( 2130968596 )); return
 }
 functions -M raw__sget_ouya_o 0 0
 raw__sset_ouya_o() {
@@ -467,8 +447,7 @@ raw__sset_ouya_o() {
 functions -M raw__sset_ouya_o 1 1
 typeset -gi raw__sv_ouya_u=0
 raw__sget_ouya_u() {
-    (( raw__clinit() ))
-    (( raw__sv_ouya_u )); return
+    (( 2130968597 )); return
 }
 functions -M raw__sget_ouya_u 0 0
 raw__sset_ouya_u() {
@@ -480,8 +459,7 @@ raw__sset_ouya_u() {
 functions -M raw__sset_ouya_u 1 1
 typeset -gi raw__sv_ouya_y=0
 raw__sget_ouya_y() {
-    (( raw__clinit() ))
-    (( raw__sv_ouya_y )); return
+    (( 2130968598 )); return
 }
 functions -M raw__sget_ouya_y 0 0
 raw__sset_ouya_y() {
@@ -493,8 +471,7 @@ raw__sset_ouya_y() {
 functions -M raw__sset_ouya_y 1 1
 typeset -gi raw__sv_touch_button_128_by_128=0
 raw__sget_touch_button_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_128_by_128 )); return
+    (( 2130968614 )); return
 }
 functions -M raw__sget_touch_button_128_by_128 0 0
 raw__sset_touch_button_128_by_128() {
@@ -506,8 +483,7 @@ raw__sset_touch_button_128_by_128() {
 functions -M raw__sset_touch_button_128_by_128 1 1
 typeset -gi raw__sv_touch_button_64_by_64=0
 raw__sget_touch_button_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_64_by_64 )); return
+    (( 2130968615 )); return
 }
 functions -M raw__sget_touch_button_64_by_64 0 0
 raw__sset_touch_button_64_by_64() {
@@ -519,8 +495,7 @@ raw__sset_touch_button_64_by_64() {
 functions -M raw__sset_touch_button_64_by_64 1 1
 typeset -gi raw__sv_touch_button_create_128_by_128=0
 raw__sget_touch_button_create_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_create_128_by_128 )); return
+    (( 2130968616 )); return
 }
 functions -M raw__sget_touch_button_create_128_by_128 0 0
 raw__sset_touch_button_create_128_by_128() {
@@ -532,8 +507,7 @@ raw__sset_touch_button_create_128_by_128() {
 functions -M raw__sset_touch_button_create_128_by_128 1 1
 typeset -gi raw__sv_touch_button_create_64_by_64=0
 raw__sget_touch_button_create_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_create_64_by_64 )); return
+    (( 2130968617 )); return
 }
 functions -M raw__sget_touch_button_create_64_by_64 0 0
 raw__sset_touch_button_create_64_by_64() {
@@ -545,8 +519,7 @@ raw__sset_touch_button_create_64_by_64() {
 functions -M raw__sset_touch_button_create_64_by_64 1 1
 typeset -gi raw__sv_touch_button_down_arrow_128_by_128=0
 raw__sget_touch_button_down_arrow_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_down_arrow_128_by_128 )); return
+    (( 2130968618 )); return
 }
 functions -M raw__sget_touch_button_down_arrow_128_by_128 0 0
 raw__sset_touch_button_down_arrow_128_by_128() {
@@ -558,8 +531,7 @@ raw__sset_touch_button_down_arrow_128_by_128() {
 functions -M raw__sset_touch_button_down_arrow_128_by_128 1 1
 typeset -gi raw__sv_touch_button_down_arrow_64_by_64=0
 raw__sget_touch_button_down_arrow_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_down_arrow_64_by_64 )); return
+    (( 2130968619 )); return
 }
 functions -M raw__sget_touch_button_down_arrow_64_by_64 0 0
 raw__sset_touch_button_down_arrow_64_by_64() {
@@ -571,8 +543,7 @@ raw__sset_touch_button_down_arrow_64_by_64() {
 functions -M raw__sset_touch_button_down_arrow_64_by_64 1 1
 typeset -gi raw__sv_touch_button_generic_action_128_by_128=0
 raw__sget_touch_button_generic_action_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_generic_action_128_by_128 )); return
+    (( 2130968620 )); return
 }
 functions -M raw__sget_touch_button_generic_action_128_by_128 0 0
 raw__sset_touch_button_generic_action_128_by_128() {
@@ -584,8 +555,7 @@ raw__sset_touch_button_generic_action_128_by_128() {
 functions -M raw__sset_touch_button_generic_action_128_by_128 1 1
 typeset -gi raw__sv_touch_button_generic_action_64_by_64=0
 raw__sget_touch_button_generic_action_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_generic_action_64_by_64 )); return
+    (( 2130968621 )); return
 }
 functions -M raw__sget_touch_button_generic_action_64_by_64 0 0
 raw__sset_touch_button_generic_action_64_by_64() {
@@ -597,8 +567,7 @@ raw__sset_touch_button_generic_action_64_by_64() {
 functions -M raw__sset_touch_button_generic_action_64_by_64 1 1
 typeset -gi raw__sv_touch_button_join_128_by_128=0
 raw__sget_touch_button_join_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_join_128_by_128 )); return
+    (( 2130968622 )); return
 }
 functions -M raw__sget_touch_button_join_128_by_128 0 0
 raw__sset_touch_button_join_128_by_128() {
@@ -610,8 +579,7 @@ raw__sset_touch_button_join_128_by_128() {
 functions -M raw__sset_touch_button_join_128_by_128 1 1
 typeset -gi raw__sv_touch_button_join_64_by_64=0
 raw__sget_touch_button_join_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_join_64_by_64 )); return
+    (( 2130968623 )); return
 }
 functions -M raw__sget_touch_button_join_64_by_64 0 0
 raw__sset_touch_button_join_64_by_64() {
@@ -623,8 +591,7 @@ raw__sset_touch_button_join_64_by_64() {
 functions -M raw__sset_touch_button_join_64_by_64 1 1
 typeset -gi raw__sv_touch_button_leave_128_by_128=0
 raw__sget_touch_button_leave_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_leave_128_by_128 )); return
+    (( 2130968624 )); return
 }
 functions -M raw__sget_touch_button_leave_128_by_128 0 0
 raw__sset_touch_button_leave_128_by_128() {
@@ -636,8 +603,7 @@ raw__sset_touch_button_leave_128_by_128() {
 functions -M raw__sset_touch_button_leave_128_by_128 1 1
 typeset -gi raw__sv_touch_button_leave_64_by_64=0
 raw__sget_touch_button_leave_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_leave_64_by_64 )); return
+    (( 2130968625 )); return
 }
 functions -M raw__sget_touch_button_leave_64_by_64 0 0
 raw__sset_touch_button_leave_64_by_64() {
@@ -649,8 +615,7 @@ raw__sset_touch_button_leave_64_by_64() {
 functions -M raw__sset_touch_button_leave_64_by_64 1 1
 typeset -gi raw__sv_touch_button_login_128_by_128=0
 raw__sget_touch_button_login_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_login_128_by_128 )); return
+    (( 2130968626 )); return
 }
 functions -M raw__sget_touch_button_login_128_by_128 0 0
 raw__sset_touch_button_login_128_by_128() {
@@ -662,8 +627,7 @@ raw__sset_touch_button_login_128_by_128() {
 functions -M raw__sset_touch_button_login_128_by_128 1 1
 typeset -gi raw__sv_touch_button_login_64_by_64=0
 raw__sget_touch_button_login_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_login_64_by_64 )); return
+    (( 2130968627 )); return
 }
 functions -M raw__sget_touch_button_login_64_by_64 0 0
 raw__sset_touch_button_login_64_by_64() {
@@ -675,8 +639,7 @@ raw__sset_touch_button_login_64_by_64() {
 functions -M raw__sset_touch_button_login_64_by_64 1 1
 typeset -gi raw__sv_touch_button_next_128_by_128=0
 raw__sget_touch_button_next_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_next_128_by_128 )); return
+    (( 2130968628 )); return
 }
 functions -M raw__sget_touch_button_next_128_by_128 0 0
 raw__sset_touch_button_next_128_by_128() {
@@ -688,8 +651,7 @@ raw__sset_touch_button_next_128_by_128() {
 functions -M raw__sset_touch_button_next_128_by_128 1 1
 typeset -gi raw__sv_touch_button_next_64_by_64=0
 raw__sget_touch_button_next_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_next_64_by_64 )); return
+    (( 2130968629 )); return
 }
 functions -M raw__sget_touch_button_next_64_by_64 0 0
 raw__sset_touch_button_next_64_by_64() {
@@ -701,8 +663,7 @@ raw__sset_touch_button_next_64_by_64() {
 functions -M raw__sset_touch_button_next_64_by_64 1 1
 typeset -gi raw__sv_touch_button_refresh_128_by_128=0
 raw__sget_touch_button_refresh_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_refresh_128_by_128 )); return
+    (( 2130968630 )); return
 }
 functions -M raw__sget_touch_button_refresh_128_by_128 0 0
 raw__sset_touch_button_refresh_128_by_128() {
@@ -714,8 +675,7 @@ raw__sset_touch_button_refresh_128_by_128() {
 functions -M raw__sset_touch_button_refresh_128_by_128 1 1
 typeset -gi raw__sv_touch_button_refresh_64_by_64=0
 raw__sget_touch_button_refresh_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_refresh_64_by_64 )); return
+    (( 2130968631 )); return
 }
 functions -M raw__sget_touch_button_refresh_64_by_64 0 0
 raw__sset_touch_button_refresh_64_by_64() {
@@ -727,8 +687,7 @@ raw__sset_touch_button_refresh_64_by_64() {
 functions -M raw__sset_touch_button_refresh_64_by_64 1 1
 typeset -gi raw__sv_touch_button_start_128_by_128=0
 raw__sget_touch_button_start_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_start_128_by_128 )); return
+    (( 2130968632 )); return
 }
 functions -M raw__sget_touch_button_start_128_by_128 0 0
 raw__sset_touch_button_start_128_by_128() {
@@ -740,8 +699,7 @@ raw__sset_touch_button_start_128_by_128() {
 functions -M raw__sset_touch_button_start_128_by_128 1 1
 typeset -gi raw__sv_touch_button_start_64_by_64=0
 raw__sget_touch_button_start_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_start_64_by_64 )); return
+    (( 2130968633 )); return
 }
 functions -M raw__sget_touch_button_start_64_by_64 0 0
 raw__sset_touch_button_start_64_by_64() {
@@ -753,8 +711,7 @@ raw__sset_touch_button_start_64_by_64() {
 functions -M raw__sset_touch_button_start_64_by_64 1 1
 typeset -gi raw__sv_touch_button_add_local_player_128_by_128=0
 raw__sget_touch_button_add_local_player_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_add_local_player_128_by_128 )); return
+    (( 2130968632 )); return
 }
 functions -M raw__sget_touch_button_add_local_player_128_by_128 0 0
 raw__sset_touch_button_add_local_player_128_by_128() {
@@ -766,8 +723,7 @@ raw__sset_touch_button_add_local_player_128_by_128() {
 functions -M raw__sset_touch_button_add_local_player_128_by_128 1 1
 typeset -gi raw__sv_touch_button_add_local_player_64_by_64=0
 raw__sget_touch_button_add_local_player_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_add_local_player_64_by_64 )); return
+    (( 2130968633 )); return
 }
 functions -M raw__sget_touch_button_add_local_player_64_by_64 0 0
 raw__sset_touch_button_add_local_player_64_by_64() {
@@ -779,8 +735,7 @@ raw__sset_touch_button_add_local_player_64_by_64() {
 functions -M raw__sset_touch_button_add_local_player_64_by_64 1 1
 typeset -gi raw__sv_touch_button_strafe_left_arrow_128_by_128=0
 raw__sget_touch_button_strafe_left_arrow_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_strafe_left_arrow_128_by_128 )); return
+    (( 2130968634 )); return
 }
 functions -M raw__sget_touch_button_strafe_left_arrow_128_by_128 0 0
 raw__sset_touch_button_strafe_left_arrow_128_by_128() {
@@ -792,8 +747,7 @@ raw__sset_touch_button_strafe_left_arrow_128_by_128() {
 functions -M raw__sset_touch_button_strafe_left_arrow_128_by_128 1 1
 typeset -gi raw__sv_touch_button_strafe_left_arrow_64_by_64=0
 raw__sget_touch_button_strafe_left_arrow_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_strafe_left_arrow_64_by_64 )); return
+    (( 2130968635 )); return
 }
 functions -M raw__sget_touch_button_strafe_left_arrow_64_by_64 0 0
 raw__sset_touch_button_strafe_left_arrow_64_by_64() {
@@ -805,8 +759,7 @@ raw__sset_touch_button_strafe_left_arrow_64_by_64() {
 functions -M raw__sset_touch_button_strafe_left_arrow_64_by_64 1 1
 typeset -gi raw__sv_touch_button_strafe_right_arrow_128_by_128=0
 raw__sget_touch_button_strafe_right_arrow_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_strafe_right_arrow_128_by_128 )); return
+    (( 2130968636 )); return
 }
 functions -M raw__sget_touch_button_strafe_right_arrow_128_by_128 0 0
 raw__sset_touch_button_strafe_right_arrow_128_by_128() {
@@ -818,8 +771,7 @@ raw__sset_touch_button_strafe_right_arrow_128_by_128() {
 functions -M raw__sset_touch_button_strafe_right_arrow_128_by_128 1 1
 typeset -gi raw__sv_touch_button_strafe_right_arrow_64_by_64=0
 raw__sget_touch_button_strafe_right_arrow_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_strafe_right_arrow_64_by_64 )); return
+    (( 2130968637 )); return
 }
 functions -M raw__sget_touch_button_strafe_right_arrow_64_by_64 0 0
 raw__sset_touch_button_strafe_right_arrow_64_by_64() {
@@ -831,8 +783,7 @@ raw__sset_touch_button_strafe_right_arrow_64_by_64() {
 functions -M raw__sset_touch_button_strafe_right_arrow_64_by_64 1 1
 typeset -gi raw__sv_touch_button_turn_left_arrow_128_by_128=0
 raw__sget_touch_button_turn_left_arrow_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_turn_left_arrow_128_by_128 )); return
+    (( 2130968638 )); return
 }
 functions -M raw__sget_touch_button_turn_left_arrow_128_by_128 0 0
 raw__sset_touch_button_turn_left_arrow_128_by_128() {
@@ -844,8 +795,7 @@ raw__sset_touch_button_turn_left_arrow_128_by_128() {
 functions -M raw__sset_touch_button_turn_left_arrow_128_by_128 1 1
 typeset -gi raw__sv_touch_button_turn_left_arrow_64_by_64=0
 raw__sget_touch_button_turn_left_arrow_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_turn_left_arrow_64_by_64 )); return
+    (( 2130968639 )); return
 }
 functions -M raw__sget_touch_button_turn_left_arrow_64_by_64 0 0
 raw__sset_touch_button_turn_left_arrow_64_by_64() {
@@ -857,8 +807,7 @@ raw__sset_touch_button_turn_left_arrow_64_by_64() {
 functions -M raw__sset_touch_button_turn_left_arrow_64_by_64 1 1
 typeset -gi raw__sv_touch_button_turn_right_arrow_128_by_128=0
 raw__sget_touch_button_turn_right_arrow_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_turn_right_arrow_128_by_128 )); return
+    (( 2130968640 )); return
 }
 functions -M raw__sget_touch_button_turn_right_arrow_128_by_128 0 0
 raw__sset_touch_button_turn_right_arrow_128_by_128() {
@@ -870,8 +819,7 @@ raw__sset_touch_button_turn_right_arrow_128_by_128() {
 functions -M raw__sset_touch_button_turn_right_arrow_128_by_128 1 1
 typeset -gi raw__sv_touch_button_turn_right_arrow_64_by_64=0
 raw__sget_touch_button_turn_right_arrow_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_turn_right_arrow_64_by_64 )); return
+    (( 2130968641 )); return
 }
 functions -M raw__sget_touch_button_turn_right_arrow_64_by_64 0 0
 raw__sset_touch_button_turn_right_arrow_64_by_64() {
@@ -883,8 +831,7 @@ raw__sset_touch_button_turn_right_arrow_64_by_64() {
 functions -M raw__sset_touch_button_turn_right_arrow_64_by_64 1 1
 typeset -gi raw__sv_touch_button_up_arrow_128_by_128=0
 raw__sget_touch_button_up_arrow_128_by_128() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_up_arrow_128_by_128 )); return
+    (( 2130968642 )); return
 }
 functions -M raw__sget_touch_button_up_arrow_128_by_128 0 0
 raw__sset_touch_button_up_arrow_128_by_128() {
@@ -896,8 +843,7 @@ raw__sset_touch_button_up_arrow_128_by_128() {
 functions -M raw__sset_touch_button_up_arrow_128_by_128 1 1
 typeset -gi raw__sv_touch_button_up_arrow_64_by_64=0
 raw__sget_touch_button_up_arrow_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_up_arrow_64_by_64 )); return
+    (( 2130968643 )); return
 }
 functions -M raw__sget_touch_button_up_arrow_64_by_64 0 0
 raw__sset_touch_button_up_arrow_64_by_64() {
@@ -909,8 +855,7 @@ raw__sset_touch_button_up_arrow_64_by_64() {
 functions -M raw__sset_touch_button_up_arrow_64_by_64 1 1
 typeset -gi raw__sv_touch_button_generic_action_arrow_64_by_64=0
 raw__sget_touch_button_generic_action_arrow_64_by_64() {
-    (( raw__clinit() ))
-    (( raw__sv_touch_button_generic_action_arrow_64_by_64 )); return
+    (( 2130968585 )); return
 }
 functions -M raw__sget_touch_button_generic_action_arrow_64_by_64 0 0
 raw__sset_touch_button_generic_action_arrow_64_by_64() {
@@ -1003,8 +948,7 @@ functions -M raw__new_0 0 0
 typeset -gi string__sinit=0
 typeset -gi string__sv_progressbar_in_title_string=0
 string__sget_progressbar_in_title_string() {
-    (( string__clinit() ))
-    (( string__sv_progressbar_in_title_string )); return
+    (( 2131034113 )); return
 }
 functions -M string__sget_progressbar_in_title_string 0 0
 string__sset_progressbar_in_title_string() {
@@ -1016,8 +960,7 @@ string__sset_progressbar_in_title_string() {
 functions -M string__sset_progressbar_in_title_string 1 1
 typeset -gi string__sv_testgamedemo_app_name=0
 string__sget_testgamedemo_app_name() {
-    (( string__clinit() ))
-    (( string__sv_testgamedemo_app_name )); return
+    (( 2131034112 )); return
 }
 functions -M string__sget_testgamedemo_app_name 0 0
 string__sset_testgamedemo_app_name() {

@@ -61,7 +61,7 @@ RaceTrackStartPointUtil__s_get_3__pOOI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_startPathFindingNode = jm_get_1__hI(l_list, l_index) ))
+    (( l_startPathFindingNode = jm_get_1__hI__xint(l_list, l_index) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -73,7 +73,7 @@ RaceTrackStartPointUtil__s_get_3__pOOI() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_point), ji((jm_getY_0(l_point) + jm_getHalfCellHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))) )); return
+    (( jm_createXY_2__hII__xint_int(PointFactory__s_getInstance_0(), jm_getX_0(l_point), ji((jm_getY_0(l_point) + jm_getHalfCellHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))))) )); return
     (( 0 )); return
 }
 functions -M RaceTrackStartPointUtil__s_get_3__pOOI 3 3

@@ -72,7 +72,7 @@ BasicPopupMenuPaintable__init_3() {
     (( BasicPopupMenuPaintable__uset_label(this, BasicPopupMenuPaintable__sget_NAME()) ))
     (( BasicPopupMenuPaintable__uset_rectangle(this, l_rectangle) ))
     if (( (jt(jb((jt(J2MEUtil__s_isJ2ME_0()) || jt(J2MEUtil__s_isHTML_0())))) && (jexc == 0)) )); then
-        (( BasicPopupMenuPaintable__uset_animationInterface(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
+        (( BasicPopupMenuPaintable__uset_animationInterface(this, jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -115,7 +115,7 @@ BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_isOpenGL = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) ))
+    (( l_isOpenGL = jm_isDefault_1__hO__xFeature(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -200,11 +200,11 @@ BasicPopupMenuPaintable__m_init_1__pO__xRectangle() {
         (( 0 )); return
     else
         (( l_rectangleFilledAnimation = BasicPopupMenuPaintable__uget_animationInterface(this) ))
-        (( jm_setWidth_1__hI(l_rectangleFilledAnimation, l_width) ))
+        (( jm_setWidth_1__hI__xint(l_rectangleFilledAnimation, l_width) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_setHeight_1__hI(l_rectangleFilledAnimation, l_height) ))
+        (( jm_setHeight_1__hI__xint(l_rectangleFilledAnimation, l_height) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -244,7 +244,7 @@ BasicPopupMenuPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_setBasicColorP_2__hOO__xGraphics_0(BasicPopupMenuPaintable__uget_basicSetColorUtil(this), l_graphics, BasicPopupMenuPaintable__uget_foregroundBasicColor(this)) ))
+    (( jm_setBasicColorP_2__hOO__xGraphics_BasicColor(BasicPopupMenuPaintable__uget_basicSetColorUtil(this), l_graphics, BasicPopupMenuPaintable__uget_foregroundBasicColor(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -252,7 +252,7 @@ BasicPopupMenuPaintable__m_paint_1__pO__xGraphics() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawRect_4__hIIII(l_graphics, l_x, l_y, l_width, l_height) ))
+    (( jm_drawRect_4__hIIII__xint_int_int_int(l_graphics, l_x, l_y, l_width, l_height) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

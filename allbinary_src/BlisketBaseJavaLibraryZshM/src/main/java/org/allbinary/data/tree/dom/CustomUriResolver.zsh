@@ -68,7 +68,7 @@ CustomUriResolver__new_2() {
 functions -M CustomUriResolver__new_2 2 2
 CustomUriResolver__m_resolve_2__pSS() {
     local -i this=${1/#$jMIN/$jMINX} p_href=${2/#$jMIN/$jMINX} p_base=${3/#$jMIN/$jMINX}
-    local -i l_href=0 l_base=0 l_stringBuffer=0 l_fileAbPath=0 jret_N70602=0 l_e=0
+    local -i l_href=0 l_base=0 l_stringBuffer=0 l_fileAbPath=0 jret_N70792=0 l_e=0
     (( l_href = p_href ))
     (( l_base = p_base ))
     while true; do
@@ -76,15 +76,15 @@ CustomUriResolver__m_resolve_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, CustomUriResolver__uget_path(this)) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, CustomUriResolver__uget_path(this)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0())) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_append_1__hS(l_stringBuffer, l_href) ))
+        (( jm_append_1__hS__xString(l_stringBuffer, l_href) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -92,63 +92,63 @@ CustomUriResolver__m_resolve_2__pSS() {
         if (( (jexc != 0) )); then
             break
         fi
-        if (( (jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
-            (( jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
+        if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
+            (( jm_delete_2__hII__xint_int(l_stringBuffer, 0, jm_length_0(l_stringBuffer)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_ATTEMPT(CustomUriResolver__uget_uriResolverStrings(this))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_ATTEMPT(CustomUriResolver__uget_uriResolverStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_href) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_href) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_BASE(CustomUriResolver__uget_uriResolverStrings(this))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_BASE(CustomUriResolver__uget_uriResolverStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, l_base) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, l_base) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_NEW_PATH(CustomUriResolver__uget_uriResolverStrings(this))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NEW_PATH(CustomUriResolver__uget_uriResolverStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fileAbPath)) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_toString_0(l_fileAbPath)) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_NOTE(CustomUriResolver__uget_uriResolverStrings(this))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_NOTE(CustomUriResolver__uget_uriResolverStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_URL_GLOBAL(CustomUriResolver__uget_uriResolverStrings(this))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_URL_GLOBAL(CustomUriResolver__uget_uriResolverStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jgetf_REQUIRED_EXTENSION(CustomUriResolver__uget_uriResolverStrings(this))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jgetf_REQUIRED_EXTENSION(CustomUriResolver__uget_uriResolverStrings(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jm_append_1__hS(l_stringBuffer, jm_getExtension_0(CustomUriResolver__uget_basicURIResolver(this))) ))
+            (( jm_append_1__hS__xString(l_stringBuffer, jm_getExtension_0(CustomUriResolver__uget_basicURIResolver(this))) ))
             if (( (jexc != 0) )); then
                 break
             fi
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70602 = StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath)) ))
+        (( jret_N70792 = StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath)) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N70602 )); return
+        (( jret_N70792 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_TransformerException))) )); then
