@@ -103,7 +103,7 @@ AdvertisementCampaignInternalEntity__m_delete_1__pS() {
 functions -M AdvertisementCampaignInternalEntity__m_delete_1__pS 2 2
 AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_storeName=${2/#$jMIN/$jMINX}
-    local -i l_storeName=0 l_keysAndValues=0 l_hashMapVector=0 l_vector=0 l_size=0 l_index=0 jfirst_N74405=0 l_hashMap=0
+    local -i l_storeName=0 l_keysAndValues=0 l_hashMapVector=0 l_vector=0 l_size=0 l_index=0 jfirst_N74427=0 l_hashMap=0
     (( l_storeName = p_storeName ))
     (( l_keysAndValues = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
@@ -126,12 +126,12 @@ AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74405 = 1 ))
+    (( jfirst_N74427 = 1 ))
     while true; do
-        if (( (!jfirst_N74405) )); then
+        if (( (!jfirst_N74427) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74405 = 0 ))
+        (( jfirst_N74427 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

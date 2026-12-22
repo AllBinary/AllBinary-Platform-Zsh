@@ -65,7 +65,7 @@ BasicPaintablesCanvas__new_4() {
 functions -M BasicPaintablesCanvas__new_4 4 4
 BasicPaintablesCanvas__m_paint_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_index=0 jfirst_N79160=0
+    local -i l_graphics=0 l_index=0 jfirst_N79182=0
     (( l_graphics = p_graphics ))
     (( jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics) ))
     if (( (jexc != 0) )); then
@@ -76,12 +76,12 @@ BasicPaintablesCanvas__m_paint_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1)) ))
-    (( jfirst_N79160 = 1 ))
+    (( jfirst_N79182 = 1 ))
     while true; do
-        if (( (!jfirst_N79160) )); then
+        if (( (!jfirst_N79182) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N79160 = 0 ))
+        (( jfirst_N79182 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi

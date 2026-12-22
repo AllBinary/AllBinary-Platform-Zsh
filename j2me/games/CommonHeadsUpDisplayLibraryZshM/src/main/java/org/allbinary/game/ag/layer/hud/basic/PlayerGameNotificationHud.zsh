@@ -275,6 +275,7 @@ PlayerGameNotificationHud__m_setAndRemove_0() {
         (( 0 )); return
     fi
     (( PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_setAndRemoveProcessor(this)) ))
+    (( PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this)) ))
     (( 0 )); return
 }
 functions -M PlayerGameNotificationHud__m_setAndRemove_0 1 1
@@ -327,6 +328,7 @@ PlayerGameNotificationHud__m_setNextUnremoveable_0() {
         (( 0 )); return
     fi
     (( PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(this)) ))
+    (( PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this)) ))
     (( 0 )); return
 }
 functions -M PlayerGameNotificationHud__m_setNextUnremoveable_0 1 1

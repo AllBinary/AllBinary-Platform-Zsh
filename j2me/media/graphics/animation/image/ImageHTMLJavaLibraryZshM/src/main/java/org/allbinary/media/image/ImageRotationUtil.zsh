@@ -114,7 +114,7 @@ ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_drawImage_3__hOUU__xImage_0_0(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_width_0(l_originalPlayNImage))), 2), jidiv(ji((0 - jm_height_0(l_originalPlayNImage))), 2)) ))
+        (( jm_drawImage_3__hOUU__xCoreImage_0_0(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_width_0(l_originalPlayNImage))), 2), jidiv(ji((0 - jm_height_0(l_originalPlayNImage))), 2)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

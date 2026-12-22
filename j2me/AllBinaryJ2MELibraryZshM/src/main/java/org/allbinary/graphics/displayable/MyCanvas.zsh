@@ -187,18 +187,18 @@ MyCanvas__m_removeCommand_1__pO__xCommand() {
 functions -M MyCanvas__m_removeCommand_1__pO__xCommand 2 2
 MyCanvas__m_removeAllCommands_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N80889=0
+    local -i l_size=0 l_index=0 jfirst_N80911=0
     (( l_size = jm_size_0(MyCanvas__uget_commandStack(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80889 = 1 ))
+    (( jfirst_N80911 = 1 ))
     while true; do
-        if (( (!jfirst_N80889) )); then
+        if (( (!jfirst_N80911) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80889 = 0 ))
+        (( jfirst_N80911 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

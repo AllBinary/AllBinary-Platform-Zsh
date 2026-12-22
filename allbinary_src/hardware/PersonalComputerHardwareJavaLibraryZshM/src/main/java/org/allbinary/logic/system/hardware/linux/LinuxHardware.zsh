@@ -181,7 +181,7 @@ LinuxHardware__m_init_1__pS() {
 functions -M LinuxHardware__m_init_1__pS 2 2
 LinuxHardware__m_init_2__pOS__xLineNumberReader_String() {
     local -i this=${1/#$jMIN/$jMINX} p_lineNumberReader=${2/#$jMIN/$jMINX} p_filePath=${3/#$jMIN/$jMINX}
-    local -i l_lineNumberReader=0 l_filePath=0 l_pciFile=0 l_fileVector=0 l_file=0 l_nextLine=0 l_componentData=0 l_componentType=0 l_componentInterface=0 jsave_N91495=0
+    local -i l_lineNumberReader=0 l_filePath=0 l_pciFile=0 l_fileVector=0 l_file=0 l_nextLine=0 l_componentData=0 l_componentType=0 l_componentInterface=0 jsave_N91517=0
     (( l_lineNumberReader = p_lineNumberReader ))
     (( l_filePath = p_filePath ))
     while true; do
@@ -373,7 +373,7 @@ LinuxHardware__m_init_2__pOS__xLineNumberReader_String() {
         fi
         break
     done
-    (( jsave_N91495 = jexc ))
+    (( jsave_N91517 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_lineNumberReader != 0))) )); then
         (( jm_close_0(l_lineNumberReader) ))
@@ -382,7 +382,7 @@ LinuxHardware__m_init_2__pOS__xLineNumberReader_String() {
         fi
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N91495 ))
+        (( jexc = jsave_N91517 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -488,7 +488,7 @@ LinuxHardware__m_getComponent_1__pI() {
 functions -M LinuxHardware__m_getComponent_1__pI 2 2
 LinuxHardware__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hardwareBuffer=0 l_size=0 l_index=0 jfirst_N95392=0 l_componentInterface=0
+    local -i l_hardwareBuffer=0 l_size=0 l_index=0 jfirst_N95414=0 l_componentInterface=0
     (( l_hardwareBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -498,12 +498,12 @@ LinuxHardware__m_toString_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N95392 = 1 ))
+    (( jfirst_N95414 = 1 ))
     while true; do
-        if (( (!jfirst_N95392) )); then
+        if (( (!jfirst_N95414) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N95392 = 0 ))
+        (( jfirst_N95414 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

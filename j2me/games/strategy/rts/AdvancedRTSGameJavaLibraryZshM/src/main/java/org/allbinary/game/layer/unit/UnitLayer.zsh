@@ -362,7 +362,7 @@ UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface() {
 functions -M UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface 2 2
 UnitLayer__m_updateSensorGeographicMapCellPositionList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_currentGeographicMapCellPosition=0 l_sensorRange=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_tiledLayer=0 l_totalCells=0 l_geographicMapCellPositionFactory=0 l_column=0 l_row=0 l_lastColumn=0 l_lastRow=0 l_firstColumn=0 l_firstRow=0 l_index=0 jfirst_N106988=0 l_index2=0 jfirst_N106996=0 l_geographicMapCellPosition=0
+    local -i l_currentGeographicMapCellPosition=0 l_sensorRange=0 l_geographicMapCompositeInterface=0 l_geographicMapInterface=0 l_tiledLayer=0 l_totalCells=0 l_geographicMapCellPositionFactory=0 l_column=0 l_row=0 l_lastColumn=0 l_lastRow=0 l_firstColumn=0 l_firstRow=0 l_index=0 jfirst_N107010=0 l_index2=0 jfirst_N107018=0 l_geographicMapCellPosition=0
     if (( (jt(jm_shouldProcess_0(VisibleCellPositionsSingleton__s_getInstance_0())) && (jexc == 0)) )); then
         (( l_currentGeographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(this) ))
         if (( (jexc != 0) )); then
@@ -429,22 +429,22 @@ UnitLayer__m_updateSensorGeographicMapCellPositionList_0() {
             (( l_firstRow = 0 ))
         fi
         (( l_index = ji((l_lastColumn - 1)) ))
-        (( jfirst_N106988 = 1 ))
+        (( jfirst_N107010 = 1 ))
         while true; do
-            if (( (!jfirst_N106988) )); then
+            if (( (!jfirst_N107010) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N106988 = 0 ))
+            (( jfirst_N107010 = 0 ))
             if (( (!jt(jb((l_index >= l_firstColumn)))) )); then
                 break
             fi
             (( l_index2 = ji((l_lastRow - 1)) ))
-            (( jfirst_N106996 = 1 ))
+            (( jfirst_N107018 = 1 ))
             while true; do
-                if (( (!jfirst_N106996) )); then
+                if (( (!jfirst_N107018) )); then
                     (( l_index2 = ji((l_index2 - 1)) ))
                 fi
-                (( jfirst_N106996 = 0 ))
+                (( jfirst_N107018 = 0 ))
                 if (( (!jt(jb((l_index2 >= l_firstRow)))) )); then
                     break
                 fi
@@ -539,7 +539,7 @@ UnitLayer__m_setSelected_1__pZ() {
 functions -M UnitLayer__m_setSelected_1__pZ 2 2
 UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_pathsList=${2/#$jMIN/$jMINX}
-    local -i l_pathsList=0 l_closestIndex=0 l_shortestDistance=0 l_currentDistance=0 l_index=0 jfirst_N108198=0 l_geographicMapCellPositionBasicArrayList=0 l_geographicMapCellPosition=0
+    local -i l_pathsList=0 l_closestIndex=0 l_shortestDistance=0 l_currentDistance=0 l_index=0 jfirst_N108220=0 l_geographicMapCellPositionBasicArrayList=0 l_geographicMapCellPosition=0
     (( l_pathsList = p_pathsList ))
     (( jm_setClosestGeographicMapCellHistory_2__hOO__xPathFindingLayerInterface_BasicArrayList(UnitLayer__uget_rtsLogHelper(this), this, l_pathsList) ))
     if (( (jexc != 0) )); then
@@ -549,12 +549,12 @@ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList() {
     (( l_shortestDistance = Integer__sget_MAX_VALUE() ))
     (( l_currentDistance = Integer__sget_MAX_VALUE() ))
     (( l_index = ji((jm_size_0(l_pathsList) - 1)) ))
-    (( jfirst_N108198 = 1 ))
+    (( jfirst_N108220 = 1 ))
     while true; do
-        if (( (!jfirst_N108198) )); then
+        if (( (!jfirst_N108220) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N108198 = 0 ))
+        (( jfirst_N108220 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -936,7 +936,7 @@ UnitLayer__m_initInputProcessors_0() {
 functions -M UnitLayer__m_initInputProcessors_0 1 1
 UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager() {
     local -i this=${1/#$jMIN/$jMINX} p_layerManager=${2/#$jMIN/$jMINX}
-    local -i l_layerManager=0 l_list=0 l_size=0 l_index=0 jfirst_N113445=0 l_anyType=0 l_key=0
+    local -i l_layerManager=0 l_list=0 l_size=0 l_index=0 jfirst_N113467=0 l_anyType=0 l_key=0
     (( l_layerManager = p_layerManager ))
     (( l_list = jm_getGameKeyEventList_0(this) ))
     if (( (jexc != 0) )); then
@@ -947,12 +947,12 @@ UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N113445 = 1 ))
+    (( jfirst_N113467 = 1 ))
     while true; do
-        if (( (!jfirst_N113445) )); then
+        if (( (!jfirst_N113467) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N113445 = 0 ))
+        (( jfirst_N113467 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -1332,7 +1332,7 @@ UnitLayer__m_handleDeltalY_2__pII() {
 functions -M UnitLayer__m_handleDeltalY_2__pII 3 3
 UnitLayer__m_trackToDXYTargetAngle_3__pIII() {
     local -i this=${1/#$jMIN/$jMINX} p_dx=${2/#$jMIN/$jMINX} p_dy=${3/#$jMIN/$jMINX} p_targetAngle=${4/#$jMIN/$jMINX}
-    local -i l_dx=0 l_dy=0 l_targetAngle=0 l_list=0 l_index=0 jfirst_N119392=0 l_steeringVisitor=0 l_anyType=0
+    local -i l_dx=0 l_dy=0 l_targetAngle=0 l_list=0 l_index=0 jfirst_N119414=0 l_steeringVisitor=0 l_anyType=0
     (( l_dx = p_dx ))
     (( l_dy = p_dy ))
     (( l_targetAngle = p_targetAngle ))
@@ -1342,12 +1342,12 @@ UnitLayer__m_trackToDXYTargetAngle_3__pIII() {
     fi
     if (( (jt(jb((jm_size_0(l_list) > 0))) && (jexc == 0)) )); then
         (( l_index = ji((jm_size_0(l_list) - 1)) ))
-        (( jfirst_N119392 = 1 ))
+        (( jfirst_N119414 = 1 ))
         while true; do
-            if (( (!jfirst_N119392) )); then
+            if (( (!jfirst_N119414) )); then
                 (( l_index = ji((l_index - 1)) ))
             fi
-            (( jfirst_N119392 = 0 ))
+            (( jfirst_N119414 = 0 ))
             if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
                 break
             fi

@@ -180,7 +180,7 @@ ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_CanvasSurface() {
             (( 0 )); return
         fi
     fi
-    (( jm_drawImage_3__hOII__xImage_int_int(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_getWidth_0(l_originalImage))), 2), jidiv(ji((0 - jm_getHeight_0(l_originalImage))), 2)) ))
+    (( jm_drawImage_3__hOII__xCoreImage_int_int(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_getWidth_0(l_originalImage))), 2), jidiv(ji((0 - jm_getHeight_0(l_originalImage))), 2)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

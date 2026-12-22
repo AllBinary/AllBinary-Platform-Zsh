@@ -94,9 +94,11 @@ ExceptionUtil__m_getStackTrace_1__pO__xThrowable() {
     local -i this=${1/#$jMIN/$jMINX} p_e=${2/#$jMIN/$jMINX}
     local -i l_e=0
     (( l_e = p_e ))
-    (( jm_printStackTrace_0(l_e) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
+    if (( jt(jb((l_e != 0))) )); then
+        (( jm_printStackTrace_0(l_e) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
     fi
     (( ExceptionUtil__uget_NONE(this) )); return
     (( 0 )); return

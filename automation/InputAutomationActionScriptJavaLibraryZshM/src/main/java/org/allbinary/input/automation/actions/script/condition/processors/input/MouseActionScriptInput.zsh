@@ -51,7 +51,7 @@ MouseActionScriptInput__initFields() {
 functions -M MouseActionScriptInput__initFields 1 1
 MouseActionScriptInput__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N72286=0 l_childNode=0 l_buttons=0 l_mouseXNode=0 l_mouseXString=0 l_mouseXInteger=0 l_mouseYNode=0 l_mouseYString=0 l_mouseYInteger=0 l_newPoint=0
+    local -i l_node=0 l_actionNode=0 l_nodeList=0 l_index=0 jfirst_N72308=0 l_childNode=0 l_buttons=0 l_mouseXNode=0 l_mouseXString=0 l_mouseXInteger=0 l_mouseYNode=0 l_mouseYString=0 l_mouseYInteger=0 l_newPoint=0
     (( l_node = p_node ))
     (( BasicProfileActionScriptInput__init_2(this, MouseActionScriptInput__uget_NAME(this), l_node) ))
     if (( (jexc != 0) )); then
@@ -76,12 +76,12 @@ MouseActionScriptInput__init_1() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N72286 = 1 ))
+        (( jfirst_N72308 = 1 ))
         while true; do
-            if (( (!jfirst_N72286) )); then
+            if (( (!jfirst_N72308) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N72286 = 0 ))
+            (( jfirst_N72308 = 0 ))
             if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
                 break
             fi

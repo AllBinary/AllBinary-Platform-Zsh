@@ -126,7 +126,7 @@ SqlConnectionPool__new_0() {
 functions -M SqlConnectionPool__new_0 0 0
 SqlConnectionPool__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_url=${2/#$jMIN/$jMINX}
-    local -i l_url=0 l_connectionVector=0 l_stringBuffer=0 l_size=0 l_i=0 jfirst_N74222=0 l_sqlConnection=0
+    local -i l_url=0 l_connectionVector=0 l_stringBuffer=0 l_size=0 l_i=0 jfirst_N74244=0 l_sqlConnection=0
     (( l_url = p_url ))
     if (( jt(jb((SqlConnectionPool__uget_connectionHashMap(this) == 0))) )); then
         (( SqlConnectionPool__uset_connectionHashMap(this, jm_createHashMap_0(SqlConnectionPool__uget_stdUtil(this))) ))
@@ -203,12 +203,12 @@ SqlConnectionPool__m_get_1__pS() {
                 (( 0 )); return
             fi
             (( l_i = 0 ))
-            (( jfirst_N74222 = 1 ))
+            (( jfirst_N74244 = 1 ))
             while true; do
-                if (( (!jfirst_N74222) )); then
+                if (( (!jfirst_N74244) )); then
                     (( l_i = ji((l_i + 1)) ))
                 fi
-                (( jfirst_N74222 = 0 ))
+                (( jfirst_N74244 = 0 ))
                 if (( (!jt(jb((l_i < l_size)))) )); then
                     break
                 fi

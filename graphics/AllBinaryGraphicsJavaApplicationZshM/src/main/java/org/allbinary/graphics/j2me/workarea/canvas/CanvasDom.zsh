@@ -511,7 +511,7 @@ CanvasDom__m_getPointNode_2__pOS__xGPoint_String() {
 functions -M CanvasDom__m_getPointNode_2__pOS__xGPoint_String 3 3
 CanvasDom__m_toDom_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_document=0 l_frameNode=0 l_angleNode=0 l_angleTextNode=0 l_sizeNode=0 l_zoomNode=0 l_zoomTextNode=0 l_gridNode=0 l_gridSizeNode=0 l_enableNode=0 l_enableTextNode=0 l_possibleNode=0 l_possibleTextNode=0 l_realSizeNode=0 l_vectorCenterGenerator=0 l_widthNode=0 l_widthTextNode=0 l_heightNode=0 l_heightTextNode=0 l_graphicItemNode=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N80818=0 l_item=0
+    local -i l_document=0 l_frameNode=0 l_angleNode=0 l_angleTextNode=0 l_sizeNode=0 l_zoomNode=0 l_zoomTextNode=0 l_gridNode=0 l_gridSizeNode=0 l_enableNode=0 l_enableTextNode=0 l_possibleNode=0 l_possibleTextNode=0 l_realSizeNode=0 l_vectorCenterGenerator=0 l_widthNode=0 l_widthTextNode=0 l_heightNode=0 l_heightTextNode=0 l_graphicItemNode=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N80840=0 l_item=0
     (( l_document = WorkAreaJPanel__s_getDocument_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -669,12 +669,12 @@ CanvasDom__m_toDom_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80818 = 1 ))
+    (( jfirst_N80840 = 1 ))
     while true; do
-        if (( (!jfirst_N80818) )); then
+        if (( (!jfirst_N80840) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80818 = 0 ))
+        (( jfirst_N80840 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

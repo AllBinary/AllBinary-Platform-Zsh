@@ -75,7 +75,7 @@ UserRoleB__new_2() {
 functions -M UserRoleB__new_2 2 2
 UserRoleB__s_getRole_1__pS() {
     local -i p_role=${1/#$jMIN/$jMINX}
-    local -i l_role=0 l_roleVector=0 l_size=0 l_index=0 jfirst_N68771=0 l_userRole=0
+    local -i l_role=0 l_roleVector=0 l_size=0 l_index=0 jfirst_N68793=0 l_userRole=0
     (( UserRoleB__clinit() ))
     (( l_role = p_role ))
     (( UserRoleFactory__s_getInstance_0() ))
@@ -92,12 +92,12 @@ UserRoleB__s_getRole_1__pS() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N68771 = 1 ))
+        (( jfirst_N68793 = 1 ))
         while true; do
-            if (( (!jfirst_N68771) )); then
+            if (( (!jfirst_N68793) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N68771 = 0 ))
+            (( jfirst_N68793 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi

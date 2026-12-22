@@ -743,7 +743,7 @@ AllBinaryGameCanvas__m_updateMenu_0() {
 functions -M AllBinaryGameCanvas__m_updateMenu_0 1 1
 AllBinaryGameCanvas__m_updateMenu2_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_scrollSelectionForm=0 l_gameLimitedCommandTextItemArrayFactory=0 l_commandTextItemArrayFactory=0 l_items=0 l_size=0 l_index=0 jfirst_N113163=0 l_formType=0 l_rectangle=0
+    local -i l_scrollSelectionForm=0 l_gameLimitedCommandTextItemArrayFactory=0 l_commandTextItemArrayFactory=0 l_items=0 l_size=0 l_index=0 jfirst_N113191=0 l_formType=0 l_rectangle=0
     (( l_scrollSelectionForm = jm_getMenuForm_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -769,12 +769,12 @@ AllBinaryGameCanvas__m_updateMenu2_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N113163 = 1 ))
+    (( jfirst_N113191 = 1 ))
     while true; do
-        if (( (!jfirst_N113163) )); then
+        if (( (!jfirst_N113191) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N113163 = 0 ))
+        (( jfirst_N113191 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -1716,18 +1716,18 @@ AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0() {
 functions -M AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0 1 1
 AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N123623=0 l_playerGameInput=0
+    local -i l_index=0 jfirst_N123651=0 l_playerGameInput=0
     (( jm_putF_3__hSOS__xString_Any_String(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit(jls_45ec409956035912)), this, jr_str(jr_lit(jls_b7633a2b25d1df9b))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)) ))
-    (( jfirst_N123623 = 1 ))
+    (( jfirst_N123651 = 1 ))
     while true; do
-        if (( (!jfirst_N123623) )); then
+        if (( (!jfirst_N123651) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N123623 = 0 ))
+        (( jfirst_N123651 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -2004,19 +2004,19 @@ AllBinaryGameCanvas__m_buildGame_1__pI() {
 functions -M AllBinaryGameCanvas__m_buildGame_1__pI 2 2
 AllBinaryGameCanvas__m_buildGame2_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_playerGameInput=0 l_index=0 jfirst_N126709=0
+    local -i l_playerGameInput=0 l_index=0 jfirst_N126737=0
     (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jm_toString_0(jm_appendint_1__hI__xint(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_playerGameInput = 0 ))
     (( l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)) ))
-    (( jfirst_N126709 = 1 ))
+    (( jfirst_N126737 = 1 ))
     while true; do
-        if (( (!jfirst_N126709) )); then
+        if (( (!jfirst_N126737) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N126709 = 0 ))
+        (( jfirst_N126737 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -2953,15 +2953,15 @@ AllBinaryGameCanvas__m_getRealHighScoresPaintable_0() {
 functions -M AllBinaryGameCanvas__m_getRealHighScoresPaintable_0 1 1
 AllBinaryGameCanvas__m_clearPlayerGameInputList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_playerGameInput=0 l_index=0 jfirst_N137570=0
+    local -i l_playerGameInput=0 l_index=0 jfirst_N137598=0
     (( l_playerGameInput = 0 ))
     (( l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)) ))
-    (( jfirst_N137570 = 1 ))
+    (( jfirst_N137598 = 1 ))
     while true; do
-        if (( (!jfirst_N137570) )); then
+        if (( (!jfirst_N137598) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N137570 = 0 ))
+        (( jfirst_N137598 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi

@@ -53,7 +53,7 @@ CssPropertiesValidationFactory__new_0() {
 functions -M CssPropertiesValidationFactory__new_0 0 0
 CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList() {
     local -i p_nodeList=${1/#$jMIN/$jMINX}
-    local -i l_nodeList=0 l_propertiesVector=0 l_index=0 jfirst_N69427=0 l_node=0 l_cssPropertyValidationInterface=0
+    local -i l_nodeList=0 l_propertiesVector=0 l_index=0 jfirst_N69449=0 l_node=0 l_cssPropertyValidationInterface=0
     (( CssPropertiesValidationFactory__clinit() ))
     (( l_nodeList = p_nodeList ))
     (( l_propertiesVector = BasicArrayListD__new_0() ))
@@ -61,12 +61,12 @@ CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69427 = 1 ))
+    (( jfirst_N69449 = 1 ))
     while true; do
-        if (( (!jfirst_N69427) )); then
+        if (( (!jfirst_N69449) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69427 = 0 ))
+        (( jfirst_N69449 = 0 ))
         if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi

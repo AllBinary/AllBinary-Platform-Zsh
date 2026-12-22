@@ -73,19 +73,19 @@ ImageCacheBase__initFields() {
 functions -M ImageCacheBase__initFields 1 1
 ImageCacheBase__init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N74973=0 jfirst_N75150=0
+    local -i l_index=0 jfirst_N74995=0 jfirst_N75172=0
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( ImageCacheBase__initFields(this) ))
     (( l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1)) ))
-    (( jfirst_N74973 = 1 ))
+    (( jfirst_N74995 = 1 ))
     while true; do
-        if (( (!jfirst_N74973) )); then
+        if (( (!jfirst_N74995) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N74973 = 0 ))
+        (( jfirst_N74995 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -98,12 +98,12 @@ ImageCacheBase__init_0() {
         (( 0 )); return
     fi
     (( l_index = ji((jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1)) ))
-    (( jfirst_N75150 = 1 ))
+    (( jfirst_N75172 = 1 ))
     while true; do
-        if (( (!jfirst_N75150) )); then
+        if (( (!jfirst_N75172) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N75150 = 0 ))
+        (( jfirst_N75172 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -146,14 +146,14 @@ ImageCacheBase__m_getImage_1__pO__xAny() {
 functions -M ImageCacheBase__m_getImage_1__pO__xAny 2 2
 ImageCacheBase__m_releaseAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_index=0 jfirst_N75564=0
+    local -i l_index=0 jfirst_N75586=0
     (( l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1)) ))
-    (( jfirst_N75564 = 1 ))
+    (( jfirst_N75586 = 1 ))
     while true; do
-        if (( (!jfirst_N75564) )); then
+        if (( (!jfirst_N75586) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N75564 = 0 ))
+        (( jfirst_N75586 = 0 ))
         if (( ((!jt(jb((l_index >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -178,7 +178,7 @@ ImageCacheBase__m_releaseAll_0() {
 functions -M ImageCacheBase__m_releaseAll_0 1 1
 ImageCacheBase__m_getIndexWH_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX} p_height=${3/#$jMIN/$jMINX}
-    local -i l_width=0 l_height=0 l_foundIndex=0 l_size=0 l_index=0 jfirst_N76036=0
+    local -i l_width=0 l_height=0 l_foundIndex=0 l_size=0 l_index=0 jfirst_N76058=0
     (( l_width = p_width ))
     (( l_height = p_height ))
     (( l_foundIndex = ((-1)) ))
@@ -187,12 +187,12 @@ ImageCacheBase__m_getIndexWH_2__pII() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N76036 = 1 ))
+    (( jfirst_N76058 = 1 ))
     while true; do
-        if (( (!jfirst_N76036) )); then
+        if (( (!jfirst_N76058) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N76036 = 0 ))
+        (( jfirst_N76058 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -276,18 +276,18 @@ ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream() {
 functions -M ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream 3 3
 ImageCacheBase__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_index=0 jfirst_N77309=0 l_width=0 l_height=0 l_total=0 l_totalAvailable=0
+    local -i l_stringBuffer=0 l_index=0 jfirst_N77331=0 l_width=0 l_height=0 l_total=0 l_totalAvailable=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = ji((ImageCacheBase__uget_nextIndex(this) - 1)) ))
-    (( jfirst_N77309 = 1 ))
+    (( jfirst_N77331 = 1 ))
     while true; do
-        if (( (!jfirst_N77309) )); then
+        if (( (!jfirst_N77331) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N77309 = 0 ))
+        (( jfirst_N77331 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi

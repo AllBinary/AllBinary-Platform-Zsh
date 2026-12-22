@@ -94,7 +94,7 @@ RaceTrackAdjacentDropCellPositionGenerator__new_0() {
 functions -M RaceTrackAdjacentDropCellPositionGenerator__new_0 0 0
 RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPosition_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_column=${2/#$jMIN/$jMINX} p_row=${3/#$jMIN/$jMINX}
-    local -i l_column=0 l_row=0 l_nonRoadGeographicMapCellPosition=0 l_geographicMapCellPositionFactory=0 l_baseRaceTrackGeographicMap=0 l_raceTrackGeographicMapCellTypeFactory=0 l_geographicMapCellPosition=0 l_raceTrackGeographicMapCellType=0 l_index=0 jfirst_N75671=0
+    local -i l_column=0 l_row=0 l_nonRoadGeographicMapCellPosition=0 l_geographicMapCellPositionFactory=0 l_baseRaceTrackGeographicMap=0 l_raceTrackGeographicMapCellTypeFactory=0 l_geographicMapCellPosition=0 l_raceTrackGeographicMapCellType=0 l_index=0 jfirst_N75693=0
     (( l_column = p_column ))
     (( l_row = p_row ))
     (( l_nonRoadGeographicMapCellPosition = SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() ))
@@ -126,9 +126,9 @@ RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPositio
     (( l_geographicMapCellPosition = 0 ))
     (( l_raceTrackGeographicMapCellType = 0 ))
     (( l_index = jr_alen(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this)) ))
-    (( jfirst_N75671 = 1 ))
+    (( jfirst_N75693 = 1 ))
     while true; do
-        (( jfirst_N75671 = 0 ))
+        (( jfirst_N75693 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -172,7 +172,7 @@ RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayer
 functions -M RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap 3 3
 RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int() {
     local -i this=${1/#$jMIN/$jMINX} p_allBinaryLayerManager=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX}
-    local -i l_allBinaryLayerManager=0 l_index=0 l_geographicMapCellPosition=0 l_randomGeographicMapCellPosition=0 l_dropCellPositionHistory=0 l_direction=0 l_objectCanBeNull=0 l_point=0 l_x=0 l_y=0 l_z=0 l_layerInterface=0 l_baseRaceTrackGeographicMap=0 l_list=0 l_geographicMapCellType=0 l_index2=0 jfirst_N77697=0
+    local -i l_allBinaryLayerManager=0 l_index=0 l_geographicMapCellPosition=0 l_randomGeographicMapCellPosition=0 l_dropCellPositionHistory=0 l_direction=0 l_objectCanBeNull=0 l_point=0 l_x=0 l_y=0 l_z=0 l_layerInterface=0 l_baseRaceTrackGeographicMap=0 l_list=0 l_geographicMapCellType=0 l_index2=0 jfirst_N77719=0
     (( l_allBinaryLayerManager = p_allBinaryLayerManager ))
     (( l_index = p_index ))
     (( l_geographicMapCellPosition = jm_get_1__hI__xint(RaceTrackAdjacentDropCellPositionGenerator__uget_list(this), l_index) ))
@@ -243,9 +243,9 @@ RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManage
         fi
         (( l_geographicMapCellType = 0 ))
         (( l_index2 = jm_size_0(l_list) ))
-        (( jfirst_N77697 = 1 ))
+        (( jfirst_N77719 = 1 ))
         while true; do
-            (( jfirst_N77697 = 0 ))
+            (( jfirst_N77719 = 0 ))
             if (( ((!jt(jb(((l_index2 = ((((l_index2 - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
                 break
             fi

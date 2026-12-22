@@ -178,7 +178,7 @@ RemoteHighScores__m_addHighScore_1__pO__xHighScore() {
 functions -M RemoteHighScores__m_addHighScore_1__pO__xHighScore 2 2
 RemoteHighScores__m_update_1__pO__xABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_vector=0 l_size=0 l_index=0 jfirst_N73127=0 l_highScoreVector=0 l_displayName=0 l_score=0 l_longScore=0 l_highScore=0 l_NEXT_ELEMENT=0 l_commonStrings=0 l_enumeration=0 l_nextElement=0
+    local -i l_hashtable=0 l_vector=0 l_size=0 l_index=0 jfirst_N73149=0 l_highScoreVector=0 l_displayName=0 l_score=0 l_longScore=0 l_highScore=0 l_NEXT_ELEMENT=0 l_commonStrings=0 l_enumeration=0 l_nextElement=0
     (( l_hashtable = p_hashtable ))
     (( jm_clear_0(jm_getList_0(this)) ))
     if (( (jexc != 0) )); then
@@ -194,12 +194,12 @@ RemoteHighScores__m_update_1__pO__xABHashtable() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N73127 = 1 ))
+        (( jfirst_N73149 = 1 ))
         while true; do
-            if (( (!jfirst_N73127) )); then
+            if (( (!jfirst_N73149) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73127 = 0 ))
+            (( jfirst_N73149 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi

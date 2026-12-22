@@ -251,19 +251,19 @@ OpenGLUtil__m_addRunnable_1__pO__xRunnable() {
 functions -M OpenGLUtil__m_addRunnable_1__pO__xRunnable 2 2
 OpenGLUtil__m_processRunnables_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_runnable=0 l_size=0 l_index=0 jfirst_N89231=0
+    local -i l_runnable=0 l_size=0 l_index=0 jfirst_N89229=0
     (( l_runnable = 0 ))
     (( l_size = jm_size_0(OpenGLUtil__uget_runnableList(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N89231 = 1 ))
+    (( jfirst_N89229 = 1 ))
     while true; do
-        if (( (!jfirst_N89231) )); then
+        if (( (!jfirst_N89229) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N89231 = 0 ))
+        (( jfirst_N89229 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -288,7 +288,7 @@ OpenGLUtil__m_processRunnables_0() {
 functions -M OpenGLUtil__m_processRunnables_0 1 1
 OpenGLUtil__m_set_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_size=0 l_image=0 l_index2=0 jfirst_N89579=0
+    local -i l_gl=0 l_size=0 l_image=0 l_index2=0 jfirst_N89577=0
     (( l_gl = p_gl ))
     (( l_size = jm_size_0(OpenGLUtil__uget_list(this)) ))
     if (( (jexc != 0) )); then
@@ -296,12 +296,12 @@ OpenGLUtil__m_set_1__pO__xGL10() {
     fi
     (( l_image = 0 ))
     (( l_index2 = 0 ))
-    (( jfirst_N89579 = 1 ))
+    (( jfirst_N89577 = 1 ))
     while true; do
-        if (( (!jfirst_N89579) )); then
+        if (( (!jfirst_N89577) )); then
             (( l_index2 = ji((l_index2 + 1)) ))
         fi
-        (( jfirst_N89579 = 0 ))
+        (( jfirst_N89577 = 0 ))
         if (( (!jt(jb((l_index2 < l_size)))) )); then
             break
         fi

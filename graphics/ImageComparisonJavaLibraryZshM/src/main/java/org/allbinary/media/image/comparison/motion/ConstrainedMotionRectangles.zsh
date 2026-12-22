@@ -80,7 +80,7 @@ ConstrainedMotionRectangles__new_2() {
 functions -M ConstrainedMotionRectangles__new_2 2 2
 ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles() {
     local -i this=${1/#$jMIN/$jMINX} p_motionRectangles=${2/#$jMIN/$jMINX}
-    local -i l_motionRectangles=0 l_bufferedImageArray=0 l_bufferedImage=0 l_vector=0 l_vector2=0 l_size=0 l_index=0 jfirst_N69677=0 l_motionRectangle=0 l_rectangle=0 l_isTooSmall=0 l_isAreaTooSmall=0 l_isTooBig=0 l_isValid=0
+    local -i l_motionRectangles=0 l_bufferedImageArray=0 l_bufferedImage=0 l_vector=0 l_vector2=0 l_size=0 l_index=0 jfirst_N69699=0 l_motionRectangle=0 l_rectangle=0 l_isTooSmall=0 l_isAreaTooSmall=0 l_isTooBig=0 l_isValid=0
     (( l_motionRectangles = p_motionRectangles ))
     (( jm_putF_3__hSOS__xString_Any_String(ConstrainedMotionRectangles__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6c82d879c9d1cd60)), jr_strOfLong(jm_size_0(jm_getVector_0(l_motionRectangles)))), this, jr_str(jr_lit(jls_3a546bcfe0f5d360))) ))
     if (( (jexc != 0) )); then
@@ -107,12 +107,12 @@ ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRec
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69677 = 1 ))
+    (( jfirst_N69699 = 1 ))
     while true; do
-        if (( (!jfirst_N69677) )); then
+        if (( (!jfirst_N69699) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69677 = 0 ))
+        (( jfirst_N69699 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

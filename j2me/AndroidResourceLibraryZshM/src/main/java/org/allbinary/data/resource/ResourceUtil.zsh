@@ -172,7 +172,7 @@ ResourceUtil__m_addResource_2__pSO__xString_Integer() {
 functions -M ResourceUtil__m_addResource_2__pSO__xString_Integer 3 3
 ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer() {
     local -i this=${1/#$jMIN/$jMINX} p_resource=${2/#$jMIN/$jMINX} p_value=${3/#$jMIN/$jMINX}
-    local -i l_resource=0 l_value=0 l_objectArray=0 l_index=0 jfirst_N74123=0 l_integer=0
+    local -i l_resource=0 l_value=0 l_objectArray=0 l_index=0 jfirst_N74145=0 l_integer=0
     (( l_resource = p_resource ))
     (( l_value = p_value ))
     (( l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), ResourceUtil__uget_hashMap(this)) ))
@@ -180,9 +180,9 @@ ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer() {
         (( 0 )); return
     fi
     (( l_index = jr_alen(l_objectArray) ))
-    (( jfirst_N74123 = 1 ))
+    (( jfirst_N74145 = 1 ))
     while true; do
-        (( jfirst_N74123 = 0 ))
+        (( jfirst_N74145 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi

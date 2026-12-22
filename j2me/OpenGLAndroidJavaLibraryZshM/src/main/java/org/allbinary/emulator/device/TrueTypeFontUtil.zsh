@@ -142,7 +142,7 @@ TrueTypeFontUtil__m_saveFontAtlasAsFile_0() {
 functions -M TrueTypeFontUtil__m_saveFontAtlasAsFile_0 1 1
 TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX} p_filename=${3/#$jMIN/$jMINX} p_cellSize=${4/#$jMIN/$jMINX} p_basicColor=${5/#$jMIN/$jMINX}
-    local -i l_gl=0 l_filename=0 l_cellSize=0 l_basicColor=0 l_cellsPerRow2=0 l_cellsPerRow3=0 l_cellsPerRow4=0 l_cellsPerRow5=0 l_cellsPerRow6=0 l_cellsPerRow7=0 l_typeface=0 l_textureSize=0 l_bitmap=0 l_canvas=0 l_paint=0 l_biggestHeight=0 l_bounds=0 l_x=0 l_y=0 l_index=0 jfirst_N85005=0 l_image=0
+    local -i l_gl=0 l_filename=0 l_cellSize=0 l_basicColor=0 l_cellsPerRow2=0 l_cellsPerRow3=0 l_cellsPerRow4=0 l_cellsPerRow5=0 l_cellsPerRow6=0 l_cellsPerRow7=0 l_typeface=0 l_textureSize=0 l_bitmap=0 l_canvas=0 l_paint=0 l_biggestHeight=0 l_bounds=0 l_x=0 l_y=0 l_index=0 jfirst_N85144=0 l_image=0
     (( l_gl = p_gl ))
     (( l_filename = p_filename ))
     (( l_cellSize = p_cellSize ))
@@ -195,12 +195,12 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor() {
         (( l_x = 0 ))
         (( l_y = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N85005 = 1 ))
+        (( jfirst_N85144 = 1 ))
         while true; do
-            if (( (!jfirst_N85005) )); then
+            if (( (!jfirst_N85144) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N85005 = 0 ))
+            (( jfirst_N85144 = 0 ))
             if (( (!jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) )); then
                 break
             fi
@@ -286,7 +286,7 @@ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor() {
 functions -M TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor 5 5
 TrueTypeFontUtil__m_getFontWidths_2__pSI() {
     local -i this=${1/#$jMIN/$jMINX} p_filename=${2/#$jMIN/$jMINX} p_fontSize=${3/#$jMIN/$jMINX}
-    local -i l_filename=0 l_fontSize=0 l_typeface=0 l_paint=0 l_bounds=0 l_index=0 jfirst_N86985=0
+    local -i l_filename=0 l_fontSize=0 l_typeface=0 l_paint=0 l_bounds=0 l_index=0 jfirst_N87124=0
     (( l_filename = p_filename ))
     (( l_fontSize = p_fontSize ))
     (( l_typeface = Typeface__sget_DEFAULT() ))
@@ -311,12 +311,12 @@ TrueTypeFontUtil__m_getFontWidths_2__pSI() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N86985 = 1 ))
+    (( jfirst_N87124 = 1 ))
     while true; do
-        if (( (!jfirst_N86985) )); then
+        if (( (!jfirst_N87124) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N86985 = 0 ))
+        (( jfirst_N87124 = 0 ))
         if (( (!jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) )); then
             break
         fi

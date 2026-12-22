@@ -177,18 +177,18 @@ CommandForm__m_addCommand_1__pO__xCommand() {
 functions -M CommandForm__m_addCommand_1__pO__xCommand 2 2
 CommandForm__m_removeAllCommands_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N78826=0
+    local -i l_size=0 l_index=0 jfirst_N78854=0
     (( l_size = jm_size_0(CommandForm__uget_commandStack(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N78826 = 1 ))
+    (( jfirst_N78854 = 1 ))
     while true; do
-        if (( (!jfirst_N78826) )); then
+        if (( (!jfirst_N78854) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78826 = 0 ))
+        (( jfirst_N78854 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

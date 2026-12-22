@@ -65,7 +65,7 @@ InputPersistance__new_1() {
 functions -M InputPersistance__new_1 1 1
 InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_recordStore=0 l_recordEnum=0 l_gameActionInputId=0 l_inputId=0 l_gameActionInput=0 l_input=0 l_hashtable=0 l_gameKeyFactory=0 l_stringBuffer=0 l_inputFactory=0 l_smallIntegerSingletonFactory=0 l_stdUtil=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 l_id=0 l_value=0 l_gameActionInputIdAsString=0 l_e=0 jsave_N72903=0
+    local -i l_abeClientInformation=0 l_recordStore=0 l_recordEnum=0 l_gameActionInputId=0 l_inputId=0 l_gameActionInput=0 l_input=0 l_hashtable=0 l_gameKeyFactory=0 l_stringBuffer=0 l_inputFactory=0 l_smallIntegerSingletonFactory=0 l_stdUtil=0 l_recordAsBytes=0 l_byteArrayInputStream=0 l_inputStream=0 l_id=0 l_value=0 l_gameActionInputIdAsString=0 l_e=0 jsave_N72925=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
     while true; do
@@ -259,7 +259,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
         fi
         break
     done
-    (( jsave_N72903 = jexc ))
+    (( jsave_N72925 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_recordStore != 0))) )); then
         (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this))) ))
@@ -272,7 +272,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
         fi
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N72903 ))
+        (( jexc = jsave_N72925 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -282,7 +282,7 @@ InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface() {
 functions -M InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface 2 2
 InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_hashtable=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_hashtable=0 l_recordStore=0 l_stringBuffer=0 l_byteArrayOutputStream=0 l_outputStream=0 l_gameActionInput=0 l_list=0 l_input=0 l_savedGameBytes=0 l_commonSeps=0 l_smallIntegerSingletonFactory=0 l_inputObjectArray=0 l_size=0 l_index=0 jfirst_N76797=0 l_index2=0 jfirst_N76965=0 l_gameActionInputIdAsString=0 l_inputIdAsString=0 l_e=0 jsave_N75884=0
+    local -i l_abeClientInformation=0 l_hashtable=0 l_recordStore=0 l_stringBuffer=0 l_byteArrayOutputStream=0 l_outputStream=0 l_gameActionInput=0 l_list=0 l_input=0 l_savedGameBytes=0 l_commonSeps=0 l_smallIntegerSingletonFactory=0 l_inputObjectArray=0 l_size=0 l_index=0 jfirst_N76819=0 l_index2=0 jfirst_N76987=0 l_gameActionInputIdAsString=0 l_inputIdAsString=0 l_e=0 jsave_N75906=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_hashtable = p_hashtable ))
     (( l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE() ))
@@ -328,12 +328,12 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N76797 = 1 ))
+        (( jfirst_N76819 = 1 ))
         while true; do
-            if (( (!jfirst_N76797) )); then
+            if (( (!jfirst_N76819) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N76797 = 0 ))
+            (( jfirst_N76819 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -346,12 +346,12 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
                 break
             fi
             (( l_index2 = 0 ))
-            (( jfirst_N76965 = 1 ))
+            (( jfirst_N76987 = 1 ))
             while true; do
-                if (( (!jfirst_N76965) )); then
+                if (( (!jfirst_N76987) )); then
                     (( l_index2 = ji((l_index2 + 1)) ))
                 fi
-                (( jfirst_N76965 = 0 ))
+                (( jfirst_N76987 = 0 ))
                 if (( ((!jt(jb((l_index2 < jm_size_0(l_list))))) || (jexc != 0)) )); then
                     break
                 fi
@@ -408,7 +408,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
         fi
         break
     done
-    (( jsave_N75884 = jexc ))
+    (( jsave_N75906 = jexc ))
     (( jexc = 0 ))
     if (( jt(jb((l_recordStore != 0))) )); then
         (( PreLogUtil__s_put_3__hSOS__xString_Any_String(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this))) ))
@@ -421,7 +421,7 @@ InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable() {
         fi
     fi
     if (( (jexc == 0) )); then
-        (( jexc = jsave_N75884 ))
+        (( jexc = jsave_N75906 ))
     fi
     if (( (jexc != 0) )); then
         (( 0 )); return

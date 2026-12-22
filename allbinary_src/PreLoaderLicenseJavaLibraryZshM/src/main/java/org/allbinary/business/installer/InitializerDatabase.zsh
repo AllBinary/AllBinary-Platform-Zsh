@@ -89,7 +89,7 @@ InitializerDatabase__initFields() {
 functions -M InitializerDatabase__initFields 1 1
 InitializerDatabase__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_map=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_map=0 l_stringBuffer=0 l_hashMap=0 l_keys=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N71936=0 l_key=0 l_values=0
+    local -i l_abeClientInformation=0 l_map=0 l_stringBuffer=0 l_hashMap=0 l_keys=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N71958=0 l_key=0 l_values=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_map = p_map ))
     (( Object__init_0(this) ))
@@ -118,12 +118,12 @@ InitializerDatabase__init_2() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71936 = 1 ))
+    (( jfirst_N71958 = 1 ))
     while true; do
-        if (( (!jfirst_N71936) )); then
+        if (( (!jfirst_N71958) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71936 = 0 ))
+        (( jfirst_N71958 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

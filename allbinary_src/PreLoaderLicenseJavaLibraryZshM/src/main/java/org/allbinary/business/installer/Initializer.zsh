@@ -89,7 +89,7 @@ Initializer__initFields() {
 functions -M Initializer__initFields 1 1
 Initializer__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_map=${2/#$jMIN/$jMINX}
-    local -i l_map=0 l_stringBuffer=0 l_hashMap=0 l_keys=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N72927=0 l_key=0 l_values=0
+    local -i l_map=0 l_stringBuffer=0 l_hashMap=0 l_keys=0 l_keyArray=0 l_size=0 l_index=0 jfirst_N72949=0 l_key=0 l_values=0
     (( l_map = p_map ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -117,12 +117,12 @@ Initializer__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72927 = 1 ))
+    (( jfirst_N72949 = 1 ))
     while true; do
-        if (( (!jfirst_N72927) )); then
+        if (( (!jfirst_N72949) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72927 = 0 ))
+        (( jfirst_N72949 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

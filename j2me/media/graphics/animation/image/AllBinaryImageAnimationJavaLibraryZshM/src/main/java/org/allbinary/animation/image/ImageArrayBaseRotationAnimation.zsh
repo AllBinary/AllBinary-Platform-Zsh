@@ -220,7 +220,7 @@ ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int() {
 functions -M ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int 4 4
 ImageArrayBaseRotationAnimation__m_close_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N75579=0 l_size=0 jfirst_N75783=0
+    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N75573=0 l_size=0 jfirst_N75777=0
     (( l_disposalUtil = DisposalUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -230,12 +230,12 @@ ImageArrayBaseRotationAnimation__m_close_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75579 = 1 ))
+    (( jfirst_N75573 = 1 ))
     while true; do
-        if (( (!jfirst_N75579) )); then
+        if (( (!jfirst_N75573) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75579 = 0 ))
+        (( jfirst_N75573 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
@@ -252,12 +252,12 @@ ImageArrayBaseRotationAnimation__m_close_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75783 = 1 ))
+    (( jfirst_N75777 = 1 ))
     while true; do
-        if (( (!jfirst_N75783) )); then
+        if (( (!jfirst_N75777) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75783 = 0 ))
+        (( jfirst_N75777 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -278,7 +278,7 @@ ImageArrayBaseRotationAnimation__m_close_0() {
 functions -M ImageArrayBaseRotationAnimation__m_close_0 1 1
 ImageArrayBaseRotationAnimation__m_finalize_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N76120=0 l_size=0 jfirst_N76324=0
+    local -i l_disposalUtil=0 l_size2=0 l_index=0 jfirst_N76114=0 l_size=0 jfirst_N76318=0
     (( l_disposalUtil = DisposalUtil__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -288,12 +288,12 @@ ImageArrayBaseRotationAnimation__m_finalize_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N76120 = 1 ))
+    (( jfirst_N76114 = 1 ))
     while true; do
-        if (( (!jfirst_N76120) )); then
+        if (( (!jfirst_N76114) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N76120 = 0 ))
+        (( jfirst_N76114 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
@@ -310,12 +310,12 @@ ImageArrayBaseRotationAnimation__m_finalize_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N76324 = 1 ))
+    (( jfirst_N76318 = 1 ))
     while true; do
-        if (( (!jfirst_N76324) )); then
+        if (( (!jfirst_N76318) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N76324 = 0 ))
+        (( jfirst_N76318 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

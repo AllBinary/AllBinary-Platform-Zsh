@@ -161,7 +161,7 @@ CanvasJPanel__new_4() {
 functions -M CanvasJPanel__new_4 4 4
 CanvasJPanel__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_workAreaJTreeJPanel=${2/#$jMIN/$jMINX} p_dimension=${3/#$jMIN/$jMINX} p_canvasDom=${4/#$jMIN/$jMINX}
-    local -i l_workAreaJTreeJPanel=0 l_dimension=0 l_canvasDom=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N81541=0 l_graphicItemTreeNode=0 l_e=0
+    local -i l_workAreaJTreeJPanel=0 l_dimension=0 l_canvasDom=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N81563=0 l_graphicItemTreeNode=0 l_e=0
     (( l_workAreaJTreeJPanel = p_workAreaJTreeJPanel ))
     (( l_dimension = p_dimension ))
     (( l_canvasDom = p_canvasDom ))
@@ -205,12 +205,12 @@ CanvasJPanel__init_3() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N81541 = 1 ))
+        (( jfirst_N81563 = 1 ))
         while true; do
-            if (( (!jfirst_N81541) )); then
+            if (( (!jfirst_N81563) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N81541 = 0 ))
+            (( jfirst_N81563 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -498,7 +498,7 @@ CanvasJPanel__m_addAngle_1__pD() {
 functions -M CanvasJPanel__m_addAngle_1__pD 2 2
 CanvasJPanel__m_explodeAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_newPoints=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N84854=0 l_graphicItemNode=0 l_graphicItem=0 l_newGraphicItem=0 l_pointOne=0 l_pointTwo=0 l_size2=0 jfirst_N85676=0
+    local -i l_newPoints=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N84876=0 l_graphicItemNode=0 l_graphicItem=0 l_newGraphicItem=0 l_pointOne=0 l_pointTwo=0 l_size2=0 jfirst_N85698=0
     (( l_newPoints = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -512,12 +512,12 @@ CanvasJPanel__m_explodeAll_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N84854 = 1 ))
+    (( jfirst_N84876 = 1 ))
     while true; do
-        if (( (!jfirst_N84854) )); then
+        if (( (!jfirst_N84876) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N84854 = 0 ))
+        (( jfirst_N84876 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -573,12 +573,12 @@ CanvasJPanel__m_explodeAll_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N85676 = 1 ))
+    (( jfirst_N85698 = 1 ))
     while true; do
-        if (( (!jfirst_N85676) )); then
+        if (( (!jfirst_N85698) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N85676 = 0 ))
+        (( jfirst_N85698 = 0 ))
         if (( (!jt(jb((l_index < l_size2)))) )); then
             break
         fi
@@ -615,7 +615,7 @@ CanvasJPanel__m_explodeAll_0() {
 functions -M CanvasJPanel__m_explodeAll_0 1 1
 CanvasJPanel__m_explode_2__pII() {
     local -i this=${1/#$jMIN/$jMINX} p_howMuch=${2/#$jMIN/$jMINX} p_explosionType=${3/#$jMIN/$jMINX}
-    local -i l_howMuch=0 l_explosionType=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N86203=0 l_item=0 l_basicArrayList=0 l_newPoints=0 l_angleDelta=0
+    local -i l_howMuch=0 l_explosionType=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N86225=0 l_item=0 l_basicArrayList=0 l_newPoints=0 l_angleDelta=0
     (( l_howMuch = p_howMuch ))
     (( l_explosionType = p_explosionType ))
     (( l_graphicItemArray = jm_toArray_0(jm_keySet_0(jm_getGraphicItemHashMap_0(this))) ))
@@ -627,12 +627,12 @@ CanvasJPanel__m_explode_2__pII() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N86203 = 1 ))
+    (( jfirst_N86225 = 1 ))
     while true; do
-        if (( (!jfirst_N86203) )); then
+        if (( (!jfirst_N86225) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N86203 = 0 ))
+        (( jfirst_N86225 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -677,7 +677,7 @@ CanvasJPanel__m_explode_2__pII() {
 functions -M CanvasJPanel__m_explode_2__pII 3 3
 CanvasJPanel__m_mirror_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_width=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N87018=0 l_item=0 l_basicArrayList=0 l_newPoints=0
+    local -i l_width=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N87040=0 l_item=0 l_basicArrayList=0 l_newPoints=0
     (( l_width = jm_getWidth_0(jm_getCanvasDimension_0(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -691,12 +691,12 @@ CanvasJPanel__m_mirror_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N87018 = 1 ))
+    (( jfirst_N87040 = 1 ))
     while true; do
-        if (( (!jfirst_N87018) )); then
+        if (( (!jfirst_N87040) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N87018 = 0 ))
+        (( jfirst_N87040 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -809,7 +809,7 @@ CanvasJPanel__m_duplicateGraphicItem_1__pO__xGraphicItemInterface() {
 functions -M CanvasJPanel__m_duplicateGraphicItem_1__pO__xGraphicItemInterface 2 2
 CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO__xHashMap() {
     local -i this=${1/#$jMIN/$jMINX} p_hashMap=${2/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_mutableTreeNodeArray=0 l_size=0 l_index=0 jfirst_N88348=0 l_treeNode=0 l_graphicItem=0
+    local -i l_hashMap=0 l_mutableTreeNodeArray=0 l_size=0 l_index=0 jfirst_N88370=0 l_treeNode=0 l_graphicItem=0
     (( l_hashMap = p_hashMap ))
     (( l_mutableTreeNodeArray = jm_toArray_0(jm_keySet_0(l_hashMap)) ))
     if (( (jexc != 0) )); then
@@ -820,12 +820,12 @@ CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO__xHashMap() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N88348 = 1 ))
+    (( jfirst_N88370 = 1 ))
     while true; do
-        if (( (!jfirst_N88348) )); then
+        if (( (!jfirst_N88370) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N88348 = 0 ))
+        (( jfirst_N88370 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -896,7 +896,7 @@ CanvasJPanel__m_getSelectedTool_0() {
 functions -M CanvasJPanel__m_getSelectedTool_0 1 1
 CanvasJPanel__m_drawItems_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_angleDouble=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N89443=0 l_item=0
+    local -i l_graphics=0 l_angleDouble=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N89465=0 l_item=0
     (( l_graphics = p_graphics ))
     (( l_angleDouble = Double__new_1(CanvasJPanel__uget_angle(this)) ))
     if (( (jexc != 0) )); then
@@ -911,12 +911,12 @@ CanvasJPanel__m_drawItems_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N89443 = 1 ))
+    (( jfirst_N89465 = 1 ))
     while true; do
-        if (( (!jfirst_N89443) )); then
+        if (( (!jfirst_N89465) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N89443 = 0 ))
+        (( jfirst_N89465 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -937,7 +937,7 @@ CanvasJPanel__m_drawItems_1__pO__xGraphics() {
 functions -M CanvasJPanel__m_drawItems_1__pO__xGraphics 2 2
 CanvasJPanel__m_drawGrid_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_xAdjust=0 l_yAdjust=0 l_xLeft=0 l_yUpper=0 l_xRight=0 l_yLower=0 l_value=0 jfirst_N90157=0 jfirst_N90353=0
+    local -i l_graphics=0 l_xAdjust=0 l_yAdjust=0 l_xLeft=0 l_yUpper=0 l_xRight=0 l_yLower=0 l_value=0 jfirst_N90179=0 jfirst_N90375=0
     (( l_graphics = p_graphics ))
     (( l_xAdjust = jidiv((jirem(jm_getWidth_0(this), jm_getXPixelsPerWorkAreaPixel_0(this))), 2) ))
     if (( (jexc != 0) )); then
@@ -962,12 +962,12 @@ CanvasJPanel__m_drawGrid_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_value = l_yAdjust ))
-    (( jfirst_N90157 = 1 ))
+    (( jfirst_N90179 = 1 ))
     while true; do
-        if (( (!jfirst_N90157) )); then
+        if (( (!jfirst_N90179) )); then
             (( l_value = ji((l_value + jm_getYPixelsPerWorkAreaPixel_0(this))) ))
         fi
-        (( jfirst_N90157 = 0 ))
+        (( jfirst_N90179 = 0 ))
         if (( ((!jt(jb((l_value <= ji((jm_getHeight_0(this) - l_yAdjust)))))) || (jexc != 0)) )); then
             break
         fi
@@ -980,12 +980,12 @@ CanvasJPanel__m_drawGrid_1__pO__xGraphics() {
         (( 0 )); return
     fi
     (( l_value = l_xAdjust ))
-    (( jfirst_N90353 = 1 ))
+    (( jfirst_N90375 = 1 ))
     while true; do
-        if (( (!jfirst_N90353) )); then
+        if (( (!jfirst_N90375) )); then
             (( l_value = ji((l_value + jm_getYPixelsPerWorkAreaPixel_0(this))) ))
         fi
-        (( jfirst_N90353 = 0 ))
+        (( jfirst_N90375 = 0 ))
         if (( ((!jt(jb((l_value <= ji((jm_getWidth_0(this) - l_xAdjust)))))) || (jexc != 0)) )); then
             break
         fi
@@ -1333,7 +1333,7 @@ CanvasJPanel__m_logMouseEvent_1__pO__xMouseEvent() {
 functions -M CanvasJPanel__m_logMouseEvent_1__pO__xMouseEvent 2 2
 CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent() {
     local -i this=${1/#$jMIN/$jMINX} p_keyEvent=${2/#$jMIN/$jMINX}
-    local -i l_keyEvent=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N94485=0 l_graphicItemInterface=0 l_keyCode=0 l_e=0 l_commonStrings=0 l_graphicItem=0
+    local -i l_keyEvent=0 l_graphicItemArray=0 l_size=0 l_index=0 jfirst_N94507=0 l_graphicItemInterface=0 l_keyCode=0 l_e=0 l_commonStrings=0 l_graphicItem=0
     (( l_keyEvent = p_keyEvent ))
     (( jm_setStatus_1__hS__xString(StatusFactory__s_getInstance_0(), jr_str(jr_lit(jls_81c0a71bf96a7032))) ))
     if (( (jexc != 0) )); then
@@ -1349,12 +1349,12 @@ CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N94485 = 1 ))
+        (( jfirst_N94507 = 1 ))
         while true; do
-            if (( (!jfirst_N94485) )); then
+            if (( (!jfirst_N94507) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N94485 = 0 ))
+            (( jfirst_N94507 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi

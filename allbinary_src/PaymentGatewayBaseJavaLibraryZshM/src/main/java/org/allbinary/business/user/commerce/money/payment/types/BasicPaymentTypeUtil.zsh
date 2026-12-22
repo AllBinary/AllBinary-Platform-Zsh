@@ -89,19 +89,19 @@ BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType() {
 functions -M BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType 2 2
 BasicPaymentTypeUtil__m_get_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_paymentTypeString=${2/#$jMIN/$jMINX}
-    local -i l_paymentTypeString=0 l_size=0 l_i=0 jfirst_N67785=0 l_paymentType=0
+    local -i l_paymentTypeString=0 l_size=0 l_i=0 jfirst_N67807=0 l_paymentType=0
     (( l_paymentTypeString = p_paymentTypeString ))
     (( l_size = jm_size_0(BasicPaymentTypeUtil__uget_paymentTypeVector(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N67785 = 1 ))
+    (( jfirst_N67807 = 1 ))
     while true; do
-        if (( (!jfirst_N67785) )); then
+        if (( (!jfirst_N67807) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N67785 = 0 ))
+        (( jfirst_N67807 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -135,7 +135,7 @@ BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType() {
 functions -M BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType 2 2
 BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_a_PaymentTypeVector=${2/#$jMIN/$jMINX}
-    local -i l_a_PaymentTypeVector=0 l_diff=0 l_size=0 l_i=0 jfirst_N68324=0 l_paymentType=0
+    local -i l_a_PaymentTypeVector=0 l_diff=0 l_size=0 l_i=0 jfirst_N68346=0 l_paymentType=0
     (( l_a_PaymentTypeVector = p_a_PaymentTypeVector ))
     (( l_diff = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -146,12 +146,12 @@ BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N68324 = 1 ))
+    (( jfirst_N68346 = 1 ))
     while true; do
-        if (( (!jfirst_N68324) )); then
+        if (( (!jfirst_N68346) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N68324 = 0 ))
+        (( jfirst_N68346 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi

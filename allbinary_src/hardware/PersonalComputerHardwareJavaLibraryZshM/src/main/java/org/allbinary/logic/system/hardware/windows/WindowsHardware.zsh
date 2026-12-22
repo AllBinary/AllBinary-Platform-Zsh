@@ -271,7 +271,7 @@ WindowsHardware__m_getComponent_1__pI() {
 functions -M WindowsHardware__m_getComponent_1__pI 2 2
 WindowsHardware__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hardwareBuffer=0 l_size=0 l_index=0 jfirst_N72551=0 l_componentInterface=0
+    local -i l_hardwareBuffer=0 l_size=0 l_index=0 jfirst_N72573=0 l_componentInterface=0
     (( l_hardwareBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -281,12 +281,12 @@ WindowsHardware__m_toString_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72551 = 1 ))
+    (( jfirst_N72573 = 1 ))
     while true; do
-        if (( (!jfirst_N72551) )); then
+        if (( (!jfirst_N72573) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72551 = 0 ))
+        (( jfirst_N72573 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

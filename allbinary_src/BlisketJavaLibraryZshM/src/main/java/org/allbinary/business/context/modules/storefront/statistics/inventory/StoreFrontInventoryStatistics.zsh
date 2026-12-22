@@ -33,7 +33,7 @@ StoreFrontInventoryStatistics__initFields() {
 functions -M StoreFrontInventoryStatistics__initFields 1 1
 StoreFrontInventoryStatistics__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFrontInterface=${2/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_inventoryEntityInterface=0 l_itemVector=0 l_size=0 l_index=0 jfirst_N69936=0 l_itemInterface=0 l_numberInStock=0 l_itemPriceMoney=0
+    local -i l_storeFrontInterface=0 l_inventoryEntityInterface=0 l_itemVector=0 l_size=0 l_index=0 jfirst_N69958=0 l_itemInterface=0 l_numberInStock=0 l_itemPriceMoney=0
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -57,12 +57,12 @@ StoreFrontInventoryStatistics__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69936 = 1 ))
+    (( jfirst_N69958 = 1 ))
     while true; do
-        if (( (!jfirst_N69936) )); then
+        if (( (!jfirst_N69958) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69936 = 0 ))
+        (( jfirst_N69958 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

@@ -51,7 +51,7 @@ ConsolidateMotionRectangles__initFields() {
 functions -M ConsolidateMotionRectangles__initFields 1 1
 ConsolidateMotionRectangles__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_motionRectangles=${2/#$jMIN/$jMINX}
-    local -i l_motionRectangles=0 l_vector=0 l_size=0 l_index=0 jfirst_N69169=0 l_motionRectangle=0
+    local -i l_motionRectangles=0 l_vector=0 l_size=0 l_index=0 jfirst_N69191=0 l_motionRectangle=0
     (( l_motionRectangles = p_motionRectangles ))
     (( MotionRectangles__init_2(this, ConsolidateMotionRectangles__uget_NAME(this), jm_getImageComparisonResult_0(l_motionRectangles)) ))
     if (( (jexc != 0) )); then
@@ -67,12 +67,12 @@ ConsolidateMotionRectangles__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69169 = 1 ))
+    (( jfirst_N69191 = 1 ))
     while true; do
-        if (( (!jfirst_N69169) )); then
+        if (( (!jfirst_N69191) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69169 = 0 ))
+        (( jfirst_N69191 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -109,7 +109,7 @@ ConsolidateMotionRectangles__new_1() {
 functions -M ConsolidateMotionRectangles__new_1 1 1
 ConsolidateMotionRectangles__m_consolidateMotionRectangles_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_vector=0 l_removeVector=0 l_size=0 l_index=0 jfirst_N69685=0 l_motionRectangle=0 l_i=0 jfirst_N69770=0 l_motionRectangle2=0 l_rectangle=0 l_rectangle2=0 l_x2=0 l_y2=0 l_rightX=0 l_bottomY=0
+    local -i l_vector=0 l_removeVector=0 l_size=0 l_index=0 jfirst_N69707=0 l_motionRectangle=0 l_i=0 jfirst_N69792=0 l_motionRectangle2=0 l_rectangle=0 l_rectangle2=0 l_x2=0 l_y2=0 l_rightX=0 l_bottomY=0
     (( l_vector = jm_getVector_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -127,12 +127,12 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69685 = 1 ))
+    (( jfirst_N69707 = 1 ))
     while true; do
-        if (( (!jfirst_N69685) )); then
+        if (( (!jfirst_N69707) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69685 = 0 ))
+        (( jfirst_N69707 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -141,12 +141,12 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0() {
             break
         fi
         (( l_i = ji((l_index + 1)) ))
-        (( jfirst_N69770 = 1 ))
+        (( jfirst_N69792 = 1 ))
         while true; do
-            if (( (!jfirst_N69770) )); then
+            if (( (!jfirst_N69792) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N69770 = 0 ))
+            (( jfirst_N69792 = 0 ))
             if (( ((!jt(jb((l_i < jm_size_0(l_vector))))) || (jexc != 0)) )); then
                 break
             fi
@@ -203,7 +203,7 @@ ConsolidateMotionRectangles__m_consolidateMotionRectangles_0() {
 functions -M ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 1 1
 ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_removeVector=${2/#$jMIN/$jMINX}
-    local -i l_removeVector=0 l_vector=0 l_size=0 l_index=0 jfirst_N70819=0
+    local -i l_removeVector=0 l_vector=0 l_size=0 l_index=0 jfirst_N70841=0
     (( l_removeVector = p_removeVector ))
     (( l_vector = jm_getVector_0(this) ))
     if (( (jexc != 0) )); then
@@ -214,12 +214,12 @@ ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70819 = 1 ))
+    (( jfirst_N70841 = 1 ))
     while true; do
-        if (( (!jfirst_N70819) )); then
+        if (( (!jfirst_N70841) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70819 = 0 ))
+        (( jfirst_N70841 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

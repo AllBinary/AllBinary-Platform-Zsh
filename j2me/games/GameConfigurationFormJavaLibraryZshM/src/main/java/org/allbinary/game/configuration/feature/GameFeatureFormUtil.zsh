@@ -81,7 +81,7 @@ GameFeatureFormUtil__s_getInstance_0() {
 functions -M GameFeatureFormUtil__s_getInstance_0 0 0
 GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_name=0 l_option=0 l_stringMaker=0 l_choiceGroup=0 l_list=0 l_features=0 l_ADD_CHOICE=0 l_GET_CHOICE_GROUP=0 l_size=0 l_index=0 jfirst_N80887=0 l_gameFeature=0
+    local -i l_hashtable=0 l_name=0 l_option=0 l_stringMaker=0 l_choiceGroup=0 l_list=0 l_features=0 l_ADD_CHOICE=0 l_GET_CHOICE_GROUP=0 l_size=0 l_index=0 jfirst_N80921=0 l_gameFeature=0
     (( l_hashtable = p_hashtable ))
     (( l_name = p_name ))
     (( l_option = p_option ))
@@ -108,12 +108,12 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80887 = 1 ))
+    (( jfirst_N80921 = 1 ))
     while true; do
-        if (( (!jfirst_N80887) )); then
+        if (( (!jfirst_N80921) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80887 = 0 ))
+        (( jfirst_N80921 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -151,7 +151,7 @@ GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int() {
 functions -M GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int 4 4
 GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
     local -i this=${1/#$jMIN/$jMINX} p_form=${2/#$jMIN/$jMINX} p_hashtable=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_form=0 l_hashtable=0 l_option=0 l_stringMaker=0 l_ADDING_CHOICE_GROUP=0 l_ADD_CHOICE_GROUP=0 l_size=0 l_objectArray=0 l_name=0 l_index=0 jfirst_N81832=0
+    local -i l_form=0 l_hashtable=0 l_option=0 l_stringMaker=0 l_ADDING_CHOICE_GROUP=0 l_ADD_CHOICE_GROUP=0 l_size=0 l_objectArray=0 l_name=0 l_index=0 jfirst_N81866=0
     (( l_form = p_form ))
     (( l_hashtable = p_hashtable ))
     (( l_option = p_option ))
@@ -171,12 +171,12 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
     fi
     (( l_name = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N81832 = 1 ))
+    (( jfirst_N81866 = 1 ))
     while true; do
-        if (( (!jfirst_N81832) )); then
+        if (( (!jfirst_N81866) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N81832 = 0 ))
+        (( jfirst_N81866 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -192,7 +192,7 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jm_appendItem_2__hOO__xForm_LcduiItem(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(this, l_hashtable, l_name, l_option)) ))
+        (( jm_appendItem_2__hOO__xCommandForm_LcduiItem(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(this, l_hashtable, l_name, l_option)) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -205,19 +205,19 @@ GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int() {
 functions -M GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int 4 4
 GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm() {
     local -i this=${1/#$jMIN/$jMINX} p_form=${2/#$jMIN/$jMINX}
-    local -i l_form=0 l_size=0 l_index=0 jfirst_N82410=0 l_item=0
+    local -i l_form=0 l_size=0 l_index=0 jfirst_N82444=0 l_item=0
     (( l_form = p_form ))
     (( l_size = jm_size_0(l_form) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N82410 = 1 ))
+    (( jfirst_N82444 = 1 ))
     while true; do
-        if (( (!jfirst_N82410) )); then
+        if (( (!jfirst_N82444) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N82410 = 0 ))
+        (( jfirst_N82444 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

@@ -69,7 +69,7 @@ TransformInfoPropertiesDocument__new_1() {
 functions -M TransformInfoPropertiesDocument__new_1 1 1
 TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_transformInfoPropertiesHashMap=0 l_transformInfosNode=0 l_transformInfosChildNodeList=0 l_transformInfoNodeVector=0 l_size=0 l_node=0 l_transformInfoProperties=0 l_index=0 jfirst_N73240=0 l_e=0 l_commonStrings=0
+    local -i l_transformInfoPropertiesHashMap=0 l_transformInfosNode=0 l_transformInfosChildNodeList=0 l_transformInfoNodeVector=0 l_size=0 l_node=0 l_transformInfoProperties=0 l_index=0 jfirst_N73262=0 l_e=0 l_commonStrings=0
     while true; do
         (( l_transformInfoPropertiesHashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
         if (( (jexc != 0) )); then
@@ -102,12 +102,12 @@ TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0() {
         (( l_node = 0 ))
         (( l_transformInfoProperties = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N73240 = 1 ))
+        (( jfirst_N73262 = 1 ))
         while true; do
-            if (( (!jfirst_N73240) )); then
+            if (( (!jfirst_N73262) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73240 = 0 ))
+            (( jfirst_N73262 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi

@@ -258,7 +258,7 @@ SearchParams__m_getParamsNode_1__pO__xDocument() {
 functions -M SearchParams__m_getParamsNode_1__pO__xDocument 2 2
 SearchParams__m_getFieldsNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_fieldsNode=0 l_set=0 l_searchValueArray=0 l_size=0 l_index=0 jfirst_N72549=0 l_key=0 l_searchValue=0
+    local -i l_document=0 l_fieldsNode=0 l_set=0 l_searchValueArray=0 l_size=0 l_index=0 jfirst_N72571=0 l_key=0 l_searchValue=0
     (( l_document = p_document ))
     (( l_fieldsNode = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_FIELDS(), jm_toString_0(Integer__new_1(jm_size_0(SearchParams__uget_columnsAndSearchValues(this))))) ))
     if (( (jexc != 0) )); then
@@ -277,12 +277,12 @@ SearchParams__m_getFieldsNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72549 = 1 ))
+    (( jfirst_N72571 = 1 ))
     while true; do
-        if (( (!jfirst_N72549) )); then
+        if (( (!jfirst_N72571) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72549 = 0 ))
+        (( jfirst_N72571 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

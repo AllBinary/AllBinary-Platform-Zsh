@@ -300,7 +300,7 @@ StreetAddressesEntity__m_getLastId_0() {
 functions -M StreetAddressesEntity__m_getLastId_0 1 1
 StreetAddressesEntity__m_get_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_streetAddressVector=0 l_keyAndValue=0 l_addressList=0 l_size=0 l_index=0 jfirst_N77338=0 l_addressHashMap=0 l_streetAddress=0 l_e=0
+    local -i l_streetAddressVector=0 l_keyAndValue=0 l_addressList=0 l_size=0 l_index=0 jfirst_N77360=0 l_addressHashMap=0 l_streetAddress=0 l_e=0
     while true; do
         (( l_streetAddressVector = BasicArrayListD__new_0() ))
         if (( (jexc != 0) )); then
@@ -323,12 +323,12 @@ StreetAddressesEntity__m_get_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N77338 = 1 ))
+        (( jfirst_N77360 = 1 ))
         while true; do
-            if (( (!jfirst_N77338) )); then
+            if (( (!jfirst_N77360) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N77338 = 0 ))
+            (( jfirst_N77360 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -374,7 +374,7 @@ StreetAddressesEntity__m_get_0() {
 functions -M StreetAddressesEntity__m_get_0 1 1
 StreetAddressesEntity__m_get_1__pO__xInteger() {
     local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX}
-    local -i l_index=0 l_keyAndValue=0 l_addressHashMap=0 jret_N78189=0 l_e=0
+    local -i l_index=0 l_keyAndValue=0 l_addressHashMap=0 jret_N78211=0 l_e=0
     (( l_index = p_index ))
     while true; do
         (( l_keyAndValue = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
@@ -394,11 +394,11 @@ StreetAddressesEntity__m_get_1__pO__xInteger() {
             break
         fi
         if (( jt(jb((l_addressHashMap != 0))) )); then
-            (( jret_N78189 = StreetAddress__new_d_1(l_addressHashMap) ))
+            (( jret_N78211 = StreetAddress__new_d_1(l_addressHashMap) ))
             if (( (jexc != 0) )); then
                 break
             fi
-            (( jret_N78189 )); return
+            (( jret_N78211 )); return
         else
             (( 0 )); return
         fi

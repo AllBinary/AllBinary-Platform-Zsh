@@ -70,7 +70,7 @@ OrderItemsEntity__new_0() {
 functions -M OrderItemsEntity__new_0 0 0
 OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_userName=${2/#$jMIN/$jMINX} p_order=${3/#$jMIN/$jMINX}
-    local -i l_userName=0 l_order=0 l_vector=0 l_basket=0 l_items=0 l_ZERO_STRING=0 l_EMPTY_STRING=0 l_inventoryEntity=0 l_itemsArray=0 l_itemsSize=0 l_i=0 jfirst_N79622=0 l_item=0 l_itemInterface=0 l_e=0
+    local -i l_userName=0 l_order=0 l_vector=0 l_basket=0 l_items=0 l_ZERO_STRING=0 l_EMPTY_STRING=0 l_inventoryEntity=0 l_itemsArray=0 l_itemsSize=0 l_i=0 jfirst_N79644=0 l_item=0 l_itemInterface=0 l_e=0
     (( l_userName = p_userName ))
     (( l_order = p_order ))
     (( l_vector = BasicArrayListD__new_0() ))
@@ -107,12 +107,12 @@ OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface() {
             break
         fi
         (( l_i = 0 ))
-        (( jfirst_N79622 = 1 ))
+        (( jfirst_N79644 = 1 ))
         while true; do
-            if (( (!jfirst_N79622) )); then
+            if (( (!jfirst_N79644) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N79622 = 0 ))
+            (( jfirst_N79644 = 0 ))
             if (( (!jt(jb((l_i < l_itemsSize)))) )); then
                 break
             fi
@@ -389,7 +389,7 @@ OrderItemsEntity__m_setStatus_3__pSSS() {
 functions -M OrderItemsEntity__m_setStatus_3__pSSS 4 4
 OrderItemsEntity__m_isEverythingShipped_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_orderId=${2/#$jMIN/$jMINX}
-    local -i l_orderId=0 l_itemStatusVector=0 l_size=0 l_index=0 jfirst_N83018=0 l_status=0 l_e=0
+    local -i l_orderId=0 l_itemStatusVector=0 l_size=0 l_index=0 jfirst_N83040=0 l_status=0 l_e=0
     (( l_orderId = p_orderId ))
     while true; do
         (( l_itemStatusVector = AbSqlBean__m_getColumnWhere_3__hSSS__xString_String_String(this, OrderHistoryData__sget_STATUS(), OrderData__sget_ID(), l_orderId) ))
@@ -401,12 +401,12 @@ OrderItemsEntity__m_isEverythingShipped_1__pS() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N83018 = 1 ))
+        (( jfirst_N83040 = 1 ))
         while true; do
-            if (( (!jfirst_N83018) )); then
+            if (( (!jfirst_N83040) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N83018 = 0 ))
+            (( jfirst_N83040 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -447,7 +447,7 @@ OrderItemsEntity__m_isEverythingShipped_1__pS() {
 functions -M OrderItemsEntity__m_isEverythingShipped_1__pS 2 2
 OrderItemsEntity__m_getBasketReview_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_orderId=${2/#$jMIN/$jMINX}
-    local -i l_orderId=0 l_basketReview=0 l_keyValues=0 l_items=0 l_entryData=0 l_EMPTY_STRING=0 l_itemsArray=0 l_itemsSize=0 l_i=0 jfirst_N84026=0 l_itemHashMap=0 l_item=0 l_e=0
+    local -i l_orderId=0 l_basketReview=0 l_keyValues=0 l_items=0 l_entryData=0 l_EMPTY_STRING=0 l_itemsArray=0 l_itemsSize=0 l_i=0 jfirst_N84048=0 l_itemHashMap=0 l_item=0 l_e=0
     (( l_orderId = p_orderId ))
     while true; do
         (( l_basketReview = BasketReview__new_0() ))
@@ -484,12 +484,12 @@ OrderItemsEntity__m_getBasketReview_1__pS() {
                 break
             fi
             (( l_i = 0 ))
-            (( jfirst_N84026 = 1 ))
+            (( jfirst_N84048 = 1 ))
             while true; do
-                if (( (!jfirst_N84026) )); then
+                if (( (!jfirst_N84048) )); then
                     (( l_i = ji((l_i + 1)) ))
                 fi
-                (( jfirst_N84026 = 0 ))
+                (( jfirst_N84048 = 0 ))
                 if (( (!jt(jb((l_i < l_itemsSize)))) )); then
                     break
                 fi

@@ -17,12 +17,25 @@
 # jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
 # jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
 typeset -gi CommandCurrentSelectionForm__sinit=0
+typeset -gi CommandCurrentSelectionForm__sv_BUTTON_GAP=0
+CommandCurrentSelectionForm__sget_BUTTON_GAP() {
+    (( 3 )); return
+}
+functions -M CommandCurrentSelectionForm__sget_BUTTON_GAP 0 0
+CommandCurrentSelectionForm__sset_BUTTON_GAP() {
+    local -i v=${1/#$jMIN/$jMINX}
+    (( CommandCurrentSelectionForm__clinit() ))
+    (( CommandCurrentSelectionForm__sv_BUTTON_GAP = v ))
+    (( v )); return
+}
+functions -M CommandCurrentSelectionForm__sset_BUTTON_GAP 1 1
 CommandCurrentSelectionForm__clinit() {
     if (( (CommandCurrentSelectionForm__sinit != 0) )); then
         (( 0 )); return
     fi
     (( CommandCurrentSelectionForm__sinit = 1 ))
     (( ScrollCurrentSelectionForm__clinit() ))
+    (( CommandCurrentSelectionForm__sv_BUTTON_GAP = 3 ))
     (( 0 )); return
 }
 functions -M CommandCurrentSelectionForm__clinit 0 0
@@ -39,6 +52,40 @@ CommandCurrentSelectionForm__initFields() {
     (( 0 )); return
 }
 functions -M CommandCurrentSelectionForm__initFields 1 1
+CommandCurrentSelectionForm__m_centeredLeft_1__pI() {
+    local -i this=${1/#$jMIN/$jMINX} p_width=${2/#$jMIN/$jMINX}
+    local -i l_width=0
+    (( l_width = p_width ))
+    (( jidiv((ji((jm_getMaxX_0(CommandCurrentSelectionForm__uget_rectangle(this)) - l_width))), 2) )); return
+    (( 0 )); return
+}
+functions -M CommandCurrentSelectionForm__m_centeredLeft_1__pI 2 2
+CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int() {
+    local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX} p_dx=${4/#$jMIN/$jMINX} p_dy=${5/#$jMIN/$jMINX}
+    local -i l_index=0 l_item=0 l_dx=0 l_dy=0 l_buttonWidth=0
+    (( l_index = p_index ))
+    (( l_item = p_item ))
+    (( l_dx = p_dx ))
+    (( l_dy = p_dy ))
+    (( l_buttonWidth = ji((ji((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this))) - CommandCurrentSelectionForm__sget_BUTTON_GAP())) ))
+    if (( (jexc != 0) )); then
+        (( 0 )); return
+    fi
+    (( ji((ji((ji((jm_centeredLeft_1__hI__xint(this, l_buttonWidth) - l_dx)) + CommandCurrentSelectionForm__uget_halfBorder(this))) + CommandCurrentSelectionForm__sget_BUTTON_GAP())) )); return
+    (( 0 )); return
+}
+functions -M CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int 5 5
+CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int() {
+    local -i this=${1/#$jMIN/$jMINX} p_index=${2/#$jMIN/$jMINX} p_item=${3/#$jMIN/$jMINX} p_dx=${4/#$jMIN/$jMINX} p_dy=${5/#$jMIN/$jMINX}
+    local -i l_index=0 l_item=0 l_dx=0 l_dy=0
+    (( l_index = p_index ))
+    (( l_item = p_item ))
+    (( l_dx = p_dx ))
+    (( l_dy = p_dy ))
+    (( jm_centeredLeft_1__hI__xint(this, ji((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this)))) )); return
+    (( 0 )); return
+}
+functions -M CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int 5 5
 CommandCurrentSelectionForm__init_6() {
     local -i this=${1/#$jMIN/$jMINX} p_title=${2/#$jMIN/$jMINX} p_items=${3/#$jMIN/$jMINX} p_border=${4/#$jMIN/$jMINX} p_moveForSmallScreen=${5/#$jMIN/$jMINX} p_backgroundBasicColor=${6/#$jMIN/$jMINX} p_foregroundBasicColor=${7/#$jMIN/$jMINX}
     local -i l_title=0 l_items=0 l_border=0 l_moveForSmallScreen=0 l_backgroundBasicColor=0 l_foregroundBasicColor=0
@@ -93,15 +140,15 @@ CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics() {
 functions -M CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics 2 2
 CommandCurrentSelectionForm__m_initAnimations_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_nullAnimation=0 l_index=0 jfirst_N75502=0 jfirst_N75644=0
+    local -i l_nullAnimation=0 l_index=0 jfirst_N76189=0 jfirst_N76331=0
     (( l_nullAnimation = jm_getInstance_1__hI__xint(NullAnimationFactory__s_getFactoryInstance_0(), 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this)) ))
-    (( jfirst_N75502 = 1 ))
+    (( jfirst_N76189 = 1 ))
     while true; do
-        (( jfirst_N75502 = 0 ))
+        (( jfirst_N76189 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -114,9 +161,9 @@ CommandCurrentSelectionForm__m_initAnimations_0() {
         (( 0 )); return
     fi
     (( l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this)) ))
-    (( jfirst_N75644 = 1 ))
+    (( jfirst_N76331 = 1 ))
     while true; do
-        (( jfirst_N75644 = 0 ))
+        (( jfirst_N76331 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -133,12 +180,12 @@ CommandCurrentSelectionForm__m_initAnimations_0() {
 functions -M CommandCurrentSelectionForm__m_initAnimations_0 1 1
 CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA() {
     local -i this=${1/#$jMIN/$jMINX} p_items=${2/#$jMIN/$jMINX}
-    local -i l_items=0 l_index=0 jfirst_N75811=0
+    local -i l_items=0 l_index=0 jfirst_N76498=0
     (( l_items = p_items ))
     (( l_index = jr_alen(l_items) ))
-    (( jfirst_N75811 = 1 ))
+    (( jfirst_N76498 = 1 ))
     while true; do
-        (( jfirst_N75811 = 0 ))
+        (( jfirst_N76498 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -178,7 +225,7 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_adjustedBorder = 3 ))
+    (( l_adjustedBorder = CommandCurrentSelectionForm__sget_BUTTON_GAP() ))
     (( l_offset = ji((0 - (ji((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder))))) ))
     (( l_rectWidth = ji((ji((l_width + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder)) ))
     (( l_rectHeight = ji((ji((l_height + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder)) ))
@@ -214,13 +261,13 @@ CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem() {
 functions -M CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem 3 3
 CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX} p_items=${3/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_items=0 l_index=0 jfirst_N77207=0
+    local -i l_graphics=0 l_items=0 l_index=0 jfirst_N77906=0
     (( l_graphics = p_graphics ))
     (( l_items = p_items ))
     (( l_index = jr_alen(l_items) ))
-    (( jfirst_N77207 = 1 ))
+    (( jfirst_N77906 = 1 ))
     while true; do
-        (( jfirst_N77207 = 0 ))
+        (( jfirst_N77906 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi
@@ -264,7 +311,7 @@ CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( l_adjustedBorder = 3 ))
+    (( l_adjustedBorder = CommandCurrentSelectionForm__sget_BUTTON_GAP() ))
     (( l_offset = ji((0 - (ji((CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder))))) ))
     (( l_rectWidth = ji((ji((l_width + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder)) ))
     (( l_rectHeight = ji((ji((l_height + CommandCurrentSelectionForm__uget_border(this))) - l_adjustedBorder)) ))

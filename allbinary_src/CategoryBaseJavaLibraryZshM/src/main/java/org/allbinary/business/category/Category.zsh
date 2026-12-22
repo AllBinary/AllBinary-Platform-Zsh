@@ -304,7 +304,7 @@ Category__m_getChildNodes_0() {
 functions -M Category__m_getChildNodes_0 1 1
 Category__m_removeChild_1__pO__xCategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryInterface=${2/#$jMIN/$jMINX}
-    local -i l_categoryInterface=0 l_removalVector=0 l_bool_return=0 l_size=0 l_index=0 jfirst_N75485=0 l_anyType=0 l_currentCategoryInterface=0
+    local -i l_categoryInterface=0 l_removalVector=0 l_bool_return=0 l_size=0 l_index=0 jfirst_N75507=0 l_anyType=0 l_currentCategoryInterface=0
     (( l_categoryInterface = p_categoryInterface ))
     (( l_removalVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -316,12 +316,12 @@ Category__m_removeChild_1__pO__xCategoryInterface() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N75485 = 1 ))
+    (( jfirst_N75507 = 1 ))
     while true; do
-        if (( (!jfirst_N75485) )); then
+        if (( (!jfirst_N75507) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N75485 = 0 ))
+        (( jfirst_N75507 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -357,19 +357,19 @@ Category__m_removeChild_1__pO__xCategoryInterface() {
 functions -M Category__m_removeChild_1__pO__xCategoryInterface 2 2
 Category__m_removal_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_removalVector=${2/#$jMIN/$jMINX}
-    local -i l_removalVector=0 l_removalSize=0 l_index=0 jfirst_N76081=0 l_anyType=0 l_objectIndex=0
+    local -i l_removalVector=0 l_removalSize=0 l_index=0 jfirst_N76103=0 l_anyType=0 l_objectIndex=0
     (( l_removalVector = p_removalVector ))
     (( l_removalSize = jm_size_0(l_removalVector) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N76081 = 1 ))
+    (( jfirst_N76103 = 1 ))
     while true; do
-        if (( (!jfirst_N76081) )); then
+        if (( (!jfirst_N76103) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N76081 = 0 ))
+        (( jfirst_N76103 = 0 ))
         if (( (!jt(jb((l_index < l_removalSize)))) )); then
             break
         fi
@@ -398,7 +398,7 @@ Category__m_removal_1__pO__xBasicArrayList() {
 functions -M Category__m_removal_1__pO__xBasicArrayList 2 2
 Category__m_removeDuplicateChild_1__pO__xCategoryInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_categoryInterface=${2/#$jMIN/$jMINX}
-    local -i l_categoryInterface=0 l_removalVector=0 l_bool_return=0 l_size=0 l_index=0 jfirst_N76596=0 l_anyType=0 l_categoryPropertiesInterface=0 l_existingCategoryInterface=0
+    local -i l_categoryInterface=0 l_removalVector=0 l_bool_return=0 l_size=0 l_index=0 jfirst_N76618=0 l_anyType=0 l_categoryPropertiesInterface=0 l_existingCategoryInterface=0
     (( l_categoryInterface = p_categoryInterface ))
     (( l_removalVector = BasicArrayListD__new_0() ))
     if (( (jexc != 0) )); then
@@ -410,12 +410,12 @@ Category__m_removeDuplicateChild_1__pO__xCategoryInterface() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N76596 = 1 ))
+    (( jfirst_N76618 = 1 ))
     while true; do
-        if (( (!jfirst_N76596) )); then
+        if (( (!jfirst_N76618) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N76596 = 0 ))
+        (( jfirst_N76618 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -516,7 +516,7 @@ Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface() {
 functions -M Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface 2 2
 Category__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N78028=0 l_anyType=0 l_categoryPropertiesInterface=0 l_categoryInterface=0
+    local -i l_size=0 l_index=0 jfirst_N78050=0 l_anyType=0 l_categoryPropertiesInterface=0 l_categoryInterface=0
     if (( (jt(jnot(jm_booleanValue_0(jm_isValid_0(Category__uget_categoryPropertiesInterface(this))))) && (jexc == 0)) )); then
         (( Boolean__sget_FALSE() )); return
     elif (( (jexc != 0) )); then
@@ -527,12 +527,12 @@ Category__m_isValid_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N78028 = 1 ))
+    (( jfirst_N78050 = 1 ))
     while true; do
-        if (( (!jfirst_N78028) )); then
+        if (( (!jfirst_N78050) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78028 = 0 ))
+        (( jfirst_N78050 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

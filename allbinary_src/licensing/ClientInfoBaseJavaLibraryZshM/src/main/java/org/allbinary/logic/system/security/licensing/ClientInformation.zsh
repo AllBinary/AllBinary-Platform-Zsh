@@ -223,7 +223,7 @@ ClientInformation__m_isSameId_1__pS() {
 functions -M ClientInformation__m_isSameId_1__pS 2 2
 ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_currentSize=0 l_index=0 jfirst_N90251=0 l_newServerName=0 l_index2=0 jfirst_N90345=0 l_nextOldServerName=0
+    local -i l_list=0 l_size=0 l_currentSize=0 l_index=0 jfirst_N90273=0 l_newServerName=0 l_index2=0 jfirst_N90367=0 l_nextOldServerName=0
     (( l_list = p_list ))
     (( l_size = ji((jm_size_0(l_list) - 1)) ))
     if (( (jexc != 0) )); then
@@ -237,12 +237,12 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
         (( 1 )); return
     fi
     (( l_index = l_size ))
-    (( jfirst_N90251 = 1 ))
+    (( jfirst_N90273 = 1 ))
     while true; do
-        if (( (!jfirst_N90251) )); then
+        if (( (!jfirst_N90273) )); then
             (( l_index = ji((l_index - 1)) ))
         fi
-        (( jfirst_N90251 = 0 ))
+        (( jfirst_N90273 = 0 ))
         if (( (!jt(jb((l_index >= 0)))) )); then
             break
         fi
@@ -251,12 +251,12 @@ ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList() {
             break
         fi
         (( l_index2 = l_currentSize ))
-        (( jfirst_N90345 = 1 ))
+        (( jfirst_N90367 = 1 ))
         while true; do
-            if (( (!jfirst_N90345) )); then
+            if (( (!jfirst_N90367) )); then
                 (( l_index2 = ji((l_index2 - 1)) ))
             fi
-            (( jfirst_N90345 = 0 ))
+            (( jfirst_N90367 = 0 ))
             if (( (!jt(jb((l_index2 >= 0)))) )); then
                 break
             fi

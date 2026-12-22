@@ -111,7 +111,7 @@ AuthenticationTag__m_setRoles_1__pO__xBasicArrayList() {
 functions -M AuthenticationTag__m_setRoles_1__pO__xBasicArrayList 2 2
 AuthenticationTag__m_changePassword_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_addressHelperClass=0 l_method=0 l_result=0 jret_N72598=0 l_e=0
+    local -i l_anyType=0 l_addressHelperClass=0 l_method=0 l_result=0 jret_N72620=0 l_e=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOU__xHashMap_0(AuthenticationRequestHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -129,11 +129,11 @@ AuthenticationTag__m_changePassword_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72598 = jm_booleanValue_0(l_result) ))
+        (( jret_N72620 = jm_booleanValue_0(l_result) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72598 )); return
+        (( jret_N72620 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -164,7 +164,7 @@ AuthenticationTag__m_changePassword_0() {
 functions -M AuthenticationTag__m_changePassword_0 1 1
 AuthenticationTag__m_newPassword_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_addressHelperClass=0 l_method=0 l_result=0 jret_N73183=0 l_e=0
+    local -i l_anyType=0 l_addressHelperClass=0 l_method=0 l_result=0 jret_N73205=0 l_e=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOU__xHashMap_0(AuthenticationRequestHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -182,11 +182,11 @@ AuthenticationTag__m_newPassword_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N73183 = jm_booleanValue_0(l_result) ))
+        (( jret_N73205 = jm_booleanValue_0(l_result) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N73183 )); return
+        (( jret_N73205 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -217,7 +217,7 @@ AuthenticationTag__m_newPassword_0() {
 functions -M AuthenticationTag__m_newPassword_0 1 1
 AuthenticationTag__m_invalidateSession_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_addressHelperClass=0 l_method=0 l_resultInteger=0 jret_N73768=0 l_e=0
+    local -i l_anyType=0 l_addressHelperClass=0 l_method=0 l_resultInteger=0 jret_N73790=0 l_e=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOU__xHashMap_0(AuthenticationHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -235,11 +235,11 @@ AuthenticationTag__m_invalidateSession_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N73768 = jm_intValue_0(l_resultInteger) ))
+        (( jret_N73790 = jm_intValue_0(l_resultInteger) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N73768 )); return
+        (( jret_N73790 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -270,7 +270,7 @@ AuthenticationTag__m_invalidateSession_0() {
 functions -M AuthenticationTag__m_invalidateSession_0 1 1
 AuthenticationTag__m_isSessionOld_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_helperClass=0 l_method=0 l_resultBoolean=0 jret_N74366=0 l_e=0
+    local -i l_anyType=0 l_helperClass=0 l_method=0 l_resultBoolean=0 jret_N74388=0 l_e=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOU__xHashMap_0(AuthenticationHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -288,11 +288,11 @@ AuthenticationTag__m_isSessionOld_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N74366 = jm_booleanValue_0(l_resultBoolean) ))
+        (( jret_N74388 = jm_booleanValue_0(l_resultBoolean) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N74366 )); return
+        (( jret_N74388 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -323,7 +323,7 @@ AuthenticationTag__m_isSessionOld_0() {
 functions -M AuthenticationTag__m_isSessionOld_0 1 1
 AuthenticationTag__m_isRoleValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_addressHelperClass=0 l_methodParams=0 l_method=0 l_methodArgs=0 l_resultBoolean=0 jret_N75167=0 l_e=0
+    local -i l_anyType=0 l_addressHelperClass=0 l_methodParams=0 l_method=0 l_methodArgs=0 l_resultBoolean=0 jret_N75189=0 l_e=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOU__xHashMap_0(AuthenticationRequestHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -346,11 +346,11 @@ AuthenticationTag__m_isRoleValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N75167 = jm_booleanValue_0(l_resultBoolean) ))
+        (( jret_N75189 = jm_booleanValue_0(l_resultBoolean) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N75167 )); return
+        (( jret_N75189 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -481,7 +481,7 @@ AuthenticationTag__m_invalidRole_0() {
 functions -M AuthenticationTag__m_invalidRole_0 1 1
 AuthenticationTag__m_isAuthenticationSessionValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_addressHelperClass=0 l_methodParams=0 l_method=0 l_methodArgs=0 l_resultBoolean=0 jret_N77124=0 l_e=0
+    local -i l_anyType=0 l_addressHelperClass=0 l_methodParams=0 l_method=0 l_methodArgs=0 l_resultBoolean=0 jret_N77146=0 l_e=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOU__xHashMap_0(AuthenticationHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -504,11 +504,11 @@ AuthenticationTag__m_isAuthenticationSessionValid_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N77124 = jm_booleanValue_0(l_resultBoolean) ))
+        (( jret_N77146 = jm_booleanValue_0(l_resultBoolean) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N77124 )); return
+        (( jret_N77146 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -539,7 +539,7 @@ AuthenticationTag__m_isAuthenticationSessionValid_0() {
 functions -M AuthenticationTag__m_isAuthenticationSessionValid_0 1 1
 AuthenticationTag__m_processIfNewLogin_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_helperClass=0 l_methodParams=0 l_method=0 l_methodArgs=0 l_resultBoolean=0 jret_N77885=0 l_e=0
+    local -i l_anyType=0 l_helperClass=0 l_methodParams=0 l_method=0 l_methodArgs=0 l_resultBoolean=0 jret_N77907=0 l_e=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOU__xHashMap_0(AuthenticationHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -562,11 +562,11 @@ AuthenticationTag__m_processIfNewLogin_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N77885 = jm_booleanValue_0(l_resultBoolean) ))
+        (( jret_N77907 = jm_booleanValue_0(l_resultBoolean) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N77885 )); return
+        (( jret_N77907 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -597,7 +597,7 @@ AuthenticationTag__m_processIfNewLogin_0() {
 functions -M AuthenticationTag__m_processIfNewLogin_0 1 1
 AuthenticationTag__m_processInvalidation_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_addressHelperClass=0 l_method=0 l_resultBoolean=0 jret_N78470=0 l_e=0
+    local -i l_anyType=0 l_addressHelperClass=0 l_method=0 l_resultBoolean=0 jret_N78492=0 l_e=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOU__xHashMap_0(AuthenticationHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -615,11 +615,11 @@ AuthenticationTag__m_processInvalidation_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N78470 = jm_booleanValue_0(l_resultBoolean) ))
+        (( jret_N78492 = jm_booleanValue_0(l_resultBoolean) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N78470 )); return
+        (( jret_N78492 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -650,7 +650,7 @@ AuthenticationTag__m_processInvalidation_0() {
 functions -M AuthenticationTag__m_processInvalidation_0 1 1
 AuthenticationTag__m_doStartTag_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringUtil=0 l_request=0 l_stringBuffer=0 jret_N82423=0 l_e=0
+    local -i l_stringUtil=0 l_request=0 l_stringBuffer=0 jret_N82445=0 l_e=0
     while true; do
         (( l_stringUtil = StringUtil__s_getInstance_0() ))
         if (( (jexc != 0) )); then
@@ -746,11 +746,11 @@ AuthenticationTag__m_doStartTag_0() {
                 elif (( (jexc != 0) )); then
                     break
                 fi
-                (( jret_N82423 = jm_invalidateSession_0(this) ))
+                (( jret_N82445 = jm_invalidateSession_0(this) ))
                 if (( (jexc != 0) )); then
                     break
                 fi
-                (( jret_N82423 )); return
+                (( jret_N82445 )); return
             elif (( (jexc != 0) )); then
                 break
             else

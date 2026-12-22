@@ -212,7 +212,7 @@ MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int()
 functions -M MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int 7 7
 MediaUtil__s_getImageBufferPropertyHashMap_1__pO() {
     local -i p_bufferedImage=${1/#$jMIN/$jMINX}
-    local -i l_bufferedImage=0 l_hashMap=0 l_propertyStringArray=0 l_index=0 jfirst_N74084=0 l_propertyObject=0
+    local -i l_bufferedImage=0 l_hashMap=0 l_propertyStringArray=0 l_index=0 jfirst_N74106=0 l_propertyObject=0
     (( MediaUtil__clinit() ))
     (( l_bufferedImage = p_bufferedImage ))
     (( l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
@@ -225,12 +225,12 @@ MediaUtil__s_getImageBufferPropertyHashMap_1__pO() {
     fi
     if (( jt(jb((l_propertyStringArray != 0))) )); then
         (( l_index = 0 ))
-        (( jfirst_N74084 = 1 ))
+        (( jfirst_N74106 = 1 ))
         while true; do
-            if (( (!jfirst_N74084) )); then
+            if (( (!jfirst_N74106) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N74084 = 0 ))
+            (( jfirst_N74106 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(l_propertyStringArray))))) || (jexc != 0)) )); then
                 break
             fi

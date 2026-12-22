@@ -252,7 +252,7 @@ BasicWorkFlow__m_toHashMap_0() {
 functions -M BasicWorkFlow__m_toHashMap_0 1 1
 BasicWorkFlow__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_keySet=0 l_node=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N76435=0 l_name=0 l_value=0 l_e=0
+    local -i l_document=0 l_hashMap=0 l_keySet=0 l_node=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N76457=0 l_name=0 l_value=0 l_e=0
     (( l_document = p_document ))
     while true; do
         (( l_hashMap = jm_toHashMap_0(this) ))
@@ -276,12 +276,12 @@ BasicWorkFlow__m_toXmlNode_1__pO__xDocument() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N76435 = 1 ))
+        (( jfirst_N76457 = 1 ))
         while true; do
-            if (( (!jfirst_N76435) )); then
+            if (( (!jfirst_N76457) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N76435 = 0 ))
+            (( jfirst_N76457 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -381,7 +381,7 @@ BasicWorkFlow__m_isValid_0() {
 functions -M BasicWorkFlow__m_isValid_0 1 1
 BasicWorkFlow__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 jret_N77774=0 l_e=0
+    local -i l_stringBuffer=0 jret_N77796=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
@@ -393,11 +393,11 @@ BasicWorkFlow__m_validationInfo_0() {
                 break
             fi
         fi
-        (( jret_N77774 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N77796 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N77774 )); return
+        (( jret_N77796 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

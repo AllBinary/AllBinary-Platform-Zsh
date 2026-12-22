@@ -78,17 +78,17 @@ GameOptionsFormFactory__s_getInstance_0() {
 functions -M GameOptionsFormFactory__s_getInstance_0 0 0
 GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor() {
     local -i this=${1/#$jMIN/$jMINX} p_commandListener=${2/#$jMIN/$jMINX} p_title=${3/#$jMIN/$jMINX} p_backgrounBasicColor=${4/#$jMIN/$jMINX} p_foregroundBasicColor=${5/#$jMIN/$jMINX}
-    local -i l_commandListener=0 l_title=0 l_backgrounBasicColor=0 l_foregroundBasicColor=0 jret_N76084=0 l_e=0 l_commonStrings=0
+    local -i l_commandListener=0 l_title=0 l_backgrounBasicColor=0 l_foregroundBasicColor=0 jret_N76118=0 l_e=0 l_commonStrings=0
     (( l_commandListener = p_commandListener ))
     (( l_title = p_title ))
     (( l_backgrounBasicColor = p_backgrounBasicColor ))
     (( l_foregroundBasicColor = p_foregroundBasicColor ))
     while true; do
-        (( jret_N76084 = GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor) ))
+        (( jret_N76118 = GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N76084 )); return
+        (( jret_N76118 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

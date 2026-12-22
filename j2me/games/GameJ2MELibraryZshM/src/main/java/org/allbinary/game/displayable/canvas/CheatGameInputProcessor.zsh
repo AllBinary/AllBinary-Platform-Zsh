@@ -80,7 +80,7 @@ CheatGameInputProcessor__new_1() {
 functions -M CheatGameInputProcessor__new_1 1 1
 CheatGameInputProcessor__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_gameLayerManager=0 l_list=0 l_size=0 l_index=0 jfirst_N83259=0 l_anyType=0 l_key=0 l_e=0
+    local -i l_gameLayerManager=0 l_list=0 l_size=0 l_index=0 jfirst_N83281=0 l_anyType=0 l_key=0 l_e=0
     while true; do
         (( l_gameLayerManager = jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(this)) ))
         if (( (jexc != 0) )); then
@@ -95,12 +95,12 @@ CheatGameInputProcessor__m_update_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N83259 = 1 ))
+        (( jfirst_N83281 = 1 ))
         while true; do
-            if (( (!jfirst_N83259) )); then
+            if (( (!jfirst_N83281) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N83259 = 0 ))
+            (( jfirst_N83281 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi

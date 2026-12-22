@@ -126,7 +126,7 @@ HighScoreUtil__m_update_1__pS() {
 functions -M HighScoreUtil__m_update_1__pS 2 2
 HighScoreUtil__m_saveHighScore_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_highScores=0 l_highScoresAsString=0 l_index=0 jfirst_N80369=0
+    local -i l_size=0 l_highScores=0 l_highScoresAsString=0 l_index=0 jfirst_N80391=0
     (( jm_putF_3__hSOS__xString_Any_String(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), jgetf_START(HighScoreUtil__uget_commonStrings(this))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), HighScoreUtil__uget_highScore(this)))), this, jr_str(jr_lit(jls_a3e56dd859883685))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -149,12 +149,12 @@ HighScoreUtil__m_saveHighScore_0() {
     (( l_highScores = 0 ))
     (( l_highScoresAsString = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N80369 = 1 ))
+    (( jfirst_N80391 = 1 ))
     while true; do
-        if (( (!jfirst_N80369) )); then
+        if (( (!jfirst_N80391) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80369 = 0 ))
+        (( jfirst_N80391 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

@@ -178,7 +178,7 @@ GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int() {
     elif (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendItem_2__hOO__xForm_LcduiItem(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup) ))
+    (( jm_appendItem_2__hOO__xCommandForm_LcduiItem(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -187,7 +187,7 @@ GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int() {
 functions -M GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int 4 4
 GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX} p_name=${3/#$jMIN/$jMINX} p_option=${4/#$jMIN/$jMINX}
-    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_NAME=0 l_choiceGroup=0 l_size=0 l_anyType=0 l_index=0 jfirst_N80384=0
+    local -i l_list=0 l_name=0 l_option=0 l_METHOD_NAME=0 l_NAME=0 l_choiceGroup=0 l_size=0 l_anyType=0 l_index=0 jfirst_N80418=0
     (( l_list = p_list ))
     (( l_name = p_name ))
     (( l_option = p_option ))
@@ -203,12 +203,12 @@ GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int() {
     fi
     (( l_anyType = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N80384 = 1 ))
+    (( jfirst_N80418 = 1 ))
     while true; do
-        if (( (!jfirst_N80384) )); then
+        if (( (!jfirst_N80418) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80384 = 0 ))
+        (( jfirst_N80418 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

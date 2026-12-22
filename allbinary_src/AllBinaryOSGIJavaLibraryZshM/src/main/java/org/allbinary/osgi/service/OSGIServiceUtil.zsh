@@ -78,7 +78,7 @@ OSGIServiceUtil__new_0() {
 functions -M OSGIServiceUtil__new_0 0 0
 OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA() {
     local -i this=${1/#$jMIN/$jMINX} p_bundleContext=${2/#$jMIN/$jMINX} p_serviceReferences=${3/#$jMIN/$jMINX}
-    local -i l_bundleContext=0 l_serviceReferences=0 l_vector=0 l_size=0 l_index=0 jfirst_N68857=0 l_serviceReference=0 l_osgiServiceInterface=0
+    local -i l_bundleContext=0 l_serviceReferences=0 l_vector=0 l_size=0 l_index=0 jfirst_N68879=0 l_serviceReference=0 l_osgiServiceInterface=0
     (( l_bundleContext = p_bundleContext ))
     (( l_serviceReferences = p_serviceReferences ))
     (( l_vector = BasicArrayListD__new_0() ))
@@ -95,12 +95,12 @@ OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferen
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N68857 = 1 ))
+        (( jfirst_N68879 = 1 ))
         while true; do
-            if (( (!jfirst_N68857) )); then
+            if (( (!jfirst_N68879) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N68857 = 0 ))
+            (( jfirst_N68879 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi

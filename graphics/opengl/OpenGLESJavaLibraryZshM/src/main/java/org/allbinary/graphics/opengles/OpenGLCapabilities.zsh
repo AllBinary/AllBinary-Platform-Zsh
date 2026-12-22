@@ -181,7 +181,7 @@ OpenGLCapabilities__m_requireInitialization_0() {
 functions -M OpenGLCapabilities__m_requireInitialization_0 1 1
 OpenGLCapabilities__m_initCapabilities_1__pO__xGL10() {
     local -i this=${1/#$jMIN/$jMINX} p_gl=${2/#$jMIN/$jMINX}
-    local -i l_gl=0 l_METHOD_NAME=0 l_features=0 l_openGLFeatureFactory=0 l_openGLImageSpecificFactory=0 l_stringBuffer=0 l_GL_SHADING_LANGUAGE_VERSION=0 l_startIndex=0 l_e=0 l_commonStrings=0 l_stringUtil=0 l_maxTextureSizeArray=0
+    local -i l_gl=0 l_METHOD_NAME=0 l_features=0 l_openGLFeatureFactory=0 l_openGLImageSpecificFactory=0 l_stringBuffer=0 l_GL_SHADING_LANGUAGE_VERSION=0 l_fixedES=0 l_startIndex=0 l_e=0 l_commonStrings=0 l_stringUtil=0 l_maxTextureSizeArray=0
     (( l_gl = p_gl ))
     (( l_METHOD_NAME = jr_str(jr_lit(jls_bbe89c68f33dede6)) ))
     while true; do
@@ -206,7 +206,11 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10() {
             break
         fi
         (( l_GL_SHADING_LANGUAGE_VERSION = 35724 ))
-        (( OpenGLCapabilities__uset_glShaderVersionString(this, jm_glGetString_1__hI__xint(l_gl, l_GL_SHADING_LANGUAGE_VERSION)) ))
+        (( l_fixedES = jb((jt(jb((OpenGLCapabilities__uget_glVersionString(this) != 0))) && jt((jb((jt(jb((jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_6b06db1bd591a9c7)))) || jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_06daa7297e0648d2))))))) || jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_7195cc5e6ec559e7)))))))))) ))
+        if (( (jexc != 0) )); then
+            break
+        fi
+        (( OpenGLCapabilities__uset_glShaderVersionString(this, (jt(l_fixedES) ? 0 : jm_glGetString_1__hI__xint(l_gl, l_GL_SHADING_LANGUAGE_VERSION))) ))
         if (( (jexc != 0) )); then
             break
         fi
@@ -306,6 +310,22 @@ OpenGLCapabilities__m_initCapabilities_1__pO__xGL10() {
             break
         elif (( (jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_6c339dfbce2c15dd))) >= 0))) && (jexc == 0)) )); then
             (( OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this)) ))
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_acd9bd20c1423e52)))) && (jexc == 0)) )); then
+            (( OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_2_0(this)) ))
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_5912f28bb4da3412)))) && (jexc == 0)) )); then
+            (( OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_0(this)) ))
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_685b102116c51d30)))) && (jexc == 0)) )); then
+            (( OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_1(this)) ))
+        elif (( (jexc != 0) )); then
+            break
+        elif (( (jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(jr_lit(jls_4bef7ca6426f95d8)))) && (jexc == 0)) )); then
+            (( OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_2(this)) ))
         elif (( (jexc != 0) )); then
             break
         else
@@ -555,7 +575,7 @@ OpenGLCapabilities__m_isTextureSizeValid_1__pI() {
 functions -M OpenGLCapabilities__m_isTextureSizeValid_1__pI 2 2
 OpenGLCapabilities__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_commonSeps=0 l_stringBuffer=0 l_tokenizer=0 l_list=0 l_size=0 l_index=0 jfirst_N81481=0 l_e=0 l_commonStrings=0
+    local -i l_commonSeps=0 l_stringBuffer=0 l_tokenizer=0 l_list=0 l_size=0 l_index=0 jfirst_N82038=0 l_e=0 l_commonStrings=0
     (( l_commonSeps = CommonSeps__s_getInstance_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -654,12 +674,12 @@ OpenGLCapabilities__m_toString_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N81481 = 1 ))
+        (( jfirst_N82038 = 1 ))
         while true; do
-            if (( (!jfirst_N81481) )); then
+            if (( (!jfirst_N82038) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N81481 = 0 ))
+            (( jfirst_N82038 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -708,11 +728,18 @@ typeset -ga jls_d8512c5e3161a690=(85 110 107)
 typeset -ga jls_e18f9e7875910cb5=(71 76 95 65 82 66 95 115 104 97 100 105 110 103 95 108 97 110 103 117 97 103 101 95 49 48 48)
 typeset -ga jls_c927a73c9190b16b=(71 76 95 69 88 84 95 103 112 117 95 115 104 97 100 101 114 52)
 typeset -ga jls_bbe89c68f33dede6=(105 110 105 116 71 76 67 97 112 97 98 105 108 105 116 105 101 115)
+typeset -ga jls_6b06db1bd591a9c7=(79 112 101 110 71 76 32 69 83 45 67 77 32 49 46)
+typeset -ga jls_06daa7297e0648d2=(79 112 101 110 71 76 32 69 83 45 67 76 32 49 46)
+typeset -ga jls_7195cc5e6ec559e7=(79 112 101 110 71 76 32 69 83 32 49 46)
 typeset -ga jls_b4e38f62a7d6c1b1=(112 105 120 101 108 102 108 105 110 103 101 114)
 typeset -ga jls_14093f6a314f3fd6=(80 114 111 98 97 98 108 121 32 78 111 116 32 102 111 114 32)
 typeset -ga jls_4b295e30ef867a43=(80 114 111 98 97 98 108 121 32 102 111 114 32)
 typeset -ga jls_dabf99f263223979=(32 49 46 48)
 typeset -ga jls_6c339dfbce2c15dd=(32 49 46 49)
+typeset -ga jls_acd9bd20c1423e52=(79 112 101 110 71 76 32 69 83 32 50 46 48)
+typeset -ga jls_5912f28bb4da3412=(79 112 101 110 71 76 32 69 83 32 51 46 48)
+typeset -ga jls_685b102116c51d30=(79 112 101 110 71 76 32 69 83 32 51 46 49)
+typeset -ga jls_4bef7ca6426f95d8=(79 112 101 110 71 76 32 69 83 32 51 46 50)
 typeset -ga jls_7eb9a49f3e31ed87=(86 66 79 58 63)
 typeset -ga jls_c1fcfbc1bafaf689=(124 124)
 typeset -ga jls_abf0d5bc728599a8=(86 66 79 32 105 109 112 108 101 109 101 110 116 97 116 105 111 110 32 119 97 115 32 100 101 116 101 99 116 101 100 44 32 98 117 116 32 100 105 115 97 98 108 101 100 32 98 121 32 100 101 102 97 117 108 116 32 102 111 114 32 65 110 100 114 111 105 100)

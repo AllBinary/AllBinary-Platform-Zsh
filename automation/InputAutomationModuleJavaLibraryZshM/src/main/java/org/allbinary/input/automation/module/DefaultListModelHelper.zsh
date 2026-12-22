@@ -62,7 +62,7 @@ DefaultListModelHelper__new_0() {
 functions -M DefaultListModelHelper__new_0 0 0
 DefaultListModelHelper__m_initDefaultModelList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N67626=0 l_moduleName=0
+    local -i l_size=0 l_index=0 jfirst_N67648=0 l_moduleName=0
     (( DefaultListModelHelper__uset_defaultListModel(this, DefaultListModel__new_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -72,12 +72,12 @@ DefaultListModelHelper__m_initDefaultModelList_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N67626 = 1 ))
+    (( jfirst_N67648 = 1 ))
     while true; do
-        if (( (!jfirst_N67626) )); then
+        if (( (!jfirst_N67648) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N67626 = 0 ))
+        (( jfirst_N67648 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

@@ -399,7 +399,7 @@ StartCanvas__m_getCustomCommands_0() {
 functions -M StartCanvas__m_getCustomCommands_0 1 1
 StartCanvas__m_initCommands_1__pO__xCommandListener() {
     local -i this=${1/#$jMIN/$jMINX} p_cmdListener=${2/#$jMIN/$jMINX}
-    local -i l_cmdListener=0 l_commandArray=0 l_size=0 l_index=0 jfirst_N100759=0
+    local -i l_cmdListener=0 l_commandArray=0 l_size=0 l_index=0 jfirst_N100787=0
     (( l_cmdListener = p_cmdListener ))
     (( jm_removeAllCommands_0(this) ))
     if (( (jexc != 0) )); then
@@ -414,12 +414,12 @@ StartCanvas__m_initCommands_1__pO__xCommandListener() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N100759 = 1 ))
+    (( jfirst_N100787 = 1 ))
     while true; do
-        if (( (!jfirst_N100759) )); then
+        if (( (!jfirst_N100787) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N100759 = 0 ))
+        (( jfirst_N100787 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

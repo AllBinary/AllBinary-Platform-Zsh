@@ -142,7 +142,7 @@ AllBinaryArrayImageRotationAnimationFactory__m_initDXY_2__pII() {
 functions -M AllBinaryArrayImageRotationAnimationFactory__m_initDXY_2__pII 3 3
 AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI() {
     local -i this=${1/#$jMIN/$jMINX} p_instanceId=${2/#$jMIN/$jMINX}
-    local -i l_instanceId=0 l_scaledImageArray=0 l_size=0 l_image=0 l_index=0 jfirst_N74642=0
+    local -i l_instanceId=0 l_scaledImageArray=0 l_size=0 l_image=0 l_index=0 jfirst_N74636=0
     (( l_instanceId = p_instanceId ))
     (( l_scaledImageArray = jr_newArray(jr_alen(AllBinaryArrayImageRotationAnimationFactory__uget_imageArray(this))) ))
     if (( (jexc != 0) )); then
@@ -157,12 +157,12 @@ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74642 = 1 ))
+    (( jfirst_N74636 = 1 ))
     while true; do
-        if (( (!jfirst_N74642) )); then
+        if (( (!jfirst_N74636) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74642 = 0 ))
+        (( jfirst_N74636 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

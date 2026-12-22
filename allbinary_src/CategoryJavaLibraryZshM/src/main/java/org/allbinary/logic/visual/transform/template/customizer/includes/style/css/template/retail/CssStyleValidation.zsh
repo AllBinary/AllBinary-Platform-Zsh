@@ -118,7 +118,7 @@ CssStyleValidation__new_b_1() {
 functions -M CssStyleValidation__new_b_1 1 1
 CssStyleValidation__m_isValid_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_isValid=0 l_size=0 l_i=0 jfirst_N72274=0 l_styleValidationInterface=0 l_e=0
+    local -i l_isValid=0 l_size=0 l_i=0 jfirst_N72296=0 l_styleValidationInterface=0 l_e=0
     while true; do
         (( l_isValid = Boolean__sget_TRUE() ))
         if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
@@ -134,12 +134,12 @@ CssStyleValidation__m_isValid_0() {
             break
         fi
         (( l_i = 0 ))
-        (( jfirst_N72274 = 1 ))
+        (( jfirst_N72296 = 1 ))
         while true; do
-            if (( (!jfirst_N72274) )); then
+            if (( (!jfirst_N72296) )); then
                 (( l_i = ji((l_i + 1)) ))
             fi
-            (( jfirst_N72274 = 0 ))
+            (( jfirst_N72296 = 0 ))
             if (( (!jt(jb((l_i < l_size)))) )); then
                 break
             fi
@@ -188,17 +188,17 @@ CssStyleValidation__m_isValid_0() {
 functions -M CssStyleValidation__m_isValid_0 1 1
 CssStyleValidation__m_validationInfo_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 jret_N72990=0 l_e=0
+    local -i l_stringBuffer=0 jret_N73012=0 l_e=0
     while true; do
         (( l_stringBuffer = StringMaker__new_0() ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72990 = jm_toString_0(l_stringBuffer) ))
+        (( jret_N73012 = jm_toString_0(l_stringBuffer) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72990 )); return
+        (( jret_N73012 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
@@ -236,7 +236,7 @@ CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument() {
 functions -M CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument 2 2
 CssStyleValidation__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_styleNode=0 l_size=0 l_i=0 jfirst_N73564=0 l_styleDomNodeInterface=0
+    local -i l_document=0 l_node=0 l_styleNode=0 l_size=0 l_i=0 jfirst_N73586=0 l_styleDomNodeInterface=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, jgetf_NAME(StylesData__s_getInstance_0())) ))
     if (( (jexc != 0) )); then
@@ -255,12 +255,12 @@ CssStyleValidation__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N73564 = 1 ))
+    (( jfirst_N73586 = 1 ))
     while true; do
-        if (( (!jfirst_N73564) )); then
+        if (( (!jfirst_N73586) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N73564 = 0 ))
+        (( jfirst_N73586 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi

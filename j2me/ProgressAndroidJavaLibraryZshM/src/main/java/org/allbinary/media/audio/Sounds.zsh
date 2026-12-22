@@ -70,7 +70,7 @@ Sounds__new_1() {
 functions -M Sounds__new_1 1 1
 Sounds__m_init_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_commonLabels=0 l_progressCanvas=0 l_soundInterfaceArray=0 l_smallIntegerSingletonFactory=0 l_indexInteger=0 l_indexString=0 l_stringBuffer=0 l_i=0 jfirst_N82667=0 l_soundInterfaceCanBeNull=0
+    local -i l_commonLabels=0 l_progressCanvas=0 l_soundInterfaceArray=0 l_smallIntegerSingletonFactory=0 l_indexInteger=0 l_indexString=0 l_stringBuffer=0 l_i=0 jfirst_N82689=0 l_soundInterfaceCanBeNull=0
     (( jm_putF_3__hSOS__xString_Any_String(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_INIT(Sounds__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -102,12 +102,12 @@ Sounds__m_init_0() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N82667 = 1 ))
+    (( jfirst_N82689 = 1 ))
     while true; do
-        if (( (!jfirst_N82667) )); then
+        if (( (!jfirst_N82689) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N82667 = 0 ))
+        (( jfirst_N82689 = 0 ))
         if (( ((!jt(jb((l_i < jr_alen(l_soundInterfaceArray))))) || (jexc != 0)) )); then
             break
         fi
@@ -174,7 +174,7 @@ Sounds__m_init_0() {
 functions -M Sounds__m_init_0 1 1
 Sounds__m_stopAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_soundInterfaceArray=0 l_progressCanvas=0 l_player=0 l_index=0 jfirst_N83829=0
+    local -i l_soundInterfaceArray=0 l_progressCanvas=0 l_player=0 l_index=0 jfirst_N83851=0
     (( jm_putF_3__hSOS__xString_Any_String(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_STOP_ALL(Sounds__uget_soundStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -189,12 +189,12 @@ Sounds__m_stopAll_0() {
     fi
     (( l_player = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N83829 = 1 ))
+    (( jfirst_N83851 = 1 ))
     while true; do
-        if (( (!jfirst_N83829) )); then
+        if (( (!jfirst_N83851) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N83829 = 0 ))
+        (( jfirst_N83851 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_soundInterfaceArray))))) || (jexc != 0)) )); then
             break
         fi
@@ -225,7 +225,7 @@ Sounds__m_stopAll_0() {
 functions -M Sounds__m_stopAll_0 1 1
 Sounds__m_closeAll_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_soundInterfaceArray=0 l_progressCanvas=0 l_player=0 l_index=0 jfirst_N84432=0
+    local -i l_soundInterfaceArray=0 l_progressCanvas=0 l_player=0 l_index=0 jfirst_N84454=0
     (( jm_putF_3__hSOS__xString_Any_String(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(this))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -240,12 +240,12 @@ Sounds__m_closeAll_0() {
     fi
     (( l_player = 0 ))
     (( l_index = 0 ))
-    (( jfirst_N84432 = 1 ))
+    (( jfirst_N84454 = 1 ))
     while true; do
-        if (( (!jfirst_N84432) )); then
+        if (( (!jfirst_N84454) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N84432 = 0 ))
+        (( jfirst_N84454 = 0 ))
         if (( ((!jt(jb((l_index < jr_alen(l_soundInterfaceArray))))) || (jexc != 0)) )); then
             break
         fi

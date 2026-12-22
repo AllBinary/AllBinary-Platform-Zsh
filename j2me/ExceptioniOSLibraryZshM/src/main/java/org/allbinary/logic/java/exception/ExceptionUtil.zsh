@@ -84,20 +84,22 @@ ExceptionUtil__m_getStackTrace_1__pO__xThrowable() {
     local -i this=${1/#$jMIN/$jMINX} p_e=${2/#$jMIN/$jMINX}
     local -i l_e=0 l_bs=0 l_output=0
     (( l_e = p_e ))
-    (( l_bs = ByteArrayOutputStream__new_0() ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( jm_printStackTrace_0(l_e) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    (( l_output = jm_toString_0(l_bs) ))
-    if (( (jexc != 0) )); then
-        (( 0 )); return
-    fi
-    if (( jt(jb((l_output != 0))) )); then
-        (( jr_newString1(l_output) )); return
+    if (( jt(jb((l_e != 0))) )); then
+        (( l_bs = ByteArrayOutputStream__new_0() ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( jm_printStackTrace_0(l_e) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        (( l_output = jm_toString_0(l_bs) ))
+        if (( (jexc != 0) )); then
+            (( 0 )); return
+        fi
+        if (( jt(jb((l_output != 0))) )); then
+            (( jr_newString1(l_output) )); return
+        fi
     fi
     (( ExceptionUtil__uget_NONE(this) )); return
     (( 0 )); return

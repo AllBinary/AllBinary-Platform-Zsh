@@ -33,7 +33,7 @@ StoreFrontUsersStatistics__initFields() {
 functions -M StoreFrontUsersStatistics__initFields 1 1
 StoreFrontUsersStatistics__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFrontInterface=${2/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_userEntityInterface=0 l_userVector=0 l_size=0 l_index=0 jfirst_N70169=0 l_userInterface=0 l_nextUserRole=0 l_currentNumberOfUsersForRole=0
+    local -i l_storeFrontInterface=0 l_userEntityInterface=0 l_userVector=0 l_size=0 l_index=0 jfirst_N70191=0 l_userInterface=0 l_nextUserRole=0 l_currentNumberOfUsersForRole=0
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -61,12 +61,12 @@ StoreFrontUsersStatistics__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N70169 = 1 ))
+    (( jfirst_N70191 = 1 ))
     while true; do
-        if (( (!jfirst_N70169) )); then
+        if (( (!jfirst_N70191) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N70169 = 0 ))
+        (( jfirst_N70191 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -143,7 +143,7 @@ StoreFrontUsersStatistics__m_getNumberOfUsersByRole_1__pS() {
 functions -M StoreFrontUsersStatistics__m_getNumberOfUsersByRole_1__pS 2 2
 StoreFrontUsersStatistics__m_toHashMap_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_hashMap=0 l_setOfUserRoles=0 l_nextUserRole=0 l_userRoleArray=0 l_size=0 l_index=0 jfirst_N71335=0 l_totalForRole=0
+    local -i l_hashMap=0 l_setOfUserRoles=0 l_nextUserRole=0 l_userRoleArray=0 l_size=0 l_index=0 jfirst_N71357=0 l_totalForRole=0
     (( l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -166,12 +166,12 @@ StoreFrontUsersStatistics__m_toHashMap_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71335 = 1 ))
+    (( jfirst_N71357 = 1 ))
     while true; do
-        if (( (!jfirst_N71335) )); then
+        if (( (!jfirst_N71357) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71335 = 0 ))
+        (( jfirst_N71357 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

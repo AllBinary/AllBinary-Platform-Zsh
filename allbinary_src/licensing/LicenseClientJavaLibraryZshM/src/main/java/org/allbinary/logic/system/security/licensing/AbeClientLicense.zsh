@@ -33,7 +33,7 @@ AbeClientLicense__initFields() {
 functions -M AbeClientLicense__initFields 1 1
 AbeClientLicense__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_hashtable=${2/#$jMIN/$jMINX}
-    local -i l_hashtable=0 l_abeClientInformationData=0 l_keyValue=0 l_vector=0 l_size=0 l_index=0 jfirst_N69261=0 l_stringUtil=0 l_licenseTypeString=0
+    local -i l_hashtable=0 l_abeClientInformationData=0 l_keyValue=0 l_vector=0 l_size=0 l_index=0 jfirst_N69283=0 l_stringUtil=0 l_licenseTypeString=0
     (( l_hashtable = p_hashtable ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -77,12 +77,12 @@ AbeClientLicense__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N69261 = 1 ))
+    (( jfirst_N69283 = 1 ))
     while true; do
-        if (( (!jfirst_N69261) )); then
+        if (( (!jfirst_N69283) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N69261 = 0 ))
+        (( jfirst_N69283 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -188,7 +188,7 @@ AbeClientLicense__m_isValid_0() {
 functions -M AbeClientLicense__m_isValid_0 1 1
 AbeClientLicense__m_toString_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_stringBuffer=0 l_BREAK=0 l_serverVector=0 l_size=0 l_index=0 jfirst_N71150=0 l_nextServerString=0
+    local -i l_stringBuffer=0 l_BREAK=0 l_serverVector=0 l_size=0 l_index=0 jfirst_N71172=0 l_nextServerString=0
     (( l_stringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -239,12 +239,12 @@ AbeClientLicense__m_toString_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N71150 = 1 ))
+    (( jfirst_N71172 = 1 ))
     while true; do
-        if (( (!jfirst_N71150) )); then
+        if (( (!jfirst_N71172) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N71150 = 0 ))
+        (( jfirst_N71172 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

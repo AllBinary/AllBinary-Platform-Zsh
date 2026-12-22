@@ -125,6 +125,12 @@ AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
+        if (( jt(jb((l_title == 0))) )); then
+            (( l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) ))
+            if (( (jexc != 0) )); then
+                (( 0 )); return
+            fi
+        fi
         (( jm_putF_3__hSOS__xString_Any_String(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(jm_append_1__hS__xString(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return

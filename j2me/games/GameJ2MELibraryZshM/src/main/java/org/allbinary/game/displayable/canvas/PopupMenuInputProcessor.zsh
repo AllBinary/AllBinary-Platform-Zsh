@@ -100,7 +100,7 @@ PopupMenuInputProcessor__m_processInput_1__pI() {
 functions -M PopupMenuInputProcessor__m_processInput_1__pI 2 2
 PopupMenuInputProcessor__m_processInputList_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_motionInputsIndex=0 l_list=0 l_size=0 l_key=0 l_gameKeyEvent=0 l_index=0 jfirst_N82989=0 l_e=0
+    local -i l_motionInputsIndex=0 l_list=0 l_size=0 l_key=0 l_gameKeyEvent=0 l_index=0 jfirst_N83011=0 l_e=0
     while true; do
         (( l_motionInputsIndex = jm_processMotionInputs_0(this) ))
         if (( (jexc != 0) )); then
@@ -117,12 +117,12 @@ PopupMenuInputProcessor__m_processInputList_0() {
         (( l_key = 0 ))
         (( l_gameKeyEvent = 0 ))
         (( l_index = 0 ))
-        (( jfirst_N82989 = 1 ))
+        (( jfirst_N83011 = 1 ))
         while true; do
-            if (( (!jfirst_N82989) )); then
+            if (( (!jfirst_N83011) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N82989 = 0 ))
+            (( jfirst_N83011 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi

@@ -44,7 +44,7 @@ KeySingletonFactory__sset_keyArray() {
 }
 functions -M KeySingletonFactory__sset_keyArray 1 1
 KeySingletonFactory__clinit() {
-    local -i l_logUtil=0 l_commonStrings=0 l_STATIC_BLOCK=0 l_index=0 jfirst_N74998=0 l_keyAsString=0 l_e=0
+    local -i l_logUtil=0 l_commonStrings=0 l_STATIC_BLOCK=0 l_index=0 jfirst_N75020=0 l_keyAsString=0 l_e=0
     if (( (KeySingletonFactory__sinit != 0) )); then
         (( 0 )); return
     fi
@@ -63,12 +63,12 @@ KeySingletonFactory__clinit() {
     (( l_STATIC_BLOCK = jr_str(jr_lit(jls_f42c51e765af93c8)) ))
     while true; do
         (( l_index = 0 ))
-        (( jfirst_N74998 = 1 ))
+        (( jfirst_N75020 = 1 ))
         while true; do
-            if (( (!jfirst_N74998) )); then
+            if (( (!jfirst_N75020) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N74998 = 0 ))
+            (( jfirst_N75020 = 0 ))
             if (( ((!jt(jb((l_index < jr_alen(KeySingletonFactory__uget_keyArray(0)))))) || (jexc != 0)) )); then
                 break
             fi

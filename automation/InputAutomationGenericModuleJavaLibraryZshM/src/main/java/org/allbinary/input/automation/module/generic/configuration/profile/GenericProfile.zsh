@@ -37,7 +37,7 @@ GenericProfile__initFields() {
 functions -M GenericProfile__initFields 1 1
 GenericProfile__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N72473=0 l_profileNode=0 l_genericProfileDataWorkerType=0
+    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N72495=0 l_profileNode=0 l_genericProfileDataWorkerType=0
     (( l_node = p_node ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -61,12 +61,12 @@ GenericProfile__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N72473 = 1 ))
+    (( jfirst_N72495 = 1 ))
     while true; do
-        if (( (!jfirst_N72473) )); then
+        if (( (!jfirst_N72495) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N72473 = 0 ))
+        (( jfirst_N72495 = 0 ))
         if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
@@ -175,7 +175,7 @@ GenericProfile__m_remove_1__pO__xGenericProfileDataWorkerType() {
 functions -M GenericProfile__m_remove_1__pO__xGenericProfileDataWorkerType 2 2
 GenericProfile__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_size=0 l_index=0 jfirst_N73473=0 l_genericProfileDataWorkerType=0
+    local -i l_document=0 l_node=0 l_size=0 l_index=0 jfirst_N73495=0 l_genericProfileDataWorkerType=0
     (( l_document = p_document ))
     (( l_node = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileData__sget_NAME(), GenericProfile__uget_name(this)) ))
     if (( (jexc != 0) )); then
@@ -186,12 +186,12 @@ GenericProfile__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73473 = 1 ))
+    (( jfirst_N73495 = 1 ))
     while true; do
-        if (( (!jfirst_N73473) )); then
+        if (( (!jfirst_N73495) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73473 = 0 ))
+        (( jfirst_N73495 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

@@ -152,7 +152,7 @@ Replace__m_all_1__pS() {
 functions -M Replace__m_all_1__pS 2 2
 Replace__m_upTo_2__pSI() {
     local -i this=${1/#$jMIN/$jMINX} p_replace=${2/#$jMIN/$jMINX} p_total=${3/#$jMIN/$jMINX}
-    local -i l_replace=0 l_total=0 l_newStringBuffer=0 l_totalNumberOfReplaces=0 l_keys=0 l_values=0 l_keyArray=0 l_size=0 l_index2=0 jfirst_N70929=0 l_foundTotal=0 l_index=0 l_nextKey=0 l_end=0 l_nextSecondKey=0 l_begin2=0 l_begin=0 l_end2=0
+    local -i l_replace=0 l_total=0 l_newStringBuffer=0 l_totalNumberOfReplaces=0 l_keys=0 l_values=0 l_keyArray=0 l_size=0 l_index2=0 jfirst_N70951=0 l_foundTotal=0 l_index=0 l_nextKey=0 l_end=0 l_nextSecondKey=0 l_begin2=0 l_begin=0 l_end2=0
     (( l_replace = p_replace ))
     (( l_total = p_total ))
     (( l_newStringBuffer = StringMaker__new_0() ))
@@ -171,12 +171,12 @@ Replace__m_upTo_2__pSI() {
         (( 0 )); return
     fi
     (( l_index2 = 0 ))
-    (( jfirst_N70929 = 1 ))
+    (( jfirst_N70951 = 1 ))
     while true; do
-        if (( (!jfirst_N70929) )); then
+        if (( (!jfirst_N70951) )); then
             (( l_index2 = ji((l_index2 + 1)) ))
         fi
-        (( jfirst_N70929 = 0 ))
+        (( jfirst_N70951 = 0 ))
         if (( (!jt(jb((l_index2 < l_size)))) )); then
             break
         fi
@@ -312,7 +312,7 @@ Replace__m_upTo_2__pSI() {
 functions -M Replace__m_upTo_2__pSI 3 3
 Replace__m_line_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_replace=${2/#$jMIN/$jMINX}
-    local -i l_replace=0 l_newStringBuffer=0 l_totalNumberOfReplaces=0 l_key=0 l_value=0 l_keyArray=0 l_size=0 l_index2=0 jfirst_N73337=0 l_index=0 l_begin=0 l_end=0
+    local -i l_replace=0 l_newStringBuffer=0 l_totalNumberOfReplaces=0 l_key=0 l_value=0 l_keyArray=0 l_size=0 l_index2=0 jfirst_N73359=0 l_index=0 l_begin=0 l_end=0
     (( l_replace = p_replace ))
     (( l_newStringBuffer = StringMaker__new_0() ))
     if (( (jexc != 0) )); then
@@ -330,12 +330,12 @@ Replace__m_line_1__pS() {
         (( 0 )); return
     fi
     (( l_index2 = 0 ))
-    (( jfirst_N73337 = 1 ))
+    (( jfirst_N73359 = 1 ))
     while true; do
-        if (( (!jfirst_N73337) )); then
+        if (( (!jfirst_N73359) )); then
             (( l_index2 = ji((l_index2 + 1)) ))
         fi
-        (( jfirst_N73337 = 0 ))
+        (( jfirst_N73359 = 0 ))
         if (( (!jt(jb((l_index2 < l_size)))) )); then
             break
         fi

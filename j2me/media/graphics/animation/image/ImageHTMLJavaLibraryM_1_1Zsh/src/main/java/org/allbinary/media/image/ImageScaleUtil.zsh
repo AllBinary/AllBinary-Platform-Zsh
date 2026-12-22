@@ -156,7 +156,7 @@ ImageScaleUtil__m_createImageInternal_3__pODD__xImage_float_float() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_drawImage_9__hOIIIIIIII__xImage_int_int_int_int_int_int_int_int(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
+        (( jm_drawImage_9__hOIIIIIIII__xCoreImage_int_int_int_int_int_int_int_int(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage)) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi

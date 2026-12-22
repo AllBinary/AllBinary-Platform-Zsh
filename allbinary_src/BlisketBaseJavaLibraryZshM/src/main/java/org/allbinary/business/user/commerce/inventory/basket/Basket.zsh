@@ -127,7 +127,7 @@ Basket__m_adjustItem_2__pSS() {
 functions -M Basket__m_adjustItem_2__pSS 3 3
 Basket__m_getTotalWeight_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_itemsAndNumberInBasket=0 l_totalWeight=0 l_items=0 l_product=0 l_weightFloat=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N73358=0
+    local -i l_itemsAndNumberInBasket=0 l_totalWeight=0 l_items=0 l_product=0 l_weightFloat=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N73380=0
     (( l_itemsAndNumberInBasket = jm_getItems_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -152,12 +152,12 @@ Basket__m_getTotalWeight_0() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N73358 = 1 ))
+        (( jfirst_N73380 = 1 ))
         while true; do
-            if (( (!jfirst_N73358) )); then
+            if (( (!jfirst_N73380) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N73358 = 0 ))
+            (( jfirst_N73380 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi
@@ -225,7 +225,7 @@ Basket__m_getNumberOf_1__pS() {
 functions -M Basket__m_getNumberOf_1__pS 2 2
 Basket__m_getSubTotal_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_itemsAndNumberInBasket=0 l_subTotal=0 l_items=0 l_inventoryEntityFactory=0 l_inventoryEntity=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N74595=0 l_product=0 l_itemInterface=0 l_productTotal=0
+    local -i l_itemsAndNumberInBasket=0 l_subTotal=0 l_items=0 l_inventoryEntityFactory=0 l_inventoryEntity=0 l_itemArray=0 l_size=0 l_index=0 jfirst_N74617=0 l_product=0 l_itemInterface=0 l_productTotal=0
     (( l_itemsAndNumberInBasket = jm_getItems_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -256,12 +256,12 @@ Basket__m_getSubTotal_0() {
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N74595 = 1 ))
+        (( jfirst_N74617 = 1 ))
         while true; do
-            if (( (!jfirst_N74595) )); then
+            if (( (!jfirst_N74617) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N74595 = 0 ))
+            (( jfirst_N74617 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi

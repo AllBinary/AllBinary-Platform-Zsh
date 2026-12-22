@@ -74,7 +74,7 @@ BasketTag__m_setStoreName_1__pS() {
 functions -M BasketTag__m_setStoreName_1__pS 2 2
 BasketTag__m_isBasketEmpty_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 jret_N71060=0 l_e=0
+    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 jret_N71082=0 l_e=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOO__xHashMap_PageContext(BasketHelperFactory__new_0(), BasketTag__uget_propertiesHashMap(this), BasketTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -88,11 +88,11 @@ BasketTag__m_isBasketEmpty_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71060 = jm_booleanValue_0(l_emptyBoolean) ))
+        (( jret_N71082 = jm_booleanValue_0(l_emptyBoolean) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71060 )); return
+        (( jret_N71082 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -123,7 +123,7 @@ BasketTag__m_isBasketEmpty_0() {
 functions -M BasketTag__m_isBasketEmpty_0 1 1
 BasketTag__m_addItemToBasket_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 jret_N71607=0 l_e=0 l_error=0
+    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 jret_N71629=0 l_e=0 l_error=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOO__xHashMap_PageContext(BasketRequestHelperFactory__new_0(), BasketTag__uget_propertiesHashMap(this), BasketTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -137,11 +137,11 @@ BasketTag__m_addItemToBasket_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71607 = jm_booleanValue_0(l_emptyBoolean) ))
+        (( jret_N71629 = jm_booleanValue_0(l_emptyBoolean) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N71607 )); return
+        (( jret_N71629 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -173,7 +173,7 @@ BasketTag__m_addItemToBasket_0() {
 functions -M BasketTag__m_addItemToBasket_0 1 1
 BasketTag__m_removeItemFromBasket_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 jret_N72189=0 l_e=0 l_error=0
+    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 jret_N72211=0 l_e=0 l_error=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOO__xHashMap_PageContext(BasketRequestHelperFactory__new_0(), BasketTag__uget_propertiesHashMap(this), BasketTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -187,11 +187,11 @@ BasketTag__m_removeItemFromBasket_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72189 = jm_booleanValue_0(l_emptyBoolean) ))
+        (( jret_N72211 = jm_booleanValue_0(l_emptyBoolean) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72189 )); return
+        (( jret_N72211 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then
@@ -223,7 +223,7 @@ BasketTag__m_removeItemFromBasket_0() {
 functions -M BasketTag__m_removeItemFromBasket_0 1 1
 BasketTag__m_adjustBasket_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 jret_N72771=0 l_e=0 l_error=0
+    local -i l_anyType=0 l_method=0 l_emptyBoolean=0 jret_N72793=0 l_e=0 l_error=0
     while true; do
         (( l_anyType = jm_getInstance_2__hOO__xHashMap_PageContext(BasketRequestHelperFactory__new_0(), BasketTag__uget_propertiesHashMap(this), BasketTag__uget_pageContext(this)) ))
         if (( (jexc != 0) )); then
@@ -237,11 +237,11 @@ BasketTag__m_adjustBasket_0() {
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72771 = jm_booleanValue_0(l_emptyBoolean) ))
+        (( jret_N72793 = jm_booleanValue_0(l_emptyBoolean) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N72771 )); return
+        (( jret_N72793 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_LicensingException))) )); then

@@ -172,19 +172,19 @@ GenericProfiles__new_1() {
 functions -M GenericProfiles__new_1 1 1
 GenericProfiles__m_initProfiles_1__pO__xNode() {
     local -i this=${1/#$jMIN/$jMINX} p_node=${2/#$jMIN/$jMINX}
-    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N73266=0 l_profileNameNode=0 l_genericProfile=0
+    local -i l_node=0 l_nodeList=0 l_index=0 jfirst_N73288=0 l_profileNameNode=0 l_genericProfile=0
     (( l_node = p_node ))
     (( l_nodeList = jm_getChildNodes_0(l_node) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N73266 = 1 ))
+    (( jfirst_N73288 = 1 ))
     while true; do
-        if (( (!jfirst_N73266) )); then
+        if (( (!jfirst_N73288) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N73266 = 0 ))
+        (( jfirst_N73288 = 0 ))
         if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi
@@ -291,7 +291,7 @@ GenericProfiles__m_remove_1__pS() {
 functions -M GenericProfiles__m_remove_1__pS 2 2
 GenericProfiles__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_node=0 l_set=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N74780=0 l_genericProfile=0
+    local -i l_document=0 l_node=0 l_set=0 l_nameArray=0 l_size=0 l_index=0 jfirst_N74802=0 l_genericProfile=0
     (( l_document = p_document ))
     (( l_node = jm_createElement_1__hS(l_document, GenericProfilesData__sget_NAME()) ))
     if (( (jexc != 0) )); then
@@ -310,12 +310,12 @@ GenericProfiles__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74780 = 1 ))
+    (( jfirst_N74802 = 1 ))
     while true; do
-        if (( (!jfirst_N74780) )); then
+        if (( (!jfirst_N74802) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74780 = 0 ))
+        (( jfirst_N74802 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

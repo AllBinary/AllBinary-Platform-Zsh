@@ -114,7 +114,7 @@ HighScoresCanvasLevelChangeInputProcessor__m_close_0() {
 functions -M HighScoresCanvasLevelChangeInputProcessor__m_close_0 1 1
 HighScoresCanvasLevelChangeInputProcessor__m_update_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N80096=0 l_anyType=0 l_key=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N80118=0 l_anyType=0 l_key=0
     (( l_list = jm_getGameKeyEventList_0(this) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
@@ -124,12 +124,12 @@ HighScoresCanvasLevelChangeInputProcessor__m_update_0() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80096 = 1 ))
+    (( jfirst_N80118 = 1 ))
     while true; do
-        if (( (!jfirst_N80096) )); then
+        if (( (!jfirst_N80118) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80096 = 0 ))
+        (( jfirst_N80118 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

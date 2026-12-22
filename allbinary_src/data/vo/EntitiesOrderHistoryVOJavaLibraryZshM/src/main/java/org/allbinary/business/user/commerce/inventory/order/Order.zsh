@@ -336,7 +336,7 @@ Order__m_toHashMapOrder_0() {
 functions -M Order__m_toHashMapOrder_0 1 1
 Order__m_toXmlNode_1__pO__xDocument() {
     local -i this=${1/#$jMIN/$jMINX} p_document=${2/#$jMIN/$jMINX}
-    local -i l_document=0 l_hashMap=0 l_keySet=0 l_keyArray=0 l_size=0 l_node=0 l_i=0 jfirst_N75555=0 l_name=0 l_value=0
+    local -i l_document=0 l_hashMap=0 l_keySet=0 l_keyArray=0 l_size=0 l_node=0 l_i=0 jfirst_N75577=0 l_name=0 l_value=0
     (( l_document = p_document ))
     (( l_hashMap = jm_toHashMapOrder_0(this) ))
     if (( (jexc != 0) )); then
@@ -359,12 +359,12 @@ Order__m_toXmlNode_1__pO__xDocument() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N75555 = 1 ))
+    (( jfirst_N75577 = 1 ))
     while true; do
-        if (( (!jfirst_N75555) )); then
+        if (( (!jfirst_N75577) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N75555 = 0 ))
+        (( jfirst_N75577 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi

@@ -144,7 +144,7 @@ InventoryEntity__m_delete_1__pS() {
 functions -M InventoryEntity__m_delete_1__pS 2 2
 InventoryEntity__m_getItems_1__pO__xStoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFrontInterface=${2/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_itemVector=0 l_keysAndValues=0 l_itemHashMapVector=0 l_size=0 l_i=0 jfirst_N76213=0 l_itemHashMap=0 l_category=0
+    local -i l_storeFrontInterface=0 l_itemVector=0 l_keysAndValues=0 l_itemHashMapVector=0 l_size=0 l_i=0 jfirst_N76235=0 l_itemHashMap=0 l_category=0
     (( l_storeFrontInterface = p_storeFrontInterface ))
     if (( (jt(jm_contains_1__hO__xAny(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) && (jexc == 0)) )); then
         (( jm_putF_3__hSOS__xString_Any_String(InventoryEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_78332abfc81e17c1)), jm_getName_0(l_storeFrontInterface)), this, jr_str(jr_lit(jls_17aed68704acc77d))) ))
@@ -171,12 +171,12 @@ InventoryEntity__m_getItems_1__pO__xStoreFrontInterface() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N76213 = 1 ))
+    (( jfirst_N76235 = 1 ))
     while true; do
-        if (( (!jfirst_N76213) )); then
+        if (( (!jfirst_N76235) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N76213 = 0 ))
+        (( jfirst_N76235 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi

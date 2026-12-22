@@ -91,7 +91,7 @@ SaveGameForm__init_4() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_appendItem_2__hOO__xForm_LcduiItem(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str(jr_lit(jls_5e76f9640107b2bb)), l_timeString, 30, TextField__sget_ANY())) ))
+    (( jm_appendItem_2__hOO__xCommandForm_LcduiItem(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str(jr_lit(jls_5e76f9640107b2bb)), l_timeString, 30, TextField__sget_ANY())) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

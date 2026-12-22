@@ -147,12 +147,12 @@ TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface() {
 functions -M TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface 2 2
 TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject() {
     local -i this=${1/#$jMIN/$jMINX} p_eventObject=${2/#$jMIN/$jMINX}
-    local -i l_eventObject=0 l_index=0 jfirst_N69558=0 l_terrainEventListener=0 l_e=0
+    local -i l_eventObject=0 l_index=0 jfirst_N69580=0 l_terrainEventListener=0 l_e=0
     (( l_eventObject = p_eventObject ))
     (( l_index = jm_size_0(TerrainEventHandler__uget_list(this)) ))
-    (( jfirst_N69558 = 1 ))
+    (( jfirst_N69580 = 1 ))
     while true; do
-        (( jfirst_N69558 = 0 ))
+        (( jfirst_N69580 = 0 ))
         if (( ((!jt(jb(((l_index = ((((l_index - 1) & 4294967295) ^ 2147483648) - 2147483648)) >= 0)))) || (jexc != 0)) )); then
             break
         fi

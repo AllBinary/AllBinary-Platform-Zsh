@@ -104,11 +104,11 @@ ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int() {
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( l_image2 = jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_Canvas_int(this, l_originalImage, l_image, l_canvas, l_totalAngle) ))
+        (( l_image2 = jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CoreCanvas_int(this, l_originalImage, l_image, l_canvas, l_totalAngle) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_drawImage_3__hOOO__xImage_Image_Canvas(this, l_originalImage, l_image, l_canvas) ))
+        (( jm_drawImage_3__hOOO__xImage_Image_CoreCanvas(this, l_originalImage, l_image, l_canvas) ))
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
@@ -125,7 +125,7 @@ ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int() {
     (( 0 )); return
 }
 functions -M ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int 4 4
-ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_Canvas_int() {
+ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_CoreCanvas_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_canvasSurface=${4/#$jMIN/$jMINX} p_totalAngle=${5/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0 l_canvasSurface=0 l_totalAngle=0
     (( l_originalImage = p_originalImage ))
@@ -145,7 +145,7 @@ ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_Canvas
         if (( (jexc != 0) )); then
             (( 0 )); return
         fi
-        (( jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_Canvas_int(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle) )); return
+        (( jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CoreCanvas_int(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle) )); return
     elif (( (jexc != 0) )); then
         (( 0 )); return
     else
@@ -153,8 +153,8 @@ ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_Canvas
     fi
     (( 0 )); return
 }
-functions -M ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_Canvas_int 5 5
-ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_Canvas_int() {
+functions -M ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_CoreCanvas_int 5 5
+ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_CoreCanvas_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_canvasSurface=${4/#$jMIN/$jMINX} p_totalAngle=${5/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0 l_canvasSurface=0 l_totalAngle=0
     (( l_originalImage = p_originalImage ))
@@ -174,8 +174,8 @@ ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_Canvas_int(
     fi
     (( 0 )); return
 }
-functions -M ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_Canvas_int 5 5
-ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_Canvas() {
+functions -M ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_CoreCanvas_int 5 5
+ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_CoreCanvas() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_image=${3/#$jMIN/$jMINX} p_canvasSurface=${4/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_image=0 l_canvasSurface=0 l_originalPlayNImage=0 l_originalHTMLImage=0
     (( l_originalImage = p_originalImage ))
@@ -203,7 +203,7 @@ ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_Canvas() {
     fi
     (( 0 )); return
 }
-functions -M ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_Canvas 4 4
+functions -M ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_CoreCanvas 4 4
 ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImage=${2/#$jMIN/$jMINX} p_rotationInDegrees=${3/#$jMIN/$jMINX}
     local -i l_originalImage=0 l_rotationInDegrees=0 l_image=0 l_rotatedImage=0

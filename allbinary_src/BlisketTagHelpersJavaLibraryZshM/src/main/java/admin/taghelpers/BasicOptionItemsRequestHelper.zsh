@@ -282,7 +282,7 @@ BasicOptionItemsRequestHelper__m_getHashMap_0() {
 functions -M BasicOptionItemsRequestHelper__m_getHashMap_0 1 1
 BasicOptionItemsRequestHelper__m_insert_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_calendar=0 l_time=0 l_values=0 l_size=0 l_index=0 jfirst_N75932=0 l_success=0 l_e=0 l_error=0
+    local -i l_calendar=0 l_time=0 l_values=0 l_size=0 l_index=0 jfirst_N75954=0 l_success=0 l_e=0 l_error=0
     while true; do
         (( l_calendar = Calendar__s_getInstance_0() ))
         if (( (jexc != 0) )); then
@@ -305,12 +305,12 @@ BasicOptionItemsRequestHelper__m_insert_0() {
             break
         fi
         (( l_index = 0 ))
-        (( jfirst_N75932 = 1 ))
+        (( jfirst_N75954 = 1 ))
         while true; do
-            if (( (!jfirst_N75932) )); then
+            if (( (!jfirst_N75954) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N75932 = 0 ))
+            (( jfirst_N75954 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi

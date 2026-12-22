@@ -211,7 +211,7 @@ AllBinaryHTMLImageRotationAnimation__m_updateImage_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_rotateImageCanvasSurfaceClear_4__hOOOI__xImage_Image_Canvas_int(AllBinaryHTMLImageRotationAnimation__uget_imageRotationUtil(this), AllBinaryHTMLImageRotationAnimation__uget_originalImage(this), jr_aget(AllBinaryHTMLImageRotationAnimation__uget_twoImages(this), AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex(this)), l_canvasSurface, ji((jm_getAngle_0(AllBinaryHTMLImageRotationAnimation__uget_angleInfo(this)) + 90))) ))
+    (( jm_rotateImageCanvasSurfaceClear_4__hOOOI__xImage_Image_CoreCanvas_int(AllBinaryHTMLImageRotationAnimation__uget_imageRotationUtil(this), AllBinaryHTMLImageRotationAnimation__uget_originalImage(this), jr_aget(AllBinaryHTMLImageRotationAnimation__uget_twoImages(this), AllBinaryHTMLImageRotationAnimation__uget_bufferedImageIndex(this)), l_canvasSurface, ji((jm_getAngle_0(AllBinaryHTMLImageRotationAnimation__uget_angleInfo(this)) + 90))) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -219,7 +219,7 @@ AllBinaryHTMLImageRotationAnimation__m_updateImage_0() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawImage_3__hOOO__xImage_Image_Canvas(AllBinaryHTMLImageRotationAnimation__uget_imageRotationUtil(this), AllBinaryHTMLImageRotationAnimation__uget_originalImage(this), AllBinaryHTMLImageRotationAnimation__uget_imageToShow(this), l_canvasSurface) ))
+    (( jm_drawImage_3__hOOO__xImage_Image_CoreCanvas(AllBinaryHTMLImageRotationAnimation__uget_imageRotationUtil(this), AllBinaryHTMLImageRotationAnimation__uget_originalImage(this), AllBinaryHTMLImageRotationAnimation__uget_imageToShow(this), l_canvasSurface) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

@@ -200,7 +200,7 @@ LinesGraphicItem__new_0() {
 functions -M LinesGraphicItem__new_0 0 0
 LinesGraphicItem__init_1() {
     local -i this=${1/#$jMIN/$jMINX} p_linesNode=${2/#$jMIN/$jMINX}
-    local -i l_linesNode=0 l_lineNodes=0 l_numberOfLines=0 l_index=0 jfirst_N78998=0 l_lineNode=0 l_pointNodes=0 l_pointOneNode=0 l_pointTwoNode=0
+    local -i l_linesNode=0 l_lineNodes=0 l_numberOfLines=0 l_index=0 jfirst_N79020=0 l_lineNode=0 l_pointNodes=0 l_pointOneNode=0 l_pointTwoNode=0
     (( l_linesNode = p_linesNode ))
     (( Object__init_0(this) ))
     if (( (jexc != 0) )); then
@@ -225,12 +225,12 @@ LinesGraphicItem__init_1() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N78998 = 1 ))
+    (( jfirst_N79020 = 1 ))
     while true; do
-        if (( (!jfirst_N78998) )); then
+        if (( (!jfirst_N79020) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N78998 = 0 ))
+        (( jfirst_N79020 = 0 ))
         if (( (!jt(jb((l_index < l_numberOfLines)))) )); then
             break
         fi
@@ -520,19 +520,19 @@ LinesGraphicItem__m_activate_0() {
 functions -M LinesGraphicItem__m_activate_0 1 1
 LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList() {
     local -i this=${1/#$jMIN/$jMINX} p_list=${2/#$jMIN/$jMINX}
-    local -i l_list=0 l_size=0 l_index=0 jfirst_N82906=0 l_point=0
+    local -i l_list=0 l_size=0 l_index=0 jfirst_N82928=0 l_point=0
     (( l_list = p_list ))
     (( l_size = jm_size_0(l_list) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N82906 = 1 ))
+    (( jfirst_N82928 = 1 ))
     while true; do
-        if (( (!jfirst_N82906) )); then
+        if (( (!jfirst_N82928) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N82906 = 0 ))
+        (( jfirst_N82928 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -596,7 +596,7 @@ LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint() {
 functions -M LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint 2 2
 LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int() {
     local -i this=${1/#$jMIN/$jMINX} p_g=${2/#$jMIN/$jMINX} p_canvasAngle=${3/#$jMIN/$jMINX} p_dimension=${4/#$jMIN/$jMINX} p_x=${5/#$jMIN/$jMINX} p_y=${6/#$jMIN/$jMINX}
-    local -i l_g=0 l_canvasAngle=0 l_dimension=0 l_x=0 l_y=0 l_graphics=0 l_tempPointVector=0 l_size=0 l_firstPoint=0 l_index=0 jfirst_N84580=0 l_secondPoint=0 l_e=0
+    local -i l_g=0 l_canvasAngle=0 l_dimension=0 l_x=0 l_y=0 l_graphics=0 l_tempPointVector=0 l_size=0 l_firstPoint=0 l_index=0 jfirst_N84602=0 l_secondPoint=0 l_e=0
     (( l_g = p_g ))
     (( l_canvasAngle = p_canvasAngle ))
     (( l_dimension = p_dimension ))
@@ -644,12 +644,12 @@ LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int()
             fi
         fi
         (( l_index = 1 ))
-        (( jfirst_N84580 = 1 ))
+        (( jfirst_N84602 = 1 ))
         while true; do
-            if (( (!jfirst_N84580) )); then
+            if (( (!jfirst_N84602) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N84580 = 0 ))
+            (( jfirst_N84602 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi

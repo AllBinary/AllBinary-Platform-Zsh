@@ -93,7 +93,7 @@ ShippingMethodsFactory__initFields() {
 functions -M ShippingMethodsFactory__initFields 1 1
 ShippingMethodsFactory__init_2() {
     local -i this=${1/#$jMIN/$jMINX} p_abeClientInformation=${2/#$jMIN/$jMINX} p_storeFrontInterface=${3/#$jMIN/$jMINX}
-    local -i l_abeClientInformation=0 l_storeFrontInterface=0 l_stringBuffer=0 l_sep=0 l_abPath=0 l_data=0 l_nodeList=0 l_index=0 jfirst_N74021=0 l_node=0 l_shippingMethodNodeChildren=0 l_shippingMethodNameNode=0 l_classNameNode=0 l_shippingMethodClassName=0 l_shippingMethodInterface=0 l_defaultShippingMethodNameNode=0 l_defaultShippingMethodNameNodeValue=0
+    local -i l_abeClientInformation=0 l_storeFrontInterface=0 l_stringBuffer=0 l_sep=0 l_abPath=0 l_data=0 l_nodeList=0 l_index=0 jfirst_N74043=0 l_node=0 l_shippingMethodNodeChildren=0 l_shippingMethodNameNode=0 l_classNameNode=0 l_shippingMethodClassName=0 l_shippingMethodInterface=0 l_defaultShippingMethodNameNode=0 l_defaultShippingMethodNameNodeValue=0
     (( l_abeClientInformation = p_abeClientInformation ))
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( Object__init_0(this) ))
@@ -150,12 +150,12 @@ ShippingMethodsFactory__init_2() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N74021 = 1 ))
+    (( jfirst_N74043 = 1 ))
     while true; do
-        if (( (!jfirst_N74021) )); then
+        if (( (!jfirst_N74043) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N74021 = 0 ))
+        (( jfirst_N74043 = 0 ))
         if (( ((!jt(jb((l_index < jm_getLength_0(l_nodeList))))) || (jexc != 0)) )); then
             break
         fi

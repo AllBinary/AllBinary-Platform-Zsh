@@ -137,7 +137,7 @@ UserEntity__m_getAdministrators_0() {
 functions -M UserEntity__m_getAdministrators_0 1 1
 UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFrontInterface=${2/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_keysAndValues=0 l_usersVector=0 l_usersHashMapVector=0 l_size=0 l_i=0 jfirst_N79437=0 l_userHashMap=0
+    local -i l_storeFrontInterface=0 l_keysAndValues=0 l_usersVector=0 l_usersHashMapVector=0 l_size=0 l_i=0 jfirst_N79459=0 l_userHashMap=0
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( l_keysAndValues = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
@@ -164,12 +164,12 @@ UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface() {
         (( 0 )); return
     fi
     (( l_i = 0 ))
-    (( jfirst_N79437 = 1 ))
+    (( jfirst_N79459 = 1 ))
     while true; do
-        if (( (!jfirst_N79437) )); then
+        if (( (!jfirst_N79459) )); then
             (( l_i = ji((l_i + 1)) ))
         fi
-        (( jfirst_N79437 = 0 ))
+        (( jfirst_N79459 = 0 ))
         if (( (!jt(jb((l_i < l_size)))) )); then
             break
         fi
@@ -199,7 +199,7 @@ UserEntity__m_getCustomers_0() {
 functions -M UserEntity__m_getCustomers_0 1 1
 UserEntity__m_getUsersWithRole_1__pO__xUserRole() {
     local -i this=${1/#$jMIN/$jMINX} p_userRole=${2/#$jMIN/$jMINX}
-    local -i l_userRole=0 l_keysAndValues=0 l_usersVector=0 l_usersHashMapVector=0 l_size=0 l_index=0 jfirst_N80137=0 l_userHashMap=0
+    local -i l_userRole=0 l_keysAndValues=0 l_usersVector=0 l_usersHashMapVector=0 l_size=0 l_index=0 jfirst_N80159=0 l_userHashMap=0
     (( l_userRole = p_userRole ))
     (( l_keysAndValues = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
@@ -222,12 +222,12 @@ UserEntity__m_getUsersWithRole_1__pO__xUserRole() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80137 = 1 ))
+    (( jfirst_N80159 = 1 ))
     while true; do
-        if (( (!jfirst_N80137) )); then
+        if (( (!jfirst_N80159) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80137 = 0 ))
+        (( jfirst_N80159 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -251,7 +251,7 @@ UserEntity__m_getUsersWithRole_1__pO__xUserRole() {
 functions -M UserEntity__m_getUsersWithRole_1__pO__xUserRole 2 2
 UserEntity__m_getUsers_1__pO__xStoreFrontInterface() {
     local -i this=${1/#$jMIN/$jMINX} p_storeFrontInterface=${2/#$jMIN/$jMINX}
-    local -i l_storeFrontInterface=0 l_keysAndValues=0 l_usersVector=0 l_usersHashMapVector=0 l_size=0 l_index=0 jfirst_N80745=0 l_userHashMap=0
+    local -i l_storeFrontInterface=0 l_keysAndValues=0 l_usersVector=0 l_usersHashMapVector=0 l_size=0 l_index=0 jfirst_N80767=0 l_userHashMap=0
     (( l_storeFrontInterface = p_storeFrontInterface ))
     (( l_keysAndValues = jm_createHashMap_0(StdUtil__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
@@ -274,12 +274,12 @@ UserEntity__m_getUsers_1__pO__xStoreFrontInterface() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80745 = 1 ))
+    (( jfirst_N80767 = 1 ))
     while true; do
-        if (( (!jfirst_N80745) )); then
+        if (( (!jfirst_N80767) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80745 = 0 ))
+        (( jfirst_N80767 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

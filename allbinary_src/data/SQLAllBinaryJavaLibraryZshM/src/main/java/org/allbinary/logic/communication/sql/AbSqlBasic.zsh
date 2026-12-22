@@ -209,7 +209,7 @@ AbSqlBasic__m_executeSQLStatement_1__pS() {
 functions -M AbSqlBasic__m_executeSQLStatement_1__pS 2 2
 AbSqlBasic__m_create_1__pS() {
     local -i this=${1/#$jMIN/$jMINX} p_databaseName=${2/#$jMIN/$jMINX}
-    local -i l_databaseName=0 jret_N77165=0 l_e=0
+    local -i l_databaseName=0 jret_N77187=0 l_e=0
     (( l_databaseName = p_databaseName ))
     while true; do
         (( jm_executeSQLStatement_1__hS__xString(this, jr_concat(jgetf_CREATE_DATABASE(AbSqlBasic__uget_sqlStrings(this)), l_databaseName)) ))
@@ -224,11 +224,11 @@ AbSqlBasic__m_create_1__pS() {
         elif (( (jexc != 0) )); then
             break
         fi
-        (( jret_N77165 = jr_concat(l_databaseName, jgetf_CREATE_RETURN(AbSqlBasic__uget_sqlStrings(this))) ))
+        (( jret_N77187 = jr_concat(l_databaseName, jgetf_CREATE_RETURN(AbSqlBasic__uget_sqlStrings(this))) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N77165 )); return
+        (( jret_N77187 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then

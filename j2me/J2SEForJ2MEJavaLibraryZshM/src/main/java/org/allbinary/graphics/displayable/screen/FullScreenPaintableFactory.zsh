@@ -42,7 +42,7 @@ FullScreenPaintableFactory__clinit() {
 functions -M FullScreenPaintableFactory__clinit 0 0
 FullScreenPaintableFactory__initFields() {
     local -i this=${1/#$jMIN/$jMINX}
-    (( FullScreenPaintableFactory__uset_paintable(this, NullPaintable__s_getInstance_0()) ))
+    (( FullScreenPaintableFactory__uset_paintable(this, FullScreenPaintable__s_getInstance_0()) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

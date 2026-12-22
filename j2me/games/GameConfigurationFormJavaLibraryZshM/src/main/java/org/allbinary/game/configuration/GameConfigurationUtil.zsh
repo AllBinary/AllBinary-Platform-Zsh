@@ -227,7 +227,7 @@ GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge() {
 functions -M GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge 2 2
 GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration() {
     local -i this=${1/#$jMIN/$jMINX} p_gameOptionsForm=${2/#$jMIN/$jMINX} p_gameConfiguration=${3/#$jMIN/$jMINX}
-    local -i l_gameOptionsForm=0 l_gameConfiguration=0 l_gameConfigurationSingleton=0 l_gameConfigurationCentral=0 l_size=0 l_index=0 jfirst_N81017=0 l_item=0 l_gauge=0 l_name=0 l_nextGameConfiguration=0
+    local -i l_gameOptionsForm=0 l_gameConfiguration=0 l_gameConfigurationSingleton=0 l_gameConfigurationCentral=0 l_size=0 l_index=0 jfirst_N81051=0 l_item=0 l_gauge=0 l_name=0 l_nextGameConfiguration=0
     (( l_gameOptionsForm = p_gameOptionsForm ))
     (( l_gameConfiguration = p_gameConfiguration ))
     (( l_gameConfigurationSingleton = GameConfigurationSingleton__s_getInstance_0() ))
@@ -264,12 +264,12 @@ GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfigurat
             (( 0 )); return
         fi
         (( l_index = 0 ))
-        (( jfirst_N81017 = 1 ))
+        (( jfirst_N81051 = 1 ))
         while true; do
-            if (( (!jfirst_N81017) )); then
+            if (( (!jfirst_N81051) )); then
                 (( l_index = ji((l_index + 1)) ))
             fi
-            (( jfirst_N81017 = 0 ))
+            (( jfirst_N81051 = 0 ))
             if (( (!jt(jb((l_index < l_size)))) )); then
                 break
             fi

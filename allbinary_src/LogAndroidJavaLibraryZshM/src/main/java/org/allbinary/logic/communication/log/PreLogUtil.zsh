@@ -99,7 +99,7 @@ PreLogUtil__s_putOE_4__pSOSO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_i_2__hSS(jgetf_Log(android__sget_util()), PreLogUtil__sget_LABEL(), l_message) ))
+    (( Log__s_i_2__hSS(PreLogUtil__sget_LABEL(), l_message) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -132,7 +132,7 @@ PreLogUtil__s_putSE_4__pSSSO() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_i_2__hSS(jgetf_Log(android__sget_util()), l_className, l_message) ))
+    (( Log__s_i_2__hSS(l_className, l_message) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

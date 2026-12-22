@@ -155,7 +155,7 @@ ImageModifierUtil__m_setAlpha2_4__pOOID__xImage_Image_int_float() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( jm_drawImage_3__hOII__xImage_int_int(l_canvas, l_originalPlaynImage, 0, 0) ))
+    (( jm_drawImage_3__hOII__xCoreImage_int_int(l_canvas, l_originalPlaynImage, 0, 0) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
@@ -187,7 +187,7 @@ ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float() {
 functions -M ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float 3 3
 ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
     local -i this=${1/#$jMIN/$jMINX} p_originalImageArray=${2/#$jMIN/$jMINX}
-    local -i l_originalImageArray=0 l_size=0 l_imageArray=0 l_index=0 jfirst_N80073=0
+    local -i l_originalImageArray=0 l_size=0 l_imageArray=0 l_index=0 jfirst_N74973=0
     (( l_originalImageArray = p_originalImageArray ))
     (( l_size = jr_alen(l_originalImageArray) ))
     if (( (jexc != 0) )); then
@@ -202,12 +202,12 @@ ImageModifierUtil__m_getImageArray_1__pA__xImageA() {
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N80073 = 1 ))
+    (( jfirst_N74973 = 1 ))
     while true; do
-        if (( (!jfirst_N80073) )); then
+        if (( (!jfirst_N74973) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N80073 = 0 ))
+        (( jfirst_N74973 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -239,7 +239,7 @@ ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image() {
     fi
     if (( jt(jb((l_image3 != 0))) )); then
         if (( (jt(jb((jt(jb((jt(jm_isReady_0(l_image3)) || jt(jb((jladd(jm_width_0(l_image3), jm_height_0(l_image3)) <= 0)))))) || jt(jb((jm_getName_0(l_image) == jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this)))))))) && (jexc == 0)) )); then
-            (( jm_copy_4__hAIOO__xImageA_int_Image_Image(this, l_imageArray, l_index, l_image, l_image3) ))
+            (( jm_copy_4__hAIOO__xImageA_int_Image_CoreImage(this, l_imageArray, l_index, l_image, l_image3) ))
             if (( (jexc != 0) )); then
                 (( 0 )); return
             fi
@@ -264,7 +264,7 @@ ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image() {
     (( 0 )); return
 }
 functions -M ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image 4 4
-ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image() {
+ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_CoreImage() {
     local -i this=${1/#$jMIN/$jMINX} p_imageArray=${2/#$jMIN/$jMINX} p_index=${3/#$jMIN/$jMINX} p_image=${4/#$jMIN/$jMINX} p_image3=${5/#$jMIN/$jMINX}
     local -i l_imageArray=0 l_index=0 l_image=0 l_image3=0 l_image2=0 l_graphics=0 l_e=0
     (( l_imageArray = p_imageArray ))
@@ -303,21 +303,21 @@ ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image() {
     fi
     (( 0 )); return
 }
-functions -M ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image 5 5
+functions -M ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_CoreImage 5 5
 ImageModifierUtil__m_reset_0() {
     local -i this=${1/#$jMIN/$jMINX}
-    local -i l_size=0 l_index=0 jfirst_N82254=0
+    local -i l_size=0 l_index=0 jfirst_N77106=0
     (( l_size = jr_alen(ImageModifierUtil__uget_alphaArray(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
     (( l_index = 0 ))
-    (( jfirst_N82254 = 1 ))
+    (( jfirst_N77106 = 1 ))
     while true; do
-        if (( (!jfirst_N82254) )); then
+        if (( (!jfirst_N77106) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N82254 = 0 ))
+        (( jfirst_N77106 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -376,7 +376,7 @@ ImageModifierUtil_1__m_onSuccess_1__pO__xAny() {
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi
-    (( ImageModifierUtil_1__u_copy_4__hAIOO__xImageA_int_Image_Image(this, ImageModifierUtil_1__uget_c_imageArray(this), ImageModifierUtil_1__uget_c_index(this), ImageModifierUtil_1__uget_c_image(this), ImageModifierUtil_1__uget_c_image3(this)) ))
+    (( ImageModifierUtil_1__u_copy_4__hAIOO__xImageA_int_Image_CoreImage(this, ImageModifierUtil_1__uget_c_imageArray(this), ImageModifierUtil_1__uget_c_index(this), ImageModifierUtil_1__uget_c_image(this), ImageModifierUtil_1__uget_c_image3(this)) ))
     if (( (jexc != 0) )); then
         (( 0 )); return
     fi

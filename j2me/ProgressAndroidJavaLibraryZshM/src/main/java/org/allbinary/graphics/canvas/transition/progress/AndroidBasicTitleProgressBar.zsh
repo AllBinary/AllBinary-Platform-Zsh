@@ -96,7 +96,7 @@ AndroidBasicTitleProgressBar__initFields() {
 functions -M AndroidBasicTitleProgressBar__initFields 1 1
 AndroidBasicTitleProgressBar__init_3() {
     local -i this=${1/#$jMIN/$jMINX} p_title=${2/#$jMIN/$jMINX} p_backgroundBasicColor=${3/#$jMIN/$jMINX} p_foregroundBasicColor=${4/#$jMIN/$jMINX}
-    local -i l_title=0 l_backgroundBasicColor=0 l_foregroundBasicColor=0 l_size=0 l_index=0 jfirst_N86762=0
+    local -i l_title=0 l_backgroundBasicColor=0 l_foregroundBasicColor=0 l_size=0 l_index=0 jfirst_N86784=0
     (( l_title = p_title ))
     (( l_backgroundBasicColor = p_backgroundBasicColor ))
     (( l_foregroundBasicColor = p_foregroundBasicColor ))
@@ -115,12 +115,12 @@ AndroidBasicTitleProgressBar__init_3() {
     fi
     (( l_size = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this)) ))
     (( l_index = 0 ))
-    (( jfirst_N86762 = 1 ))
+    (( jfirst_N86784 = 1 ))
     while true; do
-        if (( (!jfirst_N86762) )); then
+        if (( (!jfirst_N86784) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N86762 = 0 ))
+        (( jfirst_N86784 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -632,7 +632,7 @@ AndroidBasicTitleProgressBar__m_setImages_3__pIII() {
 functions -M AndroidBasicTitleProgressBar__m_setImages_3__pIII 4 4
 AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N93078=0
+    local -i l_graphics=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N93100=0
     (( l_graphics = p_graphics ))
     (( jm_putF_3__hSOS__xString_Any_String(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
@@ -648,12 +648,12 @@ AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics() {
     fi
     (( l_size = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this)) ))
     (( l_index = 0 ))
-    (( jfirst_N93078 = 1 ))
+    (( jfirst_N93100 = 1 ))
     while true; do
-        if (( (!jfirst_N93078) )); then
+        if (( (!jfirst_N93100) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N93078 = 0 ))
+        (( jfirst_N93100 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi
@@ -678,7 +678,7 @@ AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics() {
 functions -M AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics 2 2
 AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics() {
     local -i this=${1/#$jMIN/$jMINX} p_graphics=${2/#$jMIN/$jMINX}
-    local -i l_graphics=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N93699=0
+    local -i l_graphics=0 l_preResourceImageUtil=0 l_size=0 l_index=0 jfirst_N93721=0
     (( l_graphics = p_graphics ))
     (( jm_putF_3__hSOS__xString_Any_String(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_UPDATE(AndroidBasicTitleProgressBar__uget_commonStrings(this))) ))
     if (( (jexc != 0) )); then
@@ -698,12 +698,12 @@ AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics() {
     fi
     (( l_size = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this)) ))
     (( l_index = 0 ))
-    (( jfirst_N93699 = 1 ))
+    (( jfirst_N93721 = 1 ))
     while true; do
-        if (( (!jfirst_N93699) )); then
+        if (( (!jfirst_N93721) )); then
             (( l_index = ji((l_index + 1)) ))
         fi
-        (( jfirst_N93699 = 0 ))
+        (( jfirst_N93721 = 0 ))
         if (( (!jt(jb((l_index < l_size)))) )); then
             break
         fi

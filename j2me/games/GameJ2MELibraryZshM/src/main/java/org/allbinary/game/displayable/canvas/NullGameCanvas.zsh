@@ -77,14 +77,14 @@ NullGameCanvas__initFields() {
 }
 functions -M NullGameCanvas__initFields 1 1
 NullGameCanvas__s_createNull_0() {
-    local -i jret_N83391=0 l_e=0
+    local -i jret_N83413=0 l_e=0
     (( NullGameCanvas__clinit() ))
     while true; do
-        (( jret_N83391 = NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0()) ))
+        (( jret_N83413 = NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0()) ))
         if (( (jexc != 0) )); then
             break
         fi
-        (( jret_N83391 )); return
+        (( jret_N83413 )); return
         break
     done
     if (( ((jexc != 0) && (jr_catch(jcid_Exception))) )); then
